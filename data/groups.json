@@ -2940,7 +2940,7 @@
     },
     {
       "title": "使い分け:水の動き",
-      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける",
+      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す",
       "words": [
         "soak",
         "drip",
@@ -2952,7 +2952,12 @@
         "spill",
         "flow",
         "stream",
-        "sprinkle"
+        "sprinkle",
+        "trickle",
+        "seep",
+        "ooze",
+        "gush",
+        "spurt"
       ]
     },
     {
@@ -3514,13 +3519,24 @@
     },
     {
       "title": "使い分け:笑う・顔をしかめる",
-      "note": "grin=歯を見せてにやっ ／ giggle=照れてくすくす ／ chuckle=口を閉じてくっくっ(満足げ) ／ sneer=口のはしをゆがめてふんとばかにする ／ frown=まゆを寄せてむっとしかめる(frown on=よく思わない)",
+      "note": "grin=歯を見せてにやっ ／ giggle=照れてくすくす ／ chuckle=口を閉じてくっくっ(満足げ) ／ sneer=口のはしをゆがめてふんとばかにする ／ frown=まゆを寄せてむっとしかめる(frown on=よく思わない) ／ scowl=まゆを下げて不機嫌ににらむ(frown より怒りが強い) ／ smirk=口のはしだけ上げて得意げ・いやみににやり",
       "words": [
         "grin",
         "giggle",
         "chuckle",
         "sneer",
-        "frown"
+        "frown",
+        "scowl",
+        "smirk"
+      ]
+    },
+    {
+      "title": "使い分け:ひるむ・身をすくめる",
+      "note": "flinch=向かってくるものに体がびくっと引ける(without flinching=ひるまずに) ／ wince=痛み・いやなことに顔がぎゅっとゆがむ ／ cringe=はずかしさ・恐れで身を縮める・いたたまれない",
+      "words": [
+        "flinch",
+        "wince",
+        "cringe"
       ]
     },
     {

@@ -1,0 +1,102 @@
+{
+  "word": "trickle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈtrɪkl/",
+  "core_image": {
+    "text": "細い筋になって、少しずつちょろちょろ流れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"30\" width=\"60\" height=\"14\"/><line x1=\"100\" y1=\"37\" x2=\"118\" y2=\"37\"/><line x1=\"118\" y1=\"37\" x2=\"118\" y2=\"46\"/><path d=\"M118 50 Q114 70 120 88 Q126 106 118 124\"/><ellipse cx=\"122\" cy=\"134\" rx=\"22\" ry=\"5\"/></g><text x=\"175\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちょろちょろ</text><text x=\"175\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">少しずつ</text></svg>"
+  },
+  "etymology": "もとは「涙などがしたたる」→ 細い筋で少しずつ流れる → ①(液体が)ちょろちょろ流れる ②(人・物・情報が)少しずつ来る・もれ伝わる 名 a trickle of A=少量の A",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of liquid) to flow slowly in a thin line; to come or go slowly in small numbers."
+    },
+    {
+      "pos": "名詞",
+      "text": "a small, slow flow of liquid; a small number of people or things."
+    }
+  ],
+  "cautions": [
+    "方向の語とセットが基本:trickle down / out / in / into A(〜へちょろちょろ流れる)",
+    "人・情報にも使う:People trickled into the hall.(人がぽつぽつ会場に入ってきた)",
+    "flow=とぎれずなめらかに流れる/trickle=細く少しずつ/gush=一気にどっと。量の差で使い分ける"
+  ],
+  "patterns": [
+    {
+      "form": "trickle down A",
+      "meaning": "A をちょろちょろ伝い落ちる"
+    },
+    {
+      "form": "trickle into A",
+      "meaning": "A にぽつぽつ入ってくる"
+    },
+    {
+      "form": "trickle out",
+      "meaning": "少しずつもれ出る"
+    },
+    {
+      "form": "a trickle of A",
+      "meaning": "少量の A"
+    },
+    {
+      "form": "the trickle-down effect",
+      "meaning": "トリクルダウン効果(上の富が下へしたたる)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "涙",
+      "en": "Tears trickled down her cheeks.",
+      "ja": "涙が彼女のほおをつたって流れ落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "水",
+      "en": "Water was trickling from the broken pipe.",
+      "ja": "壊れた管から水がちょろちょろ流れていた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Fans began to trickle into the stadium two hours before the game.",
+      "ja": "試合の2時間前から、ファンがぽつぽつスタジアムに入り始めた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "News of the accident slowly trickled out.",
+      "ja": "その事故のニュースは少しずつもれ伝わった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The river was reduced to a trickle during the dry season.",
+      "ja": "乾季のあいだ、川はちょろちょろの流れになってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "少量",
+      "en": "Only a trickle of visitors came to the museum on weekdays.",
+      "ja": "平日に博物館に来るのはほんのわずかな客だけだった。"
+    }
+  ],
+  "check_points": [
+    "人・情報にも trickle が使えることがわかるか",
+    "flow・gush との量のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文に出る。人や情報が「少しずつ来る」のたとえの意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2718
+    }
+  ]
+}

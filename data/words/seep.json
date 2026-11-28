@@ -1,0 +1,93 @@
+{
+  "word": "seep",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/siːp/",
+  "core_image": {
+    "text": "小さなすき間を通って、じわじわしみ出る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"225\" y2=\"60\"/><line x1=\"15\" y1=\"110\" x2=\"225\" y2=\"110\"/><circle cx=\"40\" cy=\"75\" r=\"2\"/><circle cx=\"70\" cy=\"95\" r=\"2\"/><circle cx=\"170\" cy=\"78\" r=\"2\"/><circle cx=\"200\" cy=\"98\" r=\"2\"/><circle cx=\"60\" cy=\"82\" r=\"1.5\"/><circle cx=\"185\" cy=\"90\" r=\"1.5\"/><path d=\"M90 40 Q110 30 130 40 Q150 50 160 40\"/><line x1=\"110\" y1=\"50\" x2=\"110\" y2=\"130\" stroke-dasharray=\"5 5\"/><polyline points=\"113.8,123 110,130 106.2,123\"/><line x1=\"135\" y1=\"50\" x2=\"135\" y2=\"130\" stroke-dasharray=\"5 5\"/><polyline points=\"138.8,123 135,130 131.2,123\"/></g><text x=\"200\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">じわじわ</text><text x=\"40\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しみこむ</text></svg>"
+  },
+  "etymology": "古い英語 sīpian(しみ出る・ぬれる)→ すき間から少しずつ通りぬける → ①(液体・気体が)しみ出る・しみこむ ②(考え・感情が)じわじわ広がる 名 seepage=しみ出し",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of liquid or gas) to flow slowly through small holes or spaces."
+    }
+  ],
+  "cautions": [
+    "自動詞だけ。後ろに through / into / out of / from をつける(×seep the water)",
+    "気持ち・考えにも使う:Doubt seeped into his mind.(疑いがじわじわ心にしみこんだ)",
+    "leak=穴・すき間から「もれる」(事故・故障の感じ)/seep=目に見えないほどゆっくり「しみ通る」/ooze=どろっと濃いものがにじみ出る"
+  ],
+  "patterns": [
+    {
+      "form": "seep through A",
+      "meaning": "A をしみ通る"
+    },
+    {
+      "form": "seep into A",
+      "meaning": "A にしみこむ"
+    },
+    {
+      "form": "seep out of / from A",
+      "meaning": "A からしみ出る"
+    },
+    {
+      "form": "seep away",
+      "meaning": "少しずつ失われる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "雨",
+      "en": "Rainwater seeped through the cracks in the ceiling.",
+      "ja": "雨水が天井のひびからしみ出してきた。"
+    },
+    {
+      "source": "original",
+      "label": "土",
+      "en": "Chemicals from the factory seeped into the soil.",
+      "ja": "工場の化学物質が土の中にしみこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "ガス",
+      "en": "Gas was seeping out of the old pipe.",
+      "ja": "古い管からガスがじわじわもれ出ていた。"
+    },
+    {
+      "source": "original",
+      "label": "光",
+      "en": "Light seeped in under the door.",
+      "ja": "ドアの下から光がもれ入ってきた。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "A feeling of fear slowly seeped into her heart.",
+      "ja": "恐怖の気持ちがじわじわと彼女の心にしみこんでいった。"
+    },
+    {
+      "source": "original",
+      "label": "失う",
+      "en": "As the hours passed, his energy seeped away.",
+      "ja": "時間がたつにつれて、彼の元気は少しずつ失われていった。"
+    }
+  ],
+  "check_points": [
+    "seep が自動詞で前置詞が要ることがわかるか",
+    "leak とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・科学の長文に出る。seep into の「しみこむ」が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2719
+    }
+  ]
+}
