@@ -314,14 +314,16 @@
     },
     {
       "title": "使い分け:合う",
-      "note": "suit=服・色・条件が人に似合う・都合がよい ／ fit=サイズ・形がぴったり合う ／ match=色・柄がつり合う",
+      "note": "suit=服・色・条件が人に似合う・都合がよい ／ fit=サイズ・形がぴったり合う ／ match=色・柄がつり合う ／ suitable=目的・条件に実際にちょうど合う(for) ／ pertinent=話の中心に食いこんで直接関係がある(to)",
       "words": [
         "suit",
         "fit",
         "match",
         "appropriate",
         "relevant",
-        "apt"
+        "apt",
+        "suitable",
+        "pertinent"
       ]
     },
     {
@@ -1744,7 +1746,7 @@
     },
     {
       "title": "使い分け:十分・不足",
-      "note": "sufficient=必要を満たすのに足りる ／ adequate=要求にちょうど見合う ／ scarce=乏しい・少ない ／ lack=欠けている ／ short=足りない ／ abound=たくさんある ／ abundant=波があふれるほど豊富 ／ ample=十分なうえにゆとりがある ／ plentiful=かごに山盛り、たっぷりある ／ meager=大皿にちょっぴり、みじめなほど少ない",
+      "note": "sufficient=必要を満たすのに足りる ／ adequate=要求にちょうど見合う ／ scarce=乏しい・少ない ／ lack=欠けている ／ short=足りない ／ abound=たくさんある ／ abundant=波があふれるほど豊富 ／ ample=十分なうえにゆとりがある ／ plentiful=かごに山盛り、たっぷりある ／ meager=大皿にちょっぴり、みじめなほど少ない ／ sparse=広い範囲にぽつぽつ散らばってまばら ／ scant=必要な量に届かず、ほとんどない(名詞の前だけ)",
       "words": [
         "sufficient",
         "adequate",
@@ -1755,7 +1757,9 @@
         "abundant",
         "ample",
         "plentiful",
-        "meager"
+        "meager",
+        "sparse",
+        "scant"
       ]
     },
     {
@@ -2668,6 +2672,21 @@
         "steadfast",
         "obstinate",
         "stubborn"
+      ]
+    },
+    {
+      "title": "使い分け:熱心な・無関心な",
+      "note": "enthusiastic=わくわくがあふれて乗り気(about) ／ eager=これからのことを待ちきれない(to do) ／ keen=刃のように鋭く、〜したがる ／ avid=好きなものをむさぼるように求め続ける(avid reader) ／ zealous=信じる目的に熱すぎるほどつき進む ／ ardent=支持・愛情が胸で燃える(ardent supporter) ／ fervent=願い・信念が内からわき立つ(fervent hope) ／ apathetic=何事にも心が動かない ／ indifferent=その物事に関心がない(to)",
+      "words": [
+        "enthusiastic",
+        "eager",
+        "keen",
+        "avid",
+        "zealous",
+        "ardent",
+        "fervent",
+        "apathetic",
+        "indifferent"
       ]
     },
     {
