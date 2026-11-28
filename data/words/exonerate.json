@@ -1,0 +1,94 @@
+{
+  "word": "exonerate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪɡˈzɑːnəreɪt/",
+  "core_image": {
+    "text": "のしかかった疑いの重荷を、すっかり下ろしてやる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"110\" cy=\"52\" r=\"10\"/><line x1=\"110\" y1=\"62\" x2=\"110\" y2=\"106\"/><line x1=\"110\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"110\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"110\" y1=\"72\" x2=\"95\" y2=\"92\"/><line x1=\"110\" y1=\"72\" x2=\"125\" y2=\"92\"/><rect x=\"150\" y=\"18\" width=\"44\" height=\"22\"/><line x1=\"118\" y1=\"36\" x2=\"146\" y2=\"28\" stroke-dasharray=\"5 5\"/><polyline points=\"138.2,26.2 146,28 140.3,33.6\"/><line x1=\"98\" y1=\"32\" x2=\"122\" y2=\"32\" stroke-dasharray=\"4 4\"/></g><text x=\"55\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">疑いの重荷</text><text x=\"200\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取り除く</text></svg>"
+  },
+  "etymology": "ラテン語 ex(外へ)+ onus(重荷:onus=責任の重さ)→ 重荷を外へ下ろす → ①(疑い・罪から)完全に潔白にする ②(責任・義務から)解放する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to show or state officially that someone is not responsible for something bad or illegal."
+    }
+  ],
+  "cautions": [
+    "形は exonerate A from / of B(A の B の疑いを晴らす)。受け身 be exonerated が多い",
+    "主語は人だけでなく証拠・調査もなる:The DNA evidence exonerated him.(DNA 鑑定が彼の潔白を証明した)",
+    "acquit=裁判の判決で「無罪」/exonerate=疑い・非難そのものを晴らして潔白にする(裁判のあとで、新しい証拠で、も多い)",
+    "名詞 exoneration。clear A of B(A の B の疑いを晴らす)がやさしい言いかえ"
+  ],
+  "patterns": [
+    {
+      "form": "exonerate A from / of B",
+      "meaning": "A の B の疑いを晴らす"
+    },
+    {
+      "form": "be fully exonerated",
+      "meaning": "完全に潔白とされる"
+    },
+    {
+      "form": "evidence exonerates A",
+      "meaning": "証拠が A の潔白を示す"
+    },
+    {
+      "form": "clear A of B",
+      "meaning": "(言いかえ)A の B の疑いを晴らす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "New DNA evidence exonerated the man after ten years in prison.",
+      "ja": "新しい DNA 鑑定で、10年服役した男性の潔白が証明された。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "The investigation exonerated the pilot from any blame.",
+      "ja": "調査によって、パイロットには何の責任もないことがはっきりした。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "She was fully exonerated of the charges.",
+      "ja": "彼女はその容疑について完全に潔白とされた。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The report exonerated the company of wrongdoing.",
+      "ja": "その報告書は、会社に不正はなかったとした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "His family fought for years for his exoneration.",
+      "ja": "家族は彼の潔白が認められるよう何年も闘った。"
+    },
+    {
+      "source": "original",
+      "label": "名誉",
+      "en": "He wanted to be exonerated, not just forgiven.",
+      "ja": "彼は許されるだけでなく、潔白だと認められたかった。"
+    }
+  ],
+  "check_points": [
+    "ex + onus(重荷)から意味が出せるか",
+    "acquit とのちがい(判決か、疑いそのものか)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "上位校の長文に出る。clear A of B への言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2729
+    }
+  ]
+}

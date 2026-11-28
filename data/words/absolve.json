@@ -1,0 +1,94 @@
+{
+  "word": "absolve",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əbˈzɑːlv/",
+  "core_image": {
+    "text": "しばりつけていた罪や責任を、ほどいて解き放つ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"104\" y2=\"92\"/><line x1=\"120\" y1=\"72\" x2=\"136\" y2=\"92\"/><path d=\"M98 84 Q88 100 96 118\"/><path d=\"M142 84 Q152 100 144 118\"/><line x1=\"100\" y1=\"76\" x2=\"72\" y2=\"60\"/><polyline points=\"76.2,66.8 72,60 80,60.2\"/><line x1=\"140\" y1=\"76\" x2=\"168\" y2=\"60\"/><polyline points=\"160,60.2 168,60 163.8,66.8\"/></g><text x=\"42\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">罪・責任</text><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ほどく</text></svg>"
+  },
+  "etymology": "ラテン語 ab(離れて)+ solvere(ほどく:solve・dissolve と同じ根)→ しばりをほどいて離す → ①(罪・責任・義務から)解放する・免除する ②(宗教で)罪を許す 名 absolution",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to state formally that someone is not guilty or not responsible for something; to free someone from a duty or sin."
+    }
+  ],
+  "cautions": [
+    "形は absolve A of / from B(A を B から解放する・免除する)。B は responsibility・blame・guilt・sin など",
+    "acquit=裁判の無罪判決/absolve=罪・責任・義務のしばりから自由にする(裁判以外・宗教でも)",
+    "You can’t absolve yourself of responsibility.(自分の責任をまぬがれることはできない)のように否定で使うことも多い",
+    "名詞 absolution(罪の許し・免除)。absolute(絶対の)と同じ「ほどいて離れた」の根"
+  ],
+  "patterns": [
+    {
+      "form": "absolve A of / from B",
+      "meaning": "A を B から解放する"
+    },
+    {
+      "form": "absolve A of responsibility / blame",
+      "meaning": "A の責任・非難を免除する"
+    },
+    {
+      "form": "be absolved of B",
+      "meaning": "B を免れる"
+    },
+    {
+      "form": "absolution",
+      "meaning": "名 罪の許し・免除"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "責任",
+      "en": "The report absolved the driver of any responsibility for the accident.",
+      "ja": "報告書は、運転手にその事故の責任はまったくないとした。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "Saying sorry does not absolve you of the blame.",
+      "ja": "謝ったからといって責任がなくなるわけではない。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "He was absolved of all guilt.",
+      "ja": "彼はすべての罪を免れた。"
+    },
+    {
+      "source": "original",
+      "label": "義務",
+      "en": "The new law absolves small shops from paying the tax.",
+      "ja": "新しい法律は小さな店をその税の支払いから免除している。"
+    },
+    {
+      "source": "original",
+      "label": "宗教",
+      "en": "The priest absolved her of her sins.",
+      "ja": "司祭は彼女の罪を許した。"
+    },
+    {
+      "source": "original",
+      "label": "自分",
+      "en": "You cannot absolve yourself by blaming others.",
+      "ja": "人のせいにしても自分の責任はまぬがれない。"
+    }
+  ],
+  "check_points": [
+    "absolve A of / from B の形が使えるか",
+    "solve(ほどく)と同じ根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "上位校の長文に出る。absolve A of responsibility の形と意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2731
+    }
+  ]
+}

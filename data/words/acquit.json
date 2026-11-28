@@ -1,0 +1,98 @@
+{
+  "word": "acquit",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈkwɪt/",
+  "core_image": {
+    "text": "裁判で「無罪」として、罪から放してやる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"60\" width=\"60\" height=\"60\"/><line x1=\"45\" y1=\"60\" x2=\"45\" y2=\"120\"/><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"120\"/><line x1=\"75\" y1=\"60\" x2=\"75\" y2=\"120\"/><line x1=\"96\" y1=\"95\" x2=\"140\" y2=\"95\"/><polyline points=\"133,91.2 140,95 133,98.8\"/><circle cx=\"165\" cy=\"52\" r=\"10\"/><line x1=\"165\" y1=\"62\" x2=\"165\" y2=\"106\"/><line x1=\"165\" y1=\"106\" x2=\"155\" y2=\"140\"/><line x1=\"165\" y1=\"106\" x2=\"175\" y2=\"140\"/><line x1=\"165\" y1=\"72\" x2=\"148\" y2=\"55\"/><line x1=\"165\" y1=\"72\" x2=\"182\" y2=\"55\"/></g><text x=\"60\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">裁判</text><text x=\"205\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">無罪放免</text></svg>"
+  },
+  "etymology": "ラテン語 ad(〜へ)+ quitare(自由にする:quit と同じ根)→ 罪の訴えから自由にする → ①(裁判で)無罪とする(acquit A of B) ②(acquit oneself well で)りっぱにふるまう",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to decide officially in a court of law that someone is not guilty of a crime."
+    }
+  ],
+  "cautions": [
+    "形は acquit A of B(A を B の罪について無罪とする)。受け身 be acquitted of B が多い。of をとる点は accuse A of B・convict A of B と同じ",
+    "活用は acquitted / acquitting(t を重ねる)。名詞は acquittal(無罪判決)",
+    "acquit=裁判で法的に「無罪」と言いわたす/exonerate=疑い・責任を完全に晴らす/absolve=罪・義務から解放する(裁判以外にも)",
+    "反対は convict(有罪とする)。acquit oneself well=りっぱにやってのける、という別の使い方もある"
+  ],
+  "patterns": [
+    {
+      "form": "acquit A of B",
+      "meaning": "A を B の罪で無罪とする"
+    },
+    {
+      "form": "be acquitted of B",
+      "meaning": "B の罪で無罪になる"
+    },
+    {
+      "form": "be acquitted on all charges",
+      "meaning": "すべての罪状で無罪になる"
+    },
+    {
+      "form": "acquit oneself well",
+      "meaning": "りっぱにふるまう"
+    },
+    {
+      "form": "acquittal",
+      "meaning": "名 無罪判決"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "無罪",
+      "en": "The jury acquitted him of murder.",
+      "ja": "陪審は彼に殺人について無罪の評決を下した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "She was acquitted of all charges.",
+      "ja": "彼女はすべての罪状について無罪となった。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "The court convicted one man and acquitted the other.",
+      "ja": "裁判所は一人を有罪、もう一人を無罪とした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The acquittal surprised many people.",
+      "ja": "その無罪判決は多くの人を驚かせた。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "He was acquitted because there was not enough evidence.",
+      "ja": "証拠が足りなかったので、彼は無罪になった。"
+    },
+    {
+      "source": "original",
+      "label": "ふるまう",
+      "en": "The young player acquitted himself well in his first match.",
+      "ja": "その若い選手は初めての試合でりっぱにやってのけた。"
+    }
+  ],
+  "check_points": [
+    "acquit A of B の形と of が言えるか",
+    "convict(有罪にする)との反対関係がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・法の長文に出る。be acquitted of の of、convict との対比が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2728
+    }
+  ]
+}
