@@ -1216,7 +1216,7 @@
     },
     {
       "title": "使い分け:引き起こす",
-      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B)",
+      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do)",
       "words": [
         "cause",
         "bring",
@@ -1226,7 +1226,8 @@
         "evoke",
         "arouse",
         "generate",
-        "elicit"
+        "elicit",
+        "incite"
       ]
     },
     {
@@ -1796,12 +1797,23 @@
     },
     {
       "title": "使い分け:まねる",
-      "note": "imitate=形ややり方をまねる(中立・広い) ／ mimic=声やしぐさをそっくりまねて演じる(からかいも) ／ emulate=あこがれの手本に追いつこうと見習う(ほめる意味) ／ impersonate=その人の姿をかぶってなりすます(だます・物まね芸)",
+      "note": "imitate=形ややり方をまねる(中立・広い) ／ mimic=声やしぐさをそっくりまねて演じる(からかいも) ／ emulate=あこがれの手本に追いつこうと見習う(ほめる意味) ／ impersonate=その人の姿をかぶってなりすます(だます・物まね芸) ／ simulate=状況・現象を作り物で本物そっくりに再現する(訓練・実験)",
       "words": [
         "imitate",
         "mimic",
         "emulate",
-        "impersonate"
+        "impersonate",
+        "simulate"
+      ]
+    },
+    {
+      "title": "使い分け:偽造する・偽る",
+      "note": "forge=たたいて形を打ち出す→署名・書類をそっくりに作る(関係を築く、の意味も) ／ counterfeit=本物の横に並べる偽物(お金・ブランド品) ／ fake=見た目だけ本物らしく作る(日常的・「ふりをする」も) ／ plagiarize=人の文章・アイデアを自分の名で出す(盗用)",
+      "words": [
+        "forge",
+        "counterfeit",
+        "fake",
+        "plagiarize"
       ]
     },
     {
@@ -2634,7 +2646,7 @@
     },
     {
       "title": "使い分け:まじめ・怠け・頑固",
-      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ",
+      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味)",
       "words": [
         "diligent",
         "careful",
@@ -2643,7 +2655,19 @@
         "arrogant",
         "cautious",
         "prudent",
-        "reckless"
+        "reckless",
+        "obstinate"
+      ]
+    },
+    {
+      "title": "使い分け:粘り強い・ゆるがない",
+      "note": "tenacious=つかんだら握って離さない粘り(ほめる) ／ resolute=迷いをときって心を決めた固い決意(ほめる) ／ steadfast=その場に固定されたようにぶれない忠実さ(信念・支持) ／ obstinate=説得されても立ちはだかって変えない強情(悪い意味) ／ stubborn=切り株のようにてこでも動かない頑固さ",
+      "words": [
+        "tenacious",
+        "resolute",
+        "steadfast",
+        "obstinate",
+        "stubborn"
       ]
     },
     {
@@ -4344,7 +4368,8 @@
         "incline",
         "tempt",
         "advise",
-        "constrain"
+        "constrain",
+        "incite"
       ]
     },
     {

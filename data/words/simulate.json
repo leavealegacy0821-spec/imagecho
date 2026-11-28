@@ -1,0 +1,93 @@
+{
+  "word": "simulate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsɪmjuleɪt/",
+  "core_image": {
+    "text": "本物と同じ「様子」を、作り物で再現してみせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"100\" height=\"70\"/><path d=\"M50 95 Q70 60 90 80 Q110 100 130 55\"/><line x1=\"90\" y1=\"110\" x2=\"90\" y2=\"140\"/><line x1=\"70\" y1=\"140\" x2=\"110\" y2=\"140\"/><circle cx=\"185\" cy=\"52\" r=\"10\"/><line x1=\"185\" y1=\"62\" x2=\"185\" y2=\"106\"/><line x1=\"185\" y1=\"106\" x2=\"175\" y2=\"140\"/><line x1=\"185\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"185\" y1=\"78\" x2=\"150\" y2=\"90\"/><line x1=\"185\" y1=\"78\" x2=\"200\" y2=\"100\"/></g><text x=\"90\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本物そっくりに再現</text></svg>"
+  },
+  "etymology": "ラテン語 similis(似た)→ 似せる → ①(実験・訓練のために)模擬的に再現する・シミュレーションする ②(感情などを)装う・ふりをする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to create the conditions of a real situation in order to study or practice it; to pretend to have a feeling."
+    }
+  ],
+  "cautions": [
+    "「似せて再現する」が根:simulate a flight / an earthquake(飛行・地震を模擬的に再現する)",
+    "imitate=人のやり方をまねる/simulate=状況・現象をそっくり作り出す(実験・訓練)",
+    "形容詞 simulated=模擬の・人工の(simulated leather=合成皮革)。名詞 simulation"
+  ],
+  "patterns": [
+    {
+      "form": "simulate a situation / conditions",
+      "meaning": "状況・条件を再現する"
+    },
+    {
+      "form": "a computer simulation",
+      "meaning": "コンピューターによる模擬実験"
+    },
+    {
+      "form": "simulated A",
+      "meaning": "模擬の A・人工の A"
+    },
+    {
+      "form": "simulate interest / anger",
+      "meaning": "興味・怒りを装う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "訓練",
+      "en": "Pilots train in machines that simulate real flights.",
+      "ja": "パイロットは本物の飛行を再現する機械で訓練する。"
+    },
+    {
+      "source": "original",
+      "label": "実験",
+      "en": "Scientists simulated an earthquake to test the building.",
+      "ja": "科学者たちは建物を試すために地震を再現した。"
+    },
+    {
+      "source": "original",
+      "label": "コンピューター",
+      "en": "The program can simulate how the climate will change.",
+      "ja": "そのプログラムは気候がどう変わるかを予測して再現できる。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The jacket is made of simulated leather.",
+      "ja": "その上着は合成皮革でできている。"
+    },
+    {
+      "source": "original",
+      "label": "装う",
+      "en": "He tried to simulate interest, but he was clearly bored.",
+      "ja": "彼は興味があるふりをしようとしたが、明らかに退屈していた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞形",
+      "en": "A fire drill is a simulation of a real emergency.",
+      "ja": "火災訓練は本当の緊急事態を模擬したものだ。"
+    }
+  ],
+  "check_points": [
+    "simulate a flight の意味がわかるか",
+    "imitate とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(科学・技術)に出る。simulation、imitate・reproduce との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2702
+    }
+  ]
+}
