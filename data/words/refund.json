@@ -1,0 +1,103 @@
+{
+  "word": "refund",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈriːfʌnd/",
+  "core_image": {
+    "text": "払ったお金を、もとの人へ流し返す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"90\" width=\"70\" height=\"50\"/><circle cx=\"118\" cy=\"70\" r=\"6\"/><circle cx=\"134\" cy=\"70\" r=\"6\"/><line x1=\"104\" y1=\"84\" x2=\"150\" y2=\"84\"/><polyline points=\"143,80.2 150,84 143,87.8\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"156\" y2=\"84\"/><line x1=\"170\" y1=\"72\" x2=\"184\" y2=\"94\"/></g><text x=\"65\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">お店</text><text x=\"126\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">返金</text></svg>"
+  },
+  "etymology": "re(元へ)+ fundere(注ぐ・流す。fuse=溶かす、confuse と同じ根)→ 流し返す → (代金を)払いもどす・返金(する)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount of money that is given back to you, for example when you return something you bought."
+    },
+    {
+      "pos": "動詞",
+      "text": "to give back money that someone has paid."
+    }
+  ],
+  "cautions": [
+    "名詞の使い方が多い:get / receive a refund=返金を受ける/give A a refund=Aに返金する",
+    "動詞:refund A B / refund B to A=AにBを返金する。発音は名詞が前、動詞が後ろにアクセント",
+    "refund=買った物・払った料金を返す/reimburse=人が立てかえた費用を払いもどす/compensate=損害の埋め合わせ",
+    "形 refundable(返金できる)⇔ non-refundable(返金不可)"
+  ],
+  "patterns": [
+    {
+      "form": "get / receive a refund",
+      "meaning": "返金を受ける"
+    },
+    {
+      "form": "ask for a refund",
+      "meaning": "返金を求める"
+    },
+    {
+      "form": "a full refund",
+      "meaning": "全額返金"
+    },
+    {
+      "form": "refund A B",
+      "meaning": "AにBを返金する"
+    },
+    {
+      "form": "non-refundable",
+      "meaning": "形 返金不可の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ask for",
+      "en": "I took the broken radio back and asked for a refund.",
+      "ja": "壊れたラジオを返しに行って返金を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "full refund",
+      "en": "If you are not satisfied, you will get a full refund.",
+      "ja": "ご満足いただけなければ全額返金します。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The concert was canceled, so they refunded the money.",
+      "ja": "コンサートが中止になったので、お金は払いもどされた。"
+    },
+    {
+      "source": "original",
+      "label": "refund A B",
+      "en": "The airline refunded us the cost of the tickets.",
+      "ja": "航空会社は私たちに航空券の代金を返金した。"
+    },
+    {
+      "source": "original",
+      "label": "返金不可",
+      "en": "Please note that this ticket is non-refundable.",
+      "ja": "このチケットは返金できませんのでご注意ください。"
+    },
+    {
+      "source": "original",
+      "label": "tax refund",
+      "en": "He received a tax refund in March.",
+      "ja": "彼は3月に税金の還付を受けた。"
+    }
+  ],
+  "check_points": [
+    "fund(注ぐ)から「流し返す→返金」が出せるか",
+    "reimburse とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "案内文・メールの長文(返品・キャンセル)で最もよく出る。non-refundable も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2767
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "offset",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌɔːfˈset/",
+  "core_image": {
+    "text": "反対側におもりを置いて、つり合わせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"120,104 106,140 134,140\"/><line x1=\"50\" y1=\"104\" x2=\"190\" y2=\"104\"/><rect x=\"54\" y=\"84\" width=\"40\" height=\"20\"/><rect x=\"146\" y=\"84\" width=\"40\" height=\"20\"/></g><text x=\"74\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">マイナス</text><text x=\"166\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">プラス</text></svg>"
+  },
+  "etymology": "off(離れた側に)+ set(置く)→ 反対側に置く → (逆の力で)相殺する・埋め合わせる(offset A by / with B) 名 相殺するもの 活用 offset-offset-offset",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to balance one effect with an opposite effect so that the situation stays the same."
+    },
+    {
+      "pos": "名詞",
+      "text": "something that balances or reduces the effect of something else."
+    }
+  ],
+  "cautions": [
+    "「反対側に置く」:プラスとマイナスを打ち消し合わせる。offset A=Aを相殺する/A is offset by B=AはBで相殺される(受け身が多い)",
+    "活用は offset-offset-offset(set と同じ)。-ing は offsetting",
+    "compensate for=損失を埋め合わせる(for が要る)/offset=反対の力で打ち消す(他動詞で for 不要)",
+    "carbon offset=(植林などによる)二酸化炭素の相殺"
+  ],
+  "patterns": [
+    {
+      "form": "offset A",
+      "meaning": "Aを相殺する・埋め合わせる"
+    },
+    {
+      "form": "A is offset by B",
+      "meaning": "AがBで相殺される"
+    },
+    {
+      "form": "offset A against B",
+      "meaning": "AをBと差し引きする"
+    },
+    {
+      "form": "carbon offset",
+      "meaning": "名 炭素の相殺"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "相殺",
+      "en": "Higher prices were offset by higher wages.",
+      "ja": "物価の上昇は賃金の上昇で相殺された。"
+    },
+    {
+      "source": "original",
+      "label": "埋め合わせ",
+      "en": "The company cut costs to offset its losses.",
+      "ja": "その会社は損失を埋め合わせるため経費を減らした。"
+    },
+    {
+      "source": "original",
+      "label": "他動詞",
+      "en": "His kindness offsets his lack of experience.",
+      "ja": "彼のやさしさが経験不足を補っている。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Planting trees can help offset carbon emissions.",
+      "ja": "木を植えることは二酸化炭素の排出を相殺する助けになる。"
+    },
+    {
+      "source": "original",
+      "label": "against",
+      "en": "You can offset these costs against your tax.",
+      "ja": "これらの費用は税金から差し引ける。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The new tax is an offset to the falling income.",
+      "ja": "新しい税は減っていく収入を埋め合わせるものだ。"
+    }
+  ],
+  "check_points": [
+    "off + set から「反対側に置く→相殺する」が出せるか",
+    "compensate for(for が要る)と offset A(for 不要)のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・環境の長文に出る。be offset by の受け身、compensate for との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2766
+    }
+  ]
+}
