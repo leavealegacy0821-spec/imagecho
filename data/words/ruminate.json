@@ -1,0 +1,89 @@
+{
+  "word": "ruminate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈruːmɪneɪt/",
+  "core_image": {
+    "text": "牛が反すうするように、何度もかみ直して考える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"46\" y2=\"94\"/><line x1=\"60\" y1=\"72\" x2=\"74\" y2=\"94\"/><path d=\"M48,36 C44,14 76,14 74,34\"/><polyline points=\"68,30 74,36 79,29\"/><rect x=\"130\" y=\"84\" width=\"56\" height=\"28\"/><line x1=\"138\" y1=\"112\" x2=\"138\" y2=\"140\"/><line x1=\"150\" y1=\"112\" x2=\"150\" y2=\"140\"/><line x1=\"166\" y1=\"112\" x2=\"166\" y2=\"140\"/><line x1=\"178\" y1=\"112\" x2=\"178\" y2=\"140\"/><ellipse cx=\"198\" cy=\"82\" rx=\"11\" ry=\"8\"/><line x1=\"194\" y1=\"75\" x2=\"190\" y2=\"66\"/><line x1=\"202\" y1=\"75\" x2=\"206\" y2=\"66\"/></g><text x=\"158\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かみ直す</text></svg>"
+  },
+  "etymology": "ラテン語 ruminari(反すうする。rumen=牛などの第一胃)→ 飲みこんだものを口にもどしてかみ直す → 同じことを何度も考え直す・思いめぐらす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to think deeply about something for a long time; (of a cow) to bring food back from the stomach and chew it again."
+    }
+  ],
+  "cautions": [
+    "自動詞で前置詞をつける:ruminate on / about / over A=Aについてじっくり(くり返し)考える",
+    "もとは「(牛が)反すうする」。名詞 rumination=熟考・反すう、ruminant=反すう動物",
+    "brood=いやなことをくよくよ考える(悪い気分)/ruminate=何度もかみ直すように考える(中立・かたい)/mull over=決める前に検討する"
+  ],
+  "patterns": [
+    {
+      "form": "ruminate on / about / over A",
+      "meaning": "Aについてじっくり考える"
+    },
+    {
+      "form": "rumination",
+      "meaning": "名 熟考・反すう"
+    },
+    {
+      "form": "ruminant",
+      "meaning": "名 反すう動物"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "on A",
+      "en": "He sat by the window, ruminating on his past mistakes.",
+      "ja": "彼は窓辺に座り、過去の失敗について思いめぐらしていた。"
+    },
+    {
+      "source": "original",
+      "label": "about",
+      "en": "She ruminated about the meaning of the poem for days.",
+      "ja": "彼女は何日もその詩の意味を考えつづけた。"
+    },
+    {
+      "source": "original",
+      "label": "牛",
+      "en": "Cows spend hours ruminating in the field.",
+      "ja": "牛は野原で何時間も反すうして過ごす。"
+    },
+    {
+      "source": "original",
+      "label": "心理",
+      "en": "Ruminating over negative events can make depression worse.",
+      "ja": "いやな出来事をくり返し考えると、うつが悪化することがある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "After much rumination, he decided to change schools.",
+      "ja": "よく考えた末に、彼は転校を決めた。"
+    },
+    {
+      "source": "original",
+      "label": "brood との対比",
+      "en": "He was not brooding; he was calmly ruminating on the question.",
+      "ja": "彼はくよくよしていたのではなく、落ち着いてその問いを考えていた。"
+    }
+  ],
+  "check_points": [
+    "「牛の反すう」から「何度も考え直す」が出せるか",
+    "ruminate on / about と前置詞が要ることがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "心理学・エッセイの長文に出る。ponder・reflect との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2776
+    }
+  ]
+}

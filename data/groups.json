@@ -1752,11 +1752,18 @@
     },
     {
       "title": "使い分け:手がかり・前兆",
-      "note": "clue=謎を解くためにたぐる糸の端(手がかり) ／ cue=「さあ今だ」と動き出させる合図 ／ omen=これから来るよい・悪いことを先に告げる前ぶれ",
+      "note": "clue=謎を解くためにたぐる糸の端(手がかり) ／ cue=「さあ今だ」と動き出させる合図 ／ omen=これから来るよい・悪いことを先に告げる前ぶれ ／ portent=重大で不吉なことの前に差し出されるしるし(かたい) ／ harbinger=本隊より先に来て到来を知らせる先ぶれ(a harbinger of spring) ／ herald=先に立って「もうすぐ来る」と告げる(動詞 A herald B) ／ foreshadow=本体より先に影が届くように、それとなく前もって示す(伏線) ／ ominous=悪いことが来そうな前ぶれで不気味な(形) ／ auspicious=鳥占いで「うまくいく」と出た、幸先のよい(形) ／ foreboding=悪いことが来ると胸の内で先に感じる予感(名)",
       "words": [
         "clue",
         "cue",
-        "omen"
+        "omen",
+        "portent",
+        "harbinger",
+        "herald",
+        "foreshadow",
+        "ominous",
+        "auspicious",
+        "foreboding"
       ]
     },
     {
@@ -3870,14 +3877,17 @@
     },
     {
       "title": "使い分け:じっくり考える",
-      "note": "ponder=重い問題を天びんで量るように迷いながら考える ／ meditate=心を静めて1つに思いをこらす ／ brood=いやなことを卵のように抱えこんでくよくよ考える ／ contemplate=じっと見つめるように考える・〜しようかと考える ／ reflect=(鏡のように)ふり返って考える ／ deliberate=時間をかけてよく考えて決める",
+      "note": "ponder=重い問題を天びんで量るように迷いながら考える ／ meditate=心を静めて1つに思いをこらす ／ brood=いやなことを卵のように抱えこんでくよくよ考える ／ contemplate=じっと見つめるように考える・〜しようかと考える ／ reflect=(鏡のように)ふり返って考える ／ deliberate=時間をかけてよく考えて決める ／ mull over=決める前に頭の中であれこれころがして検討する ／ ruminate=牛の反すうのように何度もかみ直して考えつづける ／ muse=ぼんやり遠くを見ながら思いをめぐらす(夢見るように)",
       "words": [
         "ponder",
         "meditate",
         "brood",
         "contemplate",
         "reflect",
-        "deliberate"
+        "deliberate",
+        "mull",
+        "ruminate",
+        "muse"
       ]
     },
     {
