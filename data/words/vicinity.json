@@ -1,0 +1,94 @@
+{
+  "word": "vicinity",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/vəˈsɪnəti/",
+  "core_image": {
+    "text": "ある場所をぐるりと囲む、近くの一帯",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"105\" y=\"100\" width=\"30\" height=\"40\"/><ellipse cx=\"120\" cy=\"104\" rx=\"80\" ry=\"32\" stroke-dasharray=\"5 5\"/></g><text x=\"120\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">このあたり一帯</text></svg>"
+  },
+  "etymology": "ラテン語 vicinus(近所の。vicus=村)→ 同じ村の中 → 近所・付近(ある地点のまわりの、ぼんやりした範囲)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the area around or near a particular place."
+    }
+  ],
+  "cautions": [
+    "in the vicinity (of A)=(Aの)付近に。ほぼこの形で使う",
+    "vicinity=場所のまわりの「一帯(エリア)」/proximity=「近さ」という性質・距離の短さ",
+    "in the vicinity of+数字=およそ〜(in the vicinity of $1,000=約1000ドル)",
+    "neighborhood(近所)より改まった語。ニュース・警察の発表に多い"
+  ],
+  "patterns": [
+    {
+      "form": "in the vicinity of A",
+      "meaning": "Aの付近に"
+    },
+    {
+      "form": "in the vicinity",
+      "meaning": "付近に"
+    },
+    {
+      "form": "in the immediate vicinity",
+      "meaning": "すぐ近くに"
+    },
+    {
+      "form": "in the vicinity of+数",
+      "meaning": "およそ〜"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "付近",
+      "en": "There are several good restaurants in the vicinity of the hotel.",
+      "ja": "ホテルの付近にはよいレストランがいくつかある。"
+    },
+    {
+      "source": "original",
+      "label": "ニュース",
+      "en": "Police are searching for a man last seen in the vicinity of the park.",
+      "ja": "警察は公園の付近で最後に目撃された男を探している。"
+    },
+    {
+      "source": "original",
+      "label": "すぐ近く",
+      "en": "No one lives in the immediate vicinity of the factory.",
+      "ja": "その工場のすぐ近くにはだれも住んでいない。"
+    },
+    {
+      "source": "original",
+      "label": "in the vicinity",
+      "en": "Is there a bank in the vicinity?",
+      "ja": "このあたりに銀行はありますか。"
+    },
+    {
+      "source": "original",
+      "label": "数字",
+      "en": "The repairs will cost in the vicinity of 500 dollars.",
+      "ja": "修理にはおよそ500ドルかかるだろう。"
+    },
+    {
+      "source": "original",
+      "label": "proximity とのちがい",
+      "en": "Many people moved to the vicinity because of its proximity to the sea.",
+      "ja": "海に近いので、多くの人がその付近に引っ越してきた。"
+    }
+  ],
+  "check_points": [
+    "in the vicinity of A の意味を言えるか",
+    "vicinity と proximity のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "in the vicinity of=near の言いかえ。「およそ」の意味も長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2859
+    }
+  ]
+}
