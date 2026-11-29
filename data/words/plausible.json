@@ -1,0 +1,94 @@
+{
+  "word": "plausible",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈplɔːzəbəl/",
+  "core_image": {
+    "text": "聞いたとき「ありそう」と思える(本当かは別)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"70\" y2=\"66\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/><line x1=\"190\" y1=\"74\" x2=\"176\" y2=\"96\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"96\"/><ellipse cx=\"120\" cy=\"56\" rx=\"38\" ry=\"18\"/><polyline points=\"90,66 72,78 98,71\"/></g><text x=\"120\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ありそう</text><text x=\"190\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本当かな</text></svg>"
+  },
+  "etymology": "ラテン語 plaudere(拍手する。applaud と同じ根)→ 拍手したくなる・受け入れられそうな → 一見もっともらしい・ありそうな(本当かどうかはまだわからない)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "seeming likely to be true or reasonable."
+    }
+  ],
+  "cautions": [
+    "「もっともらしいが本当かは不明」の含みがある:a plausible excuse=(うそかもしれないが)もっともらしい言い訳",
+    "credible=信じてよい裏づけがある/plausible=聞いた感じでありそう/likely=起こる・本当である可能性が高い",
+    "説明・理論・言い訳・筋書きに使う:a plausible explanation / theory",
+    "反対語 implausible(ありそうにない)。名詞 plausibility"
+  ],
+  "patterns": [
+    {
+      "form": "a plausible explanation",
+      "meaning": "もっともらしい説明"
+    },
+    {
+      "form": "a plausible excuse",
+      "meaning": "もっともらしい言い訳"
+    },
+    {
+      "form": "It is plausible that S V",
+      "meaning": "〜ということはありうる"
+    },
+    {
+      "form": "implausible",
+      "meaning": "ありそうにない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "a plausible explanation",
+      "en": "Scientists have offered several plausible explanations for the dinosaurs' extinction.",
+      "ja": "科学者たちは恐竜の絶滅についていくつかのもっともらしい説明を示してきた。"
+    },
+    {
+      "source": "original",
+      "label": "a plausible excuse",
+      "en": "He gave a plausible excuse, but I didn't believe him.",
+      "ja": "彼はもっともらしい言い訳をしたが、私は信じなかった。"
+    },
+    {
+      "source": "original",
+      "label": "It is plausible that",
+      "en": "It is plausible that the fire started in the kitchen.",
+      "ja": "火事が台所から出たということは十分ありうる。"
+    },
+    {
+      "source": "original",
+      "label": "筋書きが",
+      "en": "The plot of the movie is not very plausible.",
+      "ja": "その映画の筋書きはあまりありそうな話ではない。"
+    },
+    {
+      "source": "original",
+      "label": "implausible",
+      "en": "Her story sounded implausible, but it turned out to be true.",
+      "ja": "彼女の話はありそうになく聞こえたが、本当だとわかった。"
+    },
+    {
+      "source": "original",
+      "label": "credible とのちがい",
+      "en": "The theory is plausible, but there is no credible evidence for it yet.",
+      "ja": "その説はもっともらしいが、まだ信頼できる証拠はない。"
+    }
+  ],
+  "check_points": [
+    "「本当かどうかは別」の含みを言えるか",
+    "credible とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で explanation / theory と組んで出る。likely / reasonable への言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2791
+    }
+  ]
+}
