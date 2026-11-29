@@ -1,0 +1,94 @@
+{
+  "word": "supervise",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsuːpərvaɪz/",
+  "core_image": {
+    "text": "上から見守って、作業がうまくいくよう指示する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"80\" y2=\"66\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"96\"/><circle cx=\"175\" cy=\"99\" r=\"7\"/><line x1=\"175\" y1=\"106\" x2=\"175\" y2=\"124\"/><line x1=\"175\" y1=\"124\" x2=\"168\" y2=\"140\"/><line x1=\"175\" y1=\"124\" x2=\"182\" y2=\"140\"/><line x1=\"175\" y1=\"112\" x2=\"195\" y2=\"118\"/><rect x=\"196\" y=\"112\" width=\"20\" height=\"14\"/><line x1=\"64\" y1=\"52\" x2=\"162\" y2=\"92\" stroke-dasharray=\"5 5\"/><polyline points=\"156.9,85.8 162,92 154.1,92.9\"/></g><text x=\"130\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上から見守る</text></svg>"
+  },
+  "etymology": "super(上から)+ vis(見る。vision・visit と同じ根)→ 上から見る → ①(仕事・人を)監督する・指導する ②(子ども・試験などを)監視する・見守る/名詞 supervisor(監督者・上司)・supervision(監督)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be in charge of people or work and make sure that everything is done correctly and safely."
+    }
+  ],
+  "cautions": [
+    "「人・仕事・活動」を目的語にとる他動詞:supervise the workers / supervise the experiment",
+    "supervise=そばで細かく見て指示する/oversee=全体を上から見渡して取りしきる(現場から少し離れる)",
+    "under the supervision of A=Aの監督のもとで(前置詞 under に注意)",
+    "supervisor は「上司・指導教員」の意味でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "supervise A",
+      "meaning": "Aを監督する・見守る"
+    },
+    {
+      "form": "under the supervision of A",
+      "meaning": "Aの監督のもとで"
+    },
+    {
+      "form": "under supervision",
+      "meaning": "監督のもとで"
+    },
+    {
+      "form": "supervisor",
+      "meaning": "監督者・上司・指導教員"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "She supervises a team of twenty engineers.",
+      "ja": "彼女は20人の技術者のチームを監督している。"
+    },
+    {
+      "source": "original",
+      "label": "子ども",
+      "en": "Young children should be supervised when they are swimming.",
+      "ja": "幼い子どもは泳いでいるときは見守られているべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "試験",
+      "en": "Two teachers supervised the entrance exam.",
+      "ja": "2人の先生が入学試験の監督をした。"
+    },
+    {
+      "source": "original",
+      "label": "under the supervision of",
+      "en": "The experiment was carried out under the supervision of a professor.",
+      "ja": "その実験は教授の監督のもとで行われた。"
+    },
+    {
+      "source": "original",
+      "label": "supervisor",
+      "en": "I asked my supervisor for a day off.",
+      "ja": "私は上司に1日休みをくれるよう頼んだ。"
+    },
+    {
+      "source": "original",
+      "label": "oversee とのちがい",
+      "en": "The manager oversees the whole project, while team leaders supervise daily work.",
+      "ja": "部長はプロジェクト全体を取りしきり、班長が日々の作業を監督する。"
+    }
+  ],
+  "check_points": [
+    "super-(上)+ vis(見る)と分けられるか",
+    "under the supervision of A の前置詞を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "under the supervision of A=Aの監督のもとで、が空所補充・和訳で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2808
+    }
+  ]
+}

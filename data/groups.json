@@ -146,7 +146,7 @@
     },
     {
       "title": "使い分け:隠す",
-      "note": "conceal=意図して見えないようにする ／ disguise=別の姿に見せかける ／ withhold=渡さず手元に止める ／ suppress=力で押さえ込む ／ hide=物かげに入れて見えなくする(日常語・隠れる も) ／ veil=うすい布をかけてぼんやりとしか見せない ／ mask=本当の顔に別の顔をかぶせて目立たなくする",
+      "note": "conceal=意図して見えないようにする ／ disguise=別の姿に見せかける ／ withhold=渡さず手元に止める ／ suppress=力で押さえ込む ／ hide=物かげに入れて見えなくする(日常語・隠れる も) ／ veil=うすい布をかけてぼんやりとしか見せない ／ mask=本当の顔に別の顔をかぶせて目立たなくする ／ camouflage=まわりの色や形に溶けこませる ／ shroud=霧や布ですっぽり包んでまったく見せない",
       "words": [
         "conceal",
         "disguise",
@@ -154,7 +154,9 @@
         "suppress",
         "hide",
         "veil",
-        "mask"
+        "mask",
+        "camouflage",
+        "shroud"
       ]
     },
     {
@@ -1409,7 +1411,7 @@
     },
     {
       "title": "使い分け:守る",
-      "note": "protect=おおって害から守る ／ defend=攻撃をはね返して守る ／ preserve=元のまま保存する ／ conserve=むだにせず大切に保つ ／ secure=安全を確保する ／ guard=そばに立って見張って守る ／ shelter=屋根のように上からかばう ／ shield=盾をかざして正面からさえぎる ／ cherish=いとおしんで大切にする",
+      "note": "protect=おおって害から守る ／ defend=攻撃をはね返して守る ／ preserve=元のまま保存する ／ conserve=むだにせず大切に保つ ／ secure=安全を確保する ／ guard=そばに立って見張って守る ／ shelter=屋根のように上からかばう ／ shield=盾をかざして正面からさえぎる ／ cherish=いとおしんで大切にする ／ escort=そばに付きそって送り届ける(動きながら守る) ／ safeguard=前もって柵を立てて害を防ぐ ／ fend=手で払いのける(fend off)・自分でやっていく(fend for oneself) ／ repel=押し返して寄せつけない",
       "words": [
         "protect",
         "defend",
@@ -1419,7 +1421,21 @@
         "guard",
         "shelter",
         "shield",
-        "cherish"
+        "cherish",
+        "escort",
+        "safeguard",
+        "fend",
+        "repel"
+      ]
+    },
+    {
+      "title": "使い分け:監督する・見張る",
+      "note": "supervise=そばで見守って作業を指示する ／ oversee=上から全体を見渡して取りしきる ／ monitor=画面や計器から目を離さず変化を追い続ける ／ patrol=決まった道すじを見回って歩く",
+      "words": [
+        "supervise",
+        "oversee",
+        "monitor",
+        "patrol"
       ]
     },
     {
