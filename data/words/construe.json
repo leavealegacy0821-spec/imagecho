@@ -1,0 +1,94 @@
+{
+  "word": "construe",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kənˈstruː/",
+  "core_image": {
+    "text": "言葉や行動を組み立てて、「こういう意味だ」と受け取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"96\"/><line x1=\"50\" y1=\"72\" x2=\"64\" y2=\"96\"/><ellipse cx=\"96\" cy=\"34\" rx=\"30\" ry=\"16\"/><line x1=\"80\" y1=\"30\" x2=\"112\" y2=\"30\"/><line x1=\"80\" y1=\"38\" x2=\"104\" y2=\"38\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"166\" y2=\"96\"/><line x1=\"180\" y1=\"72\" x2=\"194\" y2=\"96\"/><line x1=\"126\" y1=\"40\" x2=\"166\" y2=\"48\" stroke-dasharray=\"5 5\"/><polyline points=\"159.9,42.9 166,48 158.4,50.4\"/></g><text x=\"120\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こう受け取る</text></svg>"
+  },
+  "etymology": "con(いっしょに)+ stru(積み上げる・組み立てる。structure・construct・instruct と同じ根)→ 言葉を組み立てて意味をとる → (言葉・行動を〜と)解釈する・受け取る/misconstrue=誤解する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to understand the meaning of words or actions in a particular way."
+    }
+  ],
+  "cautions": [
+    "ほとんど construe A as B(AをBと解釈する)・be construed as B(Bと受け取られる)の形で使う",
+    "かたい語。interpret とほぼ同じだが、construe は「(相手の意図とちがって)そう受け取られる」場面で多い",
+    "名詞形は construction(解釈)。construct(組み立てる)とつづりも根も近いので混同に注意",
+    "misconstrue=誤解する(misinterpret と同じ)"
+  ],
+  "patterns": [
+    {
+      "form": "construe A as B",
+      "meaning": "AをBと解釈する"
+    },
+    {
+      "form": "be construed as B",
+      "meaning": "Bと受け取られる"
+    },
+    {
+      "form": "could be construed as B",
+      "meaning": "Bと受け取られかねない"
+    },
+    {
+      "form": "misconstrue A",
+      "meaning": "Aを誤解する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "construe A as B",
+      "en": "She construed his silence as agreement.",
+      "ja": "彼女は彼の沈黙を同意と受け取った。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "His remarks were construed as an attack on the government.",
+      "ja": "彼の発言は政府への攻撃と受け取られた。"
+    },
+    {
+      "source": "original",
+      "label": "could be",
+      "en": "Anything you say could be construed as a promise.",
+      "ja": "あなたの言うことは何でも約束と受け取られかねない。"
+    },
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "The court construed the law narrowly.",
+      "ja": "裁判所はその法律をせまく解釈した。"
+    },
+    {
+      "source": "original",
+      "label": "misconstrue",
+      "en": "Please don't misconstrue my words.",
+      "ja": "私の言葉を誤解しないでください。"
+    },
+    {
+      "source": "original",
+      "label": "interpret とのちがい",
+      "en": "Interpret the poem in your own way, but don't construe my joke as an insult.",
+      "ja": "その詩は自分なりに解釈していいが、私の冗談を侮辱と受け取らないでほしい。"
+    }
+  ],
+  "check_points": [
+    "construe A as B の型を言えるか",
+    "be construed as B を「Bと受け取られる」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・和訳で be construed as B が出る。regard / see A as B の言いかえとして問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2832
+    }
+  ]
+}

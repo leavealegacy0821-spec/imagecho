@@ -1,0 +1,94 @@
+{
+  "word": "decipher",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈsaɪfər/",
+  "core_image": {
+    "text": "暗号のおおいをはがして、苦労して読み取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"96\"/><line x1=\"50\" y1=\"72\" x2=\"84\" y2=\"70\"/><circle cx=\"96\" cy=\"66\" r=\"12\"/><rect x=\"130\" y=\"40\" width=\"80\" height=\"60\"/><path d=\"M140 56 l6 -6 l6 8 l6 -8 l6 6 l6 -6 l6 8 l6 -6 l6 6\"/><path d=\"M140 76 l6 -6 l6 8 l6 -8 l6 6 l6 -6 l6 8\"/><line x1=\"140\" y1=\"90\" x2=\"170\" y2=\"90\"/></g><text x=\"170\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">なんとか読み解く</text></svg>"
+  },
+  "etymology": "de(取り去る)+ cipher(暗号)→ 暗号を外す → ①(暗号・古代文字を)解読する ②(読みにくい字を)判読する ③(わかりにくい意味・表情を)読み解く",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to succeed in finding the meaning of something that is difficult to read or understand, such as a code or bad handwriting."
+    }
+  ],
+  "cautions": [
+    "can't / hard to / manage to と一緒に使うことが多い:I can't decipher his handwriting.",
+    "decode=決まった規則で記号をもとに戻す(機械的)/decipher=手がかりから苦労して読み取る",
+    "read より「読みにくいものを苦労して」の感じが強い",
+    "人の表情・意図にも使う:decipher her expression(表情を読み取る)"
+  ],
+  "patterns": [
+    {
+      "form": "decipher a code",
+      "meaning": "暗号を解読する"
+    },
+    {
+      "form": "decipher A's handwriting",
+      "meaning": "Aの手書きの字を判読する"
+    },
+    {
+      "form": "be hard to decipher",
+      "meaning": "読み取りにくい"
+    },
+    {
+      "form": "manage to decipher A",
+      "meaning": "なんとかAを読み解く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "暗号",
+      "en": "It took the experts months to decipher the code.",
+      "ja": "専門家たちがその暗号を解読するのに何か月もかかった。"
+    },
+    {
+      "source": "original",
+      "label": "古代文字",
+      "en": "Scholars finally deciphered the ancient writing.",
+      "ja": "学者たちはついにその古代の文字を解読した。"
+    },
+    {
+      "source": "original",
+      "label": "手書き",
+      "en": "I can't decipher my doctor's handwriting.",
+      "ja": "医者の手書きの字が判読できない。"
+    },
+    {
+      "source": "original",
+      "label": "hard to",
+      "en": "The faded letter was hard to decipher.",
+      "ja": "色あせた手紙は読み取りにくかった。"
+    },
+    {
+      "source": "original",
+      "label": "表情",
+      "en": "She tried to decipher the look on his face.",
+      "ja": "彼女は彼の表情の意味を読み取ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "decode とのちがい",
+      "en": "A computer can decode the signal, but only a person could decipher this poem.",
+      "ja": "コンピュータは信号を復号できるが、この詩を読み解けたのは人間だけだった。"
+    }
+  ],
+  "check_points": [
+    "de + cipher(暗号)の成り立ちを言えるか",
+    "decode とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(古代文明・暗号・言語)で出る。read / interpret の言いかえとして問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2834
+    }
+  ]
+}

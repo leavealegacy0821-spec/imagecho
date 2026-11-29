@@ -1,0 +1,94 @@
+{
+  "word": "misinterpret",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌmɪsɪnˈtɜːrprɪt/",
+  "core_image": {
+    "text": "相手が伝えたかった絵とちがう絵に読み取ってしまう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"96\"/><line x1=\"50\" y1=\"72\" x2=\"64\" y2=\"96\"/><ellipse cx=\"80\" cy=\"28\" rx=\"22\" ry=\"16\"/><circle cx=\"80\" cy=\"28\" r=\"7\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"72\" x2=\"176\" y2=\"96\"/><line x1=\"190\" y1=\"72\" x2=\"204\" y2=\"96\"/><ellipse cx=\"160\" cy=\"28\" rx=\"22\" ry=\"16\"/><polygon points=\"160,20 168,34 152,34\"/><line x1=\"106\" y1=\"30\" x2=\"134\" y2=\"30\" stroke-dasharray=\"5 5\"/><polyline points=\"127,26.2 134,30 127,33.8\"/></g><text x=\"120\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取りちがえる</text></svg>"
+  },
+  "etymology": "mis(まちがって)+ interpret(読み解く)→ 解釈をまちがえる → (言葉・行動・データを)誤解する・誤って解釈する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to understand something wrongly, especially words, actions or information."
+    }
+  ],
+  "cautions": [
+    "他動詞:misinterpret his words(✕ misinterpret about)。misinterpret A as B=AをBと取りちがえる",
+    "misunderstand=(話の中身を)理解しそこなう/misinterpret=(意図・データの)読み方をまちがえる",
+    "名詞は misinterpretation(誤解・誤った解釈)。be open to misinterpretation=誤解されやすい",
+    "construe(解釈する)の反対側にある語:misconstrue と同じ意味"
+  ],
+  "patterns": [
+    {
+      "form": "misinterpret A",
+      "meaning": "Aを誤解する"
+    },
+    {
+      "form": "misinterpret A as B",
+      "meaning": "AをBと取りちがえる"
+    },
+    {
+      "form": "be misinterpreted",
+      "meaning": "誤解される"
+    },
+    {
+      "form": "be open to misinterpretation",
+      "meaning": "誤解されやすい"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "誤解する",
+      "en": "He misinterpreted my silence and thought I was angry.",
+      "ja": "彼は私の沈黙を誤解して、私が怒っていると思った。"
+    },
+    {
+      "source": "original",
+      "label": "as B",
+      "en": "She misinterpreted his kindness as love.",
+      "ja": "彼女は彼の親切を愛情だと取りちがえた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The president's comments were misinterpreted by the press.",
+      "ja": "大統領の発言は報道陣に誤解された。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "It is easy to misinterpret statistics.",
+      "ja": "統計を誤って解釈するのはたやすい。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The rule is unclear and open to misinterpretation.",
+      "ja": "その規則はあいまいで、誤解されやすい。"
+    },
+    {
+      "source": "original",
+      "label": "misunderstand とのちがい",
+      "en": "I didn't misunderstand your English; I misinterpreted your intention.",
+      "ja": "あなたの英語がわからなかったのではなく、あなたの意図を読みちがえたのだ。"
+    }
+  ],
+  "check_points": [
+    "misinterpret A as B の型を言えるか",
+    "be open to misinterpretation を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(異文化コミュニケーション・データの読み方)で頻出。misunderstand との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2835
+    }
+  ]
+}
