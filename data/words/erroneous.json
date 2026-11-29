@@ -1,0 +1,94 @@
+{
+  "word": "erroneous",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ɪˈroʊniəs/",
+  "core_image": {
+    "text": "正しい道からさまよい出た(堅い言い方)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"70\" x2=\"220\" y2=\"70\"/><polyline points=\"213,66.2 220,70 213,73.8\"/><path d=\"M60 70 Q90 72 110 90 T160 110 T210 120\" stroke-dasharray=\"5 5\"/></g><text x=\"60\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">道をそれる</text></svg>"
+  },
+  "etymology": "ラテン語 errare(さまよう。error・err と同じ根)+ -ous → 正しい道からさまよい出た → 誤った・まちがった(考え・判断・情報が)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not correct; based on wrong information (formal)."
+    }
+  ],
+  "cautions": [
+    "mistaken・wrong の改まった言い方。論文・報道・法律の文で使う",
+    "考え・判断・情報など「物事」に使うのがふつう(an erroneous conclusion)。人には be mistaken を使う",
+    "副詞 erroneously=誤って。動詞 err=誤る(To err is human.=過ちは人の常)",
+    "名詞 error と同じ根と見抜けば意味が推測できる"
+  ],
+  "patterns": [
+    {
+      "form": "an erroneous belief / assumption",
+      "meaning": "誤った思いこみ・前提"
+    },
+    {
+      "form": "erroneous information",
+      "meaning": "誤った情報"
+    },
+    {
+      "form": "erroneously",
+      "meaning": "誤って"
+    },
+    {
+      "form": "err",
+      "meaning": "誤る・まちがえる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "assumption",
+      "en": "The plan was based on an erroneous assumption.",
+      "ja": "その計画は誤った前提にもとづいていた。"
+    },
+    {
+      "source": "original",
+      "label": "belief",
+      "en": "Many people hold the erroneous belief that seasons are caused by distance from the sun.",
+      "ja": "季節は太陽からの距離で起こるという誤った思いこみを持つ人は多い。"
+    },
+    {
+      "source": "original",
+      "label": "information",
+      "en": "The website corrected the erroneous information the next day.",
+      "ja": "そのウェブサイトは翌日、誤った情報を訂正した。"
+    },
+    {
+      "source": "original",
+      "label": "conclusion",
+      "en": "Small samples can lead researchers to erroneous conclusions.",
+      "ja": "標本が少ないと、研究者が誤った結論に至ることがある。"
+    },
+    {
+      "source": "original",
+      "label": "erroneously",
+      "en": "The book erroneously states that the war ended in 1944.",
+      "ja": "その本は、戦争が1944年に終わったと誤って書いている。"
+    },
+    {
+      "source": "original",
+      "label": "error と同じ根",
+      "en": "The error was caused by an erroneous entry in the database.",
+      "ja": "そのエラーはデータベースへの誤った入力が原因だった。"
+    }
+  ],
+  "check_points": [
+    "error と同じ根だと言えるか",
+    "人を主語にするなら be mistaken を使うと言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の語彙問題で wrong / incorrect への言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2800
+    }
+  ]
+}

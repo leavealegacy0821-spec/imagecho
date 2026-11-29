@@ -1,0 +1,94 @@
+{
+  "word": "inaccurate",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ɪnˈækjərət/",
+  "core_image": {
+    "text": "正解の近くだが、細かいところがずれている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"96\" width=\"180\" height=\"20\"/><line x1=\"50\" y1=\"96\" x2=\"50\" y2=\"106\"/><line x1=\"70\" y1=\"96\" x2=\"70\" y2=\"106\"/><line x1=\"90\" y1=\"96\" x2=\"90\" y2=\"106\"/><line x1=\"110\" y1=\"96\" x2=\"110\" y2=\"106\"/><line x1=\"130\" y1=\"96\" x2=\"130\" y2=\"106\"/><line x1=\"150\" y1=\"96\" x2=\"150\" y2=\"106\"/><line x1=\"170\" y1=\"96\" x2=\"170\" y2=\"106\"/><line x1=\"190\" y1=\"96\" x2=\"190\" y2=\"106\"/><line x1=\"110\" y1=\"56\" x2=\"110\" y2=\"92\"/><polyline points=\"113.8,85 110,92 106.2,85\"/><line x1=\"136\" y1=\"56\" x2=\"124\" y2=\"92\" stroke-dasharray=\"5 5\"/><polyline points=\"129.9,86.6 124,92 122.6,84.1\"/></g><text x=\"96\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">正しい</text><text x=\"170\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">少しずれる</text></svg>"
+  },
+  "etymology": "in(〜でない)+ accurate(ad=〜へ + cura=注意 → 注意を行き届かせた・正確な)→ 細かいところまで注意が届いていない → 不正確な・(数字・情報・記述が)まちがいを含む",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not completely correct or exact; containing mistakes."
+    }
+  ],
+  "cautions": [
+    "情報・数字・記述・測定などに使う:inaccurate information=不正確な情報",
+    "wrong=まったくの見当ちがい/inaccurate=おおむね合っていても細部がずれている、という感じ",
+    "名詞 inaccuracy(不正確さ・誤り)。反対語 accurate(正確な)",
+    "in- を im-/il-/ir- と取りちがえない(inaccurate・imprecise・illogical・irrelevant)"
+  ],
+  "patterns": [
+    {
+      "form": "inaccurate information / data",
+      "meaning": "不正確な情報・データ"
+    },
+    {
+      "form": "an inaccurate description",
+      "meaning": "不正確な記述"
+    },
+    {
+      "form": "be inaccurate in A",
+      "meaning": "Aの点で不正確だ"
+    },
+    {
+      "form": "inaccuracy",
+      "meaning": "不正確さ・誤り"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "The map was inaccurate, so we got lost in the mountains.",
+      "ja": "地図が不正確だったので、私たちは山で道に迷った。"
+    },
+    {
+      "source": "original",
+      "label": "数字",
+      "en": "The report gave inaccurate figures about the number of visitors.",
+      "ja": "その報告書は来場者数について不正確な数字を出していた。"
+    },
+    {
+      "source": "original",
+      "label": "記述",
+      "en": "His description of the accident was inaccurate in several ways.",
+      "ja": "彼の事故の説明はいくつかの点で不正確だった。"
+    },
+    {
+      "source": "original",
+      "label": "測定",
+      "en": "Cheap thermometers can be slightly inaccurate.",
+      "ja": "安い温度計は少し不正確なことがある。"
+    },
+    {
+      "source": "original",
+      "label": "inaccuracy",
+      "en": "The teacher pointed out a few inaccuracies in my essay.",
+      "ja": "先生は私の作文の誤りをいくつか指摘した。"
+    },
+    {
+      "source": "original",
+      "label": "wrong とのちがい",
+      "en": "The answer was not completely wrong, but it was inaccurate.",
+      "ja": "その答えはまったくの見当ちがいではなかったが、正確ではなかった。"
+    }
+  ],
+  "check_points": [
+    "wrong と inaccurate のちがいを言えるか",
+    "名詞 inaccuracy の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "内容一致で「〜は不正確だった」の言いかえ(not accurate / contained errors)として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2799
+    }
+  ]
+}

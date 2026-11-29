@@ -355,7 +355,7 @@
     },
     {
       "title": "使い分け:頼む・求める",
-      "note": "ask=たずねる・頼む ／ request=(丁寧・正式に)お願いする ／ demand=当然として強く要求する ／ urge=強く迫って勧める ／ plead=必死に嘆願する ／ summon=呼び出す・(勇気を)奮い起こす ／ beg=へりくだって必死に頼みこむ(beg A to do) ／ implore=感情をこめて涙ながらに「どうか」と懇願する(implore A to do) ／ beseech=ひざまずくほどの思いで切に願う(古風・besought) ／ entreat=礼をつくして何度も頼みこむ(entreat A to do)",
+      "note": "ask=たずねる・頼む ／ request=(丁寧・正式に)お願いする ／ demand=当然として強く要求する ／ urge=強く迫って勧める ／ plead=必死に嘆願する ／ summon=呼び出す・(勇気を)奮い起こす ／ beg=へりくだって必死に頼みこむ(beg A to do) ／ implore=感情をこめて涙ながらに「どうか」と懇願する(implore A to do) ／ beseech=ひざまずくほどの思いで切に願う(古風・besought) ／ entreat=礼をつくして何度も頼みこむ(entreat A to do) ／ solicit=多くの人に働きかけて意見・寄付を募る(solicit A from B) ／ petition=署名などの正式な形で、権力のある人に願い出る(請願)",
       "words": [
         "ask",
         "request",
@@ -366,7 +366,9 @@
         "beg",
         "implore",
         "beseech",
-        "entreat"
+        "entreat",
+        "solicit",
+        "petition"
       ]
     },
     {
@@ -1878,6 +1880,17 @@
       ]
     },
     {
+      "title": "使い分け:本物の・見せかけの",
+      "note": "genuine=見かけでなく中身が本物・心からの ／ authentic=出どころ・作り方が本来どおりの本物(本場の) ／ fake=見た目だけ本物らしく作ったにせ物(物に広く) ／ sham=外側だけで中身のない見せかけ・茶番(選挙・裁判・結婚) ／ bogus=だますために作ったいんちき(口語:主張・書類・人)",
+      "words": [
+        "genuine",
+        "authentic",
+        "fake",
+        "sham",
+        "bogus"
+      ]
+    },
+    {
       "title": "使い分け:写す・複製する",
       "note": "duplicate=同じものをもう1つ作ってそっくり2つにする ／ replicate=同じ手順をくり返して同じ結果をもう一度出す(実験の再現) ／ reproduce=もとと同じものをもう一度生み出す(複製・再現・繁殖) ／ imitate=手本のやり方をまねる",
       "words": [
@@ -2332,10 +2345,15 @@
     },
     {
       "title": "使い分け:まちがった・うその",
-      "note": "wrong=まっすぐからねじれてずれた(広い) ／ false=見かけだけで事実でない・にせの",
+      "note": "wrong=まっすぐからねじれてずれた(広い) ／ false=見かけだけで事実でない・にせの ／ mistaken=(人の)判断・思いこみが的からずれている(be mistaken) ／ inaccurate=おおむね合っていても細部がずれている(数字・情報) ／ erroneous=正しい道からさまよい出た(mistaken・wrong の堅い言い方) ／ fallacy=多くの人が信じているが理屈のまちがった考え(名詞) ／ fictitious=頭の中でこしらえた・実在しない(偽名・作り話)",
       "words": [
         "wrong",
-        "false"
+        "false",
+        "mistaken",
+        "inaccurate",
+        "erroneous",
+        "fallacy",
+        "fictitious"
       ]
     },
     {
