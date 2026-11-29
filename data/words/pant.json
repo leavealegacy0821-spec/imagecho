@@ -1,0 +1,99 @@
+{
+  "word": "pant",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/pænt/",
+  "core_image": {
+    "text": "走ったあと、ハアハアと短く速く息をする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"72\" x2=\"66\" y2=\"100\"/><line x1=\"80\" y1=\"72\" x2=\"94\" y2=\"100\"/><line x1=\"98\" y1=\"46\" x2=\"124\" y2=\"40\"/><polyline points=\"116.3,37.8 124,40 118,45.3\"/><line x1=\"98\" y1=\"58\" x2=\"124\" y2=\"64\"/><polyline points=\"118,58.7 124,64 116.3,66.2\"/><path d=\"M62 36 q-4 6 0 8 q4 -2 0 -8\"/></g><text x=\"176\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ハアハア息を切らす</text></svg>"
+  },
+  "etymology": "口をあけて、短く速い息を何度もくり返す → ①(運動・暑さで)ハアハアあえぐ・息を切らす ②(あえぎながら)言う ③(名詞)あえぎ・荒い息",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to breathe quickly with short breaths, usually with the mouth open, because of hard exercise or heat."
+    },
+    {
+      "pos": "名詞",
+      "text": "a short quick breath."
+    }
+  ],
+  "cautions": [
+    "複数形の pants(ズボン)と混同しない。動詞 pant は「あえぐ」",
+    "pant for breath も言うが、ふつうは pant だけで「息を切らす」",
+    "gasp=一回はっと息をのむ/pant=短い息をハアハアと続ける/be out of breath=息切れしている(状態)",
+    "犬が舌を出してハアハアするのも pant"
+  ],
+  "patterns": [
+    {
+      "form": "pant heavily",
+      "meaning": "激しくハアハアする"
+    },
+    {
+      "form": "be panting after A",
+      "meaning": "Aのあとで息を切らしている"
+    },
+    {
+      "form": "\"…,\" A panted.",
+      "meaning": "Aはあえぎながら言った"
+    },
+    {
+      "form": "A dog pants.",
+      "meaning": "犬がハアハアする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "運動",
+      "en": "She was panting after running up the stairs.",
+      "ja": "彼女は階段をかけ上がって息を切らしていた。"
+    },
+    {
+      "source": "original",
+      "label": "犬",
+      "en": "The dog lay in the shade, panting in the heat.",
+      "ja": "犬は暑さでハアハアしながら日かげに寝そべっていた。"
+    },
+    {
+      "source": "original",
+      "label": "セリフ",
+      "en": "\"I made it,\" he panted.",
+      "ja": "「間に合った」と彼はあえぎながら言った。"
+    },
+    {
+      "source": "original",
+      "label": "激しく",
+      "en": "The runners crossed the finish line, panting heavily.",
+      "ja": "走者たちは激しく息を切らしながらゴールした。"
+    },
+    {
+      "source": "original",
+      "label": "out of breath",
+      "en": "I was so out of breath that I couldn't stop panting.",
+      "ja": "すっかり息切れして、ハアハアが止まらなかった。"
+    },
+    {
+      "source": "original",
+      "label": "gasp とのちがい",
+      "en": "He gasped when he saw the bear, and then ran away until he was panting.",
+      "ja": "彼はクマを見てはっと息をのみ、それから息が切れるまで走って逃げた。"
+    }
+  ],
+  "check_points": [
+    "pant と gasp の呼吸のちがいを言えるか",
+    "pants(ズボン)と区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で panting(息を切らして)が出る。gasp との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2847
+    }
+  ]
+}

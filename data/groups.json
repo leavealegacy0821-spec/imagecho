@@ -1008,7 +1008,7 @@
     },
     {
       "title": "使い分け:増える・高める",
-      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる",
+      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる",
       "words": [
         "increase",
         "expand",
@@ -1024,7 +1024,10 @@
         "intensify",
         "strengthen",
         "enrich",
-        "escalate"
+        "escalate",
+        "heighten",
+        "augment",
+        "inflate"
       ]
     },
     {
@@ -1040,7 +1043,7 @@
     },
     {
       "title": "使い分け:減る・弱まる",
-      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする",
+      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める",
       "words": [
         "decrease",
         "reduce",
@@ -1059,7 +1062,10 @@
         "wane",
         "rot",
         "corrode",
-        "deplete"
+        "deplete",
+        "abate",
+        "deflate",
+        "dilute"
       ]
     },
     {
@@ -4077,10 +4083,14 @@
     },
     {
       "title": "使い分け:息・汗・せき",
-      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ )",
+      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける",
       "words": [
         "breath",
-        "breathe"
+        "breathe",
+        "inhale",
+        "exhale",
+        "gasp",
+        "pant"
       ]
     },
     {
