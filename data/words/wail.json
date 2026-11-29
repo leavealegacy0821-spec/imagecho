@@ -1,0 +1,99 @@
+{
+  "word": "wail",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/weɪl/",
+  "core_image": {
+    "text": "悲しみや痛みで、高く長い声をあげて泣き叫ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"104\" y2=\"94\"/><line x1=\"120\" y1=\"72\" x2=\"136\" y2=\"94\"/><path d=\"M142 44 q8 10 0 20\"/><path d=\"M152 38 q12 16 0 32\"/><path d=\"M98 44 q-8 10 0 20\"/><path d=\"M88 38 q-12 16 0 32\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">長く泣き叫ぶ</text></svg>"
+  },
+  "etymology": "高く長くのびる泣き声 → ①(悲しみ・痛みで)泣き叫ぶ・泣きわめく ②(サイレン・風が)ウーッと鳴る ③(名詞)泣き叫ぶ声・うなり",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a long, loud, high cry because you are sad or in pain; (of a siren or the wind) to make a long high sound."
+    },
+    {
+      "pos": "名詞",
+      "text": "a long, loud, high cry or sound."
+    }
+  ],
+  "cautions": [
+    "cry=声をあげて泣く(ふつう)/weep=声をおさえて涙を流す/sob=しゃくりあげる/wail=高く長い声で泣き叫ぶ",
+    "サイレン・風にも使う:Sirens wailed in the distance.",
+    "wail about / over A=Aのことで泣きわめく・ぐちる",
+    "whale(クジラ)と同じ発音なので聞き取りに注意"
+  ],
+  "patterns": [
+    {
+      "form": "wail (in pain / grief)",
+      "meaning": "(痛み・悲しみで)泣き叫ぶ"
+    },
+    {
+      "form": "wail about / over A",
+      "meaning": "Aのことで泣きわめく"
+    },
+    {
+      "form": "sirens wail",
+      "meaning": "サイレンが鳴りひびく"
+    },
+    {
+      "form": "a wail of A",
+      "meaning": "Aの叫び声"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "泣き叫ぶ",
+      "en": "The lost child stood in the street and wailed.",
+      "ja": "迷子の子は通りに立って泣き叫んだ。"
+    },
+    {
+      "source": "original",
+      "label": "悲しみ",
+      "en": "The women wailed in grief at the funeral.",
+      "ja": "女性たちは葬式で悲しみのあまり泣き叫んだ。"
+    },
+    {
+      "source": "original",
+      "label": "サイレン",
+      "en": "Police sirens wailed through the night.",
+      "ja": "警察のサイレンが夜通し鳴りひびいた。"
+    },
+    {
+      "source": "original",
+      "label": "風",
+      "en": "The wind wailed around the old house.",
+      "ja": "風が古い家のまわりでうなっていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We heard a long wail from the next room.",
+      "ja": "となりの部屋から長い泣き声が聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "weep とのちがい",
+      "en": "She wept quietly, but her baby began to wail.",
+      "ja": "彼女は静かに涙を流したが、赤ちゃんは泣き叫びはじめた。"
+    }
+  ],
+  "check_points": [
+    "cry・weep・sob・wail のちがいを言えるか",
+    "サイレンや風にも使えるとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で登場人物の泣き方・サイレンの描写として出る。weep・sob との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2821
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "surveillance",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/sərˈveɪləns/",
+  "core_image": {
+    "text": "あやしい人や場所を、こっそりずっと見張り続けること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"96\"/><line x1=\"60\" y1=\"72\" x2=\"76\" y2=\"96\"/><rect x=\"168\" y=\"36\" width=\"34\" height=\"18\"/><polygon points=\"168,40 158,36 158,54 168,50\"/><line x1=\"202\" y1=\"45\" x2=\"216\" y2=\"45\"/><line x1=\"216\" y1=\"45\" x2=\"216\" y2=\"140\"/><line x1=\"154\" y1=\"48\" x2=\"76\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"83.5,62.7 76,60 82.4,55.1\"/></g><text x=\"115\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり見張る</text></svg>"
+  },
+  "etymology": "sur(上から)+ veill(見張る。vigil・vigilant と同じ根)→ 上から目を光らせ続ける → ①(警察などの)監視・見張り ②(病気などの)監視調査/under surveillance(監視されて)・surveillance camera(防犯カメラ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the careful watching of a person, place or activity, especially by the police or the army, in order to find out what is happening."
+    }
+  ],
+  "cautions": [
+    "数えない名詞:a surveillance ではなく surveillance / under surveillance",
+    "under surveillance=監視下にある(前置詞は under)",
+    "monitor=変化を追って見続ける(動詞)/surveillance=疑わしい相手を見張る「監視」(名詞)。動詞なら keep A under surveillance",
+    "surveillance camera=防犯カメラ(security camera とほぼ同じ)"
+  ],
+  "patterns": [
+    {
+      "form": "under surveillance",
+      "meaning": "監視されて"
+    },
+    {
+      "form": "keep A under surveillance",
+      "meaning": "Aを監視下に置く"
+    },
+    {
+      "form": "surveillance camera",
+      "meaning": "防犯カメラ・監視カメラ"
+    },
+    {
+      "form": "mass surveillance",
+      "meaning": "大規模な監視"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "監視",
+      "en": "The police kept the suspect under surveillance for weeks.",
+      "ja": "警察はその容疑者を何週間も監視下に置いた。"
+    },
+    {
+      "source": "original",
+      "label": "under surveillance",
+      "en": "The building has been under surveillance since the robbery.",
+      "ja": "その建物は強盗事件以来、監視されている。"
+    },
+    {
+      "source": "original",
+      "label": "防犯カメラ",
+      "en": "Surveillance cameras have been installed in the station.",
+      "ja": "駅には防犯カメラが設置されている。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "Some people worry that mass surveillance threatens our privacy.",
+      "ja": "大規模な監視が私たちのプライバシーをおびやかすと心配する人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "病気の監視",
+      "en": "Disease surveillance helps us find outbreaks early.",
+      "ja": "病気の監視調査は、流行を早く見つけるのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "monitor とのちがい",
+      "en": "Doctors monitor the patient's heart, but the police put criminals under surveillance.",
+      "ja": "医者は患者の心臓を見守り続けるが、警察は犯罪者を監視下に置く。"
+    }
+  ],
+  "check_points": [
+    "under surveillance の前置詞を言えるか",
+    "surveillance が数えない名詞だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(プライバシー・テクノロジー)で頻出。under surveillance=監視されて、が和訳で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2818
+    }
+  ]
+}

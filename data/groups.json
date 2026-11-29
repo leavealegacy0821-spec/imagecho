@@ -3,7 +3,7 @@
   "groups": [
     {
       "title": "使い分け:見る",
-      "note": "see=自然に目に入る ／ look=自分から目を向ける ／ watch=動きを目で追う ／ stare=じっと見つめる ／ glance=ちらっと見る ／ observe=注意して観察する ／ witness=その場で目撃する ／ gaze=うっとり長く見つめる ／ glimpse=(たまたま)一瞬ちらりと見える ／ glare=怒ってぎらっとにらみつける ／ scrutinize=すみずみまで目をこらして念入りに調べる ／ peep=すき間からこっそり少しだけのぞく",
+      "note": "see=自然に目に入る ／ look=自分から目を向ける ／ watch=動きを目で追う ／ stare=じっと見つめる ／ glance=ちらっと見る ／ observe=注意して観察する ／ witness=その場で目撃する ／ gaze=うっとり長く見つめる ／ glimpse=(たまたま)一瞬ちらりと見える ／ glare=怒ってぎらっとにらみつける ／ scrutinize=すみずみまで目をこらして念入りに調べる ／ peep=すき間からこっそり少しだけのぞく ／ peek=隠れたところからこっそりすばやくのぞき見る ／ squint=まぶしさ・見えにくさで目を細めて見る",
       "words": [
         "see",
         "look",
@@ -17,7 +17,9 @@
         "survey",
         "glare",
         "scrutinize",
-        "peep"
+        "peep",
+        "peek",
+        "squint"
       ]
     },
     {
@@ -1430,12 +1432,13 @@
     },
     {
       "title": "使い分け:監督する・見張る",
-      "note": "supervise=そばで見守って作業を指示する ／ oversee=上から全体を見渡して取りしきる ／ monitor=画面や計器から目を離さず変化を追い続ける ／ patrol=決まった道すじを見回って歩く",
+      "note": "supervise=そばで見守って作業を指示する ／ oversee=上から全体を見渡して取りしきる ／ monitor=画面や計器から目を離さず変化を追い続ける ／ patrol=決まった道すじを見回って歩く ／ surveillance=疑わしい相手をこっそりずっと見張る「監視」(名詞。under surveillance)",
       "words": [
         "supervise",
         "oversee",
         "monitor",
-        "patrol"
+        "patrol",
+        "surveillance"
       ]
     },
     {
@@ -2219,7 +2222,7 @@
     },
     {
       "title": "使い分け:声の出し方",
-      "note": "shout=大声を張り上げる ／ whisper=息だけでささやく ／ murmur=低い声でぼそぼそつぶやく ／ utter=声に出して言う ／ mutter=不満そうに口の中でぶつぶつ ／ mumble=口を開けずにもごもご ／ stammer=ことばがつかえてどもる ／ yell=怒り・興奮でわっと大声 ／ scream=恐怖・痛みでキャーッと甲高く ／ sigh=はあっと長く息をはく(疲れ・安心) ／ groan=痛み・不満でうーんと低くうめく ／ exclaim=驚き・喜びで思わず声が飛び出す ／ shriek=キーッと短く鋭く甲高い(笑いにも)",
+      "note": "shout=大声を張り上げる ／ whisper=息だけでささやく ／ murmur=低い声でぼそぼそつぶやく ／ utter=声に出して言う ／ mutter=不満そうに口の中でぶつぶつ ／ mumble=口を開けずにもごもご ／ stammer=ことばがつかえてどもる ／ yell=怒り・興奮でわっと大声 ／ scream=恐怖・痛みでキャーッと甲高く ／ sigh=はあっと長く息をはく(疲れ・安心) ／ groan=痛み・不満でうーんと低くうめく ／ exclaim=驚き・喜びで思わず声が飛び出す ／ shriek=キーッと短く鋭く甲高い(笑いにも) ／ moan=痛み・不満で低く長くうーんともらす(くどくどぐちる) ／ whine=子どもっぽい甲高い声でめそめそ泣き言 ／ bellow=胸の底から太く低い声でどなる",
       "words": [
         "shout",
         "whisper",
@@ -2233,7 +2236,10 @@
         "sigh",
         "groan",
         "exclaim",
-        "shriek"
+        "shriek",
+        "moan",
+        "whine",
+        "bellow"
       ]
     },
     {
@@ -2761,7 +2767,7 @@
     },
     {
       "title": "使い分け:注意深い・用心深い",
-      "note": "careful=気を配って、まちがいのないよう慎重に ／ cautious=危険がないか、一歩ずつ確かめて進む ／ wary=「あやしい」と身がまえて、目を離さない ／ vigilant=寝ずの番のように、ずっと目を光らせる ／ attentive=相手のほうへ心をぴんと向けている ／ meticulous=小さなところまで1つ残らず、きっちり気をくばる ／ thorough=端から端まで、すき間なく通しきる ／ conscientious=良心にてらして、手をぬかずにやりとげる",
+      "note": "careful=気を配って、まちがいのないよう慎重に ／ cautious=危険がないか、一歩ずつ確かめて進む ／ wary=「あやしい」と身がまえて、目を離さない ／ vigilant=寝ずの番のように、ずっと目を光らせる ／ attentive=相手のほうへ心をぴんと向けている ／ meticulous=小さなところまで1つ残らず、きっちり気をくばる ／ thorough=端から端まで、すき間なく通しきる ／ conscientious=良心にてらして、手をぬかずにやりとげる ／ watchful=身近な人や物から目を離さず見守っている ／ beware=(動詞)この先の危険に気をつけよと身がまえる(Beware of A)",
       "words": [
         "careful",
         "cautious",
@@ -2770,7 +2776,9 @@
         "attentive",
         "meticulous",
         "thorough",
-        "conscientious"
+        "conscientious",
+        "watchful",
+        "beware"
       ]
     },
     {
@@ -2945,7 +2953,7 @@
     },
     {
       "title": "使い分け:歩く・走る・はう",
-      "note": "walk=片足ずつ地につけて歩く(ふつう) ／ stroll=のんびりぶらぶら ／ stride=足を大きく広げてずんずん(strode) ／ march=足並みをそろえて行進 ／ stagger=ふらついてよろよろ ／ limp=片足をかばってひょこひょこ ／ wander=あてもなくさまよう ／ crawl=手とひざで地面をはう ／ creep=音を立てずそろそろしのび寄る(crept) ／ run=走る ／ dash=ばっと勢いよく短く突進 ／ sprint=短い距離を全速力で ／ rush=勢いよく突進する ／ jog=ゆっくりのペースでとんとん走る ／ stumble=足が引っかかってつまずく(stumble across=偶然見つける) ／ trudge=重い足どりでとぼとぼ ／ tiptoe=音を立てずつま先でそっと ／ wade=水の中を押し分けてじゃぶじゃぶ ／ dart=矢のようにさっとすばやく",
+      "note": "walk=片足ずつ地につけて歩く(ふつう) ／ stroll=のんびりぶらぶら ／ stride=足を大きく広げてずんずん(strode) ／ march=足並みをそろえて行進 ／ stagger=ふらついてよろよろ ／ limp=片足をかばってひょこひょこ ／ wander=あてもなくさまよう ／ crawl=手とひざで地面をはう ／ creep=音を立てずそろそろしのび寄る(crept) ／ run=走る ／ dash=ばっと勢いよく短く突進 ／ sprint=短い距離を全速力で ／ rush=勢いよく突進する ／ jog=ゆっくりのペースでとんとん走る ／ stumble=足が引っかかってつまずく(stumble across=偶然見つける) ／ trudge=重い足どりでとぼとぼ ／ tiptoe=音を立てずつま先でそっと ／ wade=水の中を押し分けてじゃぶじゃぶ ／ dart=矢のようにさっとすばやく ／ scurry=小刻みな足どりでちょこちょこ急ぐ(ネズミ・あわてる人)",
       "words": [
         "walk",
         "stroll",
@@ -2965,12 +2973,13 @@
         "trudge",
         "tiptoe",
         "wade",
-        "dart"
+        "dart",
+        "scurry"
       ]
     },
     {
       "title": "使い分け:しゃべる・泣く",
-      "note": "talk=話す(広い) ／ chat=気軽に楽しくおしゃべり ／ chatter=ぺちゃくちゃ止まらずしゃべる ／ gossip=他人のことをひそひそうわさ ／ cry=声をあげて泣く・叫ぶ ／ weep=声をおさえて静かに涙を流す(wept) ／ sob=息をつまらせてひっくひっくと泣く",
+      "note": "talk=話す(広い) ／ chat=気軽に楽しくおしゃべり ／ chatter=ぺちゃくちゃ止まらずしゃべる ／ gossip=他人のことをひそひそうわさ ／ cry=声をあげて泣く・叫ぶ ／ weep=声をおさえて静かに涙を流す(wept) ／ sob=息をつまらせてひっくひっくと泣く ／ wail=高く長い声で泣き叫ぶ(サイレン・風にも)",
       "words": [
         "talk",
         "chat",
@@ -2978,7 +2987,8 @@
         "gossip",
         "cry",
         "weep",
-        "sob"
+        "sob",
+        "wail"
       ]
     },
     {
