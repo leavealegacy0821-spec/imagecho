@@ -1,0 +1,94 @@
+{
+  "word": "concur",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kənˈkɜːr/",
+  "core_image": {
+    "text": "いっしょに走って、意見が同じ所に重なる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"95\" cy=\"52\" r=\"10\"/><line x1=\"95\" y1=\"62\" x2=\"95\" y2=\"106\"/><line x1=\"95\" y1=\"106\" x2=\"85\" y2=\"140\"/><line x1=\"95\" y1=\"106\" x2=\"105\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"66\" y2=\"95\"/><line x1=\"95\" y1=\"75\" x2=\"111\" y2=\"95\"/><line x1=\"125\" y1=\"70\" x2=\"200\" y2=\"70\"/><polyline points=\"193,66.2 200,70 193,73.8\"/><line x1=\"125\" y1=\"90\" x2=\"200\" y2=\"90\"/><polyline points=\"193,86.2 200,90 193,93.8\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">同じ意見</text></svg>"
+  },
+  "etymology": "ラテン語 con(いっしょに)+ currere(走る。current・occur と同じ仲間)→ いっしょに走る → 意見が同じ方向にそろう(同意する)/出来事が同じ時に走る(同時に起こる)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to agree with someone or have the same opinion; to happen at the same time."
+    }
+  ],
+  "cautions": [
+    "concur with A(人・意見)/concur in A(決定・判断)/concur that 〜 の型。自動詞なので目的語を直接とらない",
+    "agree よりかたい語。会議・判決・専門家の意見などでよく使う",
+    "形容詞 concurrent=同時に起こる(concurrently=同時に)",
+    "agree=意見が合う/concur=別々に考えた人の結論がいっしょに走るように重なる"
+  ],
+  "patterns": [
+    {
+      "form": "concur with A",
+      "meaning": "A(人・意見)に同意する"
+    },
+    {
+      "form": "concur in A",
+      "meaning": "A(決定など)に同意する"
+    },
+    {
+      "form": "concur that 〜",
+      "meaning": "〜という点で意見が一致する"
+    },
+    {
+      "form": "concurrent / concurrently",
+      "meaning": "同時に起こる/同時に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "with",
+      "en": "I concur with the doctor's opinion that he needs more rest.",
+      "ja": "彼にはもっと休養が必要だという医者の意見に私は同意する。"
+    },
+    {
+      "source": "original",
+      "label": "that",
+      "en": "Most experts concur that the climate is getting warmer.",
+      "ja": "気候が暖かくなっていることでは、ほとんどの専門家の意見が一致している。"
+    },
+    {
+      "source": "original",
+      "label": "in",
+      "en": "All the judges concurred in the decision.",
+      "ja": "裁判官は全員その判決に同意した。"
+    },
+    {
+      "source": "original",
+      "label": "同時",
+      "en": "His birthday concurred with the first day of the festival.",
+      "ja": "彼の誕生日は祭りの初日と重なった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "She is serving two concurrent terms on different committees.",
+      "ja": "彼女は別々の委員会で同時に二つの任期を務めている。"
+    },
+    {
+      "source": "original",
+      "label": "agree とのちがい",
+      "en": "The two scientists worked separately, but their results concurred.",
+      "ja": "二人の科学者は別々に研究したが、結果は一致した。"
+    }
+  ],
+  "check_points": [
+    "concur with / in / that の使い分けを言えるか",
+    "「同時に起こる」の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "agree の言いかえで出る。自動詞なので with が必要な点が語法で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2938
+    }
+  ]
+}

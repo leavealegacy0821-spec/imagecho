@@ -833,13 +833,29 @@
     },
     {
       "title": "使い分け:同意する",
-      "note": "agree=意見が合う ／ consent=許可・同意を与える ／ approve=賛成・承認する ／ endorse=裏書きして支持する ／ accord=ぴたりと一致する",
+      "note": "agree=意見が合う ／ consent=許可・同意を与える ／ approve=賛成・承認する ／ endorse=裏書きして支持する ／ accord=ぴたりと一致する ／ concur=別々の意見がいっしょに走って重なる ／ assent=出された案に「よし」と言う ／ accede=相手の求めに歩み寄って応じる ／ acquiesce=不満でも黙って従う ／ consensus=集団のほとんどがそろった総意 ／ unanimous=一人の例外もない全員一致 ／ ratify=決めたことに正式な判を押して確定させる",
       "words": [
         "agree",
         "consent",
         "approve",
         "endorse",
-        "accord"
+        "accord",
+        "concur",
+        "assent",
+        "accede",
+        "acquiesce",
+        "consensus",
+        "unanimous",
+        "ratify"
+      ]
+    },
+    {
+      "title": "使い分け:お互いの・共通の",
+      "note": "common=多くの人が同じものを持つ ／ mutual=二人が同じ気持ちを互いに向け合う(a mutual friend=共通の友人) ／ reciprocal=受けたら同じだけ返す、行き来のある",
+      "words": [
+        "common",
+        "mutual",
+        "reciprocal"
       ]
     },
     {
@@ -859,7 +875,7 @@
     },
     {
       "title": "使い分け:反対する・争う",
-      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる",
+      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対)",
       "words": [
         "oppose",
         "object",
@@ -875,7 +891,8 @@
         "grumble",
         "protest",
         "rebel",
-        "revolt"
+        "revolt",
+        "dissent"
       ]
     },
     {
