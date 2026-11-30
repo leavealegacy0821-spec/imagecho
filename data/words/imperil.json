@@ -1,0 +1,88 @@
+{
+  "word": "imperil",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪmˈperəl/",
+  "core_image": {
+    "text": "すぐ先に落とし穴がある危ない場所へ追い込む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"75\" x2=\"50\" y2=\"95\"/><line x1=\"70\" y1=\"75\" x2=\"90\" y2=\"95\"/><line x1=\"15\" y1=\"140\" x2=\"120\" y2=\"140\"/><line x1=\"190\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M120 140 L130 150 L180 150 L190 140\"/><line x1=\"30\" y1=\"70\" x2=\"55\" y2=\"70\"/><polyline points=\"48,66.2 55,70 48,73.8\"/></g><text x=\"155\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">落とし穴</text><text x=\"175\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">差し迫る危険</text></svg>"
+  },
+  "etymology": "im-(〜の中へ)+ peril(差し迫った大きな危険)→ 大きな危険の中へ入れる → (命・存在・未来を)深刻な危険にさらす。かたい書き言葉",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put something or someone in serious danger. (formal)"
+    }
+  ],
+  "cautions": [
+    "endanger とほぼ同じ意味だが、より堅い書き言葉。新聞・論文で使う",
+    "名詞 peril(差し迫った大きな危険)と形容詞 perilous(とても危ない)がセット",
+    "受け身 be imperiled by A=A によって深刻な危険にさらされる"
+  ],
+  "patterns": [
+    {
+      "form": "imperil A",
+      "meaning": "A を深刻な危険にさらす"
+    },
+    {
+      "form": "be imperiled by A",
+      "meaning": "A で深刻な危険にさらされる"
+    },
+    {
+      "form": "imperil the future of A",
+      "meaning": "A の未来を危うくする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "未来",
+      "en": "Climate change may imperil the future of many island nations.",
+      "ja": "気候変動は多くの島国の未来を危険にさらすかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The species is imperiled by the loss of its forest home.",
+      "ja": "その種は住みかの森を失って深刻な危機にある。"
+    },
+    {
+      "source": "original",
+      "label": "命",
+      "en": "The storm imperiled the lives of the fishermen at sea.",
+      "ja": "嵐は海にいる漁師たちの命を危険にさらした。"
+    },
+    {
+      "source": "original",
+      "label": "平和",
+      "en": "Such careless words could imperil the peace talks.",
+      "ja": "そんな不用意な言葉は和平交渉を危うくしかねない。"
+    },
+    {
+      "source": "original",
+      "label": "書き言葉",
+      "en": "Rising debt imperils the nation's economic stability.",
+      "ja": "増え続ける借金が国の経済の安定を脅かしている。"
+    },
+    {
+      "source": "original",
+      "label": "endanger とのちがい",
+      "en": "News articles often say \"imperil\" where we would simply say \"endanger\".",
+      "ja": "ふだんなら endanger と言うところを、新聞記事ではよく imperil と書く。"
+    }
+  ],
+  "check_points": [
+    "peril / perilous / imperil の関係を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の評論で出る。意味は endanger と同じと押さえれば読める。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2970
+    }
+  ]
+}
