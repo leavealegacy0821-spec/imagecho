@@ -499,7 +499,7 @@
     },
     {
       "title": "使い分け:妨げる・防ぐ",
-      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える",
+      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語)",
       "words": [
         "prevent",
         "hinder",
@@ -512,7 +512,9 @@
         "impede",
         "hamper",
         "thwart",
-        "curb"
+        "curb",
+        "forestall",
+        "preclude"
       ]
     },
     {
@@ -1277,7 +1279,7 @@
     },
     {
       "title": "使い分け:引き起こす",
-      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do)",
+      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do) ／ instigate=最初の火をつけて、調査・暴動などの出来事を始めさせる(出来事が目的語)",
       "words": [
         "cause",
         "bring",
@@ -1288,7 +1290,22 @@
         "arouse",
         "generate",
         "elicit",
-        "incite"
+        "incite",
+        "instigate"
+      ]
+    },
+    {
+      "title": "使い分け:やる気にさせる・駆り立てる",
+      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action)",
+      "words": [
+        "encourage",
+        "inspire",
+        "motivate",
+        "stimulate",
+        "spur",
+        "rouse",
+        "goad",
+        "galvanize"
       ]
     },
     {
@@ -2262,7 +2279,7 @@
     },
     {
       "title": "使い分け:なぐさめる・静める",
-      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない)",
+      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い)",
       "words": [
         "comfort",
         "console",
@@ -2273,7 +2290,8 @@
         "placate",
         "pacify",
         "mollify",
-        "assuage"
+        "assuage",
+        "allay"
       ]
     },
     {
@@ -4188,7 +4206,7 @@
     },
     {
       "title": "使い分け:ばかにする・からかう",
-      "note": "mock=まねをして笑いものにする ／ tease=ちょっかいを出していじる(親しみもある) ／ ridicule=指さしてみんなで笑いものにする ／ scorn=見下して鼻であしらう(態度に出す) ／ despise=上から見下して心でさげすむ ／ sneer=口のはしをゆがめてふんとばかにする ／ taunt=弱みをつついてわざと怒らせようとはやし立てる ／ deride=考え・計画を価値がないと見下してあざ笑う(deride A as B) ／ belittle=相手や成果を実際より小さく見せてけなす(大したことないと言う) ／ disparage=対等の並びから格下げして、敬意なく悪く言う(かたい語) ／ jeer=(群衆が)声をあげてやじる ／ scoff=「ばかばかしい」と鼻で笑ってはねつける(scoff at)",
+      "note": "mock=まねをして笑いものにする ／ tease=ちょっかいを出していじる(親しみもある) ／ ridicule=指さしてみんなで笑いものにする ／ scorn=見下して鼻であしらう(態度に出す) ／ despise=上から見下して心でさげすむ ／ sneer=口のはしをゆがめてふんとばかにする ／ taunt=弱みをつついてわざと怒らせようとはやし立てる ／ deride=考え・計画を価値がないと見下してあざ笑う(deride A as B) ／ belittle=相手や成果を実際より小さく見せてけなす(大したことないと言う) ／ disparage=対等の並びから格下げして、敬意なく悪く言う(かたい語) ／ jeer=(群衆が)声をあげてやじる ／ scoff=「ばかばかしい」と鼻で笑ってはねつける(scoff at) ／ disdain=あごを上げて「相手にする価値もない」とはねつける(disdain to do=〜を潔しとしない) ／ contempt=価値がないと見下す気持ちそのもの(名詞。contempt for A/contemptuous=軽蔑した・contemptible=軽蔑すべき)",
       "words": [
         "mock",
         "tease",
@@ -4201,7 +4219,9 @@
         "belittle",
         "disparage",
         "jeer",
-        "scoff"
+        "scoff",
+        "disdain",
+        "contempt"
       ]
     },
     {

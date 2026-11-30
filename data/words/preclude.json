@@ -1,0 +1,90 @@
+{
+  "word": "preclude",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/prɪˈkluːd/",
+  "core_image": {
+    "text": "前もって扉を閉めて、その道をはじめからなくす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"70\" y2=\"90\"/><line x1=\"50\" y1=\"75\" x2=\"32\" y2=\"95\"/><line x1=\"75\" y1=\"85\" x2=\"112\" y2=\"85\" stroke-dasharray=\"5 5\"/><polyline points=\"105,81.2 112,85 105,88.8\"/><rect x=\"120\" y=\"50\" width=\"50\" height=\"90\"/><line x1=\"112\" y1=\"95\" x2=\"178\" y2=\"95\"/></g><text x=\"145\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">閉ざす</text><text x=\"205\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">不可能</text></svg>"
+  },
+  "etymology": "ラテン語 prae(前もって)+ claudere(閉じる。close・include・exclude と同じ仲間)→ 前もって閉じる → (可能性・行動を)はじめから不可能にする・排除する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to prevent something from happening or someone from doing something; to make something impossible."
+    }
+  ],
+  "cautions": [
+    "preclude A=A を不可能にする/preclude A from doing=A が〜するのを妨げる(prevent と同じ型)",
+    "主語は「事情・規則・条件」が多い(人より物が主語)",
+    "preclude the possibility of A=A の可能性をなくす",
+    "prevent=起ころうとするものを止める/preclude=前もって扉を閉じて、起こる余地そのものをなくす"
+  ],
+  "patterns": [
+    {
+      "form": "preclude A",
+      "meaning": "A を不可能にする・排除する"
+    },
+    {
+      "form": "preclude A from doing",
+      "meaning": "A が〜するのを不可能にする"
+    },
+    {
+      "form": "preclude the possibility of A",
+      "meaning": "A の可能性をなくす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "from",
+      "en": "His poor health precluded him from joining the army.",
+      "ja": "健康がすぐれないため、彼は軍に入ることができなかった。"
+    },
+    {
+      "source": "original",
+      "label": "可能性",
+      "en": "The evidence precludes the possibility of suicide.",
+      "ja": "その証拠から自殺の可能性は排除される。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "School rules preclude students from using phones in class.",
+      "ja": "校則で生徒は授業中に電話を使えない。"
+    },
+    {
+      "source": "original",
+      "label": "予定",
+      "en": "Lack of time precludes a detailed discussion today.",
+      "ja": "時間がないので、きょうは詳しい話し合いはできない。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "Being busy does not preclude you from helping others.",
+      "ja": "忙しいからといって、人を助けられないわけではない。"
+    },
+    {
+      "source": "original",
+      "label": "prevent とのちがい",
+      "en": "The rain prevented the game from starting on time, and the broken field precluded any play at all.",
+      "ja": "雨で試合の開始が遅れ、さらに荒れたグラウンドのせいで試合そのものができなくなった。"
+    }
+  ],
+  "check_points": [
+    "preclude A from doing の型を言えるか",
+    "prevent とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "prevent / rule out の言いかえで出る。from doing の型と、物主語の訳し方に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2956
+    }
+  ]
+}
