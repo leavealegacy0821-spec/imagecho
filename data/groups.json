@@ -277,7 +277,7 @@
     },
     {
       "title": "使い分け:評価する",
-      "note": "assess=状況・価値を判定する ／ evaluate=価値(よしあし)を決める ／ estimate=数量をざっと見積もる ／ judge=判断を下す ／ rate=等級をつける ／ weigh=はかりにかけて比べる",
+      "note": "assess=状況・価値を判定する ／ evaluate=価値(よしあし)を決める ／ estimate=数量をざっと見積もる ／ judge=判断を下す ／ rate=等級をつける ／ weigh=はかりにかけて比べる ／ appraise=専門家の目で値打ちに値段をつける(査定)",
       "words": [
         "assess",
         "evaluate",
@@ -286,7 +286,8 @@
         "rate",
         "rank",
         "weigh",
-        "measure"
+        "measure",
+        "appraise"
       ]
     },
     {
@@ -641,7 +642,7 @@
     },
     {
       "title": "使い分け:望む",
-      "note": "want=欠けていてほしい ／ wish=かなわないことを思う ／ hope=実現しそうなことを望む ／ long for=遠くのものを長く望む ／ eager=〜したくてたまらない ／ keen=熱心で〜したがる ／ willing=頼まれれば〜する ／ desire=手の届かないものを強く求める(改まった語) ／ ambition=高い目標をめざして上へ進む大望 ／ crave=からだや心が今すぐどうしてもほしがる ／ yearn=遠く手の届かないものに思いこがれる",
+      "note": "want=欠けていてほしい ／ wish=かなわないことを思う ／ hope=実現しそうなことを望む ／ long for=遠くのものを長く望む ／ eager=〜したくてたまらない ／ keen=熱心で〜したがる ／ willing=頼まれれば〜する ／ desire=手の届かないものを強く求める(改まった語) ／ ambition=高い目標をめざして上へ進む大望 ／ crave=からだや心が今すぐどうしてもほしがる ／ yearn=遠く手の届かないものに思いこがれる ／ aspire to=高い目標を見上げて息をはずませ志す",
       "words": [
         "want",
         "wish",
@@ -654,7 +655,8 @@
         "desire",
         "ambition",
         "crave",
-        "yearn"
+        "yearn",
+        "aspire"
       ]
     },
     {
@@ -696,7 +698,7 @@
     },
     {
       "title": "使い分け:続く・続ける",
-      "note": "persist=しつこく続ける・続く ／ last=(期間)もつ ／ proceed=前へ進めていく ／ resume=中断したあと再開する ／ sustain=下から支えて続けさせる ／ remain=残る・〜のままでいる ／ continue=切れずにつながったまま続ける ／ persevere=困難に負けず最後までやり抜く",
+      "note": "persist=しつこく続ける・続く ／ last=(期間)もつ ／ proceed=前へ進めていく ／ resume=中断したあと再開する ／ sustain=下から支えて続けさせる ／ remain=残る・〜のままでいる ／ continue=切れずにつながったまま続ける ／ persevere=困難に負けず最後までやり抜く ／ consecutive=一つの切れ目もなく連続した(形容詞。three consecutive days)",
       "words": [
         "persist",
         "last",
@@ -706,7 +708,8 @@
         "remain",
         "maintain",
         "continue",
-        "persevere"
+        "persevere",
+        "consecutive"
       ]
     },
     {
@@ -1134,13 +1137,14 @@
     },
     {
       "title": "使い分け:合わせる・慣れる",
-      "note": "adapt=環境に合わせて変わる ／ adjust=ずれを直して合わせる ／ accommodate=受け入れて合わせる ／ accustom=くり返して慣らす ／ conform=型に合わせる",
+      "note": "adapt=環境に合わせて変わる ／ adjust=ずれを直して合わせる ／ accommodate=受け入れて合わせる ／ accustom=くり返して慣らす ／ conform=型に合わせる ／ assimilate=取り込まれてちがいが消え、まわりと同じになる(同化)",
       "words": [
         "adapt",
         "adjust",
         "accommodate",
         "accustom",
-        "conform"
+        "conform",
+        "assimilate"
       ]
     },
     {
@@ -1327,9 +1331,10 @@
         "evict",
         "oust",
         "deport",
-        "ostracize"
+        "ostracize",
+        "alienate"
       ],
-      "note": "expel=団体・学校・国から外へはじき出す ／ banish=罰として遠くへ追いやる ／ evict=住んでいる家・土地から法の力で立ち退かせる ／ oust=地位・権力の座から引きずりおろす ／ deport=外国人を国外へ強制送還する ／ ostracize=仲間の輪から口をきかずにはじき出す(陶片追放)"
+      "note": "expel=団体・学校・国から外へはじき出す ／ banish=罰として遠くへ追いやる ／ evict=住んでいる家・土地から法の力で立ち退かせる ／ oust=地位・権力の座から引きずりおろす ／ deport=外国人を国外へ強制送還する ／ ostracize=仲間の輪から口をきかずにはじき出す(陶片追放) ／ alienate=言動のせいで相手の心が離れ、よそ者にしてしまう(追い出しはしない)"
     },
     {
       "title": "使い分け:奪う・盗む",
@@ -1450,13 +1455,14 @@
     },
     {
       "title": "使い分け:監督する・見張る",
-      "note": "supervise=そばで見守って作業を指示する ／ oversee=上から全体を見渡して取りしきる ／ monitor=画面や計器から目を離さず変化を追い続ける ／ patrol=決まった道すじを見回って歩く ／ surveillance=疑わしい相手をこっそりずっと見張る「監視」(名詞。under surveillance)",
+      "note": "supervise=そばで見守って作業を指示する ／ oversee=上から全体を見渡して取りしきる ／ monitor=画面や計器から目を離さず変化を追い続ける ／ patrol=決まった道すじを見回って歩く ／ surveillance=疑わしい相手をこっそりずっと見張る「監視」(名詞。under surveillance) ／ administer=中に入って事務・世話を回し、薬や試験を与える",
       "words": [
         "supervise",
         "oversee",
         "monitor",
         "patrol",
-        "surveillance"
+        "surveillance",
+        "administer"
       ]
     },
     {
@@ -1487,7 +1493,7 @@
     },
     {
       "title": "使い分け:避ける・逃れる",
-      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者)",
+      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす",
       "words": [
         "avoid",
         "escape",
@@ -1497,7 +1503,8 @@
         "evade",
         "dodge",
         "elude",
-        "shun"
+        "shun",
+        "avert"
       ]
     },
     {
@@ -3618,7 +3625,7 @@
     },
     {
       "title": "使い分け:信じる・疑う",
-      "note": "belief=本当だと心にもつ考え・信念 ／ faith=証拠がなくても信じきる信頼・信仰 ／ confidence=信じきって胸を張る自信・信頼 ／ certainty=少しも疑いのない確かさ ／ trust=信頼する ／ reliable=寄りかかってもだいじょうぶ=当てにできる ／ trustworthy=うらぎらず信用に値する ／ doubt=〜ではないと疑う ／ doubtful=はたしてどうかと首をかしげる ／ suspicion=あやしいと下から見上げる疑い ／ suspicious=あやしい・疑っている ／ skeptical=確かめるまですぐには信じない",
+      "note": "belief=本当だと心にもつ考え・信念 ／ faith=証拠がなくても信じきる信頼・信仰 ／ confidence=信じきって胸を張る自信・信頼 ／ certainty=少しも疑いのない確かさ ／ trust=信頼する ／ reliable=寄りかかってもだいじょうぶ=当てにできる ／ trustworthy=うらぎらず信用に値する ／ doubt=〜ではないと疑う ／ doubtful=はたしてどうかと首をかしげる ／ suspicion=あやしいと下から見上げる疑い ／ suspicious=あやしい・疑っている ／ skeptical=確かめるまですぐには信じない ／ cynical=どうせ下心があると決めつけ冷ややかに見る(skeptical=証拠まで保留)",
       "words": [
         "belief",
         "faith",
@@ -3629,7 +3636,8 @@
         "doubtful",
         "suspicion",
         "suspicious",
-        "skeptical"
+        "skeptical",
+        "cynical"
       ]
     },
     {
@@ -3650,7 +3658,7 @@
     },
     {
       "title": "使い分け:全体・部分",
-      "note": "whole=欠けのないまるごと全部(on the whole=概して) ／ entire=手つかずでひとつ残らずの全体 ／ complete=欠けなくそろった ／ partial=一部だけの・かたよった ／ part=部分(広い) ／ piece=分かれたひとかけら(a piece of+不可算) ／ portion=分けて与えた取り分・1人前 ／ fraction=こわれ取れたようなほんの一部・分数 ／ section=切り分けたひと区切り・節・売り場 ／ segment=境目で分かれたひと区切り・層 ／ fragment=こわれて飛び散ったかけら ／ component=全体を組み立てる部品・構成要素 ／ element=本質的な要素",
+      "note": "whole=欠けのないまるごと全部(on the whole=概して) ／ entire=手つかずでひとつ残らずの全体 ／ complete=欠けなくそろった ／ partial=一部だけの・かたよった ／ part=部分(広い) ／ piece=分かれたひとかけら(a piece of+不可算) ／ portion=分けて与えた取り分・1人前 ／ fraction=こわれ取れたようなほんの一部・分数 ／ section=切り分けたひと区切り・節・売り場 ／ segment=境目で分かれたひと区切り・層 ／ fragment=こわれて飛び散ったかけら ／ component=全体を組み立てる部品・構成要素 ／ element=本質的な要素 ／ bulk=どっしりかさばる中身の大部分(the bulk of)",
       "words": [
         "whole",
         "entire",
@@ -3662,7 +3670,8 @@
         "segment",
         "fragment",
         "component",
-        "element"
+        "element",
+        "bulk"
       ]
     },
     {
@@ -3956,7 +3965,7 @@
     },
     {
       "title": "使い分け:有名・評判",
-      "note": "famous=多くの人に名前を知られている(for 理由 ／ as 立場) ／ renowned=すぐれた業績で名が広く聞こえている ／ eminent=その分野でひときわぬきん出た(imminent=差し迫った) ／ distinguished=ほかと区別されるほどすぐれて立派 ／ prominent=ぐっと突き出て目立つ・重要な ／ notorious=悪いことで名が知れわたった ／ infamous=ひどい悪事で名が残る(有名でない、ではない) ／ fame=名前が広く知られること(名声) ／ reputation=まわりが下すよい悪いの評判",
+      "note": "famous=多くの人に名前を知られている(for 理由 ／ as 立場) ／ renowned=すぐれた業績で名が広く聞こえている ／ eminent=その分野でひときわぬきん出た(imminent=差し迫った) ／ distinguished=ほかと区別されるほどすぐれて立派 ／ prominent=ぐっと突き出て目立つ・重要な ／ notorious=悪いことで名が知れわたった ／ infamous=ひどい悪事で名が残る(有名でない、ではない) ／ fame=名前が広く知られること(名声) ／ reputation=まわりが下すよい悪いの評判 ／ anonymous=名前がそもそも伏せられている(匿名の)",
       "words": [
         "famous",
         "renowned",
@@ -3966,7 +3975,8 @@
         "notorious",
         "infamous",
         "fame",
-        "reputation"
+        "reputation",
+        "anonymous"
       ]
     },
     {

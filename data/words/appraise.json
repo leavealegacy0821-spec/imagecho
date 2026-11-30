@@ -1,0 +1,94 @@
+{
+  "word": "appraise",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈpreɪz/",
+  "core_image": {
+    "text": "専門家の目で、値打ちに値段をつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"45\" y1=\"75\" x2=\"92\" y2=\"82\"/><line x1=\"45\" y1=\"75\" x2=\"30\" y2=\"100\"/><circle cx=\"106\" cy=\"82\" r=\"14\"/><rect x=\"150\" y=\"110\" width=\"60\" height=\"30\"/><polygon points=\"165,108 195,108 200,98 180,86 160,98\"/></g><text x=\"180\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">値踏み</text></svg>"
+  },
+  "etymology": "ラテン語 ad(〜へ)+ pretium(値段。price・praise と同じ仲間)→ 値段をつける → (専門家が)価値・値打ちを見積もる → 人の能力・仕事ぶりを評価する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to judge the value, quality or condition of something or someone, especially officially or as an expert."
+    }
+  ],
+  "cautions": [
+    "praise(ほめる)と形が似ているが、appraise は「値打ちを判定する」",
+    "apprise(知らせる)と混同しない",
+    "名詞 appraisal=査定・評価(performance appraisal=人事評価)",
+    "assess=状況・価値を広く判定する/appraise=専門家が値打ちを値段のように見積もる"
+  ],
+  "patterns": [
+    {
+      "form": "appraise A",
+      "meaning": "A の価値を見積もる・査定する"
+    },
+    {
+      "form": "have A appraised",
+      "meaning": "A を鑑定してもらう"
+    },
+    {
+      "form": "appraise A's performance",
+      "meaning": "A の仕事ぶりを評価する"
+    },
+    {
+      "form": "appraisal",
+      "meaning": "査定・評価"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "査定",
+      "en": "An expert appraised the old painting at two million yen.",
+      "ja": "専門家はその古い絵を200万円と鑑定した。"
+    },
+    {
+      "source": "original",
+      "label": "have A appraised",
+      "en": "We had our house appraised before selling it.",
+      "ja": "売る前に家を査定してもらった。"
+    },
+    {
+      "source": "original",
+      "label": "評価",
+      "en": "Managers appraise each employee's performance once a year.",
+      "ja": "管理職は年に一度、社員一人ひとりの仕事ぶりを評価する。"
+    },
+    {
+      "source": "original",
+      "label": "見きわめる",
+      "en": "She appraised the situation calmly before acting.",
+      "ja": "彼女は動く前に冷静に状況を見きわめた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The ring's appraisal was much lower than he had expected.",
+      "ja": "その指輪の査定額は彼が思っていたよりずっと低かった。"
+    },
+    {
+      "source": "original",
+      "label": "praise とのちがい",
+      "en": "The teacher did not praise the essay; she simply appraised it.",
+      "ja": "先生はその作文をほめたのではなく、ただ評価しただけだった。"
+    }
+  ],
+  "check_points": [
+    "praise・apprise とのちがいを言えるか",
+    "assess とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "evaluate / assess の言いかえで出る。praise との見まちがいを誘う選択肢に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2929
+    }
+  ]
+}

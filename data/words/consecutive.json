@@ -1,0 +1,94 @@
+{
+  "word": "consecutive",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/kənˈsekjətɪv/",
+  "core_image": {
+    "text": "一つの切れ目もなく、次々とつながる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"60\" width=\"30\" height=\"30\"/><rect x=\"65\" y=\"60\" width=\"30\" height=\"30\"/><rect x=\"110\" y=\"60\" width=\"30\" height=\"30\"/><rect x=\"155\" y=\"60\" width=\"30\" height=\"30\"/><rect x=\"200\" y=\"60\" width=\"30\" height=\"30\"/><line x1=\"50\" y1=\"75\" x2=\"65\" y2=\"75\"/><line x1=\"95\" y1=\"75\" x2=\"110\" y2=\"75\"/><line x1=\"140\" y1=\"75\" x2=\"155\" y2=\"75\"/><line x1=\"185\" y1=\"75\" x2=\"200\" y2=\"75\"/><line x1=\"20\" y1=\"120\" x2=\"230\" y2=\"120\"/><polyline points=\"223,116.2 230,120 223,123.8\"/></g><text x=\"125\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切れ目なし</text></svg>"
+  },
+  "etymology": "ラテン語 con(共に)+ sequi(あとについて行く。sequence・consequence と同じ仲間)→ 次々とあとについて続く → (途中に切れ目なく)連続した",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "following one after another without a break."
+    }
+  ],
+  "cautions": [
+    "for three consecutive days=three days in a row(3日連続で)",
+    "for the third consecutive year=3年連続で(the + 序数 + consecutive + 単数)",
+    "successive=順々に次々とやってくる(歴代の)/consecutive=あいだに切れ目がまったくない",
+    "consequent(結果として起こる)と混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "for A consecutive days / years",
+      "meaning": "A日・A年連続で"
+    },
+    {
+      "form": "for the third consecutive year",
+      "meaning": "3年連続で"
+    },
+    {
+      "form": "A in a row",
+      "meaning": "A連続で(言いかえ)"
+    },
+    {
+      "form": "consecutively",
+      "meaning": "連続して"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "日",
+      "en": "It rained for five consecutive days.",
+      "ja": "5日連続で雨が降った。"
+    },
+    {
+      "source": "original",
+      "label": "序数",
+      "en": "The team won the championship for the third consecutive year.",
+      "ja": "そのチームは3年連続で優勝した。"
+    },
+    {
+      "source": "original",
+      "label": "in a row",
+      "en": "She was absent for three consecutive days, that is, three days in a row.",
+      "ja": "彼女は3日連続で、つまり3日続けて休んだ。"
+    },
+    {
+      "source": "original",
+      "label": "数",
+      "en": "Choose three consecutive numbers, such as 4, 5 and 6.",
+      "ja": "4、5、6のような連続した3つの数を選びなさい。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The pages are numbered consecutively.",
+      "ja": "ページには通し番号がついている。"
+    },
+    {
+      "source": "original",
+      "label": "successive とのちがい",
+      "en": "Successive governments failed, but not in consecutive years; there were good years in between.",
+      "ja": "歴代の政府は失敗したが、連続した年ではなく、あいだにうまくいった年もあった。"
+    }
+  ],
+  "check_points": [
+    "for the third consecutive year の形を言えるか",
+    "successive とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "in a row / running の言いかえで出る。the third consecutive year の数の形も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2935
+    }
+  ]
+}
