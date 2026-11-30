@@ -388,7 +388,7 @@
     },
     {
       "title": "使い分け:説得する",
-      "note": "persuade=説いて行動させる ／ convince=説いて信じさせる ／ induce=誘い込んでさせる ／ dissuade=説いてやめさせる ／ prompt=きっかけを与える ／ tempt=誘惑する ／ coax=やさしく根気よくなだめてその気にさせる ／ lure=えさをちらつかせておびき寄せる ／ entice=魅力で気を引いてその気にさせる ／ cajole=おだてと甘いことばで言いくるめる(cajole A into doing) ／ wheedle=甘えた口調でねだって引き出す(wheedle B out of A)",
+      "note": "persuade=説いて行動させる ／ convince=説いて信じさせる ／ induce=誘い込んでさせる ／ dissuade=説いてやめさせる ／ prompt=きっかけを与える ／ tempt=誘惑する ／ coax=やさしく根気よくなだめてその気にさせる ／ lure=えさをちらつかせておびき寄せる ／ entice=魅力で気を引いてその気にさせる ／ cajole=おだてと甘いことばで言いくるめる(cajole A into doing) ／ wheedle=甘えた口調でねだって引き出す(wheedle B out of A) ／ seduce=魅力で正しい道からわきへ誘いこむ(seduce A into doing) ／ bribe=お金をこっそり渡して不正に動かす(bribe A to do)",
       "words": [
         "persuade",
         "convince",
@@ -400,7 +400,9 @@
         "lure",
         "entice",
         "cajole",
-        "wheedle"
+        "wheedle",
+        "seduce",
+        "bribe"
       ]
     },
     {
@@ -557,7 +559,7 @@
     },
     {
       "title": "使い分け:ほめる・尊敬する",
-      "note": "praise=言葉でほめる ／ admire=心から感心する ／ compliment=面と向かってほめる ／ flatter=おだてる ／ respect=価値を認めて敬う ／ esteem=高く評価する ／ appreciate=よさがわかる ／ applaud=手をたたいて公にたたえる ／ commend=公式に評価して前へ推す",
+      "note": "praise=言葉でほめる ／ admire=心から感心する ／ compliment=面と向かってほめる ／ flatter=おだてる ／ respect=価値を認めて敬う ／ esteem=高く評価する ／ appreciate=よさがわかる ／ applaud=手をたたいて公にたたえる ／ commend=公式に評価して前へ推す ／ acclaim=大勢がいっせいに声をあげてたたえる(critical acclaim) ／ extol=天まで持ち上げるほどほめちぎる(extol the virtues of A) ／ laud=新聞・式典でおおやけに高くたたえる(be lauded as A)",
       "words": [
         "praise",
         "admire",
@@ -567,7 +569,10 @@
         "esteem",
         "appreciate",
         "applaud",
-        "commend"
+        "commend",
+        "acclaim",
+        "extol",
+        "laud"
       ]
     },
     {
@@ -1043,7 +1048,7 @@
     },
     {
       "title": "使い分け:減る・弱まる",
-      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める",
+      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞)",
       "words": [
         "decrease",
         "reduce",
@@ -1065,7 +1070,9 @@
         "deplete",
         "abate",
         "deflate",
-        "dilute"
+        "dilute",
+        "ebb",
+        "recede"
       ]
     },
     {
@@ -1181,14 +1188,15 @@
     },
     {
       "title": "使い分け:想像する・ふりをする",
-      "note": "imagine=心に思い描く ／ conceive=頭の中に宿す・考え出す ／ fancy=空想する ／ pretend=〜のふりをする ／ affect=(気取って)装う ／ pose=ポーズをとる・ふりをする",
+      "note": "imagine=心に思い描く ／ conceive=頭の中に宿す・考え出す ／ fancy=空想する ／ pretend=〜のふりをする ／ affect=(気取って)装う ／ pose=ポーズをとる・ふりをする ／ feign=病気・感情を顔や態度で作ってみせる(feign illness)",
       "words": [
         "imagine",
         "conceive",
         "fancy",
         "pretend",
         "affect",
-        "pose"
+        "pose",
+        "feign"
       ]
     },
     {
@@ -1335,7 +1343,7 @@
     },
     {
       "title": "使い分け:だます",
-      "note": "deceive=うそで信じこませる ／ cheat=ずるをする ／ mislead=誤った方へ導く ／ trick=すきをついてひょいとひっかける ／ fool=ばかにしてかつぐ(だまされた側がばかを見る) ／ betray=信じてくれる人を裏切る・思わず表に出す ／ swindle=うまい話でお金をだまし取る(swindle A out of B) ／ delude=まちがった思いこみに閉じこめる(delude oneself into thinking) ／ dupe=信じやすい人をかついで利用する(dupe A into doing)",
+      "note": "deceive=うそで信じこませる ／ cheat=ずるをする ／ mislead=誤った方へ導く ／ trick=すきをついてひょいとひっかける ／ fool=ばかにしてかつぐ(だまされた側がばかを見る) ／ betray=信じてくれる人を裏切る・思わず表に出す ／ swindle=うまい話でお金をだまし取る(swindle A out of B) ／ delude=まちがった思いこみに閉じこめる(delude oneself into thinking) ／ dupe=信じやすい人をかついで利用する(dupe A into doing) ／ bluff=弱いのに強そうに見せかけてひるませる(call A's bluff) ／ hoax=大勢を本気にさせる作り話のいたずら(名詞が中心)",
       "words": [
         "deceive",
         "cheat",
@@ -1345,7 +1353,9 @@
         "betray",
         "swindle",
         "delude",
-        "dupe"
+        "dupe",
+        "bluff",
+        "hoax"
       ]
     },
     {
