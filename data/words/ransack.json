@@ -1,0 +1,94 @@
+{
+  "word": "ransack",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈrænsæk/",
+  "core_image": {
+    "text": "部屋じゅうを荒らし回って、根こそぎ探す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"40\" width=\"180\" height=\"100\"/><rect x=\"50\" y=\"98\" width=\"40\" height=\"42\"/><line x1=\"50\" y1=\"98\" x2=\"84\" y2=\"86\"/><polygon points=\"120,128 136,118 150,132 132,140\"/><line x1=\"160\" y1=\"70\" x2=\"196\" y2=\"92\"/><line x1=\"196\" y1=\"70\" x2=\"160\" y2=\"92\"/><path d=\"M106 64 L118 58 L114 74 L128 68\"/></g><text x=\"120\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">荒らし回る</text></svg>"
+  },
+  "etymology": "古い北欧語 rann(家)+ saka(探す)→ 家の中を探し回る → (泥棒・兵士が)荒らし回って探す・略奪する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to search a place in a violent and careless way, often stealing things and causing damage."
+    }
+  ],
+  "cautions": [
+    "他動詞:目的語に「場所」を取る(ransack the house / the room)。ransack for A=Aを探して荒らす",
+    "主語は泥棒・侵入者・兵士が多い。受け身 be ransacked が定番",
+    "rummage=自分の物の中をがさごそ/ransack=乱暴に荒らして散らかす(被害が残る)",
+    "plunder=力で略奪する(盗むことが中心)/ransack=探して荒らすことが中心"
+  ],
+  "patterns": [
+    {
+      "form": "ransack the house / room",
+      "meaning": "家・部屋を荒らし回る"
+    },
+    {
+      "form": "be ransacked",
+      "meaning": "荒らされる"
+    },
+    {
+      "form": "ransack A for B",
+      "meaning": "Bを探してAを荒らし回る"
+    },
+    {
+      "form": "ransack one's memory",
+      "meaning": "記憶を必死にたどる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "泥棒",
+      "en": "Burglars ransacked the house while we were away.",
+      "ja": "留守のあいだに泥棒が家を荒らし回った。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "When I came home, I found my room had been ransacked.",
+      "ja": "帰宅すると部屋が荒らされていた。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "The police ransacked the office for evidence.",
+      "ja": "警察は証拠を探して事務所をくまなく荒らした。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The city was ransacked by enemy soldiers.",
+      "ja": "その都市は敵兵に略奪された。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "I ransacked my memory for her name, but I could not remember it.",
+      "ja": "彼女の名前を必死に思い出そうとしたが、思い出せなかった。"
+    },
+    {
+      "source": "original",
+      "label": "rummage とのちがい",
+      "en": "My sister rummaged in my closet, but she did not ransack it like a thief.",
+      "ja": "姉は私の押し入れをがさごそ探したが、泥棒のように荒らしはしなかった。"
+    }
+  ],
+  "check_points": [
+    "ransack が場所を目的語に取ると言えるか",
+    "rummage とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・物語文で be ransacked が出る。意味を問う語彙問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2886
+    }
+  ]
+}
