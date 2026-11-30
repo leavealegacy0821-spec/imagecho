@@ -1,0 +1,99 @@
+{
+  "word": "hoist",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/hɔɪst/",
+  "core_image": {
+    "text": "ロープを引いて、重いものを高くつり上げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"12\" x2=\"200\" y2=\"12\"/><line x1=\"160\" y1=\"12\" x2=\"160\" y2=\"16\"/><circle cx=\"160\" cy=\"22\" r=\"7\"/><line x1=\"167\" y1=\"22\" x2=\"167\" y2=\"78\"/><rect x=\"149\" y=\"78\" width=\"36\" height=\"28\"/><line x1=\"153\" y1=\"22\" x2=\"100\" y2=\"70\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"75\" x2=\"100\" y2=\"70\"/><line x1=\"208\" y1=\"120\" x2=\"208\" y2=\"84\"/><polyline points=\"204.2,91 208,84 211.8,91\"/></g><text x=\"50\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">つり上げる</text></svg>"
+  },
+  "etymology": "もとは船乗りのことば(帆を上げる)→ ロープや滑車で高く引き上げる → (旗・帆を)揚げる/(重い物を)つり上げる/(人を)持ち上げる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to raise or lift something heavy, often using ropes or a machine; to raise a flag or sail."
+    },
+    {
+      "pos": "名詞",
+      "text": "a machine for lifting heavy things."
+    }
+  ],
+  "cautions": [
+    "hoist a flag / sail=旗・帆を揚げる(raise と言いかえ)",
+    "重いものを「下から上へ高く」上げる。ロープ・クレーンのイメージ",
+    "heave=自分の力で「うんっ」と持ち上げる・放る/hoist=引っぱり上げて高い位置へ",
+    "名詞 a hoist=巻き上げ機・ホイスト"
+  ],
+  "patterns": [
+    {
+      "form": "hoist a flag / sail",
+      "meaning": "旗・帆を揚げる"
+    },
+    {
+      "form": "hoist A onto B",
+      "meaning": "AをBの上へ持ち上げる"
+    },
+    {
+      "form": "hoist A up",
+      "meaning": "Aを高く引き上げる"
+    },
+    {
+      "form": "a hoist",
+      "meaning": "巻き上げ機"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "旗",
+      "en": "The students hoisted the school flag every morning.",
+      "ja": "生徒たちは毎朝、校旗を揚げた。"
+    },
+    {
+      "source": "original",
+      "label": "帆",
+      "en": "The sailors hoisted the sails and left the harbor.",
+      "ja": "船乗りたちは帆を揚げて港を出た。"
+    },
+    {
+      "source": "original",
+      "label": "クレーン",
+      "en": "A crane hoisted the steel beams to the top of the building.",
+      "ja": "クレーンが鉄骨をビルのてっぺんへつり上げた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The father hoisted his son onto his shoulders.",
+      "ja": "父親は息子をひょいと肩車した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The car was lifted on a hoist so the mechanic could check it.",
+      "ja": "整備士が点検できるよう、車は巻き上げ機で持ち上げられた。"
+    },
+    {
+      "source": "original",
+      "label": "heave とのちがい",
+      "en": "We heaved the box to the edge, and then hoisted it up with a rope.",
+      "ja": "私たちは箱をよいしょと端まで動かし、それからロープでつり上げた。"
+    }
+  ],
+  "check_points": [
+    "hoist a flag の意味を言えるか",
+    "heave とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "描写や体験談の長文に出る。raise / lift の言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2909
+    }
+  ]
+}

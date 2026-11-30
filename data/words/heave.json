@@ -1,0 +1,99 @@
+{
+  "word": "heave",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/hiːv/",
+  "core_image": {
+    "text": "重いものを、うんと力をこめて持ち上げ放る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"75\" x2=\"100\" y2=\"62\"/><line x1=\"70\" y1=\"75\" x2=\"98\" y2=\"72\"/><ellipse cx=\"116\" cy=\"62\" rx=\"16\" ry=\"13\"/><line x1=\"140\" y1=\"60\" x2=\"190\" y2=\"30\"/><polyline points=\"182,30.3 190,30 186,36.9\"/></g><text x=\"185\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">よいしょ</text></svg>"
+  },
+  "etymology": "古英語 hebban(持ち上げる。heavy と同じ仲間)→ 重いものを力いっぱい持ち上げる → 持ち上げて放る/(胸・波が)大きく上下する/heave a sigh=(胸を上げて)大きなため息をつく",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to lift, pull or throw something heavy with great effort; to rise and fall with strong regular movements; to let out a sigh."
+    },
+    {
+      "pos": "名詞",
+      "text": "an act of lifting, pulling or throwing something heavy with great effort."
+    }
+  ],
+  "cautions": [
+    "lift=ふつうに持ち上げる/heave=重くて「うんっ」と全身の力がいる",
+    "heave a sigh (of relief)=(ほっとして)大きなため息をつく(定番の型)",
+    "(胸・海が)大きく上下する:Her chest heaved.=息が荒く胸が上下した",
+    "hoist=ロープや機械で高くつり上げる/heave=自分の体の力で持ち上げる・放る"
+  ],
+  "patterns": [
+    {
+      "form": "heave A onto / into B",
+      "meaning": "AをBの上・中へよいしょと持ち上げる"
+    },
+    {
+      "form": "heave a sigh (of relief)",
+      "meaning": "(ほっとして)大きなため息をつく"
+    },
+    {
+      "form": "heave A over B",
+      "meaning": "AをBの向こうへ放り投げる"
+    },
+    {
+      "form": "(胸・波が) heave",
+      "meaning": "大きく上下する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "持ち上げる",
+      "en": "He heaved the heavy suitcase onto the rack.",
+      "ja": "彼は重いスーツケースを網棚によいしょと持ち上げた。"
+    },
+    {
+      "source": "original",
+      "label": "放る",
+      "en": "The workers heaved the sandbags over the wall.",
+      "ja": "作業員たちは土のうを壁の向こうへ放り投げた。"
+    },
+    {
+      "source": "original",
+      "label": "ため息",
+      "en": "She heaved a sigh of relief when she heard the news.",
+      "ja": "その知らせを聞いて、彼女はほっと大きなため息をついた。"
+    },
+    {
+      "source": "original",
+      "label": "上下する",
+      "en": "His chest was heaving after the long race.",
+      "ja": "長いレースのあと、彼の胸は大きく上下していた。"
+    },
+    {
+      "source": "original",
+      "label": "波",
+      "en": "The small boat rose and fell on the heaving sea.",
+      "ja": "小さな船はうねる海の上で上がったり下がったりした。"
+    },
+    {
+      "source": "original",
+      "label": "lift とのちがい",
+      "en": "I can lift the chair, but I had to heave the sofa.",
+      "ja": "いすは軽く持ち上がるが、ソファはうんと力をこめないと持ち上がらなかった。"
+    }
+  ],
+  "check_points": [
+    "heave a sigh の意味を言えるか",
+    "lift・hoist とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の描写に出る。heave a sigh (of relief) の型が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2908
+    }
+  ]
+}
