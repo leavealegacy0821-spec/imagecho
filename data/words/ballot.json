@@ -1,0 +1,103 @@
+{
+  "word": "ballot",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈbælət/",
+  "core_image": {
+    "text": "1人1枚の紙を、だれにも見せずに箱へ入れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"75\" x2=\"100\" y2=\"66\"/><rect x=\"100\" y=\"56\" width=\"14\" height=\"18\"/><rect x=\"125\" y=\"88\" width=\"70\" height=\"52\"/><line x1=\"145\" y1=\"88\" x2=\"175\" y2=\"88\" stroke-width=\"4\"/><line x1=\"108\" y1=\"78\" x2=\"150\" y2=\"86\" stroke-dasharray=\"5 5\"/><polyline points=\"143.8,80.9 150,86 142.4,88.5\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり1票</text></svg>"
+  },
+  "etymology": "イタリア語 ballotta(小さな玉。昔は色のついた玉を箱に入れて投票した)→ だれが何を入れたか見えない投票 → 投票用紙/(無記名の)投票/投票総数",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a system of secret voting; a piece of paper used for voting; the total number of votes."
+    },
+    {
+      "pos": "動詞",
+      "text": "to ask a group of people to vote on something secretly."
+    }
+  ],
+  "cautions": [
+    "a secret ballot=無記名投票。「だれに入れたか秘密」が ballot の核",
+    "by ballot=投票によって(by vote とほぼ同じ)",
+    "ballot box=投票箱/ballot paper=投票用紙",
+    "vote=票を入れる行為そのもの/ballot=秘密の用紙・箱を使う投票のしくみ"
+  ],
+  "patterns": [
+    {
+      "form": "a secret ballot",
+      "meaning": "無記名投票"
+    },
+    {
+      "form": "by ballot",
+      "meaning": "投票によって"
+    },
+    {
+      "form": "hold a ballot",
+      "meaning": "投票を行う"
+    },
+    {
+      "form": "cast a ballot",
+      "meaning": "票を投じる"
+    },
+    {
+      "form": "ballot box / ballot paper",
+      "meaning": "投票箱/投票用紙"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "無記名",
+      "en": "The new leader of the club was chosen by secret ballot.",
+      "ja": "クラブの新しい代表は無記名投票で選ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "用紙",
+      "en": "Voters marked their ballots and dropped them into the box.",
+      "ja": "有権者は用紙に印をつけて箱に入れた。"
+    },
+    {
+      "source": "original",
+      "label": "行う",
+      "en": "The union held a ballot on whether to go on strike.",
+      "ja": "組合はストライキをするかどうかの投票を行った。"
+    },
+    {
+      "source": "original",
+      "label": "投じる",
+      "en": "More than half of young people did not cast a ballot in the last election.",
+      "ja": "この前の選挙では若者の半数以上が票を投じなかった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The ballot box is where ordinary people can change their country.",
+      "ja": "投票箱こそ、ふつうの人々が国を変えられる場所だ。"
+    },
+    {
+      "source": "original",
+      "label": "vote とのちがい",
+      "en": "Everyone has the right to vote, and the ballot keeps that choice private.",
+      "ja": "だれもが投票する権利を持ち、無記名投票がその選択を秘密に守る。"
+    }
+  ],
+  "check_points": [
+    "a secret ballot の意味を言えるか",
+    "vote とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論の民主主義・選挙の話題で出る。cast a ballot=vote の言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2958
+    }
+  ]
+}

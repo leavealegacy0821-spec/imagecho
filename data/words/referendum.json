@@ -1,0 +1,94 @@
+{
+  "word": "referendum",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌrefəˈrendəm/",
+  "core_image": {
+    "text": "大事な1つの問いを、国民全員に投げ返して決めてもらう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"15\" width=\"60\" height=\"35\"/><path d=\"M112 25 Q120 18 128 25 Q128 31 120 34 L120 38\"/><circle cx=\"120\" cy=\"43\" r=\"1.5\"/><circle cx=\"60\" cy=\"110\" r=\"8\"/><line x1=\"60\" y1=\"118\" x2=\"60\" y2=\"140\"/><circle cx=\"100\" cy=\"110\" r=\"8\"/><line x1=\"100\" y1=\"118\" x2=\"100\" y2=\"140\"/><circle cx=\"140\" cy=\"110\" r=\"8\"/><line x1=\"140\" y1=\"118\" x2=\"140\" y2=\"140\"/><circle cx=\"180\" cy=\"110\" r=\"8\"/><line x1=\"180\" y1=\"118\" x2=\"180\" y2=\"140\"/><line x1=\"120\" y1=\"55\" x2=\"120\" y2=\"95\"/><polyline points=\"123.8,88 120,95 116.2,88\"/><line x1=\"90\" y1=\"55\" x2=\"62\" y2=\"95\"/><polyline points=\"69.2,91.4 62,95 62.9,87\"/><line x1=\"150\" y1=\"55\" x2=\"178\" y2=\"95\"/><polyline points=\"177.1,87 178,95 170.8,91.4\"/></g><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">国民に問う</text></svg>"
+  },
+  "etymology": "re(元へ)+ fer(運ぶ)→ refer(問題を差し戻す)→ referendum=(議会が決めずに)国民へ差し戻すべき問題 → 国民投票・住民投票",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a vote in which all the people in a country or area decide on one important question."
+    }
+  ],
+  "cautions": [
+    "hold a referendum on A=A について国民投票を行う(on が定番)",
+    "選挙(election)が「人」を選ぶのに対し、referendum は「1つの問い」に賛成か反対かを決める",
+    "複数形は referendums / referenda",
+    "ballot=秘密の投票のしくみ/poll=意見の割合を数える調査/referendum=問題そのものを国民に決めさせる投票"
+  ],
+  "patterns": [
+    {
+      "form": "hold a referendum on A",
+      "meaning": "A について国民投票を行う"
+    },
+    {
+      "form": "call a referendum",
+      "meaning": "国民投票を実施すると決める"
+    },
+    {
+      "form": "in a referendum",
+      "meaning": "国民投票で"
+    },
+    {
+      "form": "a local referendum",
+      "meaning": "住民投票"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "on",
+      "en": "The government decided to hold a referendum on the new constitution.",
+      "ja": "政府は新しい憲法について国民投票を行うことにした。"
+    },
+    {
+      "source": "original",
+      "label": "結果",
+      "en": "In the referendum, 52 percent voted to leave.",
+      "ja": "その国民投票では52%が離脱に票を入れた。"
+    },
+    {
+      "source": "original",
+      "label": "住民投票",
+      "en": "The town held a local referendum on building the new airport.",
+      "ja": "その町は新空港の建設について住民投票を行った。"
+    },
+    {
+      "source": "original",
+      "label": "実施を決める",
+      "en": "Opposition parties demanded that the prime minister call a referendum.",
+      "ja": "野党は首相に国民投票の実施を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "election とのちがい",
+      "en": "An election chooses people, but a referendum lets people decide an issue directly.",
+      "ja": "選挙は人を選ぶが、国民投票は人々が問題を直接決めるものだ。"
+    },
+    {
+      "source": "original",
+      "label": "影響",
+      "en": "The result of the referendum changed the country's future.",
+      "ja": "その国民投票の結果が国の未来を変えた。"
+    }
+  ],
+  "check_points": [
+    "hold a referendum on A の型を言えるか",
+    "election とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・時事の長文で出る。refer(差し戻す)からの成り立ちで意味を推測できるように。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2960
+    }
+  ]
+}

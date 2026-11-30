@@ -1,0 +1,94 @@
+{
+  "word": "jargon",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈdʒɑːrɡən/",
+  "core_image": {
+    "text": "仲間の中だけで通じて、外の人にはちんぷんかんぷんな言葉",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><ellipse cx=\"65\" cy=\"18\" rx=\"32\" ry=\"12\"/><path d=\"M45 18 q5 -6 10 0 q5 6 10 0 q5 -6 10 0 q5 6 10 0\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><path d=\"M205 22 Q212 14 219 22 Q219 28 212 31 L212 35\"/><circle cx=\"212\" cy=\"40\" r=\"1.5\"/></g><text x=\"140\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仲間内だけ</text></svg>"
+  },
+  "etymology": "古フランス語 jargon(鳥のさえずり)→ 意味のわからないさえずり → 特定の職業・仲間の中だけで使う専門用語・わかりにくい言葉",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "special words or expressions used by a particular group or profession that are difficult for others to understand."
+    }
+  ],
+  "cautions": [
+    "不可算名詞:a jargon としない(a piece of jargon / jargon words)",
+    "medical / legal / technical jargon=医学・法律・技術の専門用語",
+    "「外の人にはわかりにくい」という批判の気持ちがこもることが多い",
+    "dialect=土地のことば/slang=くだけた仲間ことば/jargon=職業・専門の中だけの用語"
+  ],
+  "patterns": [
+    {
+      "form": "medical / legal jargon",
+      "meaning": "医学の・法律の専門用語"
+    },
+    {
+      "form": "full of jargon",
+      "meaning": "専門用語だらけの"
+    },
+    {
+      "form": "avoid jargon",
+      "meaning": "専門用語を避ける"
+    },
+    {
+      "form": "in plain English, without jargon",
+      "meaning": "専門用語を使わずわかりやすく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "専門",
+      "en": "The doctor explained my illness without using medical jargon.",
+      "ja": "医師は医学用語を使わずに私の病気を説明してくれた。"
+    },
+    {
+      "source": "original",
+      "label": "だらけ",
+      "en": "The report was so full of jargon that nobody could understand it.",
+      "ja": "その報告書は専門用語だらけで、だれも理解できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "避ける",
+      "en": "Good writers avoid jargon when writing for the general public.",
+      "ja": "よい書き手は一般の人に向けて書くとき専門用語を避ける。"
+    },
+    {
+      "source": "original",
+      "label": "業界",
+      "en": "Computer jargon changes so fast that it is hard to keep up.",
+      "ja": "コンピューター用語は変化が速すぎてついていけない。"
+    },
+    {
+      "source": "original",
+      "label": "不可算",
+      "en": "He used a piece of legal jargon I had never heard.",
+      "ja": "彼は私が聞いたこともない法律用語を使った。"
+    },
+    {
+      "source": "original",
+      "label": "slang とのちがい",
+      "en": "Teenagers use slang among friends, while lawyers use jargon at work.",
+      "ja": "十代は友達の間で俗語を使い、弁護士は仕事で専門用語を使う。"
+    }
+  ],
+  "check_points": [
+    "jargon が不可算であることを言えるか",
+    "slang・dialect とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・言語の話題の長文で出る。technical terms との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2961
+    }
+  ]
+}

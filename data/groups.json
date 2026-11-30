@@ -1129,7 +1129,7 @@
     },
     {
       "title": "使い分け:広げる・伸ばす",
-      "note": "expand=中からふくらむ ／ extend=先へ伸ばす(期間・範囲) ／ spread=一面に広げる ／ stretch=引っぱって伸ばす ／ scatter=ばらまく ／ span=端から端まで渡る ／ widen=幅を横に広げる(差・道)",
+      "note": "expand=中からふくらむ ／ extend=先へ伸ばす(期間・範囲) ／ spread=一面に広げる ／ stretch=引っぱって伸ばす ／ scatter=ばらまく ／ span=端から端まで渡る ／ widen=幅を横に広げる(差・道) ／ strew=小さな物を床・地面一面にばらまいて散らかす(be strewn with)",
       "words": [
         "expand",
         "extend",
@@ -1137,7 +1137,8 @@
         "stretch",
         "scatter",
         "span",
-        "widen"
+        "widen",
+        "strew"
       ]
     },
     {
@@ -1342,7 +1343,7 @@
     },
     {
       "title": "使い分け:取り除く",
-      "note": "remove=取り去る ／ eliminate=締め出して完全になくす ／ rid A of B=AからBを取り除く ／ strip=はぎ取る ／ exclude=外に締め出す ／ omit=(うっかり・意図的に)抜かす ／ extract=引き抜く ／ expel=中にいた者を外へ押し出す(退学・追放) ／ banish=遠くへ追いやり戻らせない・(考えを)追い払う ／ eradicate=根っこから引き抜いて完全になくす ／ erase=こすって跡を残さず消す",
+      "note": "remove=取り去る ／ eliminate=締め出して完全になくす ／ rid A of B=AからBを取り除く ／ strip=はぎ取る ／ exclude=外に締め出す ／ omit=(うっかり・意図的に)抜かす ／ extract=引き抜く ／ expel=中にいた者を外へ押し出す(退学・追放) ／ banish=遠くへ追いやり戻らせない・(考えを)追い払う ／ eradicate=根っこから引き抜いて完全になくす ／ erase=こすって跡を残さず消す ／ dispel=たちこめた不安・疑い・俗説を追い散らして消す",
       "words": [
         "remove",
         "eliminate",
@@ -1354,7 +1355,8 @@
         "expel",
         "banish",
         "eradicate",
-        "erase"
+        "erase",
+        "dispel"
       ]
     },
     {
@@ -1686,13 +1688,14 @@
     },
     {
       "title": "使い分け:動機・衝動",
-      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り",
+      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim)",
       "words": [
         "motive",
         "incentive",
         "impulse",
         "stimulus",
-        "inducement"
+        "inducement",
+        "whim"
       ]
     },
     {
@@ -2109,13 +2112,14 @@
     },
     {
       "title": "使い分け:参加する",
-      "note": "participate in=活動に加わる ／ attend=出席する(他動詞) ／ engage in=携わる ／ enter=入る・参加する ／ enroll=名簿に名前を入れて入学・登録する",
+      "note": "participate in=活動に加わる ／ attend=出席する(他動詞) ／ engage in=携わる ／ enter=入る・参加する ／ enroll=名簿に名前を入れて入学・登録する ／ enlist=名簿に名前を入れて入隊する・協力者として引き入れる",
       "words": [
         "participate",
         "attend",
         "engage",
         "enter",
-        "enroll"
+        "enroll",
+        "enlist"
       ]
     },
     {
@@ -2612,10 +2616,12 @@
     },
     {
       "title": "使い分け:なまり・方言",
-      "note": "accent=発音・抑揚に出る音のくせ ／ dialect=語や文法までちがう土地のことば",
+      "note": "accent=発音・抑揚に出る音のくせ ／ dialect=語や文法までちがう土地のことば ／ jargon=職業・専門の仲間内だけで通じる、外にはわかりにくい用語 ／ slang=友達どうしのくだけた崩しことば(正式な場では使わない)",
       "words": [
         "accent",
-        "dialect"
+        "dialect",
+        "jargon",
+        "slang"
       ]
     },
     {
@@ -3029,11 +3035,14 @@
     },
     {
       "title": "使い分け:選挙",
-      "note": "vote=票を入れて意思を示す(行為) ／ elect=投票で代表を選び出す(結果) ／ nominate=名前を挙げて候補に推す",
+      "note": "vote=票を入れて意思を示す(行為) ／ elect=投票で代表を選び出す(結果) ／ nominate=名前を挙げて候補に推す ／ ballot=秘密の用紙を箱に入れる無記名の投票(secret ballot) ／ poll=人の頭数を数えて意見の割合をつかむ世論調査(opinion poll) ／ referendum=1つの問いを国民全員に差し戻して決める国民投票",
       "words": [
         "vote",
         "elect",
-        "nominate"
+        "nominate",
+        "ballot",
+        "poll",
+        "referendum"
       ]
     },
     {
@@ -3145,11 +3154,12 @@
     },
     {
       "title": "使い分け:傾ける・傾く",
-      "note": "tilt=片方を持ち上げてぐらっとかたむける(形勢を傾ける) ／ slant=形・向きそのものがななめ・話を一方に偏らせる ／ lean=体を寄せてもたれる・かたむく",
+      "note": "tilt=片方を持ち上げてぐらっとかたむける(形勢を傾ける) ／ slant=形・向きそのものがななめ・話を一方に偏らせる ／ lean=体を寄せてもたれる・かたむく ／ recline=背を後ろへ倒してゆったりもたれる(座席を倒す)",
       "words": [
         "tilt",
         "slant",
-        "lean"
+        "lean",
+        "recline"
       ]
     },
     {

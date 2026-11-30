@@ -1,0 +1,103 @@
+{
+  "word": "poll",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/poʊl/",
+  "core_image": {
+    "text": "人の頭を1つずつ数えて、みんなの考えをつかむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"75\" x2=\"62\" y2=\"70\"/><rect x=\"62\" y=\"60\" width=\"14\" height=\"20\"/><circle cx=\"120\" cy=\"100\" r=\"8\"/><line x1=\"120\" y1=\"108\" x2=\"120\" y2=\"140\"/><circle cx=\"150\" cy=\"100\" r=\"8\"/><line x1=\"150\" y1=\"108\" x2=\"150\" y2=\"140\"/><circle cx=\"180\" cy=\"100\" r=\"8\"/><line x1=\"180\" y1=\"108\" x2=\"180\" y2=\"140\"/><circle cx=\"210\" cy=\"100\" r=\"8\"/><line x1=\"210\" y1=\"108\" x2=\"210\" y2=\"140\"/><line x1=\"80\" y1=\"70\" x2=\"200\" y2=\"85\" stroke-dasharray=\"5 5\"/><polyline points=\"193.5,80.3 200,85 192.6,87.9\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">頭数を数える</text></svg>"
+  },
+  "etymology": "中世英語 polle(頭)→ 頭を数える → 人々の意見を数える世論調査/投票(数)/(選挙で)票を得る・(人に)意見を聞く",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a survey in which people are asked their opinions; the process of voting in an election."
+    },
+    {
+      "pos": "動詞",
+      "text": "to ask a large number of people their opinion; to receive a number of votes."
+    }
+  ],
+  "cautions": [
+    "an opinion poll=世論調査。conduct / carry out a poll=調査を行う",
+    "the polls=投票(所)。go to the polls=投票に行く",
+    "動詞 poll A=A に意見を聞く/poll 40% of the vote=得票率40%を得る",
+    "survey=全体を見わたす広い調査/poll=人の数を数えて意見の割合を出す調査"
+  ],
+  "patterns": [
+    {
+      "form": "an opinion poll",
+      "meaning": "世論調査"
+    },
+    {
+      "form": "conduct a poll",
+      "meaning": "世論調査を行う"
+    },
+    {
+      "form": "A poll shows that ~",
+      "meaning": "調査によると〜"
+    },
+    {
+      "form": "go to the polls",
+      "meaning": "投票に行く"
+    },
+    {
+      "form": "poll A on B",
+      "meaning": "B について A に意見を聞く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "世論調査",
+      "en": "A recent poll shows that most people support the new law.",
+      "ja": "最近の世論調査によると、ほとんどの人が新しい法律を支持している。"
+    },
+    {
+      "source": "original",
+      "label": "行う",
+      "en": "The newspaper conducted a poll of 2,000 voters.",
+      "ja": "その新聞は有権者2,000人に世論調査を行った。"
+    },
+    {
+      "source": "original",
+      "label": "投票所",
+      "en": "Voters will go to the polls next Sunday.",
+      "ja": "有権者は次の日曜日に投票に行く。"
+    },
+    {
+      "source": "original",
+      "label": "意見を聞く",
+      "en": "We polled our classmates on where to go for the school trip.",
+      "ja": "修学旅行の行き先についてクラスの皆に意見を聞いた。"
+    },
+    {
+      "source": "original",
+      "label": "得票",
+      "en": "The party polled only ten percent of the vote.",
+      "ja": "その党は10%しか得票できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "survey とのちがい",
+      "en": "The survey looked at how people live, while the poll simply asked who they would vote for.",
+      "ja": "その調査は人々の暮らしぶりを広く見たが、世論調査はだれに投票するかを聞いただけだった。"
+    }
+  ],
+  "check_points": [
+    "an opinion poll の意味を言えるか",
+    "go to the polls の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・グラフ問題で opinion poll が頻出。A poll shows that 〜 の型で読めるように。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 2959
+    }
+  ]
+}
