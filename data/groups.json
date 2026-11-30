@@ -1886,13 +1886,15 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない)",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ",
       "words": [
         "permanent",
         "eternal",
         "perpetual",
         "temporary",
-        "transient"
+        "transient",
+        "tentative",
+        "provisional"
       ]
     },
     {
@@ -2444,13 +2446,17 @@
     },
     {
       "title": "使い分け:頻度",
-      "note": "frequent=間をあけず何度も ／ regular=決まった間かくで定期的に ／ occasional=ときどきぽつりぽつり ／ rare=まばらでめったにない ／ seldom=めったに〜ない(否定語)",
+      "note": "frequent=間をあけず何度も ／ regular=決まった間かくで定期的に ／ occasional=ときどきぽつりぽつり ／ rare=まばらでめったにない ／ seldom=めったに〜ない(否定語) ／ chronic=悪いものが長く居すわって去らない(慢性の) ／ sporadic=種をまいたように不規則にぽつりぽつり ／ intermittent=止まってはまたつく、とぎれとぎれ ／ incessant=一度もやまずうんざりするほど続く",
       "words": [
         "frequent",
         "regular",
         "occasional",
         "rare",
-        "seldom"
+        "seldom",
+        "chronic",
+        "sporadic",
+        "intermittent",
+        "incessant"
       ]
     },
     {
@@ -4602,6 +4608,16 @@
         "commotion",
         "upheaval",
         "havoc"
+      ]
+    },
+    {
+      "title": "使い分け:話し方・筋道",
+      "note": "fluent=つかえずに水のように流れ出る ／ eloquent=ことばの力で聞く人の心を動かす ／ articulate=考えを一つずつ区切ってはっきり形にする ／ coherent=部分どうしがくっつき合い筋が通る",
+      "words": [
+        "fluent",
+        "eloquent",
+        "articulate",
+        "coherent"
       ]
     },
     {
