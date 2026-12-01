@@ -1,0 +1,94 @@
+{
+  "word": "validate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈvælɪdeɪt/",
+  "core_image": {
+    "text": "正しい・有効だと、公式にはんこを押す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"30\" width=\"70\" height=\"95\"/><line x1=\"82\" y1=\"48\" x2=\"128\" y2=\"48\"/><line x1=\"82\" y1=\"62\" x2=\"128\" y2=\"62\"/><line x1=\"82\" y1=\"76\" x2=\"118\" y2=\"76\"/><circle cx=\"150\" cy=\"104\" r=\"18\"/><polyline points=\"141,104 148,112 160,96\"/></g><text x=\"195\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">正しいと認める</text></svg>"
+  },
+  "etymology": "valid(力がある・有効な。value=価値、avail と同じ根)+ ate(〜にする)→ 有効にする → 正しいと証明する・(公式に)認める/(人の気持ちを)認める",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to prove that something is true or correct; to make something officially acceptable."
+    }
+  ],
+  "cautions": [
+    "結果・理論が正しいことを確かめる:validate a theory / the results",
+    "書類・チケットを公式に有効にする:validate a ticket",
+    "人の気持ちを認める:validate her feelings(否定せず「そう感じて当然」と受け止める)",
+    "形容詞 valid=有効な・妥当な(a valid passport / a valid argument)、反対は invalid"
+  ],
+  "patterns": [
+    {
+      "form": "validate a theory",
+      "meaning": "理論の正しさを証明する"
+    },
+    {
+      "form": "validate a ticket",
+      "meaning": "切符を有効にする"
+    },
+    {
+      "form": "validate A's feelings",
+      "meaning": "A の気持ちを認める"
+    },
+    {
+      "form": "valid",
+      "meaning": "有効な・妥当な"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "理論",
+      "en": "The experiment validated the new theory.",
+      "ja": "その実験で新しい理論の正しさが確かめられた。"
+    },
+    {
+      "source": "original",
+      "label": "結果",
+      "en": "The results need to be validated by other researchers.",
+      "ja": "その結果はほかの研究者に検証される必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "切符",
+      "en": "Please validate your ticket before getting on the train.",
+      "ja": "電車に乗る前に切符に刻印してください。"
+    },
+    {
+      "source": "original",
+      "label": "気持ち",
+      "en": "A good friend validates your feelings instead of judging you.",
+      "ja": "よい友だちは、あなたを裁かずに気持ちを受け止めてくれる。"
+    },
+    {
+      "source": "original",
+      "label": "valid(形容詞)",
+      "en": "Is your passport still valid?",
+      "ja": "パスポートはまだ有効ですか。"
+    },
+    {
+      "source": "original",
+      "label": "invalid",
+      "en": "The contract was declared invalid.",
+      "ja": "その契約は無効と宣言された。"
+    }
+  ],
+  "check_points": [
+    "valid / invalid の意味を言えるか",
+    "validate の3つの使い方(理論・書類・気持ち)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "科学の長文で「検証する」として出る。valid(有効な・妥当な)は最頻出。verify / confirm との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3027
+    }
+  ]
+}

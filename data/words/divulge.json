@@ -1,0 +1,94 @@
+{
+  "word": "divulge",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/daɪˈvʌldʒ/",
+  "core_image": {
+    "text": "しまっておくべき秘密を、世間にもらす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"90\" width=\"40\" height=\"40\"/><line x1=\"70\" y1=\"90\" x2=\"84\" y2=\"74\"/><line x1=\"76\" y1=\"100\" x2=\"155\" y2=\"92\"/><polyline points=\"147.6,88.9 155,92 148.4,96.5\"/><line x1=\"76\" y1=\"92\" x2=\"150\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"142,59.3 150,60 145.1,66.3\"/><circle cx=\"170\" cy=\"75\" r=\"8\"/><line x1=\"170\" y1=\"83\" x2=\"170\" y2=\"112\"/><line x1=\"170\" y1=\"112\" x2=\"162\" y2=\"140\"/><line x1=\"170\" y1=\"112\" x2=\"178\" y2=\"140\"/><circle cx=\"205\" cy=\"75\" r=\"8\"/><line x1=\"205\" y1=\"83\" x2=\"205\" y2=\"112\"/><line x1=\"205\" y1=\"112\" x2=\"197\" y2=\"140\"/><line x1=\"205\" y1=\"112\" x2=\"213\" y2=\"140\"/></g><text x=\"45\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">秘密</text><text x=\"195\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">世間へもらす</text></svg>"
+  },
+  "etymology": "di(dis=あちこちへ) + vulg(民衆。vulgar=下品な(民衆の) と同じ根)→ 民衆の間に広める → (秘密を)もらす・漏洩する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give someone information that should be secret."
+    }
+  ],
+  "cautions": [
+    "divulge A (to B)=A(秘密)を(B に)もらす。目的語は secret / information / details など",
+    "reveal=おおいを取って見せる(広い)/disclose=公に発表する/divulge=言ってはいけない秘密をもらす",
+    "refuse to divulge A=A を明かすのを拒む(よく出る型)",
+    "leak=(情報を)リークする(くだけた語)"
+  ],
+  "patterns": [
+    {
+      "form": "divulge A to B",
+      "meaning": "A を B にもらす"
+    },
+    {
+      "form": "refuse to divulge A",
+      "meaning": "A を明かすのを拒む"
+    },
+    {
+      "form": "divulge a secret",
+      "meaning": "秘密をもらす"
+    },
+    {
+      "form": "divulge details",
+      "meaning": "詳細を明かす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "秘密",
+      "en": "He promised never to divulge the secret to anyone.",
+      "ja": "彼はその秘密をだれにももらさないと約束した。"
+    },
+    {
+      "source": "original",
+      "label": "refuse",
+      "en": "The company refused to divulge how much it had paid.",
+      "ja": "会社はいくら払ったかを明かすのを拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "情報源",
+      "en": "Journalists must not divulge their sources.",
+      "ja": "記者は情報源を明かしてはならない。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "She accidentally divulged the surprise plan to her friend.",
+      "ja": "彼女はうっかり友だちにサプライズの計画をもらしてしまった。"
+    },
+    {
+      "source": "original",
+      "label": "個人情報",
+      "en": "Never divulge your password, even to people you trust.",
+      "ja": "信頼できる人にもパスワードは決して教えてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "disclose との対比",
+      "en": "The firm disclosed its profits but would not divulge any details of the deal.",
+      "ja": "その会社は利益を公表したが、取引の詳細は一切明かさなかった。"
+    }
+  ],
+  "check_points": [
+    "reveal / disclose とのちがいを言えるか",
+    "refuse to divulge A の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "同意語問題で reveal / disclose との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3023
+    }
+  ]
+}

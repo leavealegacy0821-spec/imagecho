@@ -120,7 +120,7 @@
     },
     {
       "title": "使い分け:示す・明かす",
-      "note": "show=見せる(最も広い) ／ indicate=指で指すように示す ／ imply=言葉の奥にふくませる ／ suggest=それとなく示す ／ reveal=おおいを取って明かす ／ disclose=隠していた情報を公にする ／ expose=おおいをはがしてさらす ／ allude=名前を出さず遠まわしにふれる ／ hint=答えは言わず指先でちょんと示して気づかせる ／ insinuate=くねくね入りこむように、いやなことを遠まわしに言う",
+      "note": "show=見せる(最も広い) ／ indicate=指で指すように示す ／ imply=言葉の奥にふくませる ／ suggest=それとなく示す ／ reveal=おおいを取って明かす ／ disclose=隠していた情報を公にする ／ expose=おおいをはがしてさらす ／ allude=名前を出さず遠まわしにふれる ／ hint=答えは言わず指先でちょんと示して気づかせる ／ insinuate=くねくね入りこむように、いやなことを遠まわしに言う ／ divulge=しまっておくべき秘密を世間にもらす ／ unveil=かけてあったベールを取り、新しいものを初めて人前に出す",
       "words": [
         "show",
         "indicate",
@@ -132,7 +132,9 @@
         "demonstrate",
         "allude",
         "hint",
-        "insinuate"
+        "insinuate",
+        "divulge",
+        "unveil"
       ]
     },
     {
@@ -292,7 +294,7 @@
     },
     {
       "title": "使い分け:確かめる・確実にする",
-      "note": "confirm=正しいと裏づける ／ prove=証拠で正しさを示す ／ ensure=必ずそうなるようにする ／ assure=相手に請け合って安心させる ／ insure=保険をかける ／ guarantee=保証する ／ secure=しっかり確保する ／ verify=本当かどうか照らして確かめる ／ ascertain=手間をかけて調べ、事実をつきとめる",
+      "note": "confirm=正しいと裏づける ／ prove=証拠で正しさを示す ／ ensure=必ずそうなるようにする ／ assure=相手に請け合って安心させる ／ insure=保険をかける ／ guarantee=保証する ／ secure=しっかり確保する ／ verify=本当かどうか照らして確かめる ／ ascertain=手間をかけて調べ、事実をつきとめる ／ corroborate=別の証拠という柱を足して話を裏づける ／ substantiate=中身のない主張に証拠で中身をつめて立証する ／ validate=正しい・有効だと公式にはんこを押す",
       "words": [
         "confirm",
         "prove",
@@ -302,7 +304,10 @@
         "guarantee",
         "secure",
         "verify",
-        "ascertain"
+        "ascertain",
+        "corroborate",
+        "substantiate",
+        "validate"
       ]
     },
     {
@@ -4757,6 +4762,17 @@
         "eloquent",
         "articulate",
         "coherent"
+      ]
+    },
+    {
+      "title": "使い分け:口数・口の重さ",
+      "note": "talkative=言葉が次々あふれ出て止まらない(話し好き) ／ outspoken=思ったことを遠慮なく外へずばり言う ／ reserved=気持ちを内にとっておき表に出さない(控えめ) ／ reticent=言えることがあっても(その話題に)口を閉ざす ／ taciturn=性格としていつも口数が少ない(無口)",
+      "words": [
+        "talkative",
+        "outspoken",
+        "reserved",
+        "reticent",
+        "taciturn"
       ]
     },
     {

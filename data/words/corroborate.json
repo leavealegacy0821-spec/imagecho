@@ -1,0 +1,94 @@
+{
+  "word": "corroborate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kəˈrɑːbəreɪt/",
+  "core_image": {
+    "text": "もう1本の柱を足して、話をがっちり支える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"40\" width=\"120\" height=\"20\"/><rect x=\"80\" y=\"60\" width=\"16\" height=\"80\"/><rect x=\"144\" y=\"60\" width=\"16\" height=\"80\" stroke-dasharray=\"4 4\"/><line x1=\"214\" y1=\"100\" x2=\"166\" y2=\"100\"/><polyline points=\"173,103.8 166,100 173,96.2\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">証言</text><text x=\"205\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">別の証拠</text></svg>"
+  },
+  "etymology": "cor(com=いっしょに・強め) + robor(力。robust=頑丈な と同じ)→ さらに強くする → (別の証拠で)話を裏づける・確証する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to provide evidence or information that supports a statement or theory."
+    }
+  ],
+  "cautions": [
+    "目的語は statement / story / claim / evidence など「すでにある話」",
+    "confirm=正しいと確かめる(広い)/corroborate=別の証拠・証言を足して裏づける",
+    "There is no evidence to corroborate A=A を裏づける証拠はない(よく出る型)",
+    "名詞 corroboration=裏づけ"
+  ],
+  "patterns": [
+    {
+      "form": "corroborate a story",
+      "meaning": "話を裏づける"
+    },
+    {
+      "form": "evidence to corroborate A",
+      "meaning": "A を裏づける証拠"
+    },
+    {
+      "form": "be corroborated by A",
+      "meaning": "A によって裏づけられる"
+    },
+    {
+      "form": "corroboration",
+      "meaning": "裏づけ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "証言",
+      "en": "Two witnesses corroborated his story.",
+      "ja": "2人の目撃者が彼の話を裏づけた。"
+    },
+    {
+      "source": "original",
+      "label": "no evidence",
+      "en": "There was no evidence to corroborate her claim.",
+      "ja": "彼女の主張を裏づける証拠はなかった。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The theory was later corroborated by new data.",
+      "ja": "その説は後に新しいデータで裏づけられた。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "Further studies are needed to corroborate these findings.",
+      "ja": "これらの結果を裏づけるには、さらなる研究が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "confirm との対比",
+      "en": "The test confirmed the result, and a second lab corroborated it.",
+      "ja": "検査で結果が確かめられ、別の研究所もそれを裏づけた。"
+    },
+    {
+      "source": "original",
+      "label": "corroboration(名詞)",
+      "en": "The police are seeking corroboration of his alibi.",
+      "ja": "警察は彼のアリバイの裏づけを求めている。"
+    }
+  ],
+  "check_points": [
+    "confirm とのちがい(別の証拠を足す)を言えるか",
+    "robust との語源のつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論説・科学の長文で出る。confirm / support / back up との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3025
+    }
+  ]
+}

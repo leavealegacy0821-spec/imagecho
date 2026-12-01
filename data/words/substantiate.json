@@ -1,0 +1,94 @@
+{
+  "word": "substantiate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/səbˈstænʃieɪt/",
+  "core_image": {
+    "text": "中身のない主張に、証拠で中身をつめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"60\" cy=\"50\" rx=\"35\" ry=\"18\" stroke-dasharray=\"4 4\"/><line x1=\"98\" y1=\"62\" x2=\"148\" y2=\"98\"/><polyline points=\"144.5,90.8 148,98 140.1,97\"/><rect x=\"150\" y=\"100\" width=\"60\" height=\"40\"/><line x1=\"160\" y1=\"112\" x2=\"200\" y2=\"112\"/><line x1=\"160\" y1=\"124\" x2=\"200\" y2=\"124\"/></g><text x=\"60\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">主張</text><text x=\"180\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">証拠で中身を</text></svg>"
+  },
+  "etymology": "substance(sub=下に + stance=立つもの → 中身・実体) + ate(〜にする)→ 実体のあるものにする → (主張・訴えを)証拠で立証する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to provide facts or evidence to show that something is true."
+    }
+  ],
+  "cautions": [
+    "目的語は claim / allegation / accusation など「まだ証明されていない主張」",
+    "corroborate=別の証拠で話を裏づける/substantiate=証拠を出して主張を立証する",
+    "unsubstantiated=根拠のない(an unsubstantiated rumor=根拠のないうわさ)",
+    "substance=中身・実質/substantial=かなりの・実質的な、と同じ仲間"
+  ],
+  "patterns": [
+    {
+      "form": "substantiate a claim",
+      "meaning": "主張を立証する"
+    },
+    {
+      "form": "fail to substantiate A",
+      "meaning": "A を立証できない"
+    },
+    {
+      "form": "unsubstantiated",
+      "meaning": "根拠のない"
+    },
+    {
+      "form": "substance",
+      "meaning": "中身・実質"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "主張",
+      "en": "He could not substantiate his claim that the money had been stolen.",
+      "ja": "彼はお金が盗まれたという主張を立証できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "You need data to substantiate your argument.",
+      "ja": "あなたの議論を立証するにはデータが必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "unsubstantiated",
+      "en": "The report was based on unsubstantiated rumors.",
+      "ja": "その報道は根拠のないうわさにもとづいていた。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The prosecutor failed to substantiate the charges.",
+      "ja": "検察は起訴内容を立証できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "corroborate との対比",
+      "en": "She substantiated her claim with documents, and a witness corroborated it.",
+      "ja": "彼女は書類で主張を立証し、目撃者もそれを裏づけた。"
+    },
+    {
+      "source": "original",
+      "label": "substance(関連語)",
+      "en": "His speech sounded good but had little substance.",
+      "ja": "彼の演説は聞こえはよかったが、中身がほとんどなかった。"
+    }
+  ],
+  "check_points": [
+    "unsubstantiated の意味を言えるか",
+    "substance・substantial とのつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論説文の「主張を裏づける」で出る。prove / support との言いかえ、unsubstantiated に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3026
+    }
+  ]
+}
