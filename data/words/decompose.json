@@ -1,0 +1,94 @@
+{
+  "word": "decompose",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌdiːkəmˈpoʊz/",
+  "core_image": {
+    "text": "ひとまとまりを、もとの小さな部品にばらす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"100\" r=\"30\"/><line x1=\"100\" y1=\"100\" x2=\"140\" y2=\"100\"/><polyline points=\"133,96.2 140,100 133,103.8\"/><circle cx=\"160\" cy=\"80\" r=\"6\"/><circle cx=\"190\" cy=\"94\" r=\"6\"/><circle cx=\"172\" cy=\"118\" r=\"6\"/><circle cx=\"204\" cy=\"126\" r=\"6\"/><circle cx=\"156\" cy=\"132\" r=\"6\"/><circle cx=\"208\" cy=\"72\" r=\"6\"/></g><text x=\"60\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まとまり</text><text x=\"185\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらばら</text></svg>"
+  },
+  "etymology": "de(逆に)+ compose(組み立てる) → 組み立てを逆にする → 成分に分解する → (死んだ生き物が微生物で)分解される・腐る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be slowly destroyed and broken down by natural processes; to separate something into smaller parts."
+    }
+  ],
+  "cautions": [
+    "自動詞「(自然に)分解される・腐る」(Leaves decompose.)と、他動詞「分解する」(decompose A into B)",
+    "decay=だんだん朽ちる/rot=腐ってぐずぐずになる/decompose=(微生物などで)分解されて土に返る",
+    "名詞 decomposition=分解・腐敗、decomposer=分解者(生物の授業の語)",
+    "compose(組み立てる)の反対と考えると覚えやすい"
+  ],
+  "patterns": [
+    {
+      "form": "decompose",
+      "meaning": "分解される・腐る"
+    },
+    {
+      "form": "decompose A into B",
+      "meaning": "AをBに分解する"
+    },
+    {
+      "form": "decomposition",
+      "meaning": "分解・腐敗"
+    },
+    {
+      "form": "decomposer",
+      "meaning": "分解者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "分解される",
+      "en": "Fallen leaves decompose and enrich the soil.",
+      "ja": "落ち葉は分解されて土を豊かにする。"
+    },
+    {
+      "source": "original",
+      "label": "プラスチック",
+      "en": "Plastic bags take hundreds of years to decompose.",
+      "ja": "ビニール袋は分解されるのに何百年もかかる。"
+    },
+    {
+      "source": "original",
+      "label": "分解する(他動詞)",
+      "en": "Light can be decomposed into different colors.",
+      "ja": "光はさまざまな色に分けることができる。"
+    },
+    {
+      "source": "original",
+      "label": "decomposer",
+      "en": "Bacteria and fungi act as decomposers in nature.",
+      "ja": "細菌や菌類は自然界で分解者の役目をする。"
+    },
+    {
+      "source": "original",
+      "label": "decomposition",
+      "en": "The rate of decomposition depends on temperature.",
+      "ja": "分解の速さは温度によって変わる。"
+    },
+    {
+      "source": "original",
+      "label": "compose との対比",
+      "en": "Water is composed of hydrogen and oxygen, and it can be decomposed into them.",
+      "ja": "水は水素と酸素でできていて、それらに分解することができる。"
+    }
+  ],
+  "check_points": [
+    "decay・rot との違いを言えるか",
+    "decompose A into B の形を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "環境・生物の長文で頻出(decompose・decomposer)。プラスチックごみの話題で特に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3085
+    }
+  ]
+}

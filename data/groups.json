@@ -109,13 +109,15 @@
     },
     {
       "title": "使い分け:縮める・要約する",
-      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む",
+      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす",
       "words": [
         "summarize",
         "condense",
         "compress",
         "abbreviate",
-        "shrink"
+        "shrink",
+        "abridge",
+        "truncate"
       ]
     },
     {
@@ -1103,7 +1105,7 @@
     },
     {
       "title": "使い分け:減る・弱まる",
-      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞)",
+      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞) ／ decompose=まとまりが微生物などで小さな成分に分解される・腐る",
       "words": [
         "decrease",
         "reduce",
@@ -1127,7 +1129,8 @@
         "deflate",
         "dilute",
         "ebb",
-        "recede"
+        "recede",
+        "decompose"
       ]
     },
     {
@@ -1444,7 +1447,7 @@
     },
     {
       "title": "使い分け:遅らせる・延ばす",
-      "note": "delay=予定より遅らせる ／ postpone=後の日に延期する ／ suspend=一時停止する(つるしておく) ／ prolong=長引かせる ／ linger=ぐずぐず残る ／ hesitate=ためらう ／ defer=決定・支払いなどを正式に先へ運んでおく(defer to A=Aにゆだねる) ／ dawdle=寄り道しながらのろのろ時間をかける ／ procrastinate=やるべきことを嫌がって明日へ明日へと先のばし",
+      "note": "delay=予定より遅らせる ／ postpone=後の日に延期する ／ suspend=一時停止する(つるしておく) ／ prolong=長引かせる ／ linger=ぐずぐず残る ／ hesitate=ためらう ／ defer=決定・支払いなどを正式に先へ運んでおく(defer to A=Aにゆだねる) ／ dawdle=寄り道しながらのろのろ時間をかける ／ procrastinate=やるべきことを嫌がって明日へ明日へと先のばし ／ protract=前へ引っぱって(悪いことを)だらだら長引かせる",
       "words": [
         "delay",
         "postpone",
@@ -1455,7 +1458,8 @@
         "await",
         "defer",
         "dawdle",
-        "procrastinate"
+        "procrastinate",
+        "protract"
       ]
     },
     {
@@ -3203,7 +3207,7 @@
     },
     {
       "title": "使い分け:触れる・たたく",
-      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる",
+      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も)",
       "words": [
         "touch",
         "stroke",
@@ -3221,7 +3225,9 @@
         "smash",
         "bump",
         "nudge",
-        "tickle"
+        "tickle",
+        "scrape",
+        "graze"
       ]
     },
     {
@@ -3300,7 +3306,7 @@
     },
     {
       "title": "使い分け:水の動き",
-      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没)",
+      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す",
       "words": [
         "soak",
         "drip",
@@ -3321,7 +3327,8 @@
         "drench",
         "saturate",
         "moisten",
-        "submerge"
+        "submerge",
+        "spout"
       ]
     },
     {
@@ -3358,12 +3365,14 @@
     },
     {
       "title": "使い分け:凍る・とける・煮える",
-      "note": "freeze=冷えてかちかちに固まる(froze ／ frozen) ／ melt=熱で固体がとろりととける ／ dissolve=液体の中にとけこむ ／ boil=ぐつぐつ煮え立つ・ゆでる",
+      "note": "freeze=冷えてかちかちに固まる(froze ／ frozen) ／ melt=熱で固体がとろりととける ／ dissolve=液体の中にとけこむ ／ boil=ぐつぐつ煮え立つ・ゆでる ／ solidify=流れていたものが固まって形をもつ(立場を固める も) ／ thaw=凍ったものがゆるんでとける・解凍(関係の雪どけ も)",
       "words": [
         "freeze",
         "melt",
         "dissolve",
-        "boil"
+        "boil",
+        "solidify",
+        "thaw"
       ]
     },
     {
@@ -4686,7 +4695,7 @@
     },
     {
       "title": "使い分け:広める・広がる",
-      "note": "spread=一面に広げる・広がる(ふつうの語) ／ disseminate=種をまくように情報をあちこちへ広める ／ propagate=挿し木のように次々とふやして(思想を)広げる ／ circulate=輪をえがいて人から人へ回って出回る ／ diffuse=一点から四方へうすく散らばって広がる ／ disperse=集まっていたものをばらばらに散らして消す ／ radiate=中心から輻のように四方へ放つ ／ broadcast=広く投げて一度に大勢へ届ける(放送)",
+      "note": "spread=一面に広げる・広がる(ふつうの語) ／ disseminate=種をまくように情報をあちこちへ広める ／ propagate=挿し木のように次々とふやして(思想を)広げる ／ circulate=輪をえがいて人から人へ回って出回る ／ diffuse=一点から四方へうすく散らばって広がる ／ disperse=集まっていたものをばらばらに散らして消す ／ radiate=中心から輻のように四方へ放つ ／ broadcast=広く投げて一度に大勢へ届ける(放送) ／ emanate=源から(におい・光・気配が)静かにただよい出る(from とともに)",
       "words": [
         "spread",
         "disseminate",
@@ -4695,7 +4704,8 @@
         "diffuse",
         "disperse",
         "radiate",
-        "broadcast"
+        "broadcast",
+        "emanate"
       ]
     },
     {

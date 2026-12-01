@@ -1,0 +1,94 @@
+{
+  "word": "truncate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈtrʌŋkeɪt/",
+  "core_image": {
+    "text": "てっぺんや端を、すぱっと切り落とす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"60,140 180,140 150,70 90,70\"/><polyline points=\"90,70 120,20 150,70\" stroke-dasharray=\"4 4\"/><line x1=\"70\" y1=\"70\" x2=\"170\" y2=\"70\"/></g><text x=\"195\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切り落とす</text><text x=\"120\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">残り</text></svg>"
+  },
+  "etymology": "ラテン語 truncare(切って短くする。trunk=幹 と同じ根) → 枝やてっぺんを切り落とす → (文章・話・データを)途中でぶつっと切って短くする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something shorter by cutting off the top or end."
+    }
+  ],
+  "cautions": [
+    "多くは受け身・形容詞で使う:be truncated / a truncated version=途中で切られた版",
+    "abridge=中身を整えて短くする/truncate=途中でぶつっと切る(不自然に終わることが多い)",
+    "curtail=(予定・量を)途中で切りつめる と近い",
+    "a truncated cone=円錐台(てっぺんを切った円錐)"
+  ],
+  "patterns": [
+    {
+      "form": "be truncated",
+      "meaning": "途中で切られる"
+    },
+    {
+      "form": "a truncated version",
+      "meaning": "切りつめた版"
+    },
+    {
+      "form": "truncate A to B",
+      "meaning": "AをBまで切りつめる"
+    },
+    {
+      "form": "a truncated cone",
+      "meaning": "円錐台"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "途中で切る",
+      "en": "The interview was truncated because of a power failure.",
+      "ja": "停電のせいでインタビューは途中で打ち切られた。"
+    },
+    {
+      "source": "original",
+      "label": "文章",
+      "en": "The long title was truncated on the screen.",
+      "ja": "長い題名は画面上で途中までしか表示されなかった。"
+    },
+    {
+      "source": "original",
+      "label": "切りつめる",
+      "en": "The coach truncated the training session to thirty minutes.",
+      "ja": "コーチは練習を30分に切りつめた。"
+    },
+    {
+      "source": "original",
+      "label": "幹(trunk)と同じ根",
+      "en": "Strong winds truncated the top of the old tree.",
+      "ja": "強い風で古い木のてっぺんが折れて切れた。"
+    },
+    {
+      "source": "original",
+      "label": "abridge との違い",
+      "en": "The editor abridged the story carefully, but the TV version simply truncated it.",
+      "ja": "編集者は物語を丁寧に短くしたが、テレビ版は途中で切っただけだった。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "A truncated cone has two circular faces.",
+      "ja": "円錐台には円い面が2つある。"
+    }
+  ],
+  "check_points": [
+    "abridge との違いを言えるか",
+    "trunk(幹)とのつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be truncated(途中で切られる)の形で説明文に出る。curtail と並ぶ「切りつめる」の語。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3079
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "word": "graze",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ɡreɪz/",
+  "core_image": {
+    "text": "表面すれすれを、軽くかすめていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"80\" y=\"100\" width=\"80\" height=\"40\"/><line x1=\"20\" y1=\"97\" x2=\"220\" y2=\"97\" stroke-dasharray=\"5 5\"/><polyline points=\"213,93.2 220,97 213,100.8\"/></g><text x=\"120\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かすめる</text><text x=\"120\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">表面</text></svg>"
+  },
+  "etymology": "① grass(草)から → (牛・羊が)草を食べる ② 表面すれすれにふれて通る → かすめる・すりむく(②の成り立ちははっきりしない)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of animals) to eat grass in a field; to touch or scrape the surface of something lightly while passing."
+    },
+    {
+      "pos": "名詞",
+      "text": "a slight injury where the skin is scraped."
+    }
+  ],
+  "cautions": [
+    "意味が2つ:(牛・羊が)草を食べる/かすめる・すりむく",
+    "graze one’s knee=ひざをすりむく(scrape より軽い傷)",
+    "scrape=ガリガリ削る/graze=表面に軽くふれて通り過ぎる",
+    "草を食べる意味は自動詞:Cows are grazing in the field.(graze on A=Aを食べる)"
+  ],
+  "patterns": [
+    {
+      "form": "graze on A",
+      "meaning": "(動物が)Aを食べる"
+    },
+    {
+      "form": "graze in a field",
+      "meaning": "野原で草を食べる"
+    },
+    {
+      "form": "graze one’s knee",
+      "meaning": "ひざをすりむく"
+    },
+    {
+      "form": "A grazes B",
+      "meaning": "AがBをかすめる"
+    },
+    {
+      "form": "a graze",
+      "meaning": "かすり傷"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "草を食べる",
+      "en": "Sheep were grazing peacefully on the hill.",
+      "ja": "羊が丘でのんびり草を食べていた。"
+    },
+    {
+      "source": "original",
+      "label": "graze on",
+      "en": "Deer graze on grass and leaves.",
+      "ja": "シカは草や葉を食べる。"
+    },
+    {
+      "source": "original",
+      "label": "かすめる",
+      "en": "The ball grazed the top of the net.",
+      "ja": "ボールはネットの上をかすめた。"
+    },
+    {
+      "source": "original",
+      "label": "すりむく",
+      "en": "I grazed my elbow when I fell off my bike.",
+      "ja": "自転車から落ちてひじをすりむいた。"
+    },
+    {
+      "source": "original",
+      "label": "かすり傷(名詞)",
+      "en": "It’s only a graze; it will heal soon.",
+      "ja": "ただのかすり傷だから、すぐに治るよ。"
+    },
+    {
+      "source": "original",
+      "label": "scrape との違い",
+      "en": "The bullet only grazed his arm, but the fall scraped the skin off his leg.",
+      "ja": "弾は腕をかすめただけだったが、転んで脚の皮がすりむけた。"
+    }
+  ],
+  "check_points": [
+    "graze の2つの意味を言えるか",
+    "scrape との違いを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「(家畜が)草を食べる」の意味が狙われる。かすめる・すりむく との多義に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3084
+    }
+  ]
+}
