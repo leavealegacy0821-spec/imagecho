@@ -1,0 +1,99 @@
+{
+  "word": "delegate",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈdelɪɡeɪt/",
+  "core_image": {
+    "text": "自分の仕事や権限を、下の人に手渡して任せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"84\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"98\"/><rect x=\"96\" y=\"76\" width=\"24\" height=\"16\"/><line x1=\"122\" y1=\"84\" x2=\"150\" y2=\"84\"/><polyline points=\"143,80.2 150,84 143,87.8\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"156\" y2=\"82\"/><line x1=\"180\" y1=\"74\" x2=\"196\" y2=\"96\"/></g><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">任せた</text></svg>"
+  },
+  "etymology": "de-(離れて)+ legate(=leg 派遣する)→ 自分から離して送り出す → (権限・仕事を)任せる/(名詞)代表として送られた人=代表",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give part of your work, power, or authority to someone else."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person chosen to represent a group at a meeting."
+    }
+  ],
+  "cautions": [
+    "delegate A to B=AをBに任せる(to の後ろは人)",
+    "entrust=信頼して大事なものを預ける/delegate=上の人が自分の仕事・権限を下に任せる",
+    "名詞の delegate=(会議に派遣された)代表、delegation=代表団・委任",
+    "動詞と名詞で発音がちがう(-gate/-gət)"
+  ],
+  "patterns": [
+    {
+      "form": "delegate A to B",
+      "meaning": "AをBに任せる"
+    },
+    {
+      "form": "delegate authority / responsibility",
+      "meaning": "権限・責任を委ねる"
+    },
+    {
+      "form": "learn to delegate",
+      "meaning": "人に任せることを覚える"
+    },
+    {
+      "form": "a delegate to the conference",
+      "meaning": "会議への代表"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "delegate A to B",
+      "en": "The manager delegated the task to her assistant.",
+      "ja": "部長はその仕事をアシスタントに任せた。"
+    },
+    {
+      "source": "original",
+      "label": "権限",
+      "en": "A good leader knows how to delegate authority.",
+      "ja": "よいリーダーは権限の任せ方を知っている。"
+    },
+    {
+      "source": "original",
+      "label": "目的語なし",
+      "en": "You can't do everything yourself; you need to delegate.",
+      "ja": "全部を自分でやることはできない。人に任せる必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞(代表)",
+      "en": "Delegates from forty countries attended the meeting.",
+      "ja": "40か国の代表がその会議に出席した。"
+    },
+    {
+      "source": "original",
+      "label": "delegation",
+      "en": "A Japanese delegation visited the United Nations.",
+      "ja": "日本の代表団が国連を訪れた。"
+    },
+    {
+      "source": "original",
+      "label": "entrust との比較",
+      "en": "He entrusted his savings to the bank and delegated the paperwork to his son.",
+      "ja": "彼は貯金を銀行に預け、書類仕事は息子に任せた。"
+    }
+  ],
+  "check_points": [
+    "delegate A to B の形を言えるか",
+    "名詞「代表」の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "仕事・組織の長文で出る。名詞「代表(団)」の意味が語彙問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3072
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "execute",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈeksɪkjuːt/",
+  "core_image": {
+    "text": "決められた手順を、最後まで正確にやりとげる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"30\" cy=\"120\" r=\"6\"/><circle cx=\"90\" cy=\"100\" r=\"6\"/><circle cx=\"150\" cy=\"80\" r=\"6\"/><circle cx=\"210\" cy=\"60\" r=\"6\"/><line x1=\"36\" y1=\"118\" x2=\"84\" y2=\"102\"/><polyline points=\"76.1,100.6 84,102 78.6,107.9\"/><line x1=\"96\" y1=\"98\" x2=\"144\" y2=\"82\"/><polyline points=\"136.1,80.6 144,82 138.6,87.9\"/><line x1=\"156\" y1=\"78\" x2=\"204\" y2=\"62\"/><polyline points=\"196.1,60.6 204,62 198.6,67.9\"/><polyline points=\"202,40 210,52 222,30\"/></g><text x=\"70\" y=\"156\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手順どおり</text><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">完了</text></svg>"
+  },
+  "etymology": "ex-(外へ・最後まで)+ secu(=sequ 後について行く)→ 最後までついて行く → やりとげる・(命令を)実行する → (刑を最後まで行う)処刑する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to carry out a plan, order, or task; to kill someone as a legal punishment."
+    }
+  ],
+  "cautions": [
+    "実行する/処刑する の2つの意味。be executed は文脈で「処刑される」のことが多い",
+    "implement=決まった計画を導入する/execute=手順・命令を正確に最後までやりとげる/perform=務め・演技をこなす",
+    "名詞 execution=実行・処刑、executive=重役・行政の(実行する人・部門)",
+    "演技・技を「見事にやってのける」にも使う:execute a perfect jump"
+  ],
+  "patterns": [
+    {
+      "form": "execute a plan / an order",
+      "meaning": "計画・命令を実行する"
+    },
+    {
+      "form": "execute a program",
+      "meaning": "プログラムを実行する"
+    },
+    {
+      "form": "be executed for A",
+      "meaning": "Aの罪で処刑される"
+    },
+    {
+      "form": "perfectly executed",
+      "meaning": "見事にやってのけた"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "命令",
+      "en": "The soldiers executed the order without question.",
+      "ja": "兵士たちは疑問を持たずに命令を実行した。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The plan was well designed but poorly executed.",
+      "ja": "その計画はよく練られていたが、実行がまずかった。"
+    },
+    {
+      "source": "original",
+      "label": "処刑",
+      "en": "The king was executed in 1649.",
+      "ja": "その王は1649年に処刑された。"
+    },
+    {
+      "source": "original",
+      "label": "技",
+      "en": "She executed a perfect landing and won the gold medal.",
+      "ja": "彼女は完璧な着地を決めて金メダルを取った。"
+    },
+    {
+      "source": "original",
+      "label": "コンピュータ",
+      "en": "The computer executes each instruction in order.",
+      "ja": "コンピュータは命令を1つずつ順に実行する。"
+    },
+    {
+      "source": "original",
+      "label": "派生語",
+      "en": "The executive director decided on the new strategy.",
+      "ja": "その専務理事が新しい戦略を決めた。"
+    }
+  ],
+  "check_points": [
+    "「実行する」と「処刑する」の2つの意味を言えるか",
+    "executive の意味(重役・行政の)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「実行する」「処刑する」の文脈判断が狙われる。executive・execution の派生語も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3069
+    }
+  ]
+}

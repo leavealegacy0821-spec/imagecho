@@ -957,14 +957,15 @@
     },
     {
       "title": "使い分け:預ける・任せる",
-      "note": "entrust=信じて任せる ／ confide=秘密を打ち明ける・信頼する ／ trust=信頼する ／ deposit=置いて預ける ／ invest=(お金・時間を)注ぎ込む ／ commit=ゆだねる・約束する",
+      "note": "entrust=信じて任せる ／ confide=秘密を打ち明ける・信頼する ／ trust=信頼する ／ deposit=置いて預ける ／ invest=(お金・時間を)注ぎ込む ／ commit=ゆだねる・約束する ／ delegate=上の人が自分の仕事・権限を下の人に手渡して任せる",
       "words": [
         "entrust",
         "confide",
         "trust",
         "deposit",
         "invest",
-        "commit"
+        "commit",
+        "delegate"
       ]
     },
     {
@@ -1004,7 +1005,7 @@
     },
     {
       "title": "使い分け:集める・ためる",
-      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す",
+      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する)",
       "words": [
         "gather",
         "assemble",
@@ -1018,7 +1019,8 @@
         "garner",
         "convene",
         "muster",
-        "rally"
+        "rally",
+        "mobilize"
       ]
     },
     {
@@ -1864,7 +1866,7 @@
     },
     {
       "title": "使い分け:明らかな",
-      "note": "obvious=誰にでもすぐわかる ／ apparent=見たところ明らか(・見かけ上の) ／ evident=証拠があって明らか ／ clear=はっきりした ／ plain=飾りなく明白 ／ explicit=はっきり言葉にされた ／ manifest=表に出て明白 ／ distinct=はっきり区別できる",
+      "note": "obvious=誰にでもすぐわかる ／ apparent=見たところ明らか(・見かけ上の) ／ evident=証拠があって明らか ／ clear=はっきりした ／ plain=飾りなく明白 ／ explicit=はっきり言葉にされた ／ manifest=表に出て明白 ／ distinct=はっきり区別できる ／ tangible=実際にさわれるほど形・数字として確か(tangible results)",
       "words": [
         "obvious",
         "apparent",
@@ -1873,7 +1875,8 @@
         "plain",
         "explicit",
         "manifest",
-        "distinct"
+        "distinct",
+        "tangible"
       ]
     },
     {
@@ -2927,7 +2930,7 @@
     },
     {
       "title": "使い分け:まじめ・怠け・頑固",
-      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く",
+      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別)",
       "words": [
         "diligent",
         "careful",
@@ -2940,7 +2943,8 @@
         "obstinate",
         "hasty",
         "rash",
-        "impulsive"
+        "impulsive",
+        "negligent"
       ]
     },
     {
@@ -4352,13 +4356,14 @@
     },
     {
       "title": "使い分け:使う・利用する",
-      "note": "use=使う(いちばん広い) ／ utilize=手もとのものを役に立つように使いこなす(かたい語) ／ employ=方法・技術を用いる・人を雇う ／ apply=当てはめて使う ／ exploit=資源を開発して使う・人を食い物にする",
+      "note": "use=使う(いちばん広い) ／ utilize=手もとのものを役に立つように使いこなす(かたい語) ／ employ=方法・技術を用いる・人を雇う ／ apply=当てはめて使う ／ exploit=資源を開発して使う・人を食い物にする ／ wield=権力・道具を手に握って振るう(wield power)",
       "words": [
         "use",
         "utilize",
         "employ",
         "apply",
-        "exploit"
+        "exploit",
+        "wield"
       ]
     },
     {
@@ -4695,12 +4700,13 @@
     },
     {
       "title": "使い分け:広く行きわたった",
-      "note": "widespread=地図に広げたように範囲が広い(中立。支持にも被害にも) ／ prevalent=その時代・集団でほかより強く広まり、よく見られる(病気・考え) ／ ubiquitous=物がいつどこを見回してもある ／ rampant=悪いものが手に負えないほどはびこる",
+      "note": "widespread=地図に広げたように範囲が広い(中立。支持にも被害にも) ／ prevalent=その時代・集団でほかより強く広まり、よく見られる(病気・考え) ／ ubiquitous=物がいつどこを見回してもある ／ rampant=悪いものが手に負えないほどはびこる ／ pervasive=社会・組織の中にしみこんですみずみまで行きわたる(影響・雰囲気)",
       "words": [
         "widespread",
         "prevalent",
         "ubiquitous",
-        "rampant"
+        "rampant",
+        "pervasive"
       ]
     },
     {
@@ -4860,6 +4866,26 @@
         "altruistic",
         "benevolent",
         "humanitarian"
+      ]
+    },
+    {
+      "title": "使い分け:実行する",
+      "note": "implement=紙の上の計画・政策を現場で動かし始める(実施・導入) ／ execute=決められた手順・命令を最後まで正確にやりとげる(処刑する も) ／ perform=務め・演技を最後まできちんとやりとげる ／ conduct=調査・実験を導いて進める ／ carry out=頭の中の計画を外へ運び出す(いちばん広く使える)",
+      "words": [
+        "implement",
+        "execute",
+        "perform",
+        "conduct",
+        "carry out"
+      ]
+    },
+    {
+      "title": "使い分け:生まれつきの・本来の",
+      "note": "innate=人・動物が生まれたときから体の中に持っている(能力・性質) ／ inherent=物・制度にもともとくっついていて切り離せない(危険・問題にも) ／ intrinsic=外からの値札ではなく、それ自体の中身にある(価値・動機。反対 extrinsic)",
+      "words": [
+        "innate",
+        "inherent",
+        "intrinsic"
       ]
     },
     {
