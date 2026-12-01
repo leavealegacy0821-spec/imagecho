@@ -1,0 +1,99 @@
+{
+  "word": "taint",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/teɪnt/",
+  "core_image": {
+    "text": "ほんの少し悪いものが混ざって、全体が汚れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"90,50 100,130 140,130 150,50\"/><line x1=\"94\" y1=\"74\" x2=\"146\" y2=\"74\"/><path d=\"M120 24 Q112 36 120 42 Q128 36 120 24\"/><line x1=\"120\" y1=\"46\" x2=\"120\" y2=\"70\"/><polyline points=\"123.8,63 120,70 116.2,63\"/><circle cx=\"114\" cy=\"90\" r=\"2\"/><circle cx=\"128\" cy=\"96\" r=\"2\"/><circle cx=\"108\" cy=\"108\" r=\"2\"/><circle cx=\"124\" cy=\"116\" r=\"2\"/><circle cx=\"134\" cy=\"84\" r=\"2\"/></g><text x=\"195\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一滴で汚れる</text></svg>"
+  },
+  "etymology": "古いフランス語 teint(染まった。tint=色合い と同じ「染める」の根)→ 悪いものに染まる → 汚染する・(評判・心を)汚す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to spoil or contaminate something by adding something bad; to damage the reputation of someone."
+    },
+    {
+      "pos": "名詞",
+      "text": "a trace of something bad that spoils something."
+    }
+  ],
+  "cautions": [
+    "食べ物・水の汚染にも、評判・名声を汚すのにも使う:tainted food / a tainted reputation",
+    "contaminate=有害物質で汚染する(具体的)/taint=少し混ざった悪いものが全体を汚す(比ゆに多い)",
+    "be tainted with / by A=Aで汚れている・Aに染まっている",
+    "名詞 a taint of A=Aの気配・汚れ(a taint of corruption=汚職のにおい)"
+  ],
+  "patterns": [
+    {
+      "form": "be tainted by A",
+      "meaning": "Aで汚される"
+    },
+    {
+      "form": "be tainted with A",
+      "meaning": "Aに染まっている"
+    },
+    {
+      "form": "tainted food",
+      "meaning": "汚染された食べ物"
+    },
+    {
+      "form": "a taint of A",
+      "meaning": "Aの気配・汚れ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "食べ物",
+      "en": "Several people got sick after eating tainted meat.",
+      "ja": "汚染された肉を食べて何人かが体調をくずした。"
+    },
+    {
+      "source": "original",
+      "label": "評判",
+      "en": "His reputation was tainted by the scandal.",
+      "ja": "彼の評判はその不祥事で汚された。"
+    },
+    {
+      "source": "original",
+      "label": "勝利",
+      "en": "The victory was tainted by accusations of cheating.",
+      "ja": "その勝利は不正の疑いで汚点がついた。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "The election was tainted with corruption.",
+      "ja": "その選挙は汚職にまみれていた。"
+    },
+    {
+      "source": "original",
+      "label": "contaminate との比較",
+      "en": "The river was contaminated by chemicals, and the company's image was tainted.",
+      "ja": "川は化学物質で汚染され、会社のイメージも汚された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "There was a taint of dishonesty in his explanation.",
+      "ja": "彼の説明には不誠実さのにおいがあった。"
+    }
+  ],
+  "check_points": [
+    "tainted reputation の意味を言えるか",
+    "contaminate とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「評判を汚す」の意味が出る。tainted の形容詞的な使い方に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3036
+    }
+  ]
+}

@@ -1496,7 +1496,7 @@
     },
     {
       "title": "使い分け:傷つける・損なう",
-      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded)",
+      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす",
       "words": [
         "hurt",
         "injure",
@@ -1506,7 +1506,22 @@
         "spoil",
         "ruin",
         "undermine",
-        "wound"
+        "wound",
+        "mar",
+        "deface",
+        "blemish",
+        "vandalize"
+      ]
+    },
+    {
+      "title": "使い分け:飾る",
+      "note": "decorate=場所や物に飾りを付けてにぎやかに見せる ／ adorn=美しいものを身や物に添えていっそう引き立てる ／ embellish=飾りを足して美しくする→話を盛って脚色する ／ ornament=見た目を飾るためだけの物(置物・装飾品) ／ garnish=料理の上にちょっと添えて見た目を仕上げる",
+      "words": [
+        "decorate",
+        "adorn",
+        "embellish",
+        "ornament",
+        "garnish"
       ]
     },
     {
@@ -2802,7 +2817,7 @@
     },
     {
       "title": "使い分け:よごす・むだにする",
-      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる",
+      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる",
       "words": [
         "pollution",
         "contaminate",
@@ -2811,7 +2826,8 @@
         "squander",
         "stain",
         "smear",
-        "tarnish"
+        "tarnish",
+        "taint"
       ]
     },
     {
