@@ -96,7 +96,7 @@
     },
     {
       "title": "使い分け:説明する",
-      "note": "explain=わかるように筋道を示す ／ describe=様子を言葉で描く ／ illustrate=例・図で示す ／ clarify=もやを晴らしてはっきりさせる ／ define=境界を決めて意味を定める ／ interpret=自分なりに読み解く ／ account for=理由を説明する",
+      "note": "explain=わかるように筋道を示す ／ describe=様子を言葉で描く ／ illustrate=例・図で示す ／ clarify=もやを晴らしてはっきりさせる ／ define=境界を決めて意味を定める ／ interpret=自分なりに読み解く ／ account for=理由を説明する ／ elucidate=こみ入ったところに光を当てて解き明かす(硬い) ／ expound=考えを外に並べて順々に長く説く(expound on A) ／ illuminate=光を当てて照らし出す・明らかにする",
       "words": [
         "explain",
         "describe",
@@ -104,7 +104,10 @@
         "clarify",
         "define",
         "interpret",
-        "account"
+        "account",
+        "elucidate",
+        "expound",
+        "illuminate"
       ]
     },
     {
@@ -2913,7 +2916,7 @@
     },
     {
       "title": "使い分け:内気・勇敢",
-      "note": "shy=人前で恥ずかしくて身を引く ／ ashamed=悪いことを恥じている ／ brave=怖さに負けず前へ踏み出す ／ bold=大胆に思い切る ／ courageous=こわくても心をふるい立たせる(courage) ／ daring=危険でも思いきってやってのける ／ coward=こわがってすぐ逃げるおくびょう者(cowardly=形容詞)",
+      "note": "shy=人前で恥ずかしくて身を引く ／ ashamed=悪いことを恥じている ／ brave=怖さに負けず前へ踏み出す ／ bold=大胆に思い切る ／ courageous=こわくても心をふるい立たせる(courage) ／ daring=危険でも思いきってやってのける ／ coward=こわがってすぐ逃げるおくびょう者(cowardly=形容詞) ／ valiant=強い相手にも力いっぱい立ち向かう勇ましさ(a valiant effort) ／ intrepid=未知の危険にもふるえず乗り込む(探検家) ／ audacious=周りが驚くほど大胆、度をこすとずうずうしい(audacity) ／ fearless=そもそも恐れを感じず平然としている ／ cowardly=小さなこわさにも背を向けて逃げる・卑怯な(形容詞)",
       "words": [
         "shy",
         "ashamed",
@@ -2921,7 +2924,12 @@
         "bold",
         "courageous",
         "daring",
-        "coward"
+        "coward",
+        "valiant",
+        "intrepid",
+        "audacious",
+        "fearless",
+        "cowardly"
       ]
     },
     {
@@ -2939,7 +2947,7 @@
     },
     {
       "title": "使い分け:まじめ・怠け・頑固",
-      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別)",
+      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A)",
       "words": [
         "diligent",
         "careful",
@@ -2953,7 +2961,8 @@
         "hasty",
         "rash",
         "impulsive",
-        "negligent"
+        "negligent",
+        "heedless"
       ]
     },
     {
@@ -2968,7 +2977,7 @@
     },
     {
       "title": "使い分け:注意深い・用心深い",
-      "note": "careful=気を配って、まちがいのないよう慎重に ／ cautious=危険がないか、一歩ずつ確かめて進む ／ wary=「あやしい」と身がまえて、目を離さない ／ vigilant=寝ずの番のように、ずっと目を光らせる ／ attentive=相手のほうへ心をぴんと向けている ／ meticulous=小さなところまで1つ残らず、きっちり気をくばる ／ thorough=端から端まで、すき間なく通しきる ／ conscientious=良心にてらして、手をぬかずにやりとげる ／ watchful=身近な人や物から目を離さず見守っている ／ beware=(動詞)この先の危険に気をつけよと身がまえる(Beware of A)",
+      "note": "careful=気を配って、まちがいのないよう慎重に ／ cautious=危険がないか、一歩ずつ確かめて進む ／ wary=「あやしい」と身がまえて、目を離さない ／ vigilant=寝ずの番のように、ずっと目を光らせる ／ attentive=相手のほうへ心をぴんと向けている ／ meticulous=小さなところまで1つ残らず、きっちり気をくばる ／ thorough=端から端まで、すき間なく通しきる ／ conscientious=良心にてらして、手をぬかずにやりとげる ／ watchful=身近な人や物から目を離さず見守っている ／ beware=(動詞)この先の危険に気をつけよと身がまえる(Beware of A) ／ scrupulous=良心にひっかかる点がないよう細心に(unscrupulous=悪どい)",
       "words": [
         "careful",
         "cautious",
@@ -2979,7 +2988,8 @@
         "thorough",
         "conscientious",
         "watchful",
-        "beware"
+        "beware",
+        "scrupulous"
       ]
     },
     {
