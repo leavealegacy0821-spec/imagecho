@@ -1,0 +1,99 @@
+{
+  "word": "hijack",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈhaɪdʒæk/",
+  "core_image": {
+    "text": "動いている乗り物をのっとり、行き先を変える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"95\" width=\"90\" height=\"35\"/><circle cx=\"60\" cy=\"134\" r=\"6\"/><circle cx=\"110\" cy=\"134\" r=\"6\"/><rect x=\"50\" y=\"102\" width=\"16\" height=\"12\"/><circle cx=\"112\" cy=\"106\" r=\"6\"/><line x1=\"112\" y1=\"112\" x2=\"112\" y2=\"126\"/><line x1=\"135\" y1=\"112\" x2=\"215\" y2=\"112\" stroke-dasharray=\"5 5\"/><polyline points=\"208,108.2 215,112 208,115.8\"/><line x1=\"135\" y1=\"100\" x2=\"196\" y2=\"62\"/><polyline points=\"188,62.5 196,62 192.1,69\"/></g><text x=\"85\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">のっとる</text><text x=\"196\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">行き先を変える</text></svg>"
+  },
+  "etymology": "(語源ははっきりしない)→ 走っている乗り物を力ずくで乗っ取る → (会話・計画・アカウントなどを)横取りして自分の目的に使う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take control of a vehicle, especially a plane, by force; to take control of something and use it for your own purposes."
+    },
+    {
+      "pos": "名詞",
+      "text": "an act of taking control of a vehicle by force."
+    }
+  ],
+  "cautions": [
+    "対象は乗り物(飛行機・バス・船)。人を連れ去るのは kidnap / abduct",
+    "比喩:hijack the meeting / conversation=会議・会話をのっとって自分の話にする",
+    "名詞 hijacker(乗っ取り犯)、hijacking(乗っ取り事件)",
+    "a hijacked plane=乗っ取られた飛行機(過去分詞で形容詞的に)"
+  ],
+  "patterns": [
+    {
+      "form": "hijack a plane / bus",
+      "meaning": "飛行機・バスを乗っ取る"
+    },
+    {
+      "form": "a hijacked plane",
+      "meaning": "乗っ取られた飛行機"
+    },
+    {
+      "form": "hijack a meeting / discussion",
+      "meaning": "会議・話し合いをのっとる"
+    },
+    {
+      "form": "an account is hijacked",
+      "meaning": "アカウントが乗っ取られる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "飛行機",
+      "en": "The plane was hijacked shortly after it took off.",
+      "ja": "その飛行機は離陸直後に乗っ取られた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The hijackers forced the pilot to fly to another country.",
+      "ja": "乗っ取り犯たちはパイロットに別の国へ飛ぶよう強要した。"
+    },
+    {
+      "source": "original",
+      "label": "バス",
+      "en": "A man with a knife hijacked a bus full of students.",
+      "ja": "ナイフを持った男が学生で満員のバスを乗っ取った。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "A few people hijacked the meeting to complain about parking.",
+      "ja": "数人が会議をのっとって駐車場の不満を言った。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "My email account was hijacked and used to send spam.",
+      "ja": "私のメールアカウントが乗っ取られ、迷惑メールの送信に使われた。"
+    },
+    {
+      "source": "original",
+      "label": "議論",
+      "en": "Don't let one loud voice hijack the whole discussion.",
+      "ja": "一人の大声に議論全体をのっとらせてはいけない。"
+    }
+  ],
+  "check_points": [
+    "kidnap とのちがい(乗り物)を言えるか",
+    "比喩の hijack the meeting の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュースや IT(アカウント乗っ取り)の長文で出る。比喩用法の意味に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3004
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "embezzle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪmˈbezəl/",
+  "core_image": {
+    "text": "預かっている金を、こっそり自分のものにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"90\" width=\"50\" height=\"50\"/><circle cx=\"55\" cy=\"115\" r=\"8\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"72\" x2=\"120\" y2=\"96\"/><circle cx=\"113\" cy=\"100\" r=\"4\"/><line x1=\"150\" y1=\"72\" x2=\"160\" y2=\"94\"/><path d=\"M152 90 h10 v10 h-10\"/><line x1=\"86\" y1=\"108\" x2=\"110\" y2=\"104\" stroke-dasharray=\"5 5\"/><polyline points=\"102.4,101.4 110,104 103.7,108.9\"/></g><text x=\"55\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">預かった金</text><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり</text></svg>"
+  },
+  "etymology": "アングロ・フランス語 enbesiler(持ち去る)→ 任されている物をかすめ取る → (公金・会社の金を)横領する/名詞 embezzlement",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to secretly take money that you are responsible for, such as money belonging to your employer."
+    }
+  ],
+  "cautions": [
+    "steal=人の物を取る/embezzle=自分が管理を任されている金を自分のものにする(横領)",
+    "型は embezzle A from B(B から A を横領する)",
+    "名詞 embezzlement(横領)。会計係・役員・公務員の犯罪として出る",
+    "misappropriate(不正流用する)とほぼ同じ意味の硬い語"
+  ],
+  "patterns": [
+    {
+      "form": "embezzle A",
+      "meaning": "A を横領する"
+    },
+    {
+      "form": "embezzle A from B",
+      "meaning": "B から A を横領する"
+    },
+    {
+      "form": "embezzle public funds",
+      "meaning": "公金を横領する"
+    },
+    {
+      "form": "embezzlement",
+      "meaning": "横領"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "from",
+      "en": "The accountant embezzled two million yen from the company.",
+      "ja": "その経理担当者は会社から200万円を横領した。"
+    },
+    {
+      "source": "original",
+      "label": "公金",
+      "en": "The mayor was accused of embezzling public funds.",
+      "ja": "市長は公金を横領したとして告発された。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The money had been embezzled over a period of five years.",
+      "ja": "その金は5年にわたって横領されていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He was sentenced to three years in prison for embezzlement.",
+      "ja": "彼は横領で懲役3年の判決を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "発覚",
+      "en": "The embezzlement was discovered during an audit.",
+      "ja": "その横領は会計監査で発覚した。"
+    },
+    {
+      "source": "original",
+      "label": "steal とのちがい",
+      "en": "A thief steals from strangers, but an embezzler steals from those who trust him.",
+      "ja": "泥棒は見知らぬ人から盗むが、横領する者は自分を信頼する人から盗む。"
+    }
+  ],
+  "check_points": [
+    "steal とのちがい(任された金)を言えるか",
+    "embezzle A from B の型を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・犯罪系の長文で出る。steal / misappropriate との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3006
+    }
+  ]
+}

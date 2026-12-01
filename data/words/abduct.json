@@ -1,0 +1,94 @@
+{
+  "word": "abduct",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/æbˈdʌkt/",
+  "core_image": {
+    "text": "力ずくで、もとの場所から引き離して連れ去る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"105\" width=\"40\" height=\"35\"/><polyline points=\"15,105 40,90 65,105\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"134\" y2=\"80\"/><line x1=\"180\" y1=\"72\" x2=\"136\" y2=\"80\"/><line x1=\"120\" y1=\"72\" x2=\"106\" y2=\"90\"/><line x1=\"180\" y1=\"72\" x2=\"196\" y2=\"90\"/><line x1=\"150\" y1=\"30\" x2=\"212\" y2=\"30\"/><polyline points=\"205,26.2 212,30 205,33.8\"/></g><text x=\"40\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もとの場所</text><text x=\"180\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引き離す</text></svg>"
+  },
+  "etymology": "ラテン語 ab-(離れて)+ ducere(導く)→ 引き離して連れていく → (力ずく・だましで)連れ去る・誘拐する/名詞 abduction。lead のイメージは produce, introduce, conduct と同じ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take someone away illegally, especially using force."
+    }
+  ],
+  "cautions": [
+    "kidnap=閉じこめて身代金などを求める/abduct=力ずくで連れ去ること自体に重点(報道・法律の硬い語)",
+    "be abducted from A=A から連れ去られる",
+    "名詞 abduction(誘拐・拉致)。alien abduction=宇宙人による誘拐",
+    "ab-=離れて(absent, abnormal)+ duct=導く(conduct, produce)と分けて覚える"
+  ],
+  "patterns": [
+    {
+      "form": "abduct A",
+      "meaning": "A を連れ去る"
+    },
+    {
+      "form": "be abducted from A",
+      "meaning": "A から連れ去られる"
+    },
+    {
+      "form": "be abducted by A",
+      "meaning": "A に連れ去られる"
+    },
+    {
+      "form": "abduction",
+      "meaning": "誘拐・拉致"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "from",
+      "en": "The girl was abducted from outside her school.",
+      "ja": "その少女は学校の外から連れ去られた。"
+    },
+    {
+      "source": "original",
+      "label": "by",
+      "en": "The journalist was abducted by armed men.",
+      "ja": "その記者は武装した男たちに連れ去られた。"
+    },
+    {
+      "source": "original",
+      "label": "能動",
+      "en": "The rebels abducted several aid workers.",
+      "ja": "反乱軍は数人の援助活動員を拉致した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The abduction of the child shocked the whole town.",
+      "ja": "その子の誘拐は町じゅうに衝撃を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "救出",
+      "en": "The police rescued the woman two days after she was abducted.",
+      "ja": "警察は女性が連れ去られた2日後に彼女を救出した。"
+    },
+    {
+      "source": "original",
+      "label": "連れ去る",
+      "en": "The kidnappers abducted the boy and later demanded a ransom.",
+      "ja": "誘拐犯は少年を連れ去り、後に身代金を要求した。"
+    }
+  ],
+  "check_points": [
+    "kidnap とのちがいを言えるか",
+    "ab- + duct の分け方を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・社会問題の長文で出る。kidnap / seize との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3003
+    }
+  ]
+}

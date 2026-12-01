@@ -1,0 +1,94 @@
+{
+  "word": "extort",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪkˈstɔːrt/",
+  "core_image": {
+    "text": "おどして、ねじり取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"56\" y2=\"56\"/><line x1=\"70\" y1=\"72\" x2=\"84\" y2=\"56\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"190\" y2=\"56\"/><circle cx=\"192\" cy=\"52\" r=\"4\"/><line x1=\"170\" y1=\"72\" x2=\"160\" y2=\"92\"/><circle cx=\"120\" cy=\"95\" r=\"9\"/><path d=\"M104 95 a16 16 0 1 1 8 14\"/><line x1=\"138\" y1=\"95\" x2=\"156\" y2=\"95\"/><polyline points=\"149,91.2 156,95 149,98.8\"/></g><text x=\"120\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ねじり取る</text><text x=\"196\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">おどす</text></svg>"
+  },
+  "etymology": "ラテン語 ex-(外へ)+ torquere(ねじる)→ ねじって絞り出す → (おどし・暴力で金・自白を)ゆすり取る/名詞 extortion。torture(拷問)、distort(ゆがめる)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to get money or information from someone by using force or threats."
+    }
+  ],
+  "cautions": [
+    "型は extort A from B(B から A をゆすり取る)。rob / deprive の B of A と逆",
+    "steal=こっそり取る/extort=相手を脅して自分から出させる",
+    "取る物は金だけでなく、自白・約束・情報も:extort a confession",
+    "名詞 extortion(ゆすり・恐喝)。torture・distort の tort=ねじる"
+  ],
+  "patterns": [
+    {
+      "form": "extort A from B",
+      "meaning": "B から A をゆすり取る"
+    },
+    {
+      "form": "extort money from A",
+      "meaning": "A から金を脅し取る"
+    },
+    {
+      "form": "extort a confession",
+      "meaning": "自白を無理やり引き出す"
+    },
+    {
+      "form": "extortion",
+      "meaning": "ゆすり・恐喝"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "from",
+      "en": "The gang extorted money from local shop owners.",
+      "ja": "その一味は地元の店主たちから金を脅し取っていた。"
+    },
+    {
+      "source": "original",
+      "label": "自白",
+      "en": "The police were accused of extorting a confession from the suspect.",
+      "ja": "警察は容疑者から自白を無理やり引き出したと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Large sums of money were extorted from the company.",
+      "ja": "その会社から多額の金がゆすり取られた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He was arrested on charges of extortion.",
+      "ja": "彼は恐喝の罪で逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "The hackers tried to extort payment by locking the files.",
+      "ja": "ハッカーたちはファイルを使えなくして金を脅し取ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "rob とのちがい",
+      "en": "They robbed him of his wallet; later they extorted more money from his family.",
+      "ja": "彼らは彼から財布を奪い、後に家族からさらに金を脅し取った。"
+    }
+  ],
+  "check_points": [
+    "extort A from B の型を言えるか",
+    "rob B of A との型のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "語法問題で extort A from B の前置詞が問われる。犯罪系の長文でも出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3005
+    }
+  ]
+}

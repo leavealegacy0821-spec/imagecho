@@ -1,0 +1,98 @@
+{
+  "word": "poach",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/poʊtʃ/",
+  "core_image": {
+    "text": "人の縄張りにこっそり入り、獲物を取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"90\" y2=\"88\"/><line x1=\"50\" y1=\"72\" x2=\"38\" y2=\"92\"/><line x1=\"100\" y1=\"105\" x2=\"100\" y2=\"140\"/><line x1=\"115\" y1=\"105\" x2=\"115\" y2=\"140\"/><line x1=\"130\" y1=\"105\" x2=\"130\" y2=\"140\"/><line x1=\"95\" y1=\"115\" x2=\"135\" y2=\"115\"/><line x1=\"95\" y1=\"130\" x2=\"135\" y2=\"130\"/><ellipse cx=\"185\" cy=\"128\" rx=\"14\" ry=\"9\"/><circle cx=\"200\" cy=\"118\" r=\"6\"/><line x1=\"198\" y1=\"112\" x2=\"195\" y2=\"100\"/><line x1=\"203\" y1=\"112\" x2=\"207\" y2=\"101\"/><line x1=\"96\" y1=\"90\" x2=\"166\" y2=\"116\" stroke-dasharray=\"5 5\"/><polyline points=\"160.8,110 166,116 158.1,117.2\"/></g><text x=\"50\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり取る</text><text x=\"180\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">人の縄張り</text></svg>"
+  },
+  "etymology": "他人の土地にこっそり入り込んで獲物を取る → 密猟する・密漁する → (他社・他チームの人材を)引き抜く/(考え・客を)横取りする。「卵を湯に落としてゆでる」poach は別の語",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to illegally catch or kill animals on someone else's land or in a protected area; to persuade someone to leave a company or team and join yours."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cook something such as an egg or fish gently in hot water."
+    }
+  ],
+  "cautions": [
+    "動物を「密猟する」:poach elephants for their ivory",
+    "人材を「引き抜く」:poach A from B(B から A を引き抜く)",
+    "名詞 poacher(密猟者)、poaching(密猟)。料理の poached egg(落とし卵)は別の語",
+    "steal=物を盗む/poach=他人の縄張りの獲物・人材・客をこっそり持っていく"
+  ],
+  "patterns": [
+    {
+      "form": "poach animals",
+      "meaning": "動物を密猟する"
+    },
+    {
+      "form": "poach A from B",
+      "meaning": "B から A(人材)を引き抜く"
+    },
+    {
+      "form": "a poacher",
+      "meaning": "密猟者"
+    },
+    {
+      "form": "poached eggs",
+      "meaning": "落とし卵(料理の poach)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "密猟",
+      "en": "Elephants are still poached for their ivory.",
+      "ja": "ゾウは今でも象牙目当てに密猟されている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The rangers caught two poachers in the national park.",
+      "ja": "監視員たちは国立公園で密猟者を2人捕まえた。"
+    },
+    {
+      "source": "original",
+      "label": "引き抜く",
+      "en": "The company poached several engineers from its rival.",
+      "ja": "その会社はライバル社から技術者を数人引き抜いた。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "Big clubs often poach talented young players from small teams.",
+      "ja": "大きなクラブはしばしば小さなチームから才能ある若手を引き抜く。"
+    },
+    {
+      "source": "original",
+      "label": "横取り",
+      "en": "He accused his colleague of poaching his ideas.",
+      "ja": "彼は同僚が自分のアイデアを横取りしたと非難した。"
+    },
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "For breakfast, I had two poached eggs on toast.",
+      "ja": "朝食にトーストにのせた落とし卵を2つ食べた。"
+    }
+  ],
+  "check_points": [
+    "「密猟する」と「引き抜く」の両方を言えるか",
+    "poach A from B の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・野生動物の長文で「密猟」として頻出。ビジネス文脈の「引き抜く」に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3007
+    }
+  ]
+}

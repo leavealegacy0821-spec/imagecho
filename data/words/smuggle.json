@@ -1,0 +1,98 @@
+{
+  "word": "smuggle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsmʌɡəl/",
+  "core_image": {
+    "text": "禁じられた物を、隠して境界の向こうへ運ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"60\" x2=\"120\" y2=\"72\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"92\"/><line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"112\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"132\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><rect x=\"84\" y=\"78\" width=\"14\" height=\"16\"/><line x1=\"80\" y1=\"72\" x2=\"92\" y2=\"84\"/><line x1=\"80\" y1=\"72\" x2=\"68\" y2=\"90\"/><line x1=\"104\" y1=\"100\" x2=\"168\" y2=\"100\"/><polyline points=\"161,96.2 168,100 161,103.8\"/></g><text x=\"120\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">国境</text><text x=\"190\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">隠して運ぶ</text></svg>"
+  },
+  "etymology": "低地ドイツ語 smuggeln(こっそり運ぶ)→ 禁制品を隠して国境を越えさせる → 密輸する → (規則で禁じられた物・人を)こっそり持ち込む・持ち出す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take goods or people into or out of a country illegally and secretly; to take something somewhere secretly."
+    }
+  ],
+  "cautions": [
+    "方向を前置詞で:smuggle A into B(B に密輸入する)/smuggle A out of B(B から持ち出す)",
+    "steal=持ち主から取る/smuggle=物を隠して境界を越えさせる(取るのではなく運ぶ)",
+    "人にも使う:smuggle people across the border=人を密入国させる",
+    "名詞 smuggling(密輸)、smuggler(密輸業者)"
+  ],
+  "patterns": [
+    {
+      "form": "smuggle A into B",
+      "meaning": "A を B に密輸入する・こっそり持ち込む"
+    },
+    {
+      "form": "smuggle A out of B",
+      "meaning": "A を B からこっそり持ち出す"
+    },
+    {
+      "form": "smuggle A across the border",
+      "meaning": "A を国境を越えて運ぶ"
+    },
+    {
+      "form": "drug smuggling",
+      "meaning": "麻薬の密輸"
+    },
+    {
+      "form": "a smuggler",
+      "meaning": "密輸業者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The gang tried to smuggle drugs into the country.",
+      "ja": "その一味は麻薬を国内に密輸しようとした。"
+    },
+    {
+      "source": "original",
+      "label": "out of",
+      "en": "They smuggled ancient statues out of the country.",
+      "ja": "彼らは古代の像を国外へ密かに持ち出した。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Thousands of people are smuggled across the border every year.",
+      "ja": "毎年何千人もの人が国境を越えて密入国させられている。"
+    },
+    {
+      "source": "original",
+      "label": "身近",
+      "en": "He smuggled his phone into the exam room in his sock.",
+      "ja": "彼は靴下に隠して携帯を試験会場に持ち込んだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The police arrested three men for smuggling.",
+      "ja": "警察は密輸の疑いで3人の男を逮捕した。"
+    },
+    {
+      "source": "original",
+      "label": "smuggler",
+      "en": "The smugglers hid the goods under boxes of fruit.",
+      "ja": "密輸業者は果物の箱の下に品物を隠していた。"
+    }
+  ],
+  "check_points": [
+    "smuggle A into / out of B を言えるか",
+    "steal とのちがい(運ぶ)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "社会問題の長文(麻薬・野生動物の密輸)で出る。illegally / secretly とセットで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3001
+    }
+  ]
+}

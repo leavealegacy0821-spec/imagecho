@@ -1397,14 +1397,21 @@
     },
     {
       "title": "使い分け:奪う・盗む",
-      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る",
+      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る",
       "words": [
         "steal",
         "rob",
         "deprive",
         "strip",
         "plunder",
-        "loot"
+        "loot",
+        "smuggle",
+        "kidnap",
+        "abduct",
+        "hijack",
+        "extort",
+        "embezzle",
+        "poach"
       ]
     },
     {
@@ -3087,7 +3094,7 @@
     },
     {
       "title": "使い分け:光る",
-      "note": "shine=光を放って明るく照らす(shone) ／ glow=炎を出さずぼうっと温かく光る ／ flash=ぴかっと一瞬だけ強く光る ／ flicker=消えそうにちらちらゆれる ／ sparkle=火花のようにきらきらまたたく ／ twinkle=遠くの星のようにちかちかまたたく ／ glitter=金属・宝石がちかちか反射する ／ gleam=みがかれた面がつやつや光る ／ blaze=ごうごうと激しく燃え上がる ／ dazzle=強い光で目をくらませる",
+      "note": "shine=光を放って明るく照らす(shone) ／ glow=炎を出さずぼうっと温かく光る ／ flash=ぴかっと一瞬だけ強く光る ／ flicker=消えそうにちらちらゆれる ／ sparkle=火花のようにきらきらまたたく ／ twinkle=遠くの星のようにちかちかまたたく ／ glitter=金属・宝石がちかちか反射する ／ gleam=みがかれた面がつやつや光る ／ blaze=ごうごうと激しく燃え上がる ／ dazzle=強い光で目をくらませる ／ shimmer=水面や熱気のようにゆらゆらゆれて淡く光る ／ radiant=中心から光が四方へあふれ出る(喜びで顔が輝く) ／ luminous=暗がりの中で自分からぼうっと光る(夜光の)",
       "words": [
         "shine",
         "glow",
@@ -3098,7 +3105,10 @@
         "glitter",
         "gleam",
         "blaze",
-        "dazzle"
+        "dazzle",
+        "shimmer",
+        "radiant",
+        "luminous"
       ]
     },
     {
