@@ -1,0 +1,99 @@
+{
+  "word": "rupture",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈrʌptʃər/",
+  "core_image": {
+    "text": "内からの圧力で、膜や管がびりっと裂ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"70\" x2=\"104\" y2=\"70\"/><line x1=\"20\" y1=\"94\" x2=\"104\" y2=\"94\"/><polyline points=\"104,70 110,78 102,86 108,94\"/><line x1=\"136\" y1=\"70\" x2=\"220\" y2=\"70\"/><line x1=\"136\" y1=\"94\" x2=\"220\" y2=\"94\"/><polyline points=\"136,70 130,78 138,86 132,94\"/><line x1=\"34\" y1=\"82\" x2=\"90\" y2=\"82\"/><polyline points=\"83,78.2 90,82 83,85.8\"/><line x1=\"116\" y1=\"66\" x2=\"108\" y2=\"44\"/><line x1=\"120\" y1=\"66\" x2=\"120\" y2=\"40\"/><line x1=\"124\" y1=\"66\" x2=\"132\" y2=\"44\"/></g><text x=\"120\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">破裂</text><text x=\"120\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">内からの圧力で裂ける</text></svg>"
+  },
+  "etymology": "ラテン語 rumpere / ruptum(破る)→ 内からの力で破れる → (血管・管・膜が)破裂する → (関係・交渉が)決裂する/erupt(噴火する)、interrupt(さえぎる)、bankrupt(破産した)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to break or burst suddenly, especially because of pressure from inside; to damage a relationship."
+    },
+    {
+      "pos": "名詞",
+      "text": "an injury where something inside the body breaks or tears; a sudden end to a good relationship."
+    }
+  ],
+  "cautions": [
+    "burst=ぱんと勢いよくはじける(広く使う)/rupture=膜・管・組織が圧力で裂ける(医学・技術・ニュースの語)",
+    "比喩:a rupture in / between A=A の(関係の)決裂",
+    "自動詞・他動詞の両方:A pipe ruptured. / He ruptured a tendon.",
+    "rupt=破る:erupt / interrupt / corrupt / abrupt / bankrupt"
+  ],
+  "patterns": [
+    {
+      "form": "A rupture(s)",
+      "meaning": "A が破裂する・裂ける"
+    },
+    {
+      "form": "rupture A",
+      "meaning": "A を破裂させる・(けんで)切る"
+    },
+    {
+      "form": "a rupture in / between A",
+      "meaning": "A の決裂・亀裂"
+    },
+    {
+      "form": "a ruptured pipe / appendix",
+      "meaning": "破裂した管・盲腸"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "管",
+      "en": "A gas pipe ruptured under the road.",
+      "ja": "道路の下でガス管が破裂した。"
+    },
+    {
+      "source": "original",
+      "label": "けが",
+      "en": "He ruptured a tendon in his ankle during the game.",
+      "ja": "彼は試合中に足首のけんを断裂した。"
+    },
+    {
+      "source": "original",
+      "label": "医学",
+      "en": "The patient had a ruptured blood vessel in the brain.",
+      "ja": "その患者は脳の血管が破れていた。"
+    },
+    {
+      "source": "original",
+      "label": "関係",
+      "en": "The incident caused a rupture in relations between the two countries.",
+      "ja": "その事件で両国の関係に亀裂が生じた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A rupture in the dam flooded the valley.",
+      "ja": "ダムの決壊で谷が水びたしになった。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The talks ended in a complete rupture.",
+      "ja": "交渉は完全に決裂して終わった。"
+    }
+  ],
+  "check_points": [
+    "burst とのちがいを言えるか",
+    "rupt=破る の仲間(erupt, interrupt)を2つ言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医学・事故・国際関係の長文で出る。break / burst / split との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3016
+    }
+  ]
+}

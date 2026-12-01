@@ -1,0 +1,98 @@
+{
+  "word": "saturate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsætʃəreɪt/",
+  "core_image": {
+    "text": "もうこれ以上入らないところまで、いっぱいに満たす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"80\" y=\"50\" width=\"80\" height=\"50\"/><circle cx=\"96\" cy=\"64\" r=\"3\"/><circle cx=\"114\" cy=\"80\" r=\"3\"/><circle cx=\"134\" cy=\"62\" r=\"3\"/><circle cx=\"146\" cy=\"86\" r=\"3\"/><circle cx=\"100\" cy=\"88\" r=\"3\"/><circle cx=\"126\" cy=\"90\" r=\"3\"/><line x1=\"96\" y1=\"106\" x2=\"96\" y2=\"114\"/><line x1=\"120\" y1=\"106\" x2=\"120\" y2=\"118\"/><line x1=\"144\" y1=\"106\" x2=\"144\" y2=\"114\"/><line x1=\"108\" y1=\"124\" x2=\"108\" y2=\"132\"/><line x1=\"132\" y1=\"124\" x2=\"132\" y2=\"132\"/><line x1=\"120\" y1=\"14\" x2=\"120\" y2=\"44\"/><polyline points=\"123.8,37 120,44 116.2,37\"/></g><text x=\"180\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もう入らない</text><text x=\"195\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あふれる</text></svg>"
+  },
+  "etymology": "ラテン語 satur(満ちた。satis=十分 と同じ仲間)→ saturare(満たす)→ 限界まで満たす → (水などを)しみこませきる/(化学で)飽和させる/(市場を商品で)いっぱいにする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something completely wet; to fill something so completely that no more can be added."
+    }
+  ],
+  "cautions": [
+    "saturate A with B=A を B でいっぱいにする(be saturated with B)",
+    "市場に使う:The market is saturated.=市場は飽和状態だ(もう売れる余地がない)",
+    "soak=しみこませる/saturate=これ以上入らない限界までしみこませる・満たす",
+    "名詞 saturation:saturation point=飽和点・限界、saturated fat=飽和脂肪"
+  ],
+  "patterns": [
+    {
+      "form": "saturate A with B",
+      "meaning": "A を B でいっぱいにする"
+    },
+    {
+      "form": "be saturated with A",
+      "meaning": "A であふれている・びっしょりだ"
+    },
+    {
+      "form": "a saturated market",
+      "meaning": "飽和した市場"
+    },
+    {
+      "form": "saturated fat",
+      "meaning": "飽和脂肪"
+    },
+    {
+      "form": "reach saturation point",
+      "meaning": "限界に達する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "水",
+      "en": "The heavy rain saturated the ground, and the river overflowed.",
+      "ja": "大雨で地面が水を吸いきれなくなり、川があふれた。"
+    },
+    {
+      "source": "original",
+      "label": "市場",
+      "en": "The smartphone market is already saturated.",
+      "ja": "スマートフォン市場はすでに飽和状態だ。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "The city was saturated with advertisements for the new movie.",
+      "ja": "街は新作映画の広告であふれていた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "We are saturated with information every day.",
+      "ja": "私たちは毎日、情報で満ちあふれた中にいる。"
+    },
+    {
+      "source": "original",
+      "label": "健康",
+      "en": "Doctors advise eating less saturated fat.",
+      "ja": "医者は飽和脂肪を減らすよう勧めている。"
+    },
+    {
+      "source": "original",
+      "label": "限界",
+      "en": "The hospital beds had reached saturation point.",
+      "ja": "病院のベッドは限界に達していた。"
+    }
+  ],
+  "check_points": [
+    "a saturated market の意味を言えるか",
+    "soak とのちがい(限界まで)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済(市場の飽和)・環境(土壌)・情報社会の長文で出る。fill / flood との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3009
+    }
+  ]
+}
