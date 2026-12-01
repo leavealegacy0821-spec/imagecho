@@ -1,0 +1,94 @@
+{
+  "word": "segregate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈseɡrɪɡeɪt/",
+  "core_image": {
+    "text": "群れから引き離して、別の囲いに分けておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"80\" width=\"80\" height=\"60\"/><rect x=\"140\" y=\"80\" width=\"80\" height=\"60\"/><circle cx=\"45\" cy=\"115\" r=\"6\"/><circle cx=\"70\" cy=\"102\" r=\"6\"/><circle cx=\"75\" cy=\"125\" r=\"6\"/><circle cx=\"180\" cy=\"114\" r=\"6\"/><line x1=\"80\" y1=\"70\" x2=\"170\" y2=\"96\"/><polyline points=\"164.3,90.4 170,96 162.2,97.7\"/></g><text x=\"50\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">群れ</text><text x=\"180\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">別の囲い</text></svg>"
+  },
+  "etymology": "se(離して)+ greg(群れ。gregarious=群れ好きの、congregate=集まる と同じ根) → 群れから離す → (人・物を)分けて別々にしておく・(人種などで)隔離する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to separate one group of people or things from others, especially because of race, sex, or religion."
+    }
+  ],
+  "cautions": [
+    "segregate A from B=AをBから隔離する/be segregated by race=人種で分けられる",
+    "separate=ただ分ける/segregate=決まりとしてずっと別々にしておく(人種隔離のような悪い意味が多い)",
+    "名詞 segregation=(人種)隔離。反対は integration(統合)・desegregation",
+    "isolate=1つだけをぽつんと孤立させる/segregate=グループごとに分けておく"
+  ],
+  "patterns": [
+    {
+      "form": "segregate A from B",
+      "meaning": "AをBから隔離する"
+    },
+    {
+      "form": "be segregated by A",
+      "meaning": "Aによって分けられる"
+    },
+    {
+      "form": "racial segregation",
+      "meaning": "人種隔離"
+    },
+    {
+      "form": "segregate waste",
+      "meaning": "ごみを分別する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "隔離する",
+      "en": "In the past, black and white students were segregated in some schools.",
+      "ja": "かつて一部の学校では黒人と白人の生徒が分けられていた。"
+    },
+    {
+      "source": "original",
+      "label": "A from B",
+      "en": "Sick animals must be segregated from healthy ones.",
+      "ja": "病気の動物は健康な動物から隔離しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The movement fought to end racial segregation.",
+      "ja": "その運動は人種隔離をなくすために闘った。"
+    },
+    {
+      "source": "original",
+      "label": "分別",
+      "en": "Please segregate your recyclable waste from other garbage.",
+      "ja": "資源ごみはほかのごみと分別してください。"
+    },
+    {
+      "source": "original",
+      "label": "男女別",
+      "en": "Boys and girls were segregated in different classrooms.",
+      "ja": "男子と女子は別々の教室に分けられていた。"
+    },
+    {
+      "source": "original",
+      "label": "separate との違い",
+      "en": "We separated the eggs for the recipe, but the old law segregated people by race.",
+      "ja": "料理のために卵を分けたが、昔の法律は人を人種で隔離した。"
+    }
+  ],
+  "check_points": [
+    "語根 greg(群れ)を言えるか",
+    "separate・isolate との違いを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "racial segregation(人種隔離)の形で長文(公民権運動)に出る。反意語 integration も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3090
+    }
+  ]
+}
