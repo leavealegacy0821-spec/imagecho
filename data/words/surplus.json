@@ -1,0 +1,99 @@
+{
+  "word": "surplus",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈsɜːrpləs/",
+  "core_image": {
+    "text": "必要な分を満たしたうえに、上にあふれた余り",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"80,70 80,140 140,140 140,70\"/><path d=\"M76 70 Q110 52 144 70\"/><path d=\"M144 70 Q154 76 150 92\"/><path d=\"M76 70 Q66 76 70 92\"/><line x1=\"152\" y1=\"104\" x2=\"152\" y2=\"112\"/><line x1=\"68\" y1=\"104\" x2=\"68\" y2=\"112\"/><line x1=\"80\" y1=\"96\" x2=\"140\" y2=\"96\" stroke-dasharray=\"5 5\"/></g><text x=\"110\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">余った分</text><text x=\"190\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">必要な分</text></svg>"
+  },
+  "etymology": "sur-(上に・超えて)+ plus(もっと多く)→ 必要の上にさらに多い分 → 余り・余剰・黒字",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount that is more than is needed or used; the amount by which income is more than spending."
+    },
+    {
+      "pos": "形容詞",
+      "text": "more than is needed."
+    }
+  ],
+  "cautions": [
+    "trade surplus=貿易黒字、budget surplus=財政黒字(反対は deficit)",
+    "形容詞としても使う:surplus food=余った食料、be surplus to requirements=(英)もう必要ない",
+    "excess=限度を越えて「多すぎて困る」感じ/surplus=必要を満たした上の「余り」(役立てられる・売れる)",
+    "可算・不可算の両方:a surplus of A=Aの余剰"
+  ],
+  "patterns": [
+    {
+      "form": "a surplus of A",
+      "meaning": "Aの余り・余剰"
+    },
+    {
+      "form": "a trade / budget surplus",
+      "meaning": "貿易黒字・財政黒字"
+    },
+    {
+      "form": "in surplus",
+      "meaning": "黒字で・余って"
+    },
+    {
+      "form": "surplus food / energy",
+      "meaning": "余った食料・エネルギー"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "a surplus of",
+      "en": "There is a surplus of rice this year.",
+      "ja": "今年は米が余っている。"
+    },
+    {
+      "source": "original",
+      "label": "貿易",
+      "en": "Japan once had a huge trade surplus.",
+      "ja": "日本はかつて巨額の貿易黒字を抱えていた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Surplus food from supermarkets is given to people in need.",
+      "ja": "スーパーの余った食べ物は困っている人々に配られる。"
+    },
+    {
+      "source": "original",
+      "label": "in surplus",
+      "en": "The town's budget was in surplus for the first time.",
+      "ja": "町の予算が初めて黒字になった。"
+    },
+    {
+      "source": "original",
+      "label": "エネルギー",
+      "en": "Surplus electricity from solar panels can be sold.",
+      "ja": "太陽光パネルで余った電気は売ることができる。"
+    },
+    {
+      "source": "original",
+      "label": "excess との比較",
+      "en": "A surplus can be saved for later, but excess sugar is bad for your health.",
+      "ja": "余剰分は後に取っておけるが、とりすぎた砂糖は健康に悪い。"
+    }
+  ],
+  "check_points": [
+    "反対の語 deficit を言えるか",
+    "excess とのちがい(余りか、多すぎか)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文・グラフで trade surplus / deficit が頻出。形容詞用法 surplus food も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3062
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "deficit",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈdefɪsɪt/",
+  "core_image": {
+    "text": "出ていく額が入る額を上回って、足りない差の分",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"50\" y=\"90\" width=\"40\" height=\"50\"/><rect x=\"140\" y=\"40\" width=\"40\" height=\"100\"/><line x1=\"90\" y1=\"90\" x2=\"140\" y2=\"90\" stroke-dasharray=\"5 5\"/><line x1=\"140\" y1=\"40\" x2=\"200\" y2=\"40\" stroke-dasharray=\"5 5\"/><line x1=\"180\" y1=\"90\" x2=\"200\" y2=\"90\" stroke-dasharray=\"5 5\"/><line x1=\"196\" y1=\"86\" x2=\"196\" y2=\"44\" stroke-dasharray=\"5 5\"/><polyline points=\"192.2,51 196,44 199.8,51\"/></g><text x=\"70\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">入る</text><text x=\"160\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">出る</text></svg>"
+  },
+  "etymology": "ラテン語 deficit(それは足りない)← deficere(欠ける。de-離れて+ fac 行う)→ 足りない分 → 赤字・不足額",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the amount by which money spent is more than money received, or by which something is less than needed."
+    }
+  ],
+  "cautions": [
+    "budget deficit=財政赤字、trade deficit=貿易赤字(輸入>輸出)。反対は surplus=黒字",
+    "可算名詞:a deficit of $5 million / run a deficit=赤字を出す",
+    "発音は第1音節:/ˈdefɪsɪt/(deficiency は /dɪˈfɪʃənsi/ で強勢の位置がちがう)",
+    "お金以外にも:a sleep deficit=睡眠不足の蓄積、attention deficit=注意力の欠如"
+  ],
+  "patterns": [
+    {
+      "form": "a budget deficit",
+      "meaning": "財政赤字"
+    },
+    {
+      "form": "a trade deficit",
+      "meaning": "貿易赤字"
+    },
+    {
+      "form": "run a deficit",
+      "meaning": "赤字を出す"
+    },
+    {
+      "form": "a deficit of A",
+      "meaning": "Aの不足額"
+    },
+    {
+      "form": "reduce the deficit",
+      "meaning": "赤字を減らす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "財政",
+      "en": "The government is trying to reduce the budget deficit.",
+      "ja": "政府は財政赤字を減らそうとしている。"
+    },
+    {
+      "source": "original",
+      "label": "貿易",
+      "en": "The country has a large trade deficit with China.",
+      "ja": "その国は中国に対して大きな貿易赤字を抱えている。"
+    },
+    {
+      "source": "original",
+      "label": "run a deficit",
+      "en": "The club has run a deficit for three years.",
+      "ja": "そのクラブは3年続けて赤字を出している。"
+    },
+    {
+      "source": "original",
+      "label": "金額",
+      "en": "The company reported a deficit of 2 million dollars.",
+      "ja": "その会社は200万ドルの赤字を報告した。"
+    },
+    {
+      "source": "original",
+      "label": "睡眠",
+      "en": "Many students build up a sleep deficit during exams.",
+      "ja": "多くの生徒が試験期間に睡眠不足をため込む。"
+    },
+    {
+      "source": "original",
+      "label": "surplus との対比",
+      "en": "Last year's surplus turned into a deficit this year.",
+      "ja": "昨年の黒字が今年は赤字に転じた。"
+    }
+  ],
+  "check_points": [
+    "budget deficit / trade deficit を日本語にできるか",
+    "反対の語 surplus を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文・グラフ問題で trade deficit / surplus の対が頻出。発音・アクセントも狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3061
+    }
+  ]
+}
