@@ -1,0 +1,99 @@
+{
+  "word": "forage",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfɔːrɪdʒ/",
+  "core_image": {
+    "text": "食べ物を求めて、あちこち探し回る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><polyline points=\"50,74 66,96 80,118\"/><line x1=\"50\" y1=\"74\" x2=\"40\" y2=\"96\"/><circle cx=\"114\" cy=\"135\" r=\"4\"/><circle cx=\"148\" cy=\"135\" r=\"4\"/><circle cx=\"186\" cy=\"135\" r=\"4\"/><polyline points=\"84,120 110,126 140,114 172,126 210,114\" stroke-dasharray=\"5 5\"/></g><text x=\"150\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">食べ物を探し回る</text></svg>"
+  },
+  "etymology": "古フランス語 fourrage(家畜のえさ) → えさを探す → (動物・人が)食べ物をあさる → (広く)探し回る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of animals or people) to search for food in a wide area; to search for something."
+    },
+    {
+      "pos": "名詞",
+      "text": "food for horses and cows."
+    }
+  ],
+  "cautions": [
+    "forage for A=Aを求めてあさる(for で探すもの)",
+    "動物が野生でえさを探す場面が典型。人にも使う(森で木の実・きのこを集める)",
+    "search=ふつうに探す/rummage=中をかき回す/forage=食べ物を求めて広くあちこち",
+    "名詞 forager=採集する人:hunter-gatherers / foragers=狩猟採集民"
+  ],
+  "patterns": [
+    {
+      "form": "forage for A",
+      "meaning": "Aを求めてあさる"
+    },
+    {
+      "form": "forage for food",
+      "meaning": "食べ物を探し回る"
+    },
+    {
+      "form": "forage in A",
+      "meaning": "Aの中をあさる"
+    },
+    {
+      "form": "forager",
+      "meaning": "採集民"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Bears forage for berries in the autumn.",
+      "ja": "クマは秋に木の実を探し回る。"
+    },
+    {
+      "source": "original",
+      "label": "鳥",
+      "en": "Birds were foraging on the ground for seeds.",
+      "ja": "鳥たちは地面で種をついばみ探していた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Early humans foraged for wild plants and hunted animals.",
+      "ja": "初期の人類は野生の植物を採集し、動物を狩った。"
+    },
+    {
+      "source": "original",
+      "label": "forage in",
+      "en": "He foraged in the fridge for something to eat.",
+      "ja": "彼は何か食べる物はないかと冷蔵庫の中をあさった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The farmer stored forage for the cows.",
+      "ja": "農家は牛のための飼い葉をたくわえた。"
+    },
+    {
+      "source": "original",
+      "label": "search との比較",
+      "en": "We searched the room for the key, while the dog foraged for scraps.",
+      "ja": "私たちはかぎを求めて部屋を探し、犬は残飯をあさっていた。"
+    }
+  ],
+  "check_points": [
+    "forage for A の意味を言えるか",
+    "search・rummage とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・人類史の長文に出る(foragers=狩猟採集民)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3173
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "groups": [
     {
       "title": "使い分け:見る",
-      "note": "see=自然に目に入る ／ look=自分から目を向ける ／ watch=動きを目で追う ／ stare=じっと見つめる ／ glance=ちらっと見る ／ observe=注意して観察する ／ witness=その場で目撃する ／ gaze=うっとり長く見つめる ／ glimpse=(たまたま)一瞬ちらりと見える ／ glare=怒ってぎらっとにらみつける ／ scrutinize=すみずみまで目をこらして念入りに調べる ／ peep=すき間からこっそり少しだけのぞく ／ peek=隠れたところからこっそりすばやくのぞき見る ／ squint=まぶしさ・見えにくさで目を細めて見る",
+      "note": "see=自然に目に入る ／ look=自分から目を向ける ／ watch=動きを目で追う ／ stare=じっと見つめる ／ glance=ちらっと見る ／ observe=注意して観察する ／ witness=その場で目撃する ／ gaze=うっとり長く見つめる ／ glimpse=(たまたま)一瞬ちらりと見える ／ glare=怒ってぎらっとにらみつける ／ scrutinize=すみずみまで目をこらして念入りに調べる ／ peep=すき間からこっそり少しだけのぞく ／ peek=隠れたところからこっそりすばやくのぞき見る ／ squint=まぶしさ・見えにくさで目を細めて見る ／ gape=驚いて口をぽかんと開けたまま見入る ／ gawk=やじうまがぶしつけにじろじろ見る(迷惑) ／ behold=すばらしい光景をしっかり目に受けとめる(文語・beheld)",
       "words": [
         "see",
         "look",
@@ -19,7 +19,10 @@
         "scrutinize",
         "peep",
         "peek",
-        "squint"
+        "squint",
+        "gape",
+        "gawk",
+        "behold"
       ]
     },
     {
@@ -1131,7 +1134,7 @@
     },
     {
       "title": "使い分け:減る・弱まる",
-      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞) ／ decompose=まとまりが微生物などで小さな成分に分解される・腐る",
+      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞) ／ decompose=まとまりが微生物などで小さな成分に分解される・腐る ／ taper=先へ行くほど細くなる・taper off=急にではなく少しずつ先細りに減る",
       "words": [
         "decrease",
         "reduce",
@@ -1156,7 +1159,8 @@
         "dilute",
         "ebb",
         "recede",
-        "decompose"
+        "decompose",
+        "taper"
       ]
     },
     {
@@ -2157,14 +2161,15 @@
     },
     {
       "title": "使い分け:ぶらつく・漂う",
-      "note": "wander=あてもなく歩き回る ／ drift=流れに任せて漂う ／ linger=名残惜しくぐずぐず残る ／ deviate=決まった道からそれる ／ roam=目的地を決めず、広い範囲を自由に歩きまわる(動物の群れにも) ／ loiter=用もないのに同じ場所でうろうろ・たむろする(迷惑がられる)",
+      "note": "wander=あてもなく歩き回る ／ drift=流れに任せて漂う ／ linger=名残惜しくぐずぐず残る ／ deviate=決まった道からそれる ／ roam=目的地を決めず、広い範囲を自由に歩きまわる(動物の群れにも) ／ loiter=用もないのに同じ場所でうろうろ・たむろする(迷惑がられる) ／ stray=決まった道・群れ・話題からふらりとはずれる(a stray dog=のら犬)",
       "words": [
         "wander",
         "drift",
         "linger",
         "deviate",
         "roam",
-        "loiter"
+        "loiter",
+        "stray"
       ]
     },
     {
@@ -2268,12 +2273,13 @@
     },
     {
       "title": "使い分け:探し回る",
-      "note": "search=ふつうに探す(search A for B=Bを求めてAを探す) ／ rummage=中身をがさごそかき回して手さぐりで(自分のかばん・引き出し) ／ ransack=部屋じゅうを荒らし回って探す(泥棒・被害が残る) ／ scour=こすり取るようにすみずみまで徹底的に(広い範囲・ネットも)",
+      "note": "search=ふつうに探す(search A for B=Bを求めてAを探す) ／ rummage=中身をがさごそかき回して手さぐりで(自分のかばん・引き出し) ／ ransack=部屋じゅうを荒らし回って探す(泥棒・被害が残る) ／ scour=こすり取るようにすみずみまで徹底的に(広い範囲・ネットも) ／ forage=(動物・人が)食べ物を求めて広くあちこちあさる(forage for A)",
       "words": [
         "search",
         "rummage",
         "ransack",
-        "scour"
+        "scour",
+        "forage"
       ]
     },
     {
@@ -4450,7 +4456,7 @@
     },
     {
       "title": "使い分け:悲しむ・嘆く",
-      "note": "mourn=人の死を思い静かに深く悲しむ(悼む) ／ lament=失ったもの・悪くなったことを声や言葉に出して嘆く ／ regret=自分のしたことをふり返って悔やむ ／ grieve=失ったことの重い悲しみを胸に抱えつづける(grieve for A) ／ deplore=ひどい行い・状況を「なげかわしい」と強く非難する ／ repent=自分の罪・悪い行いを悔いて心を入れかえる(regret より重い) ／ bemoan=よくない状況・不足を不満げに口に出してこぼす",
+      "note": "mourn=人の死を思い静かに深く悲しむ(悼む) ／ lament=失ったもの・悪くなったことを声や言葉に出して嘆く ／ regret=自分のしたことをふり返って悔やむ ／ grieve=失ったことの重い悲しみを胸に抱えつづける(grieve for A) ／ deplore=ひどい行い・状況を「なげかわしい」と強く非難する ／ repent=自分の罪・悪い行いを悔いて心を入れかえる(regret より重い) ／ bemoan=よくない状況・不足を不満げに口に出してこぼす ／ rue=過ぎたことを苦く悔やむ(文語・rue the day=…した日を悔やむ)",
       "words": [
         "mourn",
         "lament",
@@ -4458,7 +4464,8 @@
         "grieve",
         "deplore",
         "repent",
-        "bemoan"
+        "bemoan",
+        "rue"
       ]
     },
     {
@@ -5022,6 +5029,18 @@
         "encompass",
         "envelop",
         "engulf"
+      ]
+    },
+    {
+      "title": "使い分け:垂れる・ぶら下がる",
+      "note": "hang=上の一点からぶら下がる(ふつう) ／ suspend=下につるして宙ぶらりんにする(一時停止も) ／ dangle=ゆるく下がってぶらぶら揺れる(ちらつかせる) ／ sag=両はしが支えられ、重みで真ん中がたわむ ／ droop=力が抜けて先が下を向く(しおれる・うなだれる) ／ slump=力が抜けてずるずる沈みこむ(急落)",
+      "words": [
+        "hang",
+        "suspend",
+        "dangle",
+        "sag",
+        "droop",
+        "slump"
       ]
     },
     {

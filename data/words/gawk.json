@@ -1,0 +1,90 @@
+{
+  "word": "gawk",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɡɔːk/",
+  "core_image": {
+    "text": "物見高く、ぶしつけにじろじろ見る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"30\" y2=\"96\"/><line x1=\"40\" y1=\"74\" x2=\"50\" y2=\"96\"/><line x1=\"200\" y1=\"74\" x2=\"190\" y2=\"96\"/><line x1=\"200\" y1=\"74\" x2=\"210\" y2=\"96\"/><polyline points=\"96,140 110,112 124,128 138,104 152,140\"/><line x1=\"52\" y1=\"50\" x2=\"100\" y2=\"102\" stroke-dasharray=\"5 5\"/><polyline points=\"98.1,94.2 100,102 92.4,99.4\"/><line x1=\"188\" y1=\"50\" x2=\"148\" y2=\"98\" stroke-dasharray=\"5 5\"/><polyline points=\"155.4,95.1 148,98 149.5,90.2\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">じろじろ</text><text x=\"124\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">事故</text></svg>"
+  },
+  "etymology": "方言 gawk(ぼんやりした・まぬけな)から → ばかみたいにぽかんと見る → 物見高くじろじろ見る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to look at something for a long time in a rude or stupid way."
+    }
+  ],
+  "cautions": [
+    "gawk at A=Aを(ぶしつけに)じろじろ見る(at が必要)",
+    "事故・有名人などを「やじうま」として見る、悪い感じが入る",
+    "gape=驚いて口を開けて見る(思わず)/gawk=好奇心でぶしつけに見続ける(迷惑)",
+    "名詞 gawker=やじうま"
+  ],
+  "patterns": [
+    {
+      "form": "gawk at A",
+      "meaning": "Aをじろじろ見る"
+    },
+    {
+      "form": "stop gawking",
+      "meaning": "じろじろ見るのをやめる"
+    },
+    {
+      "form": "gawker",
+      "meaning": "やじうま"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事故",
+      "en": "Drivers slowed down to gawk at the accident.",
+      "ja": "運転手たちは事故をじろじろ見ようとスピードを落とした。"
+    },
+    {
+      "source": "original",
+      "label": "有名人",
+      "en": "People gathered to gawk at the famous actor.",
+      "ja": "人々はその有名な俳優をじろじろ見ようと集まった。"
+    },
+    {
+      "source": "original",
+      "label": "やめる",
+      "en": "Stop gawking and help me carry this!",
+      "ja": "じろじろ見てないで、これを運ぶのを手伝って。"
+    },
+    {
+      "source": "original",
+      "label": "観光客",
+      "en": "Crowds of tourists gawked at the strange building.",
+      "ja": "観光客の群れがその奇妙な建物を物珍しそうに見ていた。"
+    },
+    {
+      "source": "original",
+      "label": "gawker",
+      "en": "The police told the gawkers to move along.",
+      "ja": "警察はやじうまに立ち止まらないよう言った。"
+    },
+    {
+      "source": "original",
+      "label": "gape との比較",
+      "en": "The child gaped in wonder, while the adults just gawked.",
+      "ja": "子どもは驚いて口をぽかんと開けたが、大人たちはただやじうまとして眺めていた。"
+    }
+  ],
+  "check_points": [
+    "gawk at A の意味を言えるか",
+    "gape とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「やじうまがじろじろ見る」。stare・gape との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3169
+    }
+  ]
+}
