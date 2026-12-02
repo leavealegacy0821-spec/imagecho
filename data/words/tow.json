@@ -1,0 +1,103 @@
+{
+  "word": "tow",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/toʊ/",
+  "core_image": {
+    "text": "綱でつないで、うしろから引っぱっていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"100\" width=\"70\" height=\"28\"/><circle cx=\"155\" cy=\"132\" r=\"8\"/><circle cx=\"195\" cy=\"132\" r=\"8\"/><rect x=\"20\" y=\"104\" width=\"60\" height=\"24\"/><circle cx=\"34\" cy=\"132\" r=\"8\"/><circle cx=\"66\" cy=\"132\" r=\"8\"/><line x1=\"80\" y1=\"114\" x2=\"140\" y2=\"114\"/><line x1=\"160\" y1=\"85\" x2=\"210\" y2=\"85\"/><polyline points=\"203,81.2 210,85 203,88.8\"/></g><text x=\"110\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">綱</text><text x=\"185\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引っぱる</text></svg>"
+  },
+  "etymology": "古英語 togian(引っぱる。tug と同じ根) → 綱・鎖でつないで引く → (車を)レッカー移動する → in tow=引き連れて",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to pull a car, boat, etc. along with a rope or chain."
+    },
+    {
+      "pos": "名詞",
+      "text": "an act of towing."
+    }
+  ],
+  "cautions": [
+    "tow A away=A(違法駐車の車など)をレッカー移動する(受け身 be towed away が多い)",
+    "in tow=(人を)引き連れて:with her kids in tow=子どもたちを引き連れて",
+    "drag=重いものを地面に引きずる/tow=綱・鎖でつないで(車輪のある物・船を)引いていく/haul=力をこめて長く引いて運ぶ",
+    "toe(つま先)と同じ発音。tow truck=レッカー車"
+  ],
+  "patterns": [
+    {
+      "form": "tow A (to B)",
+      "meaning": "Aを(Bまで)引いていく"
+    },
+    {
+      "form": "tow A away",
+      "meaning": "Aをレッカー移動する"
+    },
+    {
+      "form": "in tow",
+      "meaning": "引き連れて"
+    },
+    {
+      "form": "a tow truck",
+      "meaning": "レッカー車"
+    },
+    {
+      "form": "take A in tow",
+      "meaning": "Aを引いていく・面倒を見る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "車",
+      "en": "My car broke down, so it had to be towed to a garage.",
+      "ja": "車が故障したので、修理工場まで引いてもらわなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "駐車",
+      "en": "If you park here, your car will be towed away.",
+      "ja": "ここに止めると、車はレッカー移動されます。"
+    },
+    {
+      "source": "original",
+      "label": "船",
+      "en": "A small boat was towing a larger one into the harbor.",
+      "ja": "小さな船が大きな船を港へ引いていた。"
+    },
+    {
+      "source": "original",
+      "label": "in tow",
+      "en": "She arrived with three children in tow.",
+      "ja": "彼女は子どもを3人引き連れてやってきた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We gave the stuck car a tow out of the mud.",
+      "ja": "ぬかるみにはまった車を引っぱり出してあげた。"
+    },
+    {
+      "source": "original",
+      "label": "drag との比較",
+      "en": "We had to drag the broken bike, but the truck towed the car easily.",
+      "ja": "壊れた自転車は引きずるしかなかったが、車はトラックが楽々と引いていった。"
+    }
+  ],
+  "check_points": [
+    "be towed away の意味を言えるか",
+    "in tow の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be towed away(レッカー移動される)、with A in tow(Aを引き連れて)が長文・会話に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3194
+    }
+  ]
+}

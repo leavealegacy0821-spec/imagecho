@@ -1067,7 +1067,7 @@
     },
     {
       "title": "使い分け:運ぶ・伝える",
-      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する",
+      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする",
       "words": [
         "carry",
         "bring",
@@ -1076,7 +1076,8 @@
         "transmit",
         "transfer",
         "deliver",
-        "transport"
+        "transport",
+        "ferry"
       ]
     },
     {
@@ -2477,7 +2478,7 @@
     },
     {
       "title": "使い分け:グラフの上がり下がり",
-      "note": "rise=上がる(ふつう) ／ climb=じわじわ上がる ／ soar=ぐんぐん高くまで急上昇 ／ surge=どっと押し寄せて急増 ／ peak=最高点に達する ／ fall・drop=下がる ／ plunge=勢いよく急落 ／ plummet=底まで一気に急落 ／ slump=がくんと落ちて低迷 ／ fluctuate=上下をくり返す",
+      "note": "rise=上がる(ふつう) ／ climb=じわじわ上がる ／ soar=ぐんぐん高くまで急上昇 ／ surge=どっと押し寄せて急増 ／ peak=最高点に達する ／ fall・drop=下がる ／ plunge=勢いよく急落 ／ plummet=底まで一気に急落 ／ slump=がくんと落ちて低迷 ／ fluctuate=上下をくり返す ／ dip=ちょっとだけ下がってすぐ戻る(一時的)",
       "words": [
         "rise",
         "climb",
@@ -2489,7 +2490,8 @@
         "plunge",
         "plummet",
         "slump",
-        "fluctuate"
+        "fluctuate",
+        "dip"
       ]
     },
     {
@@ -2916,7 +2918,7 @@
     },
     {
       "title": "使い分け:よごす・むだにする",
-      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる",
+      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ",
       "words": [
         "pollution",
         "contaminate",
@@ -2926,7 +2928,9 @@
         "stain",
         "smear",
         "tarnish",
-        "taint"
+        "taint",
+        "pollute",
+        "smudge"
       ]
     },
     {
@@ -3136,7 +3140,7 @@
     },
     {
       "title": "使い分け:押す・引く",
-      "note": "push=手を当てて向こうへ押しやる ／ shove=乱暴にぐいっと押しのける ／ thrust=一点にぐいっと突き出す ／ press=上からぐっと押しつける ／ pull=つかんでこちらへ引き寄せる ／ tug=ぐいっぐいっと強く引く ／ drag=重いものを地面に引きずる ／ haul=重いものを力をこめて長く引いて運ぶ ／ draw=なめらかに引き寄せる ／ yank=いきなり一回ぐいっと引っぱる ／ wrench=ねじりながら無理やりもぎ取る ／ pry=すきまに棒を差しこんでこじ開ける(pry into=詮索する) ／ propel=うしろから力を加えて前へぐんと押し進める(推進する) ／ jerk=いきなり短くがくんと引く・動く(knee-jerk=反射的な)",
+      "note": "push=手を当てて向こうへ押しやる ／ shove=乱暴にぐいっと押しのける ／ thrust=一点にぐいっと突き出す ／ press=上からぐっと押しつける ／ pull=つかんでこちらへ引き寄せる ／ tug=ぐいっぐいっと強く引く ／ drag=重いものを地面に引きずる ／ haul=重いものを力をこめて長く引いて運ぶ ／ draw=なめらかに引き寄せる ／ yank=いきなり一回ぐいっと引っぱる ／ wrench=ねじりながら無理やりもぎ取る ／ pry=すきまに棒を差しこんでこじ開ける(pry into=詮索する) ／ propel=うしろから力を加えて前へぐんと押し進める(推進する) ／ jerk=いきなり短くがくんと引く・動く(knee-jerk=反射的な) ／ jostle=人ごみで肩と肩をぐいぐいぶつけ合う(jostle for=競い合う) ／ tow=綱でつないで車・船をうしろに引いていく",
       "words": [
         "push",
         "shove",
@@ -3151,12 +3155,14 @@
         "wrench",
         "pry",
         "propel",
-        "jerk"
+        "jerk",
+        "jostle",
+        "tow"
       ]
     },
     {
       "title": "使い分け:切る・彫る",
-      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む",
+      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク)",
       "words": [
         "cut",
         "chop",
@@ -3167,7 +3173,10 @@
         "pierce",
         "peel",
         "rip",
-        "shred"
+        "shred",
+        "stab",
+        "prick",
+        "puncture"
       ]
     },
     {
@@ -4701,7 +4710,7 @@
     },
     {
       "title": "使い分け:留める・締める・包む・縫う",
-      "note": "fasten=留め具をカチッとかけて固定する ／ tighten=ぎゅっと締めてすきまをなくす ／ loosen=締めつけをゆるめてすきまを作る ／ wrap=ぐるりと巻いてすっぽり包む ／ knot=ひもが絡んでできたかたい結び目 ／ pin=細い針を1点にさして留める ／ hook=曲がった先に引っかけてつるす ／ sew=針と糸で布を縫い合わせる(sewn) ／ stitch=ひと針ずつの縫い目 ／ weave=縦糸に横糸を交互にくぐらせて織る(wove, woven)",
+      "note": "fasten=留め具をカチッとかけて固定する ／ tighten=ぎゅっと締めてすきまをなくす ／ loosen=締めつけをゆるめてすきまを作る ／ wrap=ぐるりと巻いてすっぽり包む ／ knot=ひもが絡んでできたかたい結び目 ／ pin=細い針を1点にさして留める ／ hook=曲がった先に引っかけてつるす ／ sew=針と糸で布を縫い合わせる(sewn) ／ stitch=ひと針ずつの縫い目 ／ weave=縦糸に横糸を交互にくぐらせて織る(wove, woven) ／ slacken=ぴんと張ったものがだらりとゆるむ(速度・勢いも落ちる)",
       "words": [
         "fasten",
         "tighten",
@@ -4712,7 +4721,8 @@
         "hook",
         "sew",
         "stitch",
-        "weave"
+        "weave",
+        "slacken"
       ]
     },
     {
