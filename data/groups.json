@@ -1325,14 +1325,15 @@
     },
     {
       "title": "使い分け:起こる・現れる",
-      "note": "happen=(偶然)起こる ／ occur=(事が)起こる・頭に浮かぶ ／ arise=(問題が)生じる ／ emerge=中から外へ現れ出る ／ appear=姿を見せる",
+      "note": "happen=(偶然)起こる ／ occur=(事が)起こる・頭に浮かぶ ／ arise=(問題が)生じる ／ emerge=中から外へ現れ出る ／ appear=姿を見せる ／ loom=大きくぼんやり不気味な影がぬっと迫る(危機・試験が迫る)",
       "words": [
         "happen",
         "occur",
         "arise",
         "emerge",
         "appear",
-        "come"
+        "come",
+        "loom"
       ]
     },
     {
@@ -1469,7 +1470,7 @@
     },
     {
       "title": "使い分け:遅らせる・延ばす",
-      "note": "delay=予定より遅らせる ／ postpone=後の日に延期する ／ suspend=一時停止する(つるしておく) ／ prolong=長引かせる ／ linger=ぐずぐず残る ／ hesitate=ためらう ／ defer=決定・支払いなどを正式に先へ運んでおく(defer to A=Aにゆだねる) ／ dawdle=寄り道しながらのろのろ時間をかける ／ procrastinate=やるべきことを嫌がって明日へ明日へと先のばし ／ protract=前へ引っぱって(悪いことを)だらだら長引かせる",
+      "note": "delay=予定より遅らせる ／ postpone=後の日に延期する ／ suspend=一時停止する(つるしておく) ／ prolong=長引かせる ／ linger=ぐずぐず残る ／ hesitate=ためらう ／ defer=決定・支払いなどを正式に先へ運んでおく(defer to A=Aにゆだねる) ／ dawdle=寄り道しながらのろのろ時間をかける ／ procrastinate=やるべきことを嫌がって明日へ明日へと先のばし ／ protract=前へ引っぱって(悪いことを)だらだら長引かせる ／ lag=ほかより後ろに取り残されて遅れる(lag behind)",
       "words": [
         "delay",
         "postpone",
@@ -1481,7 +1482,8 @@
         "defer",
         "dawdle",
         "procrastinate",
-        "protract"
+        "protract",
+        "lag"
       ]
     },
     {
@@ -1910,13 +1912,14 @@
     },
     {
       "title": "使い分け:目立つ",
-      "note": "noticeable=気をつけて見れば気づける ／ conspicuous=まわりから浮いていやでも目に入る ／ striking=目にガツンと当たってはっとさせる ／ outstanding=ほかより外へ突き出る(ずば抜けた・未払いの) ／ blatant=悪いことを隠そうともせず露骨",
+      "note": "noticeable=気をつけて見れば気づける ／ conspicuous=まわりから浮いていやでも目に入る ／ striking=目にガツンと当たってはっとさせる ／ outstanding=ほかより外へ突き出る(ずば抜けた・未払いの) ／ blatant=悪いことを隠そうともせず露骨 ／ protrude=面から前へ物理的にぐっと突き出る(protrude from A)",
       "words": [
         "noticeable",
         "conspicuous",
         "striking",
         "outstanding",
-        "blatant"
+        "blatant",
+        "protrude"
       ]
     },
     {
@@ -4414,7 +4417,7 @@
     },
     {
       "title": "使い分け:ばかにする・からかう",
-      "note": "mock=まねをして笑いものにする ／ tease=ちょっかいを出していじる(親しみもある) ／ ridicule=指さしてみんなで笑いものにする ／ scorn=見下して鼻であしらう(態度に出す) ／ despise=上から見下して心でさげすむ ／ sneer=口のはしをゆがめてふんとばかにする ／ taunt=弱みをつついてわざと怒らせようとはやし立てる ／ deride=考え・計画を価値がないと見下してあざ笑う(deride A as B) ／ belittle=相手や成果を実際より小さく見せてけなす(大したことないと言う) ／ disparage=対等の並びから格下げして、敬意なく悪く言う(かたい語) ／ jeer=(群衆が)声をあげてやじる ／ scoff=「ばかばかしい」と鼻で笑ってはねつける(scoff at) ／ disdain=あごを上げて「相手にする価値もない」とはねつける(disdain to do=〜を潔しとしない) ／ contempt=価値がないと見下す気持ちそのもの(名詞。contempt for A/contemptuous=軽蔑した・contemptible=軽蔑すべき)",
+      "note": "mock=まねをして笑いものにする ／ tease=ちょっかいを出していじる(親しみもある) ／ ridicule=指さしてみんなで笑いものにする ／ scorn=見下して鼻であしらう(態度に出す) ／ despise=上から見下して心でさげすむ ／ sneer=口のはしをゆがめてふんとばかにする ／ taunt=弱みをつついてわざと怒らせようとはやし立てる ／ deride=考え・計画を価値がないと見下してあざ笑う(deride A as B) ／ belittle=相手や成果を実際より小さく見せてけなす(大したことないと言う) ／ disparage=対等の並びから格下げして、敬意なく悪く言う(かたい語) ／ jeer=(群衆が)声をあげてやじる ／ scoff=「ばかばかしい」と鼻で笑ってはねつける(scoff at) ／ disdain=あごを上げて「相手にする価値もない」とはねつける(disdain to do=〜を潔しとしない) ／ contempt=価値がないと見下す気持ちそのもの(名詞。contempt for A/contemptuous=軽蔑した・contemptible=軽蔑すべき) ／ humiliate=人前で低く押し下げて恥をかかせる(屈辱) ／ degrade=人の価値・等級そのものを一段下へ落とす(質の劣化にも) ／ demean=扱い方で相手(自分)の品位を引き下げる(demean oneself)",
       "words": [
         "mock",
         "tease",
@@ -4429,7 +4432,10 @@
         "jeer",
         "scoff",
         "disdain",
-        "contempt"
+        "contempt",
+        "humiliate",
+        "degrade",
+        "demean"
       ]
     },
     {
@@ -4994,6 +5000,18 @@
         "secluded",
         "deserted",
         "desolate"
+      ]
+    },
+    {
+      "title": "使い分け:囲む・包む",
+      "note": "surround=まわりをぐるりと取り巻く(すき間があってもよい) ／ wrap=紙・布を手で巻いて包む ／ enclose=すき間なく閉じて中に入れる(同封する) ／ encompass=大きな円の中に丸ごとおさめる(幅広くふくむ) ／ envelop=霧・暗やみがやわらかくすっぽり包みこむ ／ engulf=大波のようにのみこんで押しつぶす(炎・戦争)",
+      "words": [
+        "surround",
+        "wrap",
+        "enclose",
+        "encompass",
+        "envelop",
+        "engulf"
       ]
     },
     {

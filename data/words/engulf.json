@@ -1,0 +1,90 @@
+{
+  "word": "engulf",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈɡʌlf/",
+  "core_image": {
+    "text": "大波がのみこむように、丸ごと包んで押しつぶす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M20 140 C40 80 100 30 170 40 C210 46 215 90 190 84 C176 80 176 68 186 66\"/><rect x=\"140\" y=\"104\" width=\"40\" height=\"36\"/><polyline points=\"134,104 160,86 186,104\"/></g><text x=\"60\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">のみこむ</text><text x=\"85\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大波</text></svg>"
+  },
+  "etymology": "en(中に)+ gulf(深いうず・湾)→ うずの中へのみこむ → (炎・波・戦争・感情が)のみこむ・圧倒する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to surround or cover someone or something completely, often in a harmful or frightening way."
+    }
+  ],
+  "cautions": [
+    "炎・洪水・戦争・パニックなど「こわいもの」が主語になりやすい:be engulfed by / in A",
+    "envelop=やわらかく包む/engulf=のみこんで飲みこまれた側は逃げられない",
+    "比ゆ的に「(感情が)押し寄せる」:be engulfed by fear=恐怖にのみこまれる",
+    "overwhelm=量・力で圧倒する/engulf=周りから包みこんでのみこむ(空間的な絵)"
+  ],
+  "patterns": [
+    {
+      "form": "be engulfed in / by A",
+      "meaning": "A(炎・水など)にのみこまれる"
+    },
+    {
+      "form": "engulf A",
+      "meaning": "Aをのみこむ"
+    },
+    {
+      "form": "be engulfed by fear",
+      "meaning": "恐怖にのみこまれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "炎",
+      "en": "The house was engulfed in flames within minutes.",
+      "ja": "家は数分で炎にのみこまれた。"
+    },
+    {
+      "source": "original",
+      "label": "洪水",
+      "en": "The flood engulfed the whole town.",
+      "ja": "洪水が町全体をのみこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "波",
+      "en": "A huge wave engulfed the small boat.",
+      "ja": "巨大な波が小舟をのみこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "戦争",
+      "en": "Civil war engulfed the country for ten years.",
+      "ja": "内戦が10年にわたってその国をのみこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "She was suddenly engulfed by panic.",
+      "ja": "彼女は突然パニックにのみこまれた。"
+    },
+    {
+      "source": "original",
+      "label": "群衆",
+      "en": "The singer was engulfed by excited fans.",
+      "ja": "その歌手は興奮したファンにもみくちゃにされた。"
+    }
+  ],
+  "check_points": [
+    "envelop との違いを言えるか",
+    "be engulfed in flames の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・長文で be engulfed in flames の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3154
+    }
+  ]
+}

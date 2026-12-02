@@ -1,0 +1,94 @@
+{
+  "word": "degrade",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈɡreɪd/",
+  "core_image": {
+    "text": "段(グレード)を一段ずつ下へ落とす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20,50 70,50 70,80 120,80 120,110 170,110 170,140 225,140\"/><line x1=\"90\" y1=\"40\" x2=\"190\" y2=\"95\"/><polyline points=\"185.7,88.3 190,95 182,95\"/></g><text x=\"205\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">段を下げる</text><text x=\"42\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">質・品位</text></svg>"
+  },
+  "etymology": "de(下へ)+ grade(段・等級)→ 段を下へ落とす → ①(人の)品位を落とす ②(質・環境を)劣化させる ③(化学)分解する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to treat someone without respect; to make something worse in quality; (of a substance) to break down."
+    }
+  ],
+  "cautions": [
+    "人が目的語=品位を落とす・おとしめる/物が目的語=質を落とす・劣化させる(環境問題の長文で頻出)",
+    "environmental degradation=環境の悪化。名詞 degradation は長文の重要語",
+    "demean=態度で相手を軽く扱う/degrade=人間としての価値・等級そのものを下げる(より強い)",
+    "反対語 upgrade=段を上げる(de-と up- の対比で覚える)"
+  ],
+  "patterns": [
+    {
+      "form": "degrade A",
+      "meaning": "Aの品位を落とす・Aを劣化させる"
+    },
+    {
+      "form": "degrade the environment",
+      "meaning": "環境を悪化させる"
+    },
+    {
+      "form": "environmental degradation",
+      "meaning": "環境の悪化"
+    },
+    {
+      "form": "degrading",
+      "meaning": "品位を落とすような"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Pollution has seriously degraded the river.",
+      "ja": "汚染でその川はひどく劣化した。"
+    },
+    {
+      "source": "original",
+      "label": "品位",
+      "en": "Such advertisements degrade women.",
+      "ja": "そのような広告は女性の品位をおとしめる。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Prisoners were forced to do degrading work.",
+      "ja": "囚人たちは屈辱的な仕事をさせられた。"
+    },
+    {
+      "source": "original",
+      "label": "分解",
+      "en": "Plastic takes hundreds of years to degrade.",
+      "ja": "プラスチックは分解するのに何百年もかかる。"
+    },
+    {
+      "source": "original",
+      "label": "品質",
+      "en": "Copying a file many times can degrade the sound quality.",
+      "ja": "ファイルを何度もコピーすると音質が落ちることがある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Forest loss is a major cause of land degradation.",
+      "ja": "森林の減少は土地の劣化の大きな原因だ。"
+    }
+  ],
+  "check_points": [
+    "人が目的語のときと物が目的語のときの意味を言えるか",
+    "degradation の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "環境の長文で degrade / degradation が出る。deteriorate・damage の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3149
+    }
+  ]
+}

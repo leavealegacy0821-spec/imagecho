@@ -1,0 +1,90 @@
+{
+  "word": "encompass",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈkʌmpəs/",
+  "core_image": {
+    "text": "大きな円の中に、まるごと全部おさめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"56\"/><circle cx=\"95\" cy=\"66\" r=\"9\"/><rect x=\"122\" y=\"52\" width=\"18\" height=\"18\"/><polygon points=\"94,110 112,110 103,94\"/><circle cx=\"146\" cy=\"102\" r=\"9\"/><line x1=\"118\" y1=\"90\" x2=\"130\" y2=\"118\"/></g><text x=\"205\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全部ふくむ</text></svg>"
+  },
+  "etymology": "en(中に)+ compass(円・ぐるりと回ったはんい)→ 円の中に入れる → ①(範囲として)ふくむ・網羅する ②取り囲む",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to include a wide range of ideas, subjects, etc.; to surround or cover something completely."
+    }
+  ],
+  "cautions": [
+    "主な意味は「(幅広く)ふくむ・網羅する」:The course encompasses A=講座はAを幅広く扱う",
+    "include=一部としてふくむ/encompass=大きな範囲を丸ごとふくむ(全体を囲う感じ)",
+    "進行形にしない(状態動詞)",
+    "compass(コンパス)=円をかく道具 → 円で囲む、と結びつける"
+  ],
+  "patterns": [
+    {
+      "form": "encompass A",
+      "meaning": "Aを(幅広く)ふくむ・網羅する"
+    },
+    {
+      "form": "encompass a wide range of A",
+      "meaning": "幅広いAをふくむ"
+    },
+    {
+      "form": "be encompassed by A",
+      "meaning": "Aに取り囲まれている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "範囲",
+      "en": "The study encompasses a wide range of topics.",
+      "ja": "その研究は幅広いテーマを扱っている。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "The region encompasses three countries.",
+      "ja": "その地域は3か国にまたがっている。"
+    },
+    {
+      "source": "original",
+      "label": "定義",
+      "en": "Art encompasses music, painting, literature, and more.",
+      "ja": "芸術には音楽・絵画・文学などがすべてふくまれる。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "His job encompasses both sales and marketing.",
+      "ja": "彼の仕事は営業とマーケティングの両方にわたる。"
+    },
+    {
+      "source": "original",
+      "label": "囲む",
+      "en": "The town is encompassed by mountains.",
+      "ja": "その町は山々に囲まれている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The list includes a few examples, but it does not encompass every case.",
+      "ja": "そのリストは例をいくつかふくむが、すべての場合を網羅してはいない。"
+    }
+  ],
+  "check_points": [
+    "include との違いを言えるか",
+    "compass と結びつけて意味を説明できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で include / cover / comprise の言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3152
+    }
+  ]
+}
