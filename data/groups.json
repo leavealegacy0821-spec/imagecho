@@ -797,13 +797,13 @@
     },
     {
       "title": "使い分け:解放する",
+      "note": "release=持っていた・閉じこめていたものを放す ／ liberate=支配やしばりを外して自由にする ／ emancipate=法・身分の上で権利を与えて自由にする ／ unleash=おさえていた強い力を一気に解き放つ",
       "words": [
         "release",
         "liberate",
         "emancipate",
         "unleash"
-      ],
-      "note": "release=持っていた・閉じこめていたものを放す ／ liberate=支配やしばりを外して自由にする ／ emancipate=法・身分の上で権利を与えて自由にする ／ unleash=おさえていた強い力を一気に解き放つ"
+      ]
     },
     {
       "title": "使い分け:辞める・引く",
@@ -1025,7 +1025,7 @@
     },
     {
       "title": "使い分け:集める・ためる",
-      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する)",
+      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する) ／ reap=実ったものをざっくり刈り取る=努力の成果を得る(reap the benefits) ／ glean=落ち穂を拾うように情報のかけらを少しずつ集める(glean A from B)",
       "words": [
         "gather",
         "assemble",
@@ -1040,7 +1040,9 @@
         "convene",
         "muster",
         "rally",
-        "mobilize"
+        "mobilize",
+        "reap",
+        "glean"
       ]
     },
     {
@@ -1352,7 +1354,7 @@
     },
     {
       "title": "使い分け:やる気にさせる・駆り立てる",
-      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action)",
+      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do)",
       "words": [
         "encourage",
         "inspire",
@@ -1361,7 +1363,8 @@
         "spur",
         "rouse",
         "goad",
-        "galvanize"
+        "galvanize",
+        "impel"
       ]
     },
     {
@@ -1416,6 +1419,7 @@
     },
     {
       "title": "使い分け:追い出す",
+      "note": "expel=団体・学校・国から外へはじき出す ／ banish=罰として遠くへ追いやる ／ evict=住んでいる家・土地から法の力で立ち退かせる ／ oust=地位・権力の座から引きずりおろす ／ deport=外国人を国外へ強制送還する ／ ostracize=仲間の輪から口をきかずにはじき出す(陶片追放) ／ alienate=言動のせいで相手の心が離れ、よそ者にしてしまう(追い出しはしない) ／ exile=自分の国の人を祖国の外へ追い、帰れなくする(live in exile)",
       "words": [
         "expel",
         "banish",
@@ -1425,8 +1429,7 @@
         "ostracize",
         "alienate",
         "exile"
-      ],
-      "note": "expel=団体・学校・国から外へはじき出す ／ banish=罰として遠くへ追いやる ／ evict=住んでいる家・土地から法の力で立ち退かせる ／ oust=地位・権力の座から引きずりおろす ／ deport=外国人を国外へ強制送還する ／ ostracize=仲間の輪から口をきかずにはじき出す(陶片追放) ／ alienate=言動のせいで相手の心が離れ、よそ者にしてしまう(追い出しはしない) ／ exile=自分の国の人を祖国の外へ追い、帰れなくする(live in exile)"
+      ]
     },
     {
       "title": "使い分け:奪う・盗む",
@@ -1495,7 +1498,7 @@
     },
     {
       "title": "使い分け:立ち向かう・対処する",
-      "note": "face=顔を向けて直面する ／ confront=正面から立ち向かう ／ encounter=思いがけず出くわす ／ tackle=組み付いて取り組む ／ cope=うまく切り抜ける ／ deal with=処理する ／ handle=手で扱うように処理する ／ conquer=戦って打ち負かす・克服する",
+      "note": "face=顔を向けて直面する ／ confront=正面から立ち向かう ／ encounter=思いがけず出くわす ／ tackle=組み付いて取り組む ／ cope=うまく切り抜ける ／ deal with=処理する ／ handle=手で扱うように処理する ／ conquer=戦って打ち負かす・克服する ／ wrestle=組み合ってねじ伏せようと長く格闘する(wrestle with 悩み・良心) ／ grapple=手ごわい難問にがっちりつかみかかって取り組む(grapple with)",
       "words": [
         "face",
         "confront",
@@ -1505,7 +1508,9 @@
         "deal",
         "handle",
         "manage",
-        "conquer"
+        "conquer",
+        "wrestle",
+        "grapple"
       ]
     },
     {
@@ -3100,7 +3105,7 @@
     },
     {
       "title": "使い分け:押す・引く",
-      "note": "push=手を当てて向こうへ押しやる ／ shove=乱暴にぐいっと押しのける ／ thrust=一点にぐいっと突き出す ／ press=上からぐっと押しつける ／ pull=つかんでこちらへ引き寄せる ／ tug=ぐいっぐいっと強く引く ／ drag=重いものを地面に引きずる ／ haul=重いものを力をこめて長く引いて運ぶ ／ draw=なめらかに引き寄せる ／ yank=いきなり一回ぐいっと引っぱる ／ wrench=ねじりながら無理やりもぎ取る ／ pry=すきまに棒を差しこんでこじ開ける(pry into=詮索する)",
+      "note": "push=手を当てて向こうへ押しやる ／ shove=乱暴にぐいっと押しのける ／ thrust=一点にぐいっと突き出す ／ press=上からぐっと押しつける ／ pull=つかんでこちらへ引き寄せる ／ tug=ぐいっぐいっと強く引く ／ drag=重いものを地面に引きずる ／ haul=重いものを力をこめて長く引いて運ぶ ／ draw=なめらかに引き寄せる ／ yank=いきなり一回ぐいっと引っぱる ／ wrench=ねじりながら無理やりもぎ取る ／ pry=すきまに棒を差しこんでこじ開ける(pry into=詮索する) ／ propel=うしろから力を加えて前へぐんと押し進める(推進する)",
       "words": [
         "push",
         "shove",
@@ -3113,7 +3118,8 @@
         "draw",
         "yank",
         "wrench",
-        "pry"
+        "pry",
+        "propel"
       ]
     },
     {
@@ -3557,6 +3563,7 @@
     },
     {
       "title": "使い分け:器用・手なれた",
+      "note": "nimble=指先・足さばきが小さくすばやく軽い ／ agile=全身をしなやかに使いすぐ向きを変えられる ／ deft=むだなく手ぎわよくさっと片づける(うまさ) ／ clumsy=手足がこわばってぎこちなく物を落とす ／ proficient=練習で上達して使いこなせる ／ competent=求められる水準にちょうど見合う力がある",
       "words": [
         "nimble",
         "agile",
@@ -3564,18 +3571,17 @@
         "clumsy",
         "proficient",
         "competent"
-      ],
-      "note": "nimble=指先・足さばきが小さくすばやく軽い ／ agile=全身をしなやかに使いすぐ向きを変えられる ／ deft=むだなく手ぎわよくさっと片づける(うまさ) ／ clumsy=手足がこわばってぎこちなく物を落とす ／ proficient=練習で上達して使いこなせる ／ competent=求められる水準にちょうど見合う力がある"
+      ]
     },
     {
       "title": "使い分け:肥えた・不毛の",
+      "note": "fertile=土に実を生み出す力が詰まっている ／ lush=水けたっぷりの緑が実際に生い茂る(見た目) ／ barren=何も生えず何も生まれない(結果) ／ arid=雨がなく、からからに乾ききった(原因)",
       "words": [
         "fertile",
         "lush",
         "barren",
         "arid"
-      ],
-      "note": "fertile=土に実を生み出す力が詰まっている ／ lush=水けたっぷりの緑が実際に生い茂る(見た目) ／ barren=何も生えず何も生まれない(結果) ／ arid=雨がなく、からからに乾ききった(原因)"
+      ]
     },
     {
       "title": "使い分け:丈夫な・もろい",
@@ -3723,6 +3729,18 @@
         "extraordinary",
         "brilliant",
         "tremendous"
+      ]
+    },
+    {
+      "title": "使い分け:上回る・しのぐ",
+      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる",
+      "words": [
+        "surpass",
+        "exceed",
+        "excel",
+        "outweigh",
+        "overshadow",
+        "eclipse"
       ]
     },
     {
@@ -4257,12 +4275,14 @@
     },
     {
       "title": "使い分け:戦う・攻める",
-      "note": "battle=ある場所でのひとつの戦い・激しい闘い ／ combat=問題や敵と正面から打ち合う(combat crime) ／ attack=こちらから攻めかかる(attack A ／ an attack on A) ／ assault=いきなり飛びかかって暴力をふるう(暴行)",
+      "note": "battle=ある場所でのひとつの戦い・激しい闘い ／ combat=問題や敵と正面から打ち合う(combat crime) ／ attack=こちらから攻めかかる(attack A ／ an attack on A) ／ assault=いきなり飛びかかって暴力をふるう(暴行) ／ brawl=人前で大勢が入り乱れるやかましい殴り合い(乱闘) ／ skirmish=本格的な戦いの手前の、小さく短い小競り合い",
       "words": [
         "battle",
         "combat",
         "attack",
-        "assault"
+        "assault",
+        "brawl",
+        "skirmish"
       ]
     },
     {
@@ -4978,53 +4998,53 @@
     },
     {
       "title": "イディオム:やめる・断る・延ばす",
+      "note": "give up=にぎっていたものを手ばなす ／ call off=「やめ!」と呼んで予定をなくす ／ put off=予定を先へずらす(なくさない) ／ turn down=申し出をはねつけて下げる",
       "words": [
         "give up",
         "call off",
         "put off",
         "turn down"
-      ],
-      "note": "give up=にぎっていたものを手ばなす ／ call off=「やめ!」と呼んで予定をなくす ／ put off=予定を先へずらす(なくさない) ／ turn down=申し出をはねつけて下げる"
+      ]
     },
     {
       "title": "イディオム:起こる・起こす・現れる",
+      "note": "come about=ことがやって来る(自動詞) ／ bring about=結果を持ってくる(他動詞) ／ break out=殻を破って急に起こる(戦争・火事) ／ turn up=ひょっこり現れる",
       "words": [
         "come about",
         "bring about",
         "break out",
         "turn up"
-      ],
-      "note": "come about=ことがやって来る(自動詞) ／ bring about=結果を持ってくる(他動詞) ／ break out=殻を破って急に起こる(戦争・火事) ／ turn up=ひょっこり現れる"
+      ]
     },
     {
       "title": "イディオム:わかる・考え出す",
+      "note": "find out=調べて事実を知る ／ figure out=考えて答えを出す ／ work out=手をかけて解く・うまくいく ／ make out=ぼんやりからなんとか見分ける ／ come up with=案が浮かんで出す",
       "words": [
         "find out",
         "figure out",
         "work out",
         "make out",
         "come up with"
-      ],
-      "note": "find out=調べて事実を知る ／ figure out=考えて答えを出す ／ work out=手をかけて解く・うまくいく ／ make out=ぼんやりからなんとか見分ける ／ come up with=案が浮かんで出す"
+      ]
     },
     {
       "title": "イディオム:人を見る目",
+      "note": "take after=親のあとを受けついで似る ／ look up to=上の人を見上げる(尊敬) ／ look down on=上から見下ろす(軽蔑)",
       "words": [
         "take after",
         "look up to",
         "look down on"
-      ],
-      "note": "take after=親のあとを受けついで似る ／ look up to=上の人を見上げる(尊敬) ／ look down on=上から見下ろす(軽蔑)"
+      ]
     },
     {
       "title": "イディオム:付き合いつづける・埋める",
+      "note": "keep up with=遅れず横に並びつづける ／ put up with=いやなものをそばに置いて耐える ／ make up for=足りない分を作って埋める ／ carry out=計画を外へ運び出して実行",
       "words": [
         "keep up with",
         "put up with",
         "make up for",
         "carry out"
-      ],
-      "note": "keep up with=遅れず横に並びつづける ／ put up with=いやなものをそばに置いて耐える ／ make up for=足りない分を作って埋める ／ carry out=計画を外へ運び出して実行"
+      ]
     },
     {
       "title": "語法:to do を取る",

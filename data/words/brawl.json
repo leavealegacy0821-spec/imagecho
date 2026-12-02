@@ -1,0 +1,99 @@
+{
+  "word": "brawl",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/brɔːl/",
+  "core_image": {
+    "text": "大勢が入り乱れて、わめきながら殴り合う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"110\" y2=\"64\"/><line x1=\"120\" y1=\"74\" x2=\"70\" y2=\"64\"/><line x1=\"120\" y1=\"74\" x2=\"170\" y2=\"64\"/><line x1=\"180\" y1=\"74\" x2=\"130\" y2=\"64\"/><polyline points=\"85,40 90,30 95,40 100,30\"/><polyline points=\"145,40 150,30 155,40 160,30\"/></g><text x=\"120\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">入り乱れて殴り合い</text></svg>"
+  },
+  "etymology": "古い英語の「騒ぎ立てる・わめく」から → 大声で騒ぐけんか → 乱闘(する)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a noisy and rough fight, usually in a public place."
+    },
+    {
+      "pos": "動詞",
+      "text": "to fight in a noisy and rough way."
+    }
+  ],
+  "cautions": [
+    "fight=けんか・戦い全般/brawl=人前でのやかましい乱闘(酒場・試合後など)。武器や作戦はない",
+    "a street brawl=路上の乱闘、a drunken brawl=酔ってのけんか",
+    "動詞は自動詞:brawl with A=Aと乱闘する",
+    "skirmish=軍隊などの小さな短い衝突/brawl=一般の人の騒がしい殴り合い"
+  ],
+  "patterns": [
+    {
+      "form": "a street brawl",
+      "meaning": "路上の乱闘"
+    },
+    {
+      "form": "a drunken brawl",
+      "meaning": "酔っぱらいのけんか"
+    },
+    {
+      "form": "get into a brawl",
+      "meaning": "乱闘になる"
+    },
+    {
+      "form": "brawl with A",
+      "meaning": "Aと乱闘する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "試合後",
+      "en": "A brawl broke out between fans after the match.",
+      "ja": "試合後、ファンの間で乱闘が起きた。"
+    },
+    {
+      "source": "original",
+      "label": "逮捕",
+      "en": "Three men were arrested after a street brawl last night.",
+      "ja": "昨夜の路上の乱闘のあと、3人の男が逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "巻きこまれる",
+      "en": "He got into a brawl at a bar and broke his nose.",
+      "ja": "彼はバーで乱闘に巻きこまれ、鼻の骨を折った。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The players brawled on the field until the referee stopped them.",
+      "ja": "選手たちは審判が止めるまで、グラウンドで殴り合った。"
+    },
+    {
+      "source": "original",
+      "label": "議会",
+      "en": "The debate turned into a brawl, and some members threw chairs.",
+      "ja": "討論は乱闘になり、いすを投げる議員もいた。"
+    },
+    {
+      "source": "original",
+      "label": "酔って",
+      "en": "Police were called to a drunken brawl outside the station.",
+      "ja": "駅の外での酔っぱらいのけんかに警察が呼ばれた。"
+    }
+  ],
+  "check_points": [
+    "fight との違いを言えるか",
+    "a brawl broke out の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース英語・長文で a brawl broke out の形で出る。fight / scuffle の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3140
+    }
+  ]
+}
