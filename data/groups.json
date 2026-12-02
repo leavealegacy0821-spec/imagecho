@@ -48,7 +48,7 @@
     },
     {
       "title": "使い分け:言う・話す",
-      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す",
+      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける",
       "words": [
         "say",
         "tell",
@@ -56,7 +56,9 @@
         "talk",
         "mention",
         "remark",
-        "utter"
+        "utter",
+        "stutter",
+        "babble"
       ]
     },
     {
@@ -567,7 +569,7 @@
     },
     {
       "title": "使い分け:責める",
-      "note": "blame=責任を負わせる(blame A for B) ／ accuse=罪を言い立てる(accuse A of B) ／ criticize=欠点を批判する ／ condemn=厳しく非難・有罪とする ／ scold=(子どもを)しかる ／ charge=罪に問う・告発する ／ reproach=失望をこめてとがめる(reproach A for B) ／ rebuke=上の立場からぴしゃりと叱責する ／ reprimand=上司・役所が正式に処分としてしかる ／ admonish=これからのために穏やかに言い聞かせる(admonish A not to do) ／ censure=議会・団体が公式に「よくない」と判定する ／ denounce=みんなの前で悪だと公然と決めつける・告発する ／ chide=軽くたしなめるように小言を言う(chide A for doing)",
+      "note": "blame=責任を負わせる(blame A for B) ／ accuse=罪を言い立てる(accuse A of B) ／ criticize=欠点を批判する ／ condemn=厳しく非難・有罪とする ／ scold=(子どもを)しかる ／ charge=罪に問う・告発する ／ reproach=失望をこめてとがめる(reproach A for B) ／ rebuke=上の立場からぴしゃりと叱責する ／ reprimand=上司・役所が正式に処分としてしかる ／ admonish=これからのために穏やかに言い聞かせる(admonish A not to do) ／ censure=議会・団体が公式に「よくない」と判定する ／ denounce=みんなの前で悪だと公然と決めつける・告発する ／ chide=軽くたしなめるように小言を言う(chide A for doing) ／ nag=同じ小言をしつこく何度もくり返す(nag A to do) ／ berate=怒りにまかせて長々と激しくどなりつける(berate A for B) ／ indict=罪を指して正式に起訴する(c を読まない)",
       "words": [
         "blame",
         "accuse",
@@ -581,7 +583,10 @@
         "admonish",
         "censure",
         "denounce",
-        "chide"
+        "chide",
+        "nag",
+        "berate",
+        "indict"
       ]
     },
     {
@@ -1073,7 +1078,7 @@
     },
     {
       "title": "使い分け:置く・上げる",
-      "note": "lie=横たわる(自) ／ lay=横たえる(他) ／ rise=上がる(自) ／ raise=上げる(他) ／ arise=(問題が)生じる ／ lift=持ち上げる ／ set・put=置く ／ heave=重いものを「うんっ」と全身の力で持ち上げ放る ／ hoist=ロープや滑車で高くつり上げる・旗を揚げる",
+      "note": "lie=横たわる(自) ／ lay=横たえる(他) ／ rise=上がる(自) ／ raise=上げる(他) ／ arise=(問題が)生じる ／ lift=持ち上げる ／ set・put=置く ／ heave=重いものを「うんっ」と全身の力で持ち上げ放る ／ hoist=ロープや滑車で高くつり上げる・旗を揚げる ／ elevate=一段高いところへ持ち上げる・(地位・質・数値を)高める",
       "words": [
         "lie",
         "lay",
@@ -1084,7 +1089,8 @@
         "set",
         "put",
         "heave",
-        "hoist"
+        "hoist",
+        "elevate"
       ]
     },
     {
@@ -3108,7 +3114,7 @@
     },
     {
       "title": "使い分け:押す・引く",
-      "note": "push=手を当てて向こうへ押しやる ／ shove=乱暴にぐいっと押しのける ／ thrust=一点にぐいっと突き出す ／ press=上からぐっと押しつける ／ pull=つかんでこちらへ引き寄せる ／ tug=ぐいっぐいっと強く引く ／ drag=重いものを地面に引きずる ／ haul=重いものを力をこめて長く引いて運ぶ ／ draw=なめらかに引き寄せる ／ yank=いきなり一回ぐいっと引っぱる ／ wrench=ねじりながら無理やりもぎ取る ／ pry=すきまに棒を差しこんでこじ開ける(pry into=詮索する) ／ propel=うしろから力を加えて前へぐんと押し進める(推進する)",
+      "note": "push=手を当てて向こうへ押しやる ／ shove=乱暴にぐいっと押しのける ／ thrust=一点にぐいっと突き出す ／ press=上からぐっと押しつける ／ pull=つかんでこちらへ引き寄せる ／ tug=ぐいっぐいっと強く引く ／ drag=重いものを地面に引きずる ／ haul=重いものを力をこめて長く引いて運ぶ ／ draw=なめらかに引き寄せる ／ yank=いきなり一回ぐいっと引っぱる ／ wrench=ねじりながら無理やりもぎ取る ／ pry=すきまに棒を差しこんでこじ開ける(pry into=詮索する) ／ propel=うしろから力を加えて前へぐんと押し進める(推進する) ／ jerk=いきなり短くがくんと引く・動く(knee-jerk=反射的な)",
       "words": [
         "push",
         "shove",
@@ -3122,7 +3128,8 @@
         "yank",
         "wrench",
         "pry",
-        "propel"
+        "propel",
+        "jerk"
       ]
     },
     {
@@ -3269,7 +3276,7 @@
     },
     {
       "title": "使い分け:触れる・たたく",
-      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も)",
+      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉)",
       "words": [
         "touch",
         "stroke",
@@ -3289,7 +3296,9 @@
         "nudge",
         "tickle",
         "scrape",
-        "graze"
+        "graze",
+        "prod",
+        "jab"
       ]
     },
     {
@@ -4034,11 +4043,12 @@
     },
     {
       "title": "使い分け:ひるむ・身をすくめる",
-      "note": "flinch=向かってくるものに体がびくっと引ける(without flinching=ひるまずに) ／ wince=痛み・いやなことに顔がぎゅっとゆがむ ／ cringe=はずかしさ・恐れで身を縮める・いたたまれない",
+      "note": "flinch=向かってくるものに体がびくっと引ける(without flinching=ひるまずに) ／ wince=痛み・いやなことに顔がぎゅっとゆがむ ／ cringe=はずかしさ・恐れで身を縮める・いたたまれない ／ recoil=ぎょっとしてうしろへぱっと身を引く・ばねのようにはね返る",
       "words": [
         "flinch",
         "wince",
-        "cringe"
+        "cringe",
+        "recoil"
       ]
     },
     {
