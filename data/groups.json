@@ -540,7 +540,7 @@
     },
     {
       "title": "使い分け:妨げる・防ぐ",
-      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語)",
+      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語) ／ foil=たくらみを直前でつぶす ／ hindrance=足を引っぱるじゃまもの(名詞)",
       "words": [
         "prevent",
         "hinder",
@@ -555,7 +555,9 @@
         "thwart",
         "curb",
         "forestall",
-        "preclude"
+        "preclude",
+        "foil",
+        "hindrance"
       ]
     },
     {
@@ -773,7 +775,7 @@
     },
     {
       "title": "使い分け:やめる・終える",
-      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる",
+      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ",
       "words": [
         "stop",
         "cease",
@@ -785,12 +787,15 @@
         "complete",
         "terminate",
         "halt",
-        "pause"
+        "pause",
+        "discontinue",
+        "shelve",
+        "adjourn"
       ]
     },
     {
       "title": "使い分け:手放す・捨てる",
-      "note": "abandon=見捨てて置き去りにする ／ discard=要らないものを捨てる ／ surrender=降参して明け渡す ／ yield=(押されて)譲る ／ sacrifice=大事なものを犠牲にする ／ relinquish=権利・地位をしぶしぶ手放す ／ forsake=大切にしてきた人・信念に背を向けて捨てる ／ waive=使えるはずの権利・料金・規則をあえて使わない(免除する) ／ forfeit=違反・失敗の罰として権利・物を失う",
+      "note": "abandon=見捨てて置き去りにする ／ discard=要らないものを捨てる ／ surrender=降参して明け渡す ／ yield=(押されて)譲る ／ sacrifice=大事なものを犠牲にする ／ relinquish=権利・地位をしぶしぶ手放す ／ forsake=大切にしてきた人・信念に背を向けて捨てる ／ waive=使えるはずの権利・料金・規則をあえて使わない(免除する) ／ forfeit=違反・失敗の罰として権利・物を失う ／ dump=乱暴にどさっと投げ捨てる ／ scrap=くず扱いして捨てる・計画を取りやめる",
       "words": [
         "abandon",
         "discard",
@@ -801,7 +806,9 @@
         "relinquish",
         "forsake",
         "waive",
-        "forfeit"
+        "forfeit",
+        "dump",
+        "scrap"
       ]
     },
     {
@@ -1631,7 +1638,7 @@
     },
     {
       "title": "使い分け:避ける・逃れる",
-      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす",
+      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす",
       "words": [
         "avoid",
         "escape",
@@ -1642,7 +1649,10 @@
         "dodge",
         "elude",
         "shun",
-        "avert"
+        "avert",
+        "circumvent",
+        "bypass",
+        "sidestep"
       ]
     },
     {

@@ -1,0 +1,98 @@
+{
+  "word": "bypass",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈbaɪpæs/",
+  "core_image": {
+    "text": "まん中を通らず、わきの道を通ってすり抜ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"60\" r=\"24\"/><line x1=\"16\" y1=\"60\" x2=\"96\" y2=\"60\"/><line x1=\"144\" y1=\"60\" x2=\"224\" y2=\"60\"/><path d=\"M40,60 Q120,150 200,60\"/><polyline points=\"186,66 200,60 198,76\"/></g><text x=\"120\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">町</text><text x=\"120\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わき道</text></svg>"
+  },
+  "etymology": "by(わきに)+ pass(通る)→ わきを通り過ぎる → 迂回する/(手順・人を)飛ばす/名詞 バイパス道路・(心臓の)バイパス手術",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to go around a town or place; to avoid a rule, system or person in order to do something faster."
+    },
+    {
+      "pos": "名詞",
+      "text": "a road that goes around a town; a medical operation that makes a new path for blood."
+    }
+  ],
+  "cautions": [
+    "他動詞:bypass the city=町を迂回する(around は不要)",
+    "手順・人を「飛ばす」:bypass the manager=上司を飛ばして(上の人に)話をもっていく",
+    "circumvent=規則の抜け道を(ずるく)探す/bypass=中心・正式な手順を通らずに済ます(ずるさは弱い)"
+  ],
+  "patterns": [
+    {
+      "form": "bypass the city / town",
+      "meaning": "町を迂回する"
+    },
+    {
+      "form": "bypass A and go straight to B",
+      "meaning": "Aを飛ばして直接Bへ行く"
+    },
+    {
+      "form": "a bypass",
+      "meaning": "バイパス道路"
+    },
+    {
+      "form": "heart bypass surgery",
+      "meaning": "心臓バイパス手術"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "The new road bypasses the town center.",
+      "ja": "新しい道路は町の中心部を迂回する。"
+    },
+    {
+      "source": "original",
+      "label": "手順",
+      "en": "She bypassed her manager and went straight to the president.",
+      "ja": "彼女は上司を飛ばして社長に直接話をもっていった。"
+    },
+    {
+      "source": "original",
+      "label": "制度",
+      "en": "Online shopping lets makers bypass traditional stores.",
+      "ja": "ネット通販によって、メーカーは従来の店を通さずに済む。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Take the bypass if you want to avoid traffic.",
+      "ja": "渋滞を避けたいならバイパスを使いなさい。"
+    },
+    {
+      "source": "original",
+      "label": "手術",
+      "en": "My grandfather had heart bypass surgery last year.",
+      "ja": "祖父は去年、心臓のバイパス手術を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "circumvent との比較",
+      "en": "The software bypasses the slow server; it does not circumvent any rules.",
+      "ja": "そのソフトは遅いサーバーを通らずに済ませるだけで、規則の抜け道を使うわけではない。"
+    }
+  ],
+  "check_points": [
+    "他動詞で around が要らないことが言えるか",
+    "circumvent とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「(仲介を)通さずに済ます」の意味が問われる。avoid・skip と言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3215
+    }
+  ]
+}

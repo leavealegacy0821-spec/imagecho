@@ -1,0 +1,98 @@
+{
+  "word": "scrap",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/skræp/",
+  "core_image": {
+    "text": "役に立たなくなったものを、くず扱いして捨てる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"24\" y=\"30\" width=\"80\" height=\"64\"/><line x1=\"36\" y1=\"46\" x2=\"92\" y2=\"46\"/><line x1=\"36\" y1=\"60\" x2=\"92\" y2=\"60\"/><line x1=\"36\" y1=\"74\" x2=\"80\" y2=\"74\"/><line x1=\"18\" y1=\"24\" x2=\"110\" y2=\"100\"/><line x1=\"110\" y1=\"24\" x2=\"18\" y2=\"100\"/><line x1=\"116\" y1=\"76\" x2=\"156\" y2=\"96\"/><polyline points=\"151.4,89.4 156,96 148,96.3\"/><polygon points=\"164,90 212,90 204,140 172,140\"/><line x1=\"160\" y1=\"90\" x2=\"216\" y2=\"90\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/></g><text x=\"64\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">古い計画</text><text x=\"188\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くずに</text></svg>"
+  },
+  "etymology": "古ノルド語 skrap(切れはし・くず)→ 小さなかけら・くず → くずとして捨てる → (計画・制度を)廃止する/(機械を)スクラップにする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to get rid of something old or useless; to cancel a plan or system."
+    },
+    {
+      "pos": "名詞",
+      "text": "a small piece of something; old metal or material that can be used again."
+    }
+  ],
+  "cautions": [
+    "物だけでなく計画・制度にも使う:scrap the plan=計画を取りやめる、scrap the tax=税を廃止する",
+    "名詞 a scrap of paper=紙切れ、not a scrap of evidence=証拠がかけらもない(否定で「少しも」)",
+    "abolish=制度・法律を正式に廃止する(かたい)/scrap=いらないものとしてあっさり捨てる・やめる(口語〜報道)/dump=乱暴に投げ捨てる"
+  ],
+  "patterns": [
+    {
+      "form": "scrap a plan / project",
+      "meaning": "計画を取りやめる"
+    },
+    {
+      "form": "scrap a car / ship",
+      "meaning": "車・船をスクラップにする"
+    },
+    {
+      "form": "a scrap of A",
+      "meaning": "Aの切れはし・ほんの少しのA"
+    },
+    {
+      "form": "not a scrap of A",
+      "meaning": "Aがかけらもない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The city scrapped its plan to build a new stadium.",
+      "ja": "市は新しい競技場を建てる計画を取りやめた。"
+    },
+    {
+      "source": "original",
+      "label": "制度",
+      "en": "The government decided to scrap the old exam system.",
+      "ja": "政府は古い試験制度を廃止することにした。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "The old ships were scrapped and sold as metal.",
+      "ja": "古い船は解体され、金属として売られた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "She wrote his number on a scrap of paper.",
+      "ja": "彼女は彼の番号を紙切れに書いた。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "There is not a scrap of evidence against him.",
+      "ja": "彼に不利な証拠はかけらもない。"
+    },
+    {
+      "source": "original",
+      "label": "abolish との比較",
+      "en": "The law was formally abolished, but most people had scrapped the custom long before.",
+      "ja": "その法律は正式に廃止されたが、ほとんどの人はとっくにその習慣を捨てていた。"
+    }
+  ],
+  "check_points": [
+    "計画・制度にも使える(取りやめる)ことが言えるか",
+    "not a scrap of A の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "報道文の scrap a plan(取りやめる)が cancel・abandon と言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3209
+    }
+  ]
+}

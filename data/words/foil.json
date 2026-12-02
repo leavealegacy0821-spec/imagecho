@@ -1,0 +1,102 @@
+{
+  "word": "foil",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/fɔɪl/",
+  "core_image": {
+    "text": "たくらみがうまくいく直前に、横から阻んでつぶす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"64\" y2=\"80\"/><line x1=\"68\" y1=\"80\" x2=\"128\" y2=\"80\"/><polyline points=\"121,76.2 128,80 121,83.8\"/><rect x=\"136\" y=\"44\" width=\"10\" height=\"96\"/><line x1=\"196\" y1=\"70\" x2=\"196\" y2=\"140\"/><polygon points=\"196,70 220,78 196,86\"/></g><text x=\"100\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たくらみ</text><text x=\"208\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">阻止</text></svg>"
+  },
+  "etymology": "古フランス語 fouler(踏みつける)→ (獲物の足跡を)踏み荒らす → 計画をくじく・阻止する。名詞 foil(アルミはく)は「葉」の語(別語源)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stop someone from succeeding in doing something bad."
+    },
+    {
+      "pos": "名詞",
+      "text": "very thin metal sheet used for wrapping food; a person or thing that makes another seem better by contrast."
+    }
+  ],
+  "cautions": [
+    "悪だくみ(強盗・テロ・脱走など)を阻止するときによく使う。受け身 be foiled が多い",
+    "thwart とほぼ同じ意味(foil の方が新聞・物語で多い)。prevent=起こらないようにする(一般)/foil=実行される直前につぶす",
+    "名詞は別語源:aluminum foil=アルミホイル、a foil for A=Aを引き立てる役"
+  ],
+  "patterns": [
+    {
+      "form": "foil a plot / plan / attempt",
+      "meaning": "たくらみ・試みを阻止する"
+    },
+    {
+      "form": "be foiled",
+      "meaning": "くじかれる"
+    },
+    {
+      "form": "foil A’s attempt to do",
+      "meaning": "Aの〜しようとする試みをくじく"
+    },
+    {
+      "form": "aluminum foil",
+      "meaning": "アルミホイル"
+    },
+    {
+      "form": "a foil for / to A",
+      "meaning": "Aを引き立てる役"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "強盗",
+      "en": "Police foiled a plan to rob the bank.",
+      "ja": "警察は銀行強盗の計画を阻止した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The escape attempt was foiled by a sharp-eyed guard.",
+      "ja": "脱走の試みは目ざとい警備員によって阻まれた。"
+    },
+    {
+      "source": "original",
+      "label": "attempt",
+      "en": "The goalkeeper foiled every attempt to score.",
+      "ja": "ゴールキーパーは得点のあらゆる試みを阻んだ。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The detective foiled the villain at the last minute.",
+      "ja": "探偵は最後の最後で悪党のたくらみをくじいた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Wrap the fish in foil and bake it for twenty minutes.",
+      "ja": "魚をホイルで包んで20分焼きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "prevent との比較",
+      "en": "Better locks prevent burglaries, but it was a neighbor who foiled this one.",
+      "ja": "よい鍵は空き巣を防ぐが、今回の空き巣を阻止したのは近所の人だった。"
+    }
+  ],
+  "check_points": [
+    "be foiled(くじかれる)の形が言えるか",
+    "thwart・prevent とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "報道文の foil a plot が thwart・prevent と言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3213
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "word": "shelve",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ʃelv/",
+  "core_image": {
+    "text": "計画を棚の上にのせて、しばらく手をつけない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"130\" y1=\"56\" x2=\"226\" y2=\"56\"/><line x1=\"140\" y1=\"56\" x2=\"152\" y2=\"70\"/><line x1=\"214\" y1=\"56\" x2=\"202\" y2=\"70\"/><rect x=\"164\" y=\"30\" width=\"36\" height=\"26\"/><line x1=\"170\" y1=\"40\" x2=\"194\" y2=\"40\"/><line x1=\"170\" y1=\"47\" x2=\"190\" y2=\"47\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"90\" y2=\"54\"/><line x1=\"60\" y1=\"78\" x2=\"84\" y2=\"96\"/><line x1=\"98\" y1=\"50\" x2=\"150\" y2=\"40\"/><polyline points=\"142.4,37.6 150,40 143.8,45.1\"/></g><text x=\"178\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">棚上げ</text></svg>"
+  },
+  "etymology": "shelf(棚)の動詞形 → 棚にのせる → (計画・問題を)棚上げする・保留にする/(本を)棚に並べる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to decide not to continue with a plan for a period of time; to put things on a shelf."
+    }
+  ],
+  "cautions": [
+    "やめるのではなく「いったん棚に置いておく」。あとで再開するかもしれない",
+    "put off=延期する(予定の日を後ろにずらす)/shelve=計画そのものを保留にして手をつけない/scrap=取りやめて捨てる",
+    "shelf の複数形 shelves と形が同じ(動詞の shelve + s)。つづりに注意"
+  ],
+  "patterns": [
+    {
+      "form": "shelve a plan / project",
+      "meaning": "計画を棚上げする"
+    },
+    {
+      "form": "be shelved",
+      "meaning": "保留になる"
+    },
+    {
+      "form": "shelve books",
+      "meaning": "本を棚に並べる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The plan to build a new airport was shelved because of the cost.",
+      "ja": "新しい空港の建設計画は費用のために棚上げされた。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company shelved the project until the economy improved.",
+      "ja": "会社は景気が回復するまでそのプロジェクトを保留にした。"
+    },
+    {
+      "source": "original",
+      "label": "議論",
+      "en": "They agreed to shelve the issue for now.",
+      "ja": "彼らはその問題をひとまず棚上げすることで合意した。"
+    },
+    {
+      "source": "original",
+      "label": "本",
+      "en": "The librarian was shelving new books.",
+      "ja": "司書は新しい本を棚に並べていた。"
+    },
+    {
+      "source": "original",
+      "label": "再開",
+      "en": "The idea was shelved for years before it was finally revived.",
+      "ja": "そのアイデアは何年も棚上げされたのち、ようやく復活した。"
+    },
+    {
+      "source": "original",
+      "label": "scrap との比較",
+      "en": "They didn’t scrap the plan; they just shelved it.",
+      "ja": "彼らは計画を取りやめたのではなく、棚上げしただけだ。"
+    }
+  ],
+  "check_points": [
+    "scrap(取りやめる)とのちがい(いったん保留)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "報道文に出る。put on hold・postpone との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3211
+    }
+  ]
+}

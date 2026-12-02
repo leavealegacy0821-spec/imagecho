@@ -1,0 +1,93 @@
+{
+  "word": "adjourn",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈdʒɜːrn/",
+  "core_image": {
+    "text": "会議をいったん閉じて、別の日・別の場所へ持ちこす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"86\" width=\"96\" height=\"8\"/><line x1=\"30\" y1=\"94\" x2=\"30\" y2=\"130\"/><line x1=\"106\" y1=\"94\" x2=\"106\" y2=\"130\"/><circle cx=\"44\" cy=\"70\" r=\"8\"/><circle cx=\"68\" cy=\"70\" r=\"8\"/><circle cx=\"92\" cy=\"70\" r=\"8\"/><line x1=\"124\" y1=\"78\" x2=\"158\" y2=\"78\"/><polyline points=\"151,74.2 158,78 151,81.8\"/><rect x=\"166\" y=\"50\" width=\"54\" height=\"50\"/><line x1=\"166\" y1=\"62\" x2=\"220\" y2=\"62\"/><line x1=\"180\" y1=\"44\" x2=\"180\" y2=\"56\"/><line x1=\"206\" y1=\"44\" x2=\"206\" y2=\"56\"/></g><text x=\"68\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">会議</text><text x=\"193\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">後日</text></svg>"
+  },
+  "etymology": "古フランス語 a(〜へ)+ jorn(日、journal・journey と同じ根)→ 別の日へ回す → (会議・裁判を)休会する・延期する/(別の場所へ)移る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stop a meeting or trial for a short time, or until a later day."
+    }
+  ],
+  "cautions": [
+    "会議・裁判・議会に使う語。adjourn the meeting until Monday=会議を月曜まで休会する",
+    "自動詞でも使う:The court adjourned.=閉廷した。adjourn to A=(場所)Aへ席を移す",
+    "postpone=始める前の予定を後にずらす/adjourn=始まった会議をいったん閉じて続きを後日に/suspend=一時停止する"
+  ],
+  "patterns": [
+    {
+      "form": "adjourn the meeting",
+      "meaning": "会議を休会にする"
+    },
+    {
+      "form": "adjourn until / till A",
+      "meaning": "Aまで休会する"
+    },
+    {
+      "form": "adjourn for lunch",
+      "meaning": "昼食のため休会する"
+    },
+    {
+      "form": "adjourn to A",
+      "meaning": "Aへ席を移す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "The chairperson adjourned the meeting until next Tuesday.",
+      "ja": "議長は会議を来週の火曜日まで休会とした。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The trial was adjourned because a witness was ill.",
+      "ja": "証人が病気だったため、裁判は延期された。"
+    },
+    {
+      "source": "original",
+      "label": "昼食",
+      "en": "The committee adjourned for lunch at noon.",
+      "ja": "委員会は正午に昼食のため休会した。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "The court adjourned at five o’clock.",
+      "ja": "裁判所は5時に閉廷した。"
+    },
+    {
+      "source": "original",
+      "label": "場所",
+      "en": "After dinner, the guests adjourned to the living room.",
+      "ja": "夕食後、客たちは居間に席を移した。"
+    },
+    {
+      "source": "original",
+      "label": "postpone との比較",
+      "en": "The meeting was postponed before it began, while yesterday’s meeting was adjourned halfway through.",
+      "ja": "その会議は始まる前に延期されたが、昨日の会議は途中で休会になった。"
+    }
+  ],
+  "check_points": [
+    "postpone とのちがい(始まった会議を持ちこす)が言えるか",
+    "adjourn to A(席を移す)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会議・裁判の場面に出る。postpone・suspend と並べて問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3212
+    }
+  ]
+}
