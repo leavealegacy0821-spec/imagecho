@@ -1,0 +1,94 @@
+{
+  "word": "deflect",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈflekt/",
+  "core_image": {
+    "text": "まっすぐ来たものを、横へはじいてそらす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"80\" x2=\"110\" y2=\"80\"/><polyline points=\"103,76.2 110,80 103,83.8\"/><line x1=\"124\" y1=\"40\" x2=\"124\" y2=\"120\"/><line x1=\"118\" y1=\"76\" x2=\"70\" y2=\"30\"/><polyline points=\"72.4,37.6 70,30 77.7,32.1\"/></g><text x=\"50\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">飛んでくる</text><text x=\"60\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はじいてそらす</text></svg>"
+  },
+  "etymology": "de(わきへ) + flect(曲げる。flexible・reflect と同じ根) → 進路をわきへ曲げる → (攻撃・批判・注意を)そらす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something change direction by hitting it; to stop criticism or attention from being directed at you."
+    }
+  ],
+  "cautions": [
+    "deflect A (off / from B)=Aを(Bから)はじいてそらす。他動詞が基本",
+    "比ゆ:deflect criticism / attention / a question=批判・注意・質問をうまくそらす",
+    "reflect=はね返して戻す(光・鏡)/deflect=進路を横へそらす(当たる前・当たって向きを変える)",
+    "名詞 deflection=そらすこと・(批判の)はぐらかし"
+  ],
+  "patterns": [
+    {
+      "form": "deflect A",
+      "meaning": "Aをそらす"
+    },
+    {
+      "form": "deflect A off B",
+      "meaning": "AをBに当ててそらす"
+    },
+    {
+      "form": "deflect criticism",
+      "meaning": "批判をかわす"
+    },
+    {
+      "form": "deflect attention from A",
+      "meaning": "Aから注意をそらす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ボール",
+      "en": "The goalkeeper deflected the ball over the bar.",
+      "ja": "ゴールキーパーはボールをはじいてバーの上へそらした。"
+    },
+    {
+      "source": "original",
+      "label": "盾",
+      "en": "The shield deflected the arrow.",
+      "ja": "盾が矢をはじいてそらした。"
+    },
+    {
+      "source": "original",
+      "label": "批判",
+      "en": "The minister tried to deflect criticism by blaming others.",
+      "ja": "大臣は他人のせいにして批判をかわそうとした。"
+    },
+    {
+      "source": "original",
+      "label": "注意",
+      "en": "He told a joke to deflect attention from his mistake.",
+      "ja": "彼は自分の失敗から注意をそらそうと冗談を言った。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "She skillfully deflected the reporter's question.",
+      "ja": "彼女は記者の質問をうまくはぐらかした。"
+    },
+    {
+      "source": "original",
+      "label": "reflect との比較",
+      "en": "A mirror reflects light, but a prism deflects it.",
+      "ja": "鏡は光をはね返すが、プリズムは光の進路を曲げる。"
+    }
+  ],
+  "check_points": [
+    "deflect criticism の意味を言えるか",
+    "reflect とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "deflect criticism / attention(批判・注意をそらす)が評論文に出る。flect=曲げる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3180
+    }
+  ]
+}

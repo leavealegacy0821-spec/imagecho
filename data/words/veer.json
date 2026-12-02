@@ -1,0 +1,99 @@
+{
+  "word": "veer",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/vɪər/",
+  "core_image": {
+    "text": "進む向きが、すっと横へそれていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"110\" x2=\"110\" y2=\"110\" stroke-dasharray=\"5 5\"/><polyline points=\"103,106.2 110,110 103,113.8\"/><path d=\"M110 110 Q170 108 200 50\"/><line x1=\"194\" y1=\"62\" x2=\"202\" y2=\"46\"/><polyline points=\"195.4,50.6 202,46 202.3,54\"/></g><text x=\"60\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まっすぐ</text><text x=\"214\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">それる</text></svg>"
+  },
+  "etymology": "フランス語 virer(向きを変える・回す) → 進む向きを変える → (車・船・風が)それる → (話・方針・意見が)急に方向を変える",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change direction suddenly; (of opinions, plans or talk) to change from one thing to another."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sudden change of direction."
+    }
+  ],
+  "cautions": [
+    "veer off (A)=(道・コースから)それる、veer to the left / right=左/右へそれる",
+    "(話・方針が)変わる:veer from A to B=AからBへ急に変わる",
+    "swerve=ぶつからないよう急ハンドルでよける/veer=向きが(急に・大きく)それていく(よける意図はなくてよい)",
+    "deviate=決まった基準からはずれる(かたい)。veer は「動く向き」の絵"
+  ],
+  "patterns": [
+    {
+      "form": "veer off (the road)",
+      "meaning": "(道から)それる"
+    },
+    {
+      "form": "veer to the left",
+      "meaning": "左へそれる"
+    },
+    {
+      "form": "veer from A to B",
+      "meaning": "AからBへ急に変わる"
+    },
+    {
+      "form": "veer off course",
+      "meaning": "コースをそれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "車",
+      "en": "The car veered off the road and hit a tree.",
+      "ja": "車は道路をそれて木にぶつかった。"
+    },
+    {
+      "source": "original",
+      "label": "風",
+      "en": "The wind veered to the north.",
+      "ja": "風向きが北に変わった。"
+    },
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The boat veered off course in the storm.",
+      "ja": "嵐の中、船はコースをそれた。"
+    },
+    {
+      "source": "original",
+      "label": "話",
+      "en": "The conversation veered from sports to politics.",
+      "ja": "話はスポーツから政治へと急に変わった。"
+    },
+    {
+      "source": "original",
+      "label": "方針",
+      "en": "The government veered away from its original plan.",
+      "ja": "政府は当初の計画から方針をそらした。"
+    },
+    {
+      "source": "original",
+      "label": "swerve との比較",
+      "en": "The bus veered across the lane, so the taxi swerved to avoid it.",
+      "ja": "バスが車線をはみ出してきたので、タクシーは急ハンドルでよけた。"
+    }
+  ],
+  "check_points": [
+    "veer off の意味を言えるか",
+    "swerve とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「(車・話・方針が)それる・急に変わる」。veer off / veer from A to B。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3178
+    }
+  ]
+}

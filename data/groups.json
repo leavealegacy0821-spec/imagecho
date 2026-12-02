@@ -1510,7 +1510,7 @@
     },
     {
       "title": "使い分け:立ち向かう・対処する",
-      "note": "face=顔を向けて直面する ／ confront=正面から立ち向かう ／ encounter=思いがけず出くわす ／ tackle=組み付いて取り組む ／ cope=うまく切り抜ける ／ deal with=処理する ／ handle=手で扱うように処理する ／ conquer=戦って打ち負かす・克服する ／ wrestle=組み合ってねじ伏せようと長く格闘する(wrestle with 悩み・良心) ／ grapple=手ごわい難問にがっちりつかみかかって取り組む(grapple with)",
+      "note": "face=顔を向けて直面する ／ confront=正面から立ち向かう ／ encounter=思いがけず出くわす ／ tackle=組み付いて取り組む ／ cope=うまく切り抜ける ／ deal with=処理する ／ handle=手で扱うように処理する ／ conquer=戦って打ち負かす・克服する ／ wrestle=組み合ってねじ伏せようと長く格闘する(wrestle with 悩み・良心) ／ grapple=手ごわい難問にがっちりつかみかかって取り組む(grapple with) ／ surmount=立ちはだかる壁を上へ乗りこえる(かたい。insurmountable=乗りこえられない)",
       "words": [
         "face",
         "confront",
@@ -1522,7 +1522,8 @@
         "manage",
         "conquer",
         "wrestle",
-        "grapple"
+        "grapple",
+        "surmount"
       ]
     },
     {
@@ -2185,6 +2186,17 @@
       ]
     },
     {
+      "title": "使い分け:向きを変える・分かれる",
+      "note": "veer=進む向きがすっと横へそれていく(よける意図はなくてよい) ／ swerve=ぶつかる直前にぐいっと急によける(swerve to avoid A) ／ deflect=まっすぐ来たものを横へはじいてそらす(他動詞。deflect criticism) ／ diverge=1本の道が二手に分かれて離れていく(意見が分かれる) ／ converge=あちこちから1つの点へ寄り集まる(diverge の反対)",
+      "words": [
+        "veer",
+        "swerve",
+        "deflect",
+        "diverge",
+        "converge"
+      ]
+    },
+    {
       "title": "使い分け:引く・引き出す",
       "note": "draw=引き寄せる・引き出す ／ drag=重いものを引きずる ／ attract=引きつける ／ extract=引き抜く ／ withdraw=引っ込める",
       "words": [
@@ -2358,7 +2370,7 @@
     },
     {
       "title": "使い分け:驚かせる",
-      "note": "surprise=予想外で驚かせる ／ amaze=(よい意味で)目を見はらせる ／ astonish=信じられないほどぼうぜんとさせる ／ startle=急な音・動きでびくっとさせる(人が主語なら受け身) ／ shock=(悪いことで)どんと強く心をゆさぶる ／ stun=頭が真っ白になるほどぼうぜんとさせる(stunning=息をのむほど美しい) ／ astound=ありえないほどで口をあけて立ちつくさせる(いちばん強い)",
+      "note": "surprise=予想外で驚かせる ／ amaze=(よい意味で)目を見はらせる ／ astonish=信じられないほどぼうぜんとさせる ／ startle=急な音・動きでびくっとさせる(人が主語なら受け身) ／ shock=(悪いことで)どんと強く心をゆさぶる ／ stun=頭が真っ白になるほどぼうぜんとさせる(stunning=息をのむほど美しい) ／ astound=ありえないほどで口をあけて立ちつくさせる(いちばん強い) ／ dismay=悪い知らせにがく然と力が抜ける(驚き+落胆。to my dismay)",
       "words": [
         "surprise",
         "amaze",
@@ -2366,18 +2378,22 @@
         "startle",
         "shock",
         "stun",
-        "astound"
+        "astound",
+        "dismay"
       ]
     },
     {
       "title": "使い分け:当惑させる",
-      "note": "confuse=頭の中をごちゃまぜにする(いちばん広い) ／ puzzle=答えの出ないなぞで首をかしげさせる ／ bewilder=道だらけの荒野のように、多すぎる選択肢・情報で「どっち?」と迷わせる ／ baffle=考えが壁にぶつかり、どうしても理解できずお手上げにさせる ／ perplex=問題の糸がこんがらがって、すっきり解けずに悩ませる",
+      "note": "confuse=頭の中をごちゃまぜにする(いちばん広い) ／ puzzle=答えの出ないなぞで首をかしげさせる ／ bewilder=道だらけの荒野のように、多すぎる選択肢・情報で「どっち?」と迷わせる ／ baffle=考えが壁にぶつかり、どうしても理解できずお手上げにさせる ／ perplex=問題の糸がこんがらがって、すっきり解けずに悩ませる ／ confound=予想や常識をくつがえして、まごつかせる(confound expectations) ／ disconcert=落ちつき(平静)を崩してどぎまぎさせる(disconcerting silence) ／ fluster=急かされて動作までばたばたあわてさせる(get flustered)",
       "words": [
         "confuse",
         "puzzle",
         "bewilder",
         "baffle",
-        "perplex"
+        "perplex",
+        "confound",
+        "disconcert",
+        "fluster"
       ]
     },
     {

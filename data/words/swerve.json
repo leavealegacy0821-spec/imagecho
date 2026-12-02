@@ -1,0 +1,99 @@
+{
+  "word": "swerve",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/swɜːrv/",
+  "core_image": {
+    "text": "ぶつかる直前に、ぐいっと急によける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"150\" y=\"112\" width=\"30\" height=\"28\"/><path d=\"M20 126 Q110 126 130 96 Q150 70 210 80\"/><line x1=\"200\" y1=\"77\" x2=\"212\" y2=\"80\"/><polyline points=\"206.1,74.6 212,80 204.3,82\"/></g><text x=\"60\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">急に</text><text x=\"165\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">障害物</text></svg>"
+  },
+  "etymology": "古い英語 sweorfan(こする・それる) → 急に向きをそらす → (ぶつからないよう)急ハンドルを切る → (方針から)はずれる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change direction suddenly, especially to avoid hitting something."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sudden change of direction."
+    }
+  ],
+  "cautions": [
+    "swerve to avoid A=Aをよけるため急に向きを変える(目的の to avoid がよくつく)",
+    "swerve from A=A(方針・目的)からそれる(否定文が多い:never swerved from his goal)",
+    "veer=向きがそれていく(よける意図はなくてよい)/swerve=何かをよけるため、ぐいっと急に",
+    "dodge=体をさっとかわす(人の動き)。swerve は車・自転車・走る人の進路"
+  ],
+  "patterns": [
+    {
+      "form": "swerve to avoid A",
+      "meaning": "Aをよけようと急ハンドルを切る"
+    },
+    {
+      "form": "swerve into A",
+      "meaning": "急にそれてAに入る"
+    },
+    {
+      "form": "never swerve from A",
+      "meaning": "A(目標)から決してそれない"
+    },
+    {
+      "form": "a sudden swerve",
+      "meaning": "急な方向転換"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "よける",
+      "en": "The driver swerved to avoid a cat.",
+      "ja": "運転手はネコをよけようと急ハンドルを切った。"
+    },
+    {
+      "source": "original",
+      "label": "事故",
+      "en": "The truck swerved into the next lane.",
+      "ja": "トラックは急にそれて隣の車線に入った。"
+    },
+    {
+      "source": "original",
+      "label": "自転車",
+      "en": "A cyclist swerved around the hole in the road.",
+      "ja": "自転車に乗った人が道路の穴を急によけて通った。"
+    },
+    {
+      "source": "original",
+      "label": "方針",
+      "en": "She never swerved from her goal of becoming a doctor.",
+      "ja": "彼女は医者になるという目標から決してぶれなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The ball made a sudden swerve in the air.",
+      "ja": "ボールは空中で急に曲がった。"
+    },
+    {
+      "source": "original",
+      "label": "veer との比較",
+      "en": "The car veered toward the edge, and the driver swerved back just in time.",
+      "ja": "車は路肩のほうへそれていき、運転手はぎりぎりで急ハンドルを切って戻した。"
+    }
+  ],
+  "check_points": [
+    "swerve to avoid A の意味を言えるか",
+    "veer とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "事故の場面の長文に出る。swerve to avoid A(よけるため急にそれる)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3179
+    }
+  ]
+}
