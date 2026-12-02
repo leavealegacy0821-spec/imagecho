@@ -625,14 +625,15 @@
     },
     {
       "title": "使い分け:心配・不安",
-      "note": "worry=同じことにくり返しくよくよ ／ concern=関わることを気にかける ／ anxious=先のことが不安(・切望する) ／ afraid=怖がっている ／ apprehensive=悪いことが来そうでびくびく ／ uneasy=なんとなく落ち着かずそわそわ",
+      "note": "worry=同じことにくり返しくよくよ ／ concern=関わることを気にかける ／ anxious=先のことが不安(・切望する) ／ afraid=怖がっている ／ apprehensive=悪いことが来そうでびくびく ／ uneasy=なんとなく落ち着かずそわそわ ／ fret=小さなことに心をかじられ落ち着きなく気をもむ(fret about / over)",
       "words": [
         "worry",
         "concern",
         "anxious",
         "afraid",
         "apprehensive",
-        "uneasy"
+        "uneasy",
+        "fret"
       ]
     },
     {
@@ -933,7 +934,7 @@
     },
     {
       "title": "使い分け:反対する・争う",
-      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対)",
+      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね",
       "words": [
         "oppose",
         "object",
@@ -950,7 +951,9 @@
         "protest",
         "rebel",
         "revolt",
-        "dissent"
+        "dissent",
+        "rant",
+        "gripe"
       ]
     },
     {
@@ -4061,7 +4064,7 @@
     },
     {
       "title": "使い分け:笑う・顔をしかめる",
-      "note": "grin=歯を見せてにやっ ／ giggle=照れてくすくす ／ chuckle=口を閉じてくっくっ(満足げ) ／ sneer=口のはしをゆがめてふんとばかにする ／ frown=まゆを寄せてむっとしかめる(frown on=よく思わない) ／ scowl=まゆを下げて不機嫌ににらむ(frown より怒りが強い) ／ smirk=口のはしだけ上げて得意げ・いやみににやり",
+      "note": "grin=歯を見せてにやっ ／ giggle=照れてくすくす ／ chuckle=口を閉じてくっくっ(満足げ) ／ sneer=口のはしをゆがめてふんとばかにする ／ frown=まゆを寄せてむっとしかめる(frown on=よく思わない) ／ scowl=まゆを下げて不機嫌ににらむ(frown より怒りが強い) ／ smirk=口のはしだけ上げて得意げ・いやみににやり ／ grimace=痛み・嫌悪で顔全体がぎゅっとゆがむ ／ glower=怒りをこめて黙ってじっとにらみつづける(glower at) ／ pout=不満でくちびるをつんと突き出す(ふくれっ面)",
       "words": [
         "grin",
         "giggle",
@@ -4069,7 +4072,10 @@
         "sneer",
         "frown",
         "scowl",
-        "smirk"
+        "smirk",
+        "grimace",
+        "glower",
+        "pout"
       ]
     },
     {
@@ -4240,12 +4246,14 @@
     },
     {
       "title": "使い分け:怒っている",
-      "note": "angry=むかっとして怒っている(with 人 ／ about 事) ／ furious=かんかんに激怒 ／ mad=(米口語)頭に血がのぼった・(mad about)夢中 ／ indignant=不公平にむっとする正義のいきどおり",
+      "note": "angry=むかっとして怒っている(with 人 ／ about 事) ／ furious=かんかんに激怒 ／ mad=(米口語)頭に血がのぼった・(mad about)夢中 ／ indignant=不公平にむっとする正義のいきどおり ／ seethe=怒りを内にこめて腹の中でぐらぐら煮えたつ ／ fume=怒りが煙のように外へもれてぷんぷん(fumes=排気ガス)",
       "words": [
         "angry",
         "furious",
         "mad",
-        "indignant"
+        "indignant",
+        "seethe",
+        "fume"
       ]
     },
     {
@@ -4491,6 +4499,16 @@
         "repent",
         "bemoan",
         "rue"
+      ]
+    },
+    {
+      "title": "使い分け:すねる・ふさぎこむ",
+      "note": "sulk=すねて背を向け黙りこむ(怒り・be in a sulk) ／ mope=肩を落としてしょんぼり過ごす(落ちこみ・mope around) ／ brood=いやなことを頭の中でくり返し考えこむ(brood over) ／ pout=くちびるを突き出すふくれっ面(表情だけ)",
+      "words": [
+        "sulk",
+        "mope",
+        "brood",
+        "pout"
       ]
     },
     {
