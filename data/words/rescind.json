@@ -1,0 +1,94 @@
+{
+  "word": "rescind",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈsɪnd/",
+  "core_image": {
+    "text": "出した決定を、切り取ってもとへ引きもどす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"70\" height=\"80\"/><line x1=\"42\" y1=\"66\" x2=\"88\" y2=\"66\"/><line x1=\"42\" y1=\"80\" x2=\"88\" y2=\"80\"/><line x1=\"42\" y1=\"94\" x2=\"76\" y2=\"94\"/><line x1=\"180\" y1=\"84\" x2=\"112\" y2=\"84\"/><polyline points=\"119,87.8 112,84 119,80.2\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"74\" x2=\"184\" y2=\"84\"/><line x1=\"200\" y1=\"74\" x2=\"212\" y2=\"100\"/></g><text x=\"65\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">決定・命令</text><text x=\"146\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引っこめる</text></svg>"
+  },
+  "etymology": "re(もとへ) + scind(切る。scissors と近い) → 切ってもとへもどす → (命令・決定・契約を)公式に取り消す・撤回する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially take back a law, order, decision, or agreement so that it no longer has any effect."
+    }
+  ],
+  "cautions": [
+    "主語は政府・会社・委員会など。目的語は decision / order / policy / offer など「出したもの」",
+    "revoke=与えた許可・免許を取り上げる(相手から奪う感じ)/rescind=自分たちが出した決定・方針を引っこめる",
+    "かたい語。会話では cancel や take back を使う。長文・ニュースで出る",
+    "発音は /rɪˈsɪnd/(c は読まない)"
+  ],
+  "patterns": [
+    {
+      "form": "rescind a decision",
+      "meaning": "決定を撤回する"
+    },
+    {
+      "form": "rescind an order",
+      "meaning": "命令を取り消す"
+    },
+    {
+      "form": "rescind a policy",
+      "meaning": "方針を撤回する"
+    },
+    {
+      "form": "rescind an offer",
+      "meaning": "申し出を取り下げる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "決定",
+      "en": "The school board rescinded its decision to close the library.",
+      "ja": "教育委員会は図書館を閉鎖する決定を撤回した。"
+    },
+    {
+      "source": "original",
+      "label": "命令",
+      "en": "The general rescinded the order to attack.",
+      "ja": "将軍は攻撃命令を取り消した。"
+    },
+    {
+      "source": "original",
+      "label": "方針",
+      "en": "After many complaints, the company rescinded the new dress code.",
+      "ja": "多くの苦情を受けて、会社は新しい服装規定を撤回した。"
+    },
+    {
+      "source": "original",
+      "label": "申し出",
+      "en": "The university rescinded his admission offer after he lied on his application.",
+      "ja": "願書にうそを書いたため、大学は彼の入学許可を取り消した。"
+    },
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "Parliament voted to rescind the unpopular tax.",
+      "ja": "議会は不評な税を廃止することを可決した。"
+    },
+    {
+      "source": "original",
+      "label": "revoke との違い",
+      "en": "The city revoked his license, and later rescinded that decision.",
+      "ja": "市は彼の免許を取り消したが、のちにその決定を撤回した。"
+    }
+  ],
+  "check_points": [
+    "目的語にくる語(decision, order など)を言えるか",
+    "revoke との違いを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・ニュース英語で rescind a decision の形で出る。cancel, withdraw の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3119
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "invalidate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈvælɪdeɪt/",
+  "core_image": {
+    "text": "通用する力を抜き取って、使えないものにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"50\" y=\"56\" width=\"140\" height=\"64\"/><circle cx=\"84\" cy=\"88\" r=\"14\"/><line x1=\"110\" y1=\"78\" x2=\"176\" y2=\"78\"/><line x1=\"110\" y1=\"96\" x2=\"160\" y2=\"96\"/><line x1=\"40\" y1=\"130\" x2=\"200\" y2=\"46\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もう通用しない</text></svg>"
+  },
+  "etymology": "in(〜でない) + valid(有効な・力のある。value と同じ根) + ate(〜にする) → 力のないものにする → (書類・契約を)無効にする/(議論・結果を)成り立たなくする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a document, ticket, contract, or claim no longer legally or officially acceptable; to show that an argument or result is wrong."
+    }
+  ],
+  "cautions": [
+    "2つの使い方:①(書類・券・保証を)無効にする ②(理論・結論を)誤りだと示す・くつがえす",
+    "annul=公的な力ではじめから無かったことに/invalidate=条件が欠けて「有効でなくなる」(自分の行動で保証が無効になる、など)",
+    "invalid(形容詞 /ɪnˈvælɪd/)=無効な。名詞 invalid /ˈɪnvəlɪd/=病人 と区別",
+    "反対は validate=有効と認める・正しいと裏づける"
+  ],
+  "patterns": [
+    {
+      "form": "invalidate a ticket",
+      "meaning": "券を無効にする"
+    },
+    {
+      "form": "invalidate the warranty",
+      "meaning": "保証を無効にする"
+    },
+    {
+      "form": "invalidate a theory",
+      "meaning": "理論をくつがえす"
+    },
+    {
+      "form": "invalidate the results",
+      "meaning": "結果を無効にする"
+    },
+    {
+      "form": "invalid",
+      "meaning": "無効な"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "保証",
+      "en": "Opening the case yourself will invalidate the warranty.",
+      "ja": "自分でケースを開けると保証が無効になります。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "A single missing signature can invalidate the whole contract.",
+      "ja": "署名が1つ欠けているだけで、契約全体が無効になることがある。"
+    },
+    {
+      "source": "original",
+      "label": "実験",
+      "en": "The error in the data invalidated the results of the experiment.",
+      "ja": "データの誤りで、その実験結果は無効になった。"
+    },
+    {
+      "source": "original",
+      "label": "理論",
+      "en": "New evidence may invalidate the old theory.",
+      "ja": "新しい証拠が古い理論をくつがえすかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "切符",
+      "en": "Tickets are invalidated if they are transferred to another person.",
+      "ja": "切符は他人に譲ると無効になります。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "Telling a sad friend to \"just cheer up\" can invalidate their feelings.",
+      "ja": "悲しんでいる友人に「元気出しなよ」と言うと、その気持ちを否定することになりかねない。"
+    }
+  ],
+  "check_points": [
+    "2つの使い方(書類/理論)を言えるか",
+    "invalid の2つの発音と意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で invalidate the results/theory の形。make invalid, disprove の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3121
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "annul",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈnʌl/",
+  "core_image": {
+    "text": "はじめから無かったことにして、白紙にもどす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"44\" width=\"80\" height=\"80\"/><line x1=\"52\" y1=\"60\" x2=\"108\" y2=\"60\"/><line x1=\"52\" y1=\"74\" x2=\"108\" y2=\"74\"/><line x1=\"44\" y1=\"48\" x2=\"116\" y2=\"120\"/><line x1=\"116\" y1=\"48\" x2=\"44\" y2=\"120\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"130\" y2=\"84\"/><line x1=\"180\" y1=\"74\" x2=\"194\" y2=\"100\"/></g><text x=\"80\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">白紙にもどす</text></svg>"
+  },
+  "etymology": "an(ad=〜に) + nul(null=ゼロ・無) → ゼロにする → (結婚・契約・判決を)はじめから無効にする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially state that a marriage, contract, law, or decision is no longer valid, as if it had never existed."
+    }
+  ],
+  "cautions": [
+    "「はじめから無かったことにする」のが中心:annul a marriage=婚姻を(はじめから)無効にする(divorce=離婚は「あった結婚を終わらせる」)",
+    "主語は裁判所・議会・当局などの公的な力が多い。受け身 be annulled もよく出る",
+    "revoke=与えた許可を呼びもどす/repeal=議会が法律を廃止/annul=効力をさかのぼってゼロに。nullify もほぼ同じ根(null)",
+    "名詞 annulment=無効の宣言"
+  ],
+  "patterns": [
+    {
+      "form": "annul a marriage",
+      "meaning": "婚姻を無効にする"
+    },
+    {
+      "form": "annul a contract",
+      "meaning": "契約を無効にする"
+    },
+    {
+      "form": "annul a decision",
+      "meaning": "決定を取り消す"
+    },
+    {
+      "form": "be annulled",
+      "meaning": "無効とされる"
+    },
+    {
+      "form": "annulment",
+      "meaning": "無効の宣言"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "結婚",
+      "en": "Their marriage was annulled after only three months.",
+      "ja": "彼らの結婚はわずか3か月で無効とされた。"
+    },
+    {
+      "source": "original",
+      "label": "契約",
+      "en": "The court annulled the contract because it had been signed under pressure.",
+      "ja": "強制されて署名されたため、裁判所はその契約を無効にした。"
+    },
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "The election results were annulled due to widespread fraud.",
+      "ja": "広範な不正のため、選挙結果は無効とされた。"
+    },
+    {
+      "source": "original",
+      "label": "決定",
+      "en": "The new government annulled several laws passed by its predecessor.",
+      "ja": "新政府は前政権が通したいくつかの法律を無効にした。"
+    },
+    {
+      "source": "original",
+      "label": "divorce との違い",
+      "en": "An annulment declares that a marriage never legally existed, unlike a divorce.",
+      "ja": "婚姻の無効宣言は、離婚とちがって結婚が法的にはじめから存在しなかったとするものだ。"
+    },
+    {
+      "source": "original",
+      "label": "判決",
+      "en": "The higher court annulled the earlier ruling.",
+      "ja": "上級裁判所は先の判決を取り消した。"
+    }
+  ],
+  "check_points": [
+    "divorce と annul a marriage の違いを言えるか",
+    "null(ゼロ)とのつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で契約・結婚・選挙結果の「無効」として出る。cancel, invalidate の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3118
+    }
+  ]
+}
