@@ -1,0 +1,90 @@
+{
+  "word": "bequeath",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/bɪˈkwiːð/",
+  "core_image": {
+    "text": "自分の死後のために、遺言で財産や文化を次の人へ残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"108\" y2=\"86\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"96\"/><line x1=\"44\" y1=\"96\" x2=\"44\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"132\" y2=\"86\"/><line x1=\"180\" y1=\"74\" x2=\"196\" y2=\"96\"/><rect x=\"108\" y=\"80\" width=\"24\" height=\"18\"/></g><text x=\"60\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">遺言で</text><text x=\"180\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">後の世へ</text></svg>"
+  },
+  "etymology": "be(強め)+ quethan(言う)→ 言い残す → 遺言で財産を残す(遺贈する)→ 知識・文化・問題を後の世代に残す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially arrange for your money or property to be given to someone after you die; to pass on knowledge, culture, etc. to people who come later."
+    }
+  ],
+  "cautions": [
+    "bequeath A to B / bequeath B A=AをBに遺贈する・残す",
+    "比ゆ的に「後の世代に残す」:be bequeathed to future generations / A bequeathed by our ancestors",
+    "leave=(遺言で・あとに)残す(ふつうの語)/bequeath=遺言で正式に譲る・後世に伝える(かたい)/inherit=受け継ぐ側(bequeath の反対側)",
+    "名詞 bequest=遺産・遺贈"
+  ],
+  "patterns": [
+    {
+      "form": "bequeath A to B",
+      "meaning": "AをBに遺贈する"
+    },
+    {
+      "form": "bequeath B A",
+      "meaning": "BにAを遺す"
+    },
+    {
+      "form": "be bequeathed to future generations",
+      "meaning": "後世に残される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "遺贈",
+      "en": "She bequeathed her house to her niece.",
+      "ja": "彼女は家をめいに遺贈した。"
+    },
+    {
+      "source": "original",
+      "label": "bequeath B A",
+      "en": "My grandfather bequeathed me his old watch.",
+      "ja": "祖父は私に古い腕時計を遺してくれた。"
+    },
+    {
+      "source": "original",
+      "label": "寄付",
+      "en": "He bequeathed his paintings to the city museum.",
+      "ja": "彼は自分の絵画を市の美術館に遺贈した。"
+    },
+    {
+      "source": "original",
+      "label": "文化",
+      "en": "The Greeks bequeathed many ideas to Western culture.",
+      "ja": "ギリシャ人は多くの考えを西洋文化に残した。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "We should not bequeath environmental problems to our children.",
+      "ja": "私たちは環境問題を子どもたちに残すべきではない。"
+    },
+    {
+      "source": "original",
+      "label": "inherit との対比",
+      "en": "What our grandparents bequeathed, we inherited.",
+      "ja": "祖父母が遺したものを、私たちは受け継いだ。"
+    }
+  ],
+  "check_points": [
+    "inherit(受け継ぐ側)との向きのちがいが言えるか",
+    "「後世に残す」の比ゆ的な意味もわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で文化・環境を「次の世代に残す」話に出る。leave・pass on との言いかえ、inherit との向きの区別に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3277
+    }
+  ]
+}

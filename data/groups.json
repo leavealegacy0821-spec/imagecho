@@ -766,7 +766,7 @@
     },
     {
       "title": "使い分け:続く・続ける",
-      "note": "persist=しつこく続ける・続く ／ last=(期間)もつ ／ proceed=前へ進めていく ／ resume=中断したあと再開する ／ sustain=下から支えて続けさせる ／ remain=残る・〜のままでいる ／ continue=切れずにつながったまま続ける ／ persevere=困難に負けず最後までやり抜く ／ consecutive=一つの切れ目もなく連続した(形容詞。three consecutive days)",
+      "note": "persist=しつこく続ける・続く ／ last=(期間)もつ ／ proceed=前へ進めていく ／ resume=中断したあと再開する ／ sustain=下から支えて続けさせる ／ remain=残る・〜のままでいる ／ continue=切れずにつながったまま続ける ／ persevere=困難に負けず最後までやり抜く ／ consecutive=一つの切れ目もなく連続した(形容詞。three consecutive days) ／ perpetuate=(偏見・連鎖など悪いものを)途切れさせず長引かせる",
       "words": [
         "persist",
         "last",
@@ -777,7 +777,8 @@
         "maintain",
         "continue",
         "persevere",
-        "consecutive"
+        "consecutive",
+        "perpetuate"
       ]
     },
     {
@@ -972,7 +973,7 @@
     },
     {
       "title": "使い分け:与える",
-      "note": "give=与える(最も広い) ／ provide=前もって用意して与える ／ supply=不足を補って供給する ／ offer=差し出す(受けるかは相手次第) ／ grant=(願いを)認めて与える ／ furnish=家具・情報を備えつける ／ equip=装備させる ／ endow=才能・資金を授ける ／ confer=(称号を)授ける ／ bestow=上の立場から名誉・恩恵をうやうやしく授ける(bestow A on B) ／ donate=見返りなしに団体へお金・物を寄付する(donate A to B)",
+      "note": "give=与える(最も広い) ／ provide=前もって用意して与える ／ supply=不足を補って供給する ／ offer=差し出す(受けるかは相手次第) ／ grant=(願いを)認めて与える ／ furnish=家具・情報を備えつける ／ equip=装備させる ／ endow=才能・資金を授ける ／ confer=(称号を)授ける ／ bestow=上の立場から名誉・恩恵をうやうやしく授ける(bestow A on B) ／ donate=見返りなしに団体へお金・物を寄付する(donate A to B) ／ bequeath=遺言で財産・文化を後の人へ残す(⇔inherit)",
       "words": [
         "give",
         "provide",
@@ -984,12 +985,13 @@
         "endow",
         "confer",
         "bestow",
-        "donate"
+        "donate",
+        "bequeath"
       ]
     },
     {
       "title": "使い分け:分ける・配る",
-      "note": "distribute=広く配る ／ allocate=割り当てる ／ assign=(仕事・役を)割り振る ／ share=分け合う ／ split=二つに割る ／ dispense=分配する ／ deploy=(部隊・人・物を)配置する",
+      "note": "distribute=広く配る ／ allocate=割り当てる ／ assign=(仕事・役を)割り振る ／ share=分け合う ／ split=二つに割る ／ dispense=分配する ／ deploy=(部隊・人・物を)配置する ／ allot=決まった分を一人ずつ割りふる(the allotted time) ／ apportion=全体を割合に応じて公平に切り分ける(apportion blame) ／ ration=足りないので一人いくらと量を決めて配る",
       "words": [
         "distribute",
         "allocate",
@@ -997,7 +999,10 @@
         "share",
         "split",
         "dispense",
-        "deploy"
+        "deploy",
+        "allot",
+        "apportion",
+        "ration"
       ]
     },
     {
@@ -1085,7 +1090,7 @@
     },
     {
       "title": "使い分け:運ぶ・伝える",
-      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする",
+      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする ／ impart=自分の持つ知識を相手の中に分け入れる(impart A to B) ／ relay=受け取ったものを次の人へ取り次ぐ・中継する",
       "words": [
         "carry",
         "bring",
@@ -1095,7 +1100,9 @@
         "transfer",
         "deliver",
         "transport",
-        "ferry"
+        "ferry",
+        "impart",
+        "relay"
       ]
     },
     {
@@ -2244,7 +2251,7 @@
     },
     {
       "title": "使い分け:割り込む・関わる",
-      "note": "interfere=じゃまをして割り込む ／ intervene=間に入って仲裁・介入する ／ interrupt=話・作業をさえぎる ／ involve=巻き込む ／ disrupt=流れを断ち切って混乱させる ／ meddle=頼まれていない他人のことに首を突っこむ(おせっかい)",
+      "note": "interfere=じゃまをして割り込む ／ intervene=間に入って仲裁・介入する ／ interrupt=話・作業をさえぎる ／ involve=巻き込む ／ disrupt=流れを断ち切って混乱させる ／ meddle=頼まれていない他人のことに首を突っこむ(おせっかい) ／ mediate=対等な2者のまん中に立って合意を助ける(決めるのは当事者) ／ arbitrate=頼まれた第三者が判定を下す(決めるのは仲裁人) ／ intercede=弱い側のために力のある人へ取りなす(intercede with A for B)",
       "words": [
         "interfere",
         "intervene",
@@ -2252,7 +2259,10 @@
         "involve",
         "engage",
         "disrupt",
-        "meddle"
+        "meddle",
+        "mediate",
+        "arbitrate",
+        "intercede"
       ]
     },
     {

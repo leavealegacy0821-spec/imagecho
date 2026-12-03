@@ -1,0 +1,90 @@
+{
+  "word": "arbitrate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɑːrbɪtreɪt/",
+  "core_image": {
+    "text": "両者に頼まれた第三者が、どちらが正しいか判定を下す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"58\" y2=\"66\"/><line x1=\"40\" y1=\"74\" x2=\"28\" y2=\"96\"/><line x1=\"200\" y1=\"74\" x2=\"182\" y2=\"66\"/><line x1=\"200\" y1=\"74\" x2=\"212\" y2=\"96\"/><line x1=\"120\" y1=\"74\" x2=\"140\" y2=\"58\"/><line x1=\"120\" y1=\"74\" x2=\"104\" y2=\"96\"/><rect x=\"134\" y=\"44\" width=\"16\" height=\"8\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">判定を下す</text></svg>"
+  },
+  "etymology": "arbiter(判定する人)→ 両者が選んだ判定者として決める → (争いを)仲裁する・裁定する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially judge how a disagreement should be settled, after hearing both sides."
+    }
+  ],
+  "cautions": [
+    "arbitrate between A and B / arbitrate a dispute=争いを仲裁する(判定には従う決まり)",
+    "mediate=間に立って両者の合意を助ける(決めるのは当事者)/arbitrate=第三者が判定を下す(決めるのは仲裁人)",
+    "arbitrary(気まぐれな・独断の)と同じ語源:判定者が「自分の判断で」決めるから",
+    "名詞 arbitration=仲裁、arbitrator=仲裁人"
+  ],
+  "patterns": [
+    {
+      "form": "arbitrate between A and B",
+      "meaning": "AとBのあいだを仲裁する"
+    },
+    {
+      "form": "arbitrate a dispute",
+      "meaning": "争いを仲裁する"
+    },
+    {
+      "form": "go to arbitration",
+      "meaning": "仲裁にかける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "dispute",
+      "en": "An independent judge was asked to arbitrate the dispute.",
+      "ja": "中立の判事がその争いの仲裁を頼まれた。"
+    },
+    {
+      "source": "original",
+      "label": "between",
+      "en": "A third country arbitrated between the two nations.",
+      "ja": "第三国が2国のあいだを仲裁した。"
+    },
+    {
+      "source": "original",
+      "label": "go to arbitration",
+      "en": "The disagreement over wages went to arbitration.",
+      "ja": "賃金をめぐる対立は仲裁にかけられた。"
+    },
+    {
+      "source": "original",
+      "label": "従う",
+      "en": "Both sides promised to accept whatever the arbitrator decided.",
+      "ja": "双方は仲裁人がどう決めても受け入れると約束した。"
+    },
+    {
+      "source": "original",
+      "label": "審判",
+      "en": "In the game, the referee arbitrates every close call.",
+      "ja": "その競技では、審判が微妙な判定をすべて下す。"
+    },
+    {
+      "source": "original",
+      "label": "mediate との対比",
+      "en": "Mediation failed, so the case had to be arbitrated.",
+      "ja": "調停は失敗したので、その件は仲裁で決めるしかなかった。"
+    }
+  ],
+  "check_points": [
+    "mediate とのちがい(誰が決めるか)が言えるか",
+    "arbitrary とのつながりが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で労使・国際紛争の話に出る。mediate との区別、名詞 arbitration に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3275
+    }
+  ]
+}

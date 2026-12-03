@@ -1,0 +1,94 @@
+{
+  "word": "allot",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈlɑːt/",
+  "core_image": {
+    "text": "決まった分を、一人ひとりに割りふる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"60\" height=\"60\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"110\"/><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"110\"/><line x1=\"92\" y1=\"62\" x2=\"150\" y2=\"40\"/><polyline points=\"142.1,38.9 150,40 144.8,46.1\"/><line x1=\"92\" y1=\"80\" x2=\"150\" y2=\"80\"/><polyline points=\"143,76.2 150,80 143,83.8\"/><line x1=\"92\" y1=\"98\" x2=\"150\" y2=\"118\"/><polyline points=\"144.6,112.1 150,118 142.1,119.3\"/><rect x=\"155\" y=\"30\" width=\"20\" height=\"20\"/><rect x=\"155\" y=\"70\" width=\"20\" height=\"20\"/><rect x=\"155\" y=\"108\" width=\"20\" height=\"20\"/></g><text x=\"60\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">決まった分</text><text x=\"206\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">各自へ</text></svg>"
+  },
+  "etymology": "a(〜へ)+ lot(くじ・分け前)→ くじで分け前を与える → 決まった量・時間・場所を(人・目的に)割り当てる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give a particular amount of time, money, space, etc. to someone or for a purpose."
+    }
+  ],
+  "cautions": [
+    "allot A to B / allot B A=AをBに割り当てる。受け身 be allotted A(Aを割り当てられる)も多い",
+    "割り当てるのは「時間・お金・場所・仕事」など、前もって量が決まったもの(the allotted time=決められた時間)",
+    "allocate=(計画に従って予算・資源を)配分する/allot=決まった分を一人ずつ割りふる/assign=(仕事・役・人を)あてがう",
+    "t が重なる:allotted, allotting(アクセントが後ろの -lot にあるため)"
+  ],
+  "patterns": [
+    {
+      "form": "allot A to B",
+      "meaning": "AをBに割り当てる"
+    },
+    {
+      "form": "allot B A",
+      "meaning": "BにAを割り当てる"
+    },
+    {
+      "form": "be allotted A",
+      "meaning": "Aを割り当てられる"
+    },
+    {
+      "form": "the allotted time",
+      "meaning": "決められた時間"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "Each speaker was allotted ten minutes.",
+      "ja": "話し手はそれぞれ10分を割り当てられた。"
+    },
+    {
+      "source": "original",
+      "label": "allot A to B",
+      "en": "The city allotted a small piece of land to each family.",
+      "ja": "市は各家族に小さな土地を割り当てた。"
+    },
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "The school allotted part of its budget to new computers.",
+      "ja": "学校は予算の一部を新しいコンピューターに割り当てた。"
+    },
+    {
+      "source": "original",
+      "label": "allot B A",
+      "en": "The teacher allotted each group a different topic.",
+      "ja": "先生は各グループに別々のテーマを割りふった。"
+    },
+    {
+      "source": "original",
+      "label": "the allotted time",
+      "en": "He couldn’t finish the test within the allotted time.",
+      "ja": "彼は決められた時間内にテストを終えられなかった。"
+    },
+    {
+      "source": "original",
+      "label": "allocate との対比",
+      "en": "The government allocated money to the region, and the region allotted it to each town.",
+      "ja": "政府はその地域にお金を配分し、地域はそれを各町に割りふった。"
+    }
+  ],
+  "check_points": [
+    "allocate・assign とのちがいが言えるか",
+    "the allotted time の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で時間・予算の割り当ての場面に出る。assign・allocate・give との言いかえ、受け身の形に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3268
+    }
+  ]
+}

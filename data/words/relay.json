@@ -1,0 +1,103 @@
+{
+  "word": "relay",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈriːleɪ/",
+  "core_image": {
+    "text": "受け取ったものを、次の人へバトンのように渡す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"54\" y2=\"74\"/><line x1=\"40\" y1=\"74\" x2=\"28\" y2=\"96\"/><line x1=\"120\" y1=\"74\" x2=\"106\" y2=\"74\"/><line x1=\"120\" y1=\"74\" x2=\"134\" y2=\"74\"/><line x1=\"200\" y1=\"74\" x2=\"186\" y2=\"74\"/><line x1=\"200\" y1=\"74\" x2=\"212\" y2=\"96\"/><line x1=\"56\" y1=\"84\" x2=\"104\" y2=\"84\"/><polyline points=\"97,80.2 104,84 97,87.8\"/><line x1=\"136\" y1=\"84\" x2=\"184\" y2=\"84\"/><polyline points=\"177,80.2 184,84 177,87.8\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次へ次へと</text></svg>"
+  },
+  "etymology": "古フランス語 relaier(狩りで疲れた犬・馬を新しい組と取り替える)→ 次の組に引き継ぐ → 名 リレー・交代 → 動 (伝言・情報を)次へ伝える・(放送を)中継する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to receive information and pass it to someone else; to send a signal or broadcast."
+    },
+    {
+      "pos": "名詞",
+      "text": "a race in which team members run one after another; a fresh group that replaces a tired one."
+    }
+  ],
+  "cautions": [
+    "relay A to B=(受け取った)AをBに伝える。自分が発信元ではなく「中継ぎ」なのがポイント",
+    "放送・通信の「中継する」:be relayed live=生中継される",
+    "convey=意味・気持ちを運んで伝える/transmit=電波・病気を送り伝える/relay=受け取ったものを次へ取り次ぐ",
+    "in relays=交代で(班に分かれて順番に)"
+  ],
+  "patterns": [
+    {
+      "form": "relay A to B",
+      "meaning": "AをBに取り次ぐ・伝える"
+    },
+    {
+      "form": "relay a message",
+      "meaning": "伝言を伝える"
+    },
+    {
+      "form": "be relayed live",
+      "meaning": "生中継される"
+    },
+    {
+      "form": "a relay race",
+      "meaning": "リレー競走"
+    },
+    {
+      "form": "in relays",
+      "meaning": "交代で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "伝言",
+      "en": "I relayed her message to the manager.",
+      "ja": "私は彼女の伝言を部長に伝えた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "The captain relayed the information to the passengers.",
+      "ja": "機長はその情報を乗客に伝えた。"
+    },
+    {
+      "source": "original",
+      "label": "中継",
+      "en": "The match was relayed live around the world.",
+      "ja": "その試合は世界中に生中継された。"
+    },
+    {
+      "source": "original",
+      "label": "リレー",
+      "en": "Our class won the relay race at the sports festival.",
+      "ja": "私たちのクラスは体育祭のリレーで勝った。"
+    },
+    {
+      "source": "original",
+      "label": "in relays",
+      "en": "Rescue workers dug through the snow in relays.",
+      "ja": "救助隊員は交代で雪を掘り進んだ。"
+    },
+    {
+      "source": "original",
+      "label": "transmit との対比",
+      "en": "The satellite relays signals that are transmitted from the ground.",
+      "ja": "その衛星は地上から送信された信号を中継する。"
+    }
+  ],
+  "check_points": [
+    "「受け取って次へ」という中継ぎのイメージが言えるか",
+    "in relays の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で伝言・報道の場面に出る。pass on・convey との言いかえ、受け身の be relayed に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3272
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "apportion",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈpɔːrʃən/",
+  "core_image": {
+    "text": "全体を、割合に応じて公平に切り分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"24\" width=\"200\" height=\"18\"/><line x1=\"120\" y1=\"24\" x2=\"120\" y2=\"42\"/><line x1=\"180\" y1=\"24\" x2=\"180\" y2=\"42\"/><line x1=\"70\" y1=\"46\" x2=\"70\" y2=\"84\"/><polyline points=\"73.8,77 70,84 66.2,77\"/><line x1=\"150\" y1=\"46\" x2=\"150\" y2=\"104\"/><polyline points=\"153.8,97 150,104 146.2,97\"/><line x1=\"200\" y1=\"46\" x2=\"202\" y2=\"119\"/><polyline points=\"205.6,111.9 202,119 198,112.1\"/><rect x=\"40\" y=\"90\" width=\"60\" height=\"50\"/><rect x=\"130\" y=\"110\" width=\"40\" height=\"30\"/><rect x=\"190\" y=\"125\" width=\"24\" height=\"15\"/></g><text x=\"120\" y=\"12\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">割合で配分</text></svg>"
+  },
+  "etymology": "ap(〜へ)+ portion(部分・分け前)→ 部分に分けて配る → 全体を割合・責任の重さに応じて配分する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to divide something among people in a fair way, or according to a rule."
+    }
+  ],
+  "cautions": [
+    "apportion A among / between B=AをBのあいだで配分する",
+    "とくに apportion blame / responsibility=非難・責任を(誰がどれだけ悪いか)割りふる、の形で出る",
+    "allot=決まった分を一人ずつ割りふる/apportion=全体を比率に応じて公平に切り分ける/distribute=広く配って回る",
+    "かたい語。日常では divide / share で言いかえられる"
+  ],
+  "patterns": [
+    {
+      "form": "apportion A among B",
+      "meaning": "AをBのあいだで配分する"
+    },
+    {
+      "form": "apportion A between B and C",
+      "meaning": "AをBとCに配分する"
+    },
+    {
+      "form": "apportion blame / responsibility",
+      "meaning": "責任・非難を割りふる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "責任",
+      "en": "It is difficult to apportion blame for the accident.",
+      "ja": "その事故の責任を誰がどれだけ負うかを決めるのは難しい。"
+    },
+    {
+      "source": "original",
+      "label": "among",
+      "en": "The profits were apportioned among the members according to their work.",
+      "ja": "利益は働きに応じてメンバーのあいだで配分された。"
+    },
+    {
+      "source": "original",
+      "label": "between",
+      "en": "The cost was apportioned equally between the two companies.",
+      "ja": "費用は2社で等しく分担された。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "We need to apportion our time carefully before the exam.",
+      "ja": "試験の前には時間の配分を慎重にする必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "議席",
+      "en": "Seats are apportioned to each area on the basis of population.",
+      "ja": "議席は人口にもとづいて各地域に配分される。"
+    },
+    {
+      "source": "original",
+      "label": "allot との対比",
+      "en": "The leader apportioned the work by ability, not simply allotting the same amount to everyone.",
+      "ja": "リーダーは全員に同じ量を割りふるのではなく、能力に応じて仕事を配分した。"
+    }
+  ],
+  "check_points": [
+    "apportion blame の意味が言えるか",
+    "allot(一律に割りふる)とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で責任・費用の分担の話に出る。divide・distribute との言いかえ、apportion blame の形に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3269
+    }
+  ]
+}
