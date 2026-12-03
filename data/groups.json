@@ -289,7 +289,7 @@
     },
     {
       "title": "使い分け:調べる",
-      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す)",
+      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through)",
       "words": [
         "investigate",
         "inspect",
@@ -300,7 +300,9 @@
         "analyze",
         "survey",
         "probe",
-        "scan"
+        "scan",
+        "delve",
+        "sift"
       ]
     },
     {
@@ -2240,14 +2242,25 @@
     },
     {
       "title": "使い分け:割り込む・関わる",
-      "note": "interfere=じゃまをして割り込む ／ intervene=間に入って仲裁・介入する ／ interrupt=話・作業をさえぎる ／ involve=巻き込む ／ disrupt=流れを断ち切って混乱させる",
+      "note": "interfere=じゃまをして割り込む ／ intervene=間に入って仲裁・介入する ／ interrupt=話・作業をさえぎる ／ involve=巻き込む ／ disrupt=流れを断ち切って混乱させる ／ meddle=頼まれていない他人のことに首を突っこむ(おせっかい)",
       "words": [
         "interfere",
         "intervene",
         "interrupt",
         "involve",
         "engage",
-        "disrupt"
+        "disrupt",
+        "meddle"
+      ]
+    },
+    {
+      "title": "使い分け:いじる・手を出す",
+      "note": "tamper=さわってはいけない物をこっそりいじって狂わせる(tamper with・悪意) ／ tinker=うまく動くよう、あちこち少しずついじる(悪意なし) ／ dabble=本気でなく、ちょっとだけ手を出してみる(dabble in) ／ meddle=他人のことに首を突っこむ(おせっかい)",
+      "words": [
+        "tamper",
+        "tinker",
+        "dabble",
+        "meddle"
       ]
     },
     {
@@ -4107,12 +4120,22 @@
     },
     {
       "title": "使い分け:ひるむ・身をすくめる",
-      "note": "flinch=向かってくるものに体がびくっと引ける(without flinching=ひるまずに) ／ wince=痛み・いやなことに顔がぎゅっとゆがむ ／ cringe=はずかしさ・恐れで身を縮める・いたたまれない ／ recoil=ぎょっとしてうしろへぱっと身を引く・ばねのようにはね返る",
+      "note": "flinch=向かってくるものに体がびくっと引ける(without flinching=ひるまずに) ／ wince=痛み・いやなことに顔がぎゅっとゆがむ ／ cringe=はずかしさ・恐れで身を縮める・いたたまれない ／ recoil=ぎょっとしてうしろへぱっと身を引く・ばねのようにはね返る ／ cower=恐怖で縮こまったまま小さくなっている",
       "words": [
         "flinch",
         "wince",
         "cringe",
-        "recoil"
+        "recoil",
+        "cower"
+      ]
+    },
+    {
+      "title": "使い分け:身をよじる・くねらせる",
+      "note": "wriggle=体をくねくねさせてすき間をすり抜ける(wriggle out of=うまく逃れる) ／ squirm=居心地が悪くて、もぞもぞ・もじもじする(気持ち中心) ／ writhe=激しい痛みで体をねじってのたうつ(writhe in pain)",
+      "words": [
+        "wriggle",
+        "squirm",
+        "writhe"
       ]
     },
     {

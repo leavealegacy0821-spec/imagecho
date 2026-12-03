@@ -1,0 +1,95 @@
+{
+  "word": "tamper",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈtæmpər/",
+  "core_image": {
+    "text": "さわってはいけない物を、こっそりいじって狂わせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"140\" y2=\"96\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"96\"/><rect x=\"130\" y=\"70\" width=\"70\" height=\"70\"/><circle cx=\"165\" cy=\"96\" r=\"12\"/><line x1=\"165\" y1=\"96\" x2=\"172\" y2=\"88\"/><rect x=\"150\" y=\"118\" width=\"30\" height=\"10\"/></g><text x=\"165\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり細工</text><text x=\"110\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">勝手にいじる</text></svg>"
+  },
+  "etymology": "(temper=ほどよく混ぜて調整する、の形が変わった語)→ 勝手に手を加えて調整する → いじって細工する → (書類・証拠を)改ざんする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to touch or change something without permission, especially in order to damage it or make it work wrongly."
+    }
+  ],
+  "cautions": [
+    "tamper with A=Aを勝手にいじる・改ざんする(with が必ず要る自動詞。他動詞にしない)",
+    "悪い意味:いじった結果、物が狂う・こわれる・不正になる",
+    "tinker with A=直そう・よくしようと少しずついじる/tamper with A=いじって狂わせる・不正をする",
+    "tamper-proof=いたずら・改ざんできないようにした"
+  ],
+  "patterns": [
+    {
+      "form": "tamper with A",
+      "meaning": "Aを勝手にいじる・改ざんする"
+    },
+    {
+      "form": "tamper with evidence",
+      "meaning": "証拠に手を加える"
+    },
+    {
+      "form": "tamper with the data",
+      "meaning": "データを改ざんする"
+    },
+    {
+      "form": "tamper-proof",
+      "meaning": "改ざん防止の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "Someone had tampered with the brakes of his car.",
+      "ja": "だれかが彼の車のブレーキに細工をしていた。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "He was arrested for tampering with evidence.",
+      "ja": "彼は証拠に手を加えた疑いで逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "The researchers were accused of tampering with the results.",
+      "ja": "研究者たちは結果を改ざんしたと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "食品",
+      "en": "The bottle looked as if it had been tampered with.",
+      "ja": "そのびんはだれかにいじられたように見えた。"
+    },
+    {
+      "source": "original",
+      "label": "受動態",
+      "en": "The lock had clearly been tampered with.",
+      "ja": "その錠は明らかにだれかにいじられていた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Medicine is sold in tamper-proof packages.",
+      "ja": "薬は改ざん防止の包装で売られている。"
+    }
+  ],
+  "check_points": [
+    "tamper with A の with を落とさないか",
+    "受動態 be tampered with の with を忘れないか",
+    "tinker とのちがい(狂わせる・不正)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "tamper with の前置詞と、受動態 be tampered with が語法問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3249
+    }
+  ]
+}
