@@ -1,0 +1,94 @@
+{
+  "word": "replenish",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈplenɪʃ/",
+  "core_image": {
+    "text": "減った分を、もう一度いっぱいまで満たし直す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"60\" width=\"60\" height=\"80\"/><line x1=\"90\" y1=\"122\" x2=\"150\" y2=\"122\"/><line x1=\"90\" y1=\"70\" x2=\"150\" y2=\"70\" stroke-dasharray=\"5 5\"/><line x1=\"120\" y1=\"14\" x2=\"120\" y2=\"54\"/><polyline points=\"123.8,47 120,54 116.2,47\"/></g><text x=\"192\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">元の量まで</text><text x=\"186\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">減った分</text></svg>"
+  },
+  "etymology": "re(再び)+ plen(いっぱい。plenty・complete と同じ根)+ -ish → 再びいっぱいにする → 補充する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to fill something again, or bring it back to its former level."
+    }
+  ],
+  "cautions": [
+    "「使って減ったもの」を元に戻す:stock(在庫)/ supplies / energy / water など",
+    "replenish A with B=AをBで補充する",
+    "refill=容器を入れ直す(日常的)/replenish=在庫・資源・体力を元の水準まで戻す(かたい)/restore=元の状態に戻す",
+    "名詞は replenishment(補充)"
+  ],
+  "patterns": [
+    {
+      "form": "replenish the stock",
+      "meaning": "在庫を補充する"
+    },
+    {
+      "form": "replenish A with B",
+      "meaning": "AをBで補充する"
+    },
+    {
+      "form": "replenish one’s energy",
+      "meaning": "体力を回復させる"
+    },
+    {
+      "form": "replenish supplies",
+      "meaning": "物資を補給する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "在庫",
+      "en": "The store replenishes its stock every morning.",
+      "ja": "その店は毎朝在庫を補充する。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "She replenished the vase with fresh water.",
+      "ja": "彼女は花びんに新しい水を入れ直した。"
+    },
+    {
+      "source": "original",
+      "label": "体力",
+      "en": "Sleep helps us replenish our energy.",
+      "ja": "睡眠は私たちが体力を回復する助けになる。"
+    },
+    {
+      "source": "original",
+      "label": "資源",
+      "en": "It takes thousands of years for underground water to be replenished.",
+      "ja": "地下水が元に戻るには何千年もかかる。"
+    },
+    {
+      "source": "original",
+      "label": "物資",
+      "en": "The ship stopped at the port to replenish supplies.",
+      "ja": "船は物資を補給するために港に寄った。"
+    },
+    {
+      "source": "original",
+      "label": "deplete との対比",
+      "en": "We must replenish what we deplete.",
+      "ja": "使い減らしたものは補充しなければならない。"
+    }
+  ],
+  "check_points": [
+    "plen=いっぱい、から「もう一度満たす」と言えるか",
+    "deplete(減らす)の反対だとわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "環境・資源の長文で頻出。restore / refill への言いかえ、deplete との対比が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3330
+    }
+  ]
+}

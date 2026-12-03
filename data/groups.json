@@ -367,7 +367,7 @@
     },
     {
       "title": "使い分け:従う",
-      "note": "obey=命令に従う ／ follow=あとについていく ／ comply=規則・要求に応じる(with) ／ conform=型・基準に合わせる(to) ／ abide by=決まりを守る ／ observe=規則を守る ／ adhere=ぴったりくっついて守る(to)",
+      "note": "obey=命令に従う ／ follow=あとについていく ／ comply=規則・要求に応じる(with) ／ conform=型・基準に合わせる(to) ／ abide by=決まりを守る ／ observe=規則を守る ／ adhere=ぴったりくっついて守る(to) ／ flout=決まりを人前で堂々と無視して破る(従うの反対)",
       "words": [
         "obey",
         "follow",
@@ -375,7 +375,8 @@
         "conform",
         "abide",
         "observe",
-        "adhere"
+        "adhere",
+        "flout"
       ]
     },
     {
@@ -1316,7 +1317,7 @@
     },
     {
       "title": "使い分け:取り戻す・元に戻す",
-      "note": "recover=失ったものを取り戻す・回復する ／ restore=元の状態に戻す ／ renew=新しくし直す・更新する ／ retrieve=取って戻ってくる ／ recall=呼び戻す・思い出す ／ revive=しおれたものに再び命を吹きこむ(意識・景気・伝統の復活) ／ refresh=疲れをとって、とれたての状態にもどす(気分・記憶) ／ reclaim=「それは私の」と言って取り返す(権利・荷物/海を埋め立てる) ／ recoup=出ていったお金を回収して損の穴をうめる ／ salvage=沈む船・だめになる状況から、まだ使える部分を救い出す",
+      "note": "recover=失ったものを取り戻す・回復する ／ restore=元の状態に戻す ／ renew=新しくし直す・更新する ／ retrieve=取って戻ってくる ／ recall=呼び戻す・思い出す ／ revive=しおれたものに再び命を吹きこむ(意識・景気・伝統の復活) ／ refresh=疲れをとって、とれたての状態にもどす(気分・記憶) ／ reclaim=「それは私の」と言って取り返す(権利・荷物/海を埋め立てる) ／ recoup=出ていったお金を回収して損の穴をうめる ／ salvage=沈む船・だめになる状況から、まだ使える部分を救い出す ／ replenish=減った分を元の量までもう一度満たす(在庫・体力)",
       "words": [
         "recover",
         "restore",
@@ -1327,7 +1328,8 @@
         "refresh",
         "reclaim",
         "recoup",
-        "salvage"
+        "salvage",
+        "replenish"
       ]
     },
     {
@@ -1695,7 +1697,7 @@
     },
     {
       "title": "使い分け:避ける・逃れる",
-      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない",
+      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない ／ shirk=やるべき仕事・責任から怠けてこそこそ逃げる",
       "words": [
         "avoid",
         "escape",
@@ -1710,7 +1712,8 @@
         "circumvent",
         "bypass",
         "sidestep",
-        "eschew"
+        "eschew",
+        "shirk"
       ]
     },
     {
@@ -1790,14 +1793,17 @@
     },
     {
       "title": "使い分け:倹約・ぜいたく",
-      "note": "frugal=実りをむだにせずつましく質素に ／ thrifty=上手にやりくりしてこつこつ残す ／ stingy=出すべきときもぎゅっと握って出さない(けなす) ／ generous=惜しまずたっぷり分け与える ／ lavish=どしゃぶりのように惜しみなく豪華に ／ extravagant=決められた範囲の外へはみ出して浪費する(けなす)",
+      "note": "frugal=実りをむだにせずつましく質素に ／ thrifty=上手にやりくりしてこつこつ残す ／ stingy=出すべきときもぎゅっと握って出さない(けなす) ／ generous=惜しまずたっぷり分け与える ／ lavish=どしゃぶりのように惜しみなく豪華に ／ extravagant=決められた範囲の外へはみ出して浪費する(けなす) ／ skimp=(skimp on)必要な分まで減らして手を抜く(けなす) ／ scrimp=目的のために暮らしを切りつめる(scrimp and save) ／ miserly=ためこむだけで手放さない守銭奴のよう(stingy より強い)",
       "words": [
         "frugal",
         "thrifty",
         "stingy",
         "generous",
         "lavish",
-        "extravagant"
+        "extravagant",
+        "skimp",
+        "scrimp",
+        "miserly"
       ]
     },
     {
@@ -2771,14 +2777,15 @@
     },
     {
       "title": "使い分け:急ぐ",
-      "note": "hurry=時間に追われてあわてて急ぐ ／ rush=勢いよく突進する ／ hasten=(堅く)物事の進みを早める ／ accelerate=アクセルを踏むように進む速さをどんどん上げる ／ expedite=じゃまを外して手続き・配送をさっさと片づける ／ precipitate=崖から突き落とすように(悪いことを)一気に早めて起こす",
+      "note": "hurry=時間に追われてあわてて急ぐ ／ rush=勢いよく突進する ／ hasten=(堅く)物事の進みを早める ／ accelerate=アクセルを踏むように進む速さをどんどん上げる ／ expedite=じゃまを外して手続き・配送をさっさと片づける ／ precipitate=崖から突き落とすように(悪いことを)一気に早めて起こす ／ hurtle=止められない猛スピードで突進する(危険)",
       "words": [
         "hurry",
         "rush",
         "hasten",
         "accelerate",
         "expedite",
-        "precipitate"
+        "precipitate",
+        "hurtle"
       ]
     },
     {
@@ -3040,7 +3047,7 @@
     },
     {
       "title": "使い分け:よごす・むだにする",
-      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ",
+      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす",
       "words": [
         "pollution",
         "contaminate",
@@ -3052,7 +3059,8 @@
         "tarnish",
         "taint",
         "pollute",
-        "smudge"
+        "smudge",
+        "fritter"
       ]
     },
     {
@@ -3145,7 +3153,7 @@
     },
     {
       "title": "使い分け:まじめ・怠け・頑固",
-      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A)",
+      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A) ／ impetuous=考えるより先に感情の勢いで突き進む",
       "words": [
         "diligent",
         "careful",
@@ -3160,7 +3168,8 @@
         "rash",
         "impulsive",
         "negligent",
-        "heedless"
+        "heedless",
+        "impetuous"
       ]
     },
     {
@@ -4145,7 +4154,7 @@
     },
     {
       "title": "使い分け:回る・ころがる・ゆれる・はねる",
-      "note": "rotate=軸を中心にぐるりと回転・交代 ／ spin=その場でくるくる速く ／ roll=まるいものがころころ転がる・巻く ／ tumble=ころげ落ちる・急落 ／ swing=つり下がってぶらんぶらん・ふる ／ bounce=当たってぽんとはね返る ／ shake=左右・上下に小きざみにゆさぶる(shook, shaken) ／ revolve=中心のまわりをぐるりと回る(公転) ／ whirl=うずを巻くように勢いよくぐるぐる回る ／ wobble=不安定にぐらぐらして倒れそう",
+      "note": "rotate=軸を中心にぐるりと回転・交代 ／ spin=その場でくるくる速く ／ roll=まるいものがころころ転がる・巻く ／ tumble=ころげ落ちる・急落 ／ swing=つり下がってぶらんぶらん・ふる ／ bounce=当たってぽんとはね返る ／ shake=左右・上下に小きざみにゆさぶる(shook, shaken) ／ revolve=中心のまわりをぐるりと回る(公転) ／ whirl=うずを巻くように勢いよくぐるぐる回る ／ wobble=不安定にぐらぐらして倒れそう ／ careen=左右にかたむき揺れながら暴走する",
       "words": [
         "rotate",
         "spin",
@@ -4156,7 +4165,8 @@
         "shake",
         "revolve",
         "whirl",
-        "wobble"
+        "wobble",
+        "careen"
       ]
     },
     {
