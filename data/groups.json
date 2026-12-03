@@ -803,7 +803,7 @@
     },
     {
       "title": "使い分け:手放す・捨てる",
-      "note": "abandon=見捨てて置き去りにする ／ discard=要らないものを捨てる ／ surrender=降参して明け渡す ／ yield=(押されて)譲る ／ sacrifice=大事なものを犠牲にする ／ relinquish=権利・地位をしぶしぶ手放す ／ forsake=大切にしてきた人・信念に背を向けて捨てる ／ waive=使えるはずの権利・料金・規則をあえて使わない(免除する) ／ forfeit=違反・失敗の罰として権利・物を失う ／ dump=乱暴にどさっと投げ捨てる ／ scrap=くず扱いして捨てる・計画を取りやめる",
+      "note": "abandon=見捨てて置き去りにする ／ discard=要らないものを捨てる ／ surrender=降参して明け渡す ／ yield=(押されて)譲る ／ sacrifice=大事なものを犠牲にする ／ relinquish=権利・地位をしぶしぶ手放す ／ forsake=大切にしてきた人・信念に背を向けて捨てる ／ waive=使えるはずの権利・料金・規則をあえて使わない(免除する) ／ forfeit=違反・失敗の罰として権利・物を失う ／ dump=乱暴にどさっと投げ捨てる ／ scrap=くず扱いして捨てる・計画を取りやめる ／ cede=退いて、領土・権利・支配権を相手に明け渡す",
       "words": [
         "abandon",
         "discard",
@@ -816,7 +816,8 @@
         "waive",
         "forfeit",
         "dump",
-        "scrap"
+        "scrap",
+        "cede"
       ]
     },
     {
@@ -831,13 +832,14 @@
     },
     {
       "title": "使い分け:辞める・引く",
-      "note": "resign=(地位を)自分から辞める ／ retire=(年齢で)引退する ／ quit=やめる ／ withdraw=引っ込める・撤退する ／ retreat=後ろへ退く",
+      "note": "resign=(地位を)自分から辞める ／ retire=(年齢で)引退する ／ quit=やめる ／ withdraw=引っ込める・撤退する ／ retreat=後ろへ退く ／ abdicate=王座(責任の席)から自分で降りる・果たすべき責任を放棄する",
       "words": [
         "resign",
         "retire",
         "quit",
         "withdraw",
-        "retreat"
+        "retreat",
+        "abdicate"
       ]
     },
     {
@@ -1124,7 +1126,7 @@
     },
     {
       "title": "使い分け:増える・高める",
-      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる ／ bulge=一部だけがぽこっと外へ出っぱる",
+      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる ／ bulge=一部だけがぽこっと外へ出っぱる ／ proliferate=一つが次々に枝分かれして、短いあいだにあふれるほど数が増える(よくない響きが多い) ／ accrue=利子・利益が時間とともに自然に少しずつ積み上がる(accrue to A=Aに生じる)",
       "words": [
         "increase",
         "expand",
@@ -1144,7 +1146,9 @@
         "heighten",
         "augment",
         "inflate",
-        "bulge"
+        "bulge",
+        "proliferate",
+        "accrue"
       ]
     },
     {
@@ -1160,7 +1164,7 @@
     },
     {
       "title": "使い分け:減る・弱まる",
-      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞) ／ decompose=まとまりが微生物などで小さな成分に分解される・腐る ／ taper=先へ行くほど細くなる・taper off=急にではなく少しずつ先細りに減る",
+      "note": "decrease=数量が減る ／ reduce=(意図して)減らす ／ decline=下向きに傾いて衰える ／ diminish=小さくなる ／ shrink=縮む ／ fade=色・音が薄れて消える ／ decay=朽ちて崩れる ／ dwindle=だんだん細って少なくなる ／ subside=(勢いが)おさまる・沈む ／ erode=少しずつ削りとられる・むしばまれる ／ weaken=支える力を抜いてもろくする ／ lessen=痛みや危険の度合いをやわらげる ／ curtail=予算・活動をばっさり切りつめる ／ lower=高い所から下へおろす・値段や声を下げる(他動詞) ／ wane=月が欠けるように力・関心がじわじわ衰える ／ rot=生ものが中からじわじわ腐ってぐずぐずになる ／ corrode=さび・薬品が表面をかじって少しずつむしばむ(信頼にも) ／ deplete=たくわえをくみ出して残りわずかにする ／ abate=荒れていた嵐・痛み・怒りの勢いがおさまる ／ deflate=空気が抜けてしぼむ・自信がしゅんとしぼむ ／ dilute=水などを混ぜて濃さ・効き目を薄める ／ ebb=満ちていた潮のように引いていく(ebb and flow=盛衰) ／ recede=うしろへ下がって遠のく・水が引く(自動詞) ／ decompose=まとまりが微生物などで小さな成分に分解される・腐る ／ taper=先へ行くほど細くなる・taper off=急にではなく少しずつ先細りに減る ／ dampen=湿らせて火を弱めるように、熱意・気分・勢いに水を差す ／ muffle=布で包んで、音をこもらせ小さくする(muffled=くぐもった)",
       "words": [
         "decrease",
         "reduce",
@@ -1186,7 +1190,9 @@
         "ebb",
         "recede",
         "decompose",
-        "taper"
+        "taper",
+        "dampen",
+        "muffle"
       ]
     },
     {
@@ -1335,7 +1341,7 @@
     },
     {
       "title": "使い分け:成長する・栄える",
-      "note": "grow=育つ ／ develop=包みを開くように発達する ／ evolve=少しずつ進化する ／ mature=成熟する ／ flourish=花開くように栄える ／ thrive=元気に伸びる ／ prosper=(商売・人が)うまく栄える",
+      "note": "grow=育つ ／ develop=包みを開くように発達する ／ evolve=少しずつ進化する ／ mature=成熟する ／ flourish=花開くように栄える ／ thrive=元気に伸びる ／ prosper=(商売・人が)うまく栄える ／ burgeon=芽がふくらむように、いままさにぐんぐん伸び始める(burgeoning=急成長中の) ／ stagnate=(反対)流れが止まった水のように、伸びずによどむ・停滞する ／ languish=(反対)しおれたまま、つらい状態・場所に長く放っておかれる",
       "words": [
         "grow",
         "develop",
@@ -1344,7 +1350,10 @@
         "flourish",
         "thrive",
         "advance",
-        "prosper"
+        "prosper",
+        "burgeon",
+        "stagnate",
+        "languish"
       ]
     },
     {
@@ -1655,7 +1664,7 @@
     },
     {
       "title": "使い分け:避ける・逃れる",
-      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす",
+      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない",
       "words": [
         "avoid",
         "escape",
@@ -1669,7 +1678,8 @@
         "avert",
         "circumvent",
         "bypass",
-        "sidestep"
+        "sidestep",
+        "eschew"
       ]
     },
     {
