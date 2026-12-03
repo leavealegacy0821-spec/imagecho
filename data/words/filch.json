@@ -1,0 +1,81 @@
+{
+  "word": "filch",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/fɪltʃ/",
+  "core_image": {
+    "text": "人が見ていないすきに、さっとちょろまかす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"100\" x2=\"80\" y2=\"100\"/><line x1=\"26\" y1=\"100\" x2=\"26\" y2=\"140\"/><line x1=\"74\" y1=\"100\" x2=\"74\" y2=\"140\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"160\" y1=\"72\" x2=\"132\" y2=\"88\"/><rect x=\"122\" y=\"84\" width=\"10\" height=\"10\"/><line x1=\"96\" y1=\"60\" x2=\"124\" y2=\"60\"/><line x1=\"100\" y1=\"74\" x2=\"124\" y2=\"74\"/></g><text x=\"50\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さっと</text></svg>"
+  },
+  "etymology": "(パーツに分けにくい古い語)→ すばやく盗む → (たいした物でない物を)さっとくすねる(くだけた言い方)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(informal) to steal something small or of little value quickly."
+    }
+  ],
+  "cautions": [
+    "くだけた語。物は小さく、すばやく・気づかれずに盗むのが中心",
+    "pilfer=少しずつくり返しくすねる/filch=一回さっとちょろまかす",
+    "filch A from B=BからAをちょろまかす",
+    "ユーモアをこめて「勝手に取る」にも:filch a cookie"
+  ],
+  "patterns": [
+    {
+      "form": "filch A (from B)",
+      "meaning": "(Bから)Aをちょろまかす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "from",
+      "en": "He filched a cookie from the jar.",
+      "ja": "彼はびんからクッキーを1枚ちょろまかした。"
+    },
+    {
+      "source": "original",
+      "label": "すき",
+      "en": "She filched my pen while I wasn’t looking.",
+      "ja": "私が見ていないすきに彼女は私のペンを取った。"
+    },
+    {
+      "source": "original",
+      "label": "財布",
+      "en": "A boy filched a wallet from a tourist’s bag.",
+      "ja": "少年が観光客のかばんから財布をすり取った。"
+    },
+    {
+      "source": "original",
+      "label": "ユーモア",
+      "en": "My sister keeps filching my snacks.",
+      "ja": "姉が私のお菓子をちょくちょく勝手に食べる。"
+    },
+    {
+      "source": "original",
+      "label": "アイデア",
+      "en": "He filched the idea from a magazine.",
+      "ja": "彼はそのアイデアを雑誌から拝借した。"
+    },
+    {
+      "source": "original",
+      "label": "pilfer との対比",
+      "en": "He filched one apple, but she had pilfered from the shop for months.",
+      "ja": "彼はリンゴを1個さっと取っただけだが、彼女は何か月も店から少しずつくすねていた。"
+    }
+  ],
+  "check_points": [
+    "「さっと一回」の filch と「少しずつくり返す」pilfer のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で出る。steal との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3325
+    }
+  ]
+}
