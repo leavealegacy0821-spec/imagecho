@@ -1,0 +1,94 @@
+{
+  "word": "defame",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈfeɪm/",
+  "core_image": {
+    "text": "人の名声(fame)をはぎ取って、評判を落とす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"72\" x2=\"66\" y2=\"98\"/><line x1=\"80\" y1=\"72\" x2=\"94\" y2=\"98\"/><polygon points=\"170,24 174,35 186,36 176,43 180,55 170,48 160,55 164,43 154,36 166,35\"/><line x1=\"92\" y1=\"46\" x2=\"146\" y2=\"40\"/><polyline points=\"138.6,37 146,40 139.4,44.6\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"110\"/><polyline points=\"173.8,103 170,110 166.2,103\"/></g><text x=\"200\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">名声</text><text x=\"80\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">評判が落ちる</text></svg>"
+  },
+  "etymology": "de(はなれて・下へ)+ fama(評判・名声。fame と同じ)→ 評判を取り去る → (うそや悪口で)人の名誉を傷つける(defamation=名誉毀損)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to damage someone’s reputation by saying or writing bad things about them that are not true."
+    }
+  ],
+  "cautions": [
+    "他動詞:defame A=Aの名誉を傷つける。口でも文書でも使える(slander・libel をまとめた言い方)",
+    "名詞 defamation=名誉毀損(法律用語):a defamation lawsuit=名誉毀損の訴訟",
+    "fame(名声)が見えれば意味が出せる。famous / infamous(悪名高い)も同じ仲間",
+    "criticize=批判する(正当なこともある)/defame=うそで評判をおとしめる"
+  ],
+  "patterns": [
+    {
+      "form": "defame A",
+      "meaning": "Aの名誉を傷つける"
+    },
+    {
+      "form": "defamation",
+      "meaning": "名 名誉毀損"
+    },
+    {
+      "form": "a defamation lawsuit",
+      "meaning": "名誉毀損の訴訟"
+    },
+    {
+      "form": "defamatory",
+      "meaning": "形 名誉を傷つける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The article defamed a respected scientist.",
+      "ja": "その記事は尊敬されている科学者の名誉を傷つけた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The politician sued the website for defamation.",
+      "ja": "その政治家はウェブサイトを名誉毀損で訴えた。"
+    },
+    {
+      "source": "original",
+      "label": "訴訟",
+      "en": "She filed a defamation lawsuit against the magazine.",
+      "ja": "彼女は雑誌を相手に名誉毀損の訴訟を起こした。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "He was fined for posting defamatory comments online.",
+      "ja": "彼はネットに名誉を傷つける書き込みをして罰金を科された。"
+    },
+    {
+      "source": "original",
+      "label": "うそ",
+      "en": "They tried to defame him by spreading false rumors.",
+      "ja": "彼らはうそのうわさを流して彼の評判を落とそうとした。"
+    },
+    {
+      "source": "original",
+      "label": "criticize との対比",
+      "en": "You may criticize his policies, but you must not defame him.",
+      "ja": "彼の政策を批判するのはよいが、彼の名誉を傷つけてはならない。"
+    }
+  ],
+  "check_points": [
+    "fame(名声)から意味が出せるか",
+    "slander・libel との関係(両方まとめた言い方)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・メディアの長文に出る。名詞 defamation の意味がよく問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3296
+    }
+  ]
+}

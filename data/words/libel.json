@@ -1,0 +1,99 @@
+{
+  "word": "libel",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈlaɪbl/",
+  "core_image": {
+    "text": "書いて印刷した中傷が、紙にのって広まる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"60\" height=\"80\"/><line x1=\"50\" y1=\"56\" x2=\"90\" y2=\"56\"/><line x1=\"50\" y1=\"70\" x2=\"90\" y2=\"70\"/><line x1=\"50\" y1=\"84\" x2=\"90\" y2=\"84\"/><line x1=\"50\" y1=\"98\" x2=\"80\" y2=\"98\"/><line x1=\"104\" y1=\"60\" x2=\"150\" y2=\"40\"/><polyline points=\"142,39.3 150,40 145.1,46.3\"/><line x1=\"104\" y1=\"80\" x2=\"150\" y2=\"80\"/><polyline points=\"143,76.2 150,80 143,83.8\"/><line x1=\"104\" y1=\"100\" x2=\"150\" y2=\"120\"/><polyline points=\"145.1,113.7 150,120 142,120.7\"/><circle cx=\"196\" cy=\"52\" r=\"10\"/><line x1=\"196\" y1=\"62\" x2=\"196\" y2=\"106\"/><line x1=\"196\" y1=\"106\" x2=\"186\" y2=\"140\"/><line x1=\"196\" y1=\"106\" x2=\"206\" y2=\"140\"/><line x1=\"196\" y1=\"72\" x2=\"184\" y2=\"100\"/><line x1=\"196\" y1=\"72\" x2=\"208\" y2=\"100\"/></g><text x=\"70\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">書いた悪口</text></svg>"
+  },
+  "etymology": "ラテン語 libellus(小さな本・書きつけ。liber=本。library と同じ根)→ 人を訴える・けなす書きつけ → (文書・出版物による)中傷・名誉毀損",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a false written or printed statement that damages someone’s reputation; the crime of publishing such a statement."
+    },
+    {
+      "pos": "動詞",
+      "text": "to publish a false statement that damages someone’s reputation."
+    }
+  ],
+  "cautions": [
+    "slander=口で言った中傷/libel=書いた・出版した中傷(新聞・雑誌・ネットの書き込み)",
+    "sue A for libel=Aを名誉毀損で訴える、a libel case / suit=名誉毀損の訴訟",
+    "形 libelous(米)/ libellous(英)=中傷的な",
+    "liberal・liberty(自由)とは別の語。liber=本 の仲間(library)"
+  ],
+  "patterns": [
+    {
+      "form": "sue A for libel",
+      "meaning": "Aを名誉毀損で訴える"
+    },
+    {
+      "form": "a libel case / suit",
+      "meaning": "名誉毀損の訴訟"
+    },
+    {
+      "form": "libel A",
+      "meaning": "Aを(文書で)中傷する"
+    },
+    {
+      "form": "libelous",
+      "meaning": "形 中傷的な"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "訴える",
+      "en": "The singer sued the magazine for libel.",
+      "ja": "その歌手は雑誌を名誉毀損で訴えた。"
+    },
+    {
+      "source": "original",
+      "label": "訴訟",
+      "en": "The newspaper lost the libel case and had to pay damages.",
+      "ja": "その新聞は名誉毀損の裁判に負け、損害賠償を払わなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "Posting false claims about someone online can be libel.",
+      "ja": "ネットに人についてのうその主張を書き込むと名誉毀損になりうる。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The article libeled a famous doctor.",
+      "ja": "その記事は有名な医師を中傷した。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The editor removed the libelous parts of the book.",
+      "ja": "編集者は本の中の中傷的な部分を削った。"
+    },
+    {
+      "source": "original",
+      "label": "slander との対比",
+      "en": "Spoken lies are slander, but written lies are libel.",
+      "ja": "口で言ったうそは slander、書いたうそは libel だ。"
+    }
+  ],
+  "check_points": [
+    "slander とのちがい(書く/口で言う)が言えるか",
+    "sue A for libel の形が使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "メディア・法律の長文に出る。slander との区別、defamation(名誉毀損)との関係が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3295
+    }
+  ]
+}
