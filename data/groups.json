@@ -66,7 +66,7 @@
     },
     {
       "title": "使い分け:主張する",
-      "note": "claim=本当だと言い張る(証拠なしでも) ／ insist=反対されても言い続ける ／ assert=自信をもってきっぱり言う ／ argue=理由を挙げて論じる ／ allege=証拠なしに(悪事を)言い立てる ／ contend=争って強く主張する ／ affirm=正しいと公にはっきり認めて固める(⇔ deny)",
+      "note": "claim=本当だと言い張る(証拠なしでも) ／ insist=反対されても言い続ける ／ assert=自信をもってきっぱり言う ／ argue=理由を挙げて論じる ／ allege=証拠なしに(悪事を)言い立てる ／ contend=争って強く主張する ／ affirm=正しいと公にはっきり認めて固める(⇔ deny) ／ profess=人前で「私は〜だ」と言い切る(自称、本当とは限らない) ／ avow=心の内をごまかさず公然と認める(avowed=公言している)",
       "words": [
         "claim",
         "insist",
@@ -75,7 +75,9 @@
         "allege",
         "contend",
         "maintain",
-        "affirm"
+        "affirm",
+        "profess",
+        "avow"
       ]
     },
     {
@@ -449,14 +451,16 @@
     },
     {
       "title": "使い分け:無理にさせる",
-      "note": "force=力ずくで ／ compel=(状況・義務が)避けられなくさせる ／ oblige=義務として〜させる ／ impose=上から押しつける ／ coerce=おどし・圧力で囲いこんで意思に反してさせる(coerce A into doing)",
+      "note": "force=力ずくで ／ compel=(状況・義務が)避けられなくさせる ／ oblige=義務として〜させる ／ impose=上から押しつける ／ coerce=おどし・圧力で囲いこんで意思に反してさせる(coerce A into doing) ／ browbeat=にらみ・どなり声でおどして言いなりにさせる(browbeat A into doing) ／ bully=力の差で弱い者を何度も押さえつける(bully A into doing/いじめる)",
       "words": [
         "force",
         "compel",
         "oblige",
         "impose",
         "urge",
-        "coerce"
+        "coerce",
+        "browbeat",
+        "bully"
       ]
     },
     {
@@ -2413,7 +2417,7 @@
     },
     {
       "title": "使い分け:恐れる・怖がらせる",
-      "note": "afraid=怖がっている(状態) ／ frighten=急に恐怖を与える ／ dread=これから起こることを前もって恐れる ／ scared=(人が)こわくてびくびく(口語) ／ frightened=急な恐怖にぎょっとしておびえた ／ terrified=恐怖で身がすくむ(いちばん強い) ／ scary=(物事が)人をこわがらせる ／ horror=身の毛がよだつぞっとする恐怖 ／ panic=恐怖で頭が真っ白、あわてふためく(panicked) ／ intimidate=大きく見せておびえさせ、言うことをきかせる ／ daunt=大きな壁(むずかしさ)を前にやる気をしぼませる(daunting) ／ horrify=むごさに身の毛がよだつほどぞっとさせる ／ appall=ひどさに青ざめてあきれ果てさせる(appalling=ひどい) ／ alarm=「危ないぞ」と身構えさせ不安にする(alarming=心配な)",
+      "note": "afraid=怖がっている(状態) ／ frighten=急に恐怖を与える ／ dread=これから起こることを前もって恐れる ／ scared=(人が)こわくてびくびく(口語) ／ frightened=急な恐怖にぎょっとしておびえた ／ terrified=恐怖で身がすくむ(いちばん強い) ／ scary=(物事が)人をこわがらせる ／ horror=身の毛がよだつぞっとする恐怖 ／ panic=恐怖で頭が真っ白、あわてふためく(panicked) ／ intimidate=大きく見せておびえさせ、言うことをきかせる ／ daunt=大きな壁(むずかしさ)を前にやる気をしぼませる(daunting) ／ horrify=むごさに身の毛がよだつほどぞっとさせる ／ appall=ひどさに青ざめてあきれ果てさせる(appalling=ひどい) ／ alarm=「危ないぞ」と身構えさせ不安にする(alarming=心配な) ／ cow=おどしの重みで小さくすくませ、従わせる(be cowed by)",
       "words": [
         "afraid",
         "frighten",
@@ -2428,7 +2432,8 @@
         "daunt",
         "horrify",
         "appall",
-        "alarm"
+        "alarm",
+        "cow"
       ]
     },
     {
@@ -2531,14 +2536,15 @@
     },
     {
       "title": "使い分け:知らせる・発表する",
-      "note": "tell=個人に伝える ／ inform=情報を正式に知らせる(inform A of B) ／ notify=(公式に)通知する ／ announce=みんなに公式に発表する ／ declare=きっぱり宣言する ／ state=はっきり述べる",
+      "note": "tell=個人に伝える ／ inform=情報を正式に知らせる(inform A of B) ／ notify=(公式に)通知する ／ announce=みんなに公式に発表する ／ declare=きっぱり宣言する ／ state=はっきり述べる ／ proclaim=高い所からみんなに大々的に宣言する(proclaim A B)",
       "words": [
         "tell",
         "inform",
         "notify",
         "announce",
         "declare",
-        "state"
+        "state",
+        "proclaim"
       ]
     },
     {
@@ -4607,7 +4613,7 @@
     },
     {
       "title": "使い分け:引きつける・夢中にさせる",
-      "note": "attract=引き寄せる ／ fascinate=目が離せないほど心をくぎづけにする ／ captivate=心をとりこにしてつかんだまま離さない ／ enchant=魔法をかけたようにうっとり夢心地にさせる ／ intrigue=なぞが引っかかって「知りたい」と好奇心をそそる ／ engross=すっぽり引きこんで時間を忘れさせる(be engrossed in) ／ absorb=心を吸いこんで没頭させる(be absorbed in) ／ preoccupy=先に頭をふさいでほかに気を回せなくする(上の空) ／ obsess=頭に居すわってそればかり考えさせる(度を越す)",
+      "note": "attract=引き寄せる ／ fascinate=目が離せないほど心をくぎづけにする ／ captivate=心をとりこにしてつかんだまま離さない ／ enchant=魔法をかけたようにうっとり夢心地にさせる ／ intrigue=なぞが引っかかって「知りたい」と好奇心をそそる ／ engross=すっぽり引きこんで時間を忘れさせる(be engrossed in) ／ absorb=心を吸いこんで没頭させる(be absorbed in) ／ preoccupy=先に頭をふさいでほかに気を回せなくする(上の空) ／ obsess=頭に居すわってそればかり考えさせる(度を越す) ／ enthrall=心をつかんで聞き入らせ、ほかに気を向けさせない(be enthralled by) ／ mesmerize=催眠術のように、ぼうっと目も頭も止まるほど魅入らせる ／ beguile=うっとりさせて判断をにぶらせ、思いどおりにする(だます含み) ／ allure=甘い魅力で引き寄せる(名詞 the allure of A がふつう)",
       "words": [
         "attract",
         "fascinate",
@@ -4617,7 +4623,11 @@
         "engross",
         "absorb",
         "preoccupy",
-        "obsess"
+        "obsess",
+        "enthrall",
+        "mesmerize",
+        "beguile",
+        "allure"
       ]
     },
     {

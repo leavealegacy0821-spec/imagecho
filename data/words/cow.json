@@ -1,0 +1,90 @@
+{
+  "word": "cow",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kaʊ/",
+  "core_image": {
+    "text": "おどしの重みで、相手を小さくすくませる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"96\" y2=\"42\"/><circle cx=\"98\" cy=\"36\" r=\"5\"/><line x1=\"70\" y1=\"80\" x2=\"54\" y2=\"100\"/><circle cx=\"156\" cy=\"120\" r=\"8\"/><path d=\"M163 124 Q182 116 186 134\"/><line x1=\"186\" y1=\"134\" x2=\"180\" y2=\"140\"/><line x1=\"186\" y1=\"134\" x2=\"196\" y2=\"140\"/><line x1=\"166\" y1=\"126\" x2=\"152\" y2=\"138\"/></g><text x=\"186\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すくませる</text><text x=\"116\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちぢこまる</text></svg>"
+  },
+  "etymology": "(北欧語の「おびえさせる・しずめる」から。牛の cow とは別語)→ おどして小さくさせる → おじけづかせる・威圧して従わせる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to frighten someone in order to make them do what you want."
+    }
+  ],
+  "cautions": [
+    "名詞の cow(牛)とは別語。動詞 cow は「おじけづかせる」",
+    "ふつう受け身:be cowed by A=Aにおじけづく、cow A into doing / submission=Aを威圧して〜させる・屈服させる",
+    "intimidate=大きく見せておびえさせる/cow=おびえさせて、すっかり萎縮・服従させる(結果までふくむ)",
+    "形容詞的に cowed=おじけづいた、すくんだ"
+  ],
+  "patterns": [
+    {
+      "form": "be cowed by A",
+      "meaning": "Aにおじけづく"
+    },
+    {
+      "form": "cow A into doing / submission",
+      "meaning": "Aを威圧して〜させる・屈服させる"
+    },
+    {
+      "form": "refuse to be cowed",
+      "meaning": "ひるまない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The villagers were cowed by the soldiers.",
+      "ja": "村人たちは兵士たちにおじけづいた。"
+    },
+    {
+      "source": "original",
+      "label": "屈服",
+      "en": "The dictator tried to cow the people into submission.",
+      "ja": "独裁者は国民を威圧して屈服させようとした。"
+    },
+    {
+      "source": "original",
+      "label": "ひるまない",
+      "en": "The reporter refused to be cowed by threats.",
+      "ja": "その記者は脅迫にひるまなかった。"
+    },
+    {
+      "source": "original",
+      "label": "型",
+      "en": "The angry coach cowed the players into silence.",
+      "ja": "怒ったコーチは選手たちを威圧して黙らせた。"
+    },
+    {
+      "source": "original",
+      "label": "表情",
+      "en": "The boy looked cowed and said nothing.",
+      "ja": "少年はすっかり萎縮して何も言わなかった。"
+    },
+    {
+      "source": "original",
+      "label": "intimidate との比較",
+      "en": "The large crowd intimidated him at first, but it did not cow him; he finished his speech.",
+      "ja": "大勢の聴衆に最初は気後れしたが、彼はすくみはせず、スピーチを最後まで終えた。"
+    }
+  ],
+  "check_points": [
+    "牛の cow とは別の動詞があると言えるか",
+    "be cowed by A / refuse to be cowed の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で受け身 be cowed として出る。知らないと「牛」と誤読しやすい。intimidate と言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3234
+    }
+  ]
+}
