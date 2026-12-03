@@ -1,0 +1,94 @@
+{
+  "word": "recoup",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈkuːp/",
+  "core_image": {
+    "text": "出ていったお金を、あとで取り戻して穴をうめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"90\" width=\"60\" height=\"50\"/><line x1=\"90\" y1=\"90\" x2=\"150\" y2=\"90\"/><circle cx=\"44\" cy=\"70\" r=\"12\"/><circle cx=\"196\" cy=\"70\" r=\"12\"/><line x1=\"104\" y1=\"80\" x2=\"58\" y2=\"70\"/><polyline points=\"64,75.2 58,70 65.7,67.7\"/><line x1=\"184\" y1=\"70\" x2=\"138\" y2=\"80\"/><polyline points=\"145.7,82.3 138,80 144,74.8\"/></g><text x=\"44\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">出ていった</text><text x=\"196\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取り戻す</text></svg>"
+  },
+  "etymology": "フランス語 recouper(re=もとへ + couper=切る)→ 切り取られた分を差し引いて取り返す → 損失・費用・投資したお金を回収する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to get back money that you have spent or lost."
+    }
+  ],
+  "cautions": [
+    "目的語はほぼ「お金・損失」:recoup one’s losses / costs / investment",
+    "recover より「かけたお金を回収して損を埋める」というお金の色が強い",
+    "×recoup from A(回復する)ではなく、他動詞で recoup A",
+    "compensate=相手の損を埋め合わせてあげる/recoup=自分の損を取り戻す"
+  ],
+  "patterns": [
+    {
+      "form": "recoup one’s losses",
+      "meaning": "損失を取り戻す"
+    },
+    {
+      "form": "recoup the cost(s) (of A)",
+      "meaning": "(Aの)費用を回収する"
+    },
+    {
+      "form": "recoup one’s investment",
+      "meaning": "投資したお金を回収する"
+    },
+    {
+      "form": "recoup A from B",
+      "meaning": "BからAを取り戻す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "損失",
+      "en": "He tried to recoup his losses, but lost even more.",
+      "ja": "彼は損失を取り戻そうとしたが、さらに損をした。"
+    },
+    {
+      "source": "original",
+      "label": "費用",
+      "en": "The film recouped its costs within a month.",
+      "ja": "その映画は1か月で制作費を回収した。"
+    },
+    {
+      "source": "original",
+      "label": "投資",
+      "en": "It will take years to recoup the investment.",
+      "ja": "投資を回収するには何年もかかるだろう。"
+    },
+    {
+      "source": "original",
+      "label": "from B",
+      "en": "The company hopes to recoup the money from higher prices.",
+      "ja": "会社は値上げでその金を取り戻したいと考えている。"
+    },
+    {
+      "source": "original",
+      "label": "compensate との対比",
+      "en": "The insurance compensated us, so we recouped most of the damage.",
+      "ja": "保険が補償してくれたので、損害の大部分を取り戻せた。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "We worked late to recoup the time we had lost.",
+      "ja": "失った時間を取り戻すために遅くまで働いた。"
+    }
+  ],
+  "check_points": [
+    "recoup one’s losses / costs(損失・費用を取り戻す)が読めるか",
+    "compensate(相手の損をうめる)とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で recoup costs / investment として出る。recover / get back との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3309
+    }
+  ]
+}

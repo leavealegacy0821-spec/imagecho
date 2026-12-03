@@ -1,0 +1,99 @@
+{
+  "word": "salvage",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsælvɪdʒ/",
+  "core_image": {
+    "text": "沈む船・燃えた家から、まだ使えるものを救い出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M20 118 Q60 110 100 118 Q140 126 180 118 Q210 112 230 118\"/><polygon points=\"40,118 104,118 92,138 52,138\"/><line x1=\"72\" y1=\"118\" x2=\"72\" y2=\"96\"/><line x1=\"140\" y1=\"20\" x2=\"140\" y2=\"66\"/><rect x=\"128\" y=\"66\" width=\"24\" height=\"18\"/><line x1=\"118\" y1=\"96\" x2=\"134\" y2=\"70\"/><polyline points=\"127.1,74 134,70 133.6,78\"/></g><text x=\"196\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">救い出す</text><text x=\"180\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まだ使える</text></svg>"
+  },
+  "etymology": "ラテン語 salvare(救う。save・salvation と同じ根)→ 難破船・火事から荷物を救い出す → (失敗・危機から)なんとか残せる部分を救う → 名 救出・回収した物",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to save things from a damaged ship, building, etc.; to rescue something from a bad situation."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of saving goods from damage; things that are saved."
+    }
+  ],
+  "cautions": [
+    "もとは「難破船・火事・事故から物を救い出す」",
+    "比喩:salvage one’s pride / reputation / the situation=だめになりかけたものを(一部でも)救う",
+    "rescue=人を危険から助け出す/salvage=だめになりそうな物・状況から残せる部分を救う",
+    "salvage A from B=BからAを救い出す"
+  ],
+  "patterns": [
+    {
+      "form": "salvage A (from B)",
+      "meaning": "(Bから)Aを救い出す"
+    },
+    {
+      "form": "salvage one’s pride / reputation",
+      "meaning": "誇り・評判を守る"
+    },
+    {
+      "form": "salvage the situation",
+      "meaning": "その場をなんとか収める"
+    },
+    {
+      "form": "salvage",
+      "meaning": "名 海難救助・回収物"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "船",
+      "en": "Divers salvaged some gold coins from the wreck.",
+      "ja": "潜水士たちは難破船から金貨を何枚か引き上げた。"
+    },
+    {
+      "source": "original",
+      "label": "火事",
+      "en": "We salvaged a few photos from the burning house.",
+      "ja": "燃えている家から写真を何枚か持ち出せた。"
+    },
+    {
+      "source": "original",
+      "label": "状況",
+      "en": "He told a joke to salvage the situation.",
+      "ja": "彼はその場をなんとか収めようと冗談を言った。"
+    },
+    {
+      "source": "original",
+      "label": "評判",
+      "en": "The minister tried to salvage his reputation.",
+      "ja": "大臣は自分の評判を守ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "試合",
+      "en": "A late goal salvaged a draw for the team.",
+      "ja": "終了間際のゴールでチームは引き分けに持ちこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "rescue との対比",
+      "en": "The crew were rescued, and later the cargo was salvaged.",
+      "ja": "乗組員は救助され、のちに積み荷が回収された。"
+    }
+  ],
+  "check_points": [
+    "人なら rescue、物・状況なら salvage と使い分けられるか",
+    "salvage the situation / one’s pride の比喩が読めるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "事故・災害の長文や比喩「なんとか救う」で出る。save / rescue との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3310
+    }
+  ]
+}
