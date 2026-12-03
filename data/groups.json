@@ -647,7 +647,7 @@
     },
     {
       "title": "使い分け:心を乱す・怒らせる",
-      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる",
+      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up)",
       "words": [
         "bother",
         "disturb",
@@ -662,7 +662,10 @@
         "insult",
         "infuriate",
         "enrage",
-        "exasperate"
+        "exasperate",
+        "irk",
+        "vex",
+        "rile"
       ]
     },
     {
@@ -1193,6 +1196,17 @@
         "taper",
         "dampen",
         "muffle"
+      ]
+    },
+    {
+      "title": "使い分け:切り詰める・削る",
+      "note": "trim=はみ出した端を少し切って形を整える(trim costs) ／ prune=木を育てるためにいらない枝を切り落とす・むだを削る ／ slash=刃を大きくふるってばっさり大幅に切り下げる(slash prices) ／ pare=ナイフで外側をうすくそぐ・pare down=少しずつ切りつめて最小限に ／ whittle=木切れを少しずつ削る・whittle down=少しずつ減らして絞りこむ",
+      "words": [
+        "trim",
+        "prune",
+        "slash",
+        "pare",
+        "whittle"
       ]
     },
     {
@@ -4329,11 +4343,13 @@
     },
     {
       "title": "使い分け:静か・うるさい",
-      "note": "silent=まったく音を出さず何も言わない ／ peaceful=争いがなくおだやか・平和的な ／ noisy=(場所・人が)いやな音でさわがしい",
+      "note": "silent=まったく音を出さず何も言わない ／ peaceful=争いがなくおだやか・平和的な ／ noisy=(場所・人が)いやな音でさわがしい ／ serene=雲のない空のように心まで澄みきって落ち着いた ／ tranquil=波ひとつない水面のように物音も動きもなくのどか",
       "words": [
         "silent",
         "peaceful",
-        "noisy"
+        "noisy",
+        "serene",
+        "tranquil"
       ]
     },
     {

@@ -1,0 +1,108 @@
+{
+  "word": "trim",
+  "pos": [
+    "動詞",
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/trɪm/",
+  "core_image": {
+    "text": "はみ出した端をちょきちょき切って、形を整える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"96\" y2=\"80\"/><line x1=\"96\" y1=\"80\" x2=\"114\" y2=\"72\"/><line x1=\"96\" y1=\"80\" x2=\"114\" y2=\"88\"/><rect x=\"120\" y=\"86\" width=\"100\" height=\"54\"/><path d=\"M120 86 L128 74 L136 86 M150 86 L156 76 L162 86\"/><line x1=\"176\" y1=\"70\" x2=\"180\" y2=\"76\"/><line x1=\"196\" y1=\"66\" x2=\"200\" y2=\"74\"/></g><text x=\"170\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はみ出しを切る</text></svg>"
+  },
+  "etymology": "古英語 trymman(整える・しっかりさせる)→ 形を整える → はみ出た部分を切りそろえる → (予算・人員を)削って引きしめる → 名 手入れ・飾り/形 こぎれいな",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something neater by cutting small amounts off it; to reduce something."
+    },
+    {
+      "pos": "名詞",
+      "text": "an act of cutting a small amount off something; decoration on the edges."
+    },
+    {
+      "pos": "形容詞",
+      "text": "neat and slim."
+    }
+  ],
+  "cautions": [
+    "「少しだけ」切って整えるのが中心(髪・芝生・生け垣)。ばっさり切るなら slash / cut",
+    "trim A from / off B=BからAを切り取る/trim A down=Aを削って小さくする",
+    "比喩で「予算・費用を(少し)削減する」:trim costs / trim the budget",
+    "形容詞 trim=(体・物が)すっきり引きしまった(a trim figure)"
+  ],
+  "patterns": [
+    {
+      "form": "trim A",
+      "meaning": "Aを切りそろえる・刈りこむ"
+    },
+    {
+      "form": "trim A off / from B",
+      "meaning": "BからAを切り取る"
+    },
+    {
+      "form": "trim costs / the budget",
+      "meaning": "費用・予算を削る"
+    },
+    {
+      "form": "give A a trim",
+      "meaning": "Aを少し切る(名詞)"
+    },
+    {
+      "form": "trim",
+      "meaning": "形 すっきりした・こぎれいな"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "髪",
+      "en": "I had my hair trimmed, not cut short.",
+      "ja": "髪は短く切ったのではなく、毛先をそろえてもらった。"
+    },
+    {
+      "source": "original",
+      "label": "生け垣",
+      "en": "He trims the hedge every spring.",
+      "ja": "彼は毎年春に生け垣を刈りこむ。"
+    },
+    {
+      "source": "original",
+      "label": "off B",
+      "en": "Trim the fat off the meat before cooking.",
+      "ja": "料理の前に肉から脂身を切り取りなさい。"
+    },
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "The company trimmed its costs by five percent.",
+      "ja": "その会社は費用を5パーセント削減した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "My beard needs a trim.",
+      "ja": "ひげを少し整える必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "She stays trim by walking every day.",
+      "ja": "彼女は毎日歩いて引きしまった体を保っている。"
+    }
+  ],
+  "check_points": [
+    "「少しだけ切って整える」イメージで slash(大幅カット)と区別できるか",
+    "trim costs(費用を削る)の比喩が読めるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文で trim costs / jobs(削減する)として出る。cut / reduce との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3298
+    }
+  ]
+}

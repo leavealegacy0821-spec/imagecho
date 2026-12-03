@@ -1,0 +1,99 @@
+{
+  "word": "prune",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/pruːn/",
+  "core_image": {
+    "text": "木を育てるために、いらない枝を切り落とす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"104\" y2=\"66\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"70\"/><line x1=\"160\" y1=\"100\" x2=\"196\" y2=\"76\"/><line x1=\"160\" y1=\"88\" x2=\"130\" y2=\"66\"/><line x1=\"160\" y1=\"70\" x2=\"150\" y2=\"44\"/><line x1=\"160\" y1=\"70\" x2=\"176\" y2=\"46\"/><line x1=\"112\" y1=\"58\" x2=\"120\" y2=\"74\"/><line x1=\"130\" y1=\"66\" x2=\"114\" y2=\"54\" stroke-dasharray=\"3 3\"/></g><text x=\"206\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">よけいな枝</text></svg>"
+  },
+  "etymology": "古フランス語 proignier(木の枝を切りととのえる)→ 余分な枝を切る → (文章・予算から)むだを取りのぞいて全体をよくする/名 プルーン(干しスモモ)は別語",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cut off unwanted branches from a tree or bush; to remove unnecessary parts from something."
+    },
+    {
+      "pos": "名詞",
+      "text": "a dried plum."
+    }
+  ],
+  "cautions": [
+    "目的は「全体をよくするため」にむだを取る。ただ減らすのではない",
+    "prune A (back)=Aの枝を切りこむ/prune A from B=BからAを取りのぞく",
+    "比喩:prune a report / prune the staff=むだな部分・人員を削る",
+    "trim=はみ出しを整える/prune=育てるためにいらない部分を切り落とす"
+  ],
+  "patterns": [
+    {
+      "form": "prune A",
+      "meaning": "A(木)を剪定する"
+    },
+    {
+      "form": "prune A back",
+      "meaning": "Aを短く切りこむ"
+    },
+    {
+      "form": "prune A from B",
+      "meaning": "BからAを取りのぞく"
+    },
+    {
+      "form": "prune A down",
+      "meaning": "Aを削って簡潔にする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "木",
+      "en": "You should prune the roses in early spring.",
+      "ja": "バラは早春に剪定するとよい。"
+    },
+    {
+      "source": "original",
+      "label": "back",
+      "en": "The gardener pruned the tree back to make it healthier.",
+      "ja": "庭師は木を元気にするために枝を短く切りこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "from B",
+      "en": "The editor pruned several pages from the long article.",
+      "ja": "編集者は長い記事から数ページを削った。"
+    },
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "The government pruned the budget for public works.",
+      "ja": "政府は公共事業の予算を削った。"
+    },
+    {
+      "source": "original",
+      "label": "down",
+      "en": "Try to prune your essay down to 300 words.",
+      "ja": "作文を300語まで削ってみなさい。"
+    },
+    {
+      "source": "original",
+      "label": "trim との対比",
+      "en": "Trim the hedge to keep it neat, and prune the tree to help it grow.",
+      "ja": "生け垣は整えるために刈り、木は育つように剪定せよ。"
+    }
+  ],
+  "check_points": [
+    "「育てるために」いらない枝を切る、という目的が言えるか",
+    "prune A from B(BからAを削る)が読めるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・農業の長文や、比喩の「むだを削る」で出る。cut back との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3299
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "pare",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/peər/",
+  "core_image": {
+    "text": "ナイフで外側をうすく、少しずつそぎ落とす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"112\" y2=\"78\"/><line x1=\"112\" y1=\"78\" x2=\"132\" y2=\"74\"/><circle cx=\"156\" cy=\"96\" r=\"22\"/><path d=\"M136 88 Q120 110 136 120 Q150 130 140 140\"/><line x1=\"156\" y1=\"74\" x2=\"158\" y2=\"66\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うすくそぐ</text></svg>"
+  },
+  "etymology": "ラテン語 parare(準備する・整える。prepare と同じ根)→ 使えるように整える → 皮・端をうすく切り取る → pare down / back=少しずつ削って最小限にする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cut off the outer layer of something; (pare down / back) to gradually reduce something."
+    }
+  ],
+  "cautions": [
+    "pare down / back A=Aを少しずつ切りつめて最小限にする(比喩の中心。budget / costs / list)",
+    "もとは果物の皮・つめをナイフでうすくむく・切る(pare an apple / one’s nails)",
+    "peel=手やピーラーで皮をはがす/pare=ナイフでうすくそぐ",
+    "pair(組)・pear(洋なし)と同じ発音。つづりで区別する"
+  ],
+  "patterns": [
+    {
+      "form": "pare A",
+      "meaning": "Aの皮をむく・端を切る"
+    },
+    {
+      "form": "pare A down / back",
+      "meaning": "Aを少しずつ削って減らす"
+    },
+    {
+      "form": "pare A to the bone",
+      "meaning": "Aをぎりぎりまで切りつめる"
+    },
+    {
+      "form": "pare A (off) from B",
+      "meaning": "BからAをそぎ取る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "皮",
+      "en": "She pared the apple with a small knife.",
+      "ja": "彼女は小さなナイフでりんごの皮をむいた。"
+    },
+    {
+      "source": "original",
+      "label": "つめ",
+      "en": "He carefully pared his fingernails.",
+      "ja": "彼は丁寧につめを切りそろえた。"
+    },
+    {
+      "source": "original",
+      "label": "down",
+      "en": "We had to pare down our list of guests.",
+      "ja": "私たちは招待客の名簿を絞りこまなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "back",
+      "en": "The school pared back its spending on events.",
+      "ja": "学校は行事への支出を少しずつ減らした。"
+    },
+    {
+      "source": "original",
+      "label": "to the bone",
+      "en": "Costs have been pared to the bone.",
+      "ja": "費用はぎりぎりまで切りつめられている。"
+    },
+    {
+      "source": "original",
+      "label": "slash との対比",
+      "en": "Rather than slash the budget, they pared it down little by little.",
+      "ja": "予算をばっさり切るのではなく、少しずつ削っていった。"
+    }
+  ],
+  "check_points": [
+    "pare down=少しずつ切りつめる が読めるか",
+    "pair / pear と同じ音でも意味がちがうとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "pare down / back の形で長文に出る。reduce gradually / cut back との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3301
+    }
+  ]
+}
