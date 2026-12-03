@@ -703,7 +703,7 @@
     },
     {
       "title": "使い分け:望む",
-      "note": "want=欠けていてほしい ／ wish=かなわないことを思う ／ hope=実現しそうなことを望む ／ long for=遠くのものを長く望む ／ eager=〜したくてたまらない ／ keen=熱心で〜したがる ／ willing=頼まれれば〜する ／ desire=手の届かないものを強く求める(改まった語) ／ ambition=高い目標をめざして上へ進む大望 ／ crave=からだや心が今すぐどうしてもほしがる ／ yearn=遠く手の届かないものに思いこがれる ／ aspire to=高い目標を見上げて息をはずませ志す",
+      "note": "want=欠けていてほしい ／ wish=かなわないことを思う ／ hope=実現しそうなことを望む ／ long for=遠くのものを長く望む ／ eager=〜したくてたまらない ／ keen=熱心で〜したがる ／ willing=頼まれれば〜する ／ desire=手の届かないものを強く求める(改まった語) ／ ambition=高い目標をめざして上へ進む大望 ／ crave=からだや心が今すぐどうしてもほしがる ／ yearn=遠く手の届かないものに思いこがれる ／ aspire to=高い目標を見上げて息をはずませ志す ／ hanker=ほしい気持ちがいつまでもぶら下がって消えない(after / for) ／ pine=会えない人や場所をやせ細るほど恋しがる(for)",
       "words": [
         "want",
         "wish",
@@ -717,7 +717,9 @@
         "ambition",
         "crave",
         "yearn",
-        "aspire"
+        "aspire",
+        "hanker",
+        "pine"
       ]
     },
     {
@@ -1334,13 +1336,18 @@
     },
     {
       "title": "使い分け:思い出す・忘れる",
-      "note": "remember=覚えている・思い出す ／ recall=意識して呼び起こす ／ remind=(人に)思い出させる ／ forget=忘れる ／ memory=心にしまう記憶力・思い出(in memory of)",
+      "note": "remember=覚えている・思い出す ／ recall=意識して呼び起こす ／ remind=(人に)思い出させる ／ forget=忘れる ／ memory=心にしまう記憶力・思い出(in memory of) ／ reminisce=楽しかった昔をなつかしく語り合う ／ recollect=散らばった記憶のかけらを集め直して思い出す ／ commemorate=みんなで碑を囲み出来事を心に刻んで記念・追悼する ／ nostalgia=もう帰れない昔へ向かう甘い胸の痛み(名詞) ／ retrospect=立ち止まって来た道をふり返る(in retrospect=今思えば)",
       "words": [
         "remember",
         "recall",
         "remind",
         "forget",
-        "memory"
+        "memory",
+        "reminisce",
+        "recollect",
+        "commemorate",
+        "nostalgia",
+        "retrospect"
       ]
     },
     {
@@ -3509,7 +3516,7 @@
     },
     {
       "title": "使い分け:食べる・飲む",
-      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ",
+      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on)",
       "words": [
         "eat",
         "bite",
@@ -3521,7 +3528,8 @@
         "drink",
         "sip",
         "gulp",
-        "swallow"
+        "swallow",
+        "gorge"
       ]
     },
     {
@@ -4539,7 +4547,7 @@
     },
     {
       "title": "使い分け:強調する・誇張する",
-      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う",
+      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる",
       "words": [
         "emphasize",
         "stress",
@@ -4547,7 +4555,9 @@
         "underline",
         "exaggerate",
         "overstate",
-        "understate"
+        "understate",
+        "tout",
+        "hype"
       ]
     },
     {

@@ -1,0 +1,99 @@
+{
+  "word": "tout",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/taʊt/",
+  "core_image": {
+    "text": "声を張り上げて、「これはすごい」と売りこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"56\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"92\"/><polygon points=\"80,56 104,44 104,68\"/><line x1=\"112\" y1=\"50\" x2=\"150\" y2=\"38\"/><polyline points=\"142.2,36.5 150,38 144.5,43.8\"/><line x1=\"112\" y1=\"56\" x2=\"156\" y2=\"56\"/><polyline points=\"149,52.2 156,56 149,59.8\"/><line x1=\"112\" y1=\"62\" x2=\"150\" y2=\"74\"/><polyline points=\"144.5,68.2 150,74 142.2,75.5\"/><rect x=\"170\" y=\"104\" width=\"40\" height=\"36\"/></g><text x=\"192\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">最高です!</text></svg>"
+  },
+  "etymology": "中英語 tuten(じっと見張る)→ 客をつかまえようと見張る → 客を呼びこむ・売りこむ → 大げさにほめて宣伝する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to try to persuade people that something is good or important by praising it a lot."
+    },
+    {
+      "pos": "名詞",
+      "text": "(BrE) a person who sells tickets unofficially at high prices."
+    }
+  ],
+  "cautions": [
+    "tout A as B=AをBだと(大げさに)ほめて宣伝する。受け身 be touted as B が多い",
+    "中立の宣伝ではなく「よく見せようと押しつける」感じ。ほめ方を疑う文脈で出る",
+    "promote=販売を広げる(中立)/advertise=広告を出す/tout=声高にほめ上げて売りこむ",
+    "名詞 tout=(英)ダフ屋(a ticket tout)"
+  ],
+  "patterns": [
+    {
+      "form": "tout A as B",
+      "meaning": "AをBだとほめ立てる"
+    },
+    {
+      "form": "be touted as B",
+      "meaning": "Bだともてはやされる"
+    },
+    {
+      "form": "tout for business / customers",
+      "meaning": "客を呼びこむ"
+    },
+    {
+      "form": "a ticket tout",
+      "meaning": "ダフ屋"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "as B",
+      "en": "The company touts its new phone as the best ever made.",
+      "ja": "その会社は新しい電話を史上最高だと宣伝している。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "He was touted as the next great player.",
+      "ja": "彼は次の名選手ともてはやされた。"
+    },
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "The diet has been widely touted, but there is little evidence.",
+      "ja": "その食事法は盛んにもてはやされてきたが、証拠はほとんどない。"
+    },
+    {
+      "source": "original",
+      "label": "客引き",
+      "en": "Drivers were touting for customers outside the station.",
+      "ja": "運転手たちが駅の外で客引きをしていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He bought the ticket from a tout at twice the price.",
+      "ja": "彼はダフ屋から2倍の値段でチケットを買った。"
+    },
+    {
+      "source": "original",
+      "label": "promote との差",
+      "en": "The town promotes tourism, but some hotels tout impossible views.",
+      "ja": "町は観光を振興しているが、ありもしない眺めをうたうホテルもある。"
+    }
+  ],
+  "check_points": [
+    "tout A as B / be touted as B の型が言えるか",
+    "promote・advertise とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論説の長文で be touted as が出る。promote / praise への言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3345
+    }
+  ]
+}
