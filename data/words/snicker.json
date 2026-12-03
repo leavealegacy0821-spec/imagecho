@@ -1,0 +1,94 @@
+{
+  "word": "snicker",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsnɪkər/",
+  "core_image": {
+    "text": "口をおさえて、人をばかにしてこっそり笑う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"78\" y2=\"58\"/><line x1=\"70\" y1=\"74\" x2=\"54\" y2=\"96\"/><line x1=\"92\" y1=\"44\" x2=\"98\" y2=\"40\"/><line x1=\"94\" y1=\"52\" x2=\"102\" y2=\"52\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"166\" y2=\"96\"/><line x1=\"180\" y1=\"74\" x2=\"194\" y2=\"96\"/></g><text x=\"70\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くすくす</text><text x=\"180\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">笑われる</text></svg>"
+  },
+  "etymology": "(笑い声をまねた語)→ 鼻から息をもらしてひひっと笑う → 声をおさえて意地悪くこっそり笑う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to laugh quietly in an unkind way, often at someone who is in trouble."
+    },
+    {
+      "pos": "名詞",
+      "text": "a quiet, unkind laugh."
+    }
+  ],
+  "cautions": [
+    "snicker at A=Aを(ばかにして)くすくす笑う。at が要る自動詞",
+    "いつも「意地悪な・失礼な」笑い。人の失敗やきわどい冗談に対して(イギリス英語では snigger)",
+    "giggle=照れ・楽しさでくすくす(悪意なし)/snicker=声をおさえてばかにしてくすくす(悪意あり)/sneer=口をゆがめて見下す(笑い声なし)"
+  ],
+  "patterns": [
+    {
+      "form": "snicker at A",
+      "meaning": "Aを陰でくすくす笑う"
+    },
+    {
+      "form": "snicker behind A’s back",
+      "meaning": "Aの陰で笑う"
+    },
+    {
+      "form": "a snicker",
+      "meaning": "忍び笑い"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "snicker at A",
+      "en": "Some students snickered at his strange accent.",
+      "ja": "何人かの生徒が彼の変ななまりをくすくす笑った。"
+    },
+    {
+      "source": "original",
+      "label": "失敗",
+      "en": "When he dropped his books, a few people snickered.",
+      "ja": "彼が本を落とすと、数人がこっそり笑った。"
+    },
+    {
+      "source": "original",
+      "label": "陰で",
+      "en": "They snickered behind her back.",
+      "ja": "彼らは彼女の陰でくすくす笑った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "I heard a snicker from the back of the room.",
+      "ja": "部屋の後ろから忍び笑いが聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "こらえる",
+      "en": "He tried not to snicker during the speech.",
+      "ja": "彼はスピーチ中に笑いださないようにこらえた。"
+    },
+    {
+      "source": "original",
+      "label": "giggle との対比",
+      "en": "The children giggled at the puppy, but the boys snickered at their teacher.",
+      "ja": "子どもたちは子犬を見てくすくす笑ったが、少年たちは先生をばかにして笑った。"
+    }
+  ],
+  "check_points": [
+    "giggle(悪意なし)とのちがいが言えるか",
+    "snicker at A の at を落とさないか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の人物の態度を問う設問で出る。laugh mockingly との言いかえ、giggle との区別に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3259
+    }
+  ]
+}
