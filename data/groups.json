@@ -1196,7 +1196,7 @@
     },
     {
       "title": "使い分け:消える・滅びる",
-      "note": "vanish=急に見えなくなる ／ fade=しだいに薄れる ／ perish=(急に)死ぬ・滅びる ／ collapse=崩れ落ちる ／ evaporate=湯気になって空中へ抜けて消える ／ wither=水気がぬけてしおれる・しぼむ ／ wilt=張りがぬけてぐにゃっとうなだれる(しおれる) ／ shrivel=水分がぬけてしわしわに小さく縮む ／ parch=熱で水分を奪われからからに干からびる",
+      "note": "vanish=急に見えなくなる ／ fade=しだいに薄れる ／ perish=(急に)死ぬ・滅びる ／ collapse=崩れ落ちる ／ evaporate=湯気になって空中へ抜けて消える ／ wither=水気がぬけてしおれる・しぼむ ／ wilt=張りがぬけてぐにゃっとうなだれる(しおれる) ／ shrivel=水分がぬけてしわしわに小さく縮む ／ parch=熱で水分を奪われからからに干からびる ／ dissipate=四方へ散らばってうすれて消える(霧・怒り)・浪費する",
       "words": [
         "vanish",
         "fade",
@@ -1206,7 +1206,8 @@
         "wither",
         "wilt",
         "shrivel",
-        "parch"
+        "parch",
+        "dissipate"
       ]
     },
     {
@@ -3201,7 +3202,7 @@
     },
     {
       "title": "使い分け:割れる・つぶす・ねじる",
-      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears)",
+      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung)",
       "words": [
         "break",
         "crack",
@@ -3213,7 +3214,9 @@
         "bend",
         "grind",
         "rupture",
-        "burst"
+        "burst",
+        "crumple",
+        "wring"
       ]
     },
     {
@@ -3281,7 +3284,7 @@
     },
     {
       "title": "使い分け:歩く・走る・はう",
-      "note": "walk=片足ずつ地につけて歩く(ふつう) ／ stroll=のんびりぶらぶら ／ stride=足を大きく広げてずんずん(strode) ／ march=足並みをそろえて行進 ／ stagger=ふらついてよろよろ ／ limp=片足をかばってひょこひょこ ／ wander=あてもなくさまよう ／ crawl=手とひざで地面をはう ／ creep=音を立てずそろそろしのび寄る(crept) ／ run=走る ／ dash=ばっと勢いよく短く突進 ／ sprint=短い距離を全速力で ／ rush=勢いよく突進する ／ jog=ゆっくりのペースでとんとん走る ／ stumble=足が引っかかってつまずく(stumble across=偶然見つける) ／ trudge=重い足どりでとぼとぼ ／ tiptoe=音を立てずつま先でそっと ／ wade=水の中を押し分けてじゃぶじゃぶ ／ dart=矢のようにさっとすばやく ／ scurry=小刻みな足どりでちょこちょこ急ぐ(ネズミ・あわてる人) ／ amble=急がず気楽にゆったり(stroll より目的なくのどか) ／ meander=川のようにくねくね曲がって進む(川・道・話にも) ／ hobble=足を痛めて全体がぎこちなくよたよた(limp は片足をかばう) ／ totter=今にも倒れそうにぐらぐら・よちよち(stagger より弱々しい) ／ plod=重い足どりでも止まらず一歩一歩(trudge はいやいやとぼとぼ) ／ lurch=一瞬がくんと急にかたむく(leave A in the lurch=見捨てる) ／ scamper=小動物・子どもがちょこまか楽しそうに(scurry はあわてて急ぐ) ／ saunter=急ぐ場面でも平気な顔でゆうゆう・気取って歩く(stroll は散歩を楽しむ) ／ trample=重い足で何度も踏みつけてぺしゃんこに(trample on rights=踏みにじる)",
+      "note": "walk=片足ずつ地につけて歩く(ふつう) ／ stroll=のんびりぶらぶら ／ stride=足を大きく広げてずんずん(strode) ／ march=足並みをそろえて行進 ／ stagger=ふらついてよろよろ ／ limp=片足をかばってひょこひょこ ／ wander=あてもなくさまよう ／ crawl=手とひざで地面をはう ／ creep=音を立てずそろそろしのび寄る(crept) ／ run=走る ／ dash=ばっと勢いよく短く突進 ／ sprint=短い距離を全速力で ／ rush=勢いよく突進する ／ jog=ゆっくりのペースでとんとん走る ／ stumble=足が引っかかってつまずく(stumble across=偶然見つける) ／ trudge=重い足どりでとぼとぼ ／ tiptoe=音を立てずつま先でそっと ／ wade=水の中を押し分けてじゃぶじゃぶ ／ dart=矢のようにさっとすばやく ／ scurry=小刻みな足どりでちょこちょこ急ぐ(ネズミ・あわてる人) ／ amble=急がず気楽にゆったり(stroll より目的なくのどか) ／ meander=川のようにくねくね曲がって進む(川・道・話にも) ／ hobble=足を痛めて全体がぎこちなくよたよた(limp は片足をかばう) ／ totter=今にも倒れそうにぐらぐら・よちよち(stagger より弱々しい) ／ plod=重い足どりでも止まらず一歩一歩(trudge はいやいやとぼとぼ) ／ lurch=一瞬がくんと急にかたむく(leave A in the lurch=見捨てる) ／ scamper=小動物・子どもがちょこまか楽しそうに(scurry はあわてて急ぐ) ／ saunter=急ぐ場面でも平気な顔でゆうゆう・気取って歩く(stroll は散歩を楽しむ) ／ trample=重い足で何度も踏みつけてぺしゃんこに(trample on rights=踏みにじる) ／ sneak=人に見つからないようすばやくこっそり(snuck) ／ prowl=獲物・すきをねらってうろうろ歩き回る ／ slink=恥ずかしさ・後ろめたさで身をちぢめてこそこそ去る(slunk) ／ sidle=目立たないよう横からそっとすり寄る(sidle up to)",
       "words": [
         "walk",
         "stroll",
@@ -3311,7 +3314,11 @@
         "lurch",
         "scamper",
         "saunter",
-        "trample"
+        "trample",
+        "sneak",
+        "prowl",
+        "slink",
+        "sidle"
       ]
     },
     {
@@ -4355,6 +4362,15 @@
         "assault",
         "brawl",
         "skirmish"
+      ]
+    },
+    {
+      "title": "使い分け:飛びかかる・襲いかかる",
+      "note": "pounce=待ちぶせから上へぱっと全身で飛びかかる(pounce on) ／ lunge=一歩ぐっと踏みこんで前へまっすぐ突き出す(lunge at / for) ／ swoop=空から弧をえがいて急降下して襲う(in one fell swoop)",
+      "words": [
+        "pounce",
+        "lunge",
+        "swoop"
       ]
     },
     {

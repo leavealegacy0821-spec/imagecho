@@ -1,0 +1,89 @@
+{
+  "word": "swoop",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/swuːp/",
+  "core_image": {
+    "text": "空から弧をえがいて、さっと急降下して襲う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 25 Q30 15 40 25 Q50 15 60 25\"/><path d=\"M40 30 Q110 160 196 36\" stroke-dasharray=\"5 5\"/><polyline points=\"186,38 196,36 196,46\"/><ellipse cx=\"110\" cy=\"130\" rx=\"12\" ry=\"6\"/></g><text x=\"50\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さっと襲う</text><text x=\"200\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">急降下</text></svg>"
+  },
+  "etymology": "(古英語 swāpan=さっと払う。sweep と同じ根)→ 大きく弧をえがいてさっと動く → 鳥が急降下して襲う → (警察が)一斉に踏みこむ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to fly quickly down through the air, especially to attack, or to make a sudden attack or raid."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sudden downward movement or a sudden attack."
+    }
+  ],
+  "cautions": [
+    "swoop (down) on A=Aに急降下して襲いかかる・(警察が)Aに一斉に踏みこむ",
+    "in one fell swoop=一挙に・一度にすべて(定番の熟語)",
+    "dive=頭から真下へ飛びこむ/swoop=弧をえがいて急降下し、何かをさらう・襲う/pounce=地上で上から飛びかかる",
+    "sweep(さっと払う)と同じ仲間"
+  ],
+  "patterns": [
+    {
+      "form": "swoop down (on A)",
+      "meaning": "(Aに)急降下する"
+    },
+    {
+      "form": "swoop on A",
+      "meaning": "Aに一斉に踏みこむ・襲う"
+    },
+    {
+      "form": "in one fell swoop",
+      "meaning": "一挙に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "鳥",
+      "en": "An eagle swooped down and caught a fish.",
+      "ja": "ワシが急降下して魚をつかまえた。"
+    },
+    {
+      "source": "original",
+      "label": "襲う",
+      "en": "The hawk swooped on a rabbit in the field.",
+      "ja": "タカが野原のウサギにさっと襲いかかった。"
+    },
+    {
+      "source": "original",
+      "label": "警察",
+      "en": "Police swooped on the building at dawn and arrested ten people.",
+      "ja": "警察は夜明けにその建物に一斉に踏みこみ、10人を逮捕した。"
+    },
+    {
+      "source": "original",
+      "label": "一挙に",
+      "en": "The company cut 500 jobs in one fell swoop.",
+      "ja": "その会社は一挙に500人の職を削減した。"
+    },
+    {
+      "source": "original",
+      "label": "飛行機",
+      "en": "The plane swooped low over the crowd.",
+      "ja": "飛行機は群衆の上を低く急降下して飛んだ。"
+    }
+  ],
+  "check_points": [
+    "swoop down on A の意味が言えるか",
+    "in one fell swoop の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "in one fell swoop(一挙に)が熟語問題・長文に出る。記事では警察の一斉捜査に使う。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3244
+    }
+  ]
+}
