@@ -3749,7 +3749,7 @@
     },
     {
       "title": "使い分け:能力・才能・知恵",
-      "note": "ability=何かができる力(広い) ／ skill=練習で身につけたうでまえ ／ competence=求められることをきちんとこなせる力 ／ expertise=その道の専門知識と技能 ／ talent=生まれつきのすぐれた才能 ／ gift=天から与えられた才能・贈り物 ／ aptitude=それに向いている素質・適性 ／ genius=ふつうをはるかに超える天才 ／ capacity=受け入れる容量・能力 ／ intelligence=物事の間を読み理解する知能 ／ knowledge=学んでたまった知識 ／ wisdom=経験から身についた正しく判断する知恵",
+      "note": "ability=何かができる力(広い) ／ skill=練習で身につけたうでまえ ／ competence=求められることをきちんとこなせる力 ／ expertise=その道の専門知識と技能 ／ talent=生まれつきのすぐれた才能 ／ gift=天から与えられた才能・贈り物 ／ aptitude=それに向いている素質・適性 ／ genius=ふつうをはるかに超える天才 ／ capacity=受け入れる容量・能力 ／ intelligence=物事の間を読み理解する知能 ／ knowledge=学んでたまった知識 ／ wisdom=経験から身についた正しく判断する知恵 ／ knack=カチッと決まるちょっとしたコツ(身につく) ／ flair=生まれつきのきらりと光るセンス ／ forte=その人の中でいちばん強い得意分野 ／ prowess=まわりがおどろく抜きんでたすご腕",
       "words": [
         "ability",
         "skill",
@@ -3761,19 +3761,36 @@
         "genius",
         "capacity",
         "intelligence",
-        "wisdom"
+        "wisdom",
+        "knack",
+        "flair",
+        "forte",
+        "prowess"
       ]
     },
     {
       "title": "使い分け:器用・手なれた",
-      "note": "nimble=指先・足さばきが小さくすばやく軽い ／ agile=全身をしなやかに使いすぐ向きを変えられる ／ deft=むだなく手ぎわよくさっと片づける(うまさ) ／ clumsy=手足がこわばってぎこちなく物を落とす ／ proficient=練習で上達して使いこなせる ／ competent=求められる水準にちょうど見合う力がある",
+      "note": "nimble=指先・足さばきが小さくすばやく軽い ／ agile=全身をしなやかに使いすぐ向きを変えられる ／ deft=むだなく手ぎわよくさっと片づける(うまさ) ／ clumsy=手足がこわばってぎこちなく物を落とす ／ proficient=練習で上達して使いこなせる ／ competent=求められる水準にちょうど見合う力がある ／ dexterity=指先が思いどおりに細かく動く器用さ(名詞) ／ inept=やり方が的外れでへまばかり ／ versatile=向きを変えて何でもこなす(人にも物にも)",
       "words": [
         "nimble",
         "agile",
         "deft",
         "clumsy",
         "proficient",
-        "competent"
+        "competent",
+        "dexterity",
+        "inept",
+        "versatile"
+      ]
+    },
+    {
+      "title": "使い分け:初心者・熟練者・素人",
+      "note": "novice=入ったばかりで経験の浅い新米(⇔veteran) ／ veteran=長い年月を経験してきた百戦錬磨の人(退役軍人も) ／ amateur=お金のためでなく好きでやる人(⇔professional。経験の長さは関係ない) ／ adept=むずかしいことも手なれてこなす(be adept at doing)",
+      "words": [
+        "novice",
+        "veteran",
+        "amateur",
+        "adept"
       ]
     },
     {
