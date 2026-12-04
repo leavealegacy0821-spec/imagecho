@@ -1,0 +1,94 @@
+{
+  "word": "capsize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈkæpsaɪz/",
+  "core_image": {
+    "text": "船がひっくり返って、底が上を向く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"100\" x2=\"225\" y2=\"100\"/><path d=\"M30 112 Q45 104 60 112 Q75 120 90 112\"/><path d=\"M150 112 Q165 104 180 112 Q195 120 210 112\"/><path d=\"M84 100 Q120 64 156 100\"/><line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"140\"/><path d=\"M110 40 A16 16 0 1 1 130 40\"/><line x1=\"130\" y1=\"40\" x2=\"134\" y2=\"50\"/><polyline points=\"135,42.1 134,50 127.8,44.9\"/></g><text x=\"180\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">転覆</text><text x=\"50\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">海</text></svg>"
+  },
+  "etymology": "(語源ははっきりしない。船乗りのことば)→ 船が横倒しから上下さかさまになる → 転覆する/転覆させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a boat) to turn over in the water; to make a boat turn over."
+    }
+  ],
+  "cautions": [
+    "capsize=船が水の上でひっくり返る(船専用の語)/overturn=(車・机などが)ひっくり返る・(判決を)くつがえす/sink=沈む(ひっくり返らなくても沈めば sink)",
+    "自動詞(The boat capsized.)も他動詞(A wave capsized the boat.)もある",
+    "船の事故は capsize → sink の順で起こることが多い",
+    "「転覆」でも政府の転覆は overthrow(capsize は使わない)"
+  ],
+  "patterns": [
+    {
+      "form": "A boat capsizes",
+      "meaning": "船が転覆する"
+    },
+    {
+      "form": "capsize A",
+      "meaning": "Aを転覆させる"
+    },
+    {
+      "form": "be capsized by A",
+      "meaning": "Aで転覆する"
+    },
+    {
+      "form": "capsize in A",
+      "meaning": "A(嵐など)の中で転覆する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "転覆する",
+      "en": "The small boat capsized in the strong wind.",
+      "ja": "小舟は強風で転覆した。"
+    },
+    {
+      "source": "original",
+      "label": "他動詞",
+      "en": "A huge wave capsized the fishing boat.",
+      "ja": "大波が漁船を転覆させた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Their canoe was capsized by the rapids.",
+      "ja": "彼らのカヌーは急流でひっくり返った。"
+    },
+    {
+      "source": "original",
+      "label": "事故の記事",
+      "en": "Twenty people were rescued after the ferry capsized.",
+      "ja": "フェリーが転覆したあと、20人が救助された。"
+    },
+    {
+      "source": "original",
+      "label": "sink との差",
+      "en": "The boat capsized and then slowly sank.",
+      "ja": "船は転覆し、それからゆっくり沈んだ。"
+    },
+    {
+      "source": "original",
+      "label": "overthrow との差",
+      "en": "The storm capsized the ship, and the army overthrew the government.",
+      "ja": "嵐が船を転覆させ、軍は政府を転覆させた。"
+    }
+  ],
+  "check_points": [
+    "capsize は船専用で、政府の転覆は overthrow と言えるか",
+    "capsize と sink のちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・事故の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3385
+    }
+  ]
+}

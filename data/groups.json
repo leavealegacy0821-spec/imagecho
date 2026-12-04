@@ -3325,7 +3325,7 @@
     },
     {
       "title": "使い分け:割れる・つぶす・ねじる",
-      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung)",
+      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung) ／ splinter=細くとがったかけらに裂ける(とげ・分派) ／ squash=上から押してぺちゃんこにする・狭い所に押しこむ ／ mash=やわらかい物を形がなくなるまでどろどろにつぶす ／ explode=中から外へ一気にはじけ飛ぶ(感情・数の急増にも)",
       "words": [
         "break",
         "crack",
@@ -3339,7 +3339,11 @@
         "rupture",
         "burst",
         "crumple",
-        "wring"
+        "wring",
+        "splinter",
+        "squash",
+        "mash",
+        "explode"
       ]
     },
     {
@@ -3407,7 +3411,7 @@
     },
     {
       "title": "使い分け:歩く・走る・はう",
-      "note": "walk=片足ずつ地につけて歩く(ふつう) ／ stroll=のんびりぶらぶら ／ stride=足を大きく広げてずんずん(strode) ／ march=足並みをそろえて行進 ／ stagger=ふらついてよろよろ ／ limp=片足をかばってひょこひょこ ／ wander=あてもなくさまよう ／ crawl=手とひざで地面をはう ／ creep=音を立てずそろそろしのび寄る(crept) ／ run=走る ／ dash=ばっと勢いよく短く突進 ／ sprint=短い距離を全速力で ／ rush=勢いよく突進する ／ jog=ゆっくりのペースでとんとん走る ／ stumble=足が引っかかってつまずく(stumble across=偶然見つける) ／ trudge=重い足どりでとぼとぼ ／ tiptoe=音を立てずつま先でそっと ／ wade=水の中を押し分けてじゃぶじゃぶ ／ dart=矢のようにさっとすばやく ／ scurry=小刻みな足どりでちょこちょこ急ぐ(ネズミ・あわてる人) ／ amble=急がず気楽にゆったり(stroll より目的なくのどか) ／ meander=川のようにくねくね曲がって進む(川・道・話にも) ／ hobble=足を痛めて全体がぎこちなくよたよた(limp は片足をかばう) ／ totter=今にも倒れそうにぐらぐら・よちよち(stagger より弱々しい) ／ plod=重い足どりでも止まらず一歩一歩(trudge はいやいやとぼとぼ) ／ lurch=一瞬がくんと急にかたむく(leave A in the lurch=見捨てる) ／ scamper=小動物・子どもがちょこまか楽しそうに(scurry はあわてて急ぐ) ／ saunter=急ぐ場面でも平気な顔でゆうゆう・気取って歩く(stroll は散歩を楽しむ) ／ trample=重い足で何度も踏みつけてぺしゃんこに(trample on rights=踏みにじる) ／ sneak=人に見つからないようすばやくこっそり(snuck) ／ prowl=獲物・すきをねらってうろうろ歩き回る ／ slink=恥ずかしさ・後ろめたさで身をちぢめてこそこそ去る(slunk) ／ sidle=目立たないよう横からそっとすり寄る(sidle up to)",
+      "note": "walk=片足ずつ地につけて歩く(ふつう) ／ stroll=のんびりぶらぶら ／ stride=足を大きく広げてずんずん(strode) ／ march=足並みをそろえて行進 ／ stagger=ふらついてよろよろ ／ limp=片足をかばってひょこひょこ ／ wander=あてもなくさまよう ／ crawl=手とひざで地面をはう ／ creep=音を立てずそろそろしのび寄る(crept) ／ run=走る ／ dash=ばっと勢いよく短く突進 ／ sprint=短い距離を全速力で ／ rush=勢いよく突進する ／ jog=ゆっくりのペースでとんとん走る ／ stumble=足が引っかかってつまずく(stumble across=偶然見つける) ／ trudge=重い足どりでとぼとぼ ／ tiptoe=音を立てずつま先でそっと ／ wade=水の中を押し分けてじゃぶじゃぶ ／ dart=矢のようにさっとすばやく ／ scurry=小刻みな足どりでちょこちょこ急ぐ(ネズミ・あわてる人) ／ amble=急がず気楽にゆったり(stroll より目的なくのどか) ／ meander=川のようにくねくね曲がって進む(川・道・話にも) ／ hobble=足を痛めて全体がぎこちなくよたよた(limp は片足をかばう) ／ totter=今にも倒れそうにぐらぐら・よちよち(stagger より弱々しい) ／ plod=重い足どりでも止まらず一歩一歩(trudge はいやいやとぼとぼ) ／ lurch=一瞬がくんと急にかたむく(leave A in the lurch=見捨てる) ／ scamper=小動物・子どもがちょこまか楽しそうに(scurry はあわてて急ぐ) ／ saunter=急ぐ場面でも平気な顔でゆうゆう・気取って歩く(stroll は散歩を楽しむ) ／ trample=重い足で何度も踏みつけてぺしゃんこに(trample on rights=踏みにじる) ／ sneak=人に見つからないようすばやくこっそり(snuck) ／ prowl=獲物・すきをねらってうろうろ歩き回る ／ slink=恥ずかしさ・後ろめたさで身をちぢめてこそこそ去る(slunk) ／ sidle=目立たないよう横からそっとすり寄る(sidle up to) ／ shuffle=足を上げずにずるずる引きずって進む(カードを切るも)",
       "words": [
         "walk",
         "stroll",
@@ -3441,7 +3445,8 @@
         "sneak",
         "prowl",
         "slink",
-        "sidle"
+        "sidle",
+        "shuffle"
       ]
     },
     {
@@ -3566,7 +3571,7 @@
     },
     {
       "title": "使い分け:水の動き",
-      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す",
+      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける",
       "words": [
         "soak",
         "drip",
@@ -3588,7 +3593,8 @@
         "saturate",
         "moisten",
         "submerge",
-        "spout"
+        "spout",
+        "spray"
       ]
     },
     {
@@ -4214,12 +4220,13 @@
     },
     {
       "title": "使い分け:すべる・うく",
-      "note": "slide=表面にそってすーっとすべる ／ slip=うっかり足がすべる・するりと抜ける ／ glide=音もなく優雅にすーっと進む・滑空 ／ float=水や空気に支えられてぷかぷかうく",
+      "note": "slide=表面にそってすーっとすべる ／ slip=うっかり足がすべる・するりと抜ける ／ glide=音もなく優雅にすーっと進む・滑空 ／ float=水や空気に支えられてぷかぷかうく ／ skid=車輪が止まったまま車が横すべりする(人の足もとは slip)",
       "words": [
         "slide",
         "slip",
         "glide",
-        "float"
+        "float",
+        "skid"
       ]
     },
     {
@@ -4288,13 +4295,14 @@
     },
     {
       "title": "使い分け:しぐさ・合図",
-      "note": "nod=頭をこくりと上下(うなずく・nod off=居眠り) ／ shrug=両肩をひょいと上げて「さあね」 ／ wave=手を左右にふる・波 ／ bow=上体を前に曲げておじぎ・屈する ／ wink=片目だけぱちっと閉じて合図(blink=両目のまばたき)",
+      "note": "nod=頭をこくりと上下(うなずく・nod off=居眠り) ／ shrug=両肩をひょいと上げて「さあね」 ／ wave=手を左右にふる・波 ／ bow=上体を前に曲げておじぎ・屈する ／ wink=片目だけぱちっと閉じて合図(blink=両目のまばたき) ／ blink=思わず両目をパチッと閉じて開く(wink はわざと片目)",
       "words": [
         "nod",
         "shrug",
         "wave",
         "bow",
-        "wink"
+        "wink",
+        "blink"
       ]
     },
     {
@@ -5046,13 +5054,14 @@
     },
     {
       "title": "使い分け:倒す・座から下ろす",
-      "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする",
+      "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする ／ capsize=船が水の上でひっくり返る(船専用)",
       "words": [
         "overthrow",
         "topple",
         "depose",
         "oust",
-        "usurp"
+        "usurp",
+        "capsize"
       ]
     },
     {
@@ -5088,7 +5097,7 @@
     },
     {
       "title": "使い分け:広める・広がる",
-      "note": "spread=一面に広げる・広がる(ふつうの語) ／ disseminate=種をまくように情報をあちこちへ広める ／ propagate=挿し木のように次々とふやして(思想を)広げる ／ circulate=輪をえがいて人から人へ回って出回る ／ diffuse=一点から四方へうすく散らばって広がる ／ disperse=集まっていたものをばらばらに散らして消す ／ radiate=中心から輻のように四方へ放つ ／ broadcast=広く投げて一度に大勢へ届ける(放送) ／ emanate=源から(におい・光・気配が)静かにただよい出る(from とともに)",
+      "note": "spread=一面に広げる・広がる(ふつうの語) ／ disseminate=種をまくように情報をあちこちへ広める ／ propagate=挿し木のように次々とふやして(思想を)広げる ／ circulate=輪をえがいて人から人へ回って出回る ／ diffuse=一点から四方へうすく散らばって広がる ／ disperse=集まっていたものをばらばらに散らして消す ／ radiate=中心から輻のように四方へ放つ ／ broadcast=広く投げて一度に大勢へ届ける(放送) ／ emanate=源から(におい・光・気配が)静かにただよい出る(from とともに) ／ sprawl=手足や町がだらしなく四方へ広がる(urban sprawl)",
       "words": [
         "spread",
         "disseminate",
@@ -5098,7 +5107,8 @@
         "disperse",
         "radiate",
         "broadcast",
-        "emanate"
+        "emanate",
+        "sprawl"
       ]
     },
     {

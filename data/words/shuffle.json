@@ -1,0 +1,103 @@
+{
+  "word": "shuffle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈʃʌfl/",
+  "core_image": {
+    "text": "足を上げずに、ずるずる引きずって動かす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"66\" y2=\"100\"/><line x1=\"80\" y1=\"74\" x2=\"94\" y2=\"100\"/><line x1=\"38\" y1=\"126\" x2=\"56\" y2=\"126\"/><line x1=\"42\" y1=\"134\" x2=\"58\" y2=\"134\"/><line x1=\"112\" y1=\"130\" x2=\"160\" y2=\"130\" stroke-dasharray=\"5 5\"/><polyline points=\"153,126.2 160,130 153,133.8\"/><rect x=\"170\" y=\"96\" width=\"36\" height=\"44\"/><line x1=\"176\" y1=\"110\" x2=\"200\" y2=\"110\"/><line x1=\"176\" y1=\"124\" x2=\"200\" y2=\"124\"/></g><text x=\"136\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ずるずる</text><text x=\"188\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">トランプ</text></svg>"
+  },
+  "etymology": "もとは「押しのける・かき混ぜる」→ 足を床からはなさず押すように引きずる → 足を引きずって歩く/カードをかき混ぜて切る/(順番を)入れ替える",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to walk slowly without lifting your feet; to mix playing cards into a different order; to move things or people around into different positions."
+    },
+    {
+      "pos": "名詞",
+      "text": "a slow walk without lifting the feet; an act of mixing cards; a change of positions in a group."
+    }
+  ],
+  "cautions": [
+    "shuffle=足を床からはなさずずるずる進む(疲れ・老い・気まずさ)/trudge=重い足どりで長い道をとぼとぼ/limp=片足をかばって歩く",
+    "shuffle the cards=トランプを切る(cut は山を2つに分けること)",
+    "shuffle one's feet=(気まずくて)足をもぞもぞ動かす",
+    "名詞 a cabinet reshuffle=内閣改造(reshuffle の形で)/音楽のシャッフル再生=順番を入れ替える"
+  ],
+  "patterns": [
+    {
+      "form": "shuffle along / into A",
+      "meaning": "ずるずるAへ歩く"
+    },
+    {
+      "form": "shuffle the cards",
+      "meaning": "トランプを切る"
+    },
+    {
+      "form": "shuffle one's feet",
+      "meaning": "足をもぞもぞさせる"
+    },
+    {
+      "form": "shuffle papers",
+      "meaning": "書類をかき回す・並べかえる"
+    },
+    {
+      "form": "a cabinet reshuffle",
+      "meaning": "内閣改造"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ずるずる歩く",
+      "en": "The old man shuffled across the room in his slippers.",
+      "ja": "老人はスリッパで部屋をずるずると横切った。"
+    },
+    {
+      "source": "original",
+      "label": "疲れて",
+      "en": "After the long match, the players shuffled off the field.",
+      "ja": "長い試合のあと、選手たちは足を引きずるようにグラウンドを出た。"
+    },
+    {
+      "source": "original",
+      "label": "トランプ",
+      "en": "Shuffle the cards well before you deal them.",
+      "ja": "配る前にカードをよく切って。"
+    },
+    {
+      "source": "original",
+      "label": "もぞもぞ",
+      "en": "He shuffled his feet nervously and didn't answer.",
+      "ja": "彼は落ち着きなく足をもぞもぞさせ、答えなかった。"
+    },
+    {
+      "source": "original",
+      "label": "入れ替える",
+      "en": "The coach shuffled the batting order for the final game.",
+      "ja": "監督は最終戦に向けて打順を入れ替えた。"
+    },
+    {
+      "source": "original",
+      "label": "trudge との差",
+      "en": "She trudged up the snowy hill, while he shuffled behind her.",
+      "ja": "彼女は雪の坂をとぼとぼ登り、彼はその後ろを足を引きずってついていった。"
+    }
+  ],
+  "check_points": [
+    "shuffle の「足を上げない」イメージと、カードを切る意味がつながるか",
+    "shuffle と trudge・limp の歩き方のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の動作描写で出る。shuffle the cards / reshuffle も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3378
+    }
+  ]
+}
