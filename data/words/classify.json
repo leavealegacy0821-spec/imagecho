@@ -1,0 +1,98 @@
+{
+  "word": "classify",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈklæsɪfaɪ/",
+  "core_image": {
+    "text": "性質ごとに仕分けて、それぞれの箱に入れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"100\" cy=\"36\" r=\"6\"/><rect x=\"114\" y=\"30\" width=\"12\" height=\"12\"/><polygon points=\"140,28 132,44 148,44\"/><line x1=\"108\" y1=\"52\" x2=\"60\" y2=\"94\"/><polyline points=\"67.8,92.3 60,94 62.8,86.5\"/><line x1=\"120\" y1=\"52\" x2=\"120\" y2=\"94\"/><polyline points=\"123.8,87 120,94 116.2,87\"/><line x1=\"132\" y1=\"52\" x2=\"180\" y2=\"94\"/><polyline points=\"177.2,86.5 180,94 172.2,92.3\"/><rect x=\"30\" y=\"100\" width=\"56\" height=\"40\"/><rect x=\"92\" y=\"100\" width=\"56\" height=\"40\"/><rect x=\"154\" y=\"100\" width=\"56\" height=\"40\"/><circle cx=\"58\" cy=\"122\" r=\"8\"/><rect x=\"112\" y=\"114\" width=\"16\" height=\"16\"/><polygon points=\"182,112 174,130 190,130\"/></g><text x=\"200\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕分け</text></svg>"
+  },
+  "etymology": "class(部類・等級。ラテン語 classis=区分) + -ify(〜にする) → 部類に分ける → 分類する → (機密の等級に入れる)classified=機密の",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to divide things into groups according to their type, or to decide which group something belongs to."
+    }
+  ],
+  "cautions": [
+    "classify A into B=AをB(のグループ)に分類する",
+    "classify A as B=AをBに分類する・Bとみなす(regard A as B と同じ型)",
+    "classified=機密の(classified information=機密情報)/classified ads=分類広告",
+    "sort=ざっと仕分ける(日常的)/classify=基準にしたがって体系的に分類する"
+  ],
+  "patterns": [
+    {
+      "form": "classify A into B",
+      "meaning": "AをBに分類する"
+    },
+    {
+      "form": "classify A as B",
+      "meaning": "AをBと分類する"
+    },
+    {
+      "form": "be classified as A",
+      "meaning": "Aに分類される"
+    },
+    {
+      "form": "classification",
+      "meaning": "分類"
+    },
+    {
+      "form": "classified",
+      "meaning": "機密の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "classify A into B",
+      "en": "Scientists classify animals into groups.",
+      "ja": "科学者は動物をいくつかのグループに分類する。"
+    },
+    {
+      "source": "original",
+      "label": "classify A as B",
+      "en": "The book is classified as fiction.",
+      "ja": "その本は小説に分類されている。"
+    },
+    {
+      "source": "original",
+      "label": "基準で分ける",
+      "en": "Hurricanes are classified according to their wind speed.",
+      "ja": "ハリケーンは風速によって分類される。"
+    },
+    {
+      "source": "original",
+      "label": "classification(名詞)",
+      "en": "The classification of plants began long ago.",
+      "ja": "植物の分類はずっと昔に始まった。"
+    },
+    {
+      "source": "original",
+      "label": "classified(機密の)",
+      "en": "The report contains classified information.",
+      "ja": "その報告書には機密情報が含まれている。"
+    },
+    {
+      "source": "original",
+      "label": "sort との差",
+      "en": "I sorted the letters quickly, but the library classifies every book by subject.",
+      "ja": "私は手紙をざっと仕分けたが、図書館は全部の本を主題で分類している。"
+    }
+  ],
+  "check_points": [
+    "classify A as B と classify A into B のちがいを言えるか",
+    "classified information はどういう意味か"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "classify A as B / into B、classification が長文・語法で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3427
+    }
+  ]
+}

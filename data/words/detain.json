@@ -1,0 +1,94 @@
+{
+  "word": "detain",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈteɪn/",
+  "core_image": {
+    "text": "行かせずに、その場に引きとめておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><polyline points=\"70,74 100,80 138,78\"/><line x1=\"70\" y1=\"74\" x2=\"60\" y2=\"96\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"74\" x2=\"140\" y2=\"78\"/><line x1=\"150\" y1=\"74\" x2=\"166\" y2=\"92\"/><line x1=\"168\" y1=\"120\" x2=\"214\" y2=\"120\" stroke-dasharray=\"5 5\"/><polyline points=\"207,116.2 214,120 207,123.8\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">待って</text><text x=\"192\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">行けない</text></svg>"
+  },
+  "etymology": "de(離れて) + tain(保つ・持つ。contain、retain と同じ) → 離さずに持っておく → 引きとめる・(警察が)拘留する → 名詞 detention=拘留・居残り",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to keep someone in a place, especially an official place such as a police station, and not allow them to leave; to delay someone."
+    }
+  ],
+  "cautions": [
+    "detain A=Aを(公的に)拘留・留置する/(人を)引きとめて遅らせる",
+    "be detained=拘束される(警察・入国管理など)。arrest(逮捕)より前の「とめおく」段階",
+    "名詞 detention=拘留・(学校の)居残り(be given detention)",
+    "keep A waiting / hold A up=Aを足止めする(くだけた言い方)"
+  ],
+  "patterns": [
+    {
+      "form": "detain A",
+      "meaning": "Aを拘留する・引きとめる"
+    },
+    {
+      "form": "be detained (by A)",
+      "meaning": "(Aに)拘束される"
+    },
+    {
+      "form": "I won't detain you",
+      "meaning": "お引きとめしません"
+    },
+    {
+      "form": "detention",
+      "meaning": "拘留・居残り"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "拘留する",
+      "en": "The police detained two men for questioning.",
+      "ja": "警察は事情を聞くために男2人を拘留した。"
+    },
+    {
+      "source": "original",
+      "label": "be detained",
+      "en": "He was detained at the airport for six hours.",
+      "ja": "彼は空港で6時間足止めされた。"
+    },
+    {
+      "source": "original",
+      "label": "引きとめる",
+      "en": "I won't detain you any longer.",
+      "ja": "これ以上お引きとめしません。"
+    },
+    {
+      "source": "original",
+      "label": "遅らせる",
+      "en": "We were detained by heavy traffic.",
+      "ja": "私たちはひどい渋滞で遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "detention(拘留)",
+      "en": "She spent two weeks in detention.",
+      "ja": "彼女は2週間拘留された。"
+    },
+    {
+      "source": "original",
+      "label": "detention(居残り)",
+      "en": "He got detention for being late again.",
+      "ja": "彼はまた遅刻して居残りの罰を受けた。"
+    }
+  ],
+  "check_points": [
+    "detain の tain は何という意味か(contain・retain と同じ)",
+    "detention の2つの意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be detained、detention がニュース英文に出る。-tain の語族で覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3422
+    }
+  ]
+}

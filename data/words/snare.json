@@ -1,0 +1,98 @@
+{
+  "word": "snare",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/sner/",
+  "core_image": {
+    "text": "輪なわで足をしめて、とらえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"70\" cy=\"126\" rx=\"16\" ry=\"9\"/><circle cx=\"50\" cy=\"118\" r=\"6\"/><line x1=\"78\" y1=\"135\" x2=\"80\" y2=\"140\"/><line x1=\"62\" y1=\"135\" x2=\"60\" y2=\"140\"/><line x1=\"90\" y1=\"132\" x2=\"100\" y2=\"134\"/><polyline points=\"93.9,128.9 100,134 92.4,136.4\"/><ellipse cx=\"124\" cy=\"135\" rx=\"22\" ry=\"5\"/><polyline points=\"146,134 180,92 200,64\"/><line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"56\"/></g><text x=\"112\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">輪なわ</text></svg>"
+  },
+  "etymology": "古英語・古ノルド語 snara(輪なわ) → 輪なわで動物の足・首をしめてとらえる → (人を)わなにかける・まんまと手に入れる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a trap for catching animals, made of a loop of wire or rope that pulls tight; something that is likely to cause trouble."
+    },
+    {
+      "pos": "動詞",
+      "text": "to catch an animal in a snare, or to catch or get someone or something by a clever trick."
+    }
+  ],
+  "cautions": [
+    "snare=輪なわ(ワイヤー)が締まって足・首をとらえるわな。trap より「からめとる」感じ",
+    "比ゆで a snare=人をおとしいれる落とし穴・誘惑(trap より文語的)",
+    "動詞 snare A=Aをわなでとらえる/(うまく)手に入れる(snare a rich husband など)",
+    "ensnare=からめとる(en=中に。snare を強めた語)"
+  ],
+  "patterns": [
+    {
+      "form": "set a snare",
+      "meaning": "輪なわをしかける"
+    },
+    {
+      "form": "be caught in a snare",
+      "meaning": "輪なわにかかる"
+    },
+    {
+      "form": "snare A",
+      "meaning": "Aをわなでとらえる・うまく手に入れる"
+    },
+    {
+      "form": "a snare for A",
+      "meaning": "Aにとっての落とし穴"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "輪なわ(名詞)",
+      "en": "The hunter set snares to catch rabbits.",
+      "ja": "猟師はウサギをとらえるために輪なわをしかけた。"
+    },
+    {
+      "source": "original",
+      "label": "かかる",
+      "en": "A deer was caught in a wire snare.",
+      "ja": "シカがワイヤーの輪なわにかかっていた。"
+    },
+    {
+      "source": "original",
+      "label": "とらえる",
+      "en": "They snared a few birds for food.",
+      "ja": "彼らは食料として鳥を数羽わなでとらえた。"
+    },
+    {
+      "source": "original",
+      "label": "落とし穴(比ゆ)",
+      "en": "Easy money can be a snare for young people.",
+      "ja": "楽にもうかる話は若者にとって落とし穴になりうる。"
+    },
+    {
+      "source": "original",
+      "label": "うまく手に入れる",
+      "en": "The team snared the best player in the league.",
+      "ja": "そのチームはリーグ最高の選手をまんまと獲得した。"
+    },
+    {
+      "source": "original",
+      "label": "trap との差",
+      "en": "A trap shuts an animal in a box, but a snare tightens around its leg.",
+      "ja": "trap は動物を箱に閉じこめ、snare は足のまわりで締まる。"
+    }
+  ],
+  "check_points": [
+    "snare と trap のちがい(輪なわで締める/出られない仕掛け)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文・比ゆの「落とし穴」で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3419
+    }
+  ]
+}
