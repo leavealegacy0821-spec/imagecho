@@ -1,0 +1,94 @@
+{
+  "word": "falsify",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈfɔːlsɪfaɪ/",
+  "core_image": {
+    "text": "本当の記録をこっそり書きかえて偽にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"110\" y=\"24\" width=\"80\" height=\"104\"/><line x1=\"122\" y1=\"44\" x2=\"178\" y2=\"44\"/><line x1=\"122\" y1=\"58\" x2=\"178\" y2=\"58\"/><line x1=\"122\" y1=\"72\" x2=\"178\" y2=\"72\"/><line x1=\"122\" y1=\"90\" x2=\"178\" y2=\"90\"/><line x1=\"122\" y1=\"86\" x2=\"178\" y2=\"94\"/><path d=\"M122,106 Q136,98 150,106 T178,106\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"104\" y2=\"96\"/><line x1=\"104\" y1=\"96\" x2=\"116\" y2=\"84\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"96\"/></g><text x=\"150\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">書きかえ</text></svg>"
+  },
+  "etymology": "false(偽の)+-ify(〜にする) → 本物を偽にする → 書類・記録・データを不正に書きかえる → (学問で)仮説がまちがいだと示す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change a document, record or data so that it is no longer true, in order to deceive people; (in science) to show that a theory is false."
+    }
+  ],
+  "cautions": [
+    "目的語は記録・書類・データ:falsify records / data / documents",
+    "falsify=本物の中身を書きかえて偽にする/forge=そっくりの偽物をまるごと作る/fake=見た目だけ本物らしくする",
+    "学問では「反証する」(仮説がまちがいだと示せる=falsifiable)の意味もある",
+    "名詞 falsification=改ざん"
+  ],
+  "patterns": [
+    {
+      "form": "falsify records / data",
+      "meaning": "記録・データを改ざんする"
+    },
+    {
+      "form": "falsify a document",
+      "meaning": "書類を改ざんする"
+    },
+    {
+      "form": "falsified evidence",
+      "meaning": "改ざんされた証拠"
+    },
+    {
+      "form": "falsify a theory",
+      "meaning": "説を反証する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "falsify data",
+      "en": "The researcher was fired for falsifying data.",
+      "ja": "その研究者はデータを改ざんしたため解雇された。"
+    },
+    {
+      "source": "original",
+      "label": "falsify records",
+      "en": "The company falsified its records to avoid paying taxes.",
+      "ja": "その会社は税金をのがれるために記録を改ざんした。"
+    },
+    {
+      "source": "original",
+      "label": "falsified",
+      "en": "The police found that the evidence had been falsified.",
+      "ja": "警察は証拠が改ざんされていたことをつきとめた。"
+    },
+    {
+      "source": "original",
+      "label": "falsify a theory",
+      "en": "A good scientific theory must be able to be falsified by experiments.",
+      "ja": "よい科学理論は、実験によって反証できるものでなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "falsification",
+      "en": "Falsification of documents is a serious crime.",
+      "ja": "書類の改ざんは重大な犯罪だ。"
+    },
+    {
+      "source": "original",
+      "label": "forge とのちがい",
+      "en": "He forged a passport and falsified the dates on his application.",
+      "ja": "彼はパスポートを偽造し、申請書の日付を書きかえた。"
+    }
+  ],
+  "check_points": [
+    "falsify の目的語になりやすいものは",
+    "falsify と forge のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "falsify data(データ改ざん)が研究倫理の長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3453
+    }
+  ]
+}

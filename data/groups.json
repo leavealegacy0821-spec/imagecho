@@ -93,13 +93,14 @@
     },
     {
       "title": "使い分け:反論する・くつがえす",
-      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい)",
+      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす",
       "words": [
         "refute",
         "rebut",
         "disprove",
         "contradict",
-        "deny"
+        "deny",
+        "debunk"
       ]
     },
     {
@@ -204,13 +205,15 @@
     },
     {
       "title": "使い分け:前提とする・疑う",
-      "note": "assume=証拠なしに当然だと思う ／ presume=ある程度根拠をもって推定する ／ doubt=〜ではないと思う ／ suspect=〜ではないかと思う",
+      "note": "assume=証拠なしに当然だと思う ／ presume=ある程度根拠をもって推定する ／ doubt=〜ではないと思う ／ suspect=〜ではないかと思う ／ postulate=理論を組み立てる土台として「これを認める」と置く(硬い) ／ hypothesize=確かめるための仮の説を立てる",
       "words": [
         "assume",
         "presume",
         "suppose",
         "doubt",
-        "suspect"
+        "suspect",
+        "postulate",
+        "hypothesize"
       ]
     },
     {
@@ -262,7 +265,7 @@
     },
     {
       "title": "使い分け:わかる",
-      "note": "comprehend=全体をつかんで理解する ／ grasp=しっかりつかむ ／ apprehend=(堅)つかみ取る ／ discern=見分けて気づく ／ recognize=前に知っていたものと認める ／ realize=はっと気づく ／ understand=中に立ってしくみ・意味がわかる ／ know=情報として持っている(状態)",
+      "note": "comprehend=全体をつかんで理解する ／ grasp=しっかりつかむ ／ apprehend=(堅)つかみ取る ／ discern=見分けて気づく ／ recognize=前に知っていたものと認める ／ realize=はっと気づく ／ understand=中に立ってしくみ・意味がわかる ／ know=情報として持っている(状態) ／ fathom=綱を底まで下ろすように奥底まで見通す(否定文で「さっぱりわからない」)",
       "words": [
         "comprehend",
         "grasp",
@@ -271,7 +274,8 @@
         "recognize",
         "realize",
         "understand",
-        "know"
+        "know",
+        "fathom"
       ]
     },
     {
@@ -1284,7 +1288,7 @@
     },
     {
       "title": "使い分け:変える",
-      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する",
+      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる",
       "words": [
         "change",
         "alter",
@@ -1293,7 +1297,8 @@
         "convert",
         "shift",
         "adjust",
-        "vary"
+        "vary",
+        "skew"
       ]
     },
     {
@@ -1377,7 +1382,7 @@
     },
     {
       "title": "使い分け:作り出す",
-      "note": "produce=前へ出して生み出す ／ generate=(電気・感情を)次々生む ／ invent=新しい物を発明する ／ devise=工夫して考え出す ／ found=土台を置いて創設する ／ establish=しっかり立てて設立する ／ form=形づくる",
+      "note": "produce=前へ出して生み出す ／ generate=(電気・感情を)次々生む ／ invent=新しい物を発明する ／ devise=工夫して考え出す ／ found=土台を置いて創設する ／ establish=しっかり立てて設立する ／ form=形づくる ／ concoct=あり合わせを混ぜてこしらえる→言いわけ・話をでっち上げる",
       "words": [
         "produce",
         "generate",
@@ -1386,7 +1391,8 @@
         "found",
         "establish",
         "form",
-        "compose"
+        "compose",
+        "concoct"
       ]
     },
     {
@@ -2202,12 +2208,13 @@
     },
     {
       "title": "使い分け:偽造する・偽る",
-      "note": "forge=たたいて形を打ち出す→署名・書類をそっくりに作る(関係を築く、の意味も) ／ counterfeit=本物の横に並べる偽物(お金・ブランド品) ／ fake=見た目だけ本物らしく作る(日常的・「ふりをする」も) ／ plagiarize=人の文章・アイデアを自分の名で出す(盗用)",
+      "note": "forge=たたいて形を打ち出す→署名・書類をそっくりに作る(関係を築く、の意味も) ／ counterfeit=本物の横に並べる偽物(お金・ブランド品) ／ fake=見た目だけ本物らしく作る(日常的・「ふりをする」も) ／ plagiarize=人の文章・アイデアを自分の名で出す(盗用) ／ falsify=本物の記録・データの中身を書きかえて偽にする(改ざん)",
       "words": [
         "forge",
         "counterfeit",
         "fake",
-        "plagiarize"
+        "plagiarize",
+        "falsify"
       ]
     },
     {
@@ -2541,7 +2548,7 @@
     },
     {
       "title": "使い分け:当惑させる",
-      "note": "confuse=頭の中をごちゃまぜにする(いちばん広い) ／ puzzle=答えの出ないなぞで首をかしげさせる ／ bewilder=道だらけの荒野のように、多すぎる選択肢・情報で「どっち?」と迷わせる ／ baffle=考えが壁にぶつかり、どうしても理解できずお手上げにさせる ／ perplex=問題の糸がこんがらがって、すっきり解けずに悩ませる ／ confound=予想や常識をくつがえして、まごつかせる(confound expectations) ／ disconcert=落ちつき(平静)を崩してどぎまぎさせる(disconcerting silence) ／ fluster=急かされて動作までばたばたあわてさせる(get flustered)",
+      "note": "confuse=頭の中をごちゃまぜにする(いちばん広い) ／ puzzle=答えの出ないなぞで首をかしげさせる ／ bewilder=道だらけの荒野のように、多すぎる選択肢・情報で「どっち?」と迷わせる ／ baffle=考えが壁にぶつかり、どうしても理解できずお手上げにさせる ／ perplex=問題の糸がこんがらがって、すっきり解けずに悩ませる ／ confound=予想や常識をくつがえして、まごつかせる(confound expectations) ／ disconcert=落ちつき(平静)を崩してどぎまぎさせる(disconcerting silence) ／ fluster=急かされて動作までばたばたあわてさせる(get flustered) ／ mystify=なぞの霧で包んで理由がわからず首をかしげさせる",
       "words": [
         "confuse",
         "puzzle",
@@ -2550,7 +2557,8 @@
         "perplex",
         "confound",
         "disconcert",
-        "fluster"
+        "fluster",
+        "mystify"
       ]
     },
     {
@@ -3612,7 +3620,7 @@
     },
     {
       "title": "使い分け:水の動き",
-      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける",
+      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける ／ inundate=波がどっと押し寄せて水浸しにする→手紙・注文が殺到する ／ swamp=沼のように沈ませる→仕事に忙殺される(be swamped with)",
       "words": [
         "soak",
         "drip",
@@ -3635,7 +3643,9 @@
         "moisten",
         "submerge",
         "spout",
-        "spray"
+        "spray",
+        "inundate",
+        "swamp"
       ]
     },
     {

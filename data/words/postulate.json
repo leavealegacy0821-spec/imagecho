@@ -1,0 +1,99 @@
+{
+  "word": "postulate",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈpɑːstʃəleɪt/",
+  "core_image": {
+    "text": "議論の土台として「これを認める」と置く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"118\" width=\"100\" height=\"22\"/><rect x=\"90\" y=\"96\" width=\"60\" height=\"22\"/><rect x=\"105\" y=\"74\" width=\"30\" height=\"22\"/><line x1=\"30\" y1=\"100\" x2=\"64\" y2=\"124\"/><polyline points=\"60.5,116.8 64,124 56.1,123.1\"/></g><text x=\"30\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">土台</text><text x=\"190\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">理論</text></svg>"
+  },
+  "etymology": "ラテン語 postulare(要求する) → 「まずこれを認めよ」と求める → 証明なしに議論の前提として置く・仮定する → 名詞:公理・前提",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to suggest that something is true as a basis for a theory or argument, without proving it."
+    },
+    {
+      "pos": "名詞",
+      "text": "an idea that is accepted as true and used as the basis of a theory."
+    }
+  ],
+  "cautions": [
+    "硬い学術語。postulate that …=…だと(前提として)仮定する",
+    "postulate=理論を組み立てる土台として置く/assume=証拠なしに当然と思う/hypothesize=確かめるための仮説を立てる",
+    "動詞 /-leɪt/、名詞 /-lət/ で発音が変わる",
+    "postulate the existence of A=Aが存在すると仮定する(科学の文脈)"
+  ],
+  "patterns": [
+    {
+      "form": "postulate that …",
+      "meaning": "…と仮定する"
+    },
+    {
+      "form": "postulate the existence of A",
+      "meaning": "Aの存在を仮定する"
+    },
+    {
+      "form": "a basic postulate",
+      "meaning": "基本となる前提"
+    },
+    {
+      "form": "It is postulated that …",
+      "meaning": "…と仮定されている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "postulate that",
+      "en": "Einstein postulated that the speed of light is always the same.",
+      "ja": "アインシュタインは、光の速さは常に一定だと仮定した。"
+    },
+    {
+      "source": "original",
+      "label": "the existence of",
+      "en": "Scientists postulated the existence of a new planet.",
+      "ja": "科学者たちは新しい惑星の存在を仮定した。"
+    },
+    {
+      "source": "original",
+      "label": "It is postulated",
+      "en": "It is postulated that the universe began with a big bang.",
+      "ja": "宇宙はビッグバンで始まったと仮定されている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The theory rests on two basic postulates.",
+      "ja": "その理論は2つの基本的な前提の上に成り立っている。"
+    },
+    {
+      "source": "original",
+      "label": "postulate a cause",
+      "en": "Some researchers postulate a genetic cause for the disease.",
+      "ja": "その病気の原因は遺伝にあると仮定する研究者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "assume とのちがい",
+      "en": "We often assume things without thinking, but a scientist postulates them on purpose to build a theory.",
+      "ja": "私たちはよく考えずに物事を当然と思うが、科学者は理論を作るためにわざと前提を置く。"
+    }
+  ],
+  "check_points": [
+    "postulate that … の意味は",
+    "postulate と assume のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "学術的な評論で postulate(=suppose / assume)の言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3451
+    }
+  ]
+}

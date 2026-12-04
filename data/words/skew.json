@@ -1,0 +1,99 @@
+{
+  "word": "skew",
+  "pos": [
+    "動詞",
+    "形容詞"
+  ],
+  "ipa": "/skjuː/",
+  "core_image": {
+    "text": "まっすぐなものを片方へかたむけてゆがめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"50\" width=\"60\" height=\"80\"/><polygon points=\"140,130 200,130 220,50 160,50\"/><line x1=\"108\" y1=\"90\" x2=\"136\" y2=\"90\"/><polyline points=\"129,86.2 136,90 129,93.8\"/></g><text x=\"70\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まっすぐ</text><text x=\"184\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">片方へかたむく</text></svg>"
+  },
+  "etymology": "古い北フランス語 eskiuer(わきへそれる) → 斜めにずらす・片側にかたむける → 数字・結果・見方を一方にかたよらせる・ゆがめる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change or influence something so that it is not accurate, fair or normal."
+    },
+    {
+      "pos": "形容詞",
+      "text": "not straight; at an angle."
+    }
+  ],
+  "cautions": [
+    "skew results / data / statistics=結果・データをかたよらせる(調査・統計の文脈で頻出)",
+    "be skewed toward A=Aの側にかたよっている(The survey is skewed toward young people.)",
+    "skew=一方にかたよらせる/distort=形・事実をねじ曲げる/twist=ねじって意味を曲げる",
+    "名詞は skewness(ゆがみ)より bias(かたより)が日常的"
+  ],
+  "patterns": [
+    {
+      "form": "skew the results",
+      "meaning": "結果をかたよらせる"
+    },
+    {
+      "form": "be skewed toward A",
+      "meaning": "Aの方にかたよっている"
+    },
+    {
+      "form": "a skewed view",
+      "meaning": "かたよった見方"
+    },
+    {
+      "form": "skew A in favor of B",
+      "meaning": "AをBに有利にゆがめる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "skew the results",
+      "en": "A few very high scores skewed the results.",
+      "ja": "ごく一部のとても高い点数が結果をかたよらせた。"
+    },
+    {
+      "source": "original",
+      "label": "be skewed toward",
+      "en": "The survey was skewed toward city dwellers.",
+      "ja": "その調査は都市の住民にかたよっていた。"
+    },
+    {
+      "source": "original",
+      "label": "a skewed view",
+      "en": "Social media can give us a skewed view of the world.",
+      "ja": "SNSは私たちに世界のかたよった見方をあたえることがある。"
+    },
+    {
+      "source": "original",
+      "label": "in favor of",
+      "en": "The rules were skewed in favor of large companies.",
+      "ja": "その規則は大企業に有利にゆがめられていた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The picture on the wall hung a little skew.",
+      "ja": "壁の絵は少し斜めにかかっていた。"
+    },
+    {
+      "source": "original",
+      "label": "distort とのちがい",
+      "en": "The small sample skewed the data, and the newspaper distorted the facts even more.",
+      "ja": "少ないサンプルがデータをかたよらせ、新聞は事実をさらにねじ曲げた。"
+    }
+  ],
+  "check_points": [
+    "be skewed toward A の意味は",
+    "skew と distort のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "統計・調査の長文で skew(=bias / distort)が言いかえに出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3455
+    }
+  ]
+}
