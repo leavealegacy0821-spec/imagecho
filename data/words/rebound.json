@@ -1,0 +1,99 @@
+{
+  "word": "rebound",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/rɪˈbaʊnd/",
+  "core_image": {
+    "text": "下がったものが、ぽんと元へはね返る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,40 100,136 160,52\"/><circle cx=\"40\" cy=\"32\" r=\"8\"/><circle cx=\"160\" cy=\"44\" r=\"8\"/><line x1=\"88\" y1=\"140\" x2=\"112\" y2=\"140\"/></g><text x=\"200\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はね返る</text></svg>"
+  },
+  "etymology": "re(元へ)+bound(はねる) → はね返る → (下がった値・景気が)回復する → (行動が)自分にはね返ってくる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to bounce back after hitting something; to increase again after falling; to have a bad effect on the person who did something."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of bouncing back, or a recovery after a fall."
+    }
+  ],
+  "cautions": [
+    "rebound=下がってから元へはね返る(株価・景気・人気の回復によく使う)",
+    "rebound on A=(悪い行いが)Aにはね返ってくる(=backfire)",
+    "on the rebound=(失恋などの)反動で",
+    "rebound=当たって/下がってはね返る(戻る感じ)/bounce=ぽんとはねる(一般)/recover=元の状態にもどる"
+  ],
+  "patterns": [
+    {
+      "form": "rebound (from A)",
+      "meaning": "(Aから)はね返る・回復する"
+    },
+    {
+      "form": "rebound on A",
+      "meaning": "(悪事が)Aにはね返る"
+    },
+    {
+      "form": "a rebound in A",
+      "meaning": "Aの回復"
+    },
+    {
+      "form": "on the rebound",
+      "meaning": "反動で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "はね返る",
+      "en": "The ball rebounded off the post into the goal.",
+      "ja": "ボールはポストにはね返ってゴールに入った。"
+    },
+    {
+      "source": "original",
+      "label": "回復する",
+      "en": "Stock prices rebounded after last week's fall.",
+      "ja": "先週の下落のあと、株価は持ち直した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞 回復",
+      "en": "Experts expect a rebound in tourism next year.",
+      "ja": "専門家は来年の観光業の回復を予想している。"
+    },
+    {
+      "source": "original",
+      "label": "rebound on",
+      "en": "His lies eventually rebounded on him.",
+      "ja": "彼のうそは結局自分にはね返ってきた。"
+    },
+    {
+      "source": "original",
+      "label": "人気・体調",
+      "en": "After a poor start, the team rebounded to win the league.",
+      "ja": "出だしは悪かったが、チームは立ち直ってリーグ優勝した。"
+    },
+    {
+      "source": "original",
+      "label": "リバウンド(体重)",
+      "en": "Strict diets often lead to weight rebound.",
+      "ja": "厳しいダイエットはしばしば体重のリバウンドにつながる。"
+    }
+  ],
+  "check_points": [
+    "rebound の「回復する」の意味を言えるか",
+    "rebound on A の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で「(株価・景気が)回復する」の意味が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3434
+    }
+  ]
+}

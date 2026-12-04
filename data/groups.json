@@ -1500,7 +1500,7 @@
     },
     {
       "title": "使い分け:取り除く",
-      "note": "remove=取り去る ／ eliminate=締め出して完全になくす ／ rid A of B=AからBを取り除く ／ strip=はぎ取る ／ exclude=外に締め出す ／ omit=(うっかり・意図的に)抜かす ／ extract=引き抜く ／ expel=中にいた者を外へ押し出す(退学・追放) ／ banish=遠くへ追いやり戻らせない・(考えを)追い払う ／ eradicate=根っこから引き抜いて完全になくす ／ erase=こすって跡を残さず消す ／ dispel=たちこめた不安・疑い・俗説を追い散らして消す",
+      "note": "remove=取り去る ／ eliminate=締め出して完全になくす ／ rid A of B=AからBを取り除く ／ strip=はぎ取る ／ exclude=外に締め出す ／ omit=(うっかり・意図的に)抜かす ／ extract=引き抜く ／ expel=中にいた者を外へ押し出す(退学・追放) ／ banish=遠くへ追いやり戻らせない・(考えを)追い払う ／ eradicate=根っこから引き抜いて完全になくす ／ erase=こすって跡を残さず消す ／ dispel=たちこめた不安・疑い・俗説を追い散らして消す ／ dislodge=はまりこんだものを力を入れて外す(lodge=はさまるの反対)",
       "words": [
         "remove",
         "eliminate",
@@ -1513,7 +1513,8 @@
         "banish",
         "eradicate",
         "erase",
-        "dispel"
+        "dispel",
+        "dislodge"
       ]
     },
     {
@@ -2384,7 +2385,7 @@
     },
     {
       "title": "使い分け:結びつける",
-      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな",
+      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする",
       "words": [
         "combine",
         "integrate",
@@ -2393,12 +2394,13 @@
         "bind",
         "tie",
         "bond",
-        "relate"
+        "relate",
+        "consolidate"
       ]
     },
     {
       "title": "使い分け:取り替える",
-      "note": "replace=取って代わる・取り替える ／ substitute=代わりに使う(substitute A for B) ／ exchange=交換する ／ represent=代表する ／ supersede=古いものの席に新しいものが座る(時代遅れになって交代) ／ supplant=足をすくって場所を奪い取る(押しのける) ／ swap=手にしたものを気軽にさっと入れかえる",
+      "note": "replace=取って代わる・取り替える ／ substitute=代わりに使う(substitute A for B) ／ exchange=交換する ／ represent=代表する ／ supersede=古いものの席に新しいものが座る(時代遅れになって交代) ／ supplant=足をすくって場所を奪い取る(押しのける) ／ swap=手にしたものを気軽にさっと入れかえる ／ displace=元いたものを押し出して自分がそこに居座る(住民を追い立てる)",
       "words": [
         "replace",
         "substitute",
@@ -2406,7 +2408,8 @@
         "represent",
         "supersede",
         "supplant",
-        "swap"
+        "swap",
+        "displace"
       ]
     },
     {
@@ -4241,7 +4244,7 @@
     },
     {
       "title": "使い分け:回る・ころがる・ゆれる・はねる",
-      "note": "rotate=軸を中心にぐるりと回転・交代 ／ spin=その場でくるくる速く ／ roll=まるいものがころころ転がる・巻く ／ tumble=ころげ落ちる・急落 ／ swing=つり下がってぶらんぶらん・ふる ／ bounce=当たってぽんとはね返る ／ shake=左右・上下に小きざみにゆさぶる(shook, shaken) ／ revolve=中心のまわりをぐるりと回る(公転) ／ whirl=うずを巻くように勢いよくぐるぐる回る ／ wobble=不安定にぐらぐらして倒れそう ／ careen=左右にかたむき揺れながら暴走する",
+      "note": "rotate=軸を中心にぐるりと回転・交代 ／ spin=その場でくるくる速く ／ roll=まるいものがころころ転がる・巻く ／ tumble=ころげ落ちる・急落 ／ swing=つり下がってぶらんぶらん・ふる ／ bounce=当たってぽんとはね返る ／ shake=左右・上下に小きざみにゆさぶる(shook, shaken) ／ revolve=中心のまわりをぐるりと回る(公転) ／ whirl=うずを巻くように勢いよくぐるぐる回る ／ wobble=不安定にぐらぐらして倒れそう ／ careen=左右にかたむき揺れながら暴走する ／ rebound=下がったものがぽんと元へはね返る(回復) ／ jolt=急に1回ガクンと強くゆさぶる・はっとさせる",
       "words": [
         "rotate",
         "spin",
@@ -4253,7 +4256,9 @@
         "revolve",
         "whirl",
         "wobble",
-        "careen"
+        "careen",
+        "rebound",
+        "jolt"
       ]
     },
     {
@@ -4541,21 +4546,26 @@
     },
     {
       "title": "使い分け:きれい・汚い・散らかる",
-      "note": "filthy=ぞっとするほどひどくきたない ／ messy=物がごちゃごちゃに散らかった ／ tidy=物が決まった所にきちんと片づいた",
+      "note": "filthy=ぞっとするほどひどくきたない ／ messy=物がごちゃごちゃに散らかった ／ tidy=物が決まった所にきちんと片づいた ／ clutter=いらない物が多すぎて所せましと場所をふさぐ ／ jumble=種類のちがう物が順番なしにごちゃまぜ ／ muddle=泥水のようににごって頭・物事がこんがらがる ／ disarray=きちんと並んでいた列・組織がくずれて乱れる(in disarray)",
       "words": [
         "filthy",
         "messy",
-        "tidy"
+        "tidy",
+        "clutter",
+        "jumble",
+        "muddle",
+        "disarray"
       ]
     },
     {
       "title": "使い分け:からっぽ・いっぱい",
-      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた",
+      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け)",
       "words": [
         "vacant",
         "blank",
         "crowded",
-        "packed"
+        "packed",
+        "cram"
       ]
     },
     {
