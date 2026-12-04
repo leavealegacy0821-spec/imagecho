@@ -1,0 +1,94 @@
+{
+  "word": "bottleneck",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbɑːtlnek/",
+  "core_image": {
+    "text": "びんの首で流れがつまる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"60\" width=\"110\" height=\"64\"/><polyline points=\"140,60 166,82 212,82\"/><polyline points=\"140,124 166,102 212,102\"/><line x1=\"212\" y1=\"82\" x2=\"212\" y2=\"102\"/><circle cx=\"118\" cy=\"80\" r=\"6\"/><circle cx=\"130\" cy=\"92\" r=\"6\"/><circle cx=\"118\" cy=\"104\" r=\"6\"/><circle cx=\"104\" cy=\"90\" r=\"6\"/><circle cx=\"130\" cy=\"112\" r=\"6\"/><circle cx=\"104\" cy=\"114\" r=\"6\"/><circle cx=\"182\" cy=\"92\" r=\"5\"/><line x1=\"44\" y1=\"92\" x2=\"84\" y2=\"92\"/><polyline points=\"77,88.2 84,92 77,95.8\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここでつまる</text></svg>"
+  },
+  "etymology": "bottle(びん)+neck(首) → びんの細い首の部分 → 流れが細くなってつまる所 → 交通渋滞の起こる狭い道・作業や生産の流れを遅らせる一点",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a narrow part of a road where traffic often gets slower; also a stage in a process that causes the whole process to slow down."
+    }
+  ],
+  "cautions": [
+    "「全体の流れの中で、そこだけ細くなってつまる一点」というイメージ。障害一般には使わない",
+    "道路の渋滞ポイントにも、仕事・生産・データの流れの遅れにも使う",
+    "bottleneck=流れが一か所でつまる/obstacle=前をふさぐもの/hitch=一時的な引っかかり",
+    "create / cause a bottleneck=つまる所を生む、ease / remove a bottleneck=つまりを解消する"
+  ],
+  "patterns": [
+    {
+      "form": "cause / create a bottleneck",
+      "meaning": "つまる所を生む"
+    },
+    {
+      "form": "ease / remove a bottleneck",
+      "meaning": "つまりを解消する"
+    },
+    {
+      "form": "a bottleneck in A",
+      "meaning": "Aの流れが滞る所"
+    },
+    {
+      "form": "a traffic bottleneck",
+      "meaning": "渋滞の起きる地点"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "交通",
+      "en": "The bridge is a bottleneck where traffic jams happen every morning.",
+      "ja": "その橋は毎朝渋滞が起きるつまり所だ。"
+    },
+    {
+      "source": "original",
+      "label": "生産",
+      "en": "A shortage of parts created a bottleneck in production.",
+      "ja": "部品不足で生産の流れが滞った。"
+    },
+    {
+      "source": "original",
+      "label": "ease",
+      "en": "The new road was built to ease the bottleneck near the station.",
+      "ja": "駅近くの渋滞を和らげるために新しい道路が作られた。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "The manager who must approve everything has become a bottleneck.",
+      "ja": "すべてを承認しなければならない部長が、仕事のつまり所になっている。"
+    },
+    {
+      "source": "original",
+      "label": "a bottleneck in",
+      "en": "There is a bottleneck in the supply of medical staff.",
+      "ja": "医療スタッフの供給が滞っている。"
+    },
+    {
+      "source": "original",
+      "label": "もとの意味",
+      "en": "Hold the bottle by its neck when you pour.",
+      "ja": "注ぐときはびんの首を持ちなさい。"
+    }
+  ],
+  "check_points": [
+    "bottleneck は何がつまる場所か",
+    "ease a bottleneck の意味は"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・交通の長文で「(流れを遅らせる)ボトルネック」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3440
+    }
+  ]
+}

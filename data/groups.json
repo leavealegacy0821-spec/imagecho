@@ -3027,13 +3027,14 @@
     },
     {
       "title": "使い分け:出来事・災害",
-      "note": "event=外へ出てきた目立つ出来事・行事 ／ incident=ふと落ちてきたひとつの事件 ／ accident=思いがけずふりかかった事故(by accident=偶然) ／ disaster=大きな被害の出る災害 ／ catastrophe=すべてがひっくり返る大惨事",
+      "note": "event=外へ出てきた目立つ出来事・行事 ／ incident=ふと落ちてきたひとつの事件 ／ accident=思いがけずふりかかった事故(by accident=偶然) ／ disaster=大きな被害の出る災害 ／ catastrophe=すべてがひっくり返る大惨事 ／ calamity=突然上からふりかかる大きな不幸(disaster より硬い)",
       "words": [
         "event",
         "incident",
         "accident",
         "disaster",
-        "catastrophe"
+        "catastrophe",
+        "calamity"
       ]
     },
     {
@@ -3906,7 +3907,7 @@
     },
     {
       "title": "使い分け:問題・なぞ・障害",
-      "note": "question=答えを求めてたずねること・論じるべき問題 ／ problem=前に投げ出された解決すべき困りごと ／ issue=議論の的になる問題 ／ difficulty=なかなか進めないむずかしさ(have difficulty doing) ／ dilemma=どちらを選んでも困る板ばさみ ／ puzzle=頭をひねらせるなぞ・パズル ／ mystery=理由がわからない包まれたなぞ ／ riddle=ことばで出すなぞなぞ ／ obstacle=行く手に立ちはだかるじゃまもの ／ barrier=行き来をさえぎる柵・壁 ／ setback=進んでいたのに押し戻されるつまずき",
+      "note": "question=答えを求めてたずねること・論じるべき問題 ／ problem=前に投げ出された解決すべき困りごと ／ issue=議論の的になる問題 ／ difficulty=なかなか進めないむずかしさ(have difficulty doing) ／ dilemma=どちらを選んでも困る板ばさみ ／ puzzle=頭をひねらせるなぞ・パズル ／ mystery=理由がわからない包まれたなぞ ／ riddle=ことばで出すなぞなぞ ／ obstacle=行く手に立ちはだかるじゃまもの ／ barrier=行き来をさえぎる柵・壁 ／ setback=進んでいたのに押し戻されるつまずき ／ hurdle=越えれば先へ進める関門(overcome a hurdle) ／ impediment=足にからみつく足かせのようなさまたげ(an impediment to A。硬い語) ／ bottleneck=びんの首のように流れが一か所でつまる所 ／ snag=突き出たものに引っかかる予想外の難点(hit a snag) ／ hitch=ぐいっと引っかかって一瞬止まる程度の支障(without a hitch=滞りなく) ／ glitch=機械・システムが一瞬乱れる小さな不具合",
       "words": [
         "question",
         "problem",
@@ -3918,7 +3919,13 @@
         "riddle",
         "obstacle",
         "barrier",
-        "setback"
+        "setback",
+        "hurdle",
+        "impediment",
+        "bottleneck",
+        "snag",
+        "hitch",
+        "glitch"
       ]
     },
     {
@@ -4477,11 +4484,14 @@
     },
     {
       "title": "使い分け:苦しい境遇",
-      "note": "hardship=暮らしの重い荷を背負ってつらさに耐える(お金・生活の苦しさ) ／ adversity=自分に向かって吹きつける逆風・不運(in the face of adversity) ／ plight=深い穴に落ちて抜け出せない気の毒な窮状(the plight of 難民など、他人に同情する文脈)",
+      "note": "hardship=暮らしの重い荷を背負ってつらさに耐える(お金・生活の苦しさ) ／ adversity=自分に向かって吹きつける逆風・不運(in the face of adversity) ／ plight=深い穴に落ちて抜け出せない気の毒な窮状(the plight of 難民など、他人に同情する文脈) ／ predicament=左右から迫られ身動きのとれない困った立場 ／ quandary=分かれ道でどうするか決められない迷い(be in a quandary about A) ／ ordeal=炎をくぐり抜けるような、始まりと終わりのあるつらい体験",
       "words": [
         "hardship",
         "adversity",
-        "plight"
+        "plight",
+        "predicament",
+        "quandary",
+        "ordeal"
       ]
     },
     {

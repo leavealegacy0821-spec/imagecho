@@ -1,0 +1,94 @@
+{
+  "word": "glitch",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɡlɪtʃ/",
+  "core_image": {
+    "text": "機械の流れがピッと一瞬乱れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"40\" width=\"120\" height=\"80\"/><polyline points=\"70,80 96,80 102,62 108,98 114,66 120,92 126,80 170,80\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"134\"/><line x1=\"96\" y1=\"134\" x2=\"144\" y2=\"134\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小さな不具合</text></svg>"
+  },
+  "etymology": "20世紀の語(由来ははっきりしない。1960年代のアメリカの宇宙開発の技術者の言葉から広まった) → 電気・機械の一瞬の乱れ → システムの小さな不具合・バグ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small fault in a machine, computer system or plan that stops it from working correctly for a short time."
+    }
+  ],
+  "cautions": [
+    "機械・コンピューター・システムの「小さな不具合」に使う(人の失敗には使わない)",
+    "a technical / computer / software glitch がよくある形",
+    "glitch=機械の一時的な小さな不具合/hitch=予定の進行のちょっとした支障/bug=プログラムの誤り",
+    "大事故・故障(breakdown, failure)ほど大きくない"
+  ],
+  "patterns": [
+    {
+      "form": "a technical glitch",
+      "meaning": "技術的な不具合"
+    },
+    {
+      "form": "a computer / software glitch",
+      "meaning": "コンピューター・ソフトの不具合"
+    },
+    {
+      "form": "fix a glitch",
+      "meaning": "不具合を直す"
+    },
+    {
+      "form": "a glitch in A",
+      "meaning": "Aの不具合"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "a technical glitch",
+      "en": "A technical glitch stopped the online exam for ten minutes.",
+      "ja": "技術的な不具合でオンライン試験が10分止まった。"
+    },
+    {
+      "source": "original",
+      "label": "a glitch in",
+      "en": "A glitch in the system sent the same email to everyone twice.",
+      "ja": "システムの不具合で、同じメールが全員に2回送られた。"
+    },
+    {
+      "source": "original",
+      "label": "fix",
+      "en": "The company released an update to fix the glitch.",
+      "ja": "会社は不具合を直すための更新を出した。"
+    },
+    {
+      "source": "original",
+      "label": "computer glitch",
+      "en": "Hundreds of flights were delayed by a computer glitch.",
+      "ja": "コンピューターの不具合で何百便も遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "minor",
+      "en": "It was just a minor glitch; the game works fine now.",
+      "ja": "ちょっとした不具合だっただけで、今はゲームはちゃんと動く。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Apart from a few glitches, the festival was a great success.",
+      "ja": "いくつか小さな不手際はあったが、祭りは大成功だった。"
+    }
+  ],
+  "check_points": [
+    "glitch は何の不具合に使うことが多いか",
+    "glitch と breakdown の大きさのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "IT・ニュースの長文で a technical glitch(小さな不具合)として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3443
+    }
+  ]
+}
