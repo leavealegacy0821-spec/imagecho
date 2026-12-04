@@ -1,0 +1,94 @@
+{
+  "word": "foment",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/foʊˈment/",
+  "core_image": {
+    "text": "不満の火を、うしろから温めてあおり立てる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"86\" y2=\"90\"/><line x1=\"50\" y1=\"80\" x2=\"40\" y2=\"104\"/><polygon points=\"86,90 100,74 106,96\"/><line x1=\"112\" y1=\"86\" x2=\"140\" y2=\"102\" stroke-dasharray=\"5 5\"/><polyline points=\"135.8,95.2 140,102 132,101.8\"/><path d=\"M144 140 Q150 112 162 122 Q166 90 178 116 Q188 98 196 140\"/></g><text x=\"168\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あおる</text></svg>"
+  },
+  "etymology": "ラテン語 fomentum(温湿布。fovere=温める)→ 温めて育てる → (争い・不満・暴動を)あおる・助長する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cause trouble or violence, or to make people feel angry so that they cause trouble."
+    }
+  ],
+  "cautions": [
+    "目的語はほぼ悪いもの:foment unrest / rebellion / trouble / hatred",
+    "裏でじわじわ温めて育てる感じ。一気に火をつける incite とニュアンスが少しちがう",
+    "incite=人の心に火をつけて暴力へあおり立てる(incite A to do)/instigate=最初の火をつける/foment=くすぶりを温めて大きくする",
+    "ferment(発酵する・騒ぎ)とつづりが似ているので注意"
+  ],
+  "patterns": [
+    {
+      "form": "foment unrest",
+      "meaning": "社会不安をあおる"
+    },
+    {
+      "form": "foment rebellion",
+      "meaning": "反乱をそそのかす"
+    },
+    {
+      "form": "foment hatred",
+      "meaning": "憎しみをあおる"
+    },
+    {
+      "form": "be accused of fomenting A",
+      "meaning": "Aをあおったと非難される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "不安",
+      "en": "The group was accused of fomenting unrest among workers.",
+      "ja": "その団体は労働者の間に不安をあおったと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "反乱",
+      "en": "Foreign agents fomented rebellion in the region.",
+      "ja": "外国の工作員がその地域で反乱をそそのかした。"
+    },
+    {
+      "source": "original",
+      "label": "憎しみ",
+      "en": "Some websites foment hatred against minorities.",
+      "ja": "少数派への憎しみをあおるウェブサイトもある。"
+    },
+    {
+      "source": "original",
+      "label": "争い",
+      "en": "He tried to foment trouble between the two teams.",
+      "ja": "彼は2つのチームの間にもめごとを起こそうとした。"
+    },
+    {
+      "source": "original",
+      "label": "じわじわ",
+      "en": "Years of poverty fomented anger that finally exploded.",
+      "ja": "何年にもわたる貧困が怒りを育て、ついに爆発した。"
+    },
+    {
+      "source": "original",
+      "label": "incite との差",
+      "en": "Rumors fomented anger for months, and one speech incited the riot.",
+      "ja": "うわさが何か月も怒りをあおり、1つの演説が暴動をあおり立てた。"
+    }
+  ],
+  "check_points": [
+    "foment の目的語が「悪いもの」だとわかるか",
+    "ferment と区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・語彙問題に出る。stir up / incite / provoke への言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3355
+    }
+  ]
+}
