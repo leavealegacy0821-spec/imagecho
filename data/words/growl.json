@@ -1,0 +1,99 @@
+{
+  "word": "growl",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ɡraʊl/",
+  "core_image": {
+    "text": "歯をむいて、のどの奥で低くうーっとうなる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"160\" cy=\"114\" rx=\"26\" ry=\"10\"/><line x1=\"144\" y1=\"122\" x2=\"142\" y2=\"140\"/><line x1=\"176\" y1=\"122\" x2=\"178\" y2=\"140\"/><circle cx=\"128\" cy=\"106\" r=\"9\"/><polyline points=\"186,108 196,98\"/><polyline points=\"114,104 106,100 112,96 104,92\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"76\" y2=\"66\"/><line x1=\"50\" y1=\"74\" x2=\"74\" y2=\"84\"/><line x1=\"40\" y1=\"30\" x2=\"20\" y2=\"30\" stroke-dasharray=\"5 5\"/><polyline points=\"27,33.8 20,30 27,26.2\"/></g><text x=\"100\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うーっ</text><text x=\"56\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あとずさり</text></svg>"
+  },
+  "etymology": "擬音語(のどの奥の低いうなり)→ 犬がうなる → (人が)怒って低い声で言う/(お腹が)ぐうと鳴る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a low angry sound in the throat, like a dog; to say something in a low angry voice."
+    },
+    {
+      "pos": "名詞",
+      "text": "a low angry sound in the throat."
+    }
+  ],
+  "cautions": [
+    "growl at A=Aに向かってうなる",
+    "growl=怒り・おどしで低くうなる/howl=長く高く遠ぼえする/bark=短くワンとほえる",
+    "人にも使う:\"Get out,\" he growled.=「出ていけ」と彼はうなるように言った",
+    "My stomach growled.=お腹がぐうと鳴った(rumble も使う)"
+  ],
+  "patterns": [
+    {
+      "form": "growl at A",
+      "meaning": "Aに向かってうなる"
+    },
+    {
+      "form": "\"…,\" S growled",
+      "meaning": "…とうなるように言った"
+    },
+    {
+      "form": "a low growl",
+      "meaning": "低いうなり声"
+    },
+    {
+      "form": "one's stomach growls",
+      "meaning": "お腹が鳴る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "うなる",
+      "en": "The dog growled at the stranger at the gate.",
+      "ja": "犬は門のところの見知らぬ人にうなった。"
+    },
+    {
+      "source": "original",
+      "label": "低いうなり",
+      "en": "I heard a low growl from behind the fence.",
+      "ja": "へいの向こうから低いうなり声が聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "人が言う",
+      "en": "\"Leave me alone,\" he growled.",
+      "ja": "「ほっといてくれ」と彼はうなるように言った。"
+    },
+    {
+      "source": "original",
+      "label": "不満",
+      "en": "He growled something about being tired and went to bed.",
+      "ja": "彼は疲れたとか何とかぶつぶつ言って寝てしまった。"
+    },
+    {
+      "source": "original",
+      "label": "お腹",
+      "en": "My stomach growled loudly in the middle of the lecture.",
+      "ja": "講義の最中にお腹が大きく鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "howl との差",
+      "en": "The dog growled at us, while far away a wolf howled.",
+      "ja": "犬は私たちにうなり、遠くではオオカミが遠ぼえしていた。"
+    }
+  ],
+  "check_points": [
+    "growl と howl のちがい(低くうなる/長く遠ぼえ)が言えるか",
+    "\"Leave me alone,\" he growled. を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で動物・人の両方に出る。growl at A の型で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3377
+    }
+  ]
+}
