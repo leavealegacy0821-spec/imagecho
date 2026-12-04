@@ -825,7 +825,7 @@
     },
     {
       "title": "使い分け:手放す・捨てる",
-      "note": "abandon=見捨てて置き去りにする ／ discard=要らないものを捨てる ／ surrender=降参して明け渡す ／ yield=(押されて)譲る ／ sacrifice=大事なものを犠牲にする ／ relinquish=権利・地位をしぶしぶ手放す ／ forsake=大切にしてきた人・信念に背を向けて捨てる ／ waive=使えるはずの権利・料金・規則をあえて使わない(免除する) ／ forfeit=違反・失敗の罰として権利・物を失う ／ dump=乱暴にどさっと投げ捨てる ／ scrap=くず扱いして捨てる・計画を取りやめる ／ cede=退いて、領土・権利・支配権を相手に明け渡す",
+      "note": "abandon=見捨てて置き去りにする ／ discard=要らないものを捨てる ／ surrender=降参して明け渡す ／ yield=(押されて)譲る ／ sacrifice=大事なものを犠牲にする ／ relinquish=権利・地位をしぶしぶ手放す ／ forsake=大切にしてきた人・信念に背を向けて捨てる ／ waive=使えるはずの権利・料金・規則をあえて使わない(免除する) ／ forfeit=違反・失敗の罰として権利・物を失う ／ dump=乱暴にどさっと投げ捨てる ／ scrap=くず扱いして捨てる・計画を取りやめる ／ cede=退いて、領土・権利・支配権を相手に明け渡す ／ jettison=身軽になるため重荷を船外へ放り出す(計画を捨てる) ／ ditch=みぞへポイとあっさり捨てる(くだけた)",
       "words": [
         "abandon",
         "discard",
@@ -839,7 +839,9 @@
         "forfeit",
         "dump",
         "scrap",
-        "cede"
+        "cede",
+        "jettison",
+        "ditch"
       ]
     },
     {
@@ -1588,7 +1590,7 @@
     },
     {
       "title": "使い分け:遅らせる・延ばす",
-      "note": "delay=予定より遅らせる ／ postpone=後の日に延期する ／ suspend=一時停止する(つるしておく) ／ prolong=長引かせる ／ linger=ぐずぐず残る ／ hesitate=ためらう ／ defer=決定・支払いなどを正式に先へ運んでおく(defer to A=Aにゆだねる) ／ dawdle=寄り道しながらのろのろ時間をかける ／ procrastinate=やるべきことを嫌がって明日へ明日へと先のばし ／ protract=前へ引っぱって(悪いことを)だらだら長引かせる ／ lag=ほかより後ろに取り残されて遅れる(lag behind)",
+      "note": "delay=予定より遅らせる ／ postpone=後の日に延期する ／ suspend=一時停止する(つるしておく) ／ prolong=長引かせる ／ linger=ぐずぐず残る ／ hesitate=ためらう ／ defer=決定・支払いなどを正式に先へ運んでおく(defer to A=Aにゆだねる) ／ dawdle=寄り道しながらのろのろ時間をかける ／ procrastinate=やるべきことを嫌がって明日へ明日へと先のばし ／ protract=前へ引っぱって(悪いことを)だらだら長引かせる ／ lag=ほかより後ろに取り残されて遅れる(lag behind) ／ tarry=行くべきなのにぐずぐず足を止める(文語) ／ stall=進むはずのものが途中で止まる・時間かせぎ",
       "words": [
         "delay",
         "postpone",
@@ -1601,7 +1603,9 @@
         "dawdle",
         "procrastinate",
         "protract",
-        "lag"
+        "lag",
+        "tarry",
+        "stall"
       ]
     },
     {
@@ -2305,7 +2309,7 @@
     },
     {
       "title": "使い分け:ぶらつく・漂う",
-      "note": "wander=あてもなく歩き回る ／ drift=流れに任せて漂う ／ linger=名残惜しくぐずぐず残る ／ deviate=決まった道からそれる ／ roam=目的地を決めず、広い範囲を自由に歩きまわる(動物の群れにも) ／ loiter=用もないのに同じ場所でうろうろ・たむろする(迷惑がられる) ／ stray=決まった道・群れ・話題からふらりとはずれる(a stray dog=のら犬)",
+      "note": "wander=あてもなく歩き回る ／ drift=流れに任せて漂う ／ linger=名残惜しくぐずぐず残る ／ deviate=決まった道からそれる ／ roam=目的地を決めず、広い範囲を自由に歩きまわる(動物の群れにも) ／ loiter=用もないのに同じ場所でうろうろ・たむろする(迷惑がられる) ／ stray=決まった道・群れ・話題からふらりとはずれる(a stray dog=のら犬) ／ digress=話が本題からわき道へそれる",
       "words": [
         "wander",
         "drift",
@@ -2313,7 +2317,8 @@
         "deviate",
         "roam",
         "loiter",
-        "stray"
+        "stray",
+        "digress"
       ]
     },
     {
@@ -2616,7 +2621,7 @@
     },
     {
       "title": "使い分け:なぐさめる・静める",
-      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い)",
+      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる",
       "words": [
         "comfort",
         "console",
@@ -2628,7 +2633,8 @@
         "pacify",
         "mollify",
         "assuage",
-        "allay"
+        "allay",
+        "lull"
       ]
     },
     {
@@ -4261,7 +4267,7 @@
     },
     {
       "title": "使い分け:回る・ころがる・ゆれる・はねる",
-      "note": "rotate=軸を中心にぐるりと回転・交代 ／ spin=その場でくるくる速く ／ roll=まるいものがころころ転がる・巻く ／ tumble=ころげ落ちる・急落 ／ swing=つり下がってぶらんぶらん・ふる ／ bounce=当たってぽんとはね返る ／ shake=左右・上下に小きざみにゆさぶる(shook, shaken) ／ revolve=中心のまわりをぐるりと回る(公転) ／ whirl=うずを巻くように勢いよくぐるぐる回る ／ wobble=不安定にぐらぐらして倒れそう ／ careen=左右にかたむき揺れながら暴走する ／ rebound=下がったものがぽんと元へはね返る(回復) ／ jolt=急に1回ガクンと強くゆさぶる・はっとさせる",
+      "note": "rotate=軸を中心にぐるりと回転・交代 ／ spin=その場でくるくる速く ／ roll=まるいものがころころ転がる・巻く ／ tumble=ころげ落ちる・急落 ／ swing=つり下がってぶらんぶらん・ふる ／ bounce=当たってぽんとはね返る ／ shake=左右・上下に小きざみにゆさぶる(shook, shaken) ／ revolve=中心のまわりをぐるりと回る(公転) ／ whirl=うずを巻くように勢いよくぐるぐる回る ／ wobble=不安定にぐらぐらして倒れそう ／ careen=左右にかたむき揺れながら暴走する ／ rebound=下がったものがぽんと元へはね返る(回復) ／ jolt=急に1回ガクンと強くゆさぶる・はっとさせる ／ swirl=水・煙がうずを巻いて流れる ／ twirl=指先・体でくるくる軽く回す ／ pivot=1点の軸で向きだけ変える ／ swivel=台はそのまま上だけ回る(回転いす)",
       "words": [
         "rotate",
         "spin",
@@ -4275,7 +4281,11 @@
         "wobble",
         "careen",
         "rebound",
-        "jolt"
+        "jolt",
+        "swirl",
+        "twirl",
+        "pivot",
+        "swivel"
       ]
     },
     {

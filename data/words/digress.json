@@ -1,0 +1,94 @@
+{
+  "word": "digress",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/daɪˈɡres/",
+  "core_image": {
+    "text": "話の本道からわき道へそれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"110\" x2=\"220\" y2=\"110\"/><path d=\"M90,110 Q110,110 120,80 Q128,56 150,50\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"54\" y2=\"92\"/><line x1=\"40\" y1=\"74\" x2=\"26\" y2=\"92\"/><line x1=\"140\" y1=\"52\" x2=\"166\" y2=\"46\"/><polyline points=\"158.3,43.8 166,46 160,51.3\"/></g><text x=\"196\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本題</text><text x=\"180\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わき道</text></svg>"
+  },
+  "etymology": "di-(離れて)+gress(歩く。progress と同じ) → 道から離れて歩く → 話・文章が本題からわき道へそれる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move away from the main subject when you are speaking or writing."
+    }
+  ],
+  "cautions": [
+    "digress from A=A(本題)からそれる。話・書き物について使う",
+    "名詞 digression=脱線、But I digress.=話がそれましたが(本題に戻るときの決まり文句)",
+    "digress=話が本題からそれる/deviate=規則・予定・道からはずれる/stray=知らぬまにさまよい出る",
+    "同じ -gress:progress(前へ進む)・regress(後ろへ戻る)・transgress(越える=違反する)"
+  ],
+  "patterns": [
+    {
+      "form": "digress from A",
+      "meaning": "A(本題)からそれる"
+    },
+    {
+      "form": "But I digress.",
+      "meaning": "話がそれました"
+    },
+    {
+      "form": "a digression",
+      "meaning": "脱線・余談"
+    },
+    {
+      "form": "without digressing",
+      "meaning": "脱線せずに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "digress from",
+      "en": "The teacher often digresses from the topic to tell funny stories.",
+      "ja": "先生はよく本題からそれて面白い話をする。"
+    },
+    {
+      "source": "original",
+      "label": "But I digress",
+      "en": "The movie was long. But I digress — let's get back to the plan.",
+      "ja": "映画は長かった。でも話がそれたね ― 計画の話に戻ろう。"
+    },
+    {
+      "source": "original",
+      "label": "digression",
+      "en": "After a short digression, the speaker returned to his main point.",
+      "ja": "短い脱線のあと、講演者は要点に戻った。"
+    },
+    {
+      "source": "original",
+      "label": "without digressing",
+      "en": "Please answer the question without digressing.",
+      "ja": "脱線せずに質問に答えてください。"
+    },
+    {
+      "source": "original",
+      "label": "書き物",
+      "en": "The author digresses too much, which makes the book hard to follow.",
+      "ja": "作者が脱線しすぎて、この本は話の筋を追いにくい。"
+    },
+    {
+      "source": "original",
+      "label": "deviate とのちがい",
+      "en": "The pilot deviated from the flight plan, and in his report he digressed into a story about the weather.",
+      "ja": "パイロットは飛行計画からはずれ、報告では天気の話へと脱線した。"
+    }
+  ],
+  "check_points": [
+    "digress from A の意味",
+    "名詞形は"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "digress(=wander from the topic)・digression が言いかえ・語彙問題に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3466
+    }
+  ]
+}
