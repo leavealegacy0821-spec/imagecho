@@ -2287,14 +2287,17 @@
     },
     {
       "title": "使い分け:曲げる・巻く",
-      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる",
+      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる",
       "words": [
         "bend",
         "turn",
         "wind",
         "fold",
         "coil",
-        "curl"
+        "curl",
+        "wrinkle",
+        "crease",
+        "tangle"
       ]
     },
     {
@@ -4315,12 +4318,13 @@
     },
     {
       "title": "使い分け:かがむ・ひざまずく",
-      "note": "kneel=ひざを床につく(knelt) ／ crouch=ひざを深く曲げ身を低く構える ／ squat=お尻を落としてしゃがみこむ ／ stoop=上体を前にかがめる・(stoop to)身を落とす",
+      "note": "kneel=ひざを床につく(knelt) ／ crouch=ひざを深く曲げ身を低く構える ／ squat=お尻を落としてしゃがみこむ ／ stoop=上体を前にかがめる・(stoop to)身を落とす ／ slouch=だらけて背中をだらんと前に丸める",
       "words": [
         "kneel",
         "crouch",
         "squat",
-        "stoop"
+        "stoop",
+        "slouch"
       ]
     },
     {
@@ -4975,7 +4979,7 @@
     },
     {
       "title": "使い分け:留める・締める・包む・縫う",
-      "note": "fasten=留め具をカチッとかけて固定する ／ tighten=ぎゅっと締めてすきまをなくす ／ loosen=締めつけをゆるめてすきまを作る ／ wrap=ぐるりと巻いてすっぽり包む ／ knot=ひもが絡んでできたかたい結び目 ／ pin=細い針を1点にさして留める ／ hook=曲がった先に引っかけてつるす ／ sew=針と糸で布を縫い合わせる(sewn) ／ stitch=ひと針ずつの縫い目 ／ weave=縦糸に横糸を交互にくぐらせて織る(wove, woven) ／ slacken=ぴんと張ったものがだらりとゆるむ(速度・勢いも落ちる)",
+      "note": "fasten=留め具をカチッとかけて固定する ／ tighten=ぎゅっと締めてすきまをなくす ／ loosen=締めつけをゆるめてすきまを作る ／ wrap=ぐるりと巻いてすっぽり包む ／ knot=ひもが絡んでできたかたい結び目 ／ pin=細い針を1点にさして留める ／ hook=曲がった先に引っかけてつるす ／ sew=針と糸で布を縫い合わせる(sewn) ／ stitch=ひと針ずつの縫い目 ／ weave=縦糸に横糸を交互にくぐらせて織る(wove, woven) ／ slacken=ぴんと張ったものがだらりとゆるむ(速度・勢いも落ちる) ／ tuck=端をすき間にぐいっと押しこんでおさめる(tucked away) ／ drape=布をふわっとかけてやわらかくたらす",
       "words": [
         "fasten",
         "tighten",
@@ -4987,7 +4991,9 @@
         "sew",
         "stitch",
         "weave",
-        "slacken"
+        "slacken",
+        "tuck",
+        "drape"
       ]
     },
     {
@@ -5076,7 +5082,7 @@
     },
     {
       "title": "使い分け:苦しめる・つきまとう",
-      "note": "oppress=上から重くのしかかって人々の自由を奪う ／ persecute=目をつけた相手を(信仰・人種で)どこまでも追い回す ／ harass=何度も小さくつついてしつこく嫌がらせをする ／ torment=ねじ上げるように長く激しく苦しめる ／ afflict=病気・災いが打ちつけて苦しめる(主語は病気など) ／ plague=問題が次々とわいてしつこく悩ませる ／ haunt=記憶・幽霊が何度も戻ってきてつきまとう",
+      "note": "oppress=上から重くのしかかって人々の自由を奪う ／ persecute=目をつけた相手を(信仰・人種で)どこまでも追い回す ／ harass=何度も小さくつついてしつこく嫌がらせをする ／ torment=ねじ上げるように長く激しく苦しめる ／ afflict=病気・災いが打ちつけて苦しめる(主語は病気など) ／ plague=問題が次々とわいてしつこく悩ませる ／ haunt=記憶・幽霊が何度も戻ってきてつきまとう ／ pester=小さな頼みを何度もくり返してうるさくせがむ(悪意はない) ／ badger=相手が折れるまで食い下がって迫る(badger A into doing) ／ hassle=手間とごたごたでうんざりさせる・面倒(hassle-free)",
       "words": [
         "oppress",
         "persecute",
@@ -5084,7 +5090,10 @@
         "torment",
         "afflict",
         "plague",
-        "haunt"
+        "haunt",
+        "pester",
+        "badger",
+        "hassle"
       ]
     },
     {

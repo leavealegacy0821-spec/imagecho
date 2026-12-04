@@ -1,0 +1,98 @@
+{
+  "word": "tuck",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/tʌk/",
+  "core_image": {
+    "text": "端を、すき間にぐいっと押しこんでおさめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"104\" width=\"150\" height=\"20\"/><line x1=\"44\" y1=\"124\" x2=\"44\" y2=\"140\"/><line x1=\"186\" y1=\"124\" x2=\"186\" y2=\"140\"/><polyline points=\"36,100 190,100 200,108 200,118 186,118\"/><line x1=\"224\" y1=\"118\" x2=\"204\" y2=\"118\"/><polyline points=\"211,121.8 204,118 211,114.2\"/></g><text x=\"110\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">押しこむ</text></svg>"
+  },
+  "etymology": "古英語 tucian(引っぱる・ひだを寄せる) → 端をすき間にぐいっと押しこむ → tuck in=(シャツを)入れる・(子どもに)毛布をかけてやる/tuck away=しまいこむ・奥にひっそりある",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to push the edge of something into a narrow space to make it neat or hold it in place; to put something in a safe or hidden place."
+    }
+  ],
+  "cautions": [
+    "tuck A in / into B=Aの端をBに入れこむ(シャツをズボンに・毛布をベッドに)",
+    "tuck A in / up=(子どもを)毛布でくるんで寝かせる",
+    "be tucked away=人目につかない所にひっそりある(be hidden に近い)",
+    "tuck in / into A=(口語)Aをもりもり食べ始める"
+  ],
+  "patterns": [
+    {
+      "form": "tuck A into B",
+      "meaning": "AをBに押しこむ"
+    },
+    {
+      "form": "tuck in one's shirt",
+      "meaning": "シャツを中に入れる"
+    },
+    {
+      "form": "tuck A in",
+      "meaning": "Aを毛布でくるんで寝かせる"
+    },
+    {
+      "form": "be tucked away",
+      "meaning": "奥まった所にある"
+    },
+    {
+      "form": "tuck A under one's arm",
+      "meaning": "Aをわきにはさむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "シャツ",
+      "en": "Tuck your shirt in before the ceremony starts.",
+      "ja": "式が始まる前にシャツを中に入れなさい。"
+    },
+    {
+      "source": "original",
+      "label": "寝かしつける",
+      "en": "She tucked her daughter in and turned off the light.",
+      "ja": "彼女は娘に毛布をかけてやり、明かりを消した。"
+    },
+    {
+      "source": "original",
+      "label": "わきにはさむ",
+      "en": "He walked in with a newspaper tucked under his arm.",
+      "ja": "彼は新聞をわきにはさんで入ってきた。"
+    },
+    {
+      "source": "original",
+      "label": "奥にある",
+      "en": "The café is tucked away in a quiet side street.",
+      "ja": "そのカフェは静かな裏通りにひっそりとある。"
+    },
+    {
+      "source": "original",
+      "label": "しまう",
+      "en": "I tucked the letter into my pocket.",
+      "ja": "私は手紙をポケットにしまいこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "wrap との差",
+      "en": "Wrap the baby in a blanket and tuck the ends under her.",
+      "ja": "赤ちゃんを毛布でくるみ、端を下に押しこみなさい。"
+    }
+  ],
+  "check_points": [
+    "be tucked away の意味を言えるか",
+    "tuck A in(寝かしつける)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "描写文の tucked away(ひっそりある)、tuck in の動作で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3404
+    }
+  ]
+}
