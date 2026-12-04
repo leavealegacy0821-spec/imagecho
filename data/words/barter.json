@@ -1,0 +1,99 @@
+{
+  "word": "barter",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈbɑːrtər/",
+  "core_image": {
+    "text": "お金を使わず、物と物をじかに取りかえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"72\" y2=\"96\"/><line x1=\"190\" y1=\"74\" x2=\"168\" y2=\"96\"/><circle cx=\"80\" cy=\"100\" r=\"8\"/><rect x=\"152\" y=\"92\" width=\"16\" height=\"16\"/><line x1=\"98\" y1=\"86\" x2=\"138\" y2=\"86\"/><polyline points=\"131,82.2 138,86 131,89.8\"/><line x1=\"138\" y1=\"114\" x2=\"98\" y2=\"114\"/><polyline points=\"105,117.8 98,114 105,110.2\"/></g><text x=\"118\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">物と物</text></svg>"
+  },
+  "etymology": "古フランス語 barater(取引する・だます) → お金を使わない物々交換 → 物と物を取りかえる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to exchange goods or services for other goods or services without using money."
+    },
+    {
+      "pos": "名詞",
+      "text": "the system of exchanging goods or services without using money."
+    }
+  ],
+  "cautions": [
+    "barter A for B=AをBと物々交換する(for で「〜と引きかえに」)",
+    "名詞 barter=物々交換(数えない:the barter system)",
+    "exchange=取りかえる(広い)/trade=売り買い・交換/barter=お金なしの物々交換",
+    "barter with A=Aと物々交換する"
+  ],
+  "patterns": [
+    {
+      "form": "barter A for B",
+      "meaning": "AをBと交換する"
+    },
+    {
+      "form": "barter with A",
+      "meaning": "Aと物々交換する"
+    },
+    {
+      "form": "the barter system",
+      "meaning": "物々交換の制度"
+    },
+    {
+      "form": "by barter",
+      "meaning": "物々交換で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "barter A for B",
+      "en": "The farmers bartered rice for salt.",
+      "ja": "農民たちは米を塩と物々交換した。"
+    },
+    {
+      "source": "original",
+      "label": "barter with",
+      "en": "Early traders bartered with local people for furs.",
+      "ja": "初期の商人は地元の人々と物々交換して毛皮を手に入れた。"
+    },
+    {
+      "source": "original",
+      "label": "the barter system",
+      "en": "Before money existed, people relied on the barter system.",
+      "ja": "お金ができる前、人々は物々交換の制度に頼っていた。"
+    },
+    {
+      "source": "original",
+      "label": "by barter",
+      "en": "In the village, goods were obtained by barter.",
+      "ja": "その村では品物は物々交換で手に入れていた。"
+    },
+    {
+      "source": "original",
+      "label": "サービス",
+      "en": "She bartered her piano lessons for free haircuts.",
+      "ja": "彼女はピアノのレッスンと引きかえに散髪をただでしてもらった。"
+    },
+    {
+      "source": "original",
+      "label": "trade との差",
+      "en": "Today we trade with money, but long ago people bartered.",
+      "ja": "今はお金で取引するが、昔の人々は物々交換をした。"
+    }
+  ],
+  "check_points": [
+    "barter A for B の for を言えるか",
+    "barter と trade のちがい(お金の有無)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "お金の歴史・経済の長文で barter system が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3397
+    }
+  ]
+}

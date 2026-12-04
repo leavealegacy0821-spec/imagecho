@@ -1,0 +1,98 @@
+{
+  "word": "wheeze",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/wiːz/",
+  "core_image": {
+    "text": "せまくなった気管を、ヒューヒュー鳴らして息をする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><polyline points=\"90,74 104,82 94,90\"/><line x1=\"90\" y1=\"74\" x2=\"76\" y2=\"98\"/><path d=\"M104 52 Q112 46 120 52 Q128 58 136 52 Q144 46 152 52\"/></g><text x=\"186\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ヒューヒュー</text></svg>"
+  },
+  "etymology": "古ノルド語 hvæsa(シューと音を出す) → 気管が狭くなってヒューヒュー・ゼイゼイ音がする → ゼイゼイいいながら言う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to breathe with difficulty, making a whistling sound in the chest; to say something while breathing like this."
+    },
+    {
+      "pos": "名詞",
+      "text": "a whistling sound made when breathing with difficulty."
+    }
+  ],
+  "cautions": [
+    "wheeze=気管がせまくてヒューヒュー音を立てる(ぜんそく・かぜ)/pant=走ったあとハアハア短い息/gasp=はっと息をのむ・あえぐ",
+    "後ろに発言を置いて「ゼイゼイいいながら言う」(“Wait,” he wheezed.)",
+    "名詞 a wheeze=ゼイゼイいう音",
+    "喘息 asthma の症状として医療の話で出る"
+  ],
+  "patterns": [
+    {
+      "form": "wheeze",
+      "meaning": "ヒューヒュー息をする"
+    },
+    {
+      "form": "“…,” A wheezed",
+      "meaning": "ゼイゼイ言った"
+    },
+    {
+      "form": "a wheeze",
+      "meaning": "ゼイゼイいう音"
+    },
+    {
+      "form": "wheezy",
+      "meaning": "ゼイゼイいう"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ぜんそく",
+      "en": "The child with asthma began to wheeze at night.",
+      "ja": "ぜんそくのある子は夜にゼイゼイし始めた。"
+    },
+    {
+      "source": "original",
+      "label": "かぜ",
+      "en": "His cold made him cough and wheeze for days.",
+      "ja": "かぜで彼は何日もせきをしてゼイゼイいった。"
+    },
+    {
+      "source": "original",
+      "label": "ゼイゼイ言う",
+      "en": "“Give me a minute,” the old man wheezed.",
+      "ja": "「ちょっと待ってくれ」と老人はゼイゼイしながら言った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The doctor listened for a wheeze in her chest.",
+      "ja": "医者は彼女の胸のゼイゼイ音を聴いた。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "The old engine wheezed and then stopped.",
+      "ja": "古いエンジンはぜいぜい音を立てて止まった。"
+    },
+    {
+      "source": "original",
+      "label": "pant との差",
+      "en": "After the run she was panting, but her friend was wheezing badly.",
+      "ja": "走ったあと彼女はハアハアしていたが、友達はひどくゼイゼイしていた。"
+    }
+  ],
+  "check_points": [
+    "wheeze と pant の息のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "健康・医療の長文や物語の描写で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3394
+    }
+  ]
+}

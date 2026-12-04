@@ -1,0 +1,94 @@
+{
+  "word": "guzzle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɡʌzl/",
+  "core_image": {
+    "text": "大量の飲み物を、のどへ一気に流しこみ続ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><polygon points=\"94,48 140,24 148,38 102,62\"/><line x1=\"140\" y1=\"24\" x2=\"152\" y2=\"18\"/><line x1=\"148\" y1=\"38\" x2=\"158\" y2=\"32\"/><line x1=\"80\" y1=\"74\" x2=\"124\" y2=\"46\"/><line x1=\"80\" y1=\"74\" x2=\"66\" y2=\"98\"/></g><text x=\"180\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ごくごく</text></svg>"
+  },
+  "etymology": "「のど」を表す古い語から(はっきりしない) → のどへどんどん流しこむ → (車が)燃料をがぶ飲みする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to drink something quickly and in large amounts; (of a vehicle) to use a lot of fuel."
+    }
+  ],
+  "cautions": [
+    "guzzle=大量に何度もがぶ飲みする(よくないニュアンス)/gulp=ごくりと一口で飲みこむ/sip=少しずつ",
+    "車が主語:This car guzzles gas.=この車は燃費が悪い",
+    "gas-guzzler=燃費の悪い車(環境問題の長文で出る)",
+    "食べ物にも使えるが、ふつうは飲み物(ビール・ジュース・水)"
+  ],
+  "patterns": [
+    {
+      "form": "guzzle A",
+      "meaning": "Aをがぶ飲みする"
+    },
+    {
+      "form": "guzzle gas / fuel",
+      "meaning": "燃料を食う"
+    },
+    {
+      "form": "gas-guzzler",
+      "meaning": "燃費の悪い車"
+    },
+    {
+      "form": "guzzle down A",
+      "meaning": "Aを一気に流しこむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "がぶ飲み",
+      "en": "After the race, he guzzled two bottles of water.",
+      "ja": "レースのあと彼は水を2本がぶ飲みした。"
+    },
+    {
+      "source": "original",
+      "label": "guzzle down",
+      "en": "The thirsty kids guzzled down their juice.",
+      "ja": "のどの渇いた子どもたちはジュースを一気に飲み干した。"
+    },
+    {
+      "source": "original",
+      "label": "車(燃料)",
+      "en": "Old trucks guzzle huge amounts of fuel.",
+      "ja": "古いトラックは大量の燃料を食う。"
+    },
+    {
+      "source": "original",
+      "label": "gas-guzzler",
+      "en": "Many people are replacing their gas-guzzlers with electric cars.",
+      "ja": "多くの人が燃費の悪い車を電気自動車に買い替えている。"
+    },
+    {
+      "source": "original",
+      "label": "よくない感じ",
+      "en": "He spent the whole party guzzling soda.",
+      "ja": "彼はパーティーの間ずっと炭酸飲料をがぶ飲みしていた。"
+    },
+    {
+      "source": "original",
+      "label": "gulp との差",
+      "en": "She gulped her medicine, then guzzled a glass of milk.",
+      "ja": "彼女は薬をごくりと飲み、それから牛乳を一杯がぶ飲みした。"
+    }
+  ],
+  "check_points": [
+    "guzzle が車(燃料)にも使えると言えるか",
+    "gas-guzzler の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境問題の長文で gas-guzzler / guzzle fuel が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3392
+    }
+  ]
+}

@@ -2669,13 +2669,15 @@
     },
     {
       "title": "使い分け:話し合う",
-      "note": "discuss=話し合う(他動詞) ／ debate=賛成と反対がことばを打ち合う ／ argue=理由を挙げて主張する・口論する ／ negotiate=条件を出し合って歩み寄る ／ consult=意見を求めて相談する",
+      "note": "discuss=話し合う(他動詞) ／ debate=賛成と反対がことばを打ち合う ／ argue=理由を挙げて主張する・口論する ／ negotiate=条件を出し合って歩み寄る ／ consult=意見を求めて相談する ／ bargain=押し合って得な取り決めをする(名詞:お買い得・取引) ／ haggle=少しでも安くとねばって値切り合う",
       "words": [
         "discuss",
         "debate",
         "argue",
         "negotiate",
-        "consult"
+        "consult",
+        "bargain",
+        "haggle"
       ]
     },
     {
@@ -3527,7 +3529,7 @@
     },
     {
       "title": "使い分け:食べる・飲む",
-      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on)",
+      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も)",
       "words": [
         "eat",
         "bite",
@@ -3540,7 +3542,12 @@
         "sip",
         "gulp",
         "swallow",
-        "gorge"
+        "gorge",
+        "gnaw",
+        "munch",
+        "gobble",
+        "slurp",
+        "guzzle"
       ]
     },
     {
@@ -4034,7 +4041,7 @@
     },
     {
       "title": "使い分け:商売・経済",
-      "note": "economy=家のやりくりのようにお金と物を回すしくみ(economic ／ economical) ／ business=いそがしく手がける商売・仕事・会社 ／ trade=物とお金をやりとりする貿易・取引 ／ commerce=社会全体の商業(堅い) ／ market=売り手と買い手が集まる取引の場・市場 ／ export=港から外へ運び出す輸出 ／ import=国の中へ運び入れる輸入",
+      "note": "economy=家のやりくりのようにお金と物を回すしくみ(economic ／ economical) ／ business=いそがしく手がける商売・仕事・会社 ／ trade=物とお金をやりとりする貿易・取引 ／ commerce=社会全体の商業(堅い) ／ market=売り手と買い手が集まる取引の場・市場 ／ export=港から外へ運び出す輸出 ／ import=国の中へ運び入れる輸入 ／ barter=お金を使わず物と物をじかに取りかえる",
       "words": [
         "economy",
         "business",
@@ -4042,7 +4049,8 @@
         "commerce",
         "market",
         "export",
-        "import"
+        "import",
+        "barter"
       ]
     },
     {
@@ -4755,14 +4763,16 @@
     },
     {
       "title": "使い分け:息・汗・せき",
-      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける",
+      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする",
       "words": [
         "breath",
         "breathe",
         "inhale",
         "exhale",
         "gasp",
-        "pant"
+        "pant",
+        "choke",
+        "wheeze"
       ]
     },
     {
