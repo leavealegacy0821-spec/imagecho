@@ -1,0 +1,99 @@
+{
+  "word": "scorch",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/skɔːrtʃ/",
+  "core_image": {
+    "text": "強い熱が表面を焼いて、茶色くこがす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"108\" width=\"180\" height=\"14\"/><polygon points=\"70,104 160,104 176,82 100,82\"/><path d=\"M110 82 Q118 60 150 64 L160 82\"/><ellipse cx=\"120\" cy=\"115\" rx=\"26\" ry=\"3\"/><path d=\"M60 60 Q66 50 60 40 Q54 30 60 20\"/><path d=\"M190 60 Q196 50 190 40 Q184 30 190 20\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こげる</text></svg>"
+  },
+  "etymology": "(由来ははっきりしない。古い北欧の語「ちぢむ」と関係か) → 強い熱で表面を焼いてこがす → 日照りが草木を枯らす(scorched earth) → scorching=焼けつくように暑い",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to burn the surface of something so that it changes color; (of hot weather) to make plants dry and brown."
+    },
+    {
+      "pos": "名詞",
+      "text": "a mark on a surface made by burning."
+    }
+  ],
+  "cautions": [
+    "scorch=表面だけが熱でこげて茶色くなる(中まで燃えつきるのは burn)",
+    "scorching (hot)=焼けつくように暑い(boiling hot と同じ「とても暑い」)",
+    "the scorched grass / scorched earth=日照りで焼けた草・焦土",
+    "singe=毛や端がちりっと焼ける/scald=熱い液体・湯気でやけどする/scorch=表面をこがす"
+  ],
+  "patterns": [
+    {
+      "form": "scorch A",
+      "meaning": "Aの表面をこがす"
+    },
+    {
+      "form": "a scorch mark",
+      "meaning": "こげ跡"
+    },
+    {
+      "form": "scorching (hot)",
+      "meaning": "焼けつくように暑い"
+    },
+    {
+      "form": "scorched",
+      "meaning": "こげた・日照りで焼けた"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "こがす",
+      "en": "I scorched my shirt with the iron.",
+      "ja": "アイロンでシャツをこがしてしまった。"
+    },
+    {
+      "source": "original",
+      "label": "こげ跡",
+      "en": "There was a scorch mark on the table where the hot pan had been.",
+      "ja": "熱いなべを置いた所のテーブルにこげ跡があった。"
+    },
+    {
+      "source": "original",
+      "label": "暑い",
+      "en": "It was a scorching day, so we stayed indoors.",
+      "ja": "焼けつくように暑い日だったので、私たちは家の中にいた。"
+    },
+    {
+      "source": "original",
+      "label": "日照り",
+      "en": "The summer sun scorched the fields.",
+      "ja": "夏の日ざしで畑の作物が焼けた。"
+    },
+    {
+      "source": "original",
+      "label": "火事",
+      "en": "The fire scorched the walls but did not reach the roof.",
+      "ja": "火事で壁はこげたが、屋根までは届かなかった。"
+    },
+    {
+      "source": "original",
+      "label": "burn との差",
+      "en": "The toast was only scorched on one side, not completely burned.",
+      "ja": "トーストは片面がこげただけで、まる焦げではなかった。"
+    }
+  ],
+  "check_points": [
+    "scorching hot の意味を言えるか",
+    "scorch と burn のちがい(表面だけ)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "描写文の scorching(焼けつくように暑い)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3408
+    }
+  ]
+}

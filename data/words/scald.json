@@ -1,0 +1,99 @@
+{
+  "word": "scald",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/skɔːld/",
+  "core_image": {
+    "text": "熱い湯や湯気が、肌をやけどさせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M60 40 L120 40 L130 70 L50 70 Z\"/><line x1=\"130\" y1=\"50\" x2=\"160\" y2=\"60\"/><path d=\"M60 40 Q90 20 120 40\"/><path d=\"M160 60 Q166 80 168 100\"/><path d=\"M164 64 Q174 84 176 100\"/><polyline points=\"150,112 190,112 196,118 190,124 150,124\"/><path d=\"M200 70 Q206 60 200 50\"/><path d=\"M212 74 Q218 64 212 54\"/></g><text x=\"60\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あつっ</text></svg>"
+  },
+  "etymology": "ラテン語 excaldare(ex=すっかり + calidus=熱い) → 熱い湯で洗う → 熱い液体・湯気でやけどさせる → 牛乳を沸騰直前まで温める",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to burn the skin with very hot liquid or steam; to heat milk until it is almost boiling."
+    },
+    {
+      "pos": "名詞",
+      "text": "a burn caused by very hot liquid or steam."
+    }
+  ],
+  "cautions": [
+    "scald=熱い湯・油・湯気など「液体・気体」によるやけど/burn=火や熱い物にふれてのやけど(広い)",
+    "scald oneself / scald one's hand=やけどする(自分で)",
+    "scalding (hot)=やけどするほど熱い(液体に使う)",
+    "scorch・singe は物をこがす、scald は肌をやけどさせる"
+  ],
+  "patterns": [
+    {
+      "form": "scald A",
+      "meaning": "Aをやけどさせる"
+    },
+    {
+      "form": "scald oneself",
+      "meaning": "(熱湯で)やけどする"
+    },
+    {
+      "form": "scalding (hot)",
+      "meaning": "やけどするほど熱い"
+    },
+    {
+      "form": "a scald",
+      "meaning": "(熱湯の)やけど"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "湯",
+      "en": "I scalded my hand with boiling water.",
+      "ja": "熱湯で手をやけどした。"
+    },
+    {
+      "source": "original",
+      "label": "湯気",
+      "en": "Be careful — the steam can scald you.",
+      "ja": "気をつけて。湯気でやけどすることがあるよ。"
+    },
+    {
+      "source": "original",
+      "label": "scalding hot",
+      "en": "The coffee was scalding hot, so I waited.",
+      "ja": "コーヒーがやけどするほど熱かったので、私は待った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The nurse treated the child's scald with cold water.",
+      "ja": "看護師は子どものやけどを冷たい水で手当てした。"
+    },
+    {
+      "source": "original",
+      "label": "牛乳",
+      "en": "Scald the milk before adding it to the eggs.",
+      "ja": "牛乳を沸騰直前まで温めてから卵に加えなさい。"
+    },
+    {
+      "source": "original",
+      "label": "burn との差",
+      "en": "He burned his finger on the stove and scalded his tongue on the hot soup.",
+      "ja": "彼はこんろで指をやけどし、熱いスープで舌をやけどした。"
+    }
+  ],
+  "check_points": [
+    "scald と burn のちがい(熱い液体・湯気)を言えるか",
+    "scalding hot の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "説明文(安全・料理)で scald / scalding が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3410
+    }
+  ]
+}

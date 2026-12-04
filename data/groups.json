@@ -3555,7 +3555,7 @@
     },
     {
       "title": "使い分け:眠る・起きる",
-      "note": "sleep=目を閉じて意識を休ませる(動作) ／ asleep=眠っている状態(補語だけ) ／ nap=昼間に少しだけひと眠り ／ doze=いつのまにかうとうと ／ yawn=眠さ・退屈で大口を開ける ／ snore=眠りながらいびき ／ dream=眠りや心の中に見る映像 ／ wake=眠りからぱっと目を覚ます(woke) ／ awake=目が覚めている状態(補語だけ) ／ get up=起き上がる",
+      "note": "sleep=目を閉じて意識を休ませる(動作) ／ asleep=眠っている状態(補語だけ) ／ nap=昼間に少しだけひと眠り ／ doze=いつのまにかうとうと ／ yawn=眠さ・退屈で大口を開ける ／ snore=眠りながらいびき ／ dream=眠りや心の中に見る映像 ／ wake=眠りからぱっと目を覚ます(woke) ／ awake=目が覚めている状態(補語だけ) ／ get up=起き上がる ／ slumber=(文語)深く静かにやすらかに眠る(doze はうとうと) ／ lounge=眠らずに体の力を抜いてだらりとくつろぐ(lounge around=ごろごろ)",
       "words": [
         "sleep",
         "asleep",
@@ -3565,7 +3565,9 @@
         "snore",
         "dream",
         "wake",
-        "awake"
+        "awake",
+        "slumber",
+        "lounge"
       ]
     },
     {
@@ -4285,6 +4287,15 @@
       ]
     },
     {
+      "title": "使い分け:顔が赤くなる・青ざめる",
+      "note": "blush=恥ずかしさ・照れでほおがぽっと赤くなる ／ flush=怒り・熱・運動で血がどっと上り顔がかっと赤くなる(flush the toilet=水を流す) ／ pale=血の気が引いて色がうすい(turn pale=青ざめる)",
+      "words": [
+        "blush",
+        "flush",
+        "pale"
+      ]
+    },
+    {
       "title": "使い分け:ひるむ・身をすくめる",
       "note": "flinch=向かってくるものに体がびくっと引ける(without flinching=ひるまずに) ／ wince=痛み・いやなことに顔がぎゅっとゆがむ ／ cringe=はずかしさ・恐れで身を縮める・いたたまれない ／ recoil=ぎょっとしてうしろへぱっと身を引く・ばねのようにはね返る ／ cower=恐怖で縮こまったまま小さくなっている",
       "words": [
@@ -4684,7 +4695,7 @@
     },
     {
       "title": "使い分け:震える",
-      "note": "tremble=怖さ・興奮で体や声が小刻みにふるえ続ける ／ shiver=寒さで体がぶるぶるふるえる ／ shudder=ぞっとして一瞬ぶるっと身ぶるい ／ quiver=唇・葉などがかすかにぴくぴく ／ quake=大地・建物がぐらぐら大きくゆれる ／ shake=左右・上下にゆさぶる(いちばん広い) ／ vibrate=機械・音がこまかく規則正しく振動する",
+      "note": "tremble=怖さ・興奮で体や声が小刻みにふるえ続ける ／ shiver=寒さで体がぶるぶるふるえる ／ shudder=ぞっとして一瞬ぶるっと身ぶるい ／ quiver=唇・葉などがかすかにぴくぴく ／ quake=大地・建物がぐらぐら大きくゆれる ／ shake=左右・上下にゆさぶる(いちばん広い) ／ vibrate=機械・音がこまかく規則正しく振動する ／ fidget=落ち着かず手足をもぞもぞ動かしつづける(fidget with=いじくる) ／ twitch=筋肉が勝手にぴくっと小さく動く",
       "words": [
         "tremble",
         "shiver",
@@ -4692,7 +4703,9 @@
         "quiver",
         "quake",
         "shake",
-        "vibrate"
+        "vibrate",
+        "fidget",
+        "twitch"
       ]
     },
     {
@@ -4953,7 +4966,7 @@
     },
     {
       "title": "使い分け:燃える・火を消す",
-      "note": "burn=火がついて燃えながら形が減っていく ／ flame=ゆらゆら立ちのぼる目に見える炎 ／ ignite=最初の火をつけて燃え始めさせる(論争に火をつける) ／ spark=パッと飛ぶ小さな火花(大きなことのきっかけ) ／ smoke=燃えたあとにもくもく立ちのぼる煙 ／ extinguish=燃えている火を押さえこんで消す(=put out) ／ kindle=小さな火をつけて燃え上がらせる(興味も) ／ smolder=炎を上げずに煙を出してじわじわくすぶる(怒り・対立も) ／ quench=水で火やのどのかわきをしずめきる(quench one’s thirst) ／ douse=水をざぶっと浴びせて一気に火を消す(douse A with B)",
+      "note": "burn=火がついて燃えながら形が減っていく ／ flame=ゆらゆら立ちのぼる目に見える炎 ／ ignite=最初の火をつけて燃え始めさせる(論争に火をつける) ／ spark=パッと飛ぶ小さな火花(大きなことのきっかけ) ／ smoke=燃えたあとにもくもく立ちのぼる煙 ／ extinguish=燃えている火を押さえこんで消す(=put out) ／ kindle=小さな火をつけて燃え上がらせる(興味も) ／ smolder=炎を上げずに煙を出してじわじわくすぶる(怒り・対立も) ／ quench=水で火やのどのかわきをしずめきる(quench one’s thirst) ／ douse=水をざぶっと浴びせて一気に火を消す(douse A with B) ／ scorch=強い熱で表面を茶色くこがす(scorching=焼けつくように暑い) ／ singe=炎がかすめて毛や端だけちりっと焼く ／ scald=熱い湯・湯気で肌をやけどさせる(火なら burn) ／ sizzle=熱い油の上でジューッと音を立てて焼ける",
       "words": [
         "burn",
         "flame",
@@ -4964,7 +4977,11 @@
         "kindle",
         "smolder",
         "quench",
-        "douse"
+        "douse",
+        "scorch",
+        "singe",
+        "scald",
+        "sizzle"
       ]
     },
     {

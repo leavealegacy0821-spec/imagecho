@@ -1,0 +1,103 @@
+{
+  "word": "blush",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/blʌʃ/",
+  "core_image": {
+    "text": "恥ずかしさで、ほおがぽっと赤くなる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"110\" cy=\"80\" r=\"44\"/><path d=\"M92 70 Q98 64 104 70\"/><path d=\"M116 70 Q122 64 128 70\"/><path d=\"M100 102 Q110 108 120 102\"/><line x1=\"80\" y1=\"90\" x2=\"86\" y2=\"84\"/><line x1=\"86\" y1=\"92\" x2=\"92\" y2=\"86\"/><line x1=\"92\" y1=\"94\" x2=\"98\" y2=\"88\"/><line x1=\"122\" y1=\"88\" x2=\"128\" y2=\"94\"/><line x1=\"128\" y1=\"86\" x2=\"134\" y2=\"92\"/><line x1=\"134\" y1=\"84\" x2=\"140\" y2=\"90\"/><path d=\"M164 50 Q170 40 164 30\"/><path d=\"M176 54 Q182 44 176 34\"/></g><text x=\"200\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぽっ</text></svg>"
+  },
+  "etymology": "古英語 blyscan(赤く光る) → 恥ずかしさ・照れで顔がぽっと赤くなる → blush at A=Aに顔を赤らめる/(化粧品の)ほお紅",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to become red in the face because you are embarrassed or shy."
+    },
+    {
+      "pos": "名詞",
+      "text": "the red color that appears on your face when you are embarrassed; powder for the cheeks."
+    }
+  ],
+  "cautions": [
+    "blush=恥ずかしさ・照れ・はにかみで顔が赤くなる(気持ちが原因)",
+    "flush=怒り・熱・運動・お酒など気持ち以外でも顔が赤くなる(血がどっと上る)",
+    "blush at A / blush with A=Aに・A(恥ずかしさ)で顔を赤らめる",
+    "反対は turn pale=青ざめる(恐怖・病気)"
+  ],
+  "patterns": [
+    {
+      "form": "blush",
+      "meaning": "顔を赤らめる"
+    },
+    {
+      "form": "blush at A",
+      "meaning": "Aに顔を赤らめる"
+    },
+    {
+      "form": "blush with embarrassment",
+      "meaning": "恥ずかしさで赤くなる"
+    },
+    {
+      "form": "blush red",
+      "meaning": "真っ赤になる"
+    },
+    {
+      "form": "without a blush",
+      "meaning": "恥ずかしげもなく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "照れる",
+      "en": "She blushed when he praised her drawing.",
+      "ja": "彼にほめられて彼女は顔を赤らめた。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "The boy blushed with embarrassment.",
+      "ja": "少年は恥ずかしさで赤くなった。"
+    },
+    {
+      "source": "original",
+      "label": "at",
+      "en": "He blushed at the memory of his mistake.",
+      "ja": "彼は自分の失敗を思い出して顔を赤らめた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A faint blush spread across her cheeks.",
+      "ja": "ほんのりとした赤みが彼女のほおに広がった。"
+    },
+    {
+      "source": "original",
+      "label": "ほお紅",
+      "en": "She put on a little blush before the party.",
+      "ja": "彼女はパーティーの前に少しほお紅をつけた。"
+    },
+    {
+      "source": "original",
+      "label": "flush との差",
+      "en": "She blushed at the compliment, while he flushed with anger.",
+      "ja": "彼女はほめ言葉に頬を染め、彼は怒りで顔を真っ赤にした。"
+    }
+  ],
+  "check_points": [
+    "blush と flush のちがい(照れ/怒り・熱など)を言えるか",
+    "blush with embarrassment を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "物語文の心情描写で出る。flush・turn pale との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3416
+    }
+  ]
+}
