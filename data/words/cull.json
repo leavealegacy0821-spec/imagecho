@@ -1,0 +1,99 @@
+{
+  "word": "cull",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/kʌl/",
+  "core_image": {
+    "text": "群れの中から、選んで抜き取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"120\" r=\"8\"/><circle cx=\"64\" cy=\"120\" r=\"8\"/><circle cx=\"88\" cy=\"120\" r=\"8\"/><circle cx=\"52\" cy=\"100\" r=\"8\"/><circle cx=\"76\" cy=\"100\" r=\"8\"/><circle cx=\"64\" cy=\"80\" r=\"8\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"140\" y2=\"66\"/><line x1=\"170\" y1=\"80\" x2=\"190\" y2=\"96\"/><circle cx=\"134\" cy=\"62\" r=\"8\"/><line x1=\"96\" y1=\"90\" x2=\"124\" y2=\"70\"/><polyline points=\"116.1,71 124,70 120.5,77.2\"/></g><text x=\"64\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">群れから</text><text x=\"140\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">抜き出す</text></svg>"
+  },
+  "etymology": "ラテン語 colligere(集める。collect と同じ根) → 選んで集める → 選び出す/(数を減らすため)間引く・駆除する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to choose things from a large group; to kill some animals in a group to reduce their number."
+    },
+    {
+      "pos": "名詞",
+      "text": "the killing of some animals to reduce their number."
+    }
+  ],
+  "cautions": [
+    "2つの意味:cull A from B=Bから(良いものを)選び出す/動物を間引く・駆除する",
+    "動物の場合は「数を減らすために殺す」こと。ニュースで a deer cull(シカの駆除)のように出る",
+    "select=ふつうに選ぶ/cull=多数の中から抜き取る(残りとの区別が強い)",
+    "名詞でも使う:a cull=間引き・駆除"
+  ],
+  "patterns": [
+    {
+      "form": "cull A from B",
+      "meaning": "BからAを選び出す"
+    },
+    {
+      "form": "cull animals",
+      "meaning": "動物を間引く・駆除する"
+    },
+    {
+      "form": "a cull of A",
+      "meaning": "Aの駆除"
+    },
+    {
+      "form": "be culled from B",
+      "meaning": "Bから選ばれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "選び出す",
+      "en": "The examples were culled from hundreds of newspapers.",
+      "ja": "例は何百もの新聞から選び出された。"
+    },
+    {
+      "source": "original",
+      "label": "間引く",
+      "en": "The government decided to cull the deer population.",
+      "ja": "政府はシカの数を間引くことを決めた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Animal groups protested against the badger cull.",
+      "ja": "動物保護団体はアナグマの駆除に抗議した。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "She culled the best quotes from the interviews.",
+      "ja": "彼女はインタビューから最良の言葉を抜き出した。"
+    },
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "Thousands of chickens were culled to stop the disease.",
+      "ja": "病気を止めるため何千羽ものニワトリが処分された。"
+    },
+    {
+      "source": "original",
+      "label": "人員",
+      "en": "The company culled its weakest products.",
+      "ja": "その会社は最も売れない商品を整理した。"
+    }
+  ],
+  "check_points": [
+    "cull の2つの意味",
+    "cull A from B の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・動物の長文で「駆除する」の意味が出る。cull A from B=選び出す も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3509
+    }
+  ]
+}

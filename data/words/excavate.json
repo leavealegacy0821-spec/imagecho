@@ -1,0 +1,90 @@
+{
+  "word": "excavate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈekskəveɪt/",
+  "core_image": {
+    "text": "地面に穴を広げて、中のものを外へ出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"15\" y1=\"140\" x2=\"60\" y2=\"140\"/><polyline points=\"60,140 70,154 170,154 180,140\"/><circle cx=\"120\" cy=\"64\" r=\"10\"/><line x1=\"120\" y1=\"74\" x2=\"120\" y2=\"118\"/><line x1=\"120\" y1=\"118\" x2=\"110\" y2=\"152\"/><line x1=\"120\" y1=\"118\" x2=\"130\" y2=\"152\"/><line x1=\"120\" y1=\"86\" x2=\"100\" y2=\"98\"/><line x1=\"120\" y1=\"90\" x2=\"104\" y2=\"104\"/><line x1=\"98\" y1=\"96\" x2=\"82\" y2=\"146\"/><rect x=\"190\" y=\"124\" width=\"24\" height=\"12\"/><path d=\"M196 124 L200 116 L208 116 L212 124\"/></g><text x=\"56\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">計画的に</text><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大きく掘る</text></svg>"
+  },
+  "etymology": "ex(外へ) + cav(穴・空洞。cave=洞くつ と同じ根) → 穴をあけて外へ出す → 掘る・発掘する(遺跡・地面を大がかりに)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to dig a hole in the ground; to dig carefully to find ancient objects or buildings."
+    }
+  ],
+  "cautions": [
+    "遺跡の発掘や工事で地面を大がかりに掘るときの語(硬い語)",
+    "名詞 excavation=発掘・掘削(excavations=発掘現場)",
+    "目的語は「掘る場所」(excavate a site)にも「掘り出すもの」(excavate a temple)にもなる",
+    "unearth=埋もれていたものを掘り当てる・見つける/excavate=計画的に場所を掘り広げる"
+  ],
+  "patterns": [
+    {
+      "form": "excavate a site",
+      "meaning": "遺跡を発掘する"
+    },
+    {
+      "form": "excavate a hole / tunnel",
+      "meaning": "穴・トンネルを掘る"
+    },
+    {
+      "form": "excavation",
+      "meaning": "名 発掘・掘削"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "発掘",
+      "en": "The team spent ten years excavating the ancient city.",
+      "ja": "そのチームは10年かけて古代都市を発掘した。"
+    },
+    {
+      "source": "original",
+      "label": "掘る",
+      "en": "Machines excavated a huge hole for the new building.",
+      "ja": "機械が新しいビルのために巨大な穴を掘った。"
+    },
+    {
+      "source": "original",
+      "label": "出てきたもの",
+      "en": "The pots excavated from the site are 3,000 years old.",
+      "ja": "その遺跡から発掘されたつぼは3千年前のものだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Excavation of the tomb began last spring.",
+      "ja": "その墓の発掘は去年の春に始まった。"
+    },
+    {
+      "source": "original",
+      "label": "トンネル",
+      "en": "They excavated a tunnel under the river.",
+      "ja": "彼らは川の下にトンネルを掘った。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "While excavating the field, they found the bones of a dinosaur.",
+      "ja": "その畑を掘っていたとき、彼らは恐竜の骨を見つけた。"
+    }
+  ],
+  "check_points": [
+    "excavate の語源(cav)",
+    "名詞形"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "考古学の長文で定番。名詞 excavation とセットで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3511
+    }
+  ]
+}

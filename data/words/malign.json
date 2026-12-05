@@ -1,0 +1,99 @@
+{
+  "word": "malign",
+  "pos": [
+    "動詞",
+    "形容詞"
+  ],
+  "ipa": "/məˈlaɪn/",
+  "core_image": {
+    "text": "悪意を持って、人を悪く言いふらす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"74\" y2=\"68\"/><line x1=\"50\" y1=\"80\" x2=\"36\" y2=\"100\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"178\" y2=\"96\"/><line x1=\"190\" y1=\"74\" x2=\"202\" y2=\"96\"/><path d=\"M84 60 Q104 50 124 60\"/><path d=\"M90 74 Q110 64 130 74\"/><path d=\"M96 88 Q116 78 136 88\"/></g><text x=\"120\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">悪く言う</text><text x=\"120\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">悪意</text></svg>"
+  },
+  "etymology": "mal(悪い。malice・malfunction と同じ) + gn(生まれる) → 悪い性質の → (形)有害な/(動)悪く言う・中傷する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to say unpleasant and often untrue things about someone."
+    },
+    {
+      "pos": "形容詞",
+      "text": "harmful or evil."
+    }
+  ],
+  "cautions": [
+    "動詞は受け身でよく使う:be much maligned=さんざん悪く言われる(しかし実は悪くない、という含み)",
+    "形容詞 malign=有害な(a malign influence)。反対は benign",
+    "malignant=(腫瘍などが)悪性の、と区別する",
+    "slander=うそで名誉を傷つける(法律的)/malign=悪意をもって悪口を広める"
+  ],
+  "patterns": [
+    {
+      "form": "malign A",
+      "meaning": "Aを中傷する"
+    },
+    {
+      "form": "much-maligned A",
+      "meaning": "さんざん悪く言われてきたA"
+    },
+    {
+      "form": "a malign influence",
+      "meaning": "有害な影響"
+    },
+    {
+      "form": "malignant",
+      "meaning": "形 悪性の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "中傷",
+      "en": "He felt he had been unfairly maligned by the press.",
+      "ja": "彼はマスコミに不当に中傷されたと感じた。"
+    },
+    {
+      "source": "original",
+      "label": "much-maligned",
+      "en": "The much-maligned policy actually worked well.",
+      "ja": "さんざん悪く言われたその政策は、実はうまくいった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Social media can have a malign influence on young people.",
+      "ja": "SNSは若者に有害な影響を与えることがある。"
+    },
+    {
+      "source": "original",
+      "label": "悪口",
+      "en": "She maligned her former boss to everyone she met.",
+      "ja": "彼女は会う人みんなに元上司の悪口を言った。"
+    },
+    {
+      "source": "original",
+      "label": "見直し",
+      "en": "Insects are often maligned, but many are useful.",
+      "ja": "昆虫はよく悪者にされるが、役に立つものも多い。"
+    },
+    {
+      "source": "original",
+      "label": "benign",
+      "en": "Doctors were relieved to find the tumor was benign, not malignant.",
+      "ja": "医師たちは腫瘍が悪性でなく良性だとわかり安心した。"
+    }
+  ],
+  "check_points": [
+    "much-maligned の意味",
+    "malign / benign の反対関係"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "much-maligned の形や、mal-(悪い)の語源問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3516
+    }
+  ]
+}

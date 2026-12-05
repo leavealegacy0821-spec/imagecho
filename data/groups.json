@@ -298,10 +298,12 @@
     },
     {
       "title": "使い分け:分類する",
-      "note": "classify=基準にしたがって性質ごとに仕分ける(classify A as B / into B) ／ sort=ざっと種類ごとに分ける(sort A into B)",
+      "note": "classify=基準にしたがって性質ごとに仕分ける(classify A as B / into B) ／ sort=ざっと種類ごとに分ける(sort A into B) ／ winnow=風にあおって軽い不要物を飛ばし、良いものだけにしぼり込む ／ cull=群れの中から選んで抜き取る・間引く",
       "words": [
         "classify",
-        "sort"
+        "sort",
+        "winnow",
+        "cull"
       ]
     },
     {
@@ -714,13 +716,15 @@
     },
     {
       "title": "使い分け:満足させる",
-      "note": "satisfy=望みを満たす ／ content=(それで)満足している ／ fulfill=約束・条件を最後まで満たす ／ entertain=楽しませる ／ gratify=望みを満たしてありがたくうれしくさせる",
+      "note": "satisfy=望みを満たす ／ content=(それで)満足している ／ fulfill=約束・条件を最後まで満たす ／ entertain=楽しませる ／ gratify=望みを満たしてありがたくうれしくさせる ／ satiate=もう入らないほどいっぱいに満たす(飽きることも) ／ whet=刃をとぐように、食欲・興味をかき立てる(まだ満たさない)",
       "words": [
         "satisfy",
         "content",
         "fulfill",
         "entertain",
-        "gratify"
+        "gratify",
+        "satiate",
+        "whet"
       ]
     },
     {
@@ -1661,7 +1665,7 @@
     },
     {
       "title": "使い分け:傷つける・損なう",
-      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす",
+      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる",
       "words": [
         "hurt",
         "injure",
@@ -1675,7 +1679,8 @@
         "mar",
         "deface",
         "blemish",
-        "vandalize"
+        "vandalize",
+        "sabotage"
       ]
     },
     {
@@ -4838,13 +4843,15 @@
     },
     {
       "title": "使い分け:中傷する",
-      "note": "slander=うその悪口を口で言いふらす ／ libel=書いて・印刷して広めた中傷 ／ defame=名声(fame)をはぎ取って評判を落とす(口でも文書でも) ／ vilify=相手を卑しい悪者に仕立てて激しくののしる ／ smear=泥をなすりつけるように評判をよごす",
+      "note": "slander=うその悪口を口で言いふらす ／ libel=書いて・印刷して広めた中傷 ／ defame=名声(fame)をはぎ取って評判を落とす(口でも文書でも) ／ vilify=相手を卑しい悪者に仕立てて激しくののしる ／ smear=泥をなすりつけるように評判をよごす ／ denigrate=黒くぬって価値を不当に下げる ／ malign=悪意をもって悪く言いふらす",
       "words": [
         "slander",
         "libel",
         "defame",
         "vilify",
-        "smear"
+        "smear",
+        "denigrate",
+        "malign"
       ]
     },
     {
@@ -5091,12 +5098,15 @@
     },
     {
       "title": "使い分け:掘る・埋める・まく・収穫する",
-      "note": "dig=土をかき出して下へ穴を掘る ／ bury=穴に入れて上から土をかぶせ見えなくする(dig の反対) ／ sow=種をぱらぱら一面にまく(始まり) ／ harvest=実ったものを刈り取って一度に集める(終わり)",
+      "note": "dig=土をかき出して下へ穴を掘る ／ bury=穴に入れて上から土をかぶせ見えなくする(dig の反対) ／ sow=種をぱらぱら一面にまく(始まり) ／ harvest=実ったものを刈り取って一度に集める(終わり) ／ unearth=埋もれていたものを掘り当てる・(事実を)見つけ出す ／ excavate=遺跡・地面を計画的に大きく掘る ／ dredge=水の底をさらう・(昔の話を)蒸し返す",
       "words": [
         "dig",
         "bury",
         "sow",
-        "harvest"
+        "harvest",
+        "unearth",
+        "excavate",
+        "dredge"
       ]
     },
     {

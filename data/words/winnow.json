@@ -1,0 +1,90 @@
+{
+  "word": "winnow",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈwɪnoʊ/",
+  "core_image": {
+    "text": "風にあおって、軽いもみ殻を飛ばし実だけ残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"100\" y2=\"66\"/><line x1=\"70\" y1=\"80\" x2=\"100\" y2=\"70\"/><path d=\"M96 62 Q112 72 128 62\"/><path d=\"M140 40 Q160 30 180 40\"/><path d=\"M150 54 Q170 44 190 54\"/><line x1=\"200\" y1=\"36\" x2=\"204\" y2=\"32\"/><line x1=\"208\" y1=\"50\" x2=\"212\" y2=\"46\"/><line x1=\"112\" y1=\"96\" x2=\"112\" y2=\"136\"/><circle cx=\"108\" cy=\"134\" r=\"3\"/><circle cx=\"116\" cy=\"134\" r=\"3\"/><circle cx=\"112\" cy=\"128\" r=\"3\"/></g><text x=\"190\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">軽いものは</text><text x=\"190\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">飛んでいく</text></svg>"
+  },
+  "etymology": "wind(風) と同じ根 → 風に当てて穀物からもみ殻を吹き飛ばす → (不要なものを)ふるい落とす → winnow A down=Aを(少数に)しぼり込む",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to blow away the outer parts of grain using wind; to reduce a large number of people or things to a smaller, better group."
+    }
+  ],
+  "cautions": [
+    "よく使う型は winnow A down (to B)=A を(Bまで)しぼり込む",
+    "winnow out A=Aを取り除く(残すものではなく捨てるほうが目的語)",
+    "sift=ふるいの目で細かく分けて調べる/winnow=風で軽い不要物を飛ばして良いものだけ残す",
+    "長文では「候補をしぼる」の比ゆで出ることが多い"
+  ],
+  "patterns": [
+    {
+      "form": "winnow A down (to B)",
+      "meaning": "Aを(Bまで)しぼり込む"
+    },
+    {
+      "form": "winnow out A",
+      "meaning": "Aをふるい落とす"
+    },
+    {
+      "form": "winnow grain",
+      "meaning": "穀物をあおってもみ殻を除く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "しぼり込む",
+      "en": "The committee winnowed the applicants down to five.",
+      "ja": "委員会は応募者を5人にしぼり込んだ。"
+    },
+    {
+      "source": "original",
+      "label": "ふるい落とす",
+      "en": "The first test winnows out students who have not prepared.",
+      "ja": "最初の試験で準備していない生徒がふるい落とされる。"
+    },
+    {
+      "source": "original",
+      "label": "もとの意味",
+      "en": "Farmers once winnowed rice by throwing it into the wind.",
+      "ja": "農民はかつて米を風の中に投げ上げてもみ殻を飛ばしていた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "You need to winnow the facts from the rumors.",
+      "ja": "うわさから事実をより分ける必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "候補",
+      "en": "We winnowed a list of fifty ideas down to three.",
+      "ja": "50のアイデアの一覧を3つにしぼった。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Only the strongest proposals were left after the list was winnowed.",
+      "ja": "一覧がしぼられた後、最も有力な案だけが残った。"
+    }
+  ],
+  "check_points": [
+    "winnow A down to B の意味",
+    "sift と winnow のイメージの違い"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で「(多くから)しぼり込む」の意味で出る。down とセットで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3508
+    }
+  ]
+}
