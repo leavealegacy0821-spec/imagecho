@@ -1,0 +1,103 @@
+{
+  "word": "trend",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/trend/",
+  "core_image": {
+    "text": "世の中全体が、上下しながら一方へ流れていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"140\" x2=\"220\" y2=\"140\"/><line x1=\"30\" y1=\"140\" x2=\"30\" y2=\"30\"/><polyline points=\"40,120 70,104 96,112 130,86 156,94 190,62\"/><line x1=\"190\" y1=\"62\" x2=\"214\" y2=\"46\"/><polyline points=\"206,46.7 214,46 210.3,53.1\"/></g><text x=\"90\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全体の流れ</text></svg>"
+  },
+  "etymology": "古い英語 trendan(向きを変える・回る) → 進む向き → (世の中の)流れ・動向 → 流行",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a general direction in which things are changing; a new fashion."
+    },
+    {
+      "pos": "動詞",
+      "text": "to change or develop in a general direction."
+    }
+  ],
+  "cautions": [
+    "「流行」だけでなく、統計・社会の「動向・傾向」の意味で長文に多い(a downward trend=下落傾向)",
+    "a trend toward A / in A=Aへの・Aにおける傾向",
+    "tendency=個人や物が持つ傾向/trend=社会全体・数字の流れ",
+    "形容詞 trendy=流行の(くだけた言い方)"
+  ],
+  "patterns": [
+    {
+      "form": "a trend toward A",
+      "meaning": "Aへ向かう傾向"
+    },
+    {
+      "form": "a trend in A",
+      "meaning": "Aの動向"
+    },
+    {
+      "form": "an upward / downward trend",
+      "meaning": "上昇・下降傾向"
+    },
+    {
+      "form": "follow the trend",
+      "meaning": "流行を追う"
+    },
+    {
+      "form": "set a trend",
+      "meaning": "流行を作る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動向",
+      "en": "The graph shows a downward trend in the birth rate.",
+      "ja": "グラフは出生率の下降傾向を示している。"
+    },
+    {
+      "source": "original",
+      "label": "toward",
+      "en": "There is a trend toward smaller families.",
+      "ja": "家族が小さくなる傾向がある。"
+    },
+    {
+      "source": "original",
+      "label": "流行",
+      "en": "She always follows the latest fashion trends.",
+      "ja": "彼女はいつも最新の流行を追っている。"
+    },
+    {
+      "source": "original",
+      "label": "set a trend",
+      "en": "The singer set a trend for short hair.",
+      "ja": "その歌手は短い髪の流行を作った。"
+    },
+    {
+      "source": "original",
+      "label": "in A",
+      "en": "Recent trends in technology have changed how we study.",
+      "ja": "最近の技術の動向は、私たちの勉強のしかたを変えた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "House prices have been trending upward.",
+      "ja": "住宅価格は上昇傾向にある。"
+    }
+  ],
+  "check_points": [
+    "a downward trend の意味",
+    "trend と tendency の違い"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "グラフ・統計の長文で「動向・傾向」の意味で出る。「流行」だけで覚えない。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3519
+    }
+  ]
+}

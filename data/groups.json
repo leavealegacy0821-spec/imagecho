@@ -2943,7 +2943,7 @@
     },
     {
       "title": "使い分け:作業・任務",
-      "note": "task=割り当てられたやるべき作業 ／ chore=毎日くり返す雑用(家事) ／ assignment=割り振られた課題・任務 ／ mission=使命をおびて送り出される務め ／ labor=体を使う骨折り仕事・労働力 ／ duty=果たすべき義務 ／ role=その場で受けもつ役(play a role in) ／ responsibility=応じてやりとげるべき責任(take responsibility for)",
+      "note": "task=割り当てられたやるべき作業 ／ chore=毎日くり返す雑用(家事) ／ assignment=割り振られた課題・任務 ／ mission=使命をおびて送り出される務め ／ labor=体を使う骨折り仕事・労働力 ／ duty=果たすべき義務 ／ role=その場で受けもつ役(play a role in) ／ responsibility=応じてやりとげるべき責任(take responsibility for) ／ obligation=法律・約束にしばりつけられた義務(外からの縛り。have an obligation to do)",
       "words": [
         "task",
         "chore",
@@ -2952,7 +2952,8 @@
         "labor",
         "duty",
         "role",
-        "responsibility"
+        "responsibility",
+        "obligation"
       ]
     },
     {
@@ -5487,6 +5488,38 @@
         "droop",
         "slump"
       ]
+    },
+    {
+      "title": "使い分け:傾向・好み",
+      "words": [
+        "tendency",
+        "trend",
+        "inclination",
+        "propensity",
+        "bias"
+      ],
+      "note": "tendency=人・物が自然とその方向へ向かう傾向(have a tendency to do) ／ trend=世の中全体・数字が上下しながら一方へ流れる動向・流行 ／ inclination=本人の心がそちらへふっと傾く好み・〜したい気持ち ／ propensity=生まれつき前へ引っぱられるような(悪い)性癖 ／ bias=最初から片方へかたよった見方(偏見)"
+    },
+    {
+      "title": "使い分け:特徴・性質",
+      "words": [
+        "trait",
+        "characteristic",
+        "feature",
+        "attribute",
+        "property",
+        "quality"
+      ],
+      "note": "trait=その人を形づくる性格の線・遺伝形質 ／ characteristic=それだと見分けられる刻まれたしるし(be characteristic of A) ／ feature=目に見えて目立つ部分・顔立ち・機能 ／ attribute=その人・物に属すると考えられる性質 ／ property=物がもともと持つ性質(化学的性質) ／ quality=質・(人の)資質"
+    },
+    {
+      "title": "使い分け:受けついだもの",
+      "words": [
+        "heritage",
+        "legacy",
+        "inheritance"
+      ],
+      "note": "heritage=社会がみんなで昔から受けついできた文化の宝(cultural heritage) ／ legacy=去った人・時代・出来事があとに置いていったもの(良くも悪くも) ／ inheritance=親から子へ手わたされる個人の相続財産・遺伝"
     },
     {
       "title": "イディオム:やめる・断る・延ばす",
