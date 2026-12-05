@@ -152,3 +152,9 @@
 - めくった位置は送りすぎないよう 30 秒まとめてから送る(KV の無料枠は書き込み 1日1000回)
 - **未完了**:Worker の公開(Cloudflare の画面で、このリポジトリの `worker/` を Workers として取り込む)→ 公開後の住所を `js/cloud.js` の `SYNC_URL` に入れる。空のあいだは同期は動かず、画面にも出ない
 - 次:単語集にない単語をその場で AI に解説させる機能(Worker に API キーを隠す)
+
+## 2026-12-05 イディオムを30個追加(本人の要望:いったんイディオム強化)
+
+- gen/573〜575 にイディオム30個:count on, turn to, fall back on, look into, go over, go through, get rid of, do away with, part with, make use of / take advantage of, make the most of, take part in, take charge of, take care of, look forward to, long for, run into, come across, bump into / set out, take up, carry on, catch up with, stand for, account for, make sense of, get over, get along with, do without(イディオムは計50)
+- groups.json に「イディオム:〜」のまとまりを10個追加(頼る/調べる・見直す・経験する/取り除く・手ばなす/利用する・生かす/引き受ける・加わる/待ち望む/偶然会う・見つける/始める・続ける/表す・説明する・わかる/乗り越える・やっていく)。catch up with は「付き合いつづける・埋める」に追加
+- 例文の太字:go・do のような2文字の動詞も活用形(goes, going, gone, went, did など)を拾うようにした。sw.js は v99

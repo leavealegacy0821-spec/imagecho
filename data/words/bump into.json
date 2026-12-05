@@ -1,0 +1,89 @@
+{
+  "word": "bump into",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/bʌmp ˈɪntuː/",
+  "core_image": {
+    "text": "ドンとぶつかるように出会う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"30\" y1=\"80\" x2=\"75\" y2=\"80\"/><polyline points=\"68,76.2 75,80 68,83.8\"/><circle cx=\"95\" cy=\"52\" r=\"10\"/><line x1=\"95\" y1=\"62\" x2=\"95\" y2=\"106\"/><line x1=\"95\" y1=\"106\" x2=\"85\" y2=\"140\"/><line x1=\"95\" y1=\"106\" x2=\"105\" y2=\"140\"/><circle cx=\"145\" cy=\"52\" r=\"10\"/><line x1=\"145\" y1=\"62\" x2=\"145\" y2=\"106\"/><line x1=\"145\" y1=\"106\" x2=\"135\" y2=\"140\"/><line x1=\"145\" y1=\"106\" x2=\"155\" y2=\"140\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"56\"/><line x1=\"113\" y1=\"44\" x2=\"127\" y2=\"52\"/><line x1=\"127\" y1=\"44\" x2=\"113\" y2=\"52\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ドン</text></svg>"
+  },
+  "etymology": "bump(ドンとぶつかる) + into(〜に) → 〜にドンとぶつかる → (人と)偶然出会う(口語)/物にぶつかる",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to meet someone by chance; to hit something accidentally."
+    }
+  ],
+  "cautions": [
+    "run into とほぼ同じ(会話でよく使う)",
+    "「物にぶつかる」の意味もそのまま使う",
+    "偶然であって予定ではない",
+    "bump=ぶつかる・こぶ"
+  ],
+  "patterns": [
+    {
+      "form": "bump into A",
+      "meaning": "A(人)に偶然会う"
+    },
+    {
+      "form": "bump into A(物)",
+      "meaning": "Aにぶつかる"
+    },
+    {
+      "form": "bump one's head on A",
+      "meaning": "Aに頭をぶつける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "偶然会う",
+      "en": "I bumped into my teacher at the supermarket.",
+      "ja": "スーパーで先生にばったり会った。"
+    },
+    {
+      "source": "original",
+      "label": "ぶつかる",
+      "en": "I bumped into the door in the dark.",
+      "ja": "暗やみでドアにぶつかった。"
+    },
+    {
+      "source": "original",
+      "label": "人と",
+      "en": "Sorry, I didn't mean to bump into you.",
+      "ja": "ごめんなさい、ぶつかるつもりはなかったんです。"
+    },
+    {
+      "source": "original",
+      "label": "頭",
+      "en": "He bumped his head on the shelf.",
+      "ja": "彼は棚に頭をぶつけた。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "I ran into Ken yesterday. = I bumped into Ken yesterday.",
+      "ja": "昨日ケンにばったり会った。"
+    },
+    {
+      "source": "original",
+      "label": "偶然",
+      "en": "You never know who you'll bump into in Tokyo.",
+      "ja": "東京では誰に出くわすかわからない。"
+    }
+  ],
+  "check_points": [
+    "run into と同じ意味で使えると言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "meet by chance への言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 40
+    }
+  ]
+}

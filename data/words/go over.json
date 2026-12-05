@@ -1,0 +1,93 @@
+{
+  "word": "go over",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ɡoʊ ˈoʊvər/",
+  "core_image": {
+    "text": "上をひととおりなぞっていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"40\" width=\"120\" height=\"90\"/><line x1=\"75\" y1=\"60\" x2=\"165\" y2=\"60\"/><line x1=\"75\" y1=\"80\" x2=\"165\" y2=\"80\"/><line x1=\"75\" y1=\"100\" x2=\"140\" y2=\"100\"/><line x1=\"60\" y1=\"25\" x2=\"185\" y2=\"25\"/><polyline points=\"178,21.2 185,25 178,28.8\"/></g><text x=\"120\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見直す</text></svg>"
+  },
+  "etymology": "go(進む) + over(〜の上を・ひととおり) → 書類や答えの上をひととおり進む → 見直す・点検する・復習する",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to look at or check something carefully; to review."
+    }
+  ],
+  "cautions": [
+    "= review・examine・check",
+    "目的語は答え・書類・ノート・計画など",
+    "go through=中を細かく通り抜ける(くまなく調べる/経験する)",
+    "go over to A=Aのところへ行く"
+  ],
+  "patterns": [
+    {
+      "form": "go over A",
+      "meaning": "Aを見直す・点検する"
+    },
+    {
+      "form": "go over one's notes",
+      "meaning": "ノートを復習する"
+    },
+    {
+      "form": "go over the details",
+      "meaning": "細部を確認する"
+    },
+    {
+      "form": "go over to A",
+      "meaning": "Aのところへ行く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "見直す",
+      "en": "Go over your answers before you hand in the test.",
+      "ja": "提出する前に答えを見直しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "復習",
+      "en": "I went over my notes before the exam.",
+      "ja": "試験の前にノートを復習した。"
+    },
+    {
+      "source": "original",
+      "label": "確認",
+      "en": "Let's go over the plan once more.",
+      "ja": "もう一度計画を確認しよう。"
+    },
+    {
+      "source": "original",
+      "label": "説明",
+      "en": "The teacher went over the main points again.",
+      "ja": "先生は要点をもう一度説明した。"
+    },
+    {
+      "source": "original",
+      "label": "行く",
+      "en": "He went over to the window.",
+      "ja": "彼は窓のところへ行った。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "I went over the report quickly, then went through it carefully.",
+      "ja": "報告書にざっと目を通し、それから細かく調べた。"
+    }
+  ],
+  "check_points": [
+    "go through とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "review・examine への言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 25
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "go through",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ɡoʊ ˈθruː/",
+  "core_image": {
+    "text": "中をくぐり抜けて向こうへ出る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M70 140 V80 a50 50 0 0 1 100 0 V140\"/><line x1=\"30\" y1=\"120\" x2=\"210\" y2=\"120\"/><polyline points=\"203,116.2 210,120 203,123.8\"/></g><text x=\"120\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くぐり抜ける</text></svg>"
+  },
+  "etymology": "go(進む) + through(〜を通り抜けて) → 中を端から端まで通り抜ける → (つらいことを)経験する/(書類・持ち物を)くまなく調べる/(法案が)通る",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to experience something difficult; to examine something carefully; to be officially approved."
+    }
+  ],
+  "cautions": [
+    "= experience・undergo(つらいことに多い)",
+    "go through A's bag=くまなく調べる(= search)",
+    "go over=ひととおり見直す。go through=中まで細かく",
+    "get through=やりとげる・乗り切る"
+  ],
+  "patterns": [
+    {
+      "form": "go through A",
+      "meaning": "A(つらいこと)を経験する"
+    },
+    {
+      "form": "go through A carefully",
+      "meaning": "Aをくまなく調べる"
+    },
+    {
+      "form": "go through with A",
+      "meaning": "Aをやりとげる"
+    },
+    {
+      "form": "A goes through",
+      "meaning": "A(法案)が通る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "経験",
+      "en": "She went through a lot of hardship as a child.",
+      "ja": "彼女は子どものころ多くの苦労をした。"
+    },
+    {
+      "source": "original",
+      "label": "つらい時期",
+      "en": "He is going through a difficult time.",
+      "ja": "彼はつらい時期を過ごしている。"
+    },
+    {
+      "source": "original",
+      "label": "調べる",
+      "en": "The officer went through my bag.",
+      "ja": "係員は私のかばんをくまなく調べた。"
+    },
+    {
+      "source": "original",
+      "label": "目を通す",
+      "en": "I went through all the documents.",
+      "ja": "すべての書類に目を通した。"
+    },
+    {
+      "source": "original",
+      "label": "通る",
+      "en": "The new law went through without much debate.",
+      "ja": "新しい法律はたいした議論もなく通った。"
+    },
+    {
+      "source": "original",
+      "label": "やりとげる",
+      "en": "Despite the risks, he went through with the plan.",
+      "ja": "危険にもかかわらず、彼は計画をやりとげた。"
+    }
+  ],
+  "check_points": [
+    "experience・undergo に言いかえられるか",
+    "go over との差を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "experience への言いかえ。多義の識別。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 26
+    }
+  ]
+}

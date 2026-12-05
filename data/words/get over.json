@@ -1,0 +1,89 @@
+{
+  "word": "get over",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ɡet ˈoʊvər/",
+  "core_image": {
+    "text": "障害の上を越えて向こうへ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"100\" y1=\"140\" x2=\"100\" y2=\"100\"/><line x1=\"140\" y1=\"140\" x2=\"140\" y2=\"100\"/><line x1=\"95\" y1=\"100\" x2=\"145\" y2=\"100\"/><path d=\"M62 60 Q120 0 190 90\" stroke-dasharray=\"5 5\"/></g><text x=\"200\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">回復</text></svg>"
+  },
+  "etymology": "get(移る) + over(〜の上を越えて) → 障害の上を越えて向こうへ行く → (病気・ショックから)回復する/(困難を)乗り越える",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to recover from an illness or a shock; to deal with a difficulty successfully."
+    }
+  ],
+  "cautions": [
+    "= recover from(from が要る)・overcome",
+    "get over A=Aから立ち直る(get over には from を付けない)",
+    "受け身・進行形はあまり使わない",
+    "Get over it.=(いつまでも)気にするな"
+  ],
+  "patterns": [
+    {
+      "form": "get over A(病気・ショック)",
+      "meaning": "Aから回復する"
+    },
+    {
+      "form": "get over A(困難)",
+      "meaning": "Aを乗り越える"
+    },
+    {
+      "form": "= recover from A",
+      "meaning": "Aから回復する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "回復",
+      "en": "It took him a week to get over his cold.",
+      "ja": "彼は風邪が治るのに1週間かかった。"
+    },
+    {
+      "source": "original",
+      "label": "ショック",
+      "en": "She never got over the death of her dog.",
+      "ja": "彼女は犬の死から立ち直れなかった。"
+    },
+    {
+      "source": "original",
+      "label": "困難",
+      "en": "We got over many difficulties together.",
+      "ja": "私たちはいっしょに多くの困難を乗り越えた。"
+    },
+    {
+      "source": "original",
+      "label": "緊張",
+      "en": "I finally got over my fear of speaking in public.",
+      "ja": "ついに人前で話す恐怖を克服した。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "He has recovered from the shock. = He has got over the shock.",
+      "ja": "彼はショックから立ち直った。"
+    },
+    {
+      "source": "original",
+      "label": "気にするな",
+      "en": "It was just a game. Get over it!",
+      "ja": "ただの試合だよ。気にするなって!"
+    }
+  ],
+  "check_points": [
+    "recover from との前置詞のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "recover from・overcome への言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 48
+    }
+  ]
+}
