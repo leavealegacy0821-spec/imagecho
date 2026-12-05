@@ -1,0 +1,103 @@
+{
+  "word": "audit",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈɔːdɪt/",
+  "core_image": {
+    "text": "帳簿を一行ずつ第三者がきっちり点検する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"84\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"96\"/><rect x=\"100\" y=\"70\" width=\"70\" height=\"50\"/><line x1=\"108\" y1=\"82\" x2=\"162\" y2=\"82\"/><line x1=\"108\" y1=\"94\" x2=\"162\" y2=\"94\"/><line x1=\"108\" y1=\"106\" x2=\"162\" y2=\"106\"/><polyline points=\"176,78 182,86 194,70\"/><polyline points=\"176,100 182,108 194,92\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1行ずつ点検</text><text x=\"200\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">第三者</text></svg>"
+  },
+  "etymology": "ラテン語 audire(聞く)→ auditus(聞くこと) → 昔は帳簿を読み上げて聞いて確かめた → 会計を外部の目で正式に点検する(会計監査) → 仕組み・状態の総点検 → (米)授業を聴講する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official examination of the financial records or the systems of an organization."
+    },
+    {
+      "pos": "動詞",
+      "text": "to officially examine financial records or systems; (US) to attend a college class without receiving credit."
+    }
+  ],
+  "cautions": [
+    "もとは「お金の帳簿」の点検。比ゆで an energy audit(エネルギー使用の総点検)など仕組み全体のチェックにも使う",
+    "audit=第三者が正式な手順で記録を点検する/inspect=現場を目で細かく見る/examine=中身をよく調べる",
+    "(米)audit a class=単位をとらずに授業を聴講する。「聞く」が語源(audio と同じ仲間)",
+    "auditor=会計監査人"
+  ],
+  "patterns": [
+    {
+      "form": "an audit of A",
+      "meaning": "Aの監査・点検"
+    },
+    {
+      "form": "carry out / conduct an audit",
+      "meaning": "監査を行う"
+    },
+    {
+      "form": "audit A",
+      "meaning": "Aを監査・点検する"
+    },
+    {
+      "form": "an external / internal audit",
+      "meaning": "外部・内部監査"
+    },
+    {
+      "form": "audit a class",
+      "meaning": "授業を聴講する(米)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The company undergoes an external audit every year.",
+      "ja": "その会社は毎年、外部の監査を受けている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Independent accountants audited the charity's accounts.",
+      "ja": "独立した会計士がその慈善団体の会計を監査した。"
+    },
+    {
+      "source": "original",
+      "label": "conduct",
+      "en": "The city conducted an audit of its water supply system.",
+      "ja": "市は上水道の仕組みを総点検した。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "An energy audit showed that the school was wasting electricity.",
+      "ja": "エネルギーの総点検で、その学校が電気をむだにしていることがわかった。"
+    },
+    {
+      "source": "original",
+      "label": "発覚",
+      "en": "The fraud was discovered during a routine audit.",
+      "ja": "その不正は定期監査のときに発覚した。"
+    },
+    {
+      "source": "original",
+      "label": "聴講",
+      "en": "She audited a history class just for fun.",
+      "ja": "彼女は楽しみのために歴史の授業を聴講した。"
+    }
+  ],
+  "check_points": [
+    "audit の語源にある動作は",
+    "audit と inspect のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・社会の評論で audit(=official examination)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3468
+    }
+  ]
+}

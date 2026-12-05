@@ -1,0 +1,99 @@
+{
+  "word": "vet",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/vet/",
+  "core_image": {
+    "text": "獣医が動物を診るように、人や案を念入りにふるいにかける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"80\" y2=\"90\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/><polyline points=\"90,96 150,96 140,126 100,126 90,96\"/><line x1=\"96\" y1=\"110\" x2=\"144\" y2=\"110\"/><circle cx=\"110\" cy=\"80\" r=\"4\"/><circle cx=\"126\" cy=\"82\" r=\"4\"/><circle cx=\"136\" cy=\"78\" r=\"4\"/><circle cx=\"120\" cy=\"134\" r=\"3\"/><polyline points=\"176,116 184,126 200,104\"/></g><text x=\"120\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふるいにかける</text><text x=\"200\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">合格</text></svg>"
+  },
+  "etymology": "veterinarian(獣医)の短縮 → 獣医が動物を細かく診る → (くだけて)人・計画・文書を細かく調べて適格か確かめる(審査・身元調査) ※「退役軍人」の vet は veteran の短縮で別の語",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "(informal) a veterinarian, an animal doctor; (US informal) a veteran soldier."
+    },
+    {
+      "pos": "動詞",
+      "text": "to check someone or something carefully to make sure they are suitable or acceptable."
+    }
+  ],
+  "cautions": [
+    "動詞は「(採用・承認の前に)人や案を念入りに審査する」。be carefully vetted の受け身が多い",
+    "活用は vet – vetted – vetting(t を重ねる)",
+    "vet=合格させてよいか審査する/screen=条件で選り分ける/examine=中身をよく調べる",
+    "名詞の vet は「獣医」(veterinarian)と「退役軍人」(veteran)の2つの短縮がある"
+  ],
+  "patterns": [
+    {
+      "form": "vet A",
+      "meaning": "A(人・案)を審査する"
+    },
+    {
+      "form": "be (carefully) vetted",
+      "meaning": "(念入りに)審査される"
+    },
+    {
+      "form": "vet A for B",
+      "meaning": "Bの点でAを審査する"
+    },
+    {
+      "form": "take A to the vet",
+      "meaning": "Aを獣医に連れていく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "審査",
+      "en": "All job applicants are carefully vetted before they are hired.",
+      "ja": "応募者は全員、採用前に念入りに審査される。"
+    },
+    {
+      "source": "original",
+      "label": "案",
+      "en": "The proposal was vetted by a team of lawyers.",
+      "ja": "その提案は弁護士のチームが審査した。"
+    },
+    {
+      "source": "original",
+      "label": "vet for",
+      "en": "Volunteers are vetted for criminal records before working with children.",
+      "ja": "ボランティアは子どもと接する前に前科がないか調べられる。"
+    },
+    {
+      "source": "original",
+      "label": "原稿",
+      "en": "Every article is vetted for accuracy before publication.",
+      "ja": "すべての記事は出版前に正確さを確かめられる。"
+    },
+    {
+      "source": "original",
+      "label": "獣医",
+      "en": "We took our dog to the vet because he stopped eating.",
+      "ja": "犬が食べなくなったので獣医に連れていった。"
+    },
+    {
+      "source": "original",
+      "label": "退役軍人",
+      "en": "My grandfather is a Vietnam vet.",
+      "ja": "祖父はベトナム戦争の退役軍人だ。"
+    }
+  ],
+  "check_points": [
+    "動詞 vet の意味と活用",
+    "名詞 vet の2つの意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "時事的な長文で be vetted(=screened / examined)が言いかえに出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3469
+    }
+  ]
+}

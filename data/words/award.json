@@ -1,0 +1,103 @@
+{
+  "word": "award",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/əˈwɔːrd/",
+  "core_image": {
+    "text": "よく見て判定し、ふさわしい人に与える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"70\"/><line x1=\"60\" y1=\"74\" x2=\"46\" y2=\"96\"/><circle cx=\"110\" cy=\"70\" r=\"10\"/><polygon points=\"104,80 98,98 110,90 122,98 116,80\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"148\" y2=\"62\"/><line x1=\"170\" y1=\"74\" x2=\"192\" y2=\"62\"/></g><text x=\"110\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">判定して与える</text><text x=\"208\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">賞</text></svg>"
+  },
+  "etymology": "古北フランス語 awarder(よく見る・判定する ← ward と同じ「見守る」) → 審査して判定を下す → ふさわしい人に賞・賠償金などを与える(名詞:賞)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a prize or money given to someone for something they have done; an amount of money a court decides should be paid."
+    },
+    {
+      "pos": "動詞",
+      "text": "to officially give someone a prize, money, or a contract after judging."
+    }
+  ],
+  "cautions": [
+    "award A B / award B to A=AにBを授与する(give と同じ二重目的語)",
+    "reward=行いへの見返り/award=審査・判定のうえ公式に与える/grant=権限で許し与える",
+    "裁判で「賠償金を認める」:be awarded damages",
+    "win an award=賞をとる。prize より公式な響き"
+  ],
+  "patterns": [
+    {
+      "form": "award A B",
+      "meaning": "AにBを授与する"
+    },
+    {
+      "form": "award B to A",
+      "meaning": "BをAに授与する"
+    },
+    {
+      "form": "be awarded B",
+      "meaning": "Bを授与される"
+    },
+    {
+      "form": "win / receive an award",
+      "meaning": "賞をとる"
+    },
+    {
+      "form": "award a contract",
+      "meaning": "契約を与える(落札させる)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "award A B",
+      "en": "The judges awarded her first prize.",
+      "ja": "審査員は彼女に1等賞を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "award B to A",
+      "en": "The scholarship is awarded to students with excellent grades.",
+      "ja": "その奨学金は成績優秀な生徒に与えられる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He won an award for his short film.",
+      "ja": "彼は短編映画で賞をとった。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The court awarded him $10,000 in damages.",
+      "ja": "裁判所は彼に1万ドルの損害賠償を認めた。"
+    },
+    {
+      "source": "original",
+      "label": "契約",
+      "en": "The contract was awarded to a local company.",
+      "ja": "その契約は地元の会社が受注した。"
+    },
+    {
+      "source": "original",
+      "label": "reward とのちがい",
+      "en": "The award was a reward for years of hard work.",
+      "ja": "その賞は長年の努力への報いだった。"
+    }
+  ],
+  "check_points": [
+    "award の語法(目的語の並び)",
+    "award と reward のちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "award A B の語法、reward との区別がよく問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3473
+    }
+  ]
+}

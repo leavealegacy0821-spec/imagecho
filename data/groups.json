@@ -51,7 +51,7 @@
     },
     {
       "title": "使い分け:言う・話す",
-      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける ／ blurt=考えるより先に言葉がぽろっと飛び出す(blurt out)",
+      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける ／ blurt=考えるより先に言葉がぽろっと飛び出す(blurt out) ／ reiterate=大事な点を念押しでもう一度くり返し言う",
       "words": [
         "say",
         "tell",
@@ -62,7 +62,8 @@
         "utter",
         "stutter",
         "babble",
-        "blurt"
+        "blurt",
+        "reiterate"
       ]
     },
     {
@@ -233,12 +234,13 @@
     },
     {
       "title": "使い分け:計算する・測る",
-      "note": "calculate=小石で数えるように手順をふんで数字をはじき出す(be calculated to do=ねらって計画された) ／ compute=機械・公式できっちり数値を算出する ／ gauge=目盛りに当てて量や人の気持ちを推し量る ／ quantify=形のないものを数字で表せる量にする",
+      "note": "calculate=小石で数えるように手順をふんで数字をはじき出す(be calculated to do=ねらって計画された) ／ compute=機械・公式できっちり数値を算出する ／ gauge=目盛りに当てて量や人の気持ちを推し量る ／ quantify=形のないものを数字で表せる量にする ／ tally=刻みを入れて数え上げる/数字や話がぴったり合う(tally with)",
       "words": [
         "calculate",
         "compute",
         "gauge",
-        "quantify"
+        "quantify",
+        "tally"
       ]
     },
     {
@@ -302,7 +304,7 @@
     },
     {
       "title": "使い分け:調べる",
-      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through)",
+      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through) ／ audit=第三者が帳簿・仕組みを1行ずつ正式に点検する ／ vet=採用・承認の前に人や案を念入りにふるいにかける",
       "words": [
         "investigate",
         "inspect",
@@ -315,7 +317,9 @@
         "probe",
         "scan",
         "delve",
-        "sift"
+        "sift",
+        "audit",
+        "vet"
       ]
     },
     {
@@ -1011,7 +1015,7 @@
     },
     {
       "title": "使い分け:与える",
-      "note": "give=与える(最も広い) ／ provide=前もって用意して与える ／ supply=不足を補って供給する ／ offer=差し出す(受けるかは相手次第) ／ grant=(願いを)認めて与える ／ furnish=家具・情報を備えつける ／ equip=装備させる ／ endow=才能・資金を授ける ／ confer=(称号を)授ける ／ bestow=上の立場から名誉・恩恵をうやうやしく授ける(bestow A on B) ／ donate=見返りなしに団体へお金・物を寄付する(donate A to B) ／ bequeath=遺言で財産・文化を後の人へ残す(⇔inherit)",
+      "note": "give=与える(最も広い) ／ provide=前もって用意して与える ／ supply=不足を補って供給する ／ offer=差し出す(受けるかは相手次第) ／ grant=(願いを)認めて与える ／ furnish=家具・情報を備えつける ／ equip=装備させる ／ endow=才能・資金を授ける ／ confer=(称号を)授ける ／ bestow=上の立場から名誉・恩恵をうやうやしく授ける(bestow A on B) ／ donate=見返りなしに団体へお金・物を寄付する(donate A to B) ／ bequeath=遺言で財産・文化を後の人へ残す(⇔inherit) ／ award=審査・判定のうえ賞や賠償金を公式に与える",
       "words": [
         "give",
         "provide",
@@ -1024,12 +1028,13 @@
         "confer",
         "bestow",
         "donate",
-        "bequeath"
+        "bequeath",
+        "award"
       ]
     },
     {
       "title": "使い分け:分ける・配る",
-      "note": "distribute=広く配る ／ allocate=割り当てる ／ assign=(仕事・役を)割り振る ／ share=分け合う ／ split=二つに割る ／ dispense=分配する ／ deploy=(部隊・人・物を)配置する ／ allot=決まった分を一人ずつ割りふる(the allotted time) ／ apportion=全体を割合に応じて公平に切り分ける(apportion blame) ／ ration=足りないので一人いくらと量を決めて配る",
+      "note": "distribute=広く配る ／ allocate=割り当てる ／ assign=(仕事・役を)割り振る ／ share=分け合う ／ split=二つに割る ／ dispense=分配する ／ deploy=(部隊・人・物を)配置する ／ allot=決まった分を一人ずつ割りふる(the allotted time) ／ apportion=全体を割合に応じて公平に切り分ける(apportion blame) ／ ration=足りないので一人いくらと量を決めて配る ／ dole out=少しずつ取り分けて小出しに配る",
       "words": [
         "distribute",
         "allocate",
@@ -1040,7 +1045,8 @@
         "deploy",
         "allot",
         "apportion",
-        "ration"
+        "ration",
+        "dole"
       ]
     },
     {
@@ -1573,7 +1579,7 @@
     },
     {
       "title": "使い分け:だます",
-      "note": "deceive=うそで信じこませる ／ cheat=ずるをする ／ mislead=誤った方へ導く ／ trick=すきをついてひょいとひっかける ／ fool=ばかにしてかつぐ(だまされた側がばかを見る) ／ betray=信じてくれる人を裏切る・思わず表に出す ／ swindle=うまい話でお金をだまし取る(swindle A out of B) ／ delude=まちがった思いこみに閉じこめる(delude oneself into thinking) ／ dupe=信じやすい人をかついで利用する(dupe A into doing) ／ bluff=弱いのに強そうに見せかけてひるませる(call A's bluff) ／ hoax=大勢を本気にさせる作り話のいたずら(名詞が中心)",
+      "note": "deceive=うそで信じこませる ／ cheat=ずるをする ／ mislead=誤った方へ導く ／ trick=すきをついてひょいとひっかける ／ fool=ばかにしてかつぐ(だまされた側がばかを見る) ／ betray=信じてくれる人を裏切る・思わず表に出す ／ swindle=うまい話でお金をだまし取る(swindle A out of B) ／ delude=まちがった思いこみに閉じこめる(delude oneself into thinking) ／ dupe=信じやすい人をかついで利用する(dupe A into doing) ／ bluff=弱いのに強そうに見せかけてひるませる(call A's bluff) ／ hoax=大勢を本気にさせる作り話のいたずら(名詞が中心) ／ defraud=だまして金・権利をかすめ取る(defraud A of B)",
       "words": [
         "deceive",
         "cheat",
@@ -1585,7 +1591,8 @@
         "delude",
         "dupe",
         "bluff",
-        "hoax"
+        "hoax",
+        "defraud"
       ]
     },
     {
@@ -2130,7 +2137,7 @@
     },
     {
       "title": "使い分け:十分・不足",
-      "note": "sufficient=必要を満たすのに足りる ／ adequate=要求にちょうど見合う ／ scarce=乏しい・少ない ／ lack=欠けている ／ short=足りない ／ abound=たくさんある ／ abundant=波があふれるほど豊富 ／ ample=十分なうえにゆとりがある ／ plentiful=かごに山盛り、たっぷりある ／ meager=大皿にちょっぴり、みじめなほど少ない ／ sparse=広い範囲にぽつぽつ散らばってまばら ／ scant=必要な量に届かず、ほとんどない(名詞の前だけ) ／ copious=書いても注いでもまだ出てくるほどたっぷり(take copious notes) ／ profuse=前へ注ぎ出て止まらないほどあふれ出る(apologize profusely)",
+      "note": "sufficient=必要を満たすのに足りる ／ adequate=要求にちょうど見合う ／ scarce=乏しい・少ない ／ lack=欠けている ／ short=足りない ／ abound=たくさんある ／ abundant=波があふれるほど豊富 ／ ample=十分なうえにゆとりがある ／ plentiful=かごに山盛り、たっぷりある ／ meager=大皿にちょっぴり、みじめなほど少ない ／ sparse=広い範囲にぽつぽつ散らばってまばら ／ scant=必要な量に届かず、ほとんどない(名詞の前だけ) ／ copious=書いても注いでもまだ出てくるほどたっぷり(take copious notes) ／ profuse=前へ注ぎ出て止まらないほどあふれ出る(apologize profusely) ／ teem with=生き物がうようよ湧くほどいっぱい ／ brim with=器のふちまでいまにもこぼれそうに満ちる",
       "words": [
         "sufficient",
         "adequate",
@@ -2145,7 +2152,9 @@
         "sparse",
         "scant",
         "copious",
-        "profuse"
+        "profuse",
+        "teem",
+        "brim"
       ]
     },
     {
@@ -3626,7 +3635,7 @@
     },
     {
       "title": "使い分け:水の動き",
-      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける ／ inundate=波がどっと押し寄せて水浸しにする→手紙・注文が殺到する ／ swamp=沼のように沈ませる→仕事に忙殺される(be swamped with)",
+      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける ／ inundate=波がどっと押し寄せて水浸しにする→手紙・注文が殺到する ／ swamp=沼のように沈ませる→仕事に忙殺される(be swamped with) ／ overflow=ふちを越えて外へあふれ出る",
       "words": [
         "soak",
         "drip",
@@ -3651,7 +3660,8 @@
         "spout",
         "spray",
         "inundate",
-        "swamp"
+        "swamp",
+        "overflow"
       ]
     },
     {

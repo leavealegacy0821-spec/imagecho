@@ -1,0 +1,94 @@
+{
+  "word": "defraud",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈfrɔːd/",
+  "core_image": {
+    "text": "だまして相手のお金・権利をかすめ取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"74\" y2=\"88\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/><rect x=\"76\" y=\"80\" width=\"26\" height=\"18\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"166\" y2=\"88\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"96\"/><path d=\"M150,40 Q160,30 170,40\"/><line x1=\"106\" y1=\"86\" x2=\"154\" y2=\"86\"/><polyline points=\"147,82.2 154,86 147,89.8\"/></g><text x=\"130\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かすめ取る</text><text x=\"96\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">だます</text></svg>"
+  },
+  "etymology": "de(離して)+ fraus(だまし ← fraud) → だまして(相手から)お金・物を引き離す → 詐欺で金・権利を奪う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to get money or property from a person or organization illegally by tricking them."
+    }
+  ],
+  "cautions": [
+    "defraud A of B=AからBをだまし取る(rob A of B と同じ型。of のあとに奪う物)",
+    "defraud=だましてお金・権利を不正に取る(法律の語)/deceive=だまして信じこませる/cheat=ずるをする",
+    "名詞 fraud(詐欺)、fraudulent(詐欺の・不正な)",
+    "A を主語にした受け身 A be defrauded of B もよく出る"
+  ],
+  "patterns": [
+    {
+      "form": "defraud A",
+      "meaning": "Aから詐取する"
+    },
+    {
+      "form": "defraud A of B",
+      "meaning": "AからBをだまし取る"
+    },
+    {
+      "form": "be defrauded of B",
+      "meaning": "Bをだまし取られる"
+    },
+    {
+      "form": "conspiracy to defraud",
+      "meaning": "詐欺の共謀"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "defraud A of B",
+      "en": "The man defrauded elderly people of their savings.",
+      "ja": "その男はお年寄りから貯金をだまし取った。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "He was accused of defrauding the company of millions of dollars.",
+      "ja": "彼は会社から何百万ドルもだまし取ったとして訴えられた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Thousands of customers were defrauded by the fake website.",
+      "ja": "何千人もの客がにせのサイトにだまされて金を取られた。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "They tried to defraud the government by making false claims.",
+      "ja": "彼らはうその申請をして政府から金をだまし取ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "fraud",
+      "en": "Defrauding insurance companies is a serious crime.",
+      "ja": "保険会社から金をだまし取るのは重い犯罪だ。"
+    },
+    {
+      "source": "original",
+      "label": "deceive とのちがい",
+      "en": "He deceived her with sweet words and then defrauded her of her inheritance.",
+      "ja": "彼は甘い言葉で彼女をだまし、それから遺産をだまし取った。"
+    }
+  ],
+  "check_points": [
+    "defraud A of B の意味",
+    "defraud と deceive のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "語法 defraud A of B(rob 型)が整序・空所で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3472
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "word": "overflow",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌoʊvərˈfloʊ/",
+  "core_image": {
+    "text": "入れ物のふちを越えて、外へあふれ出る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"80,70 90,130 150,130 160,70\"/><path d=\"M80,70 Q120,58 160,70\"/><path d=\"M80,70 Q66,96 64,136\"/><path d=\"M160,70 Q174,96 176,136\"/><circle cx=\"60\" cy=\"110\" r=\"3\"/><circle cx=\"182\" cy=\"114\" r=\"3\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふちを越える</text><text x=\"208\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あふれる</text></svg>"
+  },
+  "etymology": "over(越えて)+ flow(流れる) → ふちを越えて流れ出る → 川・容器があふれる → 人・物が入りきらずにはみ出す → 感情が満ちあふれる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to flow over the edges of a container; to be too full of people or things to fit; to be full of an emotion."
+    },
+    {
+      "pos": "名詞",
+      "text": "the amount that does not fit in a place; a pipe or hole for excess liquid."
+    }
+  ],
+  "cautions": [
+    "自動詞 The river overflowed.(川があふれた)、他動詞 overflow its banks(川が土手を越える)",
+    "比ゆ:be overflowing with people / joy=人・喜びであふれる",
+    "brim=ふちまで満ちる/overflow=ふちを越えて出る/flood=一帯を水びたしにする",
+    "名詞は前にアクセント /ˈoʊvərfloʊ/。an overflow of A=入りきらない分。overflow parking=臨時駐車場"
+  ],
+  "patterns": [
+    {
+      "form": "A overflow",
+      "meaning": "Aがあふれる"
+    },
+    {
+      "form": "overflow its banks",
+      "meaning": "(川が)土手からあふれる"
+    },
+    {
+      "form": "be overflowing with B",
+      "meaning": "Bであふれている"
+    },
+    {
+      "form": "an overflow of A",
+      "meaning": "入りきらないA・あふれたA"
+    },
+    {
+      "form": "overflow into B",
+      "meaning": "Bにまではみ出す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "The bathtub overflowed because I forgot to turn off the water.",
+      "ja": "水を止め忘れて浴槽があふれた。"
+    },
+    {
+      "source": "original",
+      "label": "banks",
+      "en": "After the heavy rain, the river overflowed its banks.",
+      "ja": "大雨のあと、川が土手からあふれた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The hall was overflowing with fans.",
+      "ja": "ホールはファンであふれていた。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The crowd overflowed into the street.",
+      "ja": "人だかりが通りにまではみ出した。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "Her heart overflowed with gratitude.",
+      "ja": "彼女の胸は感謝の気持ちでいっぱいになった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "An extra room was opened to take the overflow of guests.",
+      "ja": "入りきらない客のために別の部屋が開けられた。"
+    }
+  ],
+  "check_points": [
+    "overflow と brim のちがい",
+    "overflow its banks の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be overflowing with(=be crowded / full of)が内容一致で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3477
+    }
+  ]
+}
