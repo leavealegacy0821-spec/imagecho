@@ -649,7 +649,7 @@
     },
     {
       "title": "使い分け:ほめる・尊敬する",
-      "note": "praise=言葉でほめる ／ admire=心から感心する ／ compliment=面と向かってほめる ／ flatter=おだてる ／ respect=価値を認めて敬う ／ esteem=高く評価する ／ appreciate=よさがわかる ／ applaud=手をたたいて公にたたえる ／ commend=公式に評価して前へ推す ／ acclaim=大勢がいっせいに声をあげてたたえる(critical acclaim) ／ extol=天まで持ち上げるほどほめちぎる(extol the virtues of A) ／ laud=新聞・式典でおおやけに高くたたえる(be lauded as A) ／ honor=高く掲げて敬う・約束に誠実に応える(in honor of A / honor a promise)",
+      "note": "praise=言葉でほめる ／ admire=心から感心する ／ compliment=面と向かってほめる ／ flatter=おだてる ／ respect=価値を認めて敬う ／ esteem=高く評価する ／ appreciate=よさがわかる ／ applaud=手をたたいて公にたたえる ／ commend=公式に評価して前へ推す ／ acclaim=大勢がいっせいに声をあげてたたえる(critical acclaim) ／ extol=天まで持ち上げるほどほめちぎる(extol the virtues of A) ／ laud=新聞・式典でおおやけに高くたたえる(be lauded as A) ／ honor=高く掲げて敬う・約束に誠実に応える(in honor of A / honor a promise) ／ admiration=すぐれたものに見入って「すごい」と感心する気持ち(名詞・admiration for A)",
       "words": [
         "praise",
         "admire",
@@ -663,7 +663,8 @@
         "acclaim",
         "extol",
         "laud",
-        "honor"
+        "honor",
+        "admiration"
       ]
     },
     {
@@ -3859,7 +3860,7 @@
     },
     {
       "title": "使い分け:気持ち(名詞)",
-      "note": "joy=胸がはずむ大きな喜び ／ relief=重荷が下りてほっとする安心 ／ sorrow=心にのしかかる深い悲しみ ／ grief=大切な人を失った悲嘆 ／ anger=むかっとこみ上げる怒り ／ rage=おさえきれない激しい怒り ／ fear=危険を感じて身がすくむ恐怖 ／ anxiety=先のことで胸がしめつけられる不安 ／ shame=したことを恥じる気持ち(It's a shame=残念) ／ guilt=悪いことをしたと心がとがめる罪悪感・罪 ／ emotion=心をゆさぶってわき上がる感情(理性と対) ／ feeling=心や体でじかに感じたもの(予感・感覚も) ／ passion=身を焦がすほど燃える情熱・熱中 ／ sentiment=考えとまざったしみじみした気持ち・世論",
+      "note": "joy=胸がはずむ大きな喜び ／ relief=重荷が下りてほっとする安心 ／ sorrow=心にのしかかる深い悲しみ ／ grief=大切な人を失った悲嘆 ／ anger=むかっとこみ上げる怒り ／ rage=おさえきれない激しい怒り ／ fear=危険を感じて身がすくむ恐怖 ／ anxiety=先のことで胸がしめつけられる不安 ／ shame=したことを恥じる気持ち(It's a shame=残念) ／ guilt=悪いことをしたと心がとがめる罪悪感・罪 ／ emotion=心をゆさぶってわき上がる感情(理性と対) ／ feeling=心や体でじかに感じたもの(予感・感覚も) ／ passion=身を焦がすほど燃える情熱・熱中 ／ sentiment=考えとまざったしみじみした気持ち・世論 ／ remorse=自分のした悪いことに良心を何度もかまれる深い後悔(regret より重い・feel remorse for A)",
       "words": [
         "joy",
         "relief",
@@ -3874,7 +3875,8 @@
         "emotion",
         "feeling",
         "passion",
-        "sentiment"
+        "sentiment",
+        "remorse"
       ]
     },
     {
@@ -5383,12 +5385,14 @@
     },
     {
       "title": "使い分け:あがめる・崇拝する",
-      "note": "revere=はるか上の人を畏れをこめて仰ぎ見る(respect よりずっと強い) ／ worship=ひざまずいて神に心をささげる(人なら盲目的な熱愛) ／ venerate=年月をへた尊いもの(先祖・聖人・伝統)にうやうやしく頭を下げる ／ idolize=あこがれの人を台の上に乗せて夢中で見上げる(少し盲目的)",
+      "note": "revere=はるか上の人を畏れをこめて仰ぎ見る(respect よりずっと強い) ／ worship=ひざまずいて神に心をささげる(人なら盲目的な熱愛) ／ venerate=年月をへた尊いもの(先祖・聖人・伝統)にうやうやしく頭を下げる ／ idolize=あこがれの人を台の上に乗せて夢中で見上げる(少し盲目的) ／ awe=大きすぎるものの前で身がすくみ息をのむ畏怖(in awe of A・awesome の元) ／ reverence=神聖なものに頭を深く下げてうやうやしく敬う心(revere の名詞・reverence for A)",
       "words": [
         "revere",
         "worship",
         "venerate",
-        "idolize"
+        "idolize",
+        "awe",
+        "reverence"
       ]
     },
     {
@@ -5578,9 +5582,10 @@
         "animosity",
         "grudge",
         "malice",
-        "resent"
+        "resent",
+        "resentment"
       ],
-      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing)"
+      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A)"
     },
     {
       "title": "使い分け:同情・思いやり",
@@ -5591,6 +5596,23 @@
         "compassion"
       ],
       "note": "pity=上から見て「かわいそうに」と思う(It is a pity that=残念だ) ／ sympathy=外から相手の気持ちに寄りそい気の毒に思う(お悔やみ・賛同も) ／ empathy=相手の心の中に入って同じ気持ちを感じる共感 ／ compassion=苦しむ人の痛みをともに感じ、手を差しのべたくなる思いやり"
+    },
+    {
+      "title": "使い分け:苦しみ・絶望",
+      "note": "anguish=胸をぎゅっとしめつけられる心の激痛(in anguish) ／ agony=体も心ももだえる闘うような最高度の苦しみ(in agony・agonizing) ／ despair=希望がすっかり消えた絶望(in despair・despair of doing・形容詞は desperate)",
+      "words": [
+        "anguish",
+        "agony",
+        "despair"
+      ]
+    },
+    {
+      "title": "使い分け:楽観・悲観",
+      "note": "optimism=先を明るく見る、コップの水が半分「も」ある(be optimistic about A) ／ pessimism=先を暗く見る、コップの水が半分「しか」ない(be pessimistic about A)",
+      "words": [
+        "optimism",
+        "pessimism"
+      ]
     },
     {
       "title": "イディオム:やめる・断る・延ばす",
