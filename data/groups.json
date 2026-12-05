@@ -3330,13 +3330,19 @@
     },
     {
       "title": "使い分け:投げる",
-      "note": "throw=腕をふって放ち飛ばす(threw ／ thrown) ／ toss=軽くぽいっと放る ／ hurl=力いっぱい投げつける ／ fling=さっと無造作に投げ出す(flung) ／ cast=(網・視線を)投げかける",
+      "note": "throw=腕をふって放ち飛ばす(threw ／ thrown) ／ toss=軽くぽいっと放る ／ hurl=力いっぱい投げつける ／ fling=さっと無造作に投げ出す(flung) ／ cast=(網・視線を)投げかける ／ lob=ふわっと高い山なりの弧で放る ／ sling=振り回すようにぶらりと放る・肩に掛ける(slung) ／ catapult=ばねで一気にはじき飛ばす(一気に有名にする) ／ pelt=小さな物を次々と浴びせる(pelt A with B) ／ flick=指先でピッと軽くはじく ／ chuck=気軽にぽいっと放って手放す(捨てる・やめる)",
       "words": [
         "throw",
         "toss",
         "hurl",
         "fling",
-        "cast"
+        "cast",
+        "lob",
+        "sling",
+        "catapult",
+        "pelt",
+        "flick",
+        "chuck"
       ]
     },
     {
@@ -3382,7 +3388,7 @@
     },
     {
       "title": "使い分け:割れる・つぶす・ねじる",
-      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung) ／ splinter=細くとがったかけらに裂ける(とげ・分派) ／ squash=上から押してぺちゃんこにする・狭い所に押しこむ ／ mash=やわらかい物を形がなくなるまでどろどろにつぶす ／ explode=中から外へ一気にはじけ飛ぶ(感情・数の急増にも)",
+      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung) ／ splinter=細くとがったかけらに裂ける(とげ・分派) ／ squash=上から押してぺちゃんこにする・狭い所に押しこむ ／ mash=やわらかい物を形がなくなるまでどろどろにつぶす ／ explode=中から外へ一気にはじけ飛ぶ(感情・数の急増にも) ／ fracture=かたい物(骨)にピシッと割れ目が走る(骨折・分裂)",
       "words": [
         "break",
         "crack",
@@ -3400,7 +3406,8 @@
         "splinter",
         "squash",
         "mash",
-        "explode"
+        "explode",
+        "fracture"
       ]
     },
     {
@@ -3787,7 +3794,7 @@
     },
     {
       "title": "使い分け:つなぐ・まぜる・分ける",
-      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A)",
+      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする",
       "words": [
         "connect",
         "link",
@@ -3807,7 +3814,10 @@
         "intertwine",
         "entangle",
         "amalgamate",
-        "coalesce"
+        "coalesce",
+        "unravel",
+        "disentangle",
+        "untangle"
       ]
     },
     {

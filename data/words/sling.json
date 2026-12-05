@@ -1,0 +1,99 @@
+{
+  "word": "sling",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/slɪŋ/",
+  "core_image": {
+    "text": "ひもで振り回すように、ぶらりと勢いよく投げる・掛ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"96\"/><line x1=\"60\" y1=\"74\" x2=\"84\" y2=\"62\"/><path d=\"M84,62 Q112,50 106,30 Q98,14 86,28\"/><circle cx=\"86\" cy=\"32\" r=\"4\"/><line x1=\"110\" y1=\"40\" x2=\"190\" y2=\"30\"/><polyline points=\"182.6,27.1 190,30 183.5,34.7\"/><circle cx=\"198\" cy=\"30\" r=\"5\"/></g><text x=\"150\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">振り回して</text><text x=\"140\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぶらりと掛ける</text></svg>"
+  },
+  "etymology": "古い語 slingen(振り回す) → 石を入れたひもを振り回して放つ道具(投石器) → 勢いよく放る・ぞんざいに投げる → 肩からぶらりと掛ける・つり下げる(つり包帯)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to throw something carelessly or with force; to hang something loosely so that it swings."
+    },
+    {
+      "pos": "名詞",
+      "text": "a band of cloth tied around the neck to support an injured arm; a strap for carrying something."
+    }
+  ],
+  "cautions": [
+    "活用は sling – slung – slung(不規則)",
+    "sling A over one's shoulder=Aを肩にひょいと掛ける(投げ上げる動き)",
+    "名詞 have one's arm in a sling=腕をつっている",
+    "sling=振り回すようにぞんざいに放る/fling=さっと投げ出す/hurl=力いっぱい投げつける"
+  ],
+  "patterns": [
+    {
+      "form": "sling A over one's shoulder",
+      "meaning": "Aを肩に掛ける"
+    },
+    {
+      "form": "sling A into B",
+      "meaning": "AをBにぽいと放りこむ"
+    },
+    {
+      "form": "sling insults / mud at A",
+      "meaning": "Aに悪口を浴びせる"
+    },
+    {
+      "form": "have one's arm in a sling",
+      "meaning": "腕をつり包帯でつっている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "肩",
+      "en": "He slung his bag over his shoulder and left.",
+      "ja": "彼はかばんを肩にひょいと掛けて出ていった。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "She slung her coat onto the sofa.",
+      "ja": "彼女はコートをソファにぽいと放り投げた。"
+    },
+    {
+      "source": "original",
+      "label": "slung",
+      "en": "A camera was slung around his neck.",
+      "ja": "彼の首にはカメラがぶら下がっていた。"
+    },
+    {
+      "source": "original",
+      "label": "悪口",
+      "en": "The candidates slung insults at each other.",
+      "ja": "候補者たちはお互いに悪口を浴びせ合った。"
+    },
+    {
+      "source": "original",
+      "label": "包帯",
+      "en": "She had her arm in a sling after the accident.",
+      "ja": "事故のあと、彼女は腕をつっていた。"
+    },
+    {
+      "source": "original",
+      "label": "投石器",
+      "en": "In the story, David killed the giant with a sling.",
+      "ja": "物語でダビデは投石器で巨人を倒した。"
+    }
+  ],
+  "check_points": [
+    "sling の過去形・過去分詞",
+    "have one's arm in a sling の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で slung over his shoulder の形がよく出る。不規則活用に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3479
+    }
+  ]
+}

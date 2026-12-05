@@ -1,0 +1,98 @@
+{
+  "word": "lob",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/lɑːb/",
+  "core_image": {
+    "text": "ふわっと高い山なりの弧をえがいて放る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"58\" y2=\"56\"/><line x1=\"40\" y1=\"74\" x2=\"26\" y2=\"96\"/><path d=\"M62,52 Q130,-10 196,118\" stroke-dasharray=\"4 4\"/><circle cx=\"198\" cy=\"124\" r=\"5\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"134\" y2=\"58\"/><line x1=\"120\" y1=\"74\" x2=\"106\" y2=\"96\"/></g><text x=\"160\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">山なり</text><text x=\"216\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">頭上</text></svg>"
+  },
+  "etymology": "(もとは「重くのろのろしたもの」の意の語)→ ゆっくり重たげに動く → ボールを高くゆるやかに打ち上げる・放る(ロブ) → (話)質問・批判などをぽんと投げかける",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to throw or hit something, especially a ball, high into the air in a slow curve."
+    },
+    {
+      "pos": "名詞",
+      "text": "a ball thrown or hit high in a slow curve."
+    }
+  ],
+  "cautions": [
+    "lob=高くゆるい山なりで放る(相手の頭の上をこす)/toss=軽くぽいっと放る/hurl=力いっぱい投げつける",
+    "活用は lob – lobbed – lobbing(b を重ねる)",
+    "テニスの「ロブ」と同じ。比ゆで lob a question at A=Aに質問をぽんと投げかける"
+  ],
+  "patterns": [
+    {
+      "form": "lob A (over B)",
+      "meaning": "Aを(Bの上に)山なりに投げる・打つ"
+    },
+    {
+      "form": "lob A at B",
+      "meaning": "AをBめがけて放り投げる"
+    },
+    {
+      "form": "lob A to B",
+      "meaning": "AをBにふわっと放る"
+    },
+    {
+      "form": "a high lob",
+      "meaning": "高いロブ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "over",
+      "en": "She lobbed the ball over the goalkeeper's head.",
+      "ja": "彼女はキーパーの頭上をこえるようにボールをふわりと蹴った。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "He lobbed the keys to me from across the room.",
+      "ja": "彼は部屋の向こうから鍵をふわっと私に放ってよこした。"
+    },
+    {
+      "source": "original",
+      "label": "at",
+      "en": "Protesters lobbed eggs at the politician's car.",
+      "ja": "抗議する人々が政治家の車に卵を放り投げた。"
+    },
+    {
+      "source": "original",
+      "label": "テニス",
+      "en": "She won the point with a perfect lob.",
+      "ja": "彼女は完ぺきなロブでポイントを取った。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Reporters lobbed tough questions at the minister.",
+      "ja": "記者たちは大臣に厳しい質問を次々と投げかけた。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The child lobbed a stone into the pond.",
+      "ja": "その子は池に石をぽーんと投げ入れた。"
+    }
+  ],
+  "check_points": [
+    "lob の投げ方の特徴",
+    "lob の過去形"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツや比ゆ(lob questions)で出る。throw との使い分けを問う語。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3478
+    }
+  ]
+}

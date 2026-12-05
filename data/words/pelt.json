@@ -1,0 +1,99 @@
+{
+  "word": "pelt",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/pelt/",
+  "core_image": {
+    "text": "小さなものを次々と雨あられのように浴びせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"150\" y2=\"54\"/><line x1=\"170\" y1=\"74\" x2=\"188\" y2=\"56\"/><circle cx=\"60\" cy=\"50\" r=\"4\"/><circle cx=\"80\" cy=\"76\" r=\"4\"/><circle cx=\"54\" cy=\"94\" r=\"4\"/><circle cx=\"96\" cy=\"44\" r=\"4\"/><line x1=\"66\" y1=\"52\" x2=\"132\" y2=\"56\"/><polyline points=\"125.2,51.7 132,56 124.8,59.4\"/><line x1=\"86\" y1=\"78\" x2=\"140\" y2=\"76\"/><polyline points=\"132.8,72.4 140,76 133.1,80.1\"/><line x1=\"62\" y1=\"96\" x2=\"140\" y2=\"92\"/><polyline points=\"132.8,88.5 140,92 133.2,96.2\"/></g><text x=\"60\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次々と</text><text x=\"86\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">浴びせる</text></svg>"
+  },
+  "etymology": "(はっきりしない古い語)→ 物を次々と投げつける → 雨・ひょうが激しく打ちつける(pelt down) → (動物の)毛皮 ※毛皮の pelt は別の語源",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to attack someone by throwing many things at them; (of rain) to fall very heavily."
+    },
+    {
+      "pos": "名詞",
+      "text": "the skin of an animal with its fur still on it."
+    }
+  ],
+  "cautions": [
+    "pelt A with B=AにBを次々と投げつける(with に注意。throw B at A と語順が逆)",
+    "It is pelting (down) with rain.=雨が激しく降っている(自動詞)",
+    "pelt=小さな物を次々と浴びせる/hurl=1つを力いっぱい投げつける/bombard=質問などを集中して浴びせる",
+    "名詞 pelt=毛皮(別の語)"
+  ],
+  "patterns": [
+    {
+      "form": "pelt A with B",
+      "meaning": "AにBを次々と投げつける"
+    },
+    {
+      "form": "be pelted with B",
+      "meaning": "Bを浴びせられる"
+    },
+    {
+      "form": "It is pelting (down) (with rain)",
+      "meaning": "雨が激しく降っている"
+    },
+    {
+      "form": "rain pelts against A",
+      "meaning": "雨がAに打ちつける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "with",
+      "en": "The angry crowd pelted the speaker with tomatoes.",
+      "ja": "怒った群衆は演説者にトマトを次々と投げつけた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The children were pelted with snowballs on the way home.",
+      "ja": "子どもたちは帰り道で雪玉を浴びせられた。"
+    },
+    {
+      "source": "original",
+      "label": "雨",
+      "en": "It was pelting down when we left the station.",
+      "ja": "駅を出たとき、雨が激しく降っていた。"
+    },
+    {
+      "source": "original",
+      "label": "against",
+      "en": "Rain pelted against the windows all night.",
+      "ja": "一晩中、雨が窓に打ちつけた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The actor was pelted with questions by reporters.",
+      "ja": "その俳優は記者たちから質問攻めにあった。"
+    },
+    {
+      "source": "original",
+      "label": "毛皮",
+      "en": "Hunters used to sell beaver pelts.",
+      "ja": "猟師はかつてビーバーの毛皮を売っていた。"
+    }
+  ],
+  "check_points": [
+    "pelt A with B と throw B at A の語順のちがい",
+    "It is pelting down. の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で pelt A with B / pelting rain が出る。前置詞 with が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3481
+    }
+  ]
+}

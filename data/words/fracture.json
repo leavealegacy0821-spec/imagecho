@@ -1,0 +1,103 @@
+{
+  "word": "fracture",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈfræktʃər/",
+  "core_image": {
+    "text": "かたいものにピシッと割れ目が走って折れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"50\" y=\"70\" width=\"140\" height=\"24\"/><polyline points=\"114,70 122,78 116,84 124,94\"/><line x1=\"128\" y1=\"60\" x2=\"134\" y2=\"50\"/><line x1=\"110\" y1=\"60\" x2=\"104\" y2=\"50\"/><line x1=\"40\" y1=\"82\" x2=\"20\" y2=\"82\" stroke-dasharray=\"5 5\"/><polyline points=\"27,85.8 20,82 27,78.2\"/><line x1=\"200\" y1=\"82\" x2=\"220\" y2=\"82\" stroke-dasharray=\"5 5\"/><polyline points=\"213,78.2 220,82 213,85.8\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ピシッと</text><text x=\"120\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">割れ目</text></svg>"
+  },
+  "etymology": "ラテン語 frangere(壊す)→ fractus(割れた)→ 骨などかたいものが割れる・折れること(骨折) → 組織・関係にひびが入って分裂する(fraction 断片 / fragile 壊れやすい と同じ仲間)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a crack or break in something hard, especially a bone."
+    },
+    {
+      "pos": "動詞",
+      "text": "to crack or break something hard such as a bone; to split a group into parts."
+    }
+  ],
+  "cautions": [
+    "fracture=骨などかたいものに割れ目・ひびが入る(医療・専門的)/break=折る(広い)/crack=ひびが入る",
+    "have a fractured skull / wrist=頭蓋骨・手首を骨折している(受け身・形容詞の形が多い)",
+    "比ゆ:a fractured society / party=分裂した社会・政党",
+    "fraction(分数・一部)、fragile(壊れやすい)と同じ語根"
+  ],
+  "patterns": [
+    {
+      "form": "fracture one's A",
+      "meaning": "Aを骨折する"
+    },
+    {
+      "form": "a fractured A",
+      "meaning": "骨折したA/分裂したA"
+    },
+    {
+      "form": "a fracture of A",
+      "meaning": "Aの骨折"
+    },
+    {
+      "form": "a stress fracture",
+      "meaning": "疲労骨折"
+    },
+    {
+      "form": "fracture into A",
+      "meaning": "分裂してAになる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "骨折",
+      "en": "She fractured her wrist when she fell off her bike.",
+      "ja": "彼女は自転車から落ちて手首を骨折した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The X-ray showed a small fracture in his leg.",
+      "ja": "レントゲンで彼の脚に小さな骨折が見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "He was taken to hospital with a fractured skull.",
+      "ja": "彼は頭蓋骨骨折で病院に運ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "疲労骨折",
+      "en": "Runners who train too hard may get stress fractures.",
+      "ja": "練習しすぎるランナーは疲労骨折になることがある。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The war left the country deeply fractured.",
+      "ja": "戦争でその国は深く分裂してしまった。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The party fractured into several small groups.",
+      "ja": "その政党はいくつかの小さなグループに分裂した。"
+    }
+  ],
+  "check_points": [
+    "fracture と break のちがい",
+    "a fractured society の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・社会の評論で fracture(=break / split)が出る。fragile と同じ語根。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3484
+    }
+  ]
+}
