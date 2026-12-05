@@ -2108,13 +2108,14 @@
     },
     {
       "title": "使い分け:はっきりしない",
-      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な",
+      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の)",
       "words": [
         "vague",
         "ambiguous",
         "obscure",
         "implicit",
-        "abstract"
+        "abstract",
+        "tacit"
       ]
     },
     {
@@ -3174,12 +3175,14 @@
     },
     {
       "title": "使い分け:やさしい・むごい",
-      "note": "kind=親切な(行い) ／ gentle=力を入れすぎずそっとやさしい ／ generous=惜しまずたっぷり分け与える ／ cruel=相手の痛みを平気で与える",
+      "note": "kind=親切な(行い) ／ gentle=力を入れすぎずそっとやさしい ／ generous=惜しまずたっぷり分け与える ／ cruel=相手の痛みを平気で与える ／ malicious=わざと人を傷つけようとする悪意(重い・犯罪にも) ／ spiteful=根にもってちくりと意地悪を返す(個人的)",
       "words": [
         "kind",
         "gentle",
         "generous",
-        "cruel"
+        "cruel",
+        "malicious",
+        "spiteful"
       ]
     },
     {
@@ -3250,12 +3253,14 @@
     },
     {
       "title": "使い分け:人当たり・敵意",
-      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける",
+      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ",
       "words": [
         "amiable",
         "cordial",
         "aloof",
-        "hostile"
+        "hostile",
+        "amicable",
+        "affable"
       ]
     },
     {
@@ -3288,13 +3293,14 @@
     },
     {
       "title": "使い分け:粘り強い・ゆるがない",
-      "note": "tenacious=つかんだら握って離さない粘り(ほめる) ／ resolute=迷いをときって心を決めた固い決意(ほめる) ／ steadfast=その場に固定されたようにぶれない忠実さ(信念・支持) ／ obstinate=説得されても立ちはだかって変えない強情(悪い意味) ／ stubborn=切り株のようにてこでも動かない頑固さ",
+      "note": "tenacious=つかんだら握って離さない粘り(ほめる) ／ resolute=迷いをときって心を決めた固い決意(ほめる) ／ steadfast=その場に固定されたようにぶれない忠実さ(信念・支持) ／ obstinate=説得されても立ちはだかって変えない強情(悪い意味) ／ stubborn=切り株のようにてこでも動かない頑固さ ／ persistent=はね返されても何度もくり返してやめない(しつこい・長引くにも)",
       "words": [
         "tenacious",
         "resolute",
         "steadfast",
         "obstinate",
-        "stubborn"
+        "stubborn",
+        "persistent"
       ]
     },
     {
@@ -4265,7 +4271,7 @@
     },
     {
       "title": "使い分け:うれしい・悲しい",
-      "note": "happy=運がめぐって満ち足りた幸せ ／ glad=あることを知ってほっとうれしい(補語だけ) ／ cheerful=明るい顔つきで朗らか ／ excited=気持ちがわき立ちわくわく(exciting=物事) ／ sad=心が重く沈んでかなしい ／ unhappy=満ち足りず不満・不幸 ／ miserable=あわれなほどみじめでつらい ／ depressed=下へ押しさげられ落ちこんだ ／ lonely=ひとりぼっちでさびしい(alone=ひとりで) ／ bored=おもしろくなくあきあき(boring=物事)",
+      "note": "happy=運がめぐって満ち足りた幸せ ／ glad=あることを知ってほっとうれしい(補語だけ) ／ cheerful=明るい顔つきで朗らか ／ excited=気持ちがわき立ちわくわく(exciting=物事) ／ sad=心が重く沈んでかなしい ／ unhappy=満ち足りず不満・不幸 ／ miserable=あわれなほどみじめでつらい ／ depressed=下へ押しさげられ落ちこんだ ／ lonely=ひとりぼっちでさびしい(alone=ひとりで) ／ bored=おもしろくなくあきあき(boring=物事) ／ sullen=不満をかかえてむくれて黙りこむ ／ morose=気分が沈みこんで陰気なまま",
       "words": [
         "happy",
         "glad",
@@ -4276,7 +4282,9 @@
         "miserable",
         "depressed",
         "lonely",
-        "bored"
+        "bored",
+        "sullen",
+        "morose"
       ]
     },
     {
@@ -4502,7 +4510,7 @@
     },
     {
       "title": "使い分け:賢い・愚かな",
-      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく",
+      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる",
       "words": [
         "clever",
         "smart",
@@ -4517,7 +4525,9 @@
         "sly",
         "crafty",
         "wily",
-        "devious"
+        "devious",
+        "astute",
+        "gullible"
       ]
     },
     {

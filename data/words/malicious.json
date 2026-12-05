@@ -1,0 +1,94 @@
+{
+  "word": "malicious",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/məˈlɪʃəs/",
+  "core_image": {
+    "text": "わざと人を傷つけようとする悪い心",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"62\" y1=\"46\" x2=\"68\" y2=\"49\"/><line x1=\"78\" y1=\"46\" x2=\"72\" y2=\"49\"/><line x1=\"70\" y1=\"74\" x2=\"96\" y2=\"70\"/><line x1=\"98\" y1=\"70\" x2=\"166\" y2=\"70\"/><polyline points=\"159,66.2 166,70 159,73.8\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"96\"/></g><text x=\"40\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わざと</text><text x=\"130\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">傷つける</text></svg>"
+  },
+  "etymology": "ラテン語 malitia(悪。mal=悪い:malfunction・malnutrition と同じ) → 悪をたくらむ → 悪意のある・意地の悪い",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "intending to harm or upset other people."
+    }
+  ],
+  "cautions": [
+    "「わざと害を与えるつもりの」が中心:malicious gossip(悪意あるうわさ)/malicious software(=malware)",
+    "名詞 malice=悪意(with malice=悪意をもって/bear A no malice=Aに恨みはない)",
+    "spiteful=根にもって小さな意地悪をする(個人的)/malicious=はっきり害を与えようとする(法律・犯罪にも)",
+    "反対は benign(悪意のない・良性の)"
+  ],
+  "patterns": [
+    {
+      "form": "malicious gossip / rumors",
+      "meaning": "悪意あるうわさ"
+    },
+    {
+      "form": "malicious software",
+      "meaning": "悪意あるソフト(マルウェア)"
+    },
+    {
+      "form": "with malice",
+      "meaning": "悪意をもって"
+    },
+    {
+      "form": "bear A no malice",
+      "meaning": "Aに恨みはない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "うわさ",
+      "en": "Someone spread malicious rumors about her online.",
+      "ja": "だれかがネット上で彼女について悪意あるうわさを流した。"
+    },
+    {
+      "source": "original",
+      "label": "ソフト",
+      "en": "Do not open attachments that may contain malicious software.",
+      "ja": "悪意あるソフトを含むかもしれない添付ファイルを開いてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "意図",
+      "en": "The damage to the car was not an accident but malicious.",
+      "ja": "車の傷は事故ではなく悪意によるものだった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He said it without malice; he was only joking.",
+      "ja": "彼は悪気なくそう言った。冗談のつもりだっただけだ。"
+    },
+    {
+      "source": "original",
+      "label": "恨み",
+      "en": "I bear him no malice for what happened.",
+      "ja": "起きたことで彼に恨みはない。"
+    },
+    {
+      "source": "original",
+      "label": "発言",
+      "en": "She made a malicious comment to hurt his feelings.",
+      "ja": "彼女は彼の気持ちを傷つけようと意地の悪いことを言った。"
+    }
+  ],
+  "check_points": [
+    "mal- の意味",
+    "名詞 malice を使った without malice の意味"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "ネット・犯罪の長文で malicious / malice が出る。mal-(悪い)の接頭辞で類推させる問題も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3502
+    }
+  ]
+}
