@@ -1,0 +1,94 @@
+{
+  "word": "overrule",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌoʊvərˈruːl/",
+  "core_image": {
+    "text": "上の立場から、下の決定を押さえつけて退ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"100\" width=\"60\" height=\"40\"/><circle cx=\"60\" cy=\"12\" r=\"10\"/><line x1=\"60\" y1=\"22\" x2=\"60\" y2=\"66\"/><line x1=\"60\" y1=\"66\" x2=\"50\" y2=\"100\"/><line x1=\"60\" y1=\"66\" x2=\"70\" y2=\"100\"/><line x1=\"60\" y1=\"34\" x2=\"100\" y2=\"50\"/><line x1=\"60\" y1=\"34\" x2=\"46\" y2=\"52\"/><line x1=\"108\" y1=\"54\" x2=\"168\" y2=\"98\"/><polyline points=\"164.6,90.8 168,98 160.1,96.9\"/><rect x=\"160\" y=\"104\" width=\"50\" height=\"30\"/><line x1=\"168\" y1=\"110\" x2=\"202\" y2=\"128\"/><line x1=\"202\" y1=\"110\" x2=\"168\" y2=\"128\"/></g><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上から</text><text x=\"218\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">却下</text></svg>"
+  },
+  "etymology": "over(上から) + rule(支配する・裁定する) → 上の権限で裁く → (下の決定・意見・異議を)却下する・くつがえす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially change or reject a decision or opinion because you have more authority."
+    }
+  ],
+  "cautions": [
+    "overrule A=上の権限でA(決定・異議・人)を却下する。人も目的語になる(be overruled=意見を退けられる)",
+    "裁判の決まり文句:Objection overruled.=異議を却下します(反対は sustained=認めます)",
+    "overrule=権限で退ける/overturn=判決などを逆にひっくり返す/override=(規則・機能より)優先させる・無効にする",
+    "reject=単に断る(権限の上下は問わない)"
+  ],
+  "patterns": [
+    {
+      "form": "overrule A",
+      "meaning": "Aを(上の権限で)却下する"
+    },
+    {
+      "form": "be overruled",
+      "meaning": "意見・決定を退けられる"
+    },
+    {
+      "form": "Objection overruled.",
+      "meaning": "異議を却下する"
+    },
+    {
+      "form": "overrule a decision",
+      "meaning": "決定をくつがえす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "決定",
+      "en": "The principal overruled the teachers' decision to cancel the trip.",
+      "ja": "校長は旅行を中止するという教師たちの決定をくつがえした。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "\"Objection overruled,\" said the judge.",
+      "ja": "「異議を却下します」と裁判官は言った。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "I wanted to go, but I was overruled by my parents.",
+      "ja": "私は行きたかったが、両親に却下された。"
+    },
+    {
+      "source": "original",
+      "label": "上級",
+      "en": "The Supreme Court overruled the lower court.",
+      "ja": "最高裁判所は下級裁判所の判断を退けた。"
+    },
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "The manager overruled all objections and started the project.",
+      "ja": "部長はすべての反対意見を押し切って計画を始めた。"
+    },
+    {
+      "source": "original",
+      "label": "reject",
+      "en": "The committee rejected the plan, but the president overruled them.",
+      "ja": "委員会はその計画を否決したが、会長がその判断をくつがえした。"
+    }
+  ],
+  "check_points": [
+    "Objection overruled. の意味",
+    "overrule と overturn のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "法律・組織の話で出る。「上の立場から退ける」核心と be overruled の受け身が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3497
+    }
+  ]
+}

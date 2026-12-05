@@ -94,14 +94,16 @@
     },
     {
       "title": "使い分け:反論する・くつがえす",
-      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす",
+      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす ／ overturn=上下ごとぐるりとひっくり返す(判決・定説をくつがえす) ／ overrule=上の立場から下の決定・異議を却下する(Objection overruled.)",
       "words": [
         "refute",
         "rebut",
         "disprove",
         "contradict",
         "deny",
-        "debunk"
+        "debunk",
+        "overturn",
+        "overrule"
       ]
     },
     {
@@ -1422,7 +1424,7 @@
     },
     {
       "title": "使い分け:育てる",
-      "note": "raise=(子を)育てる ／ rear=(堅)養い育てる ／ breed=(動物を)繁殖させる ／ foster=(里親として)育成・促進する ／ nurture=栄養を与えて大切に育む ／ cultivate=耕して育てる・養う ／ train=訓練する",
+      "note": "raise=(子を)育てる ／ rear=(堅)養い育てる ／ breed=(動物を)繁殖させる ／ foster=(里親として)育成・促進する ／ nurture=栄養を与えて大切に育む ／ cultivate=耕して育てる・養う ／ train=訓練する ／ nourish=栄養をしみこませて中から育てる(体・土・心)",
       "words": [
         "raise",
         "rear",
@@ -1430,7 +1432,8 @@
         "foster",
         "nurture",
         "cultivate",
-        "train"
+        "train",
+        "nourish"
       ]
     },
     {
@@ -2037,13 +2040,16 @@
     },
     {
       "title": "使い分け:罰と報い",
-      "note": "punish=罰する ／ discipline=しつけ・規律 ／ sentence=判決を下す ／ fine=罰金を科す ／ reward=報いる",
+      "note": "punish=罰する ／ discipline=しつけ・規律 ／ sentence=判決を下す ／ fine=罰金を科す ／ reward=報いる ／ retaliate=やられた分をそのまま相手に打ち返す(against が要る・国どうしの報復) ／ avenge=やられた仲間のために正義のかたきを討つ(目的語は被害・やられた人) ／ revenge=うらみを晴らす個人的な仕返し(take revenge on A)",
       "words": [
         "punish",
         "discipline",
         "sentence",
         "fine",
-        "reward"
+        "reward",
+        "retaliate",
+        "avenge",
+        "revenge"
       ]
     },
     {
@@ -4052,14 +4058,18 @@
     },
     {
       "title": "使い分け:上回る・しのぐ",
-      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる",
+      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる ／ outdo=相手のやったことのさらに上を行く(not to be outdone=負けじと) ／ outnumber=数の多さで上回る(主語が多い側) ／ outgrow=大きくなってそれまでの枠からはみ出す(服・習慣を卒業する) ／ outlive=相手の一生より先まで生きる",
       "words": [
         "surpass",
         "exceed",
         "excel",
         "outweigh",
         "overshadow",
-        "eclipse"
+        "eclipse",
+        "outdo",
+        "outnumber",
+        "outgrow",
+        "outlive"
       ]
     },
     {
