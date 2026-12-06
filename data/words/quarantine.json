@@ -1,0 +1,99 @@
+{
+  "word": "quarantine",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkwɔːrəntiːn/",
+  "core_image": {
+    "text": "うつらないよう、しばらく囲いの中に離しておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"45\" y=\"30\" width=\"80\" height=\"110\"/><circle cx=\"85\" cy=\"52\" r=\"10\"/><line x1=\"85\" y1=\"62\" x2=\"85\" y2=\"106\"/><line x1=\"85\" y1=\"106\" x2=\"75\" y2=\"140\"/><line x1=\"85\" y1=\"106\" x2=\"95\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/></g><text x=\"180\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">離しておく</text></svg>"
+  },
+  "etymology": "イタリア語 quaranta giorni(40日)→ 疫病の地から来た船を40日港で待たせた → (感染を防ぐための)隔離・隔離期間 / (動)隔離する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a period of time when a person or animal is kept away from others to stop a disease from spreading."
+    },
+    {
+      "pos": "動詞",
+      "text": "to keep a person or animal away from others for this reason."
+    }
+  ],
+  "cautions": [
+    "名詞は無冠詞の in quarantine=隔離されて、が多い(be in quarantine / be placed in quarantine)",
+    "動詞:quarantine A=Aを隔離する(be quarantined for two weeks)",
+    "由来は「40日」:quarant- は forty と同じ流れの数字",
+    "isolate=一人だけ切り離す(病気以外にも)/quarantine=感染していそうな人・動物を一定期間離しておく"
+  ],
+  "patterns": [
+    {
+      "form": "be in quarantine",
+      "meaning": "隔離されている"
+    },
+    {
+      "form": "be placed / put in quarantine",
+      "meaning": "隔離される"
+    },
+    {
+      "form": "quarantine A",
+      "meaning": "Aを隔離する"
+    },
+    {
+      "form": "a quarantine period",
+      "meaning": "隔離期間"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "be in quarantine",
+      "en": "The passengers had to stay in quarantine for two weeks.",
+      "ja": "乗客たちは2週間隔離されていなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "be placed in quarantine",
+      "en": "Anyone with a fever was placed in quarantine.",
+      "ja": "熱のある人はだれでも隔離された。"
+    },
+    {
+      "source": "original",
+      "label": "quarantine A",
+      "en": "The ship was quarantined in the harbor.",
+      "ja": "その船は港で隔離された。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Dogs brought into the country must be quarantined first.",
+      "ja": "国内に持ちこまれる犬は、まず隔離されなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "a quarantine period",
+      "en": "The quarantine period was shortened to seven days.",
+      "ja": "隔離期間は7日に短縮された。"
+    },
+    {
+      "source": "original",
+      "label": "由来",
+      "en": "The word quarantine comes from the Italian for \"forty days.\"",
+      "ja": "quarantine という語は、イタリア語の「40日」から来ている。"
+    }
+  ],
+  "check_points": [
+    "in quarantine(冠詞なし)の形を言えるか",
+    "isolate とのちがいと「40日」の由来を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "感染症の長文で出る。be in quarantine の表現と、isolate との言いかえが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3658
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "word": "surgery",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsɜːrdʒəri/",
+  "core_image": {
+    "text": "手で体を開いて、中から治す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"100\" width=\"140\" height=\"8\"/><line x1=\"50\" y1=\"108\" x2=\"50\" y2=\"140\"/><line x1=\"170\" y1=\"108\" x2=\"170\" y2=\"140\"/><circle cx=\"60\" cy=\"88\" r=\"10\"/><line x1=\"70\" y1=\"92\" x2=\"160\" y2=\"92\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"205\" y1=\"74\" x2=\"178\" y2=\"84\"/><line x1=\"178\" y1=\"84\" x2=\"166\" y2=\"88\"/></g><text x=\"115\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手で治す</text></svg>"
+  },
+  "etymology": "ギリシャ語 kheir(手)+ ergon(仕事 ← energy と同じ根)→ 手でする仕事 → 外科手術 / 外科 / (イギリスで)診療所・診察時間",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "medical treatment in which a doctor cuts open the body to repair or remove something."
+    },
+    {
+      "pos": "名詞",
+      "text": "(British) a place where a doctor sees patients."
+    }
+  ],
+  "cautions": [
+    "ふつう数えない:have / undergo surgery=手術を受ける(a surgery としないことが多い)。個々の手術は an operation",
+    "「手術を受ける」は have surgery。do surgery / perform surgery は医者側",
+    "人は surgeon=外科医、形 surgical=外科の(surgical mask)",
+    "medicine=薬で内側から治す(内科)/surgery=切って手で治す(外科)/treatment=治療全般"
+  ],
+  "patterns": [
+    {
+      "form": "have / undergo surgery",
+      "meaning": "手術を受ける"
+    },
+    {
+      "form": "perform surgery on A",
+      "meaning": "Aに手術を行う"
+    },
+    {
+      "form": "heart surgery",
+      "meaning": "心臓手術"
+    },
+    {
+      "form": "recover from surgery",
+      "meaning": "手術から回復する"
+    },
+    {
+      "form": "a surgeon",
+      "meaning": "外科医"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "have surgery",
+      "en": "She had surgery on her knee after the accident.",
+      "ja": "彼女は事故のあと、ひざの手術を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "undergo surgery",
+      "en": "The patient underwent surgery to remove the tumor.",
+      "ja": "その患者は腫瘍を取りのぞく手術を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "perform surgery",
+      "en": "The doctors performed surgery on the baby's heart.",
+      "ja": "医師たちは赤ちゃんの心臓に手術を行った。"
+    },
+    {
+      "source": "original",
+      "label": "recover from surgery",
+      "en": "It took him two months to recover from surgery.",
+      "ja": "彼が手術から回復するのに2か月かかった。"
+    },
+    {
+      "source": "original",
+      "label": "surgeon",
+      "en": "The surgeon said the surgery went well.",
+      "ja": "外科医は手術はうまくいったと言った。"
+    },
+    {
+      "source": "original",
+      "label": "手術を待つ",
+      "en": "Some patients wait months for surgery.",
+      "ja": "手術を何か月も待つ患者もいる。"
+    }
+  ],
+  "check_points": [
+    "have / undergo surgery(a を付けない)の形を言えるか",
+    "surgeon・surgical と、medicine とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療の長文で出る。undergo surgery の表現と、operation との言いかえが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3659
+    }
+  ]
+}

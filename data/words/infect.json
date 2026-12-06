@@ -1,0 +1,106 @@
+{
+  "word": "infect",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈfekt/",
+  "core_image": {
+    "text": "病原体が中に入りこみ、相手を染めてしまう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><circle cx=\"95\" cy=\"45\" r=\"3\"/><circle cx=\"120\" cy=\"40\" r=\"3\"/><circle cx=\"145\" cy=\"45\" r=\"3\"/><line x1=\"76\" y1=\"58\" x2=\"164\" y2=\"58\" stroke-dasharray=\"5 5\"/><polyline points=\"157,54.2 164,58 157,61.8\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">病原体</text><text x=\"120\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うつす</text></svg>"
+  },
+  "etymology": "in(中へ)+ fect(= facere 作る・置く ← affect・effect と同じ)→ 中にひたして染める → (病気を)うつす・感染させる / (気持ちを)うつす / (コンピューターに)ウイルスが入る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give someone a disease."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a computer have a virus."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make others feel the same emotion."
+    }
+  ],
+  "cautions": [
+    "型:infect A with B=AにBをうつす。受け身 be infected with A=Aに感染している",
+    "名詞 infection=感染(症)、形 infectious=感染性の・(気分が)うつりやすい",
+    "コンピューターウイルスや、笑い・熱意が「うつる」にも使う",
+    "contagious=触れ合ってうつりやすい(人から人)/infect=病原体が中に入りこんで感染させる(動き)"
+  ],
+  "patterns": [
+    {
+      "form": "infect A with B",
+      "meaning": "AにBをうつす"
+    },
+    {
+      "form": "be infected with A",
+      "meaning": "Aに感染している"
+    },
+    {
+      "form": "an infection",
+      "meaning": "感染(症)"
+    },
+    {
+      "form": "an infectious disease",
+      "meaning": "感染症"
+    },
+    {
+      "form": "infect A's computer",
+      "meaning": "Aのコンピューターに(ウイルスが)入る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "be infected with",
+      "en": "Thousands of people were infected with the virus.",
+      "ja": "何千人もの人がそのウイルスに感染した。"
+    },
+    {
+      "source": "original",
+      "label": "infect A with B",
+      "en": "A sick person can infect others with the flu.",
+      "ja": "病気の人はほかの人にインフルエンザをうつすことがある。"
+    },
+    {
+      "source": "original",
+      "label": "infection",
+      "en": "Wash your hands to prevent infection.",
+      "ja": "感染を防ぐために手を洗いなさい。"
+    },
+    {
+      "source": "original",
+      "label": "infectious disease",
+      "en": "Malaria is an infectious disease carried by mosquitoes.",
+      "ja": "マラリアは蚊が運ぶ感染症だ。"
+    },
+    {
+      "source": "original",
+      "label": "コンピューター",
+      "en": "The virus infected every computer in the office.",
+      "ja": "そのウイルスは会社のすべてのコンピューターに入りこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "気持ち",
+      "en": "Her laughter infected everyone in the room.",
+      "ja": "彼女の笑いは部屋の全員にうつった。"
+    }
+  ],
+  "check_points": [
+    "infect A with B / be infected with A の形を言えるか",
+    "infection・infectious の派生語を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "感染症の長文で出る。be infected with の語法と、infectious / contagious の区別が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3664
+    }
+  ]
+}

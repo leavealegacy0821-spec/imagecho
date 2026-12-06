@@ -1,0 +1,98 @@
+{
+  "word": "epidemic",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌepɪˈdemɪk/",
+  "core_image": {
+    "text": "ある地域の人々のあいだに、病気がいっせいに広がる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"120\" cy=\"95\" rx=\"80\" ry=\"35\"/><circle cx=\"80\" cy=\"90\" r=\"5\"/><circle cx=\"105\" cy=\"105\" r=\"5\"/><circle cx=\"120\" cy=\"82\" r=\"5\"/><circle cx=\"140\" cy=\"108\" r=\"5\"/><circle cx=\"160\" cy=\"88\" r=\"5\"/><circle cx=\"95\" cy=\"78\" r=\"5\"/><circle cx=\"175\" cy=\"102\" r=\"5\"/><circle cx=\"65\" cy=\"106\" r=\"5\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひとつの地域</text></svg>"
+  },
+  "etymology": "epi(〜の上に・間に)+ demos(人々 ← democracy と同じ)→ 人々の間に広がる → (地域での)流行病・まん延 / (悪いことの)急な広がり",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large number of cases of a disease in one area at the same time."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sudden increase in something bad."
+    }
+  ],
+  "cautions": [
+    "数えられる名詞:an epidemic of A=Aの流行",
+    "比喩でも使う:an epidemic of crime / obesity=犯罪・肥満の急増",
+    "reach epidemic proportions=大流行の規模になる(epidemic は形容詞的に「まん延している」)",
+    "outbreak=突然の発生(始まり)/epidemic=ある地域・国での大流行/pandemic=世界じゅうでの大流行"
+  ],
+  "patterns": [
+    {
+      "form": "an epidemic of A",
+      "meaning": "Aの流行"
+    },
+    {
+      "form": "a flu epidemic",
+      "meaning": "インフルエンザの流行"
+    },
+    {
+      "form": "reach epidemic proportions",
+      "meaning": "大流行の規模になる"
+    },
+    {
+      "form": "an outbreak",
+      "meaning": "(病気の)突然の発生"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "an epidemic of",
+      "en": "An epidemic of cholera broke out in the city.",
+      "ja": "その都市でコレラが流行した。"
+    },
+    {
+      "source": "original",
+      "label": "a flu epidemic",
+      "en": "Schools were closed because of a flu epidemic.",
+      "ja": "インフルエンザの流行のため学校が閉鎖された。"
+    },
+    {
+      "source": "original",
+      "label": "outbreak",
+      "en": "The epidemic began with a small outbreak in a village.",
+      "ja": "その流行は、ある村での小さな発生から始まった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Some experts speak of an epidemic of loneliness among young people.",
+      "ja": "若者のあいだに孤独がまん延していると言う専門家もいる。"
+    },
+    {
+      "source": "original",
+      "label": "proportions",
+      "en": "Obesity has reached epidemic proportions in some countries.",
+      "ja": "いくつかの国では肥満が大流行の規模に達している。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The epidemic killed nearly a third of the population.",
+      "ja": "その流行病で人口のほぼ3分の1が亡くなった。"
+    }
+  ],
+  "check_points": [
+    "outbreak・epidemic・pandemic の広がりのちがいを言えるか",
+    "比喩(an epidemic of loneliness)の意味を取れるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "感染症・社会問題の長文で出る。pandemic・outbreak との区別と、比喩の用法が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3666
+    }
+  ]
+}

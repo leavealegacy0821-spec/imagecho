@@ -1,0 +1,103 @@
+{
+  "word": "antibiotic",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˌæntibaɪˈɑːtɪk/",
+  "core_image": {
+    "text": "体の中の細菌に向かっていき、やっつける薬",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"80\" width=\"60\" height=\"24\" rx=\"12\"/><line x1=\"70\" y1=\"80\" x2=\"70\" y2=\"104\"/><line x1=\"105\" y1=\"92\" x2=\"145\" y2=\"92\"/><polyline points=\"138,88.2 145,92 138,95.8\"/><ellipse cx=\"180\" cy=\"92\" rx=\"24\" ry=\"14\"/><line x1=\"165\" y1=\"80\" x2=\"195\" y2=\"104\"/><line x1=\"195\" y1=\"80\" x2=\"165\" y2=\"104\"/><line x1=\"204\" y1=\"92\" x2=\"216\" y2=\"86\"/><line x1=\"156\" y1=\"92\" x2=\"148\" y2=\"100\"/></g><text x=\"70\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">薬</text><text x=\"180\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">細菌</text></svg>"
+  },
+  "etymology": "anti(〜に反対して)+ bio(生命 ← biology と同じ)+ -tic → 生き物(細菌)に対抗する → 抗生物質",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a medicine that kills bacteria or stops them from growing."
+    },
+    {
+      "pos": "形容詞",
+      "text": "relating to such medicines."
+    }
+  ],
+  "cautions": [
+    "ふつう複数形で使う:take antibiotics=抗生物質を飲む、be on antibiotics=抗生物質を服用中",
+    "細菌(bacteria)には効くが、ウイルス(virus)には効かない──長文の定番の内容",
+    "使いすぎると効かない菌(antibiotic-resistant bacteria=耐性菌)が生まれる",
+    "vaccine=前もって守りを作らせる/antibiotic=入りこんだ細菌をやっつける"
+  ],
+  "patterns": [
+    {
+      "form": "take antibiotics",
+      "meaning": "抗生物質を飲む"
+    },
+    {
+      "form": "be on antibiotics",
+      "meaning": "抗生物質を服用している"
+    },
+    {
+      "form": "prescribe antibiotics",
+      "meaning": "抗生物質を処方する"
+    },
+    {
+      "form": "antibiotic resistance",
+      "meaning": "抗生物質への耐性"
+    },
+    {
+      "form": "antibiotic-resistant bacteria",
+      "meaning": "耐性菌"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "take antibiotics",
+      "en": "The doctor told me to take antibiotics for a week.",
+      "ja": "医者は1週間抗生物質を飲むように言った。"
+    },
+    {
+      "source": "original",
+      "label": "ウイルス",
+      "en": "Antibiotics do not work against viruses such as the common cold.",
+      "ja": "抗生物質はかぜのようなウイルスには効かない。"
+    },
+    {
+      "source": "original",
+      "label": "prescribe",
+      "en": "Doctors should not prescribe antibiotics too often.",
+      "ja": "医者は抗生物質をあまりひんぱんに処方すべきではない。"
+    },
+    {
+      "source": "original",
+      "label": "resistance",
+      "en": "The overuse of antibiotics has led to antibiotic resistance.",
+      "ja": "抗生物質の使いすぎが、抗生物質への耐性につながっている。"
+    },
+    {
+      "source": "original",
+      "label": "be on antibiotics",
+      "en": "She has been on antibiotics since Monday.",
+      "ja": "彼女は月曜日から抗生物質を飲んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The discovery of penicillin, the first antibiotic, changed medicine forever.",
+      "ja": "最初の抗生物質ペニシリンの発見は医学を永遠に変えた。"
+    }
+  ],
+  "check_points": [
+    "細菌には効き、ウイルスには効かないと説明できるか",
+    "antibiotic resistance の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・科学の長文で出る。ウイルスには効かないこと、耐性菌の話が内容一致で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3663
+    }
+  ]
+}
