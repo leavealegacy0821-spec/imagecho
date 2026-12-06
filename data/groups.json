@@ -2169,7 +2169,7 @@
     },
     {
       "title": "使い分け:十分・不足",
-      "note": "sufficient=必要を満たすのに足りる ／ adequate=要求にちょうど見合う ／ scarce=乏しい・少ない ／ lack=欠けている ／ short=足りない ／ abound=たくさんある ／ abundant=波があふれるほど豊富 ／ ample=十分なうえにゆとりがある ／ plentiful=かごに山盛り、たっぷりある ／ meager=大皿にちょっぴり、みじめなほど少ない ／ sparse=広い範囲にぽつぽつ散らばってまばら ／ scant=必要な量に届かず、ほとんどない(名詞の前だけ) ／ copious=書いても注いでもまだ出てくるほどたっぷり(take copious notes) ／ profuse=前へ注ぎ出て止まらないほどあふれ出る(apologize profusely) ／ teem with=生き物がうようよ湧くほどいっぱい ／ brim with=器のふちまでいまにもこぼれそうに満ちる",
+      "note": "sufficient=必要を満たすのに足りる ／ adequate=要求にちょうど見合う ／ scarce=乏しい・少ない ／ lack=欠けている ／ short=足りない ／ abound=たくさんある ／ abundant=波があふれるほど豊富 ／ ample=十分なうえにゆとりがある ／ plentiful=かごに山盛り、たっぷりある ／ meager=大皿にちょっぴり、みじめなほど少ない ／ sparse=広い範囲にぽつぽつ散らばってまばら ／ scant=必要な量に届かず、ほとんどない(名詞の前だけ) ／ copious=書いても注いでもまだ出てくるほどたっぷり(take copious notes) ／ profuse=前へ注ぎ出て止まらないほどあふれ出る(apologize profusely) ／ teem with=生き物がうようよ湧くほどいっぱい ／ brim with=器のふちまでいまにもこぼれそうに満ちる ／ excessive=ちょうどよい線をこえて多すぎる(悪い意味) ／ deficient=あるべき分が欠けて満たない",
       "words": [
         "sufficient",
         "adequate",
@@ -2186,7 +2186,9 @@
         "copious",
         "profuse",
         "teem",
-        "brim"
+        "brim",
+        "excessive",
+        "deficient"
       ]
     },
     {
@@ -2285,7 +2287,7 @@
     },
     {
       "title": "使い分け:厳しい",
-      "note": "strict=規則に厳格な ／ severe=(被害・罰が)ひどく厳しい ／ tough=手ごわい・頑丈な ／ rough=粗い・荒い ／ steep=急な・(値段が)法外な ／ bitter=苦い・つらく痛烈な ／ crude=手を加えていない粗い・下品な",
+      "note": "strict=規則に厳格な ／ severe=(被害・罰が)ひどく厳しい ／ tough=手ごわい・頑丈な ／ rough=粗い・荒い ／ steep=急な・(値段が)法外な ／ bitter=苦い・つらく痛烈な ／ crude=手を加えていない粗い・下品な ／ harsh=ざらざら当たって痛めつけるほどきつい ／ stern=表情・態度がこわばって甘さを見せない ／ rigorous=少しもゆるめず徹底して厳密",
       "words": [
         "strict",
         "severe",
@@ -2293,7 +2295,10 @@
         "rough",
         "steep",
         "bitter",
-        "crude"
+        "crude",
+        "harsh",
+        "stern",
+        "rigorous"
       ]
     },
     {
@@ -2778,14 +2783,15 @@
     },
     {
       "title": "使い分け:大きい",
-      "note": "huge=見上げるほどずっしり大きい(日常) ／ vast=果てしなく広がる・ばく大な ／ enormous=ふつうの物差しをはるかに超える ／ immense=はかりきれないほど(抽象にも) ／ tremendous=身ぶるいするほどものすごい ／ massive=中身が詰まってどっしり・大規模な",
+      "note": "huge=見上げるほどずっしり大きい(日常) ／ vast=果てしなく広がる・ばく大な ／ enormous=ふつうの物差しをはるかに超える ／ immense=はかりきれないほど(抽象にも) ／ tremendous=身ぶるいするほどものすごい ／ massive=中身が詰まってどっしり・大規模な ／ colossal=巨像のように圧倒的に大きい・とてつもない",
       "words": [
         "huge",
         "vast",
         "enormous",
         "immense",
         "tremendous",
-        "massive"
+        "massive",
+        "colossal"
       ]
     },
     {
@@ -3982,7 +3988,7 @@
     },
     {
       "title": "使い分け:丈夫な・もろい",
-      "note": "sturdy=作りや体つきがどっしりして倒れない ／ robust=中から力があふれ、衝撃や変化に強い(robust economy) ／ durable=時間がたってもすり減らず長もちする ／ resilient=へこんでもはね返って立ち直る(resilience) ／ frail=年や病気で体がか細く弱々しい(人) ／ feeble=出てくる力・声・光・言いわけが弱く効き目がない ／ brittle=かたいのに曲がらず、ポキッと折れる ／ fragile=こわれやすく、そっと扱う必要がある(物)",
+      "note": "sturdy=作りや体つきがどっしりして倒れない ／ robust=中から力があふれ、衝撃や変化に強い(robust economy) ／ durable=時間がたってもすり減らず長もちする ／ resilient=へこんでもはね返って立ち直る(resilience) ／ frail=年や病気で体がか細く弱々しい(人) ／ feeble=出てくる力・声・光・言いわけが弱く効き目がない ／ brittle=かたいのに曲がらず、ポキッと折れる ／ fragile=こわれやすく、そっと扱う必要がある(物) ／ delicate=そっと扱わないとこわれる繊細さ・微妙な",
       "words": [
         "sturdy",
         "robust",
@@ -3991,7 +3997,8 @@
         "frail",
         "feeble",
         "brittle",
-        "fragile"
+        "fragile",
+        "delicate"
       ]
     },
     {
@@ -4066,7 +4073,7 @@
     },
     {
       "title": "使い分け:かたい・しなやか",
-      "note": "firm=しっかりしてぐらつかない ／ solid=中身が詰まってかたい ／ rigid=曲がらずこちこち(規則が融通のきかない) ／ flexible=しなやかに曲がる・融通がきく ／ fragile=こわれやすくもろい ／ stiff=こわばって曲がりにくい(a stiff neck=首のこり) ／ tight=すき間なくぎゅっとしまった(⇔loose)",
+      "note": "firm=しっかりしてぐらつかない ／ solid=中身が詰まってかたい ／ rigid=曲がらずこちこち(規則が融通のきかない) ／ flexible=しなやかに曲がる・融通がきく ／ fragile=こわれやすくもろい ／ stiff=こわばって曲がりにくい(a stiff neck=首のこり) ／ tight=すき間なくぎゅっとしまった(⇔loose) ／ elastic=伸ばしても元にもどる ／ supple=体や革がやわらかくしなう ／ pliable=手で曲げて形を変えやすい・言いなり",
       "words": [
         "firm",
         "solid",
@@ -4074,7 +4081,10 @@
         "flexible",
         "fragile",
         "stiff",
-        "tight"
+        "tight",
+        "elastic",
+        "supple",
+        "pliable"
       ]
     },
     {
