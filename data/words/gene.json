@@ -1,0 +1,98 @@
+{
+  "word": "gene",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/dʒiːn/",
+  "core_image": {
+    "text": "親から子へ受けつがれる、からだの設計図",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"176\" cy=\"96\" r=\"7\"/><line x1=\"176\" y1=\"103\" x2=\"176\" y2=\"124\"/><line x1=\"176\" y1=\"124\" x2=\"169\" y2=\"140\"/><line x1=\"176\" y1=\"124\" x2=\"183\" y2=\"140\"/><line x1=\"80\" y1=\"84\" x2=\"160\" y2=\"100\" stroke-dasharray=\"5 5\"/><polyline points=\"153.9,94.9 160,100 152.4,102.4\"/></g><text x=\"124\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">受けつぐ</text></svg>"
+  },
+  "etymology": "gen(生む・生まれ ← generate・generation と同じ)→ 生まれつき伝わるもの → 遺伝子",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a unit in a cell that controls a particular quality passed from parents to children."
+    }
+  ],
+  "cautions": [
+    "可算名詞:genes。形容詞は genetic=遺伝(子)の(genetic engineering=遺伝子工学)",
+    "be in A's genes=Aの生まれつき(遺伝)だ",
+    "DNA=遺伝情報を運ぶ物質/gene=その中の、1つの性質を決める情報の単位",
+    "heredity=遺伝(という現象)/gene=遺伝のもとになる単位"
+  ],
+  "patterns": [
+    {
+      "form": "a gene for A",
+      "meaning": "Aの遺伝子"
+    },
+    {
+      "form": "pass on genes",
+      "meaning": "遺伝子を伝える"
+    },
+    {
+      "form": "genetic",
+      "meaning": "遺伝(子)の"
+    },
+    {
+      "form": "be in A's genes",
+      "meaning": "Aの生まれつきだ"
+    },
+    {
+      "form": "genetic engineering",
+      "meaning": "遺伝子工学"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "pass on",
+      "en": "Parents pass on their genes to their children.",
+      "ja": "親は子に遺伝子を伝える。"
+    },
+    {
+      "source": "original",
+      "label": "a gene for",
+      "en": "Scientists have found a gene for eye color.",
+      "ja": "科学者たちは目の色を決める遺伝子を見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "in one's genes",
+      "en": "Musical talent seems to be in her genes.",
+      "ja": "音楽の才能は彼女の生まれつきのようだ。"
+    },
+    {
+      "source": "original",
+      "label": "genetic",
+      "en": "Some diseases are genetic.",
+      "ja": "遺伝性の病気もある。"
+    },
+    {
+      "source": "original",
+      "label": "genes and environment",
+      "en": "Our personality is shaped by both genes and environment.",
+      "ja": "性格は遺伝子と環境の両方によって形づくられる。"
+    },
+    {
+      "source": "original",
+      "label": "genetic engineering",
+      "en": "Genetic engineering raises many ethical questions.",
+      "ja": "遺伝子工学は多くの倫理的な問題を投げかける。"
+    }
+  ],
+  "check_points": [
+    "gen(生む)のつながりと、形容詞 genetic を言えるか",
+    "DNA と gene のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "生物・医療の長文の定番。形容詞 genetic と、「遺伝か環境か(genes and environment)」の論点が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3686
+    }
+  ]
+}
