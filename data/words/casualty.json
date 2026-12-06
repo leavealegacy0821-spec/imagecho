@@ -1,0 +1,98 @@
+{
+  "word": "casualty",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkæʒuəlti/",
+  "core_image": {
+    "text": "思いがけず降りかかって、倒れた人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"134\" x2=\"140\" y2=\"134\"/><circle cx=\"50\" cy=\"132\" r=\"8\"/><line x1=\"140\" y1=\"134\" x2=\"162\" y2=\"126\"/><line x1=\"140\" y1=\"134\" x2=\"162\" y2=\"140\"/><line x1=\"120\" y1=\"30\" x2=\"104\" y2=\"110\"/><polyline points=\"109.1,103.9 104,110 101.6,102.4\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">突然</text></svg>"
+  },
+  "etymology": "ラテン語 casus(落ちること・偶然 ← case・casual と同じ)→ 思いがけず降りかかる → 事故 → (事故・戦争の)死傷者 / 犠牲になったもの",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is killed or injured in a war or accident."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person or thing that suffers as a result of something."
+    }
+  ],
+  "cautions": [
+    "死者だけでなく「負傷者」も含む:heavy casualties=多数の死傷者(複数形でよく使う)",
+    "比喩で「犠牲になったもの」:Truth is the first casualty of war.",
+    "casual(何気ない・偶然の)と同じ根",
+    "victim=被害を受けた人一般(犯罪・病気にも)/casualty=事故・戦争での死傷者として数える人"
+  ],
+  "patterns": [
+    {
+      "form": "heavy casualties",
+      "meaning": "多数の死傷者"
+    },
+    {
+      "form": "civilian casualties",
+      "meaning": "一般市民の死傷者"
+    },
+    {
+      "form": "suffer casualties",
+      "meaning": "死傷者を出す"
+    },
+    {
+      "form": "a casualty of A",
+      "meaning": "Aの犠牲(者)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "heavy casualties",
+      "en": "Both sides suffered heavy casualties in the battle.",
+      "ja": "その戦いで両軍とも多数の死傷者を出した。"
+    },
+    {
+      "source": "original",
+      "label": "civilian casualties",
+      "en": "The bombing caused many civilian casualties.",
+      "ja": "その爆撃は多くの一般市民の死傷者を出した。"
+    },
+    {
+      "source": "original",
+      "label": "事故",
+      "en": "Fortunately, there were no casualties in the train accident.",
+      "ja": "幸い、その列車事故で死傷者は出なかった。"
+    },
+    {
+      "source": "original",
+      "label": "数",
+      "en": "The number of casualties is expected to rise.",
+      "ja": "死傷者の数は増えると見られている。"
+    },
+    {
+      "source": "original",
+      "label": "a casualty of",
+      "en": "Many small shops became casualties of the recession.",
+      "ja": "多くの小さな店が不況の犠牲になった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Truth is often the first casualty of war.",
+      "ja": "真実は戦争で最初に犠牲になるものであることが多い。"
+    }
+  ],
+  "check_points": [
+    "casualty が「死者」だけでなく負傷者も含むと言えるか",
+    "victim とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・戦争・災害の長文で出る。heavy casualties の意味の取り違えが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3652
+    }
+  ]
+}

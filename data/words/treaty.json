@@ -1,0 +1,98 @@
+{
+  "word": "treaty",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtriːti/",
+  "core_image": {
+    "text": "国と国がテーブルで話し合い、署名した約束",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><rect x=\"85\" y=\"96\" width=\"70\" height=\"8\"/><line x1=\"95\" y1=\"104\" x2=\"95\" y2=\"140\"/><line x1=\"145\" y1=\"104\" x2=\"145\" y2=\"140\"/><rect x=\"104\" y=\"80\" width=\"32\" height=\"16\"/><line x1=\"50\" y1=\"74\" x2=\"104\" y2=\"90\"/><line x1=\"190\" y1=\"74\" x2=\"136\" y2=\"90\"/></g><text x=\"120\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">署名</text></svg>"
+  },
+  "etymology": "ラテン語 tractare(扱う・話し合う ← treat と同じ)→ 国どうしが話し合って取り決めたこと → 条約",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a formal written agreement between two or more countries."
+    }
+  ],
+  "cautions": [
+    "数えられる名詞:sign a treaty=条約に署名する、a peace treaty=平和条約",
+    "条約名は the Treaty of Versailles(ヴェルサイユ条約)のように the Treaty of +地名",
+    "treat(扱う)と同じ根:話し合って扱いを決めたもの",
+    "agreement=合意一般(個人・会社にも)/treaty=国家間の正式な文書の条約/contract=個人・会社の契約"
+  ],
+  "patterns": [
+    {
+      "form": "sign a treaty",
+      "meaning": "条約に署名する"
+    },
+    {
+      "form": "a peace treaty",
+      "meaning": "平和条約"
+    },
+    {
+      "form": "a treaty with A",
+      "meaning": "Aとの条約"
+    },
+    {
+      "form": "ratify a treaty",
+      "meaning": "条約を批准する"
+    },
+    {
+      "form": "break / violate a treaty",
+      "meaning": "条約を破る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "sign a treaty",
+      "en": "The two countries signed a treaty to end the war.",
+      "ja": "二国は戦争を終わらせる条約に署名した。"
+    },
+    {
+      "source": "original",
+      "label": "a peace treaty",
+      "en": "A peace treaty was finally concluded after long talks.",
+      "ja": "長い話し合いのあと、ようやく平和条約が結ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "a treaty with",
+      "en": "Japan has a trade treaty with many Asian nations.",
+      "ja": "日本は多くのアジアの国と貿易条約を結んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "the Treaty of",
+      "en": "The Treaty of Versailles was signed in 1919.",
+      "ja": "ヴェルサイユ条約は1919年に署名された。"
+    },
+    {
+      "source": "original",
+      "label": "violate",
+      "en": "The country was accused of violating the treaty.",
+      "ja": "その国は条約に違反したと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "ratify",
+      "en": "Parliament must ratify the treaty before it takes effect.",
+      "ja": "条約が発効する前に議会が批准しなければならない。"
+    }
+  ],
+  "check_points": [
+    "sign / ratify / violate a treaty を言えるか",
+    "agreement・contract とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・国際関係の長文で出る。treat と同じ語源であることと、contract との区別がポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3651
+    }
+  ]
+}

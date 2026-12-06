@@ -1,0 +1,107 @@
+{
+  "word": "troop",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/truːp/",
+  "core_image": {
+    "text": "ぞろぞろまとまって動く一団",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><circle cx=\"130\" cy=\"52\" r=\"10\"/><line x1=\"130\" y1=\"62\" x2=\"130\" y2=\"106\"/><line x1=\"130\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"130\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"90\" y2=\"74\"/><line x1=\"90\" y1=\"74\" x2=\"130\" y2=\"74\"/><line x1=\"150\" y1=\"96\" x2=\"210\" y2=\"96\"/><polyline points=\"203,92.2 210,96 203,99.8\"/></g><text x=\"90\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一団</text><text x=\"180\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぞろぞろ</text></svg>"
+  },
+  "etymology": "フランス語 troupe(群れ)→ まとまって動く一団 → (troops で)兵士たち・軍隊 / (動物・人の)群れ / (動)ぞろぞろ進む",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "soldiers, especially in large groups (usually troops)."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of people or animals."
+    },
+    {
+      "pos": "動詞",
+      "text": "to walk somewhere together in a group."
+    }
+  ],
+  "cautions": [
+    "「兵士たち」の意味ではふつう複数形 troops:send troops=軍隊を送る。20,000 troops=2万人の兵",
+    "troupe(劇団・一座)とつづりがちがう",
+    "動詞 troop=ぞろぞろ歩く(troop into / out of A)",
+    "army=国の陸軍全体/troops=現地に送られる兵士たち(数えられる)/soldier=兵士一人"
+  ],
+  "patterns": [
+    {
+      "form": "troops",
+      "meaning": "兵士たち・軍隊"
+    },
+    {
+      "form": "send troops to A",
+      "meaning": "Aに軍を送る"
+    },
+    {
+      "form": "withdraw troops",
+      "meaning": "軍を撤退させる"
+    },
+    {
+      "form": "a troop of A",
+      "meaning": "Aの一団・群れ"
+    },
+    {
+      "form": "troop into / out of A",
+      "meaning": "ぞろぞろAに入る/から出る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "troops",
+      "en": "Thousands of troops were sent to the border.",
+      "ja": "何千人もの兵士が国境に送られた。"
+    },
+    {
+      "source": "original",
+      "label": "withdraw troops",
+      "en": "The government decided to withdraw its troops from the region.",
+      "ja": "政府はその地域から軍を撤退させることを決めた。"
+    },
+    {
+      "source": "original",
+      "label": "数",
+      "en": "About 5,000 troops are stationed on the island.",
+      "ja": "約5000人の兵がその島に駐留している。"
+    },
+    {
+      "source": "original",
+      "label": "a troop of",
+      "en": "A troop of monkeys came down from the mountain.",
+      "ja": "サルの群れが山から下りてきた。"
+    },
+    {
+      "source": "original",
+      "label": "troop into",
+      "en": "The students trooped into the hall for the ceremony.",
+      "ja": "生徒たちは式のためにぞろぞろとホールに入った。"
+    },
+    {
+      "source": "original",
+      "label": "troop out",
+      "en": "After the movie, everyone trooped out into the rain.",
+      "ja": "映画のあと、みんなぞろぞろと雨の中へ出ていった。"
+    }
+  ],
+  "check_points": [
+    "「兵士たち」は troops と複数で使うと言えるか",
+    "army・soldier とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・歴史の長文で troops(兵士たち)として出る。数詞+troops=〜人の兵の読み取りがポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3649
+    }
+  ]
+}
