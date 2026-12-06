@@ -1,0 +1,103 @@
+{
+  "word": "immigrant",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈɪmɪɡrənt/",
+  "core_image": {
+    "text": "よその国から入ってきて、住みつく人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"140\" stroke-dasharray=\"4 4\"/><line x1=\"80\" y1=\"60\" x2=\"158\" y2=\"60\"/><polyline points=\"151,56.2 158,60 151,63.8\"/><rect x=\"175\" y=\"100\" width=\"36\" height=\"40\"/><polyline points=\"170,100 193,80 216,100\"/></g><text x=\"60\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外から</text><text x=\"193\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">住みつく</text></svg>"
+  },
+  "etymology": "im(中へ)+ migr(移る ← migrate)+ -ant(人)→ 中へ移ってくる人 → (外国からの)移民・移住者  ⇔ emigrant=(国から)出ていく移民",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who has come to live permanently in a country that is not their own."
+    },
+    {
+      "pos": "形容詞",
+      "text": "connected with immigrants."
+    }
+  ],
+  "cautions": [
+    "向きで使い分ける:immigrant=入ってくる側から見た移民/emigrant=出ていく側から見た移民/migrant=(仕事などで)移動する人",
+    "名詞 immigration=(入ってくる)移住・入国管理、動詞 immigrate to A=Aへ移住する",
+    "refugee=戦争・迫害から逃れてくる難民(自分で選んだ移住ではない)",
+    "形容詞的に:immigrant workers=移民労働者"
+  ],
+  "patterns": [
+    {
+      "form": "illegal immigrants",
+      "meaning": "不法移民"
+    },
+    {
+      "form": "immigrant workers",
+      "meaning": "移民労働者"
+    },
+    {
+      "form": "immigrant from A",
+      "meaning": "Aからの移民"
+    },
+    {
+      "form": "immigration",
+      "meaning": "移住・入国(管理)"
+    },
+    {
+      "form": "accept immigrants",
+      "meaning": "移民を受け入れる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "immigrant from",
+      "en": "His parents were immigrants from Brazil.",
+      "ja": "彼の両親はブラジルからの移民だった。"
+    },
+    {
+      "source": "original",
+      "label": "accept immigrants",
+      "en": "Japan has begun to accept more immigrants because of its labor shortage.",
+      "ja": "日本は人手不足のため、より多くの移民を受け入れはじめた。"
+    },
+    {
+      "source": "original",
+      "label": "immigrant workers",
+      "en": "Immigrant workers play an important role in the farming industry.",
+      "ja": "移民労働者は農業で大切な役割を果たしている。"
+    },
+    {
+      "source": "original",
+      "label": "illegal immigrants",
+      "en": "The government is trying to reduce the number of illegal immigrants.",
+      "ja": "政府は不法移民の数を減らそうとしている。"
+    },
+    {
+      "source": "original",
+      "label": "immigration",
+      "en": "Immigration has made the country more diverse.",
+      "ja": "移民の流入でその国はより多様になった。"
+    },
+    {
+      "source": "original",
+      "label": "emigrant とのちがい",
+      "en": "Emigrants who left Japan in the early 1900s became immigrants in Hawaii.",
+      "ja": "1900年代はじめに日本を出た移民は、ハワイでは入ってきた移民となった。"
+    }
+  ],
+  "check_points": [
+    "im(中へ)と e(外へ)の向きで、immigrant と emigrant を区別できるか",
+    "refugee とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "多文化・労働力不足の長文で頻出。emigrant / migrant / refugee との区別と、immigration の意味が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3705
+    }
+  ]
+}
