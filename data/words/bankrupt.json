@@ -1,0 +1,103 @@
+{
+  "word": "bankrupt",
+  "pos": [
+    "形容詞",
+    "動詞"
+  ],
+  "ipa": "/ˈbæŋkrʌpt/",
+  "core_image": {
+    "text": "両替の台がこわれて、借りたお金を払えない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"30\" y1=\"90\" x2=\"110\" y2=\"100\"/><line x1=\"40\" y1=\"91\" x2=\"40\" y2=\"140\"/><polyline points=\"110,100 116,108 112,114\"/><line x1=\"130\" y1=\"100\" x2=\"210\" y2=\"90\"/><line x1=\"200\" y1=\"91\" x2=\"200\" y2=\"140\"/><circle cx=\"122\" cy=\"126\" r=\"6\"/><circle cx=\"104\" cy=\"133\" r=\"5\"/></g><text x=\"120\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こわれた台</text><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">払えない</text></svg>"
+  },
+  "etymology": "イタリア語 banca rotta(こわれた台)→ お金を貸す人の台がこわされた → 借金を払えなくなった・破産した /(よい性質が)まったく欠けた",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not having enough money to pay your debts."
+    },
+    {
+      "pos": "形容詞",
+      "text": "completely lacking a good quality."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a person, company, or country bankrupt."
+    }
+  ],
+  "cautions": [
+    "go bankrupt=破産する(become より go がふつう)。名詞は bankruptcy(破産)",
+    "比ゆ:morally bankrupt=道徳的に破綻した、be bankrupt of A=Aがまったくない",
+    "動詞として「破産させる」:The war bankrupted the country.",
+    "go broke=(くだけて)一文なしになる/go bankrupt=法的に破産する(会社・人)"
+  ],
+  "patterns": [
+    {
+      "form": "go bankrupt",
+      "meaning": "破産する"
+    },
+    {
+      "form": "declare bankruptcy",
+      "meaning": "破産を申し立てる"
+    },
+    {
+      "form": "be (morally) bankrupt",
+      "meaning": "(道徳的に)破綻している"
+    },
+    {
+      "form": "bankrupt A",
+      "meaning": "Aを破産させる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "go bankrupt",
+      "en": "The company went bankrupt after only three years.",
+      "ja": "その会社はわずか3年で破産した。"
+    },
+    {
+      "source": "original",
+      "label": "bankruptcy",
+      "en": "The airline declared bankruptcy last month.",
+      "ja": "その航空会社は先月破産を申し立てた。"
+    },
+    {
+      "source": "original",
+      "label": "bankrupt A",
+      "en": "The long war nearly bankrupted the country.",
+      "ja": "長い戦争でその国はほとんど破産しかけた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The critics called the plan morally bankrupt.",
+      "ja": "評論家たちはその計画を道徳的に破綻していると言った。"
+    },
+    {
+      "source": "original",
+      "label": "be bankrupt of",
+      "en": "The speech was bankrupt of new ideas.",
+      "ja": "その演説には新しい考えがまったくなかった。"
+    },
+    {
+      "source": "original",
+      "label": "避ける",
+      "en": "The government lent money to the bank to keep it from going bankrupt.",
+      "ja": "政府は銀行が破産しないようにお金を貸した。"
+    }
+  ],
+  "check_points": [
+    "go bankrupt の形と名詞 bankruptcy を言えるか",
+    "morally bankrupt の比ゆの意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "go bankrupt の形(go+形容詞)と名詞 bankruptcy が狙われる。比ゆの意味も長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3635
+    }
+  ]
+}

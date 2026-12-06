@@ -1,0 +1,94 @@
+{
+  "word": "subsidy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsʌbsədi/",
+  "core_image": {
+    "text": "国が下から支えて出すお金",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"80\" width=\"60\" height=\"60\"/><polygon points=\"15,80 50,55 85,80\"/><circle cx=\"115\" cy=\"92\" r=\"8\"/><line x1=\"88\" y1=\"110\" x2=\"145\" y2=\"110\"/><polyline points=\"138,106.2 145,110 138,113.8\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"152\" y2=\"96\"/><line x1=\"170\" y1=\"74\" x2=\"188\" y2=\"96\"/></g><text x=\"115\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">補助金</text><text x=\"50\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">国</text></svg>"
+  },
+  "etymology": "sub(下に)+ sid(座る・控える)→ 下に控えて支えるもの → (政府などが出す)補助金・助成金",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "money given by a government or organization to help pay for something, so that its price stays low or it can continue."
+    }
+  ],
+  "cautions": [
+    "政府などが「値段を下げる・事業を続けさせる」ために出すお金。個人への「奨学金」は scholarship",
+    "数えられる名詞:farm subsidies(農業補助金)のように複数形でよく使う",
+    "動詞 subsidize=補助金を出す:subsidize public transport",
+    "grant=審査して与えるまとまった助成金/subsidy=値段や事業を下から支えつづけるお金"
+  ],
+  "patterns": [
+    {
+      "form": "a subsidy for / on A",
+      "meaning": "Aへの補助金"
+    },
+    {
+      "form": "government subsidies",
+      "meaning": "政府の補助金"
+    },
+    {
+      "form": "receive a subsidy",
+      "meaning": "補助金を受ける"
+    },
+    {
+      "form": "subsidize A",
+      "meaning": "Aに補助金を出す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "subsidy for",
+      "en": "The government provides a subsidy for buying electric cars.",
+      "ja": "政府は電気自動車の購入に補助金を出している。"
+    },
+    {
+      "source": "original",
+      "label": "farm subsidies",
+      "en": "Farm subsidies help keep food prices low.",
+      "ja": "農業補助金は食料の値段を低く保つのに役立っている。"
+    },
+    {
+      "source": "original",
+      "label": "receive",
+      "en": "The small theater receives a subsidy from the city.",
+      "ja": "その小さな劇場は市から補助金を受けている。"
+    },
+    {
+      "source": "original",
+      "label": "cut subsidies",
+      "en": "The plan to cut subsidies angered many farmers.",
+      "ja": "補助金を削減する計画は多くの農家を怒らせた。"
+    },
+    {
+      "source": "original",
+      "label": "subsidize",
+      "en": "Public transport is heavily subsidized in this country.",
+      "ja": "この国では公共交通機関に多額の補助金が出ている。"
+    },
+    {
+      "source": "original",
+      "label": "without subsidies",
+      "en": "Without subsidies, the bus company could not survive.",
+      "ja": "補助金がなければ、そのバス会社は生き残れないだろう。"
+    }
+  ],
+  "check_points": [
+    "subsidy と scholarship・grant のちがいを言えるか",
+    "動詞形 subsidize を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・環境の長文で出る。動詞 subsidize と、government subsidies の形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3630
+    }
+  ]
+}

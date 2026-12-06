@@ -1,0 +1,98 @@
+{
+  "word": "tariff",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtærɪf/",
+  "core_image": {
+    "text": "国境の門で、入ってくる品にかけるお金",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"110\" width=\"30\" height=\"30\"/><line x1=\"65\" y1=\"125\" x2=\"105\" y2=\"125\"/><polyline points=\"98,121.2 105,125 98,128.8\"/><rect x=\"110\" y=\"60\" width=\"16\" height=\"80\"/><circle cx=\"170\" cy=\"100\" r=\"10\"/><line x1=\"130\" y1=\"112\" x2=\"156\" y2=\"104\"/><polyline points=\"148.2,102.4 156,104 150.4,109.7\"/></g><text x=\"170\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">関税</text><text x=\"45\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">輸入品</text></svg>"
+  },
+  "etymology": "アラビア語の「知らせること・一覧表」から → 料金を書き並べた表 → 輸入品にかける税(関税)/ 料金表",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a tax on goods coming into a country or going out of a country."
+    },
+    {
+      "pos": "名詞",
+      "text": "a list of fixed prices, for example in a hotel."
+    }
+  ],
+  "cautions": [
+    "tax のうち「国境で品物にかける税」。tariff on A=Aにかける関税(on を使う)",
+    "impose / raise / lift a tariff=関税を課す/上げる/撤廃する",
+    "関税を上げると輸入品が高くなり、国内産業を守る(保護貿易)という流れで長文に出る",
+    "tax=税一般/duty=品物にかかる税(堅い)/tariff=輸入品にかける関税・料金表"
+  ],
+  "patterns": [
+    {
+      "form": "a tariff on A",
+      "meaning": "Aにかける関税"
+    },
+    {
+      "form": "impose a tariff",
+      "meaning": "関税を課す"
+    },
+    {
+      "form": "raise / lower / lift tariffs",
+      "meaning": "関税を上げる/下げる/撤廃する"
+    },
+    {
+      "form": "tariff barriers",
+      "meaning": "関税障壁"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "tariff on",
+      "en": "The country imposed a 25 percent tariff on imported steel.",
+      "ja": "その国は輸入鋼鉄に25パーセントの関税を課した。"
+    },
+    {
+      "source": "original",
+      "label": "raise tariffs",
+      "en": "Raising tariffs can make imported goods more expensive.",
+      "ja": "関税を上げると輸入品が高くなることがある。"
+    },
+    {
+      "source": "original",
+      "label": "lift tariffs",
+      "en": "The two countries agreed to lift tariffs on farm products.",
+      "ja": "両国は農産物の関税を撤廃することで合意した。"
+    },
+    {
+      "source": "original",
+      "label": "保護",
+      "en": "High tariffs were used to protect local industries.",
+      "ja": "国内産業を守るために高い関税が使われた。"
+    },
+    {
+      "source": "original",
+      "label": "trade war",
+      "en": "A trade war began when both sides raised their tariffs.",
+      "ja": "両国が関税を上げたことで貿易戦争が始まった。"
+    },
+    {
+      "source": "original",
+      "label": "料金表",
+      "en": "The hotel tariff is shown at the front desk.",
+      "ja": "ホテルの料金表はフロントに表示してある。"
+    }
+  ],
+  "check_points": [
+    "tariff の後ろの前置詞(on)を言えるか",
+    "tax・duty とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "貿易の長文で出る。impose a tariff on A の形と、保護貿易の話の流れが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3631
+    }
+  ]
+}

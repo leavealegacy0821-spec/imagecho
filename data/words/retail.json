@@ -1,0 +1,108 @@
+{
+  "word": "retail",
+  "pos": [
+    "名詞",
+    "形容詞",
+    "動詞"
+  ],
+  "ipa": "/ˈriːteɪl/",
+  "core_image": {
+    "text": "大きなかたまりを切り分けて、一人ずつに売る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"80\" width=\"50\" height=\"60\"/><line x1=\"75\" y1=\"110\" x2=\"105\" y2=\"110\"/><polyline points=\"98,106.2 105,110 98,113.8\"/><rect x=\"110\" y=\"120\" width=\"20\" height=\"20\"/><rect x=\"135\" y=\"120\" width=\"20\" height=\"20\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"74\" x2=\"176\" y2=\"98\"/><line x1=\"200\" y1=\"74\" x2=\"214\" y2=\"98\"/></g><text x=\"45\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切り分けて</text><text x=\"140\" y=\"102\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小売り</text></svg>"
+  },
+  "etymology": "re(再び)+ tail(切る ← tailor と同じ仲間)→ 大きなかたまりを切り分ける → 少しずつ客に売る → 小売り(の)・小売りする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the sale of goods to the public in shops."
+    },
+    {
+      "pos": "形容詞",
+      "text": "connected with selling goods to the public."
+    },
+    {
+      "pos": "動詞",
+      "text": "to be sold at a particular price."
+    }
+  ],
+  "cautions": [
+    "wholesale=卸売り(店にまとめて売る)と対になる。retail=客一人ひとりに売る",
+    "retail price=小売価格、the retail industry=小売業。人は retailer(小売業者)",
+    "自動詞「〜の値段で売られている」:The bag retails at / for $50.(主語は品物)",
+    "sell=売る一般/retail=客に小分けして売る/wholesale=店にまとめて売る"
+  ],
+  "patterns": [
+    {
+      "form": "retail price",
+      "meaning": "小売価格"
+    },
+    {
+      "form": "the retail industry / sector",
+      "meaning": "小売業"
+    },
+    {
+      "form": "A retail(s) at / for B",
+      "meaning": "AがBの値段で売られている"
+    },
+    {
+      "form": "retailer",
+      "meaning": "名 小売業者"
+    },
+    {
+      "form": "wholesale",
+      "meaning": "名・形 卸売り(の)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "retail price",
+      "en": "The retail price of this camera is 30,000 yen.",
+      "ja": "このカメラの小売価格は3万円だ。"
+    },
+    {
+      "source": "original",
+      "label": "retail industry",
+      "en": "She has worked in the retail industry for ten years.",
+      "ja": "彼女は10年間小売業で働いている。"
+    },
+    {
+      "source": "original",
+      "label": "retail at",
+      "en": "This model retails at about 200 dollars.",
+      "ja": "このモデルは約200ドルで売られている。"
+    },
+    {
+      "source": "original",
+      "label": "retailer",
+      "en": "Online retailers have changed the way people shop.",
+      "ja": "オンラインの小売業者は人々の買い物の仕方を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "wholesale と対比",
+      "en": "The shop buys goods wholesale and sells them retail.",
+      "ja": "その店は品物を卸値で買い、小売りで売る。"
+    },
+    {
+      "source": "original",
+      "label": "retail sales",
+      "en": "Retail sales rose sharply in December.",
+      "ja": "12月に小売りの売上が急増した。"
+    }
+  ],
+  "check_points": [
+    "wholesale との対比を言えるか",
+    "The bag retails at $50. の主語と意味を説明できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・図表問題で出る。retail price、retailer と、自動詞 retail at の形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3634
+    }
+  ]
+}

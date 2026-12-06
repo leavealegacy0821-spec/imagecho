@@ -1,0 +1,102 @@
+{
+  "word": "inflation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪnˈfleɪʃən/",
+  "core_image": {
+    "text": "物価が風船のように、ふくらみつづける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"60\" cy=\"90\" rx=\"16\" ry=\"20\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"140\"/><ellipse cx=\"170\" cy=\"70\" rx=\"40\" ry=\"48\"/><line x1=\"170\" y1=\"118\" x2=\"170\" y2=\"140\"/><line x1=\"84\" y1=\"90\" x2=\"122\" y2=\"80\"/><polyline points=\"114.2,78.1 122,80 116.2,85.5\"/></g><text x=\"170\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">物価</text><text x=\"95\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふくらむ</text></svg>"
+  },
+  "etymology": "in(中に)+ flate(息を吹きこむ)→ 空気を入れてふくらませる → ふくらむこと / 物価がどんどん上がること(インフレ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a general, continuous increase in prices."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of filling something with air or gas."
+    }
+  ],
+  "cautions": [
+    "「物価が上がりつづけること」=お金の価値が下がること。the inflation rate=物価上昇率",
+    "動詞 inflate=ふくらませる・(値段を)つり上げる、形 inflated=ふくらんだ・誇張された",
+    "反対は deflation(物価が下がりつづけること)",
+    "recession=景気が後退すること/inflation=物価が上がること(景気が悪くても物価は上がることがある)"
+  ],
+  "patterns": [
+    {
+      "form": "the rate of inflation / the inflation rate",
+      "meaning": "物価上昇率"
+    },
+    {
+      "form": "high / low inflation",
+      "meaning": "高い/低い物価上昇"
+    },
+    {
+      "form": "control / curb inflation",
+      "meaning": "インフレを抑える"
+    },
+    {
+      "form": "inflate A",
+      "meaning": "Aをふくらませる・つり上げる"
+    },
+    {
+      "form": "inflated prices",
+      "meaning": "つり上げられた値段"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "物価上昇",
+      "en": "Inflation has made daily necessities much more expensive.",
+      "ja": "インフレのせいで日用品がずっと高くなった。"
+    },
+    {
+      "source": "original",
+      "label": "the rate of inflation",
+      "en": "The rate of inflation rose to five percent last year.",
+      "ja": "物価上昇率は昨年5パーセントに上がった。"
+    },
+    {
+      "source": "original",
+      "label": "curb inflation",
+      "en": "The central bank raised interest rates to curb inflation.",
+      "ja": "中央銀行はインフレを抑えるために金利を上げた。"
+    },
+    {
+      "source": "original",
+      "label": "お金の価値",
+      "en": "Because of inflation, my savings are worth less than before.",
+      "ja": "インフレのせいで、私の貯金の価値は前より下がっている。"
+    },
+    {
+      "source": "original",
+      "label": "ふくらませること",
+      "en": "The inflation of the balloon took only a few seconds.",
+      "ja": "風船をふくらませるのにほんの数秒しかかからなかった。"
+    },
+    {
+      "source": "original",
+      "label": "inflate",
+      "en": "Some shops inflate their prices before a sale.",
+      "ja": "セールの前に値段をつり上げる店もある。"
+    }
+  ],
+  "check_points": [
+    "inflation が「お金の価値が下がる」ことでもあると説明できるか",
+    "deflation・recession とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文の頻出語。the rate of inflation、curb inflation の組み合わせと、動詞 inflate が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3628
+    }
+  ]
+}
