@@ -1,0 +1,102 @@
+{
+  "word": "emission",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/iˈmɪʃən/",
+  "core_image": {
+    "text": "中から外へ送り出されたもの(ガス・光・熱)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"90\" width=\"90\" height=\"50\"/><rect x=\"100\" y=\"50\" width=\"16\" height=\"40\"/><line x1=\"108\" y1=\"46\" x2=\"150\" y2=\"22\"/><polyline points=\"142,22.2 150,22 145.8,28.8\"/><line x1=\"116\" y1=\"56\" x2=\"170\" y2=\"44\"/><polyline points=\"162.3,41.8 170,44 164,49.3\"/></g><text x=\"190\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外へ出す</text></svg>"
+  },
+  "etymology": "e(=ex 外へ)+ mit(送る ← submit・transmit と同じ)→ 外へ送り出すこと → (ガス・熱・光の)排出・放出 / 排出されたもの・排出量",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of sending out gas, heat, light, etc."
+    },
+    {
+      "pos": "名詞",
+      "text": "an amount of gas, heat, light, etc. that is sent out into the air."
+    }
+  ],
+  "cautions": [
+    "「排出量」の意味ではふつう複数形 emissions(carbon emissions / CO2 emissions)",
+    "動詞は emit=(ガス・光・音を)出す。emit-emitted と t を重ねる",
+    "reduce / cut emissions=排出を減らす が長文の定番",
+    "exhaust=車などから出る排気ガスそのもの/emission=外へ出すこと・出た量(ガス以外の光・熱にも)"
+  ],
+  "patterns": [
+    {
+      "form": "carbon / CO2 emissions",
+      "meaning": "二酸化炭素の排出(量)"
+    },
+    {
+      "form": "greenhouse gas emissions",
+      "meaning": "温室効果ガスの排出"
+    },
+    {
+      "form": "reduce / cut emissions",
+      "meaning": "排出を減らす"
+    },
+    {
+      "form": "the emission of A",
+      "meaning": "Aの放出"
+    },
+    {
+      "form": "emit A",
+      "meaning": "Aを出す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "carbon emissions",
+      "en": "Many countries have promised to reduce carbon emissions by 2030.",
+      "ja": "多くの国が2030年までに二酸化炭素の排出を減らすと約束した。"
+    },
+    {
+      "source": "original",
+      "label": "greenhouse gas emissions",
+      "en": "Greenhouse gas emissions from cars are a major cause of global warming.",
+      "ja": "車から出る温室効果ガスは、地球温暖化の大きな原因だ。"
+    },
+    {
+      "source": "original",
+      "label": "cut emissions",
+      "en": "The factory installed new equipment to cut its emissions.",
+      "ja": "その工場は排出を減らすために新しい設備を入れた。"
+    },
+    {
+      "source": "original",
+      "label": "the emission of",
+      "en": "The emission of harmful gases is strictly controlled.",
+      "ja": "有害なガスの放出は厳しく規制されている。"
+    },
+    {
+      "source": "original",
+      "label": "emit",
+      "en": "The sun emits light and heat.",
+      "ja": "太陽は光と熱を出している。"
+    },
+    {
+      "source": "original",
+      "label": "光・熱",
+      "en": "The new bulbs have lower heat emission.",
+      "ja": "新しい電球は熱の放出が少ない。"
+    }
+  ],
+  "check_points": [
+    "carbon emissions(複数形)と reduce emissions の形を言えるか",
+    "動詞 emit と、mit=送る のつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "環境問題の長文の定番。carbon emissions の表現と、動詞 emit・reduce との組み合わせが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3668
+    }
+  ]
+}
