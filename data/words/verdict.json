@@ -1,0 +1,98 @@
+{
+  "word": "verdict",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈvɜːrdɪkt/",
+  "core_image": {
+    "text": "これが真実だ、と言い渡す判定",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><rect x=\"80\" y=\"100\" width=\"50\" height=\"40\"/><line x1=\"50\" y1=\"74\" x2=\"100\" y2=\"64\"/><line x1=\"100\" y1=\"64\" x2=\"110\" y2=\"54\"/><rect x=\"170\" y=\"104\" width=\"10\" height=\"36\"/><circle cx=\"175\" cy=\"94\" r=\"10\"/></g><text x=\"180\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">評決</text><text x=\"205\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">有罪!</text></svg>"
+  },
+  "etymology": "ver(真実の ← very・verify と同じ)+ dict(言う ← dictionary と同じ)→ 真実を言うこと → (陪審の)評決 / 判断・意見",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official decision made in a court about whether someone is guilty."
+    },
+    {
+      "pos": "名詞",
+      "text": "an opinion or decision about something after thinking about it."
+    }
+  ],
+  "cautions": [
+    "reach / return a verdict=評決を出す(reach がよく出る)",
+    "a verdict of guilty / not guilty=有罪/無罪の評決",
+    "裁判以外でも「判定・意見」:What's your verdict on the new café?(新しいカフェの感想は?)",
+    "judgment=裁判官の判決・判断力/verdict=陪審などが出す評決・最終的な判定"
+  ],
+  "patterns": [
+    {
+      "form": "reach / return a verdict",
+      "meaning": "評決を出す"
+    },
+    {
+      "form": "a guilty / not guilty verdict",
+      "meaning": "有罪/無罪の評決"
+    },
+    {
+      "form": "a verdict on A",
+      "meaning": "Aについての判定・意見"
+    },
+    {
+      "form": "deliver a verdict",
+      "meaning": "評決を言い渡す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "reach a verdict",
+      "en": "The jury took three days to reach a verdict.",
+      "ja": "陪審は評決を出すのに3日かかった。"
+    },
+    {
+      "source": "original",
+      "label": "not guilty",
+      "en": "The verdict was not guilty, and he walked free.",
+      "ja": "評決は無罪で、彼は自由の身になった。"
+    },
+    {
+      "source": "original",
+      "label": "deliver",
+      "en": "The judge delivered the verdict in a calm voice.",
+      "ja": "裁判官は落ち着いた声で評決を言い渡した。"
+    },
+    {
+      "source": "original",
+      "label": "accept",
+      "en": "Both sides said they would accept the verdict.",
+      "ja": "両者とも評決を受け入れると言った。"
+    },
+    {
+      "source": "original",
+      "label": "判定・意見",
+      "en": "So what is your verdict on the movie?",
+      "ja": "それで、その映画についての君の判定はどう?"
+    },
+    {
+      "source": "original",
+      "label": "verdict on",
+      "en": "The public verdict on the new policy was mostly negative.",
+      "ja": "新しい政策に対する世間の判定はおおむね否定的だった。"
+    }
+  ],
+  "check_points": [
+    "verdict の成り立ち(真実を言う)を言えるか",
+    "裁判以外の「判定・意見」の意味で使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "裁判の話の長文で出る。reach a verdict の形と、比ゆの「判定・感想」が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3640
+    }
+  ]
+}

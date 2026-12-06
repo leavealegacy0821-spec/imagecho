@@ -1,0 +1,94 @@
+{
+  "word": "defendant",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/dɪˈfendənt/",
+  "core_image": {
+    "text": "訴えられて、法廷で身を守る側の人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"46\" y2=\"64\"/><line x1=\"70\" y1=\"74\" x2=\"94\" y2=\"64\"/><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"100\"/><line x1=\"180\" y1=\"75\" x2=\"108\" y2=\"75\"/><polyline points=\"115,78.8 108,75 115,71.2\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/></g><text x=\"40\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">被告</text><text x=\"150\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">訴え</text></svg>"
+  },
+  "etymology": "defend(守る)+ ant(〜する人)→ 自分を守る人 → (裁判の)被告・被告人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the person in a court who is accused of a crime or who is being sued."
+    }
+  ],
+  "cautions": [
+    "訴えられた側=被告。訴えた側は plaintiff(民事の原告)、刑事では the prosecution(検察側)",
+    "-ant は「〜する人」:assistant, applicant, participant と同じ作り",
+    "defender=(スポーツなどで)守る人/defendant=裁判で訴えられた人",
+    "suspect=警察が疑っている容疑者/defendant=起訴されて裁判にかけられている人"
+  ],
+  "patterns": [
+    {
+      "form": "the defendant",
+      "meaning": "被告(人)"
+    },
+    {
+      "form": "find the defendant guilty / not guilty",
+      "meaning": "被告を有罪/無罪とする"
+    },
+    {
+      "form": "defendant ⇔ plaintiff",
+      "meaning": "被告 ⇔ 原告"
+    },
+    {
+      "form": "defend oneself",
+      "meaning": "自分を弁護する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "the defendant",
+      "en": "The defendant said he was at home on the night of the crime.",
+      "ja": "被告は犯行の夜は家にいたと言った。"
+    },
+    {
+      "source": "original",
+      "label": "find guilty",
+      "en": "The jury found the defendant guilty.",
+      "ja": "陪審は被告を有罪とした。"
+    },
+    {
+      "source": "original",
+      "label": "right",
+      "en": "Every defendant has the right to a lawyer.",
+      "ja": "被告人はだれでも弁護士をつける権利がある。"
+    },
+    {
+      "source": "original",
+      "label": "plaintiff",
+      "en": "The plaintiff asked the defendant to pay for the damage.",
+      "ja": "原告は被告に損害の支払いを求めた。"
+    },
+    {
+      "source": "original",
+      "label": "stand",
+      "en": "The defendant stood silently as the verdict was read.",
+      "ja": "評決が読み上げられる間、被告は黙って立っていた。"
+    },
+    {
+      "source": "original",
+      "label": "defend oneself",
+      "en": "She chose to defend herself without a lawyer.",
+      "ja": "彼女は弁護士なしで自分を弁護することを選んだ。"
+    }
+  ],
+  "check_points": [
+    "defendant と plaintiff・suspect のちがいを言えるか",
+    "-ant が「〜する人」だと言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "裁判の長文で出る。suspect(容疑者)との区別と、語尾 -ant の意味が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3645
+    }
+  ]
+}

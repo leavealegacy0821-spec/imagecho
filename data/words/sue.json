@@ -1,0 +1,98 @@
+{
+  "word": "sue",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/suː/",
+  "core_image": {
+    "text": "相手のあとを追って、裁判の場へ連れていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"76\" y2=\"62\"/><line x1=\"80\" y1=\"62\" x2=\"120\" y2=\"62\"/><polyline points=\"113,58.2 120,62 113,65.8\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"74\" x2=\"172\" y2=\"64\"/><line x1=\"176\" y1=\"64\" x2=\"210\" y2=\"64\"/><polyline points=\"203,60.2 210,64 203,67.8\"/></g><text x=\"100\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">訴える</text><text x=\"210\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">裁判</text></svg>"
+  },
+  "etymology": "ラテン語 sequi(あとを追う ← sequence・pursue と同じ)→ 相手を追いかける → 訴える / (〜を)求めて頼む",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take legal action against someone, usually to get money."
+    },
+    {
+      "pos": "動詞",
+      "text": "to formally ask for something, especially peace."
+    }
+  ],
+  "cautions": [
+    "sue A for B=B(損害など)を求めてAを訴える。sue A は他動詞で直接目的語(sue against A としない)",
+    "名詞は lawsuit / suit(訴訟)",
+    "sue for peace=和平を求める(堅い)",
+    "accuse=人の罪を責める・告発する(accuse A of B)/sue=お金などを求めて民事で訴える/prosecute=国が刑事で起訴する"
+  ],
+  "patterns": [
+    {
+      "form": "sue A",
+      "meaning": "Aを訴える"
+    },
+    {
+      "form": "sue A for B",
+      "meaning": "BのことでAを訴える・Bを求めてAを訴える"
+    },
+    {
+      "form": "be sued by A",
+      "meaning": "Aに訴えられる"
+    },
+    {
+      "form": "sue for peace",
+      "meaning": "和平を求める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "sue A",
+      "en": "She decided to sue the company that fired her.",
+      "ja": "彼女は自分を解雇した会社を訴えることにした。"
+    },
+    {
+      "source": "original",
+      "label": "sue A for B",
+      "en": "He sued the magazine for damaging his reputation.",
+      "ja": "彼は評判を傷つけたとしてその雑誌を訴えた。"
+    },
+    {
+      "source": "original",
+      "label": "sue for damages",
+      "en": "The driver sued the city for damages after the accident.",
+      "ja": "その運転手は事故のあと、損害賠償を求めて市を訴えた。"
+    },
+    {
+      "source": "original",
+      "label": "be sued",
+      "en": "The singer was sued by a former manager.",
+      "ja": "その歌手は元マネージャーに訴えられた。"
+    },
+    {
+      "source": "original",
+      "label": "threaten",
+      "en": "The neighbors threatened to sue us over the noise.",
+      "ja": "隣人たちは騒音のことで私たちを訴えるとおどした。"
+    },
+    {
+      "source": "original",
+      "label": "sue for peace",
+      "en": "After years of war, the king finally sued for peace.",
+      "ja": "何年もの戦争のあと、王はついに和平を求めた。"
+    }
+  ],
+  "check_points": [
+    "sue A for B の形を言えるか(against を入れない)",
+    "accuse・prosecute とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "sue A for B の語法と、accuse A of B との区別が文法・語彙問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3643
+    }
+  ]
+}

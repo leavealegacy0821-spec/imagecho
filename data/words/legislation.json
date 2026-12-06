@@ -1,0 +1,102 @@
+{
+  "word": "legislation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌledʒɪsˈleɪʃən/",
+  "core_image": {
+    "text": "議会が法律を運んできて、置く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"70\" width=\"90\" height=\"70\"/><polygon points=\"12,70 65,40 118,70\"/><line x1=\"40\" y1=\"90\" x2=\"40\" y2=\"140\"/><line x1=\"65\" y1=\"90\" x2=\"65\" y2=\"140\"/><line x1=\"90\" y1=\"90\" x2=\"90\" y2=\"140\"/><rect x=\"170\" y=\"96\" width=\"44\" height=\"44\"/><line x1=\"118\" y1=\"110\" x2=\"162\" y2=\"116\"/><polyline points=\"155.6,111.3 162,116 154.5,118.9\"/></g><text x=\"192\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法律</text><text x=\"65\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">議会</text></svg>"
+  },
+  "etymology": "leg(法律 ← legal と同じ)+ lat(運ぶ)→ 法律を運んでくる → 法律を作ること(立法)/ 作られた法律(まとめて)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a law or a set of laws passed by a parliament."
+    },
+    {
+      "pos": "名詞",
+      "text": "the process of making laws."
+    }
+  ],
+  "cautions": [
+    "数えられない名詞:a legislation・legislations としない。1つの法律は a law / a piece of legislation",
+    "pass / introduce legislation=法律を可決する/提出する",
+    "動詞 legislate=法律を作る、形 legislative=立法の(the legislative branch=立法府)",
+    "law=一つひとつの法律・法則/legislation=議会が作った法律(まとめて)・立法の営み"
+  ],
+  "patterns": [
+    {
+      "form": "pass legislation",
+      "meaning": "法律を可決する"
+    },
+    {
+      "form": "introduce legislation",
+      "meaning": "法案を出す"
+    },
+    {
+      "form": "a piece of legislation",
+      "meaning": "1つの法律"
+    },
+    {
+      "form": "legislation on / against A",
+      "meaning": "Aに関する/Aを禁じる法律"
+    },
+    {
+      "form": "legislate",
+      "meaning": "動 法律を作る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "pass legislation",
+      "en": "Parliament passed legislation to protect wild animals.",
+      "ja": "議会は野生動物を守る法律を可決した。"
+    },
+    {
+      "source": "original",
+      "label": "a piece of legislation",
+      "en": "This is an important piece of legislation for working parents.",
+      "ja": "これは働く親にとって重要な法律だ。"
+    },
+    {
+      "source": "original",
+      "label": "legislation against",
+      "en": "The country has strict legislation against smoking in public places.",
+      "ja": "その国には公共の場での喫煙を禁じる厳しい法律がある。"
+    },
+    {
+      "source": "original",
+      "label": "introduce",
+      "en": "The government plans to introduce new legislation on online safety.",
+      "ja": "政府はネットの安全に関する新しい法律を出す予定だ。"
+    },
+    {
+      "source": "original",
+      "label": "立法",
+      "en": "Legislation is the job of parliament, not the courts.",
+      "ja": "法律を作るのは議会の仕事であり、裁判所の仕事ではない。"
+    },
+    {
+      "source": "original",
+      "label": "legislate",
+      "en": "It is difficult to legislate against rude behavior.",
+      "ja": "失礼なふるまいを法律で禁じるのは難しい。"
+    }
+  ],
+  "check_points": [
+    "legislation が数えられない名詞だと言えるか",
+    "law とのちがい、動詞 legislate を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・政治の長文で出る。不可算であることと pass legislation の組み合わせが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3638
+    }
+  ]
+}

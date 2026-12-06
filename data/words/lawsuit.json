@@ -1,0 +1,94 @@
+{
+  "word": "lawsuit",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlɔːsuːt/",
+  "core_image": {
+    "text": "相手を法の場へ追いかけていく訴え",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"80\" y2=\"70\"/><line x1=\"82\" y1=\"70\" x2=\"128\" y2=\"70\"/><polyline points=\"121,66.2 128,70 121,73.8\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><rect x=\"190\" y=\"90\" width=\"40\" height=\"50\"/><polygon points=\"186,90 210,72 234,90\"/></g><text x=\"105\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">訴える</text><text x=\"210\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">裁判所</text></svg>"
+  },
+  "etymology": "law(法)+ suit(あとを追う ← suite・pursue と同じ)→ 法の場で相手を追うこと → 訴訟",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a claim or complaint against a person or organization that is brought to a court of law."
+    }
+  ],
+  "cautions": [
+    "file / bring a lawsuit against A=Aを相手に訴訟を起こす(against を使う)",
+    "suit 1語だけでも「訴訟」の意味がある(a suit against A)",
+    "動詞は sue(訴える)。lawsuit=名詞、sue=動詞",
+    "trial=法廷での審理そのもの/lawsuit=お金などを求めて起こす訴え"
+  ],
+  "patterns": [
+    {
+      "form": "file a lawsuit against A",
+      "meaning": "Aを相手に訴訟を起こす"
+    },
+    {
+      "form": "bring a lawsuit",
+      "meaning": "訴訟を起こす"
+    },
+    {
+      "form": "win / lose a lawsuit",
+      "meaning": "訴訟に勝つ/負ける"
+    },
+    {
+      "form": "settle a lawsuit",
+      "meaning": "訴訟を和解で終える"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "file a lawsuit",
+      "en": "The family filed a lawsuit against the hospital.",
+      "ja": "その家族は病院を相手に訴訟を起こした。"
+    },
+    {
+      "source": "original",
+      "label": "win",
+      "en": "The small company won the lawsuit and received money for its losses.",
+      "ja": "その小さな会社は訴訟に勝ち、損失の賠償金を受け取った。"
+    },
+    {
+      "source": "original",
+      "label": "settle",
+      "en": "The two sides settled the lawsuit out of court.",
+      "ja": "両者は法廷の外で訴訟を和解した。"
+    },
+    {
+      "source": "original",
+      "label": "face",
+      "en": "The factory now faces several lawsuits over pollution.",
+      "ja": "その工場は今、汚染をめぐっていくつもの訴訟を抱えている。"
+    },
+    {
+      "source": "original",
+      "label": "bring",
+      "en": "Customers brought a lawsuit after the product caught fire.",
+      "ja": "製品が発火したあと、客たちは訴訟を起こした。"
+    },
+    {
+      "source": "original",
+      "label": "suit",
+      "en": "He dropped his suit against the newspaper.",
+      "ja": "彼は新聞社に対する訴えを取り下げた。"
+    }
+  ],
+  "check_points": [
+    "file a lawsuit against A の形を言えるか",
+    "動詞 sue・名詞 trial とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "file a lawsuit against A の前置詞と、動詞 sue との品詞のちがいが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3642
+    }
+  ]
+}
