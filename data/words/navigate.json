@@ -1,0 +1,98 @@
+{
+  "word": "navigate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈnævɪɡeɪt/",
+  "core_image": {
+    "text": "かじを取って、障害の間をぬって道を見つけて進む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"110\" cy=\"86\" r=\"18\"/><line x1=\"110\" y1=\"68\" x2=\"110\" y2=\"104\"/><line x1=\"92\" y1=\"86\" x2=\"128\" y2=\"86\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"76\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"96\"/><path d=\"M150 130 Q170 100 160 80 Q150 60 180 46\"/><polyline points=\"172,44 182,45 178,54\"/><circle cx=\"196\" cy=\"100\" r=\"6\"/><circle cx=\"140\" cy=\"60\" r=\"6\"/></g><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かじ取り</text></svg>"
+  },
+  "etymology": "navis(船:navy と同じ根)+ agere(動かす)→ 船を動かす → 航行する・かじを取る → (地図・道で)道を見つけて進む → (複雑なサイト・制度・難局を)うまく切り抜ける → navigation(航海・ナビ)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to find your way or direct the course of a ship, plane, car, etc."
+    },
+    {
+      "pos": "動詞",
+      "text": "to move through a website, system or difficult situation successfully."
+    }
+  ],
+  "cautions": [
+    "他動詞で「〜を通り抜ける」:navigate the streets / the river(前置詞なしでも使う)",
+    "比喩:navigate a website(サイト内を移動する)/navigate a difficult situation(難局を切り抜ける)",
+    "navigate by A=Aを頼りに進む:navigate by the stars",
+    "steer=かじを切って向きを変える/navigate=障害の間に道を見つけて目的地まで進む(ルート全体)"
+  ],
+  "patterns": [
+    {
+      "form": "navigate A",
+      "meaning": "Aを(道を見つけて)進む・切り抜ける"
+    },
+    {
+      "form": "navigate through A",
+      "meaning": "Aの中を進んでいく"
+    },
+    {
+      "form": "navigate by A",
+      "meaning": "Aを頼りに進路をとる"
+    },
+    {
+      "form": "navigate a website",
+      "meaning": "サイトの中を移動する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "道",
+      "en": "It was hard to navigate the narrow streets of the old town.",
+      "ja": "旧市街の狭い路地を進むのは難しかった。"
+    },
+    {
+      "source": "original",
+      "label": "by",
+      "en": "Ancient sailors navigated by the stars.",
+      "ja": "昔の船乗りは星を頼りに航海した。"
+    },
+    {
+      "source": "original",
+      "label": "サイト",
+      "en": "This website is easy to navigate.",
+      "ja": "このウェブサイトは使いやすい(中を移動しやすい)。"
+    },
+    {
+      "source": "original",
+      "label": "難局",
+      "en": "She skillfully navigated the difficult negotiations.",
+      "ja": "彼女は難しい交渉をうまく切り抜けた。"
+    },
+    {
+      "source": "original",
+      "label": "through",
+      "en": "The ship navigated through the ice.",
+      "ja": "船は氷の間をぬって進んだ。"
+    },
+    {
+      "source": "original",
+      "label": "steer との対比",
+      "en": "He steered left to avoid the rock and navigated the boat safely to the shore.",
+      "ja": "彼は岩をよけようと左へかじを切り、ボートを無事岸まで導いた。"
+    }
+  ],
+  "check_points": [
+    "navigate a website / a situation の比喩の意味が言えるか",
+    "steer とのちがい(ルート全体)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "IT・社会の長文で比喩的に出る。navigate a system / difficult situation の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3756
+    }
+  ]
+}

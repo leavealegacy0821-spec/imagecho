@@ -1,0 +1,98 @@
+{
+  "word": "enact",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈnækt/",
+  "core_image": {
+    "text": "案を「行い」の中に入れ、効力のある法にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><rect x=\"120\" y=\"36\" width=\"70\" height=\"46\"/><line x1=\"70\" y1=\"74\" x2=\"120\" y2=\"62\"/><line x1=\"70\" y1=\"74\" x2=\"60\" y2=\"96\"/><line x1=\"132\" y1=\"72\" x2=\"178\" y2=\"72\"/></g><text x=\"155\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法律</text><text x=\"155\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">施行</text></svg>"
+  },
+  "etymology": "en(〜の中に)+ act(行い・法令)→ 行いの中に入れる → (法律を)制定する・成立させる → (劇・役を)演じる/(場面を)再現する → enactment(制定)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a proposal into a law."
+    },
+    {
+      "pos": "動詞",
+      "text": "to perform a play or act out a story or event."
+    }
+  ],
+  "cautions": [
+    "目的語は法律・制度:enact a law / legislation(× enact a rule ではふつう言わない)",
+    "受け身が多い:The law was enacted in 2020.",
+    "「演じる・再現する」の意味もある:re-enact the battle(戦いを再現する)",
+    "enforce=法を守らせる・施行する/enact=法を作って成立させる/legislate=法律を作る(自動詞的)"
+  ],
+  "patterns": [
+    {
+      "form": "enact a law / legislation",
+      "meaning": "法律を制定する"
+    },
+    {
+      "form": "be enacted",
+      "meaning": "制定される"
+    },
+    {
+      "form": "enact A",
+      "meaning": "A(場面・役)を演じる"
+    },
+    {
+      "form": "re-enact A",
+      "meaning": "Aを再現する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "法",
+      "en": "Congress enacted a new law to protect wildlife.",
+      "ja": "議会は野生生物を守るための新しい法律を制定した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The law was enacted in 1990 and is still in force.",
+      "ja": "その法律は1990年に制定され、今も有効だ。"
+    },
+    {
+      "source": "original",
+      "label": "制度",
+      "en": "The government plans to enact tax reforms next year.",
+      "ja": "政府は来年、税制改革を実施する予定だ。"
+    },
+    {
+      "source": "original",
+      "label": "演じる",
+      "en": "The children enacted the story of Cinderella.",
+      "ja": "子どもたちはシンデレラの物語を演じた。"
+    },
+    {
+      "source": "original",
+      "label": "再現",
+      "en": "Volunteers re-enacted the famous battle.",
+      "ja": "ボランティアたちがその有名な戦いを再現した。"
+    },
+    {
+      "source": "original",
+      "label": "enforce との対比",
+      "en": "It is one thing to enact a law and another to enforce it.",
+      "ja": "法律を制定することと、それを守らせることは別だ。"
+    }
+  ],
+  "check_points": [
+    "enact と enforce のちがいが言えるか",
+    "受け身 be enacted の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・社会の長文に出る。pass a law の言いかえ、enforce との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3752
+    }
+  ]
+}

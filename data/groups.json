@@ -397,7 +397,7 @@
     },
     {
       "title": "使い分け:従う",
-      "note": "obey=命令に従う ／ follow=あとについていく ／ comply=規則・要求に応じる(with) ／ conform=型・基準に合わせる(to) ／ abide by=決まりを守る ／ observe=規則を守る ／ adhere=ぴったりくっついて守る(to) ／ flout=決まりを人前で堂々と無視して破る(従うの反対)",
+      "note": "obey=命令に従う ／ follow=あとについていく ／ comply=規則・要求に応じる(with) ／ conform=型・基準に合わせる(to) ／ abide by=決まりを守る ／ observe=規則を守る ／ adhere=ぴったりくっついて守る(to) ／ flout=決まりを人前で堂々と無視して破る(従うの反対) ／ disobey=命令・言いつけに背を向けて従わない(obey の反対・他動詞)",
       "words": [
         "obey",
         "follow",
@@ -406,7 +406,8 @@
         "abide",
         "observe",
         "adhere",
-        "flout"
+        "flout",
+        "disobey"
       ]
     },
     {
@@ -790,14 +791,17 @@
     },
     {
       "title": "使い分け:試みる・努力する",
-      "note": "try=やってみる ／ attempt=(成功するかわからず)試みる ／ strive=懸命に努める ／ endeavor=(堅)まじめに努める ／ venture=危険を冒して思い切ってする",
+      "note": "try=やってみる ／ attempt=(成功するかわからず)試みる ／ strive=懸命に努める ／ endeavor=(堅)まじめに努める ／ venture=危険を冒して思い切ってする ／ struggle=押し返す力ともがきながら闘う(struggle to do=必死に〜しようとする) ／ toil=重荷を背に来る日も長くつらく骨を折る ／ slog=ぬかるみを進むように遅々として重く続ける(slog through)",
       "words": [
         "try",
         "attempt",
         "strive",
         "endeavor",
         "effort",
-        "venture"
+        "venture",
+        "struggle",
+        "toil",
+        "slog"
       ]
     },
     {
@@ -1470,7 +1474,7 @@
     },
     {
       "title": "使い分け:引き起こす",
-      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do) ／ instigate=最初の火をつけて、調査・暴動などの出来事を始めさせる(出来事が目的語) ／ foment=くすぶる不満を裏から温めて大きくあおる(目的語は悪いもの)",
+      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do) ／ instigate=最初の火をつけて、調査・暴動などの出来事を始めさせる(出来事が目的語) ／ foment=くすぶる不満を裏から温めて大きくあおる(目的語は悪いもの) ／ awaken=眠っていた関心・意識の目を開かせる(awaken A to B=AにBを気づかせる)",
       "words": [
         "cause",
         "bring",
@@ -1483,7 +1487,8 @@
         "elicit",
         "incite",
         "instigate",
-        "foment"
+        "foment",
+        "awaken"
       ]
     },
     {
@@ -2051,13 +2056,14 @@
     },
     {
       "title": "使い分け:規則・基準",
-      "note": "rule=規則 ／ principle=根本の原理・主義 ／ standard=基準 ／ convention=しきたり ／ regulate=規制する",
+      "note": "rule=規則 ／ principle=根本の原理・主義 ／ standard=基準 ／ convention=しきたり ／ regulate=規制する ／ enact=案を効力のある法にして制定する(enforce=守らせる とちがう)",
       "words": [
         "rule",
         "principle",
         "standard",
         "convention",
-        "regulate"
+        "regulate",
+        "enact"
       ]
     },
     {
@@ -2450,7 +2456,7 @@
     },
     {
       "title": "使い分け:結びつける",
-      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする ／ incorporate=外のものを取りこんで自分の体の一部にする",
+      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする ／ incorporate=外のものを取りこんで自分の体の一部にする ／ append=本体の最後にぶら下げるように書き足す(append A to B)",
       "words": [
         "combine",
         "integrate",
@@ -2461,7 +2467,8 @@
         "bond",
         "relate",
         "consolidate",
-        "incorporate"
+        "incorporate",
+        "append"
       ]
     },
     {
@@ -4790,13 +4797,14 @@
     },
     {
       "title": "使い分け:からっぽ・いっぱい",
-      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け)",
+      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない)",
       "words": [
         "vacant",
         "blank",
         "crowded",
         "packed",
-        "cram"
+        "cram",
+        "void"
       ]
     },
     {
@@ -6526,7 +6534,9 @@
         "cite",
         "spur",
         "harness",
-        "anchor"
+        "anchor",
+        "invoke",
+        "navigate"
       ]
     },
     {

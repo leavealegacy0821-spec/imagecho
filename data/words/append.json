@@ -1,0 +1,89 @@
+{
+  "word": "append",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈpend/",
+  "core_image": {
+    "text": "本体の最後に、ぶら下げるように書き足す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"20\" width=\"70\" height=\"88\"/><line x1=\"72\" y1=\"36\" x2=\"118\" y2=\"36\"/><line x1=\"72\" y1=\"50\" x2=\"118\" y2=\"50\"/><line x1=\"72\" y1=\"64\" x2=\"118\" y2=\"64\"/><line x1=\"72\" y1=\"78\" x2=\"118\" y2=\"78\"/><rect x=\"60\" y=\"114\" width=\"70\" height=\"26\" stroke-dasharray=\"5 4\"/><line x1=\"72\" y1=\"127\" x2=\"118\" y2=\"127\"/><line x1=\"196\" y1=\"127\" x2=\"140\" y2=\"127\"/><polyline points=\"147,130.8 140,127 147,123.2\"/></g><text x=\"180\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">付け足す</text></svg>"
+  },
+  "etymology": "ad(〜に)+ pendere(つるす:pendant と同じ根)→ 〜にぶら下げる → (文書の最後に)付け加える・添える → appendix(付録・盲腸)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to add something to the end of a piece of writing or a document."
+    }
+  ],
+  "cautions": [
+    "append A to B=AをBの末尾に付け加える(to の後ろが本体)",
+    "名詞 appendix=(本の)付録/盲腸(体に「ぶら下がった」部分)",
+    "add=加える(ふつう)/attach=くっつける(メールの添付も)/append=文書の最後に書き足す(改まった語)"
+  ],
+  "patterns": [
+    {
+      "form": "append A to B",
+      "meaning": "AをBの末尾に付け加える"
+    },
+    {
+      "form": "be appended to A",
+      "meaning": "Aに添えられている"
+    },
+    {
+      "form": "appendix",
+      "meaning": "付録(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "Please append your signature to the letter.",
+      "ja": "手紙の末尾に署名を添えてください。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "A list of sources is appended to the report.",
+      "ja": "報告書の最後に参考文献の一覧が添えられている。"
+    },
+    {
+      "source": "original",
+      "label": "注",
+      "en": "The author appended a short note to the second edition.",
+      "ja": "著者は第2版に短い注を書き足した。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "The program appends new data to the end of the file.",
+      "ja": "そのプログラムは新しいデータをファイルの末尾に追加する。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "More examples can be found in the appendix.",
+      "ja": "さらなる例は付録にある。"
+    },
+    {
+      "source": "original",
+      "label": "attach との対比",
+      "en": "I attached the file to the email and appended a short message at the end.",
+      "ja": "私はメールにファイルを添付し、最後に短いメッセージを書き足した。"
+    }
+  ],
+  "check_points": [
+    "append A to B の向き(to の後ろが本体)が言えるか",
+    "appendix の2つの意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論文・資料の長文に出る。add の言いかえ、名詞 appendix が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3757
+    }
+  ]
+}

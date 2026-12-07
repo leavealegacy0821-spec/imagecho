@@ -1,0 +1,103 @@
+{
+  "word": "void",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/vɔɪd/",
+  "core_image": {
+    "text": "中身がすっぽり抜けて、何もない・効き目もない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"100\" y=\"40\" width=\"100\" height=\"90\" stroke-dasharray=\"6 5\"/><line x1=\"50\" y1=\"74\" x2=\"98\" y2=\"82\"/><line x1=\"50\" y1=\"74\" x2=\"40\" y2=\"96\"/></g><text x=\"150\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">からっぽ</text></svg>"
+  },
+  "etymology": "(vacant・vacuum と同じ「からの」という根)→ 中身がない → 空間・心のぽっかりした穴(名詞)→ (契約・法的に)効力がない・無効の → be void of A=Aを欠いた",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not legally valid or effective."
+    },
+    {
+      "pos": "形容詞",
+      "text": "completely without something (void of)."
+    },
+    {
+      "pos": "名詞",
+      "text": "a large empty space, or a feeling of emptiness."
+    }
+  ],
+  "cautions": [
+    "be void of A=Aがまったくない(= be devoid of A / lack A):void of meaning",
+    "null and void=(契約などが)まったく無効な(決まった言い方)",
+    "名詞:fill the void=ぽっかり空いた穴を埋める",
+    "vacant=使う人がいなくて空いている(席・部屋)/void=中身も効力もまったくない(抽象的)/empty=中身がない(ふつう)"
+  ],
+  "patterns": [
+    {
+      "form": "be void of A",
+      "meaning": "Aがまったくない"
+    },
+    {
+      "form": "null and void",
+      "meaning": "無効な"
+    },
+    {
+      "form": "fill the void",
+      "meaning": "空白・心の穴を埋める"
+    },
+    {
+      "form": "declare A void",
+      "meaning": "Aを無効と宣言する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "無効",
+      "en": "The contract is void because it was not signed.",
+      "ja": "その契約は署名されていないので無効だ。"
+    },
+    {
+      "source": "original",
+      "label": "null and void",
+      "en": "The court declared the election null and void.",
+      "ja": "裁判所はその選挙を無効と宣言した。"
+    },
+    {
+      "source": "original",
+      "label": "of A",
+      "en": "His speech was void of any real meaning.",
+      "ja": "彼の演説には中身がまったくなかった。"
+    },
+    {
+      "source": "original",
+      "label": "心の穴",
+      "en": "After his dog died, there was a void in his life.",
+      "ja": "犬が死んでから、彼の生活にはぽっかり穴が空いた。"
+    },
+    {
+      "source": "original",
+      "label": "fill",
+      "en": "She tried to fill the void with work.",
+      "ja": "彼女は心の空白を仕事で埋めようとした。"
+    },
+    {
+      "source": "original",
+      "label": "空間",
+      "en": "The rocket disappeared into the void of space.",
+      "ja": "ロケットは宇宙の虚空へ消えていった。"
+    }
+  ],
+  "check_points": [
+    "be void of A = lack A と言えるか",
+    "null and void の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be void of / devoid of の言いかえ、契約の「無効」の意味で長文・語彙に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3753
+    }
+  ]
+}
