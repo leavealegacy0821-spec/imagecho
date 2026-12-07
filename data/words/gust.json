@@ -1,0 +1,103 @@
+{
+  "word": "gust",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ɡʌst/",
+  "core_image": {
+    "text": "風が急に「びゅっ」とひと吹きしてやむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"74\" x2=\"132\" y2=\"88\"/><line x1=\"150\" y1=\"74\" x2=\"166\" y2=\"92\"/><ellipse cx=\"190\" cy=\"34\" rx=\"12\" ry=\"5\"/><line x1=\"20\" y1=\"50\" x2=\"120\" y2=\"50\"/><polyline points=\"113,46.2 120,50 113,53.8\"/><line x1=\"30\" y1=\"66\" x2=\"110\" y2=\"66\"/><polyline points=\"103,62.2 110,66 103,69.8\"/></g><text x=\"60\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">びゅっ</text></svg>"
+  },
+  "etymology": "古ノルド語 gustr(ひと吹きの突風)→ 急に強く吹く一陣の風 → 突風・(感情の)激発 動 (風が)急に強く吹く",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a sudden strong movement of wind, air, rain, etc."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sudden expression of a strong feeling."
+    },
+    {
+      "pos": "動詞",
+      "text": "(of the wind) to blow suddenly and strongly."
+    }
+  ],
+  "cautions": [
+    "「急に吹いてすぐやむ」のがポイント:a gust of wind=一陣の風",
+    "風以外にも:a gust of laughter=どっと起こる笑い",
+    "動詞:Winds gusting up to 80 km/h(最大瞬間風速80キロの風)",
+    "breeze=ここちよいそよ風/gust=急にびゅっと吹く突風(短い)/gale=ずっと吹き荒れる強風"
+  ],
+  "patterns": [
+    {
+      "form": "a gust of wind",
+      "meaning": "一陣の風・突風"
+    },
+    {
+      "form": "a gust of laughter / anger",
+      "meaning": "どっと起こる笑い・怒りの爆発"
+    },
+    {
+      "form": "gust (up) to A",
+      "meaning": "(風が)最大Aで吹く"
+    },
+    {
+      "form": "gusty",
+      "meaning": "形 風が突然強く吹く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "帽子",
+      "en": "A sudden gust of wind blew my hat off.",
+      "ja": "突然の突風で帽子が飛ばされた。"
+    },
+    {
+      "source": "original",
+      "label": "傘",
+      "en": "A gust of wind turned my umbrella inside out.",
+      "ja": "突風で傘が裏返しになった。"
+    },
+    {
+      "source": "original",
+      "label": "予報",
+      "en": "Winds will gust up to 90 kilometers per hour.",
+      "ja": "風は最大で時速90キロに達するだろう。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "A gust of laughter came from the next room.",
+      "ja": "隣の部屋からどっと笑い声が起こった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "It was a cold, gusty day.",
+      "ja": "寒くて、ときどき強い風が吹く日だった。"
+    },
+    {
+      "source": "original",
+      "label": "breeze との対比",
+      "en": "The gentle breeze suddenly became a strong gust.",
+      "ja": "おだやかなそよ風が急に強い突風になった。"
+    }
+  ],
+  "check_points": [
+    "breeze・gust・gale を強さと長さで区別できるか",
+    "a gust of laughter の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "天気・物語文に出る。a gust of wind の形と breeze・gale との区別がポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3734
+    }
+  ]
+}

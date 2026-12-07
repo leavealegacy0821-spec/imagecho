@@ -1,0 +1,98 @@
+{
+  "word": "deluge",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈdeljuːdʒ/",
+  "core_image": {
+    "text": "すべてを洗い流すほど、どっと押し寄せる大水",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"100\" y=\"104\" width=\"40\" height=\"36\"/><polygon points=\"94,104 120,86 146,104\"/><path d=\"M20,96 Q35,86 50,96 Q65,106 80,96\"/><path d=\"M160,96 Q175,86 190,96 Q205,106 220,96\"/><path d=\"M20,116 Q35,106 50,116 Q65,126 80,116\"/><path d=\"M160,116 Q175,106 190,116 Q205,126 220,116\"/><line x1=\"30\" y1=\"60\" x2=\"86\" y2=\"90\"/><polyline points=\"81.6,83.3 86,90 78,90.1\"/><line x1=\"210\" y1=\"60\" x2=\"154\" y2=\"90\"/><polyline points=\"162,90.1 154,90 158.4,83.3\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">押し寄せる大水</text></svg>"
+  },
+  "etymology": "ラテン語 diluvium(dis=離れて + luere=洗う。dilute=薄める と同じ根)→ すべてを洗い流すこと → 大洪水・豪雨 → (手紙・質問などの)殺到 動 〜に殺到する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large amount of water, such as a flood or very heavy rain."
+    },
+    {
+      "pos": "名詞",
+      "text": "a large number of things that arrive at the same time."
+    },
+    {
+      "pos": "動詞",
+      "text": "to send or give someone so many things that they cannot deal with them all."
+    }
+  ],
+  "cautions": [
+    "比ゆがよく出る:a deluge of A=Aの殺到(a deluge of emails / complaints)",
+    "動詞は受け身が多い:be deluged with A=Aが殺到する(be flooded with A と同じ)",
+    "flood=水があふれて一面をおおう(ふつうの語)/deluge=すべてを洗い流すほどの大水(より大げさ・文語的)/inundate=水びたしにする・殺到させる"
+  ],
+  "patterns": [
+    {
+      "form": "a deluge of A",
+      "meaning": "Aの殺到"
+    },
+    {
+      "form": "be deluged with A",
+      "meaning": "Aが殺到する・Aに圧倒される"
+    },
+    {
+      "form": "the Deluge",
+      "meaning": "(聖書の)ノアの大洪水"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大雨",
+      "en": "The town was hit by a deluge after days of storms.",
+      "ja": "何日も嵐が続いたあと、町は大洪水に見舞われた。"
+    },
+    {
+      "source": "original",
+      "label": "殺到",
+      "en": "The company received a deluge of complaints.",
+      "ja": "その会社には苦情が殺到した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "After the announcement, the office was deluged with phone calls.",
+      "ja": "発表のあと、事務所には電話が殺到した。"
+    },
+    {
+      "source": "original",
+      "label": "メール",
+      "en": "I came back from vacation to a deluge of emails.",
+      "ja": "休暇から戻ると、メールが山のように届いていた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "We live in a deluge of information from the internet.",
+      "ja": "私たちはインターネットからの情報の洪水の中で暮らしている。"
+    },
+    {
+      "source": "original",
+      "label": "flood との言いかえ",
+      "en": "She was deluged with offers. = She was flooded with offers.",
+      "ja": "彼女のもとには申し出が殺到した。"
+    }
+  ],
+  "check_points": [
+    "be deluged with A を be flooded with A と言いかえられるか",
+    "a deluge of A の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "情報・社会の長文に出る。be deluged with=be flooded with / be inundated with の言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3731
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "smog",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/smɑːɡ/",
+  "core_image": {
+    "text": "工場や車の煙が霧とまざって、町にたまる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"90\" width=\"60\" height=\"50\"/><rect x=\"66\" y=\"56\" width=\"12\" height=\"34\"/><path d=\"M72,52 Q66,40 78,34 Q90,28 86,18\"/><rect x=\"130\" y=\"100\" width=\"30\" height=\"40\"/><rect x=\"170\" y=\"84\" width=\"34\" height=\"56\"/><line x1=\"20\" y1=\"70\" x2=\"220\" y2=\"70\" stroke-dasharray=\"6 6\"/><line x1=\"100\" y1=\"86\" x2=\"220\" y2=\"86\" stroke-dasharray=\"6 6\"/></g><text x=\"160\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">煙+霧</text></svg>"
+  },
+  "etymology": "smoke(煙)+ fog(霧)をくっつけて作った語 → 煙と霧がまざった汚れた空気 → スモッグ(大気汚染)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a form of air pollution that looks like a mixture of smoke and fog, especially in cities."
+    }
+  ],
+  "cautions": [
+    "ふつう数えない:heavy smog / a city covered in smog",
+    "原因を言う文がよく出る:smog caused by car exhaust(排気ガスによるスモッグ)",
+    "photochemical smog=光化学スモッグ",
+    "pollution=汚染全般/smog=町の空にたまる煙まじりの霧/haze=ほこり・熱などで空気がかすむ(汚れとは限らない)"
+  ],
+  "patterns": [
+    {
+      "form": "heavy / thick smog",
+      "meaning": "ひどいスモッグ"
+    },
+    {
+      "form": "be covered in smog",
+      "meaning": "スモッグにおおわれる"
+    },
+    {
+      "form": "smog caused by A",
+      "meaning": "Aによるスモッグ"
+    },
+    {
+      "form": "photochemical smog",
+      "meaning": "光化学スモッグ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "都市",
+      "en": "The city is often covered in thick smog in winter.",
+      "ja": "その都市は冬にはしばしば濃いスモッグにおおわれる。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Much of the smog is caused by car exhaust.",
+      "ja": "スモッグの多くは車の排気ガスによるものだ。"
+    },
+    {
+      "source": "original",
+      "label": "健康",
+      "en": "Heavy smog can cause serious breathing problems.",
+      "ja": "ひどいスモッグは深刻な呼吸器の問題を引き起こしうる。"
+    },
+    {
+      "source": "original",
+      "label": "対策",
+      "en": "The government banned old cars to reduce smog.",
+      "ja": "政府はスモッグを減らすため古い車の使用を禁止した。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The Great Smog of 1952 killed thousands of people in London.",
+      "ja": "1952年のロンドンスモッグでは何千人もの人が亡くなった。"
+    },
+    {
+      "source": "original",
+      "label": "haze との対比",
+      "en": "From the plane, we saw a brown layer of smog over the city.",
+      "ja": "飛行機から、町の上に茶色いスモッグの層が見えた。"
+    }
+  ],
+  "check_points": [
+    "smoke + fog から smog が出せるか",
+    "haze とのちがい(汚れかどうか)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境問題の長文に出る。pollution・exhaust(排気ガス)とセットで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3733
+    }
+  ]
+}

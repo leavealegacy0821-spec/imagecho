@@ -1,0 +1,99 @@
+{
+  "word": "corrupt",
+  "pos": [
+    "形容詞",
+    "動詞"
+  ],
+  "ipa": "/kəˈrʌpt/",
+  "core_image": {
+    "text": "中から腐って、まともな形がくずれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><polyline points=\"50,74 70,84 84,92\"/><line x1=\"50\" y1=\"74\" x2=\"38\" y2=\"96\"/><rect x=\"88\" y=\"86\" width=\"26\" height=\"14\"/><circle cx=\"170\" cy=\"80\" r=\"34\"/><path d=\"M170,80 Q180,70 172,64 Q160,62 158,78 Q160,96 180,96 Q198,92 196,74\"/><polyline points=\"190,52 196,40 204,46\"/><polyline points=\"146,104 138,116 148,120\"/></g><text x=\"150\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中から腐る</text></svg>"
+  },
+  "etymology": "cor(すっかり)+ rupt(壊す。interrupt・bankrupt・erupt と同じ)→ すっかり壊れた → 中から腐った → (人・組織が)わいろなどで腐敗した/(データが)壊れた 動 堕落させる",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of people or organizations) willing to act dishonestly, especially in return for money."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make someone or something dishonest or morally bad; to damage data so that it cannot be used."
+    }
+  ],
+  "cautions": [
+    "形容詞と動詞が同じ形:a corrupt politician(腐敗した政治家)/Power corrupts.(権力は人を堕落させる)",
+    "名詞 corruption=汚職・腐敗(political corruption)",
+    "コンピューターでは「(ファイルが)壊れる」:The file is corrupted.",
+    "pollute=外から汚れを流しこむ/corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる"
+  ],
+  "patterns": [
+    {
+      "form": "a corrupt official / politician",
+      "meaning": "汚職役人・腐敗した政治家"
+    },
+    {
+      "form": "Power corrupts.",
+      "meaning": "権力は人を堕落させる"
+    },
+    {
+      "form": "corruption",
+      "meaning": "名 汚職・腐敗"
+    },
+    {
+      "form": "a corrupted file",
+      "meaning": "壊れたファイル"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The corrupt official was arrested for taking bribes.",
+      "ja": "その腐敗した役人はわいろを受け取って逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The new government promised to fight corruption.",
+      "ja": "新政府は汚職と戦うと約束した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Power tends to corrupt those who hold it.",
+      "ja": "権力はそれを持つ人を堕落させがちだ。"
+    },
+    {
+      "source": "original",
+      "label": "若者",
+      "en": "Some parents worry that violent games will corrupt their children.",
+      "ja": "暴力的なゲームが子どもを悪くするのではと心配する親もいる。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "The file was corrupted and could not be opened.",
+      "ja": "そのファイルは壊れていて開けなかった。"
+    },
+    {
+      "source": "original",
+      "label": "ことわざ",
+      "en": "Power corrupts, and absolute power corrupts absolutely.",
+      "ja": "権力は腐敗する、絶対的な権力は絶対に腐敗する。"
+    }
+  ],
+  "check_points": [
+    "rupt(壊す)から「腐敗した・堕落させる」が出せるか",
+    "形容詞と動詞の両方の使い方が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "政治・社会の長文に頻出。名詞 corruption(汚職)と形容詞・動詞の区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3736
+    }
+  ]
+}

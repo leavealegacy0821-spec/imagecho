@@ -1,0 +1,95 @@
+{
+  "word": "drizzle",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈdrɪzəl/",
+  "core_image": {
+    "text": "霧のように細かい雨が、しとしと降る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"96\"/><line x1=\"60\" y1=\"74\" x2=\"72\" y2=\"96\"/><path d=\"M110,50 Q108,32 128,32 Q136,16 158,22 Q176,14 188,30 Q210,30 206,50 Z\"/><line x1=\"122\" y1=\"64\" x2=\"121\" y2=\"68\"/><line x1=\"140\" y1=\"62\" x2=\"139\" y2=\"66\"/><line x1=\"158\" y1=\"64\" x2=\"157\" y2=\"68\"/><line x1=\"176\" y1=\"62\" x2=\"175\" y2=\"66\"/><line x1=\"194\" y1=\"64\" x2=\"193\" y2=\"68\"/><line x1=\"130\" y1=\"82\" x2=\"129\" y2=\"86\"/><line x1=\"148\" y1=\"80\" x2=\"147\" y2=\"84\"/><line x1=\"166\" y1=\"82\" x2=\"165\" y2=\"86\"/><line x1=\"184\" y1=\"80\" x2=\"183\" y2=\"84\"/><line x1=\"122\" y1=\"100\" x2=\"121\" y2=\"104\"/><line x1=\"140\" y1=\"98\" x2=\"139\" y2=\"102\"/><line x1=\"158\" y1=\"100\" x2=\"157\" y2=\"104\"/><line x1=\"176\" y1=\"98\" x2=\"175\" y2=\"102\"/><line x1=\"194\" y1=\"100\" x2=\"193\" y2=\"104\"/></g><text x=\"60\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しとしと</text></svg>"
+  },
+  "etymology": "はっきりした語源は不明 → 細かいしずくが霧のように降る → 霧雨(が降る) → (料理で)ソースなどを細く少しずつかける",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "light rain that falls in very small drops."
+    },
+    {
+      "pos": "動詞",
+      "text": "to rain lightly in very small drops; to pour a small amount of liquid over food."
+    }
+  ],
+  "cautions": [
+    "天気の動詞は It を主語にする:It was drizzling.(霧雨が降っていた)",
+    "名詞は a light drizzle / a steady drizzle のように使う",
+    "料理の「(ソースなどを)細く回しかける」も drizzle:drizzle olive oil over the salad",
+    "drizzle=霧のように細かく弱い雨/shower=さっと降ってやむにわか雨/downpour=いっきに降るどしゃ降り"
+  ],
+  "patterns": [
+    {
+      "form": "It drizzles.",
+      "meaning": "霧雨が降る"
+    },
+    {
+      "form": "a light / steady drizzle",
+      "meaning": "弱い・しとしと続く霧雨"
+    },
+    {
+      "form": "drizzle A over B",
+      "meaning": "AをBに細く回しかける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "It 主語",
+      "en": "It was drizzling when we left the house.",
+      "ja": "私たちが家を出たとき、霧雨が降っていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A light drizzle continued all afternoon.",
+      "ja": "弱い霧雨が午後ずっと続いた。"
+    },
+    {
+      "source": "original",
+      "label": "傘なし",
+      "en": "It was only a drizzle, so I didn’t open my umbrella.",
+      "ja": "ただの霧雨だったので、私は傘を開かなかった。"
+    },
+    {
+      "source": "original",
+      "label": "予報",
+      "en": "The forecast says morning drizzle will turn into heavy rain.",
+      "ja": "予報では、朝の霧雨が強い雨に変わるそうだ。"
+    },
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "Drizzle a little honey over the yogurt.",
+      "ja": "ヨーグルトにはちみつを少し回しかけてください。"
+    },
+    {
+      "source": "original",
+      "label": "downpour との対比",
+      "en": "The drizzle suddenly became a downpour.",
+      "ja": "霧雨が突然どしゃ降りになった。"
+    }
+  ],
+  "check_points": [
+    "It was drizzling. のように It を主語にできるか",
+    "料理の drizzle A over B の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "天気の描写・料理のレシピの英文に出る。shower・downpour との強さの区別がポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3728
+    }
+  ]
+}
