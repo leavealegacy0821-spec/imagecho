@@ -1,0 +1,94 @@
+{
+  "word": "sully",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsʌli/",
+  "core_image": {
+    "text": "きれいなもの(名前・評判)に、しみをつけてよごす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"40\" width=\"120\" height=\"80\"/><ellipse cx=\"132\" cy=\"80\" rx=\"16\" ry=\"10\"/><path d=\"M132 90 Q130 100 134 108\"/><circle cx=\"110\" cy=\"70\" r=\"3\"/></g><text x=\"120\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">きれいな名</text><text x=\"120\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しみ</text></svg>"
+  },
+  "etymology": "古英語 sylian(泥でよごす)→ きれいなものに泥・しみをつける → (評判・名誉を)けがす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to spoil the good quality or reputation of something."
+    }
+  ],
+  "cautions": [
+    "目的語はほぼ reputation / name / image / memory など「評判・名誉」",
+    "tarnish=ぴかぴかの表面をくもらせる/sully=きれいな面にしみ・泥をつける/taint=少し混ざった悪いものが全体を汚す",
+    "形容詞 unsullied=けがれのない(an unsullied reputation)",
+    "受け身 be sullied by A=Aでけがされる が多い"
+  ],
+  "patterns": [
+    {
+      "form": "sully one's reputation",
+      "meaning": "評判をけがす"
+    },
+    {
+      "form": "sully A's name / memory",
+      "meaning": "Aの名前・思い出をけがす"
+    },
+    {
+      "form": "be sullied by A",
+      "meaning": "Aでけがされる"
+    },
+    {
+      "form": "unsullied",
+      "meaning": "形 けがれのない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "評判",
+      "en": "One careless remark sullied his reputation.",
+      "ja": "たった一つの不用意な発言が彼の評判をけがした。"
+    },
+    {
+      "source": "original",
+      "label": "名前",
+      "en": "I won't let you sully my family's name.",
+      "ja": "家族の名をけがすようなことはさせない。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The election was sullied by accusations of fraud.",
+      "ja": "その選挙は不正の疑いでけがされた。"
+    },
+    {
+      "source": "original",
+      "label": "思い出",
+      "en": "The bad ending sullied our memory of the trip.",
+      "ja": "ひどい終わり方が旅の思い出を台無しにした。"
+    },
+    {
+      "source": "original",
+      "label": "unsullied",
+      "en": "She retired with her reputation unsullied.",
+      "ja": "彼女は評判にけがれのないまま引退した。"
+    },
+    {
+      "source": "original",
+      "label": "もとの意味",
+      "en": "He refused to sully his hands with dirty work.",
+      "ja": "彼は汚い仕事で手をよごすことを拒んだ。"
+    }
+  ],
+  "check_points": [
+    "sully の目的語(評判・名誉)が言えるか",
+    "tarnish・taint とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で sully one's reputation の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3780
+    }
+  ]
+}

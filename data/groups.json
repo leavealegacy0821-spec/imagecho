@@ -654,7 +654,7 @@
     },
     {
       "title": "使い分け:ほめる・尊敬する",
-      "note": "praise=言葉でほめる ／ admire=心から感心する ／ compliment=面と向かってほめる ／ flatter=おだてる ／ respect=価値を認めて敬う ／ esteem=高く評価する ／ appreciate=よさがわかる ／ applaud=手をたたいて公にたたえる ／ commend=公式に評価して前へ推す ／ acclaim=大勢がいっせいに声をあげてたたえる(critical acclaim) ／ extol=天まで持ち上げるほどほめちぎる(extol the virtues of A) ／ laud=新聞・式典でおおやけに高くたたえる(be lauded as A) ／ honor=高く掲げて敬う・約束に誠実に応える(in honor of A / honor a promise) ／ admiration=すぐれたものに見入って「すごい」と感心する気持ち(名詞・admiration for A)",
+      "note": "praise=言葉でほめる ／ admire=心から感心する ／ compliment=面と向かってほめる ／ flatter=おだてる ／ respect=価値を認めて敬う ／ esteem=高く評価する ／ appreciate=よさがわかる ／ applaud=手をたたいて公にたたえる ／ commend=公式に評価して前へ推す ／ acclaim=大勢がいっせいに声をあげてたたえる(critical acclaim) ／ extol=天まで持ち上げるほどほめちぎる(extol the virtues of A) ／ laud=新聞・式典でおおやけに高くたたえる(be lauded as A) ／ honor=高く掲げて敬う・約束に誠実に応える(in honor of A / honor a promise) ／ admiration=すぐれたものに見入って「すごい」と感心する気持ち(名詞・admiration for A) ／ exalt=高い所へ持ち上げてたたえる・あがめる(exult=大喜びする と区別)",
       "words": [
         "praise",
         "admire",
@@ -669,7 +669,8 @@
         "extol",
         "laud",
         "honor",
-        "admiration"
+        "admiration",
+        "exalt"
       ]
     },
     {
@@ -1695,7 +1696,7 @@
     },
     {
       "title": "使い分け:傷つける・損なう",
-      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる",
+      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす)",
       "words": [
         "hurt",
         "injure",
@@ -1710,7 +1711,11 @@
         "deface",
         "blemish",
         "vandalize",
-        "sabotage"
+        "sabotage",
+        "bruise",
+        "sprain",
+        "scar",
+        "dent"
       ]
     },
     {
@@ -3220,7 +3225,7 @@
     },
     {
       "title": "使い分け:よごす・むだにする",
-      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす ／ adulterate=安いまぜものをわざと入れて質を落とす(adulterate A with B) ／ corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる",
+      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす ／ adulterate=安いまぜものをわざと入れて質を落とす(adulterate A with B) ／ corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる ／ sully=きれいな名前・評判にしみをつけてけがす",
       "words": [
         "pollution",
         "contaminate",
@@ -3235,7 +3240,8 @@
         "smudge",
         "fritter",
         "adulterate",
-        "corrupt"
+        "corrupt",
+        "sully"
       ]
     },
     {
@@ -4639,7 +4645,7 @@
     },
     {
       "title": "使い分け:料理する(火の通し方)",
-      "note": "bake=パン・菓子をオーブンでまわりから焼く ／ roast=肉・豆を強い火でじっくり焼く ／ grill=網で直火じゅうじゅう ／ fry=熱い油でじゅっと焼く・揚げる ／ toast=パンをこんがり・乾杯 ／ steam=湯気で蒸す ／ stew=汁ごと長く煮こむ ／ simmer=沸騰寸前の弱火でふつふつ",
+      "note": "bake=パン・菓子をオーブンでまわりから焼く ／ roast=肉・豆を強い火でじっくり焼く ／ grill=網で直火じゅうじゅう ／ fry=熱い油でじゅっと焼く・揚げる ／ toast=パンをこんがり・乾杯 ／ steam=湯気で蒸す ／ stew=汁ごと長く煮こむ ／ simmer=沸騰寸前の弱火でふつふつ ／ sear=強火で表面だけを一気に焼きつける ／ brew=お茶をいれる・ビールを醸す、時間をかけてしみ出す(trouble is brewing)",
       "words": [
         "bake",
         "roast",
@@ -4648,7 +4654,9 @@
         "toast",
         "steam",
         "stew",
-        "simmer"
+        "simmer",
+        "sear",
+        "brew"
       ]
     },
     {
@@ -5079,14 +5087,15 @@
     },
     {
       "title": "使い分け:使う・利用する",
-      "note": "use=使う(いちばん広い) ／ utilize=手もとのものを役に立つように使いこなす(かたい語) ／ employ=方法・技術を用いる・人を雇う ／ apply=当てはめて使う ／ exploit=資源を開発して使う・人を食い物にする ／ wield=権力・道具を手に握って振るう(wield power)",
+      "note": "use=使う(いちばん広い) ／ utilize=手もとのものを役に立つように使いこなす(かたい語) ／ employ=方法・技術を用いる・人を雇う ／ apply=当てはめて使う ／ exploit=資源を開発して使う・人を食い物にする ／ wield=権力・道具を手に握って振るう(wield power) ／ brandish=武器や物を見せつけるために振りかざす(wield は使うために振るう)",
       "words": [
         "use",
         "utilize",
         "employ",
         "apply",
         "exploit",
-        "wield"
+        "wield",
+        "brandish"
       ]
     },
     {

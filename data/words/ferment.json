@@ -1,0 +1,103 @@
+{
+  "word": "ferment",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/fərˈment/",
+  "core_image": {
+    "text": "中でぶくぶく泡立ちながら、時間をかけて変わっていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M80 50 L80 130 L160 130 L160 50\"/><line x1=\"74\" y1=\"50\" x2=\"166\" y2=\"50\"/><circle cx=\"100\" cy=\"112\" r=\"4\"/><circle cx=\"122\" cy=\"96\" r=\"5\"/><circle cx=\"142\" cy=\"114\" r=\"3\"/><circle cx=\"108\" cy=\"80\" r=\"3\"/><circle cx=\"136\" cy=\"70\" r=\"4\"/><line x1=\"196\" y1=\"120\" x2=\"196\" y2=\"54\"/><polyline points=\"192.2,61 196,54 199.8,61\"/></g><text x=\"196\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぶくぶく</text><text x=\"120\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">じっくり</text></svg>"
+  },
+  "etymology": "ラテン語 fervere(煮えたつ:fervent と同じ)→ 泡立ってわき立つ → 発酵する・させる → (不満・騒ぎが)わき立つ → 名詞:発酵・(社会の)動揺",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change chemically through the action of yeast or bacteria; (of feelings) to develop slowly and grow stronger."
+    },
+    {
+      "pos": "名詞",
+      "text": "a state of excitement and unrest, especially in society."
+    }
+  ],
+  "cautions": [
+    "食べ物:ferment=微生物の力で発酵する(よい変化)/rot=腐る(悪い変化)",
+    "比ゆ:(不満が)じわじわわき立つ。「不安をあおる」は foment unrest(つづりが似た別の語)",
+    "名詞 in (a state of) ferment=(社会が)騒然として・動揺して",
+    "アクセント:動詞は後ろ(ferMENT)、名詞は前(FERment)"
+  ],
+  "patterns": [
+    {
+      "form": "ferment A",
+      "meaning": "Aを発酵させる"
+    },
+    {
+      "form": "fermented food",
+      "meaning": "発酵食品"
+    },
+    {
+      "form": "ferment into A",
+      "meaning": "発酵してAになる"
+    },
+    {
+      "form": "be in (a state of) ferment",
+      "meaning": "騒然としている"
+    },
+    {
+      "form": "fermentation",
+      "meaning": "名 発酵"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "発酵",
+      "en": "Grape juice ferments and turns into wine.",
+      "ja": "ぶどうの果汁は発酵してワインになる。"
+    },
+    {
+      "source": "original",
+      "label": "発酵食品",
+      "en": "Natto and miso are traditional fermented foods in Japan.",
+      "ja": "納豆とみそは日本の伝統的な発酵食品だ。"
+    },
+    {
+      "source": "original",
+      "label": "させる",
+      "en": "The brewers ferment the rice for several weeks.",
+      "ja": "醸造家たちは米を数週間発酵させる。"
+    },
+    {
+      "source": "original",
+      "label": "わき立つ",
+      "en": "Discontent had been fermenting among the workers for months.",
+      "ja": "労働者のあいだでは何か月も不満がくすぶっていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The country was in a state of political ferment.",
+      "ja": "その国は政治的に騒然とした状態にあった。"
+    },
+    {
+      "source": "original",
+      "label": "fermentation",
+      "en": "Fermentation is caused by tiny organisms such as yeast.",
+      "ja": "発酵は酵母のような小さな生物によって引き起こされる。"
+    }
+  ],
+  "check_points": [
+    "発酵と(社会の)動揺の両方が言えるか",
+    "動詞と名詞のアクセントのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で fermented food(発酵食品)・in ferment(騒然として)の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3787
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "word": "brew",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/bruː/",
+  "core_image": {
+    "text": "じっくり時間をかけて、中から少しずつわき出てくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M50 136 L50 80 L110 80 L110 136 Z\"/><ellipse cx=\"70\" cy=\"118\" rx=\"5\" ry=\"3\"/><ellipse cx=\"90\" cy=\"110\" rx=\"5\" ry=\"3\"/><ellipse cx=\"80\" cy=\"126\" rx=\"5\" ry=\"3\"/><line x1=\"110\" y1=\"100\" x2=\"140\" y2=\"84\"/><path d=\"M160 112 L164 136 L196 136 L200 112 Z\"/><line x1=\"142\" y1=\"88\" x2=\"176\" y2=\"106\" stroke-dasharray=\"5 5\"/><polyline points=\"171.6,99.3 176,106 168,106.1\"/><path d=\"M70 72 Q76 62 70 52\"/><path d=\"M90 72 Q96 62 90 52\"/></g><text x=\"186\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しみ出す</text></svg>"
+  },
+  "etymology": "古英語 breowan(煮出す・醸す)→ お茶・コーヒーをいれる・ビールを醸造する → (時間をかけて)たくらむ → 悪いことが起こりかけている(be brewing)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make tea, coffee, or beer; (of something bad) to be developing."
+    },
+    {
+      "pos": "名詞",
+      "text": "a drink made by brewing."
+    }
+  ],
+  "cautions": [
+    "brew tea / coffee=お茶・コーヒーをいれる/brew beer=ビールを醸造する",
+    "be brewing=(嵐・トラブルが)起ころうとしている(進行形が多い)",
+    "There's trouble brewing.=ひと騒動起こりそうだ",
+    "simmer=弱火でふつふつ煮る(料理)/brew=湯や時間で中身をしみ出させる"
+  ],
+  "patterns": [
+    {
+      "form": "brew tea / coffee",
+      "meaning": "お茶・コーヒーをいれる"
+    },
+    {
+      "form": "brew beer",
+      "meaning": "ビールを醸造する"
+    },
+    {
+      "form": "A is brewing",
+      "meaning": "A(嵐・問題)が起ころうとしている"
+    },
+    {
+      "form": "brew up A",
+      "meaning": "A(計画など)をたくらむ"
+    },
+    {
+      "form": "brewery",
+      "meaning": "名 醸造所"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "いれる",
+      "en": "She brewed a pot of tea for her guests.",
+      "ja": "彼女は客のためにポット一杯のお茶をいれた。"
+    },
+    {
+      "source": "original",
+      "label": "醸造",
+      "en": "This beer is brewed in a small town in Germany.",
+      "ja": "このビールはドイツの小さな町で醸造されている。"
+    },
+    {
+      "source": "original",
+      "label": "嵐",
+      "en": "Dark clouds showed that a storm was brewing.",
+      "ja": "黒い雲は嵐が近づいていることを示していた。"
+    },
+    {
+      "source": "original",
+      "label": "トラブル",
+      "en": "I could tell that trouble was brewing between them.",
+      "ja": "二人のあいだにもめごとが起きかけているのがわかった。"
+    },
+    {
+      "source": "original",
+      "label": "たくらむ",
+      "en": "The children were brewing up some mischief.",
+      "ja": "子どもたちは何かいたずらをたくらんでいた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He made himself a strong brew of coffee.",
+      "ja": "彼は濃いコーヒーを自分でいれた。"
+    }
+  ],
+  "check_points": [
+    "brew tea と be brewing(起ころうとしている)の両方が言えるか",
+    "時間をかけて中からわき出るイメージが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "A storm / Trouble is brewing. の形が長文・言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3786
+    }
+  ]
+}
