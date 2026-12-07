@@ -1,0 +1,99 @@
+{
+  "word": "buffer",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈbʌfər/",
+  "core_image": {
+    "text": "ぶつかり合うものの間に立って、衝突をやわらげる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"66\" y2=\"80\"/><line x1=\"40\" y1=\"74\" x2=\"26\" y2=\"96\"/><rect x=\"100\" y=\"50\" width=\"40\" height=\"90\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"74\" x2=\"174\" y2=\"80\"/><line x1=\"200\" y1=\"74\" x2=\"214\" y2=\"96\"/><line x1=\"70\" y1=\"90\" x2=\"94\" y2=\"90\"/><polyline points=\"87,86.2 94,90 87,93.8\"/><line x1=\"170\" y1=\"90\" x2=\"146\" y2=\"90\"/><polyline points=\"153,93.8 146,90 153,86.2\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あいだ</text></svg>"
+  },
+  "etymology": "buff(打つ・打撃)+ -er → 打撃を受け止めるもの → 衝突をやわらげる緩衝物 → 動詞:(悪影響を)やわらげる・守る",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something or someone that reduces harm or protects against something, especially between two people or groups."
+    },
+    {
+      "pos": "動詞",
+      "text": "to reduce the harmful effect of something."
+    }
+  ],
+  "cautions": [
+    "act as a buffer between A and B=AとBの間の緩衝役になる",
+    "a buffer zone=緩衝地帯(対立する国・地域の間)",
+    "cushion=やわらかく受け止めて衝撃をやわらげる/buffer=両者の間に入って直接ぶつからないようにする",
+    "動詞 buffer A against / from B=AをBから守る"
+  ],
+  "patterns": [
+    {
+      "form": "a buffer between A and B",
+      "meaning": "AとBの間の緩衝(役)"
+    },
+    {
+      "form": "act / serve as a buffer",
+      "meaning": "緩衝役を果たす"
+    },
+    {
+      "form": "a buffer zone",
+      "meaning": "緩衝地帯"
+    },
+    {
+      "form": "buffer A against / from B",
+      "meaning": "AをBから守る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "緩衝役",
+      "en": "The teacher acted as a buffer between the two angry students.",
+      "ja": "先生は怒っている二人の生徒の間に入った。"
+    },
+    {
+      "source": "original",
+      "label": "緩衝地帯",
+      "en": "A buffer zone was set up between the two countries.",
+      "ja": "二国の間に緩衝地帯が設けられた。"
+    },
+    {
+      "source": "original",
+      "label": "自然",
+      "en": "Forests serve as a buffer against floods.",
+      "ja": "森林は洪水をやわらげる役割を果たす。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Strong friendships can buffer people from stress.",
+      "ja": "強い友情は人をストレスから守ってくれることがある。"
+    },
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "The extra money will buffer us against bad years.",
+      "ja": "その余分なお金は不作の年への備えになる。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "Leave a buffer of thirty minutes in case the train is late.",
+      "ja": "電車が遅れたときのために30分の余裕を見ておきなさい。"
+    }
+  ],
+  "check_points": [
+    "a buffer between A and B が使えるか",
+    "cushion とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "act as a buffer、buffer zone が長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3771
+    }
+  ]
+}

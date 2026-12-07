@@ -1,0 +1,99 @@
+{
+  "word": "slope",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/sloʊp/",
+  "core_image": {
+    "text": "平らな面が、片方へずっと下がっている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"50\" x2=\"220\" y2=\"140\"/><line x1=\"20\" y1=\"140\" x2=\"220\" y2=\"140\"/><line x1=\"20\" y1=\"50\" x2=\"20\" y2=\"140\"/><circle cx=\"90\" cy=\"70\" r=\"9\"/><line x1=\"104\" y1=\"84\" x2=\"150\" y2=\"104\"/><polyline points=\"145.1,97.7 150,104 142,104.7\"/></g><text x=\"180\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">下り坂</text><text x=\"60\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">傾き</text></svg>"
+  },
+  "etymology": "古英語(a)slupan(すべり落ちる)→ すべり落ちる面 → 坂・斜面・傾き → 動詞:傾斜している",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a surface that is higher at one end than the other; a hill or a side of a mountain."
+    },
+    {
+      "pos": "動詞",
+      "text": "to be at an angle so that one end is higher than the other."
+    }
+  ],
+  "cautions": [
+    "動詞は自動詞:slope down / up / away=下り・上りの傾斜になっている",
+    "a steep / gentle slope=急な・ゆるやかな坂。ski slopes=スキー場のゲレンデ",
+    "tilt=片方を持ち上げて傾ける(動き)/lean=もたれる・寄りかかる/slope=面そのものがずっと傾いている(地形・屋根・床)",
+    "a slippery slope=いったん始めると歯止めがきかない悪い流れ(比ゆ)"
+  ],
+  "patterns": [
+    {
+      "form": "a steep / gentle slope",
+      "meaning": "急な・ゆるやかな坂"
+    },
+    {
+      "form": "slope down / up / away",
+      "meaning": "下り・上りに傾斜している"
+    },
+    {
+      "form": "on the slope(s)",
+      "meaning": "斜面で・ゲレンデで"
+    },
+    {
+      "form": "a slippery slope",
+      "meaning": "歯止めのきかない悪い流れ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "急な坂",
+      "en": "We climbed a steep slope to reach the shrine.",
+      "ja": "私たちは神社に行くために急な坂を登った。"
+    },
+    {
+      "source": "original",
+      "label": "ゲレンデ",
+      "en": "The ski slopes were crowded during the holidays.",
+      "ja": "休みの間スキー場は混んでいた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The garden slopes down to the river.",
+      "ja": "庭は川のほうへ下り坂になっている。"
+    },
+    {
+      "source": "original",
+      "label": "屋根",
+      "en": "The roof slopes so that the snow slides off.",
+      "ja": "雪がすべり落ちるように屋根は傾斜している。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Telling one small lie can be a slippery slope.",
+      "ja": "小さなうそを一つつくと、歯止めがきかなくなることがある。"
+    },
+    {
+      "source": "original",
+      "label": "グラフ",
+      "en": "The slope of the line shows how fast the price rose.",
+      "ja": "その線の傾きは価格がどれだけ速く上がったかを示している。"
+    }
+  ],
+  "check_points": [
+    "動詞 slope down / away が使えるか",
+    "tilt・lean とのちがい、a slippery slope の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "地形の描写、a slippery slope(比ゆ)が長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3775
+    }
+  ]
+}

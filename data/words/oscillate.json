@@ -1,0 +1,90 @@
+{
+  "word": "oscillate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɑːsɪleɪt/",
+  "core_image": {
+    "text": "振り子のように、両端のあいだを行ったり来たりする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"70\" y1=\"20\" x2=\"170\" y2=\"20\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"110\"/><circle cx=\"120\" cy=\"120\" r=\"10\"/><line x1=\"120\" y1=\"20\" x2=\"76\" y2=\"100\" stroke-dasharray=\"5 5\"/><line x1=\"120\" y1=\"20\" x2=\"164\" y2=\"100\" stroke-dasharray=\"5 5\"/><path d=\"M60 128 Q120 156 180 128\"/><line x1=\"170\" y1=\"134\" x2=\"182\" y2=\"126\"/><polyline points=\"174,126.7 182,126 178.3,133.1\"/><line x1=\"70\" y1=\"134\" x2=\"58\" y2=\"126\"/><polyline points=\"61.7,133.1 58,126 66,126.7\"/></g><text x=\"40\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっち</text><text x=\"204\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あっち</text></svg>"
+  },
+  "etymology": "ラテン語 oscillare(ぶらんこのように揺れる)→ 両端のあいだを規則的に揺れる → 気持ち・意見が二つのあいだを行き来する → 揺れ動く",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to keep moving or changing between two points, feelings, or opinions."
+    }
+  ],
+  "cautions": [
+    "oscillate between A and B=AとBのあいだを揺れ動く(between とセットが多い)",
+    "vacillate=決められずに迷い続ける(人の決断)/oscillate=振り子のように両端を行き来する(物・気分・数値にも)/fluctuate=不規則に上下する(数値)",
+    "名詞 oscillation=振動・揺れ動き",
+    "物理の「振動する」の意味でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "oscillate between A and B",
+      "meaning": "AとBのあいだを揺れ動く"
+    },
+    {
+      "form": "oscillate wildly",
+      "meaning": "激しく揺れ動く"
+    },
+    {
+      "form": "oscillation",
+      "meaning": "名 振動・揺れ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "振り子",
+      "en": "The pendulum oscillated slowly from side to side.",
+      "ja": "振り子はゆっくりと左右に揺れた。"
+    },
+    {
+      "source": "original",
+      "label": "気持ち",
+      "en": "Her mood oscillated between hope and despair.",
+      "ja": "彼女の気分は希望と絶望のあいだを揺れ動いた。"
+    },
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "Public opinion has oscillated between the two parties.",
+      "ja": "世論は二つの政党のあいだを行ったり来たりしてきた。"
+    },
+    {
+      "source": "original",
+      "label": "数値",
+      "en": "The temperature oscillated around zero all night.",
+      "ja": "気温は一晩中0度の前後を上下した。"
+    },
+    {
+      "source": "original",
+      "label": "物理",
+      "en": "A spring will oscillate when you pull and release it.",
+      "ja": "ばねは引っぱって放すと振動する。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Scientists measured the oscillation of the bridge in strong winds.",
+      "ja": "科学者たちは強風の中での橋の揺れを測定した。"
+    }
+  ],
+  "check_points": [
+    "oscillate between A and B が使えるか",
+    "vacillate・fluctuate とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で「(気持ち・評価が)揺れ動く」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3769
+    }
+  ]
+}

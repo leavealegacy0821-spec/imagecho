@@ -641,14 +641,15 @@
     },
     {
       "title": "使い分け:破る・侵す",
-      "note": "violate=法・約束・権利を力ずくで踏みにじる ／ infringe=権利(著作権・特許・自由)の線をはみ出して侵す ／ breach=守りの壁・契約・信頼に穴をあけて破る(a breach of contract) ／ trespass=柵を越えて他人の土地に勝手に入る(trespass on) ／ encroach=気づかないうちにじわじわ領分に入りこむ(encroach on) ／ intrude=招かれていない場所・私生活に押し入る(intrude on / into)",
+      "note": "violate=法・約束・権利を力ずくで踏みにじる ／ infringe=権利(著作権・特許・自由)の線をはみ出して侵す ／ breach=守りの壁・契約・信頼に穴をあけて破る(a breach of contract) ／ trespass=柵を越えて他人の土地に勝手に入る(trespass on) ／ encroach=気づかないうちにじわじわ領分に入りこむ(encroach on) ／ intrude=招かれていない場所・私生活に押し入る(intrude on / into) ／ transgress=決められた境界線(道徳・規則)を踏みこえる(かたい語。transgression=罪)",
       "words": [
         "violate",
         "infringe",
         "breach",
         "trespass",
         "encroach",
-        "intrude"
+        "intrude",
+        "transgress"
       ]
     },
     {
@@ -1279,7 +1280,7 @@
     },
     {
       "title": "使い分け:悪化させる・和らげる",
-      "note": "worsen=今よりさらに悪い方へ(ふつうの語・自他両方) ／ deteriorate=質や状態が時間とともに少しずつ落ちる(主に自動詞) ／ aggravate=すでに悪いものに重みをのせてもっと悪くする ／ exacerbate=火に油をそそいで激しくする(いちばん堅い) ／ alleviate=のしかかる重荷を持ち上げて軽くする(痛み・貧困) ／ mitigate=衝撃をクッションで受け止めて被害の程度を小さくする ／ ease=きついものをゆるめて楽にする(日常的) ／ relieve=重荷を取りのぞいてほっとさせる ／ soothe=なでるようにしずめる ／ lessen=度合いを小さくする",
+      "note": "worsen=今よりさらに悪い方へ(ふつうの語・自他両方) ／ deteriorate=質や状態が時間とともに少しずつ落ちる(主に自動詞) ／ aggravate=すでに悪いものに重みをのせてもっと悪くする ／ exacerbate=火に油をそそいで激しくする(いちばん堅い) ／ alleviate=のしかかる重荷を持ち上げて軽くする(痛み・貧困) ／ mitigate=衝撃をクッションで受け止めて被害の程度を小さくする ／ ease=きついものをゆるめて楽にする(日常的) ／ relieve=重荷を取りのぞいてほっとさせる ／ soothe=なでるようにしずめる ／ lessen=度合いを小さくする ／ cushion=やわらかいものを間に置いて衝撃を受け止める(cushion the blow) ／ buffer=ぶつかり合うものの間に立って衝突をやわらげる(a buffer between A and B)",
       "words": [
         "worsen",
         "deteriorate",
@@ -1290,7 +1291,9 @@
         "ease",
         "relieve",
         "soothe",
-        "lessen"
+        "lessen",
+        "cushion",
+        "buffer"
       ]
     },
     {
@@ -1421,7 +1424,7 @@
     },
     {
       "title": "使い分け:作り出す",
-      "note": "produce=前へ出して生み出す ／ generate=(電気・感情を)次々生む ／ invent=新しい物を発明する ／ devise=工夫して考え出す ／ found=土台を置いて創設する ／ establish=しっかり立てて設立する ／ form=形づくる ／ concoct=あり合わせを混ぜてこしらえる→言いわけ・話をでっち上げる",
+      "note": "produce=前へ出して生み出す ／ generate=(電気・感情を)次々生む ／ invent=新しい物を発明する ／ devise=工夫して考え出す ／ found=土台を置いて創設する ／ establish=しっかり立てて設立する ／ form=形づくる ／ concoct=あり合わせを混ぜてこしらえる→言いわけ・話をでっち上げる ／ contrive=あれこれ組み合わせてうまい手をひねり出す・なんとかやってのける(contrived=わざとらしい)",
       "words": [
         "produce",
         "generate",
@@ -1431,7 +1434,8 @@
         "establish",
         "form",
         "compose",
-        "concoct"
+        "concoct",
+        "contrive"
       ]
     },
     {
@@ -1996,7 +2000,7 @@
     },
     {
       "title": "使い分け:結果",
-      "note": "result=結果(最も広い) ／ consequence=(良くない)なりゆき ／ effect=結果としての影響・効果 ／ end=結末 ／ outcome=いろいろあった末の最終的な決着 ／ aftermath=大きな悪い出来事のあとに残る混乱 ／ repercussion=あとから思わぬところまで響く悪い影響",
+      "note": "result=結果(最も広い) ／ consequence=(良くない)なりゆき ／ effect=結果としての影響・効果 ／ end=結末 ／ outcome=いろいろあった末の最終的な決着 ／ aftermath=大きな悪い出来事のあとに残る混乱 ／ repercussion=あとから思わぬところまで響く悪い影響 ／ ensue=前の出来事の流れで続いて起こる(自動詞。the ensuing years=その後の数年)",
       "words": [
         "result",
         "consequence",
@@ -2004,7 +2008,8 @@
         "end",
         "outcome",
         "aftermath",
-        "repercussion"
+        "repercussion",
+        "ensue"
       ]
     },
     {
@@ -2388,7 +2393,7 @@
     },
     {
       "title": "使い分け:曲げる・巻く",
-      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる",
+      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる ／ warp=熱・湿気・悪い影響でじわじわゆがみ、元に戻らない(warp one's judgment)",
       "words": [
         "bend",
         "turn",
@@ -2398,7 +2403,8 @@
         "curl",
         "wrinkle",
         "crease",
-        "tangle"
+        "tangle",
+        "warp"
       ]
     },
     {
@@ -2594,7 +2600,7 @@
     },
     {
       "title": "使い分け:壊す",
-      "note": "break=力を加えて割る・折る(最も広い) ／ damage=傷をつける(直せる) ／ destroy=元に戻らないほど壊す ／ ruin=めちゃくちゃにして価値をなくす ／ demolish=建物を計画的に取り壊す ／ wreck=ぶつかって形がなくなるほどぐしゃっと壊す(計画・人生にも) ／ crumble=かたまりが小さなかけらになってぽろぽろ少しずつくずれる ／ dismantle=組み立てたものを部品ごとにばらす(制度の解体にも)",
+      "note": "break=力を加えて割る・折る(最も広い) ／ damage=傷をつける(直せる) ／ destroy=元に戻らないほど壊す ／ ruin=めちゃくちゃにして価値をなくす ／ demolish=建物を計画的に取り壊す ／ wreck=ぶつかって形がなくなるほどぐしゃっと壊す(計画・人生にも) ／ crumble=かたまりが小さなかけらになってぽろぽろ少しずつくずれる ／ dismantle=組み立てたものを部品ごとにばらす(制度の解体にも) ／ disintegrate=まとまりがほどけてばらばらにくずれる(組織・国家の崩壊にも)",
       "words": [
         "break",
         "damage",
@@ -2603,7 +2609,8 @@
         "demolish",
         "wreck",
         "crumble",
-        "dismantle"
+        "dismantle",
+        "disintegrate"
       ]
     },
     {
@@ -2692,7 +2699,7 @@
     },
     {
       "title": "使い分け:なぐさめる・静める",
-      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる",
+      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる ／ solace=深い悲しみの中で心の支えになるなぐさめ(名詞中心。find solace in A)",
       "words": [
         "comfort",
         "console",
@@ -2705,7 +2712,8 @@
         "mollify",
         "assuage",
         "allay",
-        "lull"
+        "lull",
+        "solace"
       ]
     },
     {
@@ -3690,12 +3698,13 @@
     },
     {
       "title": "使い分け:傾ける・傾く",
-      "note": "tilt=片方を持ち上げてぐらっとかたむける(形勢を傾ける) ／ slant=形・向きそのものがななめ・話を一方に偏らせる ／ lean=体を寄せてもたれる・かたむく ／ recline=背を後ろへ倒してゆったりもたれる(座席を倒す)",
+      "note": "tilt=片方を持ち上げてぐらっとかたむける(形勢を傾ける) ／ slant=形・向きそのものがななめ・話を一方に偏らせる ／ lean=体を寄せてもたれる・かたむく ／ recline=背を後ろへ倒してゆったりもたれる(座席を倒す) ／ slope=面そのものが片方へずっと下がっている(坂・斜面。slope down)",
       "words": [
         "tilt",
         "slant",
         "lean",
-        "recline"
+        "recline",
+        "slope"
       ]
     },
     {
@@ -5335,13 +5344,14 @@
     },
     {
       "title": "使い分け:ためらう・ぐらつく",
-      "note": "hesitate=やる直前に足が止まる ／ waver=決めた気持ちが波のようにぐらつく ／ falter=勢いが落ちてよろめく ／ vacillate=二つの間をふりこのように行ったり来たりする ／ dither=決められずにあっちこっちとおろおろ時間をかける(くだけた)",
+      "note": "hesitate=やる直前に足が止まる ／ waver=決めた気持ちが波のようにぐらつく ／ falter=勢いが落ちてよろめく ／ vacillate=二つの間をふりこのように行ったり来たりする ／ dither=決められずにあっちこっちとおろおろ時間をかける(くだけた) ／ oscillate=振り子のように両端のあいだを行ったり来たりする(oscillate between A and B。気分・意見にも)",
       "words": [
         "hesitate",
         "waver",
         "falter",
         "vacillate",
-        "dither"
+        "dither",
+        "oscillate"
       ]
     },
     {

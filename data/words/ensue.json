@@ -1,0 +1,90 @@
+{
+  "word": "ensue",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈsuː/",
+  "core_image": {
+    "text": "ある出来事のすぐあとに、その流れで起こる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"24\" y=\"100\" width=\"12\" height=\"40\"/><polygon points=\"48,138 62,104 74,108 60,140\"/><polygon points=\"84,138 102,110 112,116 96,140\"/><polygon points=\"120,140 146,122 150,130 126,140\"/><line x1=\"160\" y1=\"138\" x2=\"200\" y2=\"138\"/><line x1=\"30\" y1=\"86\" x2=\"190\" y2=\"86\"/><polyline points=\"183,82.2 190,86 183,89.8\"/></g><text x=\"30\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まず</text><text x=\"180\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">続いて</text></svg>"
+  },
+  "etymology": "en(中に)+ sue(後を追う。sequence・pursue と同じ根)→ すぐ後を追ってくる → (結果として)続いて起こる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to happen after or as a result of another event."
+    }
+  ],
+  "cautions": [
+    "自動詞:目的語をとらない。主語は「起こること」(panic, chaos, a debate など):Panic ensued.",
+    "ensuing+名詞=その後の・続いて起こる(the ensuing years)",
+    "follow=あとに続く(人・物・出来事)/result=結果として生じる(result from / in)/ensue=前の出来事の流れで続いて起こる(かたい語)",
+    "受け身にしない"
+  ],
+  "patterns": [
+    {
+      "form": "A ensues",
+      "meaning": "Aが続いて起こる"
+    },
+    {
+      "form": "A ensues from B",
+      "meaning": "AがBの結果として起こる"
+    },
+    {
+      "form": "the ensuing + 名詞",
+      "meaning": "その後の〜・続いて起こる〜"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "The bell rang, and chaos ensued.",
+      "ja": "ベルが鳴り、大混乱が続いた。"
+    },
+    {
+      "source": "original",
+      "label": "議論",
+      "en": "A heated debate ensued after his speech.",
+      "ja": "彼の演説のあと、激しい議論が起こった。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "Several problems may ensue from this decision.",
+      "ja": "この決定からいくつかの問題が生じるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "ensuing",
+      "en": "In the ensuing years, the town grew rapidly.",
+      "ja": "その後の数年で、町は急速に大きくなった。"
+    },
+    {
+      "source": "original",
+      "label": "ensuing",
+      "en": "Many people were hurt in the ensuing panic.",
+      "ja": "続いて起こったパニックで多くの人がけがをした。"
+    },
+    {
+      "source": "original",
+      "label": "結果",
+      "en": "If the two sides cannot agree, a long legal battle will ensue.",
+      "ja": "両者が合意できなければ、長い法廷闘争が続くことになる。"
+    }
+  ],
+  "check_points": [
+    "自動詞で、主語が「起こること」になると言えるか",
+    "the ensuing years の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ensue=follow / result の言いかえ、ensuing が長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3772
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "disintegrate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪsˈɪntɪɡreɪt/",
+  "core_image": {
+    "text": "ひとまとまりのものが、ばらばらに分かれてくずれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"70\" width=\"50\" height=\"50\"/><line x1=\"92\" y1=\"96\" x2=\"124\" y2=\"96\"/><polyline points=\"117,92.2 124,96 117,99.8\"/><rect x=\"140\" y=\"64\" width=\"14\" height=\"14\"/><rect x=\"170\" y=\"78\" width=\"12\" height=\"12\"/><rect x=\"150\" y=\"100\" width=\"10\" height=\"10\"/><rect x=\"190\" y=\"110\" width=\"12\" height=\"12\"/><circle cx=\"210\" cy=\"84\" r=\"3\"/><circle cx=\"166\" cy=\"126\" r=\"3\"/><circle cx=\"140\" cy=\"130\" r=\"2\"/></g><text x=\"56\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひとまとまり</text><text x=\"180\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらばら</text></svg>"
+  },
+  "etymology": "dis(ばらばらに)+ integrate(ひとつにまとめる。integer・entire と同じ根)→ まとまりがばらばらになる → 崩壊する・分解する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to break into many small pieces or to become much weaker and less united."
+    }
+  ],
+  "cautions": [
+    "物にも組織・関係にも使う:The empire / marriage disintegrated.=帝国・結婚生活が崩壊した",
+    "自動詞が中心(〜がくずれる)",
+    "crumble=かたまりがぽろぽろ少しずつくずれる/disintegrate=まとまり(結びつき)が解けてばらばらになる/collapse=支えを失って一気に倒れる",
+    "名詞 disintegration=崩壊・分解。反対は integrate(まとめる)"
+  ],
+  "patterns": [
+    {
+      "form": "A disintegrates",
+      "meaning": "Aがばらばらにくずれる・崩壊する"
+    },
+    {
+      "form": "disintegrate into A",
+      "meaning": "くずれてAになる"
+    },
+    {
+      "form": "disintegration",
+      "meaning": "名 崩壊・分解"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "物",
+      "en": "The old book was so dry that it disintegrated in my hands.",
+      "ja": "その古い本はとても乾いていて、手の中でばらばらになった。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The rock slowly disintegrated into sand.",
+      "ja": "岩はゆっくりとくずれて砂になった。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "The group began to disintegrate after the leader left.",
+      "ja": "リーダーが去ったあと、その集団はばらばらになり始めた。"
+    },
+    {
+      "source": "original",
+      "label": "国家",
+      "en": "The empire disintegrated into several small states.",
+      "ja": "帝国は崩壊していくつかの小国に分かれた。"
+    },
+    {
+      "source": "original",
+      "label": "関係",
+      "en": "Their friendship disintegrated over a small argument.",
+      "ja": "小さな口論がもとで二人の友情は壊れてしまった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The war led to the disintegration of the old social order.",
+      "ja": "その戦争は古い社会秩序の崩壊をもたらした。"
+    }
+  ],
+  "check_points": [
+    "integrate とのつながりが言えるか",
+    "crumble・collapse とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "組織・国家の「崩壊」の意味で長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3773
+    }
+  ]
+}
