@@ -1,0 +1,94 @@
+{
+  "word": "biased",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈbaɪəst/",
+  "core_image": {
+    "text": "最初から一方へ斜めに傾いている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"136\"/><line x1=\"95\" y1=\"140\" x2=\"145\" y2=\"140\"/><line x1=\"50\" y1=\"30\" x2=\"190\" y2=\"70\"/><line x1=\"50\" y1=\"30\" x2=\"35\" y2=\"70\"/><line x1=\"50\" y1=\"30\" x2=\"65\" y2=\"70\"/><path d=\"M30 70 Q50 84 70 70\"/><line x1=\"190\" y1=\"70\" x2=\"175\" y2=\"110\"/><line x1=\"190\" y1=\"70\" x2=\"205\" y2=\"110\"/><path d=\"M170 110 Q190 124 210 110\"/><rect x=\"182\" y=\"98\" width=\"16\" height=\"12\"/></g><text x=\"58\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">最初から傾く</text></svg>"
+  },
+  "etymology": "bias(フランス語 biais=斜め:布を斜めに裁つこと)→ 斜めに傾いた向き → 偏り・先入観 → biased=一方へ傾いた・偏った",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "unfairly preferring one person or group over another; not balanced."
+    }
+  ],
+  "cautions": [
+    "前置詞で向きが変わる:be biased against A=Aに偏見をもって不利に/be biased toward / in favor of A=Aをひいきして",
+    "反対語は unbiased(偏りのない)=impartial / objective",
+    "名詞 bias=偏り・先入観(多義語の bias も参照)",
+    "prejudiced=前もって決めつけた悪い先入観(人種などに多い)/biased=判断・情報が一方へ傾いた(データ・報道にも)"
+  ],
+  "patterns": [
+    {
+      "form": "be biased against A",
+      "meaning": "Aに偏見をもっている"
+    },
+    {
+      "form": "be biased toward / in favor of A",
+      "meaning": "Aをひいきしている"
+    },
+    {
+      "form": "biased information / sample",
+      "meaning": "偏った情報・標本"
+    },
+    {
+      "form": "unbiased",
+      "meaning": "偏りのない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "against",
+      "en": "Some employers are biased against older workers.",
+      "ja": "年配の働き手に偏見をもつ雇い主もいる。"
+    },
+    {
+      "source": "original",
+      "label": "in favor of",
+      "en": "The referee seemed biased in favor of the home team.",
+      "ja": "審判は地元チームをひいきしているようだった。"
+    },
+    {
+      "source": "original",
+      "label": "報道",
+      "en": "The newspaper was accused of biased reporting.",
+      "ja": "その新聞は偏った報道をしていると非難された。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "The results were biased because the sample was too small.",
+      "ja": "標本が小さすぎたので結果は偏っていた。"
+    },
+    {
+      "source": "original",
+      "label": "反対語",
+      "en": "We need an unbiased opinion from an outsider.",
+      "ja": "私たちには部外者の偏りのない意見が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "自覚",
+      "en": "Everyone is biased to some degree.",
+      "ja": "だれでもある程度は偏った見方をしている。"
+    }
+  ],
+  "check_points": [
+    "be biased against / in favor of A の向きが言えるか",
+    "unbiased の言いかえが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "biased=prejudiced / one-sided、unbiased=impartial / objective の言いかえ。前置詞 against が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3825
+    }
+  ]
+}
