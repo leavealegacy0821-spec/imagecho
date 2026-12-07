@@ -717,7 +717,7 @@
     },
     {
       "title": "使い分け:心を乱す・怒らせる",
-      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up)",
+      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up) ／ agitate=中身を激しくかき回してそわそわさせる(get agitated) ／ perturb=心の平静をすっかり乱して不安にする(unperturbed=平然と) ／ unsettle=足もとをぐらつかせて、なんとなく落ちつかなくする ／ faze=ひるませる(ふつう否定で:Nothing fazes her.)",
       "words": [
         "bother",
         "disturb",
@@ -735,7 +735,11 @@
         "exasperate",
         "irk",
         "vex",
-        "rile"
+        "rile",
+        "agitate",
+        "perturb",
+        "unsettle",
+        "faze"
       ]
     },
     {
@@ -1528,7 +1532,7 @@
     },
     {
       "title": "使い分け:やる気にさせる・駆り立てる",
-      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do) ／ exhort=熱のこもった言葉で「さあ、やれ」と奮い立たせる(exhort A to do)",
+      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do) ／ exhort=熱のこもった言葉で「さあ、やれ」と奮い立たせる(exhort A to do) ／ hearten=しぼんだ心に希望を入れて元気づける(be heartened by A)",
       "words": [
         "encourage",
         "inspire",
@@ -1539,7 +1543,8 @@
         "goad",
         "galvanize",
         "impel",
-        "exhort"
+        "exhort",
+        "hearten"
       ]
     },
     {
@@ -2728,7 +2733,7 @@
     },
     {
       "title": "使い分け:なぐさめる・静める",
-      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる ／ solace=深い悲しみの中で心の支えになるなぐさめ(名詞中心。find solace in A)",
+      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる ／ solace=深い悲しみの中で心の支えになるなぐさめ(名詞中心。find solace in A) ／ reassure=不安な人に「大丈夫」と言って安心させる(reassure A that SV)",
       "words": [
         "comfort",
         "console",
@@ -2742,7 +2747,8 @@
         "assuage",
         "allay",
         "lull",
-        "solace"
+        "solace",
+        "reassure"
       ]
     },
     {
@@ -3580,7 +3586,7 @@
     },
     {
       "title": "使い分け:表す・象徴する",
-      "note": "show=見せる(広い) ／ represent=代わりに表す・代表する ／ symbolize=見えるしるしで見えないものを象徴する ／ embody=考えに体を与えて体現する ／ signify=しるしとして意味を示す ／ denote=しるしを付けてそれと指し示す ／ imply=言外にふくませる ／ connote=辞書の意味のまわりにもう一つの感じがついてくる(⇔ denote)",
+      "note": "show=見せる(広い) ／ represent=代わりに表す・代表する ／ symbolize=見えるしるしで見えないものを象徴する ／ embody=考えに体を与えて体現する ／ signify=しるしとして意味を示す ／ denote=しるしを付けてそれと指し示す ／ imply=言外にふくませる ／ connote=辞書の意味のまわりにもう一つの感じがついてくる(⇔ denote) ／ exemplify=たくさんの中から1つ取り出して見せる「よい例」 ／ epitomize=性質ぜんぶを1つに凝縮した典型・権化(the epitome of A) ／ typify=どこにでもある「型どおり」の例(=be typical of) ／ personify=人の姿を与える・擬人化する(A personified=Aそのもの)",
       "words": [
         "represent",
         "symbolize",
@@ -3588,7 +3594,11 @@
         "signify",
         "denote",
         "imply",
-        "connote"
+        "connote",
+        "exemplify",
+        "epitomize",
+        "typify",
+        "personify"
       ]
     },
     {
