@@ -1,0 +1,99 @@
+{
+  "word": "congest",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kənˈdʒest/",
+  "core_image": {
+    "text": "人や車が一か所に集まりすぎて、流れがつかえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"10\" y1=\"70\" x2=\"230\" y2=\"70\"/><line x1=\"10\" y1=\"120\" x2=\"230\" y2=\"120\"/><rect x=\"20\" y=\"82\" width=\"28\" height=\"22\"/><rect x=\"54\" y=\"82\" width=\"28\" height=\"22\"/><rect x=\"88\" y=\"82\" width=\"28\" height=\"22\"/><rect x=\"122\" y=\"82\" width=\"28\" height=\"22\"/><rect x=\"156\" y=\"82\" width=\"28\" height=\"22\"/><rect x=\"190\" y=\"82\" width=\"28\" height=\"22\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">集まりすぎ</text><text x=\"120\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">つかえる</text></svg>"
+  },
+  "etymology": "con(いっしょに) + gest(運ぶ:suggest・digest と同じ)→ 一か所に運び込んで積み上げる → (人・車が)集まりすぎて混む → (鼻・血管が)充血してつまる → 名 congestion=混雑・渋滞・鼻づまり",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a place so crowded that movement is difficult; to block with fluid."
+    }
+  ],
+  "cautions": [
+    "ほぼ受け身・形容詞 congested で使う:congested roads=混雑した道",
+    "名詞 congestion が最頻出:traffic congestion=交通渋滞(jam より改まった語)",
+    "体に使うと「充血・鼻づまり」:a congested nose / nasal congestion",
+    "crowded=人で混んでいる(一般)/congested=混みすぎて「流れが止まる」"
+  ],
+  "patterns": [
+    {
+      "form": "be congested (with A)",
+      "meaning": "(Aで)混雑している"
+    },
+    {
+      "form": "congested roads / city",
+      "meaning": "混雑した道路・都市"
+    },
+    {
+      "form": "traffic congestion",
+      "meaning": "交通渋滞"
+    },
+    {
+      "form": "ease / reduce congestion",
+      "meaning": "混雑を緩和する"
+    },
+    {
+      "form": "nasal congestion",
+      "meaning": "鼻づまり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "The roads are always congested during rush hour.",
+      "ja": "ラッシュアワーには道路がいつも混雑している。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "The city center was congested with tourists.",
+      "ja": "都心は観光客で混み合っていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The new subway line will help reduce traffic congestion.",
+      "ja": "新しい地下鉄の路線は交通渋滞を減らすのに役立つだろう。"
+    },
+    {
+      "source": "original",
+      "label": "緩和",
+      "en": "The city introduced a toll to ease congestion.",
+      "ja": "市は混雑を緩和するために通行料を導入した。"
+    },
+    {
+      "source": "original",
+      "label": "鼻",
+      "en": "I have a cold and my nose is congested.",
+      "ja": "風邪をひいて鼻がつまっている。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "The network gets congested when everyone logs on at once.",
+      "ja": "みんなが一度にログインするとネットワークが混雑する。"
+    }
+  ],
+  "check_points": [
+    "congested / congestion の形で使うことが言えるか",
+    "con + gest(いっしょに運ぶ)が言えるか",
+    "jam・crowded とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "traffic congestion、ease congestion は環境・都市問題の長文で頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3790
+    }
+  ]
+}

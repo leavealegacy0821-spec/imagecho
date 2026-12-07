@@ -1,0 +1,104 @@
+{
+  "word": "plug",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/plʌɡ/",
+  "core_image": {
+    "text": "穴に栓をはめこんで、ふさぐ(差しこむ)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"60\" x2=\"150\" y2=\"60\"/><line x1=\"30\" y1=\"100\" x2=\"150\" y2=\"100\"/><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"100\"/><rect x=\"170\" y=\"68\" width=\"40\" height=\"24\"/><line x1=\"170\" y1=\"74\" x2=\"154\" y2=\"74\"/><line x1=\"170\" y1=\"86\" x2=\"154\" y2=\"86\"/><path d=\"M210 80 Q226 80 230 100\"/><line x1=\"196\" y1=\"50\" x2=\"158\" y2=\"70\"/><polyline points=\"166,70.1 158,70 162.4,63.3\"/></g><text x=\"80\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">穴</text><text x=\"194\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">栓・プラグ</text></svg>"
+  },
+  "etymology": "中オランダ語 plugge(栓・木くぎ)→ 穴をふさぐ栓 → (意図的に)ふさぐ → 電気のプラグ・差しこむ(plug in)→ (宣伝の文句を)差しこむ=宣伝する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an object used to fill a hole; a device that connects equipment to an electricity supply."
+    },
+    {
+      "pos": "動詞",
+      "text": "to fill or block a hole; to connect to electricity; to advertise."
+    }
+  ],
+  "cautions": [
+    "plug A=(穴・すき間を)意図的にふさぐ:plug a leak / gap",
+    "plug in A / plug A in=Aのプラグを差しこむ ⇔ unplug=プラグを抜く",
+    "くだけた意味:plug=(本・番組を)宣伝する(get a plug=宣伝してもらう)",
+    "clog=かすが勝手にたまる/plug=自分で栓をする"
+  ],
+  "patterns": [
+    {
+      "form": "plug A",
+      "meaning": "A(穴)をふさぐ"
+    },
+    {
+      "form": "plug A in / plug in A",
+      "meaning": "Aのプラグを差しこむ"
+    },
+    {
+      "form": "unplug A",
+      "meaning": "Aのプラグを抜く"
+    },
+    {
+      "form": "plug the gap",
+      "meaning": "穴埋めをする"
+    },
+    {
+      "form": "plug A",
+      "meaning": "Aを宣伝する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ふさぐ",
+      "en": "He plugged the hole in the boat with a piece of cloth.",
+      "ja": "彼は布切れでボートの穴をふさいだ。"
+    },
+    {
+      "source": "original",
+      "label": "もれ",
+      "en": "The government must plug the leaks of secret information.",
+      "ja": "政府は秘密情報のもれを防がなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "差しこむ",
+      "en": "Plug in the charger before you go to bed.",
+      "ja": "寝る前に充電器を差しこんでおきなさい。"
+    },
+    {
+      "source": "original",
+      "label": "抜く",
+      "en": "Unplug the iron when you are not using it.",
+      "ja": "使っていないときはアイロンのプラグを抜きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "穴埋め",
+      "en": "We hired part-timers to plug the gap in staff.",
+      "ja": "人手の穴埋めにパートを雇った。"
+    },
+    {
+      "source": "original",
+      "label": "宣伝",
+      "en": "The actor appeared on the show to plug his new movie.",
+      "ja": "その俳優は新作映画の宣伝のために番組に出た。"
+    }
+  ],
+  "check_points": [
+    "plug の「栓をはめる」から各意味が言えるか",
+    "plug in / unplug が言えるか",
+    "clog とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "plug in / unplug、plug the gap が会話・長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3791
+    }
+  ]
+}

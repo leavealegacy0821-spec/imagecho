@@ -1,0 +1,103 @@
+{
+  "word": "jam",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/dʒæm/",
+  "core_image": {
+    "text": "せまい所にぎゅうぎゅうに押し込んで、動かなくなる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"44\" y=\"36\" width=\"124\" height=\"104\"/><circle cx=\"64\" cy=\"52\" r=\"10\"/><line x1=\"64\" y1=\"62\" x2=\"64\" y2=\"106\"/><line x1=\"64\" y1=\"106\" x2=\"54\" y2=\"140\"/><line x1=\"64\" y1=\"106\" x2=\"74\" y2=\"140\"/><circle cx=\"92\" cy=\"52\" r=\"10\"/><line x1=\"92\" y1=\"62\" x2=\"92\" y2=\"106\"/><line x1=\"92\" y1=\"106\" x2=\"82\" y2=\"140\"/><line x1=\"92\" y1=\"106\" x2=\"102\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"148\" cy=\"52\" r=\"10\"/><line x1=\"148\" y1=\"62\" x2=\"148\" y2=\"106\"/><line x1=\"148\" y1=\"106\" x2=\"138\" y2=\"140\"/><line x1=\"148\" y1=\"106\" x2=\"158\" y2=\"140\"/><line x1=\"10\" y1=\"88\" x2=\"38\" y2=\"88\"/><polyline points=\"31,84.2 38,88 31,91.8\"/></g><text x=\"106\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぎゅうぎゅう</text><text x=\"204\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動けない</text></svg>"
+  },
+  "etymology": "押しつぶす音をまねた語(擬音)→ ぎゅっと押し込む → (人・物が)ぎっしり詰まる → 機械が引っかかって動かなくなる → 名 渋滞(traffic jam)・窮地/別語 ジャム(果物をつぶして煮たもの)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to push something tightly into a small space; to become stuck and unable to move."
+    },
+    {
+      "pos": "名詞",
+      "text": "a situation in which many vehicles are stuck; a sweet food made from fruit."
+    }
+  ],
+  "cautions": [
+    "jam A into B=AをBに押し込む/be jammed with A=Aでぎっしり",
+    "機械に使うと「引っかかって動かない」:The printer jammed.(紙詰まり)",
+    "traffic jam=交通渋滞(congestion よりくだけた言い方)/be in a jam=困った状況にいる",
+    "clog=かすがたまって詰まる/jam=力で押し込んで動かなくなる"
+  ],
+  "patterns": [
+    {
+      "form": "jam A into B",
+      "meaning": "AをBに押し込む"
+    },
+    {
+      "form": "be jammed with A",
+      "meaning": "Aでぎっしり詰まっている"
+    },
+    {
+      "form": "A jam",
+      "meaning": "Aが引っかかって動かなくなる"
+    },
+    {
+      "form": "traffic jam",
+      "meaning": "交通渋滞"
+    },
+    {
+      "form": "be in a jam",
+      "meaning": "窮地にいる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "押し込む",
+      "en": "He jammed his clothes into the small suitcase.",
+      "ja": "彼は服を小さなスーツケースに押し込んだ。"
+    },
+    {
+      "source": "original",
+      "label": "ぎっしり",
+      "en": "The station was jammed with commuters.",
+      "ja": "駅は通勤客でぎっしりだった。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "The printer jammed again, so I couldn't print the report.",
+      "ja": "プリンターがまた紙詰まりして、レポートを印刷できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "渋滞",
+      "en": "We were stuck in a traffic jam for two hours.",
+      "ja": "私たちは2時間交通渋滞につかまっていた。"
+    },
+    {
+      "source": "original",
+      "label": "窮地",
+      "en": "I'm in a bit of a jam — could you lend me some money?",
+      "ja": "ちょっと困ってるんだ。お金を少し貸してくれない?"
+    },
+    {
+      "source": "original",
+      "label": "動かない",
+      "en": "The door jammed and we couldn't open it.",
+      "ja": "ドアが引っかかって開けられなかった。"
+    }
+  ],
+  "check_points": [
+    "jam の「ぎゅうぎゅうで動けない」が言えるか",
+    "機械が jam する意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "traffic jam は基本。jam A into B、be jammed with A が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3789
+    }
+  ]
+}
