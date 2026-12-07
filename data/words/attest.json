@@ -1,0 +1,94 @@
+{
+  "word": "attest",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈtest/",
+  "core_image": {
+    "text": "「確かにそうだ」と、その場にいた者として裏書きする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"80\" height=\"104\"/><line x1=\"54\" y1=\"54\" x2=\"106\" y2=\"54\"/><line x1=\"54\" y1=\"70\" x2=\"106\" y2=\"70\"/><line x1=\"54\" y1=\"86\" x2=\"96\" y2=\"86\"/><circle cx=\"100\" cy=\"114\" r=\"11\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"128\" y2=\"100\"/></g><text x=\"80\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">確かに本物</text></svg>"
+  },
+  "etymology": "ad(〜に) + test(証人:testify と同じ根)→ 〜について証人となる → 本物・事実だと保証する(attest to A)→ (物事が)〜をはっきり示す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to show or say formally that something is true or real."
+    }
+  ],
+  "cautions": [
+    "attest to A=Aを証明する・Aのあかしとなる(testify to A とほぼ同じ:to に注意)",
+    "書類・署名・本物かどうかにも使う:attest a signature=署名が本人のものだと証明する",
+    "改まった語。物が主語で「はっきり示す」が長文で多い",
+    "testify=法廷で口で述べる/attest=本物・事実だと裏書きする/vouch=人物を自分の責任で保証する"
+  ],
+  "patterns": [
+    {
+      "form": "attest to A",
+      "meaning": "Aを証明する・Aのあかしとなる"
+    },
+    {
+      "form": "attest that SV",
+      "meaning": "〜だと証明する"
+    },
+    {
+      "form": "attest A",
+      "meaning": "A(署名・書類)が本物だと証明する"
+    },
+    {
+      "form": "well-attested",
+      "meaning": "十分に裏づけられた"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "to",
+      "en": "His many awards attest to his talent.",
+      "ja": "彼の多くの受賞は才能のあかしだ。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Friends can attest to her kindness.",
+      "ja": "友人たちが彼女のやさしさを証明できる。"
+    },
+    {
+      "source": "original",
+      "label": "that",
+      "en": "Several witnesses attested that the door had been locked.",
+      "ja": "何人もの証人がドアには鍵がかかっていたと証言した。"
+    },
+    {
+      "source": "original",
+      "label": "署名",
+      "en": "A lawyer attested the signature on the contract.",
+      "ja": "弁護士が契約書の署名を本物と証明した。"
+    },
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "The custom is attested in documents from the 12th century.",
+      "ja": "その習慣は12世紀の文書で確認されている。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "It is a well-attested fact.",
+      "ja": "それは十分に裏づけられた事実だ。"
+    }
+  ],
+  "check_points": [
+    "attest to A の形が言えるか",
+    "testify・vouch とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "attest to A=testify to A=show の言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3799
+    }
+  ]
+}

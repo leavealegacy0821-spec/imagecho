@@ -1,0 +1,99 @@
+{
+  "word": "certify",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsɜːrtɪfaɪ/",
+  "core_image": {
+    "text": "公式な立場で「確かだ」と書類に残して認める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"26\" width=\"150\" height=\"100\"/><line x1=\"64\" y1=\"72\" x2=\"166\" y2=\"72\"/><line x1=\"64\" y1=\"88\" x2=\"140\" y2=\"88\"/><circle cx=\"166\" cy=\"104\" r=\"13\"/><circle cx=\"166\" cy=\"104\" r=\"6\"/></g><text x=\"115\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">証明書</text><text x=\"115\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">公式に認める</text></svg>"
+  },
+  "etymology": "certus(確かな:certain と同じ根)+ -fy(〜にする)→ 確かなものにする → (公式に)証明する・認定する → 名 certificate=証明書・免許状/certification=認定",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to state officially, usually in writing, that something is true or correct; to give someone an official qualification."
+    }
+  ],
+  "cautions": [
+    "certify that SV=〜だと(公式に)証明する/certify A (as) B=AをBだと認定する",
+    "be certified as / in A=Aの資格を持つ:a certified teacher=有資格の教員",
+    "名詞 certificate=証明書(birth certificate=出生証明書)が頻出",
+    "confirm=正しいと裏づける/certify=公の立場で書面で証明する/validate=有効だと認める"
+  ],
+  "patterns": [
+    {
+      "form": "certify that SV",
+      "meaning": "〜だと証明する"
+    },
+    {
+      "form": "certify A (as) B",
+      "meaning": "AをBと認定する"
+    },
+    {
+      "form": "be certified as A",
+      "meaning": "Aの資格がある"
+    },
+    {
+      "form": "certified",
+      "meaning": "形 有資格の・認定された"
+    },
+    {
+      "form": "certificate",
+      "meaning": "名 証明書"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "that",
+      "en": "The doctor certified that he was fit to work.",
+      "ja": "医師は彼が働ける状態だと証明した。"
+    },
+    {
+      "source": "original",
+      "label": "as",
+      "en": "The building was certified as safe.",
+      "ja": "その建物は安全だと認定された。"
+    },
+    {
+      "source": "original",
+      "label": "資格",
+      "en": "She is a certified nurse.",
+      "ja": "彼女は資格を持つ看護師だ。"
+    },
+    {
+      "source": "original",
+      "label": "認定",
+      "en": "The farm's vegetables are certified organic.",
+      "ja": "その農場の野菜は有機と認定されている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "You need a birth certificate to get a passport.",
+      "ja": "パスポートを取るには出生証明書が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "This document certifies that you completed the course.",
+      "ja": "この書類はあなたが講座を修了したことを証明する。"
+    }
+  ],
+  "check_points": [
+    "certify that SV / certify A (as) B が言えるか",
+    "certificate の意味が言えるか",
+    "confirm とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "certified(有資格の)、certificate(証明書)の形で長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3801
+    }
+  ]
+}

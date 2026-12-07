@@ -354,7 +354,7 @@
     },
     {
       "title": "使い分け:確かめる・確実にする",
-      "note": "confirm=正しいと裏づける ／ prove=証拠で正しさを示す ／ ensure=必ずそうなるようにする ／ assure=相手に請け合って安心させる ／ insure=保険をかける ／ guarantee=保証する ／ secure=しっかり確保する ／ verify=本当かどうか照らして確かめる ／ ascertain=手間をかけて調べ、事実をつきとめる ／ corroborate=別の証拠という柱を足して話を裏づける ／ substantiate=中身のない主張に証拠で中身をつめて立証する ／ validate=正しい・有効だと公式にはんこを押す",
+      "note": "confirm=正しいと裏づける ／ prove=証拠で正しさを示す ／ ensure=必ずそうなるようにする ／ assure=相手に請け合って安心させる ／ insure=保険をかける ／ guarantee=保証する ／ secure=しっかり確保する ／ verify=本当かどうか照らして確かめる ／ ascertain=手間をかけて調べ、事実をつきとめる ／ corroborate=別の証拠という柱を足して話を裏づける ／ substantiate=中身のない主張に証拠で中身をつめて立証する ／ validate=正しい・有効だと公式にはんこを押す ／ attest=その場にいた者として本物・事実だと裏書きする(attest to A=〜のあかし) ／ vouch=自分の信用をかけて人・事に太鼓判を押す(vouch for A) ／ certify=公の立場で書面にして確かだと認める(certificate=証明書)",
       "words": [
         "confirm",
         "prove",
@@ -367,7 +367,10 @@
         "ascertain",
         "corroborate",
         "substantiate",
-        "validate"
+        "validate",
+        "attest",
+        "vouch",
+        "certify"
       ]
     },
     {
@@ -2806,7 +2809,7 @@
     },
     {
       "title": "使い分け:知らせる・発表する",
-      "note": "tell=個人に伝える ／ inform=情報を正式に知らせる(inform A of B) ／ notify=(公式に)通知する ／ announce=みんなに公式に発表する ／ declare=きっぱり宣言する ／ state=はっきり述べる ／ proclaim=高い所からみんなに大々的に宣言する(proclaim A B)",
+      "note": "tell=個人に伝える ／ inform=情報を正式に知らせる(inform A of B) ／ notify=(公式に)通知する ／ announce=みんなに公式に発表する ／ declare=きっぱり宣言する ／ state=はっきり述べる ／ proclaim=高い所からみんなに大々的に宣言する(proclaim A B) ／ apprise=最新の状況をつかませておく(apprise A of B、改まった語)",
       "words": [
         "tell",
         "inform",
@@ -2814,7 +2817,8 @@
         "announce",
         "declare",
         "state",
-        "proclaim"
+        "proclaim",
+        "apprise"
       ]
     },
     {
@@ -3514,7 +3518,7 @@
     },
     {
       "title": "使い分け:切る・彫る",
-      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク)",
+      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク) ／ sever=つながりをぷつりと完全に断ち切る(sever ties) ／ cleave=重い刃でずばっと一撃でまっ二つに割る(cleave to=くっつく も) ／ hack=刃を何度もふり下ろして乱暴にたたき切る(hack into=不正侵入)",
       "words": [
         "cut",
         "chop",
@@ -3528,7 +3532,10 @@
         "shred",
         "stab",
         "prick",
-        "puncture"
+        "puncture",
+        "sever",
+        "cleave",
+        "hack"
       ]
     },
     {
@@ -3598,7 +3605,7 @@
     },
     {
       "title": "使い分け:光る",
-      "note": "shine=光を放って明るく照らす(shone) ／ glow=炎を出さずぼうっと温かく光る ／ flash=ぴかっと一瞬だけ強く光る ／ flicker=消えそうにちらちらゆれる ／ sparkle=火花のようにきらきらまたたく ／ twinkle=遠くの星のようにちかちかまたたく ／ glitter=金属・宝石がちかちか反射する ／ gleam=みがかれた面がつやつや光る ／ blaze=ごうごうと激しく燃え上がる ／ dazzle=強い光で目をくらませる ／ shimmer=水面や熱気のようにゆらゆらゆれて淡く光る ／ radiant=中心から光が四方へあふれ出る(喜びで顔が輝く) ／ luminous=暗がりの中で自分からぼうっと光る(夜光の) ／ glimmer=暗がりの奥で弱い光がかすかに見える(a glimmer of hope) ／ glisten=ぬれた表面がしっとりつやつや光る(glisten with sweat) ／ glint=金属・ガラスなどかたい面が一瞬きらっと光を返す(目のきらめき)",
+      "note": "shine=光を放って明るく照らす(shone) ／ glow=炎を出さずぼうっと温かく光る ／ flash=ぴかっと一瞬だけ強く光る ／ flicker=消えそうにちらちらゆれる ／ sparkle=火花のようにきらきらまたたく ／ twinkle=遠くの星のようにちかちかまたたく ／ glitter=金属・宝石がちかちか反射する ／ gleam=みがかれた面がつやつや光る ／ blaze=ごうごうと激しく燃え上がる ／ dazzle=強い光で目をくらませる ／ shimmer=水面や熱気のようにゆらゆらゆれて淡く光る ／ radiant=中心から光が四方へあふれ出る(喜びで顔が輝く) ／ luminous=暗がりの中で自分からぼうっと光る(夜光の) ／ glimmer=暗がりの奥で弱い光がかすかに見える(a glimmer of hope) ／ glisten=ぬれた表面がしっとりつやつや光る(glisten with sweat) ／ glint=金属・ガラスなどかたい面が一瞬きらっと光を返す(目のきらめき) ／ flare=炎がぱっと急に燃え上がる(flare up=争い・病気が再燃)",
       "words": [
         "shine",
         "glow",
@@ -3615,7 +3622,8 @@
         "luminous",
         "glimmer",
         "glisten",
-        "glint"
+        "glint",
+        "flare"
       ]
     },
     {
@@ -3676,7 +3684,7 @@
     },
     {
       "title": "使い分け:触れる・たたく",
-      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉)",
+      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉) ／ caress=愛しいものを手でやさしくゆっくりなでる(stroke より愛情がこもる)",
       "words": [
         "touch",
         "stroke",
@@ -3698,7 +3706,8 @@
         "scrape",
         "graze",
         "prod",
-        "jab"
+        "jab",
+        "caress"
       ]
     },
     {
@@ -5360,7 +5369,7 @@
     },
     {
       "title": "使い分け:取り消す・撤回する",
-      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす",
+      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A)",
       "words": [
         "revoke",
         "retract",
@@ -5370,7 +5379,8 @@
         "annul",
         "rescind",
         "recant",
-        "invalidate"
+        "invalidate",
+        "negate"
       ]
     },
     {
