@@ -1,0 +1,102 @@
+{
+  "word": "mortality",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/mɔːrˈtæləti/",
+  "core_image": {
+    "text": "いつか必ず死ぬ定め、その割合を数える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"100,30 140,30 120,80\"/><polygon points=\"100,130 140,130 120,80\"/><line x1=\"96\" y1=\"30\" x2=\"144\" y2=\"30\"/><line x1=\"96\" y1=\"130\" x2=\"144\" y2=\"130\"/><polyline points=\"108,130 120,116 132,130\"/><path d=\"M170 140 L170 100 Q190 80 210 100 L210 140\"/><line x1=\"190\" y1=\"104\" x2=\"190\" y2=\"128\"/><line x1=\"182\" y1=\"112\" x2=\"198\" y2=\"112\"/></g><text x=\"56\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">死ぬ割合</text></svg>"
+  },
+  "etymology": "ラテン語 mors / mort-(死。mortal、mortgage の mort)→ mortal(死ぬ運命の)→ mortality=死ぬ運命にあること → 死亡者の数・死亡率",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the number of deaths in a particular situation or period of time."
+    },
+    {
+      "pos": "名詞",
+      "text": "the fact that all people must die."
+    }
+  ],
+  "cautions": [
+    "「死亡率」の意味:the mortality rate / infant mortality=乳児死亡率(rate を付けずに「死亡率」の意味にもなる)",
+    "「死ぬ運命」の意味:人間がいつか死ぬということ。反対は immortality(不死)",
+    "形容詞 mortal=死ぬ運命の ⇔ immortal=不死の",
+    "death rate=死亡率(やさしい言い方)/mortality はより改まった語。birth rate=出生率"
+  ],
+  "patterns": [
+    {
+      "form": "mortality rate",
+      "meaning": "死亡率"
+    },
+    {
+      "form": "infant mortality",
+      "meaning": "乳児死亡率"
+    },
+    {
+      "form": "reduce mortality",
+      "meaning": "死亡率を下げる"
+    },
+    {
+      "form": "mortal",
+      "meaning": "死ぬ運命の"
+    },
+    {
+      "form": "immortality",
+      "meaning": "不死"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "死亡率",
+      "en": "The mortality rate from heart disease has fallen.",
+      "ja": "心臓病による死亡率は下がった。"
+    },
+    {
+      "source": "original",
+      "label": "infant mortality",
+      "en": "Clean water has greatly reduced infant mortality.",
+      "ja": "きれいな水によって乳児死亡率は大きく下がった。"
+    },
+    {
+      "source": "original",
+      "label": "高い死亡率",
+      "en": "The disease had a high mortality rate in the past.",
+      "ja": "その病気はかつて死亡率が高かった。"
+    },
+    {
+      "source": "original",
+      "label": "死ぬ運命",
+      "en": "The accident made him think about his own mortality.",
+      "ja": "その事故で彼は自分もいつか死ぬのだと考えるようになった。"
+    },
+    {
+      "source": "original",
+      "label": "mortal",
+      "en": "All human beings are mortal.",
+      "ja": "人間はみないつか死ぬ運命にある。"
+    },
+    {
+      "source": "original",
+      "label": "immortality",
+      "en": "Many old stories tell of people searching for immortality.",
+      "ja": "多くの古い物語が不死を求める人々のことを語っている。"
+    }
+  ],
+  "check_points": [
+    "infant mortality の意味を言えるか",
+    "mortal の反対語を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・途上国の長文で mortality rate / infant mortality が出る。mortal ⇔ immortal も語彙で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3716
+    }
+  ]
+}

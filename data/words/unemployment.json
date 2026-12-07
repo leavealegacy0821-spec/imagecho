@@ -1,0 +1,98 @@
+{
+  "word": "unemployment",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+  "core_image": {
+    "text": "働きたいのに、仕事の扉が閉まっている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"58\" y2=\"100\"/><line x1=\"70\" y1=\"74\" x2=\"82\" y2=\"100\"/><rect x=\"150\" y=\"50\" width=\"60\" height=\"90\"/><line x1=\"150\" y1=\"50\" x2=\"210\" y2=\"140\"/><line x1=\"210\" y1=\"50\" x2=\"150\" y2=\"140\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕事がない</text></svg>"
+  },
+  "etymology": "un(〜でない)+ employ(中に包み込む → 雇う)+ ment(状態)→ 雇われていない状態 → 失業 → 社会全体の失業(率)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the state of not having a job, or the number of people in a country who do not have a job."
+    }
+  ],
+  "cautions": [
+    "ふつう不可算名詞(an unemployment は×)。「失業者」は the unemployed(複数扱い)",
+    "the unemployment rate=失業率。「高い・低い」は high / low(many / few は×)",
+    "形容詞 unemployed=失業中の(be unemployed)。employment=雇用、employer=雇い主、employee=従業員",
+    "job は1つ1つの仕事(可算)/unemployment は仕事がない状態そのもの"
+  ],
+  "patterns": [
+    {
+      "form": "unemployment rate",
+      "meaning": "失業率"
+    },
+    {
+      "form": "high unemployment",
+      "meaning": "高い失業率"
+    },
+    {
+      "form": "youth unemployment",
+      "meaning": "若者の失業"
+    },
+    {
+      "form": "the unemployed",
+      "meaning": "失業者(たち)"
+    },
+    {
+      "form": "be unemployed",
+      "meaning": "失業している"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "失業率",
+      "en": "The unemployment rate rose to 5 percent last year.",
+      "ja": "昨年、失業率は5パーセントに上がった。"
+    },
+    {
+      "source": "original",
+      "label": "high unemployment",
+      "en": "The country is suffering from high unemployment.",
+      "ja": "その国は高い失業率に苦しんでいる。"
+    },
+    {
+      "source": "original",
+      "label": "youth unemployment",
+      "en": "Youth unemployment is a serious problem in many countries.",
+      "ja": "若者の失業は多くの国で深刻な問題だ。"
+    },
+    {
+      "source": "original",
+      "label": "the unemployed",
+      "en": "The government is trying to help the unemployed find work.",
+      "ja": "政府は失業者が仕事を見つけられるよう支援しようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "be unemployed",
+      "en": "My uncle has been unemployed since the factory closed.",
+      "ja": "おじはその工場が閉鎖されてから失業している。"
+    },
+    {
+      "source": "original",
+      "label": "原因と結果",
+      "en": "Automation may lead to unemployment in some industries.",
+      "ja": "自動化は一部の産業で失業につながるかもしれない。"
+    }
+  ],
+  "check_points": [
+    "「失業者」を the を使って言えるか",
+    "unemployment rate が「高い」は何と言うか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・技術(AI・自動化)の長文で unemployment (rate) が頻出。the unemployed=失業者も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3708
+    }
+  ]
+}
