@@ -1,0 +1,99 @@
+{
+  "word": "insert",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ɪnˈsɜːrt/",
+  "core_image": {
+    "text": "すき間に、形のある物を差しこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"100\" y2=\"80\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/><rect x=\"130\" y=\"50\" width=\"80\" height=\"90\"/><line x1=\"140\" y1=\"80\" x2=\"180\" y2=\"80\"/><rect x=\"102\" y=\"74\" width=\"44\" height=\"10\"/></g><text x=\"170\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">差しこむ</text></svg>"
+  },
+  "etymology": "in(中へ)+ serere(つなぐ・並べる。series と同じ根)→ 並びの中へはめこむ → 差しこむ・(文章に)書き入れる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put something into something else, or to add something to a piece of writing."
+    },
+    {
+      "pos": "名詞",
+      "text": "a loose page of advertising or a piece of material that is put inside something else, such as a magazine or a shoe."
+    }
+  ],
+  "cautions": [
+    "insert A into / in B=AをBに差しこむ・挿入する。コイン・カード・鍵などのほか、文章に語句を「書き加える」にも使う",
+    "inject=液体や力を勢いよく注ぎこむ/insert=形のある物をすき間にはめこむ",
+    "名詞 insertion=挿入。名詞 insert(/ˈɪnsɜːrt/)=折り込みチラシ・中敷き(アクセントが前)",
+    "put A in B より「決まった差しこみ口・すき間に入れる」感じ"
+  ],
+  "patterns": [
+    {
+      "form": "insert A into / in B",
+      "meaning": "AをBに差しこむ"
+    },
+    {
+      "form": "insert a coin / card",
+      "meaning": "コイン・カードを入れる"
+    },
+    {
+      "form": "insert A in a sentence",
+      "meaning": "文に語句を入れる"
+    },
+    {
+      "form": "insertion",
+      "meaning": "名 挿入"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "コイン",
+      "en": "Insert a coin into the slot and press the button.",
+      "ja": "投入口にコインを入れてボタンを押してください。"
+    },
+    {
+      "source": "original",
+      "label": "カード",
+      "en": "She inserted her card into the machine.",
+      "ja": "彼女は機械にカードを差しこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "鍵",
+      "en": "He inserted the key in the lock and turned it.",
+      "ja": "彼は鍵を錠に差しこんで回した。"
+    },
+    {
+      "source": "original",
+      "label": "書き加える",
+      "en": "Insert a comma after this word.",
+      "ja": "この語のあとにコンマを入れなさい。"
+    },
+    {
+      "source": "original",
+      "label": "問題文",
+      "en": "Choose the best place to insert the following sentence.",
+      "ja": "次の文を入れるのに最も適切な場所を選べ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The magazine came with an advertising insert.",
+      "ja": "その雑誌には広告の折り込みがついていた。"
+    }
+  ],
+  "check_points": [
+    "insert A into B の形が使えるか",
+    "inject とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の「文挿入問題」の指示文によく出る。insert A into B の形。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3762
+    }
+  ]
+}

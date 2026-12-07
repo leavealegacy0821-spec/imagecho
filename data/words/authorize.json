@@ -1,0 +1,98 @@
+{
+  "word": "authorize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɔːθəraɪz/",
+  "core_image": {
+    "text": "権限のある人が、正式に「よし」の印を押す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"108\" y2=\"84\"/><line x1=\"60\" y1=\"74\" x2=\"46\" y2=\"96\"/><rect x=\"116\" y=\"60\" width=\"70\" height=\"66\"/><line x1=\"126\" y1=\"76\" x2=\"176\" y2=\"76\"/><line x1=\"126\" y1=\"90\" x2=\"166\" y2=\"90\"/><circle cx=\"168\" cy=\"110\" r=\"10\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">正式な許可</text></svg>"
+  },
+  "etymology": "author(生み出す人・決める人)→ authority(権威・権限)→ 権限のある人が許可する → 正式に認める・(人に)権限を与える",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give official permission for something, or to give someone the power to do something."
+    }
+  ],
+  "cautions": [
+    "authorize A to do=Aに〜する権限を与える。be authorized to do=〜する権限がある",
+    "allow=止めずにさせておく/permit=規則に照らして許可する/authorize=権限のある人・機関が正式に許可し、権限を与える",
+    "名詞 authorization=許可・認可、形容詞 unauthorized=無許可の(unauthorized use=無断使用)",
+    "authority(権威・当局)と同じ仲間:「権限」が中心にある"
+  ],
+  "patterns": [
+    {
+      "form": "authorize A",
+      "meaning": "Aを正式に許可する"
+    },
+    {
+      "form": "authorize A to do",
+      "meaning": "Aに〜する権限を与える"
+    },
+    {
+      "form": "be authorized to do",
+      "meaning": "〜する権限がある"
+    },
+    {
+      "form": "authorization",
+      "meaning": "名 許可・認可"
+    },
+    {
+      "form": "unauthorized",
+      "meaning": "形 無許可の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "正式に許可",
+      "en": "The city council authorized the construction of a new library.",
+      "ja": "市議会は新しい図書館の建設を正式に認めた。"
+    },
+    {
+      "source": "original",
+      "label": "A to do",
+      "en": "The principal authorized us to use the gym after school.",
+      "ja": "校長は放課後に体育館を使うことを私たちに許可した。"
+    },
+    {
+      "source": "original",
+      "label": "be authorized",
+      "en": "Only staff are authorized to enter this room.",
+      "ja": "この部屋に入る権限があるのは職員だけだ。"
+    },
+    {
+      "source": "original",
+      "label": "支払い",
+      "en": "The bank refused to authorize the payment.",
+      "ja": "銀行はその支払いを認めなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "You need written authorization to take photos here.",
+      "ja": "ここで写真を撮るには書面による許可が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "unauthorized",
+      "en": "Unauthorized copying of this software is prohibited.",
+      "ja": "このソフトの無断コピーは禁止されている。"
+    }
+  ],
+  "check_points": [
+    "authority とのつながりが言えるか",
+    "permit・allow とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "authorize A to do、unauthorized が長文・語彙問題に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3758
+    }
+  ]
+}

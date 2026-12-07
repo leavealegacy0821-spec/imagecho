@@ -1,0 +1,99 @@
+{
+  "word": "hinge",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/hɪndʒ/",
+  "core_image": {
+    "text": "扉全体が、小さな金具一点を軸に回る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"100\" y1=\"30\" x2=\"100\" y2=\"140\"/><polygon points=\"100,40 170,58 170,126 100,140\"/><circle cx=\"100\" cy=\"56\" r=\"5\"/><circle cx=\"100\" cy=\"122\" r=\"5\"/><path d=\"M186 66 Q204 92 186 118\"/></g><text x=\"56\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この一点</text><text x=\"56\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しだい</text></svg>"
+  },
+  "etymology": "中英語 henge(hang=つるす と同じ根)→ 扉をつるす金具=ちょうつがい → 扉全体がそこを軸に回る → hinge on A=Aしだいで決まる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a piece of metal that joins a door to a frame so that it can open and close."
+    },
+    {
+      "pos": "動詞",
+      "text": "(hinge on / upon) to depend completely on something."
+    }
+  ],
+  "cautions": [
+    "hinge on / upon A=Aしだいで決まる・Aにかかっている。depend on より「その一点ですべてが決まる」感じ",
+    "主語は結果・計画・成功などで、ふつう進行形にしない",
+    "名詞はちょうつがい。unhinged=(ちょうつがいが外れて)取り乱した・正気を失った",
+    "depend on=ぶら下がって頼る/hinge on=その一点を軸に全体が回る"
+  ],
+  "patterns": [
+    {
+      "form": "hinge on / upon A",
+      "meaning": "Aしだいで決まる"
+    },
+    {
+      "form": "Everything hinges on A",
+      "meaning": "すべてはAにかかっている"
+    },
+    {
+      "form": "a door hinge",
+      "meaning": "扉のちょうつがい"
+    },
+    {
+      "form": "unhinged",
+      "meaning": "形 取り乱した"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "hinge on",
+      "en": "The success of the plan hinges on the weather.",
+      "ja": "計画の成否は天気しだいだ。"
+    },
+    {
+      "source": "original",
+      "label": "everything",
+      "en": "Everything hinges on what she decides tomorrow.",
+      "ja": "すべては明日彼女が何を決めるかにかかっている。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The case hinged on a single piece of evidence.",
+      "ja": "その裁判はたった一つの証拠で決まった。"
+    },
+    {
+      "source": "original",
+      "label": "upon",
+      "en": "Our future hinges upon this exam.",
+      "ja": "私たちの将来はこの試験にかかっている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The door creaked on its rusty hinges.",
+      "ja": "扉はさびたちょうつがいできしんだ。"
+    },
+    {
+      "source": "original",
+      "label": "depend との比較",
+      "en": "The outcome depends on many things, but it hinges on one.",
+      "ja": "結果は多くのことに左右されるが、決め手は一つだ。"
+    }
+  ],
+  "check_points": [
+    "ちょうつがいから hinge on の意味が出せるか",
+    "depend on とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "hinge on A=depend on A の言いかえが語彙・長文で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3767
+    }
+  ]
+}

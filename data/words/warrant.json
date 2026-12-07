@@ -1,0 +1,103 @@
+{
+  "word": "warrant",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈwɔːrənt/",
+  "core_image": {
+    "text": "「そうするだけの理由がある」と保証する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"60\" height=\"80\"/><line x1=\"40\" y1=\"66\" x2=\"80\" y2=\"66\"/><line x1=\"40\" y1=\"80\" x2=\"80\" y2=\"80\"/><polyline points=\"44,104 56,116 78,92\"/><line x1=\"100\" y1=\"90\" x2=\"158\" y2=\"90\"/><polyline points=\"151,86.2 158,90 151,93.8\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"172\" y2=\"56\"/><line x1=\"190\" y1=\"74\" x2=\"208\" y2=\"56\"/></g><text x=\"60\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">保証</text><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">当然だ</text></svg>"
+  },
+  "etymology": "古フランス語 warant(保護・保証。guarantee と同じ根)→ 保証する → 「それが当然だ」と保証する → 正当化する・〜に値する 名 保証・(行動を認める)令状",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something necessary or appropriate."
+    },
+    {
+      "pos": "名詞",
+      "text": "an official document that allows the police to do something, such as arrest someone or search a place."
+    }
+  ],
+  "cautions": [
+    "動詞は主語が状況・事実のことが多い:The situation warrants action.=状況が対策を必要としている(=対策は当然だ)",
+    "justify=理由を示して正しいと説明する/warrant=状況そのものが「それに値する」と保証している",
+    "名詞 an arrest warrant=逮捕状、a search warrant=捜索令状。warranty=(製品の)保証",
+    "unwarranted=根拠のない・不当な(unwarranted fears)"
+  ],
+  "patterns": [
+    {
+      "form": "warrant A",
+      "meaning": "Aを正当化する・Aに値する"
+    },
+    {
+      "form": "be warranted",
+      "meaning": "当然だ・正当だ"
+    },
+    {
+      "form": "an arrest / a search warrant",
+      "meaning": "逮捕状・捜索令状"
+    },
+    {
+      "form": "unwarranted",
+      "meaning": "形 根拠のない・不当な"
+    },
+    {
+      "form": "warranty",
+      "meaning": "名 品質保証"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "必要とする",
+      "en": "The problem is serious enough to warrant a full investigation.",
+      "ja": "その問題は徹底調査をするに値するほど重大だ。"
+    },
+    {
+      "source": "original",
+      "label": "be warranted",
+      "en": "Some caution is warranted when you use new medicine.",
+      "ja": "新しい薬を使うときは、ある程度の用心が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "His small mistake did not warrant such harsh criticism.",
+      "ja": "彼の小さなミスは、あれほど厳しい批判を受けるほどのものではなかった。"
+    },
+    {
+      "source": "original",
+      "label": "令状",
+      "en": "The police obtained a warrant to search the house.",
+      "ja": "警察はその家を捜索する令状を取った。"
+    },
+    {
+      "source": "original",
+      "label": "unwarranted",
+      "en": "Her fears turned out to be unwarranted.",
+      "ja": "彼女の心配は根拠のないものだとわかった。"
+    },
+    {
+      "source": "original",
+      "label": "warranty",
+      "en": "This camera comes with a two-year warranty.",
+      "ja": "このカメラには2年間の保証がついている。"
+    }
+  ],
+  "check_points": [
+    "主語が「状況」になる使い方ができるか",
+    "justify とのちがい、warrant(令状)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で「〜に値する・正当化する」の意味が問われる。unwarranted も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3759
+    }
+  ]
+}

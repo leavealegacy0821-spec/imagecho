@@ -221,7 +221,7 @@
     },
     {
       "title": "使い分け:予想する・推し量る",
-      "note": "predict=言葉で前もって言う ／ foresee=前もって見通す ／ anticipate=先回りして予期・備える ／ expect=当然来ると思って待つ ／ estimate=ざっと見積もる ／ speculate=根拠なしにあれこれ推測する ／ conjecture=証拠が足りないまま組み立てた憶測 ／ surmise=わずかな手がかりから静かに推し量る ／ forecast=データから先のなりゆきを予報する",
+      "note": "predict=言葉で前もって言う ／ foresee=前もって見通す ／ anticipate=先回りして予期・備える ／ expect=当然来ると思って待つ ／ estimate=ざっと見積もる ／ speculate=根拠なしにあれこれ推測する ／ conjecture=証拠が足りないまま組み立てた憶測 ／ surmise=わずかな手がかりから静かに推し量る ／ forecast=データから先のなりゆきを予報する ／ envision=望む・計画する未来の姿を頭の中に絵として描く",
       "words": [
         "predict",
         "foresee",
@@ -231,7 +231,8 @@
         "speculate",
         "conjecture",
         "surmise",
-        "forecast"
+        "forecast",
+        "envision"
       ]
     },
     {
@@ -524,13 +525,15 @@
     },
     {
       "title": "使い分け:許す・可能にする",
-      "note": "allow=止めずにさせておく ／ permit=(公式に)許可する ／ let=望みどおりにさせる(let A do) ／ enable=できるようにする ／ entitle=権利・資格を与える",
+      "note": "allow=止めずにさせておく ／ permit=(公式に)許可する ／ let=望みどおりにさせる(let A do) ／ enable=できるようにする ／ entitle=権利・資格を与える ／ authorize=権限のある人が正式に許可し、権限を与える(authorize A to do) ／ warrant=状況そのものが「そうするだけの理由がある」と保証する(=正当化する・〜に値する)",
       "words": [
         "allow",
         "permit",
         "let",
         "enable",
-        "entitle"
+        "entitle",
+        "authorize",
+        "warrant"
       ]
     },
     {
@@ -1100,14 +1103,15 @@
     },
     {
       "title": "使い分け:頼る",
-      "note": "depend on=ぶら下がるように頼る ／ rely on=信頼して頼る ／ count on=当てにする ／ resort to=(最後の手段に)訴える ／ turn to=助けを求めて頼る",
+      "note": "depend on=ぶら下がるように頼る ／ rely on=信頼して頼る ／ count on=当てにする ／ resort to=(最後の手段に)訴える ／ turn to=助けを求めて頼る ／ hinge on=ちょうつがいの一点を軸に全体が回る=その一点しだいで決まる",
       "words": [
         "depend",
         "rely",
         "count",
         "resort",
         "turn",
-        "trust"
+        "trust",
+        "hinge"
       ]
     },
     {
@@ -1336,14 +1340,16 @@
     },
     {
       "title": "使い分け:合わせる・慣れる",
-      "note": "adapt=環境に合わせて変わる ／ adjust=ずれを直して合わせる ／ accommodate=受け入れて合わせる ／ accustom=くり返して慣らす ／ conform=型に合わせる ／ assimilate=取り込まれてちがいが消え、まわりと同じになる(同化)",
+      "note": "adapt=環境に合わせて変わる ／ adjust=ずれを直して合わせる ／ accommodate=受け入れて合わせる ／ accustom=くり返して慣らす ／ conform=型に合わせる ／ assimilate=取り込まれてちがいが消え、まわりと同じになる(同化) ／ cater=相手が求めるものを用意して差し出す(cater to / for A) ／ tailor=寸法を測るように、作り手が相手に合わせて作る(tailor A to B)",
       "words": [
         "adapt",
         "adjust",
         "accommodate",
         "accustom",
         "conform",
-        "assimilate"
+        "assimilate",
+        "cater",
+        "tailor"
       ]
     },
     {
@@ -4163,7 +4169,7 @@
     },
     {
       "title": "使い分け:上回る・しのぐ",
-      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる ／ outdo=相手のやったことのさらに上を行く(not to be outdone=負けじと) ／ outnumber=数の多さで上回る(主語が多い側) ／ outgrow=大きくなってそれまでの枠からはみ出す(服・習慣を卒業する) ／ outlive=相手の一生より先まで生きる",
+      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる ／ outdo=相手のやったことのさらに上を行く(not to be outdone=負けじと) ／ outnumber=数の多さで上回る(主語が多い側) ／ outgrow=大きくなってそれまでの枠からはみ出す(服・習慣を卒業する) ／ outlive=相手の一生より先まで生きる ／ overtake=後ろから追いついて前に出る(順位が入れかわる) ／ outrun=走って引きはなし、逃げきる(需要が供給を上回る にも)",
       "words": [
         "surpass",
         "exceed",
@@ -4174,7 +4180,9 @@
         "outdo",
         "outnumber",
         "outgrow",
-        "outlive"
+        "outlive",
+        "overtake",
+        "outrun"
       ]
     },
     {
@@ -5421,11 +5429,13 @@
     },
     {
       "title": "使い分け:植えつける・吹きこむ",
-      "note": "instill=一滴ずつ時間をかけて考えを心にしみこませる(instill A in B) ／ imbue=布を染めるように性質・気持ちが全体に染みこんでいる(be imbued with A) ／ infuse=中に注ぎこんで新しい力を全体に行きわたらせる(infuse A with B)",
+      "note": "instill=一滴ずつ時間をかけて考えを心にしみこませる(instill A in B) ／ imbue=布を染めるように性質・気持ちが全体に染みこんでいる(be imbued with A) ／ infuse=中に注ぎこんで新しい力を全体に行きわたらせる(infuse A with B) ／ insert=形のある物をすき間に差しこむ(insert A into B) ／ inject=一点から勢いよく中へ押しこむ(資金・活気も。inject A into B)",
       "words": [
         "instill",
         "imbue",
-        "infuse"
+        "infuse",
+        "insert",
+        "inject"
       ]
     },
     {
