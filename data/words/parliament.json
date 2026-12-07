@@ -1,0 +1,94 @@
+{
+  "word": "parliament",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpɑːrləmənt/",
+  "core_image": {
+    "text": "国の代表が集まって話し合う場",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30,140 A90,90 0 0 1 210,140\"/><circle cx=\"45\" cy=\"113\" r=\"7\"/><circle cx=\"69\" cy=\"79\" r=\"7\"/><circle cx=\"106\" cy=\"61\" r=\"7\"/><circle cx=\"134\" cy=\"61\" r=\"7\"/><circle cx=\"171\" cy=\"79\" r=\"7\"/><circle cx=\"195\" cy=\"113\" r=\"7\"/></g><text x=\"120\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">話し合う場</text></svg>"
+  },
+  "etymology": "フランス語 parler(話す。parlor=応接間 と同じ)+ ment(こと・場)→ 話し合い → 話し合う集まり → (英国などの)議会・国会",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the group of people who are elected to make and change the laws of a country."
+    }
+  ],
+  "cautions": [
+    "英国・日本などの議会は Parliament / the Diet(日本の国会)。米国の議会は Congress",
+    "議員=a Member of Parliament(MP)。「議会で」は in Parliament(英国では the を付けないことが多い)",
+    "形容詞 parliamentary=議会の(parliamentary democracy=議会制民主主義)",
+    "parliament=話し合って法律を作る議会(英国型)/congress=各地の代表が集まる議会(米国型)/cabinet=首相と大臣たちの内閣(議会とは別)"
+  ],
+  "patterns": [
+    {
+      "form": "in Parliament",
+      "meaning": "議会で"
+    },
+    {
+      "form": "a Member of Parliament",
+      "meaning": "国会議員"
+    },
+    {
+      "form": "pass a law in parliament",
+      "meaning": "議会で法律を通す"
+    },
+    {
+      "form": "parliamentary",
+      "meaning": "形 議会の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "議会で",
+      "en": "The new law was debated in Parliament for weeks.",
+      "ja": "その新しい法律は議会で何週間も議論された。"
+    },
+    {
+      "source": "original",
+      "label": "議員",
+      "en": "She was elected as a Member of Parliament at the age of 30.",
+      "ja": "彼女は30歳で国会議員に選ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "解散",
+      "en": "The prime minister decided to dissolve parliament.",
+      "ja": "首相は議会を解散することに決めた。"
+    },
+    {
+      "source": "original",
+      "label": "多数",
+      "en": "The party lost its majority in parliament.",
+      "ja": "その政党は議会での過半数を失った。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Britain has a long history of parliamentary democracy.",
+      "ja": "イギリスには議会制民主主義の長い歴史がある。"
+    },
+    {
+      "source": "original",
+      "label": "日本",
+      "en": "In Japan, the national parliament is called the Diet.",
+      "ja": "日本では、国の議会は「国会(the Diet)」と呼ばれる。"
+    }
+  ],
+  "check_points": [
+    "parler(話す)から「話し合う場=議会」が出せるか",
+    "米国の議会は何と言うか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・歴史の長文に出る。congress・the Diet との区別、parliamentary が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3719
+    }
+  ]
+}

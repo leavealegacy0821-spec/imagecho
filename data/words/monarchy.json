@@ -1,0 +1,98 @@
+{
+  "word": "monarchy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmɑːnərki/",
+  "core_image": {
+    "text": "ただ1人の王が国のてっぺんに立つ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"50,140 120,80 190,140\"/><line x1=\"85\" y1=\"110\" x2=\"155\" y2=\"110\"/><circle cx=\"120\" cy=\"46\" r=\"7\"/><line x1=\"120\" y1=\"53\" x2=\"120\" y2=\"68\"/><line x1=\"120\" y1=\"68\" x2=\"114\" y2=\"80\"/><line x1=\"120\" y1=\"68\" x2=\"126\" y2=\"80\"/><line x1=\"108\" y1=\"58\" x2=\"132\" y2=\"58\"/><polyline points=\"112,38 113,30 117,34 120,28 123,34 127,30 128,38 112,38\"/></g><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1人が治める</text></svg>"
+  },
+  "etymology": "mon(o)(1つ・ひとり。monotone・monopoly と同じ)+ archy(治めること。anarchy・hierarchy と同じ)→ 1人が治めること → 君主制・君主国 → 王室",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a system of government by a king or queen; a country with this system."
+    },
+    {
+      "pos": "名詞",
+      "text": "the king or queen and their family."
+    }
+  ],
+  "cautions": [
+    "数えられる名詞にもなる:a monarchy=君主国。the monarchy=(その国の)王室",
+    "君主=monarch。constitutional monarchy=立憲君主制(イギリス・日本など、王は政治の実権をもたない)",
+    "monopoly(1人で市場を独占)と同じ mono=1つ",
+    "republic=王のいない共和国/monarchy=王がいる君主国/dictatorship=力で1人が支配する独裁(選ばれず力で治める)"
+  ],
+  "patterns": [
+    {
+      "form": "a constitutional monarchy",
+      "meaning": "立憲君主制(国)"
+    },
+    {
+      "form": "an absolute monarchy",
+      "meaning": "絶対君主制"
+    },
+    {
+      "form": "the monarchy",
+      "meaning": "王室"
+    },
+    {
+      "form": "monarch",
+      "meaning": "名 君主"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "立憲君主制",
+      "en": "Britain is a constitutional monarchy.",
+      "ja": "イギリスは立憲君主制の国だ。"
+    },
+    {
+      "source": "original",
+      "label": "絶対君主制",
+      "en": "In an absolute monarchy, the king has unlimited power.",
+      "ja": "絶対君主制では、王は無制限の権力をもつ。"
+    },
+    {
+      "source": "original",
+      "label": "廃止",
+      "en": "The country abolished the monarchy in 1946.",
+      "ja": "その国は1946年に君主制を廃止した。"
+    },
+    {
+      "source": "original",
+      "label": "王室",
+      "en": "Public support for the monarchy remains strong.",
+      "ja": "王室への国民の支持は依然として強い。"
+    },
+    {
+      "source": "original",
+      "label": "君主",
+      "en": "The monarch has only a symbolic role.",
+      "ja": "その君主は象徴的な役割しかもたない。"
+    },
+    {
+      "source": "original",
+      "label": "republic との対比",
+      "en": "Some people want to turn the monarchy into a republic.",
+      "ja": "君主国を共和国に変えたいと考える人もいる。"
+    }
+  ],
+  "check_points": [
+    "mono(1人)+ archy(治める)に分けられるか",
+    "republic とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・政治の長文に出る。constitutional monarchy、republic との対比が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3724
+    }
+  ]
+}

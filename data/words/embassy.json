@@ -1,0 +1,94 @@
+{
+  "word": "embassy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈembəsi/",
+  "core_image": {
+    "text": "よその国の中に置かれた、自分の国の出張所",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"30\" width=\"200\" height=\"110\" stroke-dasharray=\"6 5\"/><polygon points=\"96,96 120,80 144,96\"/><rect x=\"100\" y=\"96\" width=\"40\" height=\"44\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"54\"/><polygon points=\"120,54 140,60 120,66\"/></g><text x=\"62\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">よその国</text><text x=\"184\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自国の窓口</text></svg>"
+  },
+  "etymology": "古フランス語 ambassade(使者の役目)→ ambassador=大使 → 大使の一行 → 大使とその仕事の場=大使館",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the official building where an ambassador and their staff live and work in a foreign country."
+    }
+  ],
+  "cautions": [
+    "「大使館」=建物とそこで働く人々。the Japanese Embassy in London=ロンドンの日本大使館(in のあとは置かれている都市)",
+    "大使=ambassador(ambassador to A=A駐在大使)。consulate=領事館(ビザ・自国民の世話など、より実務的)",
+    "パスポートをなくしたら contact the embassy=大使館に連絡する、が定番",
+    "diplomat=外交官(人)/ambassador=大使(人・トップ)/embassy=大使館(場所)"
+  ],
+  "patterns": [
+    {
+      "form": "the A Embassy in B",
+      "meaning": "B にある A国大使館"
+    },
+    {
+      "form": "contact the embassy",
+      "meaning": "大使館に連絡する"
+    },
+    {
+      "form": "ambassador to A",
+      "meaning": "A駐在大使"
+    },
+    {
+      "form": "consulate",
+      "meaning": "名 領事館"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大使館",
+      "en": "I went to the American Embassy to get a visa.",
+      "ja": "ビザをとるためにアメリカ大使館へ行った。"
+    },
+    {
+      "source": "original",
+      "label": "連絡",
+      "en": "If you lose your passport abroad, contact the embassy immediately.",
+      "ja": "海外でパスポートをなくしたら、すぐに大使館に連絡しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "in",
+      "en": "The Japanese Embassy in London held a cultural event.",
+      "ja": "ロンドンの日本大使館が文化イベントを開いた。"
+    },
+    {
+      "source": "original",
+      "label": "抗議",
+      "en": "Protesters gathered in front of the embassy.",
+      "ja": "抗議する人々が大使館の前に集まった。"
+    },
+    {
+      "source": "original",
+      "label": "閉鎖",
+      "en": "The government closed its embassy because of the war.",
+      "ja": "政府は戦争のため大使館を閉鎖した。"
+    },
+    {
+      "source": "original",
+      "label": "大使",
+      "en": "The new ambassador to France arrived at the embassy.",
+      "ja": "新しい駐フランス大使が大使館に着任した。"
+    }
+  ],
+  "check_points": [
+    "「よその国の中の自国の窓口」がイメージできるか",
+    "diplomat・ambassador・embassy を「人か場所か」で区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "旅行・国際関係の長文や会話に出る。ambassador・consulate との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3727
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "minister",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmɪnɪstər/",
+  "core_image": {
+    "text": "国に仕えて、ある分野の仕事を受け持つ人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"100\" y2=\"82\"/><line x1=\"70\" y1=\"74\" x2=\"56\" y2=\"98\"/><rect x=\"100\" y=\"72\" width=\"18\" height=\"24\"/><polygon points=\"145,70 185,44 225,70\"/><rect x=\"150\" y=\"70\" width=\"70\" height=\"70\"/><line x1=\"166\" y1=\"80\" x2=\"166\" y2=\"140\"/><line x1=\"185\" y1=\"80\" x2=\"185\" y2=\"140\"/><line x1=\"204\" y1=\"80\" x2=\"204\" y2=\"140\"/></g><text x=\"70\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕える</text><text x=\"185\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">国</text></svg>"
+  },
+  "etymology": "ラテン語 minister(召し使い。minor・mini と同じ「小さい」側の人)→ 仕える人 → 王・国に仕えて仕事を受け持つ人 → 大臣/神に仕える人 → 牧師 動 minister to=〜の世話をする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person in charge of a government department."
+    },
+    {
+      "pos": "名詞",
+      "text": "a priest in some Christian churches."
+    }
+  ],
+  "cautions": [
+    "the Prime Minister=首相(総理大臣)。the Minister of / for A=A大臣(the Minister of Education=文部大臣)",
+    "もとは「仕える人」:administer(管理する)・ministry(省)と同じ根。master(上に立つ人)の反対側",
+    "名詞 ministry=(政府の)省(the Ministry of Foreign Affairs=外務省)",
+    "minister=省を受け持つ大臣/cabinet=大臣たちが集まった内閣/diplomat=外国との交渉を受け持つ外交官"
+  ],
+  "patterns": [
+    {
+      "form": "the Prime Minister",
+      "meaning": "首相"
+    },
+    {
+      "form": "the Minister of / for A",
+      "meaning": "A大臣"
+    },
+    {
+      "form": "a foreign minister",
+      "meaning": "外務大臣"
+    },
+    {
+      "form": "ministry",
+      "meaning": "名 (政府の)省"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "首相",
+      "en": "The Prime Minister gave a speech on the economy.",
+      "ja": "首相は経済について演説をした。"
+    },
+    {
+      "source": "original",
+      "label": "大臣",
+      "en": "The Minister of Health announced new rules for hospitals.",
+      "ja": "厚生大臣は病院に関する新しい規則を発表した。"
+    },
+    {
+      "source": "original",
+      "label": "外務大臣",
+      "en": "The foreign ministers of the two countries met in Tokyo.",
+      "ja": "両国の外務大臣が東京で会談した。"
+    },
+    {
+      "source": "original",
+      "label": "辞任",
+      "en": "The minister resigned after the scandal.",
+      "ja": "その大臣はスキャンダルのあと辞任した。"
+    },
+    {
+      "source": "original",
+      "label": "省",
+      "en": "The minister works closely with officials at the Ministry of Education.",
+      "ja": "その大臣は文部科学省の役人と密に協力している。"
+    },
+    {
+      "source": "original",
+      "label": "牧師",
+      "en": "The minister of the local church visited the sick.",
+      "ja": "地元の教会の牧師が病人を見舞った。"
+    }
+  ],
+  "check_points": [
+    "「仕える人」から「大臣・牧師」が出せるか",
+    "ministry(省)との区別ができるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "ニュース・政治の長文で Prime Minister が頻出。ministry=省との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3722
+    }
+  ]
+}
