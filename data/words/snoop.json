@@ -1,0 +1,99 @@
+{
+  "word": "snoop",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/snuːp/",
+  "core_image": {
+    "text": "人目をぬすんで、他人のものをこそこそ探る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><rect x=\"140\" y=\"100\" width=\"70\" height=\"40\"/><line x1=\"140\" y1=\"100\" x2=\"175\" y2=\"70\"/><line x1=\"160\" y1=\"115\" x2=\"190\" y2=\"115\"/><path d=\"M52 60 Q110 40 165 105\" stroke-dasharray=\"5 4\"/></g><text x=\"190\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり</text></svg>"
+  },
+  "etymology": "オランダ語 snoepen(こっそり甘いものを食べる)→ 人に隠れてこそこそする → ①(他人のものを)のぞき回る・かぎ回る ②名 のぞき回る人",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to look around a place secretly, or to try to find out private things about someone."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who secretly looks for information about other people."
+    }
+  ],
+  "cautions": [
+    "自動詞:snoop around (A)=(Aを)かぎ回る/snoop on 人=人のことを探る/snoop into A=Aに首をつっこむ",
+    "pry=他人の私事を無理に聞き出そうとする(into)/snoop=人目を盗んでこそこそ探る",
+    "spy=組織のために秘密をさぐるスパイ行為/snoop=個人的にこそこそのぞき回る",
+    "nosy=せんさく好きな(性格)/snoop=実際にこそこそ探る(行動)"
+  ],
+  "patterns": [
+    {
+      "form": "snoop around (A)",
+      "meaning": "(Aを)かぎ回る"
+    },
+    {
+      "form": "snoop on 人",
+      "meaning": "人のことをこっそり探る"
+    },
+    {
+      "form": "snoop into A",
+      "meaning": "Aをせんさくする"
+    },
+    {
+      "form": "名 snooping",
+      "meaning": "のぞき回ること"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "around",
+      "en": "I caught my little brother snooping around in my room.",
+      "ja": "弟が私の部屋をかぎ回っているのを見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "Some apps may be snooping on their users.",
+      "ja": "利用者のことをこっそり探っているアプリもあるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "Reporters were snooping into the actor’s private life.",
+      "ja": "記者たちはその俳優の私生活をかぎ回っていた。"
+    },
+    {
+      "source": "original",
+      "label": "スマホ",
+      "en": "It’s wrong to snoop through someone else’s phone.",
+      "ja": "他人のスマホをこっそりのぞくのはよくない。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He is a terrible snoop who reads other people’s emails.",
+      "ja": "彼は他人のメールを読む、ひどいのぞき屋だ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A nosy person wants to know; a person who snoops actually goes looking.",
+      "ja": "nosy な人は知りたがり、snoop する人は実際に探しに行く。"
+    }
+  ],
+  "check_points": [
+    "snoop around / on / into の使い分けが言えるか",
+    "pry・spy とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "プライバシーを扱う長文(snoop on users など)に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3946
+    }
+  ]
+}

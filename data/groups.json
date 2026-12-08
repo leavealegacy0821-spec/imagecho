@@ -4497,7 +4497,7 @@
     },
     {
       "title": "使い分け:信じる・疑う",
-      "note": "belief=本当だと心にもつ考え・信念 ／ faith=証拠がなくても信じきる信頼・信仰 ／ confidence=信じきって胸を張る自信・信頼 ／ certainty=少しも疑いのない確かさ ／ trust=信頼する ／ reliable=寄りかかってもだいじょうぶ=当てにできる ／ trustworthy=うらぎらず信用に値する ／ doubt=〜ではないと疑う ／ doubtful=はたしてどうかと首をかしげる ／ suspicion=あやしいと下から見上げる疑い ／ suspicious=あやしい・疑っている ／ skeptical=確かめるまですぐには信じない ／ cynical=どうせ下心があると決めつけ冷ややかに見る(skeptical=証拠まで保留)",
+      "note": "belief=本当だと心にもつ考え・信念 ／ faith=証拠がなくても信じきる信頼・信仰 ／ confidence=信じきって胸を張る自信・信頼 ／ certainty=少しも疑いのない確かさ ／ trust=信頼する ／ reliable=寄りかかってもだいじょうぶ=当てにできる ／ trustworthy=うらぎらず信用に値する ／ doubt=〜ではないと疑う ／ doubtful=はたしてどうかと首をかしげる ／ suspicion=あやしいと下から見上げる疑い ／ suspicious=あやしい・疑っている ／ skeptical=確かめるまですぐには信じない ／ cynical=どうせ下心があると決めつけ冷ややかに見る(skeptical=証拠まで保留) ／ credulous=聞いた話を確かめずに飲みこむ(=gullible。credible は話が信じられる) ／ incredulous=「まさか」と目を見ひらいて受けつけない(incredible は物事がすごい)",
       "words": [
         "belief",
         "faith",
@@ -4509,7 +4509,9 @@
         "suspicion",
         "suspicious",
         "skeptical",
-        "cynical"
+        "cynical",
+        "credulous",
+        "incredulous"
       ]
     },
     {
@@ -4848,7 +4850,7 @@
     },
     {
       "title": "使い分け:賢い・愚かな",
-      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる",
+      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A)",
       "words": [
         "clever",
         "smart",
@@ -4865,7 +4867,23 @@
         "wily",
         "devious",
         "astute",
-        "gullible"
+        "gullible",
+        "judicious",
+        "canny",
+        "perceptive",
+        "insightful"
+      ]
+    },
+    {
+      "title": "使い分け:詮索する・好奇心の強い",
+      "note": "curious=気になってのぞきこみたい(気持ち・広い) ／ inquisitive=気になったことに次々「なぜ?」と質問を向ける(よい意味もある) ／ nosy=他人の家に鼻先をつっこむせんさく好き(悪い意味だけ) ／ pry=閉じたものをこじ開けるように私事を聞き出す(into) ／ snoop=人目をぬすんでこそこそかぎ回る(around / on) ／ meddle=頼まれないのに口や手を出してかきまわす(in)",
+      "words": [
+        "curious",
+        "inquisitive",
+        "nosy",
+        "pry",
+        "snoop",
+        "meddle"
       ]
     },
     {
@@ -5525,14 +5543,15 @@
     },
     {
       "title": "使い分け:ためらう・ぐらつく",
-      "note": "hesitate=やる直前に足が止まる ／ waver=決めた気持ちが波のようにぐらつく ／ falter=勢いが落ちてよろめく ／ vacillate=二つの間をふりこのように行ったり来たりする ／ dither=決められずにあっちこっちとおろおろ時間をかける(くだけた) ／ oscillate=振り子のように両端のあいだを行ったり来たりする(oscillate between A and B。気分・意見にも)",
+      "note": "hesitate=やる直前に足が止まる ／ waver=決めた気持ちが波のようにぐらつく ／ falter=勢いが落ちてよろめく ／ vacillate=二つの間をふりこのように行ったり来たりする ／ dither=決められずにあっちこっちとおろおろ時間をかける(くだけた) ／ oscillate=振り子のように両端のあいだを行ったり来たりする(oscillate between A and B。気分・意見にも) ／ ambivalent=好きと嫌いの二つの気持ちに同時に引っぱられる(ambiguous=ことばの意味が2通り)",
       "words": [
         "hesitate",
         "waver",
         "falter",
         "vacillate",
         "dither",
-        "oscillate"
+        "oscillate",
+        "ambivalent"
       ]
     },
     {
