@@ -1,0 +1,99 @@
+{
+  "word": "jest",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/dʒest/",
+  "core_image": {
+    "text": "本気ではないと笑いながら言う、軽いからかい",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><polyline points=\"80,72 96,66 100,56\"/><line x1=\"80\" y1=\"72\" x2=\"68\" y2=\"96\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"160\" y1=\"72\" x2=\"150\" y2=\"96\"/><line x1=\"160\" y1=\"72\" x2=\"172\" y2=\"96\"/><path d=\"M100 44 Q108 38 116 44\"/><path d=\"M104 34 Q112 28 120 34\"/></g><text x=\"80\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">なーんてね</text></svg>"
+  },
+  "etymology": "ラテン語 gesta(なしとげた手柄)→ 古いフランス語 geste(手柄話・物語)→ 面白おかしく語る話 → からかいの話 → 冗談",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something said or done to be funny, not seriously; a joke."
+    },
+    {
+      "pos": "動詞",
+      "text": "to say things that are not serious, in order to be funny."
+    }
+  ],
+  "cautions": [
+    "in jest=冗談で(not seriously)。half in jest=半分冗談で、の形でよく出る",
+    "joke より少し古風・かたい言い方。動詞は jest about A / jest with 人",
+    "Many a true word is spoken in jest.=冗談の中に本音が出る(ことわざ)",
+    "jest=本気でないと示しながら言う冗談/quip=短く気のきいた一言/banter=仲間どうしの軽口の応酬"
+  ],
+  "patterns": [
+    {
+      "form": "in jest",
+      "meaning": "冗談で"
+    },
+    {
+      "form": "half in jest",
+      "meaning": "半分冗談で"
+    },
+    {
+      "form": "jest about A",
+      "meaning": "Aのことで冗談を言う"
+    },
+    {
+      "form": "jest with 人",
+      "meaning": "人とふざけ合う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "in jest",
+      "en": "He said it in jest, but she took it seriously.",
+      "ja": "彼は冗談で言ったのだが、彼女は本気に受け取った。"
+    },
+    {
+      "source": "original",
+      "label": "half in jest",
+      "en": "\"Maybe I should quit school,\" she said, half in jest.",
+      "ja": "「学校をやめようかな」と彼女は半分冗談で言った。"
+    },
+    {
+      "source": "original",
+      "label": "jest about",
+      "en": "They jested about their terrible singing.",
+      "ja": "彼らは自分たちのひどい歌について冗談を言い合った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "His jest made everyone in the room laugh.",
+      "ja": "彼の冗談で部屋のみんなが笑った。"
+    },
+    {
+      "source": "original",
+      "label": "ことわざ",
+      "en": "Many a true word is spoken in jest.",
+      "ja": "冗談の中にこそ本音が出るものだ。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "I am not jesting; this is a serious problem.",
+      "ja": "冗談を言っているのではない。これは深刻な問題だ。"
+    }
+  ],
+  "check_points": [
+    "in jest の意味が言えるか",
+    "jest と quip のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "in jest(冗談で)が長文・言いかえで出る。not seriously と言いかえられる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3898
+    }
+  ]
+}
