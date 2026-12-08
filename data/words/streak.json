@@ -1,0 +1,99 @@
+{
+  "word": "streak",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/striːk/",
+  "core_image": {
+    "text": "1本の筋がさっと走り、ずっと続いていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"30\" y1=\"40\" x2=\"110\" y2=\"70\"/><line x1=\"30\" y1=\"55\" x2=\"110\" y2=\"85\"/><line x1=\"30\" y1=\"70\" x2=\"110\" y2=\"100\"/><circle cx=\"140\" cy=\"120\" r=\"8\"/><circle cx=\"162\" cy=\"120\" r=\"8\"/><circle cx=\"184\" cy=\"120\" r=\"8\"/><circle cx=\"206\" cy=\"120\" r=\"8\"/></g><text x=\"70\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">筋</text><text x=\"175\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">連続</text></svg>"
+  },
+  "etymology": "古英語 strica(筋・線)→ 長く引かれた1本の筋 → ①筋・しま ②(性格の中の)気味・一面(a streak of cruelty) ③(勝ち負けの)連続(a winning streak) ④動 筋をつける・さっと走り抜ける",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a long thin line or mark; a part of someone’s character; a series of wins or losses."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cover with long thin lines; to move very fast."
+    }
+  ],
+  "cautions": [
+    "a winning / losing streak=連勝/連敗(スポーツ記事の定番)",
+    "a streak of A / a mean streak=(性格の中の)Aな一面・意地悪なところ",
+    "be streaked with A=Aの筋が入っている(gray-streaked hair)",
+    "streak past / across A=筋を残すようにさっと走り抜ける"
+  ],
+  "patterns": [
+    {
+      "form": "a winning / losing streak",
+      "meaning": "連勝/連敗"
+    },
+    {
+      "form": "a streak of A",
+      "meaning": "(性格の)Aな一面"
+    },
+    {
+      "form": "be streaked with A",
+      "meaning": "Aの筋が入っている"
+    },
+    {
+      "form": "streak past / across A",
+      "meaning": "さっと走り抜ける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "連続",
+      "en": "The team is on a ten-game winning streak.",
+      "ja": "そのチームは10連勝中だ。"
+    },
+    {
+      "source": "original",
+      "label": "連敗",
+      "en": "We finally ended our losing streak.",
+      "ja": "私たちはついに連敗を止めた。"
+    },
+    {
+      "source": "original",
+      "label": "性格",
+      "en": "He has a stubborn streak.",
+      "ja": "彼には頑固なところがある。"
+    },
+    {
+      "source": "original",
+      "label": "筋",
+      "en": "There were streaks of mud on the window.",
+      "ja": "窓に泥の筋がついていた。"
+    },
+    {
+      "source": "original",
+      "label": "受動",
+      "en": "Her black hair was streaked with gray.",
+      "ja": "彼女の黒髪には白髪が筋になって混じっていた。"
+    },
+    {
+      "source": "original",
+      "label": "走る",
+      "en": "A shooting star streaked across the sky.",
+      "ja": "流れ星が空をさっと横切った。"
+    }
+  ],
+  "check_points": [
+    "a winning streak を訳せるか",
+    "a streak of A(性格の一面)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "winning / losing streak と性格の streak が長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3936
+    }
+  ]
+}

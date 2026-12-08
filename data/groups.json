@@ -2226,7 +2226,7 @@
     },
     {
       "title": "使い分け:はっきりしない",
-      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face)",
+      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed)",
       "words": [
         "vague",
         "ambiguous",
@@ -2238,7 +2238,10 @@
         "enigmatic",
         "opaque",
         "murky",
-        "inscrutable"
+        "inscrutable",
+        "blur",
+        "hazy",
+        "misty"
       ]
     },
     {
@@ -3308,7 +3311,7 @@
     },
     {
       "title": "使い分け:よごす・むだにする",
-      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす ／ adulterate=安いまぜものをわざと入れて質を落とす(adulterate A with B) ／ corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる ／ sully=きれいな名前・評判にしみをつけてけがす",
+      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす ／ adulterate=安いまぜものをわざと入れて質を落とす(adulterate A with B) ／ corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる ／ sully=きれいな名前・評判にしみをつけてけがす ／ blot=紙にぽたりと落ちたインクのしみ・経歴の汚点(blot out=さえぎる・消し去る)",
       "words": [
         "pollution",
         "contaminate",
@@ -3324,7 +3327,8 @@
         "fritter",
         "adulterate",
         "corrupt",
-        "sully"
+        "sully",
+        "blot"
       ]
     },
     {
@@ -4271,7 +4275,7 @@
     },
     {
       "title": "使い分け:明るい・暗い・色",
-      "note": "bright=光があふれて明るい(賢い) ／ brilliant=まぶしいほど・ずばぬけてすばらしい ／ vivid=生きているようにくっきりあざやか(記憶も) ／ pale=色がぬけて青白い・淡い ／ dim=光が弱くうす暗い・ぼんやり ／ dark=光がとどかずまっくら ／ gloomy=どんより暗く気分も重い ／ transparent=向こうまですけて見える",
+      "note": "bright=光があふれて明るい(賢い) ／ brilliant=まぶしいほど・ずばぬけてすばらしい ／ vivid=生きているようにくっきりあざやか(記憶も) ／ pale=色がぬけて青白い・淡い ／ dim=光が弱くうす暗い・ぼんやり ／ dark=光がとどかずまっくら ／ gloomy=どんより暗く気分も重い ／ transparent=向こうまですけて見える ／ translucent=光は通すが向こうの形はぼやける半透明(transparent=透明 ⇔ opaque=不透明) ／ hue=赤・青…という色の種類そのもの(色相) ／ tint=白を混ぜたような淡い色をうすく重ねて染める(tinted glass) ／ tinge=白地に一滴、色や気分がほんのり混じる(a tinge of sadness) ／ nuance=雲の色のような、ごくわずかなちがい(形 nuanced=細やかな)",
       "words": [
         "bright",
         "brilliant",
@@ -4280,7 +4284,12 @@
         "dim",
         "dark",
         "gloomy",
-        "transparent"
+        "transparent",
+        "translucent",
+        "hue",
+        "tint",
+        "tinge",
+        "nuance"
       ]
     },
     {
@@ -6674,7 +6683,8 @@
         "peer",
         "service",
         "stroke",
-        "tide"
+        "tide",
+        "streak"
       ]
     },
     {

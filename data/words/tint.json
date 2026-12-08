@@ -1,0 +1,99 @@
+{
+  "word": "tint",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/tɪnt/",
+  "core_image": {
+    "text": "色をうすく重ねて、全体をほんのり染める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"30\" width=\"100\" height=\"80\"/><line x1=\"70\" y1=\"100\" x2=\"100\" y2=\"40\"/><line x1=\"90\" y1=\"100\" x2=\"120\" y2=\"40\"/><line x1=\"110\" y1=\"100\" x2=\"140\" y2=\"40\"/><line x1=\"130\" y1=\"100\" x2=\"155\" y2=\"50\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うすく色</text></svg>"
+  },
+  "etymology": "ラテン語 tinctus(染められた。tingere「染める」から)→ うすく色をつける → ①淡い色合い ②(髪の)染め ③動(窓ガラス・髪を)着色する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a pale or slight amount of a color; a dye for the hair."
+    },
+    {
+      "pos": "動詞",
+      "text": "to add a small amount of color to something."
+    }
+  ],
+  "cautions": [
+    "tinted glass / windows=色つきガラス・スモークガラス(過去分詞が形容詞的に)",
+    "see A through rose-tinted glasses=Aをバラ色のメガネで見る → 楽観的すぎる(rose-colored も同じ)",
+    "hue=色の種類(赤・青)/shade=同じ色の濃さ・明暗/tint=白を混ぜたような淡い色合い・うすく染めること",
+    "tinge は「感情の気味」にも使うが、tint はふつう色だけ"
+  ],
+  "patterns": [
+    {
+      "form": "a reddish / bluish tint",
+      "meaning": "赤み/青みがかった色合い"
+    },
+    {
+      "form": "tinted glass / windows",
+      "meaning": "色つきガラス"
+    },
+    {
+      "form": "tint one’s hair",
+      "meaning": "髪をうすく染める"
+    },
+    {
+      "form": "through rose-tinted glasses",
+      "meaning": "楽観的に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "色合い",
+      "en": "The old photograph had a brown tint.",
+      "ja": "その古い写真は茶色っぽい色合いだった。"
+    },
+    {
+      "source": "original",
+      "label": "窓",
+      "en": "The car has tinted windows.",
+      "ja": "その車は窓がスモークガラスになっている。"
+    },
+    {
+      "source": "original",
+      "label": "髪",
+      "en": "She tinted her hair a light brown.",
+      "ja": "彼女は髪を明るい茶色にうすく染めた。"
+    },
+    {
+      "source": "original",
+      "label": "光",
+      "en": "The morning light gave the room a golden tint.",
+      "ja": "朝の光で部屋が金色がかった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "He looks at the past through rose-tinted glasses.",
+      "ja": "彼は過去をバラ色のメガネで(美化して)見ている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Pink is a tint of red: red mixed with white.",
+      "ja": "ピンクは赤の淡い色合い、つまり白を混ぜた赤だ。"
+    }
+  ],
+  "check_points": [
+    "tinted windows を訳せるか",
+    "rose-tinted glasses の比喩が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "tinted / rose-tinted の形で出る。hue・shade との区別も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3933
+    }
+  ]
+}
