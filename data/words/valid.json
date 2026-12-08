@@ -1,0 +1,98 @@
+{
+  "word": "valid",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈvælɪd/",
+  "core_image": {
+    "text": "中身に力があって、ちゃんと通用する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"50\" width=\"100\" height=\"60\"/><line x1=\"80\" y1=\"62\" x2=\"120\" y2=\"62\"/><polyline points=\"96,84 112,98 146,64\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通用する</text><text x=\"120\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">有効・妥当</text></svg>"
+  },
+  "etymology": "ラテン語 validus(強い:value・evaluate と同じ根)→ 中身がしっかりして力をもつ → (理由・議論が)正当な・妥当な → (切符・書類・契約が)法的に有効な",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "based on good reasons; legally or officially acceptable."
+    }
+  ],
+  "cautions": [
+    "「切符が有効な」と「理由・意見が妥当な」の2つの意味を押さえる",
+    "a valid point=もっともな指摘(That's a valid point.)",
+    "反対語 invalid=無効な(ínvalid と発音すると「病人」の意味)/名詞 validity=有効性・妥当性/動詞 validate=正しいと認める",
+    "plausible=聞いた感じではありそう/valid=筋がしっかり通って、通用する力がある"
+  ],
+  "patterns": [
+    {
+      "form": "a valid reason / argument",
+      "meaning": "正当な理由・妥当な議論"
+    },
+    {
+      "form": "a valid point",
+      "meaning": "もっともな指摘"
+    },
+    {
+      "form": "valid for A",
+      "meaning": "Aの間有効な"
+    },
+    {
+      "form": "invalid",
+      "meaning": "無効な"
+    },
+    {
+      "form": "validity",
+      "meaning": "有効性・妥当性"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "Illness is a valid reason for missing school.",
+      "ja": "病気は学校を休む正当な理由になる。"
+    },
+    {
+      "source": "original",
+      "label": "指摘",
+      "en": "You have made a valid point, but I still disagree.",
+      "ja": "もっともな指摘だが、それでも私は反対だ。"
+    },
+    {
+      "source": "original",
+      "label": "切符",
+      "en": "This ticket is valid for three days.",
+      "ja": "この切符は3日間有効だ。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "You need a valid passport to enter the country.",
+      "ja": "その国に入るには有効なパスポートが必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The results are not valid because the sample was too small.",
+      "ja": "標本が小さすぎたので、その結果は妥当とはいえない。"
+    },
+    {
+      "source": "original",
+      "label": "反対語",
+      "en": "Your credit card is invalid; it expired last month.",
+      "ja": "あなたのクレジットカードは無効です。先月期限が切れています。"
+    }
+  ],
+  "check_points": [
+    "「有効な」と「妥当な」の両方で使えるか",
+    "invalid・validity が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "a valid reason / valid for ~ days の形。reasonable / legitimate の言いかえ、invalid の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3833
+    }
+  ]
+}

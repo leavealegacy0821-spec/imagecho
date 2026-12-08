@@ -2283,7 +2283,7 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気)",
       "words": [
         "permanent",
         "eternal",
@@ -2291,7 +2291,12 @@
         "temporary",
         "transient",
         "tentative",
-        "provisional"
+        "provisional",
+        "fleeting",
+        "ephemeral",
+        "momentary",
+        "lasting",
+        "enduring"
       ]
     },
     {
@@ -5573,14 +5578,19 @@
     },
     {
       "title": "使い分け:筋が通った・ばかげた",
-      "note": "reasonable=常識から見て無理がなく、ほどよい(値段なら手ごろな) ／ rational=感情でなく理性で判断する(⇔irrational) ／ logical=考えの段がつながり、当然その結論になる ／ plausible=聞いた感じでは「ありそう」(本当かは別) ／ credible=信じてよいだけの裏づけがある(credulous=だまされやすい と区別) ／ absurd=筋がまったく通らず、ばかげている",
+      "note": "reasonable=常識から見て無理がなく、ほどよい(値段なら手ごろな) ／ rational=感情でなく理性で判断する(⇔irrational) ／ logical=考えの段がつながり、当然その結論になる ／ plausible=聞いた感じでは「ありそう」(本当かは別) ／ credible=信じてよいだけの裏づけがある(credulous=だまされやすい と区別) ／ absurd=筋がまったく通らず、ばかげている ／ valid=中身に力があって通用する(妥当な・有効な) ／ compelling=ぐいっと押して思わずうなずかせる(引きこまれる) ／ persuasive=ことばで相手を動かす力がある ／ convincing=疑いを打ち負かして信じさせる(人なら convinced) ／ dubious=二つの間でゆれて信じきれない・怪しい",
       "words": [
         "reasonable",
         "rational",
         "logical",
         "plausible",
         "credible",
-        "absurd"
+        "absurd",
+        "valid",
+        "compelling",
+        "persuasive",
+        "convincing",
+        "dubious"
       ]
     },
     {
