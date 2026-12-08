@@ -586,7 +586,7 @@
     },
     {
       "title": "使い分け:妨げる・防ぐ",
-      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語) ／ foil=たくらみを直前でつぶす ／ hindrance=足を引っぱるじゃまもの(名詞) ／ stymie=まっすぐ行く道の前に障害が置かれ、もうどうにもできない(be stymied by A)",
+      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語) ／ foil=たくらみを直前でつぶす ／ hindrance=足を引っぱるじゃまもの(名詞) ／ stymie=まっすぐ行く道の前に障害が置かれ、もうどうにもできない(be stymied by A) ／ encumber=重い荷物を背負わせて身動きをにぶらせる(be encumbered with A) ／ shackle=手首・足首を鎖でつないで自由を奪う(the shackles of A) ／ fetter=足に輪をはめて歩みそのものを縛る(unfettered=しばられない)",
       "words": [
         "prevent",
         "hinder",
@@ -604,7 +604,10 @@
         "preclude",
         "foil",
         "hindrance",
-        "stymie"
+        "stymie",
+        "encumber",
+        "shackle",
+        "fetter"
       ]
     },
     {
@@ -642,7 +645,7 @@
     },
     {
       "title": "使い分け:責める",
-      "note": "blame=責任を負わせる(blame A for B) ／ accuse=罪を言い立てる(accuse A of B) ／ criticize=欠点を批判する ／ condemn=厳しく非難・有罪とする ／ scold=(子どもを)しかる ／ charge=罪に問う・告発する ／ reproach=失望をこめてとがめる(reproach A for B) ／ rebuke=上の立場からぴしゃりと叱責する ／ reprimand=上司・役所が正式に処分としてしかる ／ admonish=これからのために穏やかに言い聞かせる(admonish A not to do) ／ censure=議会・団体が公式に「よくない」と判定する ／ denounce=みんなの前で悪だと公然と決めつける・告発する ／ chide=軽くたしなめるように小言を言う(chide A for doing) ／ nag=同じ小言をしつこく何度もくり返す(nag A to do) ／ berate=怒りにまかせて長々と激しくどなりつける(berate A for B) ／ indict=罪を指して正式に起訴する(c を読まない) ／ castigate=罰するように公の場できびしく非難する(castigate A for B) ／ upbraid=落ち度を突きつけて面と向かってとがめる(upbraid A for B。古風)",
+      "note": "blame=責任を負わせる(blame A for B) ／ accuse=罪を言い立てる(accuse A of B) ／ criticize=欠点を批判する ／ condemn=厳しく非難・有罪とする ／ scold=(子どもを)しかる ／ charge=罪に問う・告発する ／ reproach=失望をこめてとがめる(reproach A for B) ／ rebuke=上の立場からぴしゃりと叱責する ／ reprimand=上司・役所が正式に処分としてしかる ／ admonish=これからのために穏やかに言い聞かせる(admonish A not to do) ／ censure=議会・団体が公式に「よくない」と判定する ／ denounce=みんなの前で悪だと公然と決めつける・告発する ／ chide=軽くたしなめるように小言を言う(chide A for doing) ／ nag=同じ小言をしつこく何度もくり返す(nag A to do) ／ berate=怒りにまかせて長々と激しくどなりつける(berate A for B) ／ indict=罪を指して正式に起訴する(c を読まない) ／ castigate=罰するように公の場できびしく非難する(castigate A for B) ／ upbraid=落ち度を突きつけて面と向かってとがめる(upbraid A for B。古風) ／ reprove=「よくない」と静かに首を振ってたしなめる(reprove A for B) ／ chastise=正そうとしてむちを当てるようにきびしくしかる(chastise A for B) ／ lambaste=四方から打ちのめすようにこてんぱんに酷評する(批評家・新聞) ／ harangue=演壇から一方的に長々とまくし立てる ／ hector=上からのしかかるようにいばってどなりつける(hector A into doing)",
       "words": [
         "blame",
         "accuse",
@@ -661,7 +664,12 @@
         "berate",
         "indict",
         "castigate",
-        "upbraid"
+        "upbraid",
+        "reprove",
+        "chastise",
+        "lambaste",
+        "harangue",
+        "hector"
       ]
     },
     {
@@ -5512,7 +5520,7 @@
     },
     {
       "title": "使い分け:抑える・鎮める",
-      "note": "suppress=上から押さえつけて表に出さない ／ repress=わき上がる感情を内側へ押し戻す ／ stifle=口をふさいで声・息を出させない(あくび・創造性) ／ smother=上からすっぽり覆って息をふさぐ(火・過保護) ／ quell=荒れた騒ぎや不安を力で静める ／ subdue=押さえつけておとなしく従わせる ／ tame=野生のものを手なずけて人になじませる ／ quash=芽のうちに上から押しつぶして消す(反乱・うわさ。判決の破棄にも) ／ squelch=ぐしゃっと踏みつけて反対・やる気を黙らせる(くだけた語。ぬかるみの音も)",
+      "note": "suppress=上から押さえつけて表に出さない ／ repress=わき上がる感情を内側へ押し戻す ／ stifle=口をふさいで声・息を出させない(あくび・創造性) ／ smother=上からすっぽり覆って息をふさぐ(火・過保護) ／ quell=荒れた騒ぎや不安を力で静める ／ subdue=押さえつけておとなしく従わせる ／ tame=野生のものを手なずけて人になじませる ／ quash=芽のうちに上から押しつぶして消す(反乱・うわさ。判決の破棄にも) ／ squelch=ぐしゃっと踏みつけて反対・やる気を黙らせる(くだけた語。ぬかるみの音も) ／ rein=手綱をぐっと引いて走りすぎを抑える(rein in A / give A free rein) ／ bridle=馬具で抑える/引かれた馬のように首をそらしてむっとする(bridle at A)",
       "words": [
         "suppress",
         "repress",
@@ -5522,7 +5530,9 @@
         "subdue",
         "tame",
         "quash",
-        "squelch"
+        "squelch",
+        "rein",
+        "bridle"
       ]
     },
     {
