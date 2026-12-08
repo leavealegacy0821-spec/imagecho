@@ -1,0 +1,89 @@
+{
+  "word": "cryptic",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈkrɪptɪk/",
+  "core_image": {
+    "text": "本当の意味を、地下にかくしたことば",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"70\" y2=\"58\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"94\"/><rect x=\"90\" y=\"30\" width=\"70\" height=\"40\"/><line x1=\"100\" y1=\"44\" x2=\"110\" y2=\"44\"/><line x1=\"116\" y1=\"44\" x2=\"124\" y2=\"56\"/><circle cx=\"140\" cy=\"50\" r=\"5\"/><line x1=\"98\" y1=\"62\" x2=\"150\" y2=\"62\"/><rect x=\"150\" y=\"108\" width=\"40\" height=\"32\"/><line x1=\"125\" y1=\"72\" x2=\"168\" y2=\"106\" stroke-dasharray=\"5 5\"/><polyline points=\"164.9,98.6 168,106 160.1,104.7\"/></g><text x=\"200\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かくれた意味</text></svg>"
+  },
+  "etymology": "ギリシャ語 kryptos(かくされた:crypt=地下室、cryptography=暗号と同じ)→ 意味がかくされた → (ことば・メッセージが)なぞめいた・意味のわかりにくい",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "having a meaning that is hidden or not easy to understand."
+    }
+  ],
+  "cautions": [
+    "対象はおもに「ことば・メッセージ・メモ・返事」:a cryptic message / a cryptic remark",
+    "わざと意味をぼかしている感じがある(謎かけ・暗号のような)",
+    "vague=ぼんやりはっきりしない/ambiguous=2通りに取れる/cryptic=意味がかくされていて解読が要る/enigmatic=人・表情がなぞめいている"
+  ],
+  "patterns": [
+    {
+      "form": "a cryptic message / note",
+      "meaning": "なぞめいた伝言・メモ"
+    },
+    {
+      "form": "a cryptic remark / reply",
+      "meaning": "意味のわかりにくい発言・返事"
+    },
+    {
+      "form": "cryptically",
+      "meaning": "副 なぞめかして"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "メッセージ",
+      "en": "She left a cryptic message on my desk: \"Look under the stairs.\"",
+      "ja": "彼女は私の机に「階段の下を見て」というなぞめいた伝言を残した。"
+    },
+    {
+      "source": "original",
+      "label": "返事",
+      "en": "When I asked about his plans, he gave only a cryptic reply.",
+      "ja": "計画について尋ねると、彼はなぞめいた返事をしただけだった。"
+    },
+    {
+      "source": "original",
+      "label": "発言",
+      "en": "The minister made a cryptic remark about a possible election.",
+      "ja": "大臣は選挙の可能性について意味深な発言をした。"
+    },
+    {
+      "source": "original",
+      "label": "手がかり",
+      "en": "The detective studied the cryptic notes left by the victim.",
+      "ja": "刑事は被害者が残した暗号のようなメモを調べた。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "\"You’ll find out soon,\" he said cryptically.",
+      "ja": "「すぐにわかるさ」と彼はなぞめかして言った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "His answer was not vague; it was cryptic, as if it hid a secret.",
+      "ja": "彼の答えはあいまいなのではなく、秘密をかくしているかのようになぞめいていた。"
+    }
+  ],
+  "check_points": [
+    "crypt(地下室)から「意味がかくされた」が出せるか",
+    "vague・ambiguous とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文・長文に出る。mysterious / puzzling との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3843
+    }
+  ]
+}

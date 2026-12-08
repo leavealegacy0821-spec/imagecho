@@ -1,0 +1,93 @@
+{
+  "word": "legible",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈledʒəbl/",
+  "core_image": {
+    "text": "書かれた文字が、目で読み取れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"40\" width=\"80\" height=\"80\"/><line x1=\"42\" y1=\"60\" x2=\"98\" y2=\"60\"/><line x1=\"42\" y1=\"78\" x2=\"98\" y2=\"78\"/><line x1=\"42\" y1=\"96\" x2=\"86\" y2=\"96\"/><rect x=\"130\" y=\"40\" width=\"80\" height=\"80\"/><path d=\"M140 62 Q150 52 158 64 T176 60 T200 66\"/><path d=\"M140 84 Q154 96 162 80 T184 88 T200 82\"/></g><text x=\"70\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">読める</text><text x=\"170\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">読めない</text></svg>"
+  },
+  "etymology": "ラテン語 legere(読む:lecture・legend と同じ)+ -ible(〜できる)→ 読むことができる → (字・印刷が)読みやすい・判読できる",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of writing or print) clear enough to be read."
+    }
+  ],
+  "cautions": [
+    "対象は「文字・筆跡・印刷」だけ。内容がわかるかではなく、字が読めるか",
+    "否定 illegible=(字が汚くて)読めない(un- ではなく il-)",
+    "legible=字そのものが読める/readable=読める・(内容が)読んでおもしろい/intelligible=意味が理解できる"
+  ],
+  "patterns": [
+    {
+      "form": "legible handwriting",
+      "meaning": "読みやすい字"
+    },
+    {
+      "form": "barely legible",
+      "meaning": "かろうじて読める"
+    },
+    {
+      "form": "illegible",
+      "meaning": "(字が)読めない"
+    },
+    {
+      "form": "clearly legible",
+      "meaning": "はっきり読める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "筆跡",
+      "en": "Please write your name in legible handwriting.",
+      "ja": "読みやすい字で名前を書いてください。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "The doctor’s note was almost illegible.",
+      "ja": "医者のメモはほとんど読めなかった。"
+    },
+    {
+      "source": "original",
+      "label": "古いもの",
+      "en": "The words on the old stone were barely legible.",
+      "ja": "古い石に刻まれた文字はかろうじて読めた。"
+    },
+    {
+      "source": "original",
+      "label": "印刷",
+      "en": "The sign is clearly legible from a distance.",
+      "ja": "その看板は遠くからでもはっきり読める。"
+    },
+    {
+      "source": "original",
+      "label": "試験",
+      "en": "Answers that are not legible will not be marked.",
+      "ja": "読めない答えは採点されない。"
+    },
+    {
+      "source": "original",
+      "label": "intelligible との対比",
+      "en": "His letter was legible, but its meaning was not intelligible.",
+      "ja": "彼の手紙は字は読めたが、意味はわからなかった。"
+    }
+  ],
+  "check_points": [
+    "legible と intelligible のちがい(字/意味)が言えるか",
+    "否定が illegible になることを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "語彙問題で readable / intelligible との区別、否定形 illegible が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3840
+    }
+  ]
+}

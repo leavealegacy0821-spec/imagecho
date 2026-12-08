@@ -1,0 +1,94 @@
+{
+  "word": "opaque",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/oʊˈpeɪk/",
+  "core_image": {
+    "text": "光を通さず、向こうが見えない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"72\" x2=\"58\" y2=\"60\"/><line x1=\"40\" y1=\"72\" x2=\"28\" y2=\"94\"/><line x1=\"66\" y1=\"60\" x2=\"110\" y2=\"60\"/><polyline points=\"103,56.2 110,60 103,63.8\"/><rect x=\"116\" y=\"30\" width=\"20\" height=\"110\"/><line x1=\"116\" y1=\"50\" x2=\"136\" y2=\"70\"/><line x1=\"116\" y1=\"80\" x2=\"136\" y2=\"100\"/><line x1=\"116\" y1=\"110\" x2=\"136\" y2=\"130\"/><circle cx=\"190\" cy=\"80\" r=\"12\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見えない</text></svg>"
+  },
+  "etymology": "ラテン語 opacus(かげになった・暗い)→ 光を通さない・不透明な → (説明・文章・しくみが)中が見えない・わかりにくい",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not letting light through; difficult to understand."
+    }
+  ],
+  "cautions": [
+    "もとは物理的に「不透明な」(⇔ transparent=透明な)。opaque glass=くもりガラス",
+    "比ゆで「(文章・制度が)わかりにくい・不透明な」:The process is opaque.",
+    "transparent ⇔ opaque の対(とくに制度・手続きの「透明性」の話で)",
+    "obscure=暗くてぼんやりわかりにくい/opaque=光を通さず中がまったく見えない/murky=濁っていて見通せない(悪いことを隠していそう)"
+  ],
+  "patterns": [
+    {
+      "form": "opaque glass / plastic",
+      "meaning": "不透明なガラス・プラスチック"
+    },
+    {
+      "form": "an opaque process / system",
+      "meaning": "不透明な手続き・しくみ"
+    },
+    {
+      "form": "be opaque to A",
+      "meaning": "Aにとってわかりにくい"
+    },
+    {
+      "form": "opacity",
+      "meaning": "名 不透明さ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "物",
+      "en": "The bathroom window is made of opaque glass.",
+      "ja": "浴室の窓はくもりガラスでできている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Water is transparent, but milk is opaque.",
+      "ja": "水は透明だが、牛乳は不透明だ。"
+    },
+    {
+      "source": "original",
+      "label": "手続き",
+      "en": "Critics say the selection process is opaque.",
+      "ja": "選考の手続きが不透明だと批判する人がいる。"
+    },
+    {
+      "source": "original",
+      "label": "文章",
+      "en": "The legal language in the contract was opaque to most people.",
+      "ja": "契約書の法律用語はたいていの人にはわかりにくかった。"
+    },
+    {
+      "source": "original",
+      "label": "意図",
+      "en": "His reasons for leaving remain opaque.",
+      "ja": "彼が辞めた理由ははっきりしないままだ。"
+    },
+    {
+      "source": "original",
+      "label": "容器",
+      "en": "Store the medicine in an opaque bottle to keep out light.",
+      "ja": "光が入らないよう、薬は不透明なびんに保管すること。"
+    }
+  ],
+  "check_points": [
+    "transparent との対で「透明性」の話がわかるか",
+    "物理と比ゆ(わかりにくい)の2つが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論で「制度の不透明さ」の文脈に出る。transparent の反対語として問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3845
+    }
+  ]
+}
