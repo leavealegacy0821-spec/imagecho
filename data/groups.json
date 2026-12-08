@@ -719,7 +719,7 @@
     },
     {
       "title": "使い分け:心を乱す・怒らせる",
-      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up) ／ agitate=中身を激しくかき回してそわそわさせる(get agitated) ／ perturb=心の平静をすっかり乱して不安にする(unperturbed=平然と) ／ unsettle=足もとをぐらつかせて、なんとなく落ちつかなくする ／ faze=ひるませる(ふつう否定で:Nothing fazes her.)",
+      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up) ／ agitate=中身を激しくかき回してそわそわさせる(get agitated) ／ perturb=心の平静をすっかり乱して不安にする(unperturbed=平然と) ／ unsettle=足もとをぐらつかせて、なんとなく落ちつかなくする ／ faze=ひるませる(ふつう否定で:Nothing fazes her.) ／ incense=お香に火をつけるように怒りを燃え上がらせる(be incensed at) ／ nettle=イラクサのとげのように一言がちくっと刺さっていらっとさせる",
       "words": [
         "bother",
         "disturb",
@@ -741,7 +741,9 @@
         "agitate",
         "perturb",
         "unsettle",
-        "faze"
+        "faze",
+        "incense",
+        "nettle"
       ]
     },
     {
@@ -4869,14 +4871,28 @@
     },
     {
       "title": "使い分け:怒っている",
-      "note": "angry=むかっとして怒っている(with 人 ／ about 事) ／ furious=かんかんに激怒 ／ mad=(米口語)頭に血がのぼった・(mad about)夢中 ／ indignant=不公平にむっとする正義のいきどおり ／ seethe=怒りを内にこめて腹の中でぐらぐら煮えたつ ／ fume=怒りが煙のように外へもれてぷんぷん(fumes=排気ガス)",
+      "note": "angry=むかっとして怒っている(with 人 ／ about 事) ／ furious=かんかんに激怒 ／ mad=(米口語)頭に血がのぼった・(mad about)夢中 ／ indignant=不公平にむっとする正義のいきどおり ／ seethe=怒りを内にこめて腹の中でぐらぐら煮えたつ ／ fume=怒りが煙のように外へもれてぷんぷん(fumes=排気ガス) ／ irate=頭から湯気を立て、扱いに怒って文句をぶつける(an irate customer) ／ livid=顔色が青黒く変わるほどの激怒 ／ bristle=毛を逆立てるように、言われた瞬間むっと身構える(bristle at)",
       "words": [
         "angry",
         "furious",
         "mad",
         "indignant",
         "seethe",
-        "fume"
+        "fume",
+        "irate",
+        "livid",
+        "bristle"
+      ]
+    },
+    {
+      "title": "使い分け:不機嫌・不満な",
+      "note": "grumpy=頭に黒雲をのせてぶつぶつ不機嫌(口語) ／ sullen=黙りこんでふてくされ、不機嫌を顔に出す ／ surly=そっぽを向いてぶっきらぼう・無愛想(相手に失礼) ／ petulant=思いどおりにならず子どもっぽくすねる ／ disgruntled=待遇などへの不満がたまってぶうぶう言う(disgruntled employees)",
+      "words": [
+        "grumpy",
+        "sullen",
+        "surly",
+        "petulant",
+        "disgruntled"
       ]
     },
     {
@@ -5856,9 +5872,10 @@
         "grudge",
         "malice",
         "resent",
-        "resentment"
+        "resentment",
+        "spite"
       ],
-      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A)"
+      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A) ／ spite=相手を困らせたくて放つ小さな意地悪(out of spite／in spite of=にもかかわらず)"
     },
     {
       "title": "使い分け:同情・思いやり",
