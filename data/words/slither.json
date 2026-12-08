@@ -1,0 +1,93 @@
+{
+  "word": "slither",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈslɪðər/",
+  "core_image": {
+    "text": "体をくねらせて、地面をすべるように進む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30,130 Q55,110 80,130 T130,130 T180,130\"/><ellipse cx=\"190\" cy=\"128\" rx=\"10\" ry=\"6\"/><polyline points=\"200,128 210,126 214,122\"/><polyline points=\"210,126 214,130\"/><line x1=\"60\" y1=\"96\" x2=\"150\" y2=\"96\"/><polyline points=\"143,92.2 150,96 143,99.8\"/></g><text x=\"105\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">にょろにょろ</text></svg>"
+  },
+  "etymology": "slide(すべる)と同じ流れの語 + -er(くり返し)→ 何度もすべるように動く → (ヘビのように)くねくねと地をはって進む → ずるずるすべり落ちる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move smoothly along the ground by twisting the body, like a snake; to slide unsteadily."
+    }
+  ],
+  "cautions": [
+    "自動詞:slither across / along / into / away+場所(ヘビ・トカゲ・人が地面をはう)",
+    "人が泥や氷の上を「ずるっとすべる」にも:slither down the slope",
+    "slither=体をくねらせ地面をすべる/crawl=手とひざ・足で地をはう/creep=音を立てずそろそろしのび寄る/slide=なめらかにすーっとすべる",
+    "slippery(すべりやすい)・slide と同じ「すべる」の仲間と覚える"
+  ],
+  "patterns": [
+    {
+      "form": "slither across / along A",
+      "meaning": "Aをくねくねはって進む"
+    },
+    {
+      "form": "slither away",
+      "meaning": "にょろにょろ逃げていく"
+    },
+    {
+      "form": "slither down A",
+      "meaning": "Aをずるずるすべり下りる"
+    },
+    {
+      "form": "slither into A",
+      "meaning": "Aへにょろりと入りこむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ヘビ",
+      "en": "A snake slithered across the path in front of us.",
+      "ja": "1匹のヘビが私たちの前の小道をにょろにょろと横切った。"
+    },
+    {
+      "source": "original",
+      "label": "逃げる",
+      "en": "The lizard slithered away under a rock.",
+      "ja": "トカゲは岩の下へにょろりと逃げていった。"
+    },
+    {
+      "source": "original",
+      "label": "入りこむ",
+      "en": "The eel slithered back into the water.",
+      "ja": "ウナギはぬるりと水の中に戻っていった。"
+    },
+    {
+      "source": "original",
+      "label": "人がすべる",
+      "en": "We slithered down the muddy slope to the river.",
+      "ja": "私たちはぬかるんだ坂を川までずるずるすべり下りた。"
+    },
+    {
+      "source": "original",
+      "label": "物",
+      "en": "The wet fish slithered out of his hands.",
+      "ja": "ぬれた魚が彼の手からぬるっとすべり落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The baby crawled on the floor, while the snake slithered without legs.",
+      "ja": "赤ちゃんは床をはい、ヘビは足もなくにょろにょろ進んだ。"
+    }
+  ],
+  "check_points": [
+    "crawl・creep とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語・自然の文章で動物の動きを表す。crawl / creep との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3870
+    }
+  ]
+}
