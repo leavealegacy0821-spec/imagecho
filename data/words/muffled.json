@@ -1,0 +1,94 @@
+{
+  "word": "muffled",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈmʌfld/",
+  "core_image": {
+    "text": "布や壁にくるまれて、こもってにぶい音",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"30\" y2=\"104\"/><line x1=\"40\" y1=\"74\" x2=\"52\" y2=\"102\"/><path d=\"M56,48 Q64,56 56,64\"/><path d=\"M66,42 Q78,56 66,70\"/><rect x=\"100\" y=\"20\" width=\"24\" height=\"120\"/><path d=\"M140,50 Q146,56 140,62\" stroke-dasharray=\"3 4\"/><path d=\"M152,46 Q160,56 152,66\" stroke-dasharray=\"3 4\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"74\" x2=\"190\" y2=\"104\"/><line x1=\"200\" y1=\"74\" x2=\"212\" y2=\"102\"/></g><text x=\"164\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こもる</text><text x=\"170\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かすかに</text></svg>"
+  },
+  "etymology": "muffle(布でくるむ・覆う)の過去分詞 ← 古フランス語 moufle(手袋・ミトン)→ 包まれて音が弱まった → ①(音・声が)こもった・くぐもった・弱められた ②(人・物が)くるまれた",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of a sound) quiet and not clear because something is covering it or in the way."
+    }
+  ],
+  "cautions": [
+    "「壁ごし・布ごし・マスクごし」の音:muffled voices / sounds",
+    "quiet=静かな(広い)/muffled=何かに覆われて、こもってはっきりしない",
+    "動詞 muffle=(音を)消す・弱める/muffler=マフラー(首巻き・消音器)",
+    "faint=かすかな(遠い・弱い)/muffled=さえぎられてこもる(近くても)"
+  ],
+  "patterns": [
+    {
+      "form": "muffled voices / sounds",
+      "meaning": "くぐもった声・こもった音"
+    },
+    {
+      "form": "a muffled scream / cry",
+      "meaning": "押し殺したような悲鳴"
+    },
+    {
+      "form": "muffle the sound",
+      "meaning": "音を弱める・消す"
+    },
+    {
+      "form": "be muffled up in ~",
+      "meaning": "〜にくるまっている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "壁ごし",
+      "en": "I heard muffled voices from the next room.",
+      "ja": "となりの部屋からくぐもった声が聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "悲鳴",
+      "en": "There was a muffled scream behind the door.",
+      "ja": "ドアの向こうで押し殺したような悲鳴がした。"
+    },
+    {
+      "source": "original",
+      "label": "マスク",
+      "en": "His answer was muffled by his mask.",
+      "ja": "彼の答えはマスクでこもって聞きとりにくかった。"
+    },
+    {
+      "source": "original",
+      "label": "雪",
+      "en": "The snow made all the sounds of the city muffled.",
+      "ja": "雪で町の音がすべてくぐもった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "She muffled her laughter with her hand.",
+      "ja": "彼女は手で口を押さえて笑い声を押し殺した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The music was not faint—it was loud but muffled by the wall.",
+      "ja": "音楽はかすかなのではなく、大きいのに壁でこもっていたのだ。"
+    }
+  ],
+  "check_points": [
+    "muffled voices を訳せるか",
+    "faint とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の音の描写に頻出。dull / indistinct / stifled との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4056
+    }
+  ]
+}

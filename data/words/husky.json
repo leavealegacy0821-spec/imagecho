@@ -1,0 +1,98 @@
+{
+  "word": "husky",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈhʌski/",
+  "core_image": {
+    "text": "少しかすれた、低くて深みのある声",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"40\" y2=\"104\"/><line x1=\"50\" y1=\"74\" x2=\"62\" y2=\"102\"/><path d=\"M68,56 Q80,46 92,56 T116,56 T140,56 T164,56\"/><line x1=\"96\" y1=\"66\" x2=\"100\" y2=\"68\"/><line x1=\"122\" y1=\"66\" x2=\"126\" y2=\"68\"/><line x1=\"148\" y1=\"66\" x2=\"152\" y2=\"68\"/></g><text x=\"120\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">低くかすれる</text><text x=\"150\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">深みのある声</text></svg>"
+  },
+  "etymology": "husk(穀物の殻・皮)+ -y → 殻がこすれるような、乾いて少しかすれた → ①(声が)低くかすれた・ハスキーな ②(人が)がっしりした・たくましい ※犬のハスキー(Husky)とは別の語",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of a voice) deep and slightly rough, often in an attractive way."
+    },
+    {
+      "pos": "形容詞",
+      "text": "(of a person) big and strong."
+    }
+  ],
+  "cautions": [
+    "日本語の「ハスキー」と同じく、低くかすれて「魅力的・色っぽい」のがふつう",
+    "hoarse=のどを痛めたガラガラ声(不調)/husky=もともとの声の味わい(魅力)",
+    "かぜで一時的に husky になることもある:Her voice was husky with emotion.(感情で声がかすれた)",
+    "人について「がっしりした体格の」の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "a husky voice",
+      "meaning": "ハスキーな声"
+    },
+    {
+      "form": "be husky with emotion",
+      "meaning": "感情がこみあげて声がかすれる"
+    },
+    {
+      "form": "in a husky whisper",
+      "meaning": "かすれたささやき声で"
+    },
+    {
+      "form": "a husky young man",
+      "meaning": "がっしりした若者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "声",
+      "en": "The singer is famous for her husky voice.",
+      "ja": "その歌手はハスキーな声で有名だ。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "His voice was husky with emotion as he thanked his parents.",
+      "ja": "両親に感謝するとき、彼の声は感情でかすれていた。"
+    },
+    {
+      "source": "original",
+      "label": "ささやき",
+      "en": "\"I missed you,\" she said in a husky whisper.",
+      "ja": "「会いたかった」と彼女はかすれたささやき声で言った。"
+    },
+    {
+      "source": "original",
+      "label": "かぜ",
+      "en": "My voice is still a little husky from the cold.",
+      "ja": "かぜで声がまだ少しかすれている。"
+    },
+    {
+      "source": "original",
+      "label": "体格",
+      "en": "Two husky men carried the piano upstairs.",
+      "ja": "がっしりした男二人がピアノを2階へ運んだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A husky voice can be charming; a hoarse voice usually means a sore throat.",
+      "ja": "ハスキーな声は魅力になりうるが、かれた声はたいていのどを痛めているということだ。"
+    }
+  ],
+  "check_points": [
+    "be husky with emotion を訳せるか",
+    "hoarse とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の人物描写に出る。throaty / gravelly / hoarse との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4049
+    }
+  ]
+}
