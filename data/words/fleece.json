@@ -1,0 +1,99 @@
+{
+  "word": "fleece",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/fliːs/",
+  "core_image": {
+    "text": "羊の毛を根こそぎ刈るように、客から金を巻き上げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"94\"/><line x1=\"60\" y1=\"74\" x2=\"92\" y2=\"80\"/><line x1=\"90\" y1=\"74\" x2=\"100\" y2=\"86\"/><line x1=\"100\" y1=\"74\" x2=\"90\" y2=\"86\"/><ellipse cx=\"150\" cy=\"108\" rx=\"30\" ry=\"16\"/><circle cx=\"114\" cy=\"100\" r=\"9\"/><line x1=\"132\" y1=\"120\" x2=\"132\" y2=\"140\"/><line x1=\"144\" y1=\"124\" x2=\"144\" y2=\"140\"/><line x1=\"158\" y1=\"124\" x2=\"158\" y2=\"140\"/><line x1=\"170\" y1=\"120\" x2=\"170\" y2=\"140\"/><circle cx=\"112\" cy=\"54\" r=\"5\"/><circle cx=\"124\" cy=\"46\" r=\"5\"/><line x1=\"130\" y1=\"82\" x2=\"104\" y2=\"72\"/><polyline points=\"109.2,78.1 104,72 111.9,70.9\"/></g><text x=\"178\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">毛を刈り取る</text><text x=\"205\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">巻き上げる</text></svg>"
+  },
+  "etymology": "古英語 flēos「羊毛」→ ①(名詞)羊の毛・フリース(毛布のような生地) → 羊の毛をすっかり刈り取る → ②(動詞)人から法外な金を巻き上げる・ぼったくる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to charge someone too much money or take their money by tricking them."
+    },
+    {
+      "pos": "名詞",
+      "text": "the wool coat of a sheep; a soft warm fabric or jacket."
+    }
+  ],
+  "cautions": [
+    "fleece A (of B)=Aから(Bを)巻き上げる(of が狙われる。rob A of B と同じ形)",
+    "受け身 be fleeced=ぼったくられる",
+    "swindle=うそでだまし取る(詐欺)/fleece=高すぎる値段などで金をしぼり取る",
+    "名詞 fleece=羊毛・フリース(上着)の意味も多い"
+  ],
+  "patterns": [
+    {
+      "form": "fleece A",
+      "meaning": "Aから金を巻き上げる"
+    },
+    {
+      "form": "fleece A of B",
+      "meaning": "AからBを巻き上げる"
+    },
+    {
+      "form": "be fleeced",
+      "meaning": "ぼったくられる"
+    },
+    {
+      "form": "a fleece jacket",
+      "meaning": "フリースの上着"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The taxi driver fleeced the tourists by taking a long way around.",
+      "ja": "そのタクシー運転手は遠回りをして観光客からぼったくった。"
+    },
+    {
+      "source": "original",
+      "label": "of",
+      "en": "The con man fleeced the old couple of their savings.",
+      "ja": "その詐欺師は老夫婦から貯金を巻き上げた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "We were fleeced at that restaurant — a cup of coffee cost 2,000 yen!",
+      "ja": "あのレストランでぼったくられた。コーヒー1杯が2000円だった!"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The farmer sold the fleece of his sheep at the market.",
+      "ja": "農場主は羊の毛を市場で売った。"
+    },
+    {
+      "source": "original",
+      "label": "上着",
+      "en": "I wore a warm fleece on the mountain.",
+      "ja": "山では暖かいフリースを着た。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A swindler uses lies; a business that fleeces you may just charge far too much.",
+      "ja": "swindle する人はうそを使うが、fleece する店はただ法外な値段をつけるだけのこともある。"
+    }
+  ],
+  "check_points": [
+    "fleece A of B を訳せるか",
+    "名詞(羊毛・フリース)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "fleece A (of B) / be fleeced が長文に出る。overcharge / cheat / rip off との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3983
+    }
+  ]
+}

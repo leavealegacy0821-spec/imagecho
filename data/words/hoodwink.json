@@ -1,0 +1,90 @@
+{
+  "word": "hoodwink",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈhʊdwɪŋk/",
+  "core_image": {
+    "text": "相手にフードをかぶせ、目を見えなくしてだます",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"94\"/><line x1=\"60\" y1=\"74\" x2=\"86\" y2=\"70\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><path d=\"M136 58 Q136 34 150 34 Q164 34 164 58\"/><line x1=\"140\" y1=\"52\" x2=\"160\" y2=\"52\"/><line x1=\"162\" y1=\"52\" x2=\"172\" y2=\"60\"/><line x1=\"150\" y1=\"74\" x2=\"136\" y2=\"92\"/><line x1=\"150\" y1=\"74\" x2=\"164\" y2=\"92\"/><line x1=\"92\" y1=\"64\" x2=\"128\" y2=\"54\" stroke-dasharray=\"5 5\"/><polyline points=\"120.2,52.2 128,54 122.3,59.6\"/></g><text x=\"200\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">目かくし</text><text x=\"96\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">だます</text></svg>"
+  },
+  "etymology": "hood(頭巾・フード)+ wink(目を閉じる)→ 頭巾で相手の目をふさぐ → 真実を見えなくしてだます・かつぐ(hoodwink A into doing)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to trick or deceive someone, especially by hiding the truth from them."
+    }
+  ],
+  "cautions": [
+    "hoodwink A into doing=Aをだまして〜させる(into doing が狙われる)",
+    "受け身 be hoodwinked (by A)=(Aに)まんまとだまされる",
+    "dupe=信じやすい人を利用する/hoodwink=真実を隠して見えなくする",
+    "deceive よりくだけた語で、「まんまと」「ころっと」の感じ"
+  ],
+  "patterns": [
+    {
+      "form": "hoodwink A",
+      "meaning": "Aをだます"
+    },
+    {
+      "form": "hoodwink A into doing",
+      "meaning": "Aをだまして〜させる"
+    },
+    {
+      "form": "be hoodwinked by A",
+      "meaning": "Aにまんまとだまされる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The salesman hoodwinked the old man into signing the contract.",
+      "ja": "そのセールスマンは老人をだまして契約書に署名させた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Many voters felt they had been hoodwinked by the politician.",
+      "ja": "多くの有権者は、その政治家にまんまとだまされたと感じた。"
+    },
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "Don't let advertisements hoodwink you.",
+      "ja": "広告にだまされてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "真実",
+      "en": "The company tried to hoodwink the public about the safety of its product.",
+      "ja": "その会社は製品の安全性について世間の目をごまかそうとした。"
+    },
+    {
+      "source": "original",
+      "label": "会話",
+      "en": "You can't hoodwink me — I know what really happened.",
+      "ja": "ぼくはだまされないよ。本当は何があったか知っているんだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A dupe believes too easily; a hoodwinked person simply cannot see the truth.",
+      "ja": "dupe は信じやすすぎる人で、hoodwink された人はそもそも真実が見えていない。"
+    }
+  ],
+  "check_points": [
+    "hoodwink A into doing を訳せるか",
+    "語の成り立ち(hood + wink)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "hoodwink A into doing / be hoodwinked が長文に出る。deceive / trick / fool との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3982
+    }
+  ]
+}
