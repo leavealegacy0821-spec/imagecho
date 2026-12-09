@@ -1,0 +1,102 @@
+{
+  "word": "doctrine",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈdɑːktrɪn/",
+  "core_image": {
+    "text": "組織が「これを教える」と定めた考えのまとまり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"45\" y1=\"74\" x2=\"82\" y2=\"58\"/><line x1=\"45\" y1=\"74\" x2=\"60\" y2=\"94\"/><rect x=\"85\" y=\"34\" width=\"70\" height=\"46\"/><line x1=\"95\" y1=\"46\" x2=\"145\" y2=\"46\"/><line x1=\"95\" y1=\"57\" x2=\"145\" y2=\"57\"/><line x1=\"95\" y1=\"68\" x2=\"135\" y2=\"68\"/><circle cx=\"182\" cy=\"102\" r=\"7\"/><line x1=\"182\" y1=\"109\" x2=\"182\" y2=\"140\"/><circle cx=\"212\" cy=\"102\" r=\"7\"/><line x1=\"212\" y1=\"109\" x2=\"212\" y2=\"140\"/><line x1=\"158\" y1=\"70\" x2=\"178\" y2=\"88\"/><polyline points=\"175.3,80.5 178,88 170.2,86.2\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">教えのまとまり</text><text x=\"197\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">学ぶ</text></svg>"
+  },
+  "etymology": "doc(教える)+ -trine(〜するもの)→ 教えられる内容 → ①(宗教・政党などの)教義・主義 ②(国の外交・軍事の)基本方針・ドクトリン ③(法の)原則・法理 ※doctor(教える人=博士)/ document / docile と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a set of beliefs or principles taught by a religion, political party, or other group."
+    },
+    {
+      "pos": "名詞",
+      "text": "a statement of official government policy, especially in foreign affairs."
+    }
+  ],
+  "cautions": [
+    "dogma=疑うことを許さない教え(けなす語)/doctrine=組織が教える考えの体系(中立)",
+    "数えられる(a doctrine / doctrines)が、教義全体を指すときは数えない(church doctrine)",
+    "外交の基本方針:the Monroe Doctrine(モンロー主義)",
+    "形容詞 doctrinal=教義上の/doctrinaire=理論一点張りの(けなす)"
+  ],
+  "patterns": [
+    {
+      "form": "religious doctrine",
+      "meaning": "宗教の教義"
+    },
+    {
+      "form": "the doctrine of A",
+      "meaning": "Aという主義・教え"
+    },
+    {
+      "form": "a military doctrine",
+      "meaning": "軍事上の基本方針"
+    },
+    {
+      "form": "the Monroe Doctrine",
+      "meaning": "モンロー主義"
+    },
+    {
+      "form": "doctrinal differences",
+      "meaning": "教義上の違い"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "宗教",
+      "en": "The church teaches the doctrine of forgiveness.",
+      "ja": "その教会は許しの教えを説いている。"
+    },
+    {
+      "source": "original",
+      "label": "政党",
+      "en": "The party has abandoned its old economic doctrine.",
+      "ja": "その党は古い経済政策の主義を捨てた。"
+    },
+    {
+      "source": "original",
+      "label": "外交",
+      "en": "The Monroe Doctrine warned European countries not to interfere in the Americas.",
+      "ja": "モンロー主義はヨーロッパ諸国に南北アメリカへ干渉しないよう警告した。"
+    },
+    {
+      "source": "original",
+      "label": "軍事",
+      "en": "The army changed its doctrine after the war.",
+      "ja": "その軍は戦争のあと基本方針を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The two groups split over doctrinal differences.",
+      "ja": "2つのグループは教義上の違いで分裂した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A doctrine can be discussed and taught; a dogma must simply be accepted.",
+      "ja": "doctrine は論じたり教えたりできるが、dogma はただ受け入れるしかない。"
+    }
+  ],
+  "check_points": [
+    "doctrine を「教義・主義」と訳せるか",
+    "dogma とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "宗教・政治・歴史の長文に出る。principle / teaching / creed との言いかえ。the Monroe Doctrine は世界史でも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 3998
+    }
+  ]
+}

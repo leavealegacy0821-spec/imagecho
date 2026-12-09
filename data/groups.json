@@ -3091,7 +3091,7 @@
     },
     {
       "title": "使い分け:考え・説",
-      "note": "idea=頭にぱっと浮かんだ考え(広い) ／ thought=思いめぐらしたひとつの考え・配慮 ／ concept=例をまとめた抽象的な概念 ／ notion=ぼんやりいだく考え・思いこみ ／ opinion=自分にはこう見えるという意見(⇔fact) ／ theory=筋道立てた理論・説 ／ hypothesis=確かめる前の仮説 ／ assumption=確かめずに当然とした前提",
+      "note": "idea=頭にぱっと浮かんだ考え(広い) ／ thought=思いめぐらしたひとつの考え・配慮 ／ concept=例をまとめた抽象的な概念 ／ notion=ぼんやりいだく考え・思いこみ ／ opinion=自分にはこう見えるという意見(⇔fact) ／ theory=筋道立てた理論・説 ／ hypothesis=確かめる前の仮説 ／ assumption=確かめずに当然とした前提 ／ premise=議論を組み立てる前にわざと先に置く土台(on the premise that ~。premises=敷地) ／ axiom=証明しなくてもだれもが正しいと認める出発点(公理。axiomatic=自明の)",
       "words": [
         "idea",
         "thought",
@@ -3100,7 +3100,29 @@
         "opinion",
         "theory",
         "hypothesis",
-        "assumption"
+        "assumption",
+        "premise",
+        "axiom"
+      ]
+    },
+    {
+      "title": "使い分け:教義・信条",
+      "note": "doctrine=組織が「これを教える」と定めた考えのまとまり(中立。外交の基本方針も) ／ dogma=上から固められ疑うことを許されない教え(けなす。dogmatic=独断的な) ／ creed=「私は信じる」と言い表した生き方の土台全体(regardless of race or creed) ／ tenet=その考えをささえる柱の1本=1か条(a basic tenet of A) ／ ideology=世の中をその色に見せる政治・社会の「考えのめがね」(ideal=理想 とちがう)",
+      "words": [
+        "doctrine",
+        "dogma",
+        "creed",
+        "tenet",
+        "ideology"
+      ]
+    },
+    {
+      "title": "使い分け:格言・決まり文句",
+      "note": "proverb=人々の口から口へ伝わった昔の知恵の一言(たとえが多い。the proverbial ~) ／ maxim=行いのいちばん大事な決まりを短く言った指針(処世訓・鉄則) ／ platitude=正しいけれど平べったい、言い古されて中身のない一言(けなす。cliché は言い回しが古い)",
+      "words": [
+        "proverb",
+        "maxim",
+        "platitude"
       ]
     },
     {

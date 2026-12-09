@@ -1,0 +1,107 @@
+{
+  "word": "premise",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈpremɪs/",
+  "core_image": {
+    "text": "話を組み立てる前に「先に置いておく」土台",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"118\" width=\"120\" height=\"22\"/><rect x=\"80\" y=\"96\" width=\"80\" height=\"22\"/><rect x=\"100\" y=\"74\" width=\"40\" height=\"22\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"34\"/><polyline points=\"116.2,41 120,34 123.8,41\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結論</text><text x=\"208\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">前提</text></svg>"
+  },
+  "etymology": "pre(前に)+ mittere(送る・置く)→ 前に置かれたもの → ①(議論・推論の)前提 ②premises=(土地と建物の)敷地・構内(証書のはじめに置かれた物件の記述から) → be premised on A=Aを前提とする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an idea or statement that you accept as true and use as the basis for an argument or plan."
+    },
+    {
+      "pos": "名詞",
+      "text": "premises: the buildings and land that a business or organization uses."
+    },
+    {
+      "pos": "動詞",
+      "text": "(be premised on) to be based on a particular idea or belief."
+    }
+  ],
+  "cautions": [
+    "複数形 premises=敷地・構内(No smoking on the premises.=構内禁煙)で別の意味になる",
+    "on the premise that ~=〜という前提で(同格の that)",
+    "assumption=確かめずに当然と思うこと/premise=議論を組み立てる出発点としてわざと置く考え",
+    "be premised on A=Aを前提としている(動詞は受け身で使う)"
+  ],
+  "patterns": [
+    {
+      "form": "on the premise that ~",
+      "meaning": "〜という前提で"
+    },
+    {
+      "form": "a basic premise",
+      "meaning": "基本の前提"
+    },
+    {
+      "form": "be premised on A",
+      "meaning": "Aを前提としている"
+    },
+    {
+      "form": "on the premises",
+      "meaning": "敷地内で"
+    },
+    {
+      "form": "a false premise",
+      "meaning": "まちがった前提"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "that",
+      "en": "The plan was based on the premise that prices would keep rising.",
+      "ja": "その計画は物価が上がり続けるという前提に立っていた。"
+    },
+    {
+      "source": "original",
+      "label": "論理",
+      "en": "If the premise is false, the conclusion cannot be trusted.",
+      "ja": "前提がまちがっていれば、結論は信用できない。"
+    },
+    {
+      "source": "original",
+      "label": "敷地",
+      "en": "Smoking is not allowed on the premises.",
+      "ja": "構内では喫煙が禁止されている。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The theory is premised on the idea that people act rationally.",
+      "ja": "その理論は人は合理的に行動するという考えを前提としている。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The basic premise of the film is simple: a boy finds a talking dog.",
+      "ja": "その映画の基本設定は単純だ。少年が話す犬を見つけるのだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "An assumption is often unnoticed; a premise is set down on purpose at the start of an argument.",
+      "ja": "assumption は気づかれないことが多く、premise は議論の初めにわざと置かれる。"
+    }
+  ],
+  "check_points": [
+    "on the premise that ~ を訳せるか",
+    "premises(敷地)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "論理を扱う評論文で頻出。on the premise that の同格 that、premises(敷地)の別の意味が狙われる。assumption / basis / presupposition との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4003
+    }
+  ]
+}
