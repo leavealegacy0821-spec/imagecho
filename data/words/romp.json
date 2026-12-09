@@ -1,0 +1,107 @@
+{
+  "word": "romp",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/rɑːmp/",
+  "core_image": {
+    "text": "どたばた勢いよく暴れ回り、その勢いで楽々と勝つ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"140\"/><polygon points=\"150 60 172 68 150 76\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"176\" y2=\"58\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"58\"/><circle cx=\"40\" cy=\"104\" r=\"7\"/><line x1=\"40\" y1=\"111\" x2=\"40\" y2=\"140\"/><line x1=\"56\" y1=\"120\" x2=\"140\" y2=\"120\" stroke-dasharray=\"5 5\"/><polyline points=\"133,116.2 140,120 133,123.8\"/></g><text x=\"192\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">楽勝</text><text x=\"90\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はるか後ろ</text></svg>"
+  },
+  "etymology": "ramp(後ろ足で立ち上がる・暴れる)の変化 → ①(子ども・動物が)どたばた騒いで遊ぶ ②勢いのまま楽々と進む → romp to victory / romp home=楽勝する ③名詞:どたばた遊び・楽勝・(映画などの)陽気な娯楽作",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to play in a noisy, energetic way."
+    },
+    {
+      "pos": "動詞",
+      "text": "to win easily."
+    },
+    {
+      "pos": "名詞",
+      "text": "a light, funny film or story; an easy victory."
+    }
+  ],
+  "cautions": [
+    "「楽勝する」の意味が狙われる:romp to victory / romp home(楽々と勝つ)",
+    "frolic=軽やかに跳ね回る/romp=どたばた力いっぱい騒ぐ",
+    "名詞 a romp=①楽勝 ②陽気で軽い娯楽作品(a comedy romp)",
+    "romp through A=Aを楽々とこなす(romp through the exam)"
+  ],
+  "patterns": [
+    {
+      "form": "romp around / about",
+      "meaning": "どたばた遊び回る"
+    },
+    {
+      "form": "romp to victory",
+      "meaning": "楽勝する"
+    },
+    {
+      "form": "romp home",
+      "meaning": "楽々と勝つ・ゴールする"
+    },
+    {
+      "form": "romp through A",
+      "meaning": "Aを楽々とこなす"
+    },
+    {
+      "form": "a comedy romp",
+      "meaning": "陽気な喜劇"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "遊ぶ",
+      "en": "The kids romped around the living room with the dog.",
+      "ja": "子どもたちは犬と居間をどたばた走り回った。"
+    },
+    {
+      "source": "original",
+      "label": "楽勝",
+      "en": "Our team romped to victory, winning 7–0.",
+      "ja": "うちのチームは7対0で楽勝した。"
+    },
+    {
+      "source": "original",
+      "label": "home",
+      "en": "The favorite romped home ten lengths ahead.",
+      "ja": "本命馬は10馬身差で楽々とゴールした。"
+    },
+    {
+      "source": "original",
+      "label": "through",
+      "en": "She romped through the math test in twenty minutes.",
+      "ja": "彼女は数学のテストを20分で楽々と終えた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The movie is a fun romp through ancient Rome.",
+      "ja": "その映画は古代ローマを舞台にした楽しい娯楽作だ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Puppies romp and wrestle; lambs frolic and leap.",
+      "ja": "子犬はどたばた取っ組み合って遊び、子羊は軽やかに跳ねる。"
+    }
+  ],
+  "check_points": [
+    "romp to victory を訳せるか",
+    "frolic とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツ記事・物語の長文に出る。win easily / sail through / frolic との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4015
+    }
+  ]
+}

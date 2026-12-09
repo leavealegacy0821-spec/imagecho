@@ -1,0 +1,94 @@
+{
+  "word": "gaffe",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɡæf/",
+  "core_image": {
+    "text": "人前でぽろっと口がすべり、場が凍りつく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"70\" y2=\"62\"/><line x1=\"70\" y1=\"62\" x2=\"64\" y2=\"56\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"96\"/><ellipse cx=\"108\" cy=\"34\" rx=\"26\" ry=\"14\"/><polyline points=\"88 43 74 50 92 46\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"166\" y2=\"62\"/><line x1=\"180\" y1=\"74\" x2=\"194\" y2=\"62\"/></g><text x=\"108\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">失言</text><text x=\"180\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">えっ…</text></svg>"
+  },
+  "etymology": "フランス語 gaffe(船の鉤ざお=ぶきっちょな道具)→ 不器用なふるまい → 社交の場での失言・失態(とくに政治家・有名人の)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an embarrassing mistake, especially something said in public or in a social situation."
+    }
+  ],
+  "cautions": [
+    "「人前での失言・不作法」に限る:make / commit a gaffe",
+    "blunder=判断・行動の大失敗/gaffe=言ってはいけないことを言う気まずい失敗",
+    "政治家の失言:a political gaffe(新聞の定番)",
+    "発音 /ɡæf/。gaff(鉤ざお)と同じ音"
+  ],
+  "patterns": [
+    {
+      "form": "make / commit a gaffe",
+      "meaning": "失言をする"
+    },
+    {
+      "form": "a political / diplomatic gaffe",
+      "meaning": "政治的な・外交上の失言"
+    },
+    {
+      "form": "an embarrassing gaffe",
+      "meaning": "恥ずかしい失言"
+    },
+    {
+      "form": "gaffe-prone",
+      "meaning": "失言の多い"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The minister made a gaffe at the press conference.",
+      "ja": "大臣は記者会見で失言をした。"
+    },
+    {
+      "source": "original",
+      "label": "気まずい",
+      "en": "Calling the host by the wrong name was an embarrassing gaffe.",
+      "ja": "主催者の名前を呼びまちがえたのは恥ずかしい失態だった。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The candidate's gaffe was replayed on TV all week.",
+      "ja": "その候補者の失言は1週間ずっとテレビで流された。"
+    },
+    {
+      "source": "original",
+      "label": "外交",
+      "en": "The joke turned into a diplomatic gaffe.",
+      "ja": "その冗談は外交上の失言になってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "He is so gaffe-prone that his staff write every speech for him.",
+      "ja": "彼は失言が多いので、スタッフがすべての演説を書く。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Losing the documents was a blunder; insulting the guest was a gaffe.",
+      "ja": "書類をなくしたのは blunder、客を侮辱したのは gaffe だ。"
+    }
+  ],
+  "check_points": [
+    "gaffe を「(人前での)失言」と訳せるか",
+    "blunder とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・ニュースの長文に出る。slip of the tongue / faux pas / blunder との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4013
+    }
+  ]
+}

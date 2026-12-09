@@ -1,0 +1,99 @@
+{
+  "word": "frolic",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfrɑːlɪk/",
+  "core_image": {
+    "text": "うれしくて、ぴょんぴょん跳ね回る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"130\" cy=\"40\" r=\"10\"/><line x1=\"130\" y1=\"50\" x2=\"130\" y2=\"94\"/><line x1=\"130\" y1=\"94\" x2=\"120\" y2=\"128\"/><line x1=\"130\" y1=\"94\" x2=\"140\" y2=\"128\"/><line x1=\"130\" y1=\"62\" x2=\"112\" y2=\"42\"/><line x1=\"130\" y1=\"62\" x2=\"148\" y2=\"42\"/><path d=\"M20 138 Q40 104 60 138 Q80 104 100 138\"/><line x1=\"160\" y1=\"120\" x2=\"172\" y2=\"114\"/><line x1=\"160\" y1=\"132\" x2=\"174\" y2=\"132\"/></g><text x=\"190\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">跳ね回る</text><text x=\"60\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぴょん</text></svg>"
+  },
+  "etymology": "オランダ語 vrolijk(陽気な・楽しい)→ 陽気にはしゃぐ → ①(子ども・動物が)跳ね回って遊ぶ ②名詞:はしゃぎ・浮かれ騒ぎ ※過去形は frolicked(k が入る)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to play and move around in a happy, lively way."
+    },
+    {
+      "pos": "名詞",
+      "text": "a happy, lively activity."
+    }
+  ],
+  "cautions": [
+    "過去・ing形は frolicked / frolicking(k を足す。picnic→picnicked と同じ)",
+    "主語は子ども・子犬・子羊など、元気に遊ぶものが多い",
+    "romp=どたばた乱暴に遊ぶ/frolic=軽やかに楽しげに跳ね回る",
+    "名詞 a frolic=はしゃぎ回ること"
+  ],
+  "patterns": [
+    {
+      "form": "frolic in the waves / snow",
+      "meaning": "波間・雪の中ではしゃぐ"
+    },
+    {
+      "form": "frolic about / around",
+      "meaning": "跳ね回る"
+    },
+    {
+      "form": "a frolic in the park",
+      "meaning": "公園でのはしゃぎ回り"
+    },
+    {
+      "form": "frolicking lambs",
+      "meaning": "跳ね回る子羊"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The children frolicked on the beach all afternoon.",
+      "ja": "子どもたちは午後じゅう浜辺ではしゃぎ回った。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Lambs were frolicking in the green field.",
+      "ja": "子羊たちが緑の野原で跳ね回っていた。"
+    },
+    {
+      "source": "original",
+      "label": "雪",
+      "en": "The puppy frolicked in the fresh snow.",
+      "ja": "子犬は新しく積もった雪の中ではしゃいだ。"
+    },
+    {
+      "source": "original",
+      "label": "波",
+      "en": "We watched dolphins frolic in the waves.",
+      "ja": "私たちはイルカが波間で跳ね回るのを眺めた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "After the exams, the students went for a frolic in the park.",
+      "ja": "試験のあと、生徒たちは公園へはしゃぎに行った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Lambs frolic lightly, while boys romp noisily.",
+      "ja": "子羊は軽やかに跳ね回り、男の子たちはどたばた騒いで遊ぶ。"
+    }
+  ],
+  "check_points": [
+    "frolicked のつづりが書けるか",
+    "romp とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語・情景描写の長文に出る。play / caper / gambol / romp との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4014
+    }
+  ]
+}

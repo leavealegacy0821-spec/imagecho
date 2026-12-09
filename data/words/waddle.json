@@ -1,0 +1,95 @@
+{
+  "word": "waddle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈwɑːdl/",
+  "core_image": {
+    "text": "短い足で、体を左右にゆらしてよちよち歩く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"62\" r=\"10\"/><ellipse cx=\"120\" cy=\"100\" rx=\"22\" ry=\"26\"/><line x1=\"110\" y1=\"124\" x2=\"104\" y2=\"140\"/><line x1=\"130\" y1=\"124\" x2=\"136\" y2=\"140\"/><line x1=\"98\" y1=\"96\" x2=\"88\" y2=\"104\"/><line x1=\"142\" y1=\"96\" x2=\"152\" y2=\"104\"/><line x1=\"90\" y1=\"76\" x2=\"72\" y2=\"88\"/><polyline points=\"80,87.3 72,88 75.7,80.9\"/><line x1=\"150\" y1=\"76\" x2=\"168\" y2=\"88\"/><polyline points=\"164.3,80.9 168,88 160,87.3\"/></g><text x=\"120\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">よちよち</text><text x=\"202\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ゆらゆら</text></svg>"
+  },
+  "etymology": "wade(水の中を歩く)の変化形 → 水をかき分けるように体をゆすって進む → アヒル・ペンギン・太った人・幼児などが左右にゆれてよちよち歩く",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to walk with short steps, moving the body from one side to the other, like a duck."
+    },
+    {
+      "pos": "名詞",
+      "text": "a way of walking with short steps, swinging from side to side."
+    }
+  ],
+  "cautions": [
+    "主語はアヒル・ペンギン・よちよち歩きの子・太った人など",
+    "toddle=幼児がよちよち歩く(左右のゆれより「おぼつかなさ」)/waddle=体を左右にゆすって歩く",
+    "wade=水の中を歩く(waddle の元の語)",
+    "方向の副詞をつけて使う:waddle across / along / off"
+  ],
+  "patterns": [
+    {
+      "form": "waddle across / along A",
+      "meaning": "Aをよちよち歩いて渡る・進む"
+    },
+    {
+      "form": "waddle off",
+      "meaning": "よちよち去っていく"
+    },
+    {
+      "form": "waddle like a duck",
+      "meaning": "アヒルのように歩く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "アヒル",
+      "en": "A family of ducks waddled across the road.",
+      "ja": "アヒルの親子が道路をよちよち渡った。"
+    },
+    {
+      "source": "original",
+      "label": "ペンギン",
+      "en": "Penguins waddle on land but swim fast in the water.",
+      "ja": "ペンギンは陸ではよちよち歩くが、水中では速く泳ぐ。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "After the big dinner, he waddled to the sofa.",
+      "ja": "たっぷりの夕食のあと、彼は体をゆすってソファまで歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "off",
+      "en": "The goose waddled off toward the pond.",
+      "ja": "ガチョウは池の方へよちよち去っていった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The baby walked with a funny little waddle.",
+      "ja": "赤ちゃんはおかしなよちよち歩きで歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A soldier marches, but a penguin waddles.",
+      "ja": "兵士は行進するが、ペンギンはよちよち歩く。"
+    }
+  ],
+  "check_points": [
+    "waddle がどんな歩き方か説明できるか",
+    "wade とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語・動物の話の長文に出る。toddle / shuffle / wobble との言いかえ。歩き方の動詞の区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4016
+    }
+  ]
+}
