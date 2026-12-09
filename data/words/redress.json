@@ -1,0 +1,99 @@
+{
+  "word": "redress",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/rɪˈdres/",
+  "core_image": {
+    "text": "かたむいた天秤を、正しい水平に戻す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"140\" x2=\"120\" y2=\"60\"/><polygon points=\"106 140 134 140 120 128\"/><line x1=\"70\" y1=\"60\" x2=\"170\" y2=\"60\"/><line x1=\"70\" y1=\"60\" x2=\"58\" y2=\"90\"/><line x1=\"70\" y1=\"60\" x2=\"82\" y2=\"90\"/><line x1=\"56\" y1=\"90\" x2=\"84\" y2=\"90\"/><line x1=\"170\" y1=\"60\" x2=\"158\" y2=\"90\"/><line x1=\"170\" y1=\"60\" x2=\"182\" y2=\"90\"/><line x1=\"156\" y1=\"90\" x2=\"184\" y2=\"90\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">不均衡を正す</text><text x=\"205\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">公正に</text></svg>"
+  },
+  "etymology": "re-(再び)+ dress(まっすぐにする・整える)→ 曲がったものを再びまっすぐに整える → ①(不正・不均衡を)正す・是正する ②名詞:(被害の)救済・補償 ※dress はもと「まっすぐに整える」(address と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to correct something that is unfair or wrong."
+    },
+    {
+      "pos": "名詞",
+      "text": "payment or other action to correct a wrong done to someone."
+    }
+  ],
+  "cautions": [
+    "redress the balance(不均衡を正す)が定番の型",
+    "「服を着直す」ではない。dress=まっすぐ整える",
+    "rectify=誤りを正しくする/redress=不公平・被害を正して埋め合わせる(社会正義の文脈)",
+    "名詞 seek redress=救済・補償を求める"
+  ],
+  "patterns": [
+    {
+      "form": "redress the balance",
+      "meaning": "不均衡を正す"
+    },
+    {
+      "form": "redress an injustice / a wrong",
+      "meaning": "不正を正す"
+    },
+    {
+      "form": "seek redress (for A)",
+      "meaning": "(Aの)救済・補償を求める"
+    },
+    {
+      "form": "redress inequality",
+      "meaning": "格差を是正する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "balance",
+      "en": "More women should be hired to redress the balance.",
+      "ja": "その不均衡を正すために、もっと女性を雇うべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "不正",
+      "en": "The new law aims to redress past injustices.",
+      "ja": "新しい法律は過去の不正を正すことを目的としている。"
+    },
+    {
+      "source": "original",
+      "label": "格差",
+      "en": "The policy was designed to redress inequality between regions.",
+      "ja": "その政策は地域間の格差を是正するために作られた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The victims are seeking redress through the courts.",
+      "ja": "被害者たちは裁判で救済を求めている。"
+    },
+    {
+      "source": "original",
+      "label": "補償",
+      "en": "He has no legal redress against the company.",
+      "ja": "彼にはその会社に対して法的に補償を求める手段がない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "You rectify a spelling error, but you redress an injustice.",
+      "ja": "つづりの誤りは訂正するが、不正は正して埋め合わせる。"
+    }
+  ],
+  "check_points": [
+    "redress the balance を訳せるか",
+    "seek redress を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会問題・法律の長文に出る。correct / rectify / remedy / compensation との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4026
+    }
+  ]
+}
