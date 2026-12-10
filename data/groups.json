@@ -3342,7 +3342,7 @@
     },
     {
       "title": "使い分け:お金",
-      "note": "wealth=たっぷりためた富・財産 ／ income=中へ入ってくる収入(high ／ low) ／ salary=毎月の固定給 ／ wage=働いた時間ぶんの賃金 ／ profit=費用を引いたもうけ(⇔loss) ／ budget=使えるお金のわく・予算 ／ fund=目的のためにためた資金・基金 ／ tax=国に納める税金",
+      "note": "wealth=たっぷりためた富・財産 ／ income=中へ入ってくる収入(high ／ low) ／ salary=毎月の固定給 ／ wage=働いた時間ぶんの賃金 ／ profit=費用を引いたもうけ(⇔loss) ／ budget=使えるお金のわく・予算 ／ fund=目的のためにためた資金・基金 ／ tax=国に納める税金 ／ revenue=国・会社に戻って入ってくるお金全体(歳入・売上。費用を引く前) ／ expenditure=国・組織が外へ払い出すお金の総量(歳出・支出) ／ allowance=目的ごとに許されて割り当てられた分(手当・小遣い) ／ premium=ふつうより上乗せした分(保険料・割増)",
       "words": [
         "wealth",
         "income",
@@ -3351,7 +3351,11 @@
         "profit",
         "budget",
         "fund",
-        "tax"
+        "tax",
+        "revenue",
+        "expenditure",
+        "allowance",
+        "premium"
       ]
     },
     {
@@ -4571,7 +4575,7 @@
     },
     {
       "title": "使い分け:経済のしくみ(長文の用語)",
-      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める",
+      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ",
       "words": [
         "inflation",
         "recession",
@@ -4582,7 +4586,13 @@
         "retail",
         "bankrupt",
         "boycott",
-        "embargo"
+        "embargo",
+        "finance",
+        "fiscal",
+        "monetary",
+        "levy",
+        "liability",
+        "lucrative"
       ]
     },
     {

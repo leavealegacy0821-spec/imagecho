@@ -1,0 +1,103 @@
+{
+  "word": "finance",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈfaɪnæns/",
+  "core_image": {
+    "text": "お金の決着をつけ、必要な資金をまかなう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"90\"/><rect x=\"96\" y=\"84\" width=\"20\" height=\"18\"/><line x1=\"122\" y1=\"92\" x2=\"150\" y2=\"92\"/><polyline points=\"143,88.2 150,92 143,95.8\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"70\"/><line x1=\"220\" y1=\"140\" x2=\"220\" y2=\"70\"/><line x1=\"160\" y1=\"70\" x2=\"220\" y2=\"70\"/><line x1=\"160\" y1=\"105\" x2=\"220\" y2=\"105\"/><line x1=\"160\" y1=\"70\" x2=\"220\" y2=\"105\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">資金を出す</text></svg>"
+  },
+  "etymology": "fin(終わり・決着)→ 借金・支払いに決着をつける → お金をまかなうこと → 財政・金融・資金調達 → finance A=A に資金を出す/finances=(個人・組織の)財政状態",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the management of money by governments, companies or people; money used to pay for something."
+    },
+    {
+      "pos": "名詞",
+      "text": "(finances) the money that a person, organization or country has."
+    },
+    {
+      "pos": "動詞",
+      "text": "to provide money for a project, activity or person."
+    }
+  ],
+  "cautions": [
+    "動詞 finance A=A に資金を出す(fund とほぼ同じ。A は計画・建設など)",
+    "複数形 finances=(個人・組織の)懐具合・財政状態",
+    "形容詞 financial=お金の・財政の(financial aid / financial problems)",
+    "fund=目的のためにためた資金/finance=お金をやりくりする仕事全体・資金のまかない"
+  ],
+  "patterns": [
+    {
+      "form": "finance A",
+      "meaning": "A に資金を出す"
+    },
+    {
+      "form": "be financed by A",
+      "meaning": "A によって資金がまかなわれる"
+    },
+    {
+      "form": "one's finances",
+      "meaning": "(人・組織の)財政状態"
+    },
+    {
+      "form": "the Ministry of Finance",
+      "meaning": "財務省"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The new stadium was financed by private companies.",
+      "ja": "新しい競技場は民間企業によって資金がまかなわれた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞2",
+      "en": "She financed her studies by working part-time.",
+      "ja": "彼女はアルバイトをして学費をまかなった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He wants to work in finance after graduating.",
+      "ja": "彼は卒業後、金融の仕事に就きたいと思っている。"
+    },
+    {
+      "source": "original",
+      "label": "finances",
+      "en": "The club's finances are in a bad state.",
+      "ja": "そのクラブの財政状態はひどい。"
+    },
+    {
+      "source": "original",
+      "label": "省",
+      "en": "The Minister of Finance announced a new budget.",
+      "ja": "財務大臣が新しい予算を発表した。"
+    },
+    {
+      "source": "original",
+      "label": "financial",
+      "en": "Many students need financial support to go to university.",
+      "ja": "多くの学生が大学へ行くのに経済的な支援を必要としている。"
+    }
+  ],
+  "check_points": [
+    "finance を動詞で使えるか(finance A=A に資金を出す)",
+    "finances(複数)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞 finance=fund の言いかえ。financial の形が語彙・長文で頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4140
+    }
+  ]
+}

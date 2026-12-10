@@ -1,0 +1,94 @@
+{
+  "word": "revenue",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈrevənuː/",
+  "core_image": {
+    "text": "国や会社のもとへ戻って入ってくるお金",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"150\" y=\"80\" width=\"64\" height=\"60\"/><polyline points=\"144,80 182,52 220,80\"/><rect x=\"174\" y=\"112\" width=\"16\" height=\"28\"/><circle cx=\"40\" cy=\"96\" r=\"8\"/><circle cx=\"58\" cy=\"108\" r=\"8\"/><circle cx=\"40\" cy=\"120\" r=\"8\"/><line x1=\"70\" y1=\"100\" x2=\"140\" y2=\"100\"/><polyline points=\"133,96.2 140,100 133,103.8\"/></g><text x=\"80\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">入ってくるお金</text></svg>"
+  },
+  "etymology": "re-(戻って)+venir(来る)→ 戻ってくるもの → (国・会社の手もとに)入ってくるお金 → 歳入・税収・(会社の)総収入・売上高",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the money that a government receives from taxes, or that a company receives from its business."
+    }
+  ],
+  "cautions": [
+    "income=個人が受け取る収入/revenue=国・会社に入るお金の全体(歳入・売上)",
+    "tax revenue=税収、advertising revenue=広告収入、の形でよく出る",
+    "profit=費用を引いた後のもうけ/revenue=費用を引く前の総額(売上が増えても利益が減ることはある)",
+    "反対は expenditure(歳出・支出)。複数形 revenues でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "tax revenue(s)",
+      "meaning": "税収"
+    },
+    {
+      "form": "revenue from A",
+      "meaning": "A からの収入"
+    },
+    {
+      "form": "generate / raise revenue",
+      "meaning": "収入を生み出す・歳入を増やす"
+    },
+    {
+      "form": "a source of revenue",
+      "meaning": "収入源"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "税収",
+      "en": "The government expects tax revenue to rise next year.",
+      "ja": "政府は来年、税収が増えると見込んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company's revenue doubled in three years.",
+      "ja": "その会社の売上は3年で2倍になった。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "Most of the town's revenue comes from tourism.",
+      "ja": "その町の収入の大部分は観光から来ている。"
+    },
+    {
+      "source": "original",
+      "label": "source",
+      "en": "Advertising is the main source of revenue for the website.",
+      "ja": "広告がそのウェブサイトの主な収入源だ。"
+    },
+    {
+      "source": "original",
+      "label": "generate",
+      "en": "The new tax is expected to generate billions in revenue.",
+      "ja": "新しい税は数十億の歳入を生むと見込まれている。"
+    },
+    {
+      "source": "original",
+      "label": "profit",
+      "en": "Revenue went up, but profits fell because of rising costs.",
+      "ja": "売上は伸びたが、費用の増加で利益は減った。"
+    }
+  ],
+  "check_points": [
+    "revenue と income・profit のちがいが言えるか",
+    "tax revenue の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文の経済・社会の話題で「歳入・税収・売上」。profit との区別が内容一致で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4138
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "word": "liability",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌlaɪəˈbɪləti/",
+  "core_image": {
+    "text": "法やお金の責任に、しばりつけられている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"52\" y2=\"98\"/><line x1=\"70\" y1=\"78\" x2=\"96\" y2=\"100\"/><path d=\"M96,100 Q130,130 150,112\"/><rect x=\"150\" y=\"96\" width=\"56\" height=\"44\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しばられる責任</text></svg>"
+  },
+  "etymology": "liable(しばられた ← ligare しばる)+ -ity → 法的に縛られている状態 → (損害などの)法的責任 → 負債(liabilities)→ 足を引っぱる人・物(お荷物)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "legal responsibility for something, especially for paying for damage or loss."
+    },
+    {
+      "pos": "名詞",
+      "text": "(liabilities) the amount of money that a person or company owes."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person or thing that causes problems or puts you at a disadvantage."
+    }
+  ],
+  "cautions": [
+    "liability for A=A に対する(法的)責任。responsibility より法律・お金の責任",
+    "liabilities(複数)=負債 ⇔ assets(資産)",
+    "a liability (to A)=(Aにとって)お荷物・不利なもの(⇔ an asset=頼れる人・強み)",
+    "元の形容詞 be liable for A=A の責任がある/be liable to do=〜しがちだ"
+  ],
+  "patterns": [
+    {
+      "form": "liability for A",
+      "meaning": "A に対する(法的)責任"
+    },
+    {
+      "form": "accept / deny liability",
+      "meaning": "責任を認める/否定する"
+    },
+    {
+      "form": "assets and liabilities",
+      "meaning": "資産と負債"
+    },
+    {
+      "form": "a liability (to A)",
+      "meaning": "(A にとって)お荷物"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "責任",
+      "en": "The company accepted liability for the accident.",
+      "ja": "会社はその事故の責任を認めた。"
+    },
+    {
+      "source": "original",
+      "label": "deny",
+      "en": "The driver denied any liability for the damage.",
+      "ja": "運転手はその損害についての責任をいっさい否定した。"
+    },
+    {
+      "source": "original",
+      "label": "負債",
+      "en": "The firm's liabilities are now greater than its assets.",
+      "ja": "その会社の負債はいまや資産を上回っている。"
+    },
+    {
+      "source": "original",
+      "label": "お荷物",
+      "en": "With his injured knee, he was more of a liability than an asset to the team.",
+      "ja": "ひざを痛めた彼は、チームにとって戦力というよりお荷物だった。"
+    },
+    {
+      "source": "original",
+      "label": "有限",
+      "en": "Shareholders have limited liability for the company's debts.",
+      "ja": "株主は会社の負債に対して有限責任しか負わない。"
+    },
+    {
+      "source": "original",
+      "label": "不利",
+      "en": "Her honesty turned out to be a liability in politics.",
+      "ja": "彼女の正直さは政治の世界では弱みになった。"
+    }
+  ],
+  "check_points": [
+    "liability の「責任/負債/お荷物」が言えるか",
+    "asset と liability の対比がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "an asset ⇔ a liability の対比が長文で。be liable to do(〜しがち)は語法問題で頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4144
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "levy",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈlevi/",
+  "core_image": {
+    "text": "上から持ち上げるように、税を取りたてる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"90\" y2=\"96\"/><circle cx=\"96\" cy=\"100\" r=\"7\"/><line x1=\"104\" y1=\"92\" x2=\"170\" y2=\"44\"/><polyline points=\"162.1,45 170,44 166.6,51.2\"/><rect x=\"174\" y=\"24\" width=\"44\" height=\"30\"/></g><text x=\"150\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取りたてる</text></svg>"
+  },
+  "etymology": "levare(持ち上げる)(lever・elevate と同じ仲間)→ (税を)取り上げる → 課す・徴収する(levy A on B)→ 名詞 取りたてる税・徴収金",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially demand and collect money such as a tax."
+    },
+    {
+      "pos": "名詞",
+      "text": "an amount of money, such as a tax, that you have to pay to a government or organization."
+    }
+  ],
+  "cautions": [
+    "levy A on B=B に A(税・罰金)を課す(impose A on B と同じ型。on を使う)",
+    "名詞 a levy on A=A にかかる税(a levy on plastic bags)",
+    "impose=上に置いて負わせる(税・規則・罰)/levy=税やお金を取りたてる、に限る",
+    "tax=税(一般)/levy=特別に取りたてる税・負担金"
+  ],
+  "patterns": [
+    {
+      "form": "levy A on B",
+      "meaning": "B に A(税)を課す"
+    },
+    {
+      "form": "be levied on A",
+      "meaning": "A に課される"
+    },
+    {
+      "form": "a levy on A",
+      "meaning": "A にかかる税・負担金"
+    },
+    {
+      "form": "impose a levy",
+      "meaning": "課税する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The government levied a new tax on sugary drinks.",
+      "ja": "政府は甘い飲み物に新しい税を課した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "A fee is levied on every passenger who leaves the country.",
+      "ja": "出国するすべての乗客に料金が課される。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The city introduced a levy on plastic bags.",
+      "ja": "市はレジ袋に課金を導入した。"
+    },
+    {
+      "source": "original",
+      "label": "罰金",
+      "en": "The court levied a heavy fine on the company.",
+      "ja": "裁判所はその会社に重い罰金を科した。"
+    },
+    {
+      "source": "original",
+      "label": "impose",
+      "en": "Some countries impose a levy on tourists to protect the environment.",
+      "ja": "環境を守るために観光客に税を課す国もある。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The king levied taxes to pay for the war.",
+      "ja": "王は戦費をまかなうために税を取りたてた。"
+    }
+  ],
+  "check_points": [
+    "levy A on B の前置詞が言えるか",
+    "levy と impose の言いかえができるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "levy A on B=impose A on B の言いかえ。長文の税の話題で名詞 levy。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4143
+    }
+  ]
+}
