@@ -1,0 +1,88 @@
+{
+  "word": "nadir",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈneɪdɪr/",
+  "core_image": {
+    "text": "弧のいちばん低い底の点=最悪のどん底",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 20 Q120 200 210 20\"/><circle cx=\"120\" cy=\"110\" r=\"6\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"96\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,89 120,96 116.2,89\"/></g><text x=\"120\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">いちばん下</text></svg>"
+  },
+  "etymology": "もとはアラビア語の天文学の言葉(天頂の反対側)→ 足の真下の点 → (運・状態の)どん底。反対は zenith",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the worst moment of a particular situation; the point directly below an observer."
+    }
+  ],
+  "cautions": [
+    "よくない状態の「最低の時点」に使う:the nadir of A(A のどん底)",
+    "反対語 zenith(絶頂)とペアで出る",
+    "bottom よりかたい語。「最低記録」は a record low のほうがふつう"
+  ],
+  "patterns": [
+    {
+      "form": "the nadir of A",
+      "meaning": "A のどん底"
+    },
+    {
+      "form": "reach a / its nadir",
+      "meaning": "どん底に達する"
+    },
+    {
+      "form": "at its nadir",
+      "meaning": "どん底のときに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "経歴",
+      "en": "Losing the election was the nadir of his political career.",
+      "ja": "選挙に負けたことが、彼の政治生活のどん底だった。"
+    },
+    {
+      "source": "original",
+      "label": "reach",
+      "en": "Relations between the two countries reached their nadir in 1962.",
+      "ja": "両国の関係は1962年にどん底に達した。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "At its nadir, the stock price fell to just one dollar.",
+      "ja": "いちばん底のとき、株価はわずか1ドルまで下がった。"
+    },
+    {
+      "source": "original",
+      "label": "気分",
+      "en": "That winter was the nadir of my life.",
+      "ja": "あの冬が私の人生のどん底だった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The team went from the zenith to the nadir in one season.",
+      "ja": "そのチームは1シーズンで絶頂からどん底へ落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "回復",
+      "en": "Since that nadir, the company has slowly recovered.",
+      "ja": "そのどん底から、会社はゆっくり回復してきた。"
+    }
+  ],
+  "check_points": [
+    "nadir と zenith の意味の対比が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・歴史の長文で「どん底」。zenith との対比で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4172
+    }
+  ]
+}
