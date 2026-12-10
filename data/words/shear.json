@@ -1,0 +1,100 @@
+{
+  "word": "shear",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ʃɪr/",
+  "core_image": {
+    "text": "大ばさみで、毛をごっそり刈り取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"160\" cy=\"98\" rx=\"38\" ry=\"22\"/><circle cx=\"206\" cy=\"90\" r=\"10\"/><line x1=\"140\" y1=\"118\" x2=\"140\" y2=\"140\"/><line x1=\"180\" y1=\"118\" x2=\"180\" y2=\"140\"/><path d=\"M130 84 Q136 76 142 84 Q148 76 154 84\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"90\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"96\"/><line x1=\"96\" y1=\"90\" x2=\"124\" y2=\"84\"/><line x1=\"96\" y1=\"96\" x2=\"124\" y2=\"100\"/></g><text x=\"160\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ごっそり</text><text x=\"214\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">羊</text></svg>"
+  },
+  "etymology": "古英語 sceran(切る)→ 大ばさみで刈る → ①(羊の毛を)刈る ②be shorn of A=A をはぎ取られる・奪われる ③(金属などが)ずれる力で断ち切れる(shear off) ④(名)shears=大ばさみ ※活用 shear-sheared-sheared / shorn",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cut the wool off a sheep; to break off under pressure."
+    },
+    {
+      "pos": "名詞",
+      "text": "(shears) large scissors."
+    }
+  ],
+  "cautions": [
+    "過去分詞 shorn に注意:be shorn of A=A を奪われる(権力・飾りなど)",
+    "shears は複数形で「大ばさみ」:a pair of shears",
+    "sheer(まったくの・切り立った)と発音が同じでつづりがちがう",
+    "mow=草を刈る/shear=羊の毛を刈る(はさみで根こそぎ)"
+  ],
+  "patterns": [
+    {
+      "form": "shear sheep",
+      "meaning": "羊の毛を刈る"
+    },
+    {
+      "form": "be shorn of A",
+      "meaning": "A を奪われる"
+    },
+    {
+      "form": "shear off",
+      "meaning": "(力がかかって)ぽきっと折れる・ちぎれる"
+    },
+    {
+      "form": "a pair of shears",
+      "meaning": "大ばさみ1丁"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "羊",
+      "en": "Farmers shear their sheep in early summer.",
+      "ja": "農家は初夏に羊の毛を刈る。"
+    },
+    {
+      "source": "original",
+      "label": "刈られた",
+      "en": "The shorn sheep looked thin and cold.",
+      "ja": "毛を刈られた羊はやせて寒そうに見えた。"
+    },
+    {
+      "source": "original",
+      "label": "奪われる",
+      "en": "The king was shorn of all his power.",
+      "ja": "王はすべての権力を奪われた。"
+    },
+    {
+      "source": "original",
+      "label": "折れる",
+      "en": "The strong wind sheared off the top of the tree.",
+      "ja": "強風で木のてっぺんがもぎ取られた。"
+    },
+    {
+      "source": "original",
+      "label": "道具",
+      "en": "She trimmed the hedge with a pair of garden shears.",
+      "ja": "彼女は園芸用の大ばさみで生け垣を刈りこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "髪",
+      "en": "His long hair had been shorn short.",
+      "ja": "彼の長髪はばっさり短く刈られていた。"
+    }
+  ],
+  "check_points": [
+    "shorn が shear の過去分詞だとわかるか",
+    "be shorn of A の意味が言えるか",
+    "shear と sheer の区別ができるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be shorn of(奪われる)の比喩と sheer との区別が難関大で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4082
+    }
+  ]
+}

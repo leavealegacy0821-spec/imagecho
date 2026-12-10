@@ -1,0 +1,94 @@
+{
+  "word": "hew",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/hjuː/",
+  "core_image": {
+    "text": "斧をふるって、かたまりを切り出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"84\" y2=\"48\"/><line x1=\"60\" y1=\"74\" x2=\"80\" y2=\"54\"/><line x1=\"84\" y1=\"48\" x2=\"110\" y2=\"30\"/><path d=\"M104 22 L118 28 L112 40 Z\"/><rect x=\"120\" y=\"96\" width=\"70\" height=\"44\"/><line x1=\"140\" y1=\"96\" x2=\"150\" y2=\"118\"/><line x1=\"160\" y1=\"96\" x2=\"168\" y2=\"112\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ガツン</text><text x=\"214\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">岩・木</text></svg>"
+  },
+  "etymology": "古英語 heawan(打つ・切る)→ 斧などを何度もふるって切る → ①(木・石を)たたき切る・切り出す ②hew A out of B=B から A を切り出して作る(苦労して切り開く)③(米)hew to A=A(規則・方針)をかたく守る ※活用 hew-hewed-hewed / hewn",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to chop or cut with an axe; to shape roughly by cutting."
+    }
+  ],
+  "cautions": [
+    "過去分詞 hewn:hand-hewn beams(手で切り出した梁)、rough-hewn(粗削りの)",
+    "hew to=(規則・伝統に)忠実に従う(米の書きことば)",
+    "hack=乱暴にたたき切る/hew=道具をふるって材料を切り出し形にする(労働のイメージ)",
+    "hue(色合い)と同じ発音"
+  ],
+  "patterns": [
+    {
+      "form": "hew wood / stone",
+      "meaning": "木・石を切る"
+    },
+    {
+      "form": "hew A out of B",
+      "meaning": "B から A を切り出す"
+    },
+    {
+      "form": "rough-hewn",
+      "meaning": "粗削りの・洗練されていない"
+    },
+    {
+      "form": "hew to A",
+      "meaning": "A を忠実に守る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "木",
+      "en": "The settlers hewed logs to build their cabins.",
+      "ja": "入植者たちは丸太を切って小屋を建てた。"
+    },
+    {
+      "source": "original",
+      "label": "石",
+      "en": "The steps were hewn out of solid rock.",
+      "ja": "その階段は固い岩を切り出して作られていた。"
+    },
+    {
+      "source": "original",
+      "label": "道",
+      "en": "They hewed a path through the thick forest.",
+      "ja": "彼らは深い森に道を切り開いた。"
+    },
+    {
+      "source": "original",
+      "label": "粗削り",
+      "en": "He had a rough-hewn face and a gentle voice.",
+      "ja": "彼はいかつい顔つきで、声はやさしかった。"
+    },
+    {
+      "source": "original",
+      "label": "守る",
+      "en": "The newspaper hews closely to its editorial policy.",
+      "ja": "その新聞は編集方針をかたく守っている。"
+    },
+    {
+      "source": "original",
+      "label": "手作業",
+      "en": "The old barn still has hand-hewn wooden beams.",
+      "ja": "その古い納屋には今も手で削った木の梁がある。"
+    }
+  ],
+  "check_points": [
+    "hewn が hew の過去分詞だとわかるか",
+    "hew A out of B の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・物語文に hewn out of rock の形で出る。rough-hewn も注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4083
+    }
+  ]
+}

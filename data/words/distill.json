@@ -1,0 +1,94 @@
+{
+  "word": "distill",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈstɪl/",
+  "core_image": {
+    "text": "熱してしずくだけを集め、エッセンスを取り出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"70\" cy=\"96\" rx=\"26\" ry=\"22\"/><line x1=\"70\" y1=\"74\" x2=\"70\" y2=\"56\"/><line x1=\"70\" y1=\"56\" x2=\"160\" y2=\"80\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"92\"/><circle cx=\"160\" cy=\"100\" r=\"2\"/><rect x=\"146\" y=\"108\" width=\"28\" height=\"32\"/><path d=\"M58 126 Q62 132 66 126 Q70 132 74 126 Q78 132 82 126\"/></g><text x=\"110\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しずく</text><text x=\"208\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">エッセンス</text></svg>"
+  },
+  "etymology": "de-(下へ)+ stillare(しずくが落ちる)→ しずくを落とす → ①蒸留する(熱して出た蒸気を冷やし、しずくとして集める) ②distill A into B=A の要点を B にまとめる ③distill A from B=B から A(本質)を引き出す ※名詞 distillation",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to purify a liquid by heating and cooling it; to extract the essential meaning."
+    }
+  ],
+  "cautions": [
+    "入試では比喩が大事:distill years of experience into one book(長年の経験を1冊の本に凝縮する)",
+    "distilled water=蒸留水",
+    "filter=こして分ける/distill=熱で気体にしてから集め、純粋な部分だけを取り出す",
+    "イギリスのつづりは distil"
+  ],
+  "patterns": [
+    {
+      "form": "distill water / alcohol",
+      "meaning": "水・酒を蒸留する"
+    },
+    {
+      "form": "distill A into B",
+      "meaning": "A を B に凝縮する・まとめる"
+    },
+    {
+      "form": "distill A from B",
+      "meaning": "B から A を引き出す"
+    },
+    {
+      "form": "distilled water",
+      "meaning": "蒸留水"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "蒸留",
+      "en": "Whisky is made by distilling fermented grain.",
+      "ja": "ウイスキーは発酵させた穀物を蒸留して作られる。"
+    },
+    {
+      "source": "original",
+      "label": "蒸留水",
+      "en": "Use distilled water for this experiment.",
+      "ja": "この実験には蒸留水を使いなさい。"
+    },
+    {
+      "source": "original",
+      "label": "まとめる",
+      "en": "She distilled her research into a short report.",
+      "ja": "彼女は研究を短い報告書にまとめあげた。"
+    },
+    {
+      "source": "original",
+      "label": "要点",
+      "en": "The book distills the wisdom of many generations.",
+      "ja": "その本には何世代もの知恵が凝縮されている。"
+    },
+    {
+      "source": "original",
+      "label": "引き出す",
+      "en": "He distilled a few key lessons from his failure.",
+      "ja": "彼は失敗からいくつかの大切な教訓を引き出した。"
+    },
+    {
+      "source": "original",
+      "label": "化学",
+      "en": "Seawater can be distilled to remove the salt.",
+      "ja": "海水は蒸留して塩分を取りのぞくことができる。"
+    }
+  ],
+  "check_points": [
+    "distill A into B の比喩が言えるか",
+    "distill と filter のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "「要点を凝縮する」の比喩が長文に出る。condense / extract / summarize との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4087
+    }
+  ]
+}

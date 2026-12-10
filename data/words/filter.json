@@ -1,0 +1,99 @@
+{
+  "word": "filter",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfɪltər/",
+  "core_image": {
+    "text": "こし網を通し、通るものだけを通す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"90,40 150,40 126,84 114,84 90,40\"/><line x1=\"96\" y1=\"52\" x2=\"144\" y2=\"52\"/><line x1=\"120\" y1=\"84\" x2=\"120\" y2=\"96\"/><circle cx=\"120\" cy=\"104\" r=\"2\"/><circle cx=\"120\" cy=\"114\" r=\"2\"/><rect x=\"104\" y=\"120\" width=\"32\" height=\"20\"/><circle cx=\"108\" cy=\"46\" r=\"3\"/><circle cx=\"130\" cy=\"46\" r=\"3\"/></g><text x=\"60\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">残る</text><text x=\"182\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通りぬける</text></svg>"
+  },
+  "etymology": "felt(フェルト:もとはこす布に使った)と同じ語源 → こし布を通す → ①(液体・空気を)こす・ろ過する ②filter out=(不要なものを)取りのぞく・選別する ③filter in / through=(光・音・情報が)少しずつもれ入る・伝わる ④(名)フィルター",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to pass a liquid or gas through something to remove unwanted parts; to pass slowly."
+    },
+    {
+      "pos": "名詞",
+      "text": "a device that removes unwanted substances."
+    }
+  ],
+  "cautions": [
+    "filter out=ふるい落とす(spam, noise, applicants)",
+    "自動詞で「少しずつ伝わる・入ってくる」:News filtered through to us.(知らせが少しずつ伝わってきた)",
+    "purify=結果として清める/filter=網・膜を通してより分ける(方法)",
+    "sift=ふるいで粉をふるう・資料をくまなく調べる"
+  ],
+  "patterns": [
+    {
+      "form": "filter water / coffee",
+      "meaning": "水・コーヒーをこす"
+    },
+    {
+      "form": "filter out A",
+      "meaning": "A を取りのぞく・ふるい落とす"
+    },
+    {
+      "form": "filter through / into A",
+      "meaning": "(光・情報が)A に少しずつもれ入る"
+    },
+    {
+      "form": "a water / spam filter",
+      "meaning": "浄水フィルター・迷惑メールフィルター"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ろ過",
+      "en": "This device filters rainwater so it can be used for drinking.",
+      "ja": "この装置は雨水をこして飲めるようにする。"
+    },
+    {
+      "source": "original",
+      "label": "取りのぞく",
+      "en": "The software filters out unwanted email.",
+      "ja": "そのソフトは不要なメールを取りのぞく。"
+    },
+    {
+      "source": "original",
+      "label": "選別",
+      "en": "The first interview filters out about half of the applicants.",
+      "ja": "最初の面接で応募者のおよそ半分がふるい落とされる。"
+    },
+    {
+      "source": "original",
+      "label": "光",
+      "en": "Sunlight filtered through the leaves.",
+      "ja": "日の光が木の葉のすき間からもれていた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "News of the accident slowly filtered back to the town.",
+      "ja": "事故の知らせはゆっくりと町に伝わってきた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Change the air conditioner filter every month.",
+      "ja": "エアコンのフィルターは毎月かえなさい。"
+    }
+  ],
+  "check_points": [
+    "filter out の意味が言えるか",
+    "自動詞 filter through の「少しずつもれ入る」が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "filter out(取りのぞく・選別する)と、光・情報が filter through が長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4086
+    }
+  ]
+}
