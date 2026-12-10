@@ -1,0 +1,98 @@
+{
+  "word": "throttle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈθrɑːtl/",
+  "core_image": {
+    "text": "のどをしめる=流れる量をしぼる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"60\" x2=\"100\" y2=\"60\"/><line x1=\"20\" y1=\"100\" x2=\"100\" y2=\"100\"/><path d=\"M100 60 Q120 76 140 60\"/><path d=\"M100 100 Q120 84 140 100\"/><line x1=\"140\" y1=\"60\" x2=\"220\" y2=\"60\"/><line x1=\"140\" y1=\"100\" x2=\"220\" y2=\"100\"/><line x1=\"40\" y1=\"80\" x2=\"96\" y2=\"80\"/><polyline points=\"89,76.2 96,80 89,83.8\"/><line x1=\"144\" y1=\"80\" x2=\"170\" y2=\"80\"/><polyline points=\"163,76.2 170,80 163,83.8\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しぼる</text></svg>"
+  },
+  "etymology": "throat(のど)と同じ根 → のどをしめる → 管の中の流れ(燃料・通信)をしぼる → 弁=スロットル",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to squeeze someone's throat; to limit or control something so that it cannot develop; to control the flow of fuel to an engine."
+    },
+    {
+      "pos": "名詞",
+      "text": "a device that controls the amount of fuel going into an engine."
+    }
+  ],
+  "cautions": [
+    "strangle=首をしめて止める/throttle=のどをしぼるように「流れる量」を細くする(全部止めるとは限らない)",
+    "at full throttle=全速力で・全力で(比ゆでよく出る)",
+    "throttle back / down=速度をゆるめる・出力をおとす"
+  ],
+  "patterns": [
+    {
+      "form": "throttle A",
+      "meaning": "A の首をしめる・A をしめつける"
+    },
+    {
+      "form": "at full throttle",
+      "meaning": "全速力で・全力で"
+    },
+    {
+      "form": "throttle back / down",
+      "meaning": "スピードを落とす"
+    },
+    {
+      "form": "throttle competition",
+      "meaning": "競争をおさえつける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "怒り",
+      "en": "He looked angry enough to throttle her.",
+      "ja": "彼は彼女の首をしめかねないほど怒って見えた。"
+    },
+    {
+      "source": "original",
+      "label": "通信",
+      "en": "The company throttled the internet speed of heavy users.",
+      "ja": "その会社はたくさん使う人の通信速度を制限した。"
+    },
+    {
+      "source": "original",
+      "label": "全力",
+      "en": "The team is working at full throttle to finish the project.",
+      "ja": "チームは計画を終えようと全力で取り組んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "速度",
+      "en": "The pilot throttled back as the plane approached the runway.",
+      "ja": "飛行機が滑走路に近づくと、操縦士はスロットルをしぼった。"
+    },
+    {
+      "source": "original",
+      "label": "競争",
+      "en": "Strict regulations may throttle competition.",
+      "ja": "厳しい規制は競争をおさえつけるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He pushed the throttle forward and the boat sped away.",
+      "ja": "彼がスロットルを前に押すと、ボートは走り去った。"
+    }
+  ],
+  "check_points": [
+    "at full throttle の意味が言えるか",
+    "strangle とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "at full throttle が熟語で。通信・競争を「しぼる」の比ゆ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4184
+    }
+  ]
+}

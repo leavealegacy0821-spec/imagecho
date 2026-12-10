@@ -1,0 +1,88 @@
+{
+  "word": "asphyxiate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əsˈfɪksieɪt/",
+  "core_image": {
+    "text": "体に酸素が届かない=窒息させる(医学的)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"50\" width=\"70\" height=\"90\"/><line x1=\"40\" y1=\"72\" x2=\"110\" y2=\"72\"/><path d=\"M60 50 Q66 36 60 24\"/><path d=\"M84 50 Q90 36 84 24\"/><line x1=\"116\" y1=\"96\" x2=\"160\" y2=\"96\"/><polyline points=\"153,92.2 160,96 153,99.8\"/><circle cx=\"186\" cy=\"96\" r=\"20\"/><line x1=\"172\" y1=\"82\" x2=\"200\" y2=\"110\"/></g><text x=\"186\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">酸素がない</text></svg>"
+  },
+  "etymology": "a(〜がない)+ sphyxis(ギリシャ語:脈)→ 脈がない状態 → 酸素不足で窒息させる・する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to kill someone or die by not being able to breathe, especially because of a lack of oxygen."
+    }
+  ],
+  "cautions": [
+    "suffocate とほぼ同じだが、より専門的・医学的な語(ガス・煙・事故の報道)",
+    "名詞 asphyxiation=窒息:die of asphyxiation",
+    "be asphyxiated by A=A(ガスなど)で窒息する の受け身でよく出る"
+  ],
+  "patterns": [
+    {
+      "form": "be asphyxiated by A",
+      "meaning": "A で窒息する"
+    },
+    {
+      "form": "die of asphyxiation",
+      "meaning": "窒息死する"
+    },
+    {
+      "form": "asphyxiate A",
+      "meaning": "A を窒息させる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ガス",
+      "en": "Two workers were asphyxiated by toxic gas in the tank.",
+      "ja": "作業員2人がタンク内の有毒ガスで窒息した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The cause of death was asphyxiation.",
+      "ja": "死因は窒息だった。"
+    },
+    {
+      "source": "original",
+      "label": "煙",
+      "en": "Most fire victims are asphyxiated by smoke, not burned.",
+      "ja": "火事の犠牲者の多くは焼かれるのではなく、煙で窒息する。"
+    },
+    {
+      "source": "original",
+      "label": "魚",
+      "en": "Fish can asphyxiate when oxygen levels in the water fall.",
+      "ja": "水中の酸素が減ると、魚は窒息することがある。"
+    },
+    {
+      "source": "original",
+      "label": "事故",
+      "en": "The divers nearly asphyxiated when their air supply failed.",
+      "ja": "空気の供給が止まり、ダイバーたちは窒息しかけた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The city seemed asphyxiated by smog.",
+      "ja": "その都市はスモッグで息がつまりそうに見えた。"
+    }
+  ],
+  "check_points": [
+    "suffocate とのちがい(かたさ)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・環境の長文で。asphyxiation=窒息。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4186
+    }
+  ]
+}

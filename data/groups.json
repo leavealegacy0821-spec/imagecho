@@ -5540,7 +5540,7 @@
     },
     {
       "title": "使い分け:息・汗・せき",
-      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする",
+      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする ／ strangle=外から首をぎゅっとしめて止める(比ゆ:経済・成長をしめつける) ／ throttle=のどをしぼるように流れる量を細くする(at full throttle=全力で) ／ suffocate=空気がなくて息ができない(feel suffocated=息苦しい) ／ asphyxiate=酸素が届かず窒息する(suffocate のかたい医学的な語)",
       "words": [
         "breath",
         "breathe",
@@ -5549,7 +5549,11 @@
         "gasp",
         "pant",
         "choke",
-        "wheeze"
+        "wheeze",
+        "strangle",
+        "throttle",
+        "suffocate",
+        "asphyxiate"
       ]
     },
     {
@@ -5857,6 +5861,17 @@
       ]
     },
     {
+      "title": "使い分け:黙らせる・口を封じる",
+      "note": "silence=声そのものを消して黙らせる・批判を封じる(silence critics。in silence=黙って) ／ hush=「しーっ」とやさしく静める・その場がしんとなる(hush up=もみ消す) ／ mute=音のスイッチを切る・弱める(muted=控えめな) ／ muzzle=口輪をはめるように報道・言論を組織的に封じる(muzzle the press) ／ gag=口に布を押しこむように「言うな」と口止めする(a gag order=かん口令)",
+      "words": [
+        "silence",
+        "hush",
+        "mute",
+        "muzzle",
+        "gag"
+      ]
+    },
+    {
       "title": "使い分け:倒す・座から下ろす",
       "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする ／ capsize=船が水の上でひっくり返る(船専用)",
       "words": [
@@ -6062,13 +6077,14 @@
     },
     {
       "title": "使い分け:口数・口の重さ",
-      "note": "talkative=言葉が次々あふれ出て止まらない(話し好き) ／ outspoken=思ったことを遠慮なく外へずばり言う ／ reserved=気持ちを内にとっておき表に出さない(控えめ) ／ reticent=言えることがあっても(その話題に)口を閉ざす ／ taciturn=性格としていつも口数が少ない(無口)",
+      "note": "talkative=言葉が次々あふれ出て止まらない(話し好き) ／ outspoken=思ったことを遠慮なく外へずばり言う ／ reserved=気持ちを内にとっておき表に出さない(控えめ) ／ reticent=言えることがあっても(その話題に)口を閉ざす ／ taciturn=性格としていつも口数が少ない(無口) ／ laconic=話すときもひと言でぴしっと短く言い切る(a laconic reply)",
       "words": [
         "talkative",
         "outspoken",
         "reserved",
         "reticent",
-        "taciturn"
+        "taciturn",
+        "laconic"
       ]
     },
     {

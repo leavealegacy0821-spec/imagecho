@@ -1,0 +1,103 @@
+{
+  "word": "mute",
+  "pos": [
+    "形容詞",
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/mjuːt/",
+  "core_image": {
+    "text": "声のスイッチを切った=音が出ない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"40\" width=\"40\" height=\"60\"/><polygon points=\"110,40 150,16 150,124 110,100\"/><line x1=\"166\" y1=\"50\" x2=\"206\" y2=\"90\"/><line x1=\"206\" y1=\"50\" x2=\"166\" y2=\"90\"/></g><text x=\"120\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">音を切る</text></svg>"
+  },
+  "etymology": "mutus(ラテン語:声を出さない)→ 黙った・口のきけない → 音を消す(ミュート)→ 色・反応をおさえる(muted)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not speaking or not able to speak; silent."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a sound quieter or stop it; to make something less strong."
+    },
+    {
+      "pos": "名詞",
+      "text": "a button that turns off sound."
+    }
+  ],
+  "cautions": [
+    "muted=おさえた・控えめな:muted colors(くすんだ色)/a muted response(反応がいまひとつ)",
+    "remain mute=黙ったままでいる(silent より「言うべきなのに言わない」感じ)",
+    "人の障害を表す「口のきけない」の意味は、今は失礼に聞こえるので使わない方がよい",
+    "silence=人を黙らせる/mute=音のボリュームを切る・弱める"
+  ],
+  "patterns": [
+    {
+      "form": "remain / stand mute",
+      "meaning": "黙ったままでいる"
+    },
+    {
+      "form": "mute A",
+      "meaning": "A の音を消す・弱める"
+    },
+    {
+      "form": "muted colors",
+      "meaning": "控えめな色"
+    },
+    {
+      "form": "a muted response / reaction",
+      "meaning": "控えめな反応"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "黙る",
+      "en": "He remained mute when the police questioned him.",
+      "ja": "警察に問いただされても、彼は黙ったままだった。"
+    },
+    {
+      "source": "original",
+      "label": "音",
+      "en": "Please mute your microphone during the meeting.",
+      "ja": "会議中はマイクをミュートにしてください。"
+    },
+    {
+      "source": "original",
+      "label": "色",
+      "en": "The room was decorated in muted colors.",
+      "ja": "その部屋は落ち着いた色で飾られていた。"
+    },
+    {
+      "source": "original",
+      "label": "反応",
+      "en": "The proposal received a muted response from the public.",
+      "ja": "その提案への世間の反応はいまひとつだった。"
+    },
+    {
+      "source": "original",
+      "label": "弱める",
+      "en": "Thick curtains muted the noise from the street.",
+      "ja": "厚いカーテンが通りの騒音をやわらげた。"
+    },
+    {
+      "source": "original",
+      "label": "驚き",
+      "en": "She stared at him in mute astonishment.",
+      "ja": "彼女はあっけにとられて黙って彼を見つめた。"
+    }
+  ],
+  "check_points": [
+    "muted colors / a muted response の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "muted(控えめな)の意味が長文で。remain mute=remain silent。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4180
+    }
+  ]
+}
