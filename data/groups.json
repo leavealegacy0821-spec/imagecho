@@ -223,7 +223,7 @@
     },
     {
       "title": "使い分け:予想する・推し量る",
-      "note": "predict=言葉で前もって言う ／ foresee=前もって見通す ／ anticipate=先回りして予期・備える ／ expect=当然来ると思って待つ ／ estimate=ざっと見積もる ／ speculate=根拠なしにあれこれ推測する ／ conjecture=証拠が足りないまま組み立てた憶測 ／ surmise=わずかな手がかりから静かに推し量る ／ forecast=データから先のなりゆきを予報する ／ envision=望む・計画する未来の姿を頭の中に絵として描く",
+      "note": "predict=言葉で前もって言う ／ foresee=前もって見通す ／ anticipate=先回りして予期・備える ／ expect=当然来ると思って待つ ／ estimate=ざっと見積もる ／ speculate=根拠なしにあれこれ推測する ／ conjecture=証拠が足りないまま組み立てた憶測 ／ surmise=わずかな手がかりから静かに推し量る ／ forecast=データから先のなりゆきを予報する ／ envision=望む・計画する未来の姿を頭の中に絵として描く ／ foretell=起こる前に先に口で告げる(物語的な予言。foretold) ／ prophesy=神のことばを受けて先を告げる(名詞 prophecy) ／ envisage=起こりうる場面を計画として顔の前に思いうかべ、想定する(envisage doing)",
       "words": [
         "predict",
         "foresee",
@@ -234,7 +234,10 @@
         "conjecture",
         "surmise",
         "forecast",
-        "envision"
+        "envision",
+        "foretell",
+        "prophesy",
+        "envisage"
       ]
     },
     {
@@ -928,7 +931,7 @@
     },
     {
       "title": "使い分け:やめる・終える",
-      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ",
+      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ ／ culminate=積み上がって最後に頂上にたどり着く(culminate in A)",
       "words": [
         "stop",
         "cease",
@@ -943,7 +946,8 @@
         "pause",
         "discontinue",
         "shelve",
-        "adjourn"
+        "adjourn",
+        "culminate"
       ]
     },
     {
@@ -1907,7 +1911,7 @@
     },
     {
       "title": "使い分け:捕まえる・つかむ",
-      "note": "catch=動くものをとらえる ／ capture=逃げるものを捕らえる ／ seize=急にぐいとつかむ ／ grasp=しっかりにぎる・理解する ／ grip=強くにぎりしめる ／ arrest=逮捕する ／ grab=手をのばしてぱっとつかむ ／ snatch=人の手からすきをついてひったくる ／ trap=入ったら出られない仕掛けでとらえる・閉じこめる ／ snare=輪なわで足をしめてからめとる ／ bait=えさをぶら下げておびき寄せる(えさ・おとり) ／ ambush=やぶに隠れて待ち、通る相手をおそう",
+      "note": "catch=動くものをとらえる ／ capture=逃げるものを捕らえる ／ seize=急にぐいとつかむ ／ grasp=しっかりにぎる・理解する ／ grip=強くにぎりしめる ／ arrest=逮捕する ／ grab=手をのばしてぱっとつかむ ／ snatch=人の手からすきをついてひったくる ／ trap=入ったら出られない仕掛けでとらえる・閉じこめる ／ snare=輪なわで足をしめてからめとる ／ bait=えさをぶら下げておびき寄せる(えさ・おとり) ／ ambush=やぶに隠れて待ち、通る相手をおそう ／ ensnare=輪なわの中に入れてからめとる(be ensnared in A=巻きこまれる) ／ entrap=わなの中へおびき入れて出られなくする(entrap A into doing=だまして〜させる)",
       "words": [
         "catch",
         "capture",
@@ -1920,7 +1924,9 @@
         "trap",
         "snare",
         "bait",
-        "ambush"
+        "ambush",
+        "ensnare",
+        "entrap"
       ]
     },
     {
@@ -2294,7 +2300,7 @@
     },
     {
       "title": "使い分け:手がかり・前兆",
-      "note": "clue=謎を解くためにたぐる糸の端(手がかり) ／ cue=「さあ今だ」と動き出させる合図 ／ omen=これから来るよい・悪いことを先に告げる前ぶれ ／ portent=重大で不吉なことの前に差し出されるしるし(かたい) ／ harbinger=本隊より先に来て到来を知らせる先ぶれ(a harbinger of spring) ／ herald=先に立って「もうすぐ来る」と告げる(動詞 A herald B) ／ foreshadow=本体より先に影が届くように、それとなく前もって示す(伏線) ／ ominous=悪いことが来そうな前ぶれで不気味な(形) ／ auspicious=鳥占いで「うまくいく」と出た、幸先のよい(形) ／ foreboding=悪いことが来ると胸の内で先に感じる予感(名)",
+      "note": "clue=謎を解くためにたぐる糸の端(手がかり) ／ cue=「さあ今だ」と動き出させる合図 ／ omen=これから来るよい・悪いことを先に告げる前ぶれ ／ portent=重大で不吉なことの前に差し出されるしるし(かたい) ／ harbinger=本隊より先に来て到来を知らせる先ぶれ(a harbinger of spring) ／ herald=先に立って「もうすぐ来る」と告げる(動詞 A herald B) ／ foreshadow=本体より先に影が届くように、それとなく前もって示す(伏線) ／ ominous=悪いことが来そうな前ぶれで不気味な(形) ／ auspicious=鳥占いで「うまくいく」と出た、幸先のよい(形) ／ foreboding=悪いことが来ると胸の内で先に感じる予感(名) ／ presage=大きな出来事の前に小さなしるしが先に来る(良い・悪い両方。A presages B) ／ portend=悪いことの方へ前もって指をさし向ける(不吉寄り。名詞 portent) ／ augur=鳥の飛び方で先行きを占う(augur well / ill for A=幸先がよい/暗い) ／ forebode=悪いことが来る前に胸がざわつく(悪い一方。名詞 foreboding)",
       "words": [
         "clue",
         "cue",
@@ -2305,7 +2311,11 @@
         "foreshadow",
         "ominous",
         "auspicious",
-        "foreboding"
+        "foreboding",
+        "presage",
+        "portend",
+        "augur",
+        "forebode"
       ]
     },
     {

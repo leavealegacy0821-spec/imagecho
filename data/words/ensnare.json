@@ -1,0 +1,88 @@
+{
+  "word": "ensnare",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈsner/",
+  "core_image": {
+    "text": "輪なわの中に入れて、からめとる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"110\" cy=\"52\" r=\"10\"/><line x1=\"110\" y1=\"62\" x2=\"110\" y2=\"106\"/><line x1=\"110\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"110\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"110\" y1=\"70\" x2=\"88\" y2=\"54\"/><line x1=\"110\" y1=\"70\" x2=\"132\" y2=\"54\"/><ellipse cx=\"110\" cy=\"132\" rx=\"20\" ry=\"6\"/><polyline points=\"130,130 190,56\"/><line x1=\"196\" y1=\"140\" x2=\"196\" y2=\"50\"/></g><text x=\"50\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">からめとる</text></svg>"
+  },
+  "etymology": "en(中に)+snare(輪なわのわな)→ わなの輪に入れる → (動物を)わなで捕らえる → (人を)計略にはめる・巻きこむ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to catch an animal in a trap; to trick someone so that they are caught in a difficult situation."
+    }
+  ],
+  "cautions": [
+    "動物にも人にも使う。人なら「(だまして)まんまと巻きこむ」",
+    "be ensnared in A=A(わな・面倒)にからめとられる、の受け身が多い",
+    "trap=閉じこめる/snare・ensnare=輪でからめとる。entrap=おびき入れて罪などにはめる"
+  ],
+  "patterns": [
+    {
+      "form": "ensnare A",
+      "meaning": "A をわなにかける"
+    },
+    {
+      "form": "be ensnared in / by A",
+      "meaning": "A にからめとられる"
+    },
+    {
+      "form": "ensnare A in B",
+      "meaning": "A を B に巻きこむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "The hunters used ropes to ensnare rabbits.",
+      "ja": "猟師たちはロープでウサギをわなにかけた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "A bird was ensnared in the fishing net.",
+      "ja": "一羽の鳥が漁網にからまっていた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The con man ensnared elderly people with false promises.",
+      "ja": "その詐欺師はうその約束で高齢者をだました。"
+    },
+    {
+      "source": "original",
+      "label": "巻きこむ",
+      "en": "He found himself ensnared in a political scandal.",
+      "ja": "彼は気づくと政治スキャンダルに巻きこまれていた。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "Many teenagers are ensnared by online scams.",
+      "ja": "多くの十代がネット詐欺にひっかかっている。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "She was ensnared by his charm.",
+      "ja": "彼女は彼の魅力のとりこになった。"
+    }
+  ],
+  "check_points": [
+    "be ensnared in A の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「わなにかける・巻きこむ」。trap との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4166
+    }
+  ]
+}

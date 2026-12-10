@@ -1,0 +1,89 @@
+{
+  "word": "presage",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈpresɪdʒ/",
+  "core_image": {
+    "text": "大きな出来事の前に、小さなしるしが先に来る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"54\" cy=\"64\" rx=\"24\" ry=\"12\"/><line x1=\"86\" y1=\"64\" x2=\"132\" y2=\"64\"/><polyline points=\"125,60.2 132,64 125,67.8\"/><ellipse cx=\"182\" cy=\"56\" rx=\"42\" ry=\"20\"/><line x1=\"160\" y1=\"84\" x2=\"154\" y2=\"104\"/><line x1=\"182\" y1=\"84\" x2=\"176\" y2=\"104\"/><line x1=\"204\" y1=\"84\" x2=\"198\" y2=\"104\"/></g><text x=\"54\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">前ぶれ</text><text x=\"180\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本番の嵐</text></svg>"
+  },
+  "etymology": "pre(前に)+sage(感じとる・見ぬく)→ 前もって感じとらせる → 前兆となる/名詞:前兆",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be a sign that something, usually something important or bad, will happen."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sign that something will happen."
+    }
+  ],
+  "cautions": [
+    "主語は「物事・しるし」(A presages B=A は B の前兆だ)。人が主語の「予言する」ではない",
+    "portend=不吉さが強い/presage=よい・悪い両方に使える",
+    "名詞は omen とほぼ同じ(かたい語)"
+  ],
+  "patterns": [
+    {
+      "form": "A presage(s) B",
+      "meaning": "A は B の前兆である"
+    },
+    {
+      "form": "a presage of A",
+      "meaning": "A の前兆"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "前兆",
+      "en": "The dark clouds presaged a violent storm.",
+      "ja": "暗い雲は激しい嵐の前ぶれだった。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Falling sales may presage a recession.",
+      "ja": "売り上げの落ちこみは不況の前兆かもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "よい",
+      "en": "Her early success presaged a brilliant career.",
+      "ja": "彼女の早い成功は、輝かしい経歴を予感させた。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The small protests presaged the revolution that followed.",
+      "ja": "小さな抗議が、その後の革命の前ぶれとなった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Some saw the comet as a presage of disaster.",
+      "ja": "その彗星を災いの前兆と見る人もいた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The crisis had been presaged by years of warnings.",
+      "ja": "その危機には何年もの警告という前ぶれがあった。"
+    }
+  ],
+  "check_points": [
+    "A presages B の意味(A が前兆)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・歴史の長文で「〜の前ぶれとなる」。foreshadow・herald との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4160
+    }
+  ]
+}

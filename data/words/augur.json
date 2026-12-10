@@ -1,0 +1,95 @@
+{
+  "word": "augur",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈɔːɡər/",
+  "core_image": {
+    "text": "鳥の飛び方を見て、先行きのよし悪しを占う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"100\" y2=\"52\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"96\"/><polyline points=\"130,44 138,52 146,44\"/><polyline points=\"164,28 172,36 180,28\"/><polyline points=\"186,58 194,66 202,58\"/></g><text x=\"176\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">鳥で先を占う</text></svg>"
+  },
+  "etymology": "augur(古代ローマで鳥の飛び方から吉凶を読む占い師)→ 前兆を読む → 動詞:(物事が)〜の前兆となる(augur well / ill)。auspicious(幸先のよい)も同じ鳥占いから",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be a sign of how something will develop in the future."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person in ancient Rome who predicted the future by watching birds."
+    }
+  ],
+  "cautions": [
+    "augur well (for A)=(A にとって)幸先がよい ／ augur ill (for A)=先行きが暗い、の型で覚える",
+    "主語は物事(The results augur well…)。人が占う、ではない",
+    "bode well / ill とほぼ同じ意味の言いかえ",
+    "auspicious(幸先のよい)と語源つながり"
+  ],
+  "patterns": [
+    {
+      "form": "augur well (for A)",
+      "meaning": "(A にとって)よい前兆だ"
+    },
+    {
+      "form": "augur ill (for A)",
+      "meaning": "(A にとって)悪い前兆だ"
+    },
+    {
+      "form": "augur A",
+      "meaning": "A の前兆となる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "well",
+      "en": "The strong start augurs well for the rest of the season.",
+      "ja": "好調なすべり出しは、シーズンの残りに向けて幸先がよい。"
+    },
+    {
+      "source": "original",
+      "label": "ill",
+      "en": "The quarrel at the wedding augured ill for the marriage.",
+      "ja": "結婚式でのけんかは、その結婚の先行きの暗さを感じさせた。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "These figures do not augur well for the economy.",
+      "ja": "これらの数字は経済にとってよい兆しではない。"
+    },
+    {
+      "source": "original",
+      "label": "A",
+      "en": "The rising tension augured a long conflict.",
+      "ja": "高まる緊張は、長い争いを予感させた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "In ancient Rome, augurs watched the birds before a battle.",
+      "ja": "古代ローマでは、戦いの前に占い師が鳥を観察した。"
+    },
+    {
+      "source": "original",
+      "label": "bode",
+      "en": "The weather augurs (=bodes) well for the festival.",
+      "ja": "天気は祭りにとって幸先がよい。"
+    }
+  ],
+  "check_points": [
+    "augur well / ill for A の意味が言えるか",
+    "bode well との言いかえができるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "augur well for=幸先がよい、が言いかえ・空所で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4162
+    }
+  ]
+}
