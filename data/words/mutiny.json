@@ -1,0 +1,93 @@
+{
+  "word": "mutiny",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈmjuːtəni/",
+  "core_image": {
+    "text": "船の上で、部下が上官に刃向かう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"20,128 220,128 200,150 40,150\"/><circle cx=\"60\" cy=\"40\" r=\"10\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"94\"/><line x1=\"60\" y1=\"94\" x2=\"50\" y2=\"128\"/><line x1=\"60\" y1=\"94\" x2=\"70\" y2=\"128\"/><circle cx=\"96\" cy=\"40\" r=\"10\"/><line x1=\"96\" y1=\"50\" x2=\"96\" y2=\"94\"/><line x1=\"96\" y1=\"94\" x2=\"86\" y2=\"128\"/><line x1=\"96\" y1=\"94\" x2=\"106\" y2=\"128\"/><circle cx=\"180\" cy=\"40\" r=\"10\"/><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"94\"/><line x1=\"180\" y1=\"94\" x2=\"170\" y2=\"128\"/><line x1=\"180\" y1=\"94\" x2=\"190\" y2=\"128\"/><line x1=\"60\" y1=\"62\" x2=\"78\" y2=\"44\"/><line x1=\"96\" y1=\"62\" x2=\"114\" y2=\"44\"/><line x1=\"180\" y1=\"62\" x2=\"166\" y2=\"80\"/><line x1=\"120\" y1=\"70\" x2=\"156\" y2=\"70\"/><polyline points=\"149,66.2 156,70 149,73.8\"/></g><text x=\"78\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">船員たち</text><text x=\"180\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">船長</text></svg>"
+  },
+  "etymology": "ラテン語 movere(動く)から来た古フランス語 meute(暴動)→ 下の者が持ち場から動いて刃向かう → ①(船員・兵士が上官に対する)反乱 ②(動)反乱を起こす:mutiny against A ③(比ゆ)部下・仲間の反抗",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a refusal by soldiers or sailors to obey orders, especially when they try to take control from their officers."
+    },
+    {
+      "pos": "動詞",
+      "text": "to refuse to obey people in authority."
+    }
+  ],
+  "cautions": [
+    "もともと「船員・兵士が上官に」逆らう反乱(国民の反乱は rebellion / uprising)",
+    "動詞は mutiny against A(A に対して反乱を起こす)",
+    "rebel=支配に逆らう(広い)/mutiny=組織の内側で部下が上の者に刃向かう",
+    "比ゆ的に「部下・チームの反抗」にも:a mutiny among the staff"
+  ],
+  "patterns": [
+    {
+      "form": "a mutiny on a ship",
+      "meaning": "船上の反乱"
+    },
+    {
+      "form": "mutiny against A",
+      "meaning": "A に対して反乱を起こす"
+    },
+    {
+      "form": "lead a mutiny",
+      "meaning": "反乱を率いる"
+    },
+    {
+      "form": "mutinous",
+      "meaning": "反抗的な(形容詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The sailors staged a mutiny and locked the captain in his cabin.",
+      "ja": "船員たちは反乱を起こし、船長を船室に閉じ込めた。"
+    },
+    {
+      "source": "original",
+      "label": "兵士",
+      "en": "The soldiers mutinied against their commanders.",
+      "ja": "兵士たちは指揮官に対して反乱を起こした。"
+    },
+    {
+      "source": "original",
+      "label": "率いる",
+      "en": "He was hanged for leading a mutiny.",
+      "ja": "彼は反乱を率いたかどで絞首刑になった。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The new rules caused a mutiny among the staff.",
+      "ja": "新しい規則は職員の反発を招いた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The mutinous crew refused to sail any farther.",
+      "ja": "反抗的な乗組員たちはそれ以上の航海を拒んだ。"
+    }
+  ],
+  "check_points": [
+    "mutiny がふつう「船員・兵士」の反乱だと言えるか",
+    "mutiny against A の形が使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・物語の長文。rebellion・revolt との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4098
+    }
+  ]
+}

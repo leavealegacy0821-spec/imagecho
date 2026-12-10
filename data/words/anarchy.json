@@ -1,0 +1,84 @@
+{
+  "word": "anarchy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈænərki/",
+  "core_image": {
+    "text": "支配者がいなくなり、みんながばらばらに動く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"100,56 100,30 110,42 120,26 130,42 140,30 140,56 100,56\"/><line x1=\"94\" y1=\"22\" x2=\"146\" y2=\"62\"/><line x1=\"146\" y1=\"22\" x2=\"94\" y2=\"62\"/><line x1=\"120\" y1=\"104\" x2=\"76\" y2=\"84\"/><polyline points=\"80.8,90.4 76,84 84,83.4\"/><line x1=\"120\" y1=\"104\" x2=\"168\" y2=\"88\"/><polyline points=\"160.1,86.6 168,88 162.6,93.9\"/><line x1=\"120\" y1=\"104\" x2=\"84\" y2=\"132\"/><polyline points=\"91.9,130.7 84,132 87.2,124.7\"/><line x1=\"120\" y1=\"104\" x2=\"164\" y2=\"130\"/><polyline points=\"159.9,123.1 164,130 156,129.7\"/><line x1=\"120\" y1=\"104\" x2=\"124\" y2=\"74\"/><polyline points=\"119.3,80.5 124,74 126.9,81.5\"/></g><text x=\"56\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">支配者なし</text><text x=\"200\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらばら</text></svg>"
+  },
+  "etymology": "an(〜がない)+ arkhos(支配者。monarch・hierarchy と同じ仲間)→ 支配者がいない → ①無政府状態・無法状態 ②大混乱 ③anarchist=無政府主義者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a situation in which there is no government or order and people do whatever they want."
+    }
+  ],
+  "cautions": [
+    "an-(ない)+arch(支配)。monarchy=1人が支配、anarchy=だれも支配していない",
+    "chaos=まとまりがなくばらばら(何にでも)/anarchy=統治・秩序がなくなった状態(政治・社会)",
+    "形容詞は anarchic(無秩序な)。数えない名詞",
+    "descend into anarchy=無政府状態に陥る(定番)"
+  ],
+  "patterns": [
+    {
+      "form": "descend / fall into anarchy",
+      "meaning": "無政府状態に陥る"
+    },
+    {
+      "form": "complete anarchy",
+      "meaning": "まったくの無秩序"
+    },
+    {
+      "form": "anarchist / anarchic",
+      "meaning": "無政府主義者/無秩序な"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "陥る",
+      "en": "After the king was killed, the country descended into anarchy.",
+      "ja": "王が殺されたあと、その国は無政府状態に陥った。"
+    },
+    {
+      "source": "original",
+      "label": "無秩序",
+      "en": "When the teacher left, the classroom was in complete anarchy.",
+      "ja": "先生が出ていくと、教室はまったくの無法状態になった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Without laws, society would fall into anarchy.",
+      "ja": "法がなければ、社会は無秩序に陥るだろう。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The early internet had an anarchic culture.",
+      "ja": "初期のインターネットには無秩序な文化があった。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "He described himself as an anarchist.",
+      "ja": "彼は自分を無政府主義者だと言った。"
+    }
+  ],
+  "check_points": [
+    "an + arch(支配)の組み立てが言えるか",
+    "chaos とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治思想・社会の長文。chaos・disorder との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4104
+    }
+  ]
+}

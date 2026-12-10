@@ -1,0 +1,89 @@
+{
+  "word": "insurgent",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ɪnˈsɜːrdʒənt/",
+  "core_image": {
+    "text": "国の内側から武器を取って政府に立ち向かう者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"66\" cy=\"124\" rx=\"34\" ry=\"16\"/><circle cx=\"52\" cy=\"52\" r=\"10\"/><line x1=\"52\" y1=\"62\" x2=\"52\" y2=\"106\"/><line x1=\"52\" y1=\"106\" x2=\"42\" y2=\"140\"/><line x1=\"52\" y1=\"106\" x2=\"62\" y2=\"140\"/><line x1=\"52\" y1=\"74\" x2=\"86\" y2=\"66\"/><line x1=\"86\" y1=\"66\" x2=\"98\" y2=\"62\"/><rect x=\"160\" y=\"70\" width=\"56\" height=\"70\"/><polygon points=\"156,70 188,48 220,70\"/><line x1=\"104\" y1=\"64\" x2=\"150\" y2=\"76\" stroke-dasharray=\"5 5\"/><polyline points=\"144.2,70.5 150,76 142.2,77.9\"/></g><text x=\"52\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">反乱者</text><text x=\"188\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">政府</text></svg>"
+  },
+  "etymology": "in(〜に向かって)+ surgere(立ち上がる。surge・resurrect と同じ仲間)→ 権力に向かって立ち上がる → ①反乱者・武装勢力の一員 ②(形)反乱を起こしている ③insurgency=(武装した)反乱",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person fighting against the government or army of their own country."
+    },
+    {
+      "pos": "形容詞",
+      "text": "fighting against the government of one's own country."
+    }
+  ],
+  "cautions": [
+    "自国の政府・軍に対して武器を取る者(ニュース英語の定番)。insurgents と複数で使うことが多い",
+    "rebel=逆らう者(広い・日常にも)/insurgent=武装して政府に立ち向かう者(堅い・報道)",
+    "insurgency=反乱活動(状態)/insurrection=反乱(できごと)",
+    "surge(わき上がる)と同じ「立ち上がる」の語根"
+  ],
+  "patterns": [
+    {
+      "form": "insurgents",
+      "meaning": "反乱者たち・武装勢力"
+    },
+    {
+      "form": "an insurgent group",
+      "meaning": "反乱グループ"
+    },
+    {
+      "form": "insurgency",
+      "meaning": "武装反乱(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "報道",
+      "en": "Insurgents attacked a police station in the north.",
+      "ja": "武装勢力が北部の警察署を襲った。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "An insurgent group claimed responsibility for the attack.",
+      "ja": "ある反乱グループがその攻撃の犯行声明を出した。"
+    },
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The government is fighting against insurgents in the mountains.",
+      "ja": "政府は山岳地帯で反乱勢力と戦っている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The insurgency lasted for nearly ten years.",
+      "ja": "その武装反乱は10年近く続いた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "An insurgent candidate challenged the party leader.",
+      "ja": "反主流派の候補が党首に挑んだ。"
+    }
+  ],
+  "check_points": [
+    "insurgent と rebel のちがいが言えるか",
+    "insurgency の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "国際ニュース・紛争の長文。rebel との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4102
+    }
+  ]
+}
