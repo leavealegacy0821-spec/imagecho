@@ -1,0 +1,90 @@
+{
+  "word": "insolvent",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ɪnˈsɑːlvənt/",
+  "core_image": {
+    "text": "借りをとききれず、払えなくなった",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"96\" y2=\"96\"/><line x1=\"120\" y1=\"74\" x2=\"144\" y2=\"96\"/><rect x=\"40\" y=\"110\" width=\"30\" height=\"30\"/><rect x=\"170\" y=\"110\" width=\"30\" height=\"30\"/><line x1=\"170\" y1=\"110\" x2=\"200\" y2=\"140\"/><line x1=\"200\" y1=\"110\" x2=\"170\" y2=\"140\"/></g><text x=\"150\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">払えない</text></svg>"
+  },
+  "etymology": "in-(〜でない)+solvent(払いきれる)→ 借金を払いきれない → 支払い不能の・債務超過の(倒産寸前・倒産)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not having enough money to pay what you owe."
+    }
+  ],
+  "cautions": [
+    "insolvent=支払い不能(状態をいう、やや堅い)/bankrupt=法的に破産した(手続きを経た)",
+    "go / become insolvent=支払い不能になる",
+    "名詞 insolvency=支払い不能・債務超過",
+    "反対は solvent"
+  ],
+  "patterns": [
+    {
+      "form": "go / become insolvent",
+      "meaning": "支払い不能になる"
+    },
+    {
+      "form": "be declared insolvent",
+      "meaning": "支払い不能と宣告される"
+    },
+    {
+      "form": "an insolvent company",
+      "meaning": "支払い不能の会社"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "なる",
+      "en": "The airline went insolvent after years of losses.",
+      "ja": "その航空会社は何年もの赤字のあと支払い不能になった。"
+    },
+    {
+      "source": "original",
+      "label": "宣告",
+      "en": "The firm was declared insolvent by the court.",
+      "ja": "その会社は裁判所により支払い不能と宣告された。"
+    },
+    {
+      "source": "original",
+      "label": "銀行",
+      "en": "Several insolvent banks were rescued by the government.",
+      "ja": "支払い不能になったいくつかの銀行が政府に救済された。"
+    },
+    {
+      "source": "original",
+      "label": "連鎖",
+      "en": "When one big company becomes insolvent, its suppliers may follow.",
+      "ja": "大企業が一つ支払い不能になると、取引先も続くことがある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Being short of cash is not the same as being insolvent.",
+      "ja": "現金が足りないことは、支払い不能であることと同じではない。"
+    },
+    {
+      "source": "original",
+      "label": "insolvency",
+      "en": "The number of insolvencies rose sharply last year.",
+      "ja": "昨年は支払い不能(倒産)の件数が急増した。"
+    }
+  ],
+  "check_points": [
+    "insolvent と bankrupt のちがいが言えるか",
+    "go insolvent の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で bankrupt の言いかえとして。in- の否定で意味を推測させる問題にも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4155
+    }
+  ]
+}

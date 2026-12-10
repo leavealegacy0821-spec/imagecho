@@ -1,0 +1,90 @@
+{
+  "word": "creditor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkredɪtər/",
+  "core_image": {
+    "text": "相手を信じてお金を貸した側",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"80\" y2=\"90\"/><rect x=\"80\" y=\"84\" width=\"18\" height=\"14\"/><line x1=\"102\" y1=\"90\" x2=\"160\" y2=\"90\"/><polyline points=\"153,86.2 160,90 153,93.8\"/></g><text x=\"50\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">貸した側</text><text x=\"190\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">借りた側</text></svg>"
+  },
+  "etymology": "cred(信じる)+-itor(人)→ 相手を信じて貸す人 → 債権者(お金を返してもらう権利がある側)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person, bank or company that you owe money to."
+    }
+  ],
+  "cautions": [
+    "creditor=貸した側(債権者)⇔ debtor=借りた側(債務者)。入れちがえやすい",
+    "lender=貸し手(一般)/creditor=返してもらう権利がある側(法律・経済の語)",
+    "credit(信用・つけ)と同じ cred(信じる)。credible・incredible も同じ仲間",
+    "creditor nation=債権国(外国にお金を貸している国)"
+  ],
+  "patterns": [
+    {
+      "form": "pay (back) one's creditors",
+      "meaning": "債権者に返済する"
+    },
+    {
+      "form": "a creditor nation",
+      "meaning": "債権国"
+    },
+    {
+      "form": "creditors and debtors",
+      "meaning": "債権者と債務者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "返済",
+      "en": "The company could not pay its creditors.",
+      "ja": "その会社は債権者に返済できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "集まる",
+      "en": "The creditors met to decide what to do with the bankrupt firm.",
+      "ja": "債権者たちは倒産した会社をどうするか決めるために集まった。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "Japan has long been one of the world's largest creditor nations.",
+      "ja": "日本は長く世界最大級の債権国の一つである。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "When a firm fails, creditors and debtors both suffer.",
+      "ja": "会社がつぶれると、債権者も債務者も苦しむ。"
+    },
+    {
+      "source": "original",
+      "label": "権利",
+      "en": "As a creditor, the bank has a right to the money.",
+      "ja": "債権者として、銀行にはそのお金を受け取る権利がある。"
+    },
+    {
+      "source": "original",
+      "label": "逃げる",
+      "en": "He moved abroad to escape his creditors.",
+      "ja": "彼は債権者から逃れるために海外へ移った。"
+    }
+  ],
+  "check_points": [
+    "creditor と debtor のどちらが貸した側か言えるか",
+    "cred の意味(信じる)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の経済話題で。debtor との取りちがえを内容一致で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4151
+    }
+  ]
+}

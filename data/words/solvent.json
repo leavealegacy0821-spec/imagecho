@@ -1,0 +1,95 @@
+{
+  "word": "solvent",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsɑːlvənt/",
+  "core_image": {
+    "text": "借りをとき放ち、払いきれる/ものをとかす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"50\" height=\"70\"/><line x1=\"40\" y1=\"90\" x2=\"90\" y2=\"90\"/><circle cx=\"60\" cy=\"110\" r=\"4\"/><circle cx=\"72\" cy=\"122\" r=\"4\"/><circle cx=\"56\" cy=\"128\" r=\"3\"/><rect x=\"150\" y=\"100\" width=\"56\" height=\"40\"/><line x1=\"96\" y1=\"120\" x2=\"144\" y2=\"120\"/><polyline points=\"137,116.2 144,120 137,123.8\"/><polyline points=\"160,90 174,80 196,70\"/></g><text x=\"30\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とかす</text><text x=\"150\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">払いきれる</text></svg>"
+  },
+  "etymology": "solv(とく・ゆるめる)+-ent(〜する)→ とき放つ → (借りをとききって)支払い能力のある/(ものをとかす)溶剤",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "having enough money to pay all your debts."
+    },
+    {
+      "pos": "名詞",
+      "text": "a liquid that can dissolve another substance."
+    }
+  ],
+  "cautions": [
+    "solvent=借金を払いきれる ⇔ insolvent=払いきれない(倒産状態)",
+    "名詞で「溶剤」(化学の文)。solve・dissolve と同じ solv(とく)",
+    "solution=解決/(化学で)溶液、と意味の出方が同じ",
+    "名詞 solvency=支払い能力"
+  ],
+  "patterns": [
+    {
+      "form": "remain / stay solvent",
+      "meaning": "支払い能力を保つ"
+    },
+    {
+      "form": "a solvent company",
+      "meaning": "支払い能力のある会社"
+    },
+    {
+      "form": "an organic solvent",
+      "meaning": "有機溶剤"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "保つ",
+      "en": "The company cut costs to remain solvent.",
+      "ja": "その会社は支払い能力を保つために費用を削った。"
+    },
+    {
+      "source": "original",
+      "label": "銀行",
+      "en": "Only a few banks were still solvent after the crisis.",
+      "ja": "危機のあと、支払い能力が残っていた銀行はわずかだった。"
+    },
+    {
+      "source": "original",
+      "label": "家計",
+      "en": "We need to spend less if we want to stay solvent.",
+      "ja": "やっていけるようにしたいなら、支出を減らさなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "溶剤",
+      "en": "Water is the most common solvent in nature.",
+      "ja": "水は自然界でもっともありふれた溶剤だ。"
+    },
+    {
+      "source": "original",
+      "label": "化学",
+      "en": "Some paint solvents are harmful if you breathe them in.",
+      "ja": "ペンキの溶剤の中には吸いこむと有害なものもある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A solvent firm can pay its debts; an insolvent one cannot.",
+      "ja": "支払い能力のある会社は借金を払えるが、ない会社は払えない。"
+    }
+  ],
+  "check_points": [
+    "solvent の2つの意味(支払い能力のある/溶剤)が言えるか",
+    "solve と同じ語根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済文で「支払い能力のある」、理科系の文で「溶剤」。多義に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4154
+    }
+  ]
+}

@@ -1969,7 +1969,7 @@
     },
     {
       "title": "使い分け:借りる・貸す",
-      "note": "borrow=無料で借りる ／ lend=無料で貸す ／ rent=お金を払って借りる・貸す ／ hire=(短期で)お金を払って借りる ／ owe=借りがある ／ loan=返す約束で貸し借りするお金(ローン) ／ debt=背負っている返すべき借金",
+      "note": "borrow=無料で借りる ／ lend=無料で貸す ／ rent=お金を払って借りる・貸す ／ hire=(短期で)お金を払って借りる ／ owe=借りがある ／ loan=返す約束で貸し借りするお金(ローン) ／ debt=背負っている返すべき借金 ／ mortgage=家を担保にした住宅ローン ／ collateral=借金の横にそえる担保(物) ／ creditor=信じて貸した側(債権者) ／ debtor=借りを背負って返す側(債務者)",
       "words": [
         "borrow",
         "lend",
@@ -1977,7 +1977,11 @@
         "hire",
         "owe",
         "loan",
-        "debt"
+        "debt",
+        "mortgage",
+        "collateral",
+        "creditor",
+        "debtor"
       ]
     },
     {
@@ -4575,7 +4579,7 @@
     },
     {
       "title": "使い分け:経済のしくみ(長文の用語)",
-      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ",
+      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿",
       "words": [
         "inflation",
         "recession",
@@ -4592,7 +4596,13 @@
         "monetary",
         "levy",
         "liability",
-        "lucrative"
+        "lucrative",
+        "dividend",
+        "equity",
+        "solvent",
+        "insolvent",
+        "deflation",
+        "ledger"
       ]
     },
     {

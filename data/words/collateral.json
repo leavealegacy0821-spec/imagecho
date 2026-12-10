@@ -1,0 +1,99 @@
+{
+  "word": "collateral",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/kəˈlætərəl/",
+  "core_image": {
+    "text": "本筋の横にそえて置かれたもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"88\"/><rect x=\"96\" y=\"80\" width=\"22\" height=\"16\"/><rect x=\"150\" y=\"100\" width=\"40\" height=\"40\"/><polyline points=\"146,100 170,82 194,100\"/><line x1=\"124\" y1=\"90\" x2=\"146\" y2=\"96\"/><polyline points=\"140.2,90.5 146,96 138.2,97.9\"/></g><text x=\"130\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">横にそえる担保</text></svg>"
+  },
+  "etymology": "col-(いっしょに)+later(横・側)→ 横にならぶ → (借金の横にそえる)担保/形容詞:本筋の横の → 付随的な・巻きぞえの(collateral damage)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "property or something valuable that you promise to give to a lender if you cannot pay back a loan."
+    },
+    {
+      "pos": "形容詞",
+      "text": "connected with something but less important; happening as a side effect."
+    }
+  ],
+  "cautions": [
+    "as collateral=担保として(for a loan と結びつく)",
+    "collateral damage=(戦争などの)巻きぞえ被害・付随的な損害",
+    "mortgage=家を担保にしたローンそのもの/collateral=担保に差し出す物",
+    "数えない名詞(a collateral としない)"
+  ],
+  "patterns": [
+    {
+      "form": "as collateral (for A)",
+      "meaning": "(A の)担保として"
+    },
+    {
+      "form": "offer / put up collateral",
+      "meaning": "担保を差し出す"
+    },
+    {
+      "form": "collateral damage",
+      "meaning": "巻きぞえ被害"
+    },
+    {
+      "form": "collateral effects",
+      "meaning": "付随的な影響"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "担保",
+      "en": "He used his car as collateral for the loan.",
+      "ja": "彼は車をその借金の担保にした。"
+    },
+    {
+      "source": "original",
+      "label": "必要",
+      "en": "The bank refused to lend her money without collateral.",
+      "ja": "銀行は担保なしでは彼女にお金を貸すのを断った。"
+    },
+    {
+      "source": "original",
+      "label": "差し出す",
+      "en": "Farmers often put up their land as collateral.",
+      "ja": "農家はしばしば土地を担保に差し出す。"
+    },
+    {
+      "source": "original",
+      "label": "巻きぞえ",
+      "en": "The bombing caused heavy collateral damage to nearby homes.",
+      "ja": "その爆撃は近くの家々に大きな巻きぞえ被害をもたらした。"
+    },
+    {
+      "source": "original",
+      "label": "付随",
+      "en": "The new law had collateral effects that nobody had expected.",
+      "ja": "その新しい法律には、だれも予想しなかった付随的な影響があった。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The lost data was collateral damage from the system update.",
+      "ja": "失われたデータはシステム更新の巻きぞえだった。"
+    }
+  ],
+  "check_points": [
+    "as collateral の意味が言えるか",
+    "collateral damage の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・ニュース英語で「担保」「巻きぞえ被害」。語根 later(側)は lateral と同じ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4149
+    }
+  ]
+}

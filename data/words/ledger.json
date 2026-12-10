@@ -1,0 +1,94 @@
+{
+  "word": "ledger",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈledʒər/",
+  "core_image": {
+    "text": "机に置きっぱなしで書きこんでいく帳簿",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"70\" width=\"120\" height=\"16\"/><line x1=\"70\" y1=\"86\" x2=\"70\" y2=\"140\"/><line x1=\"170\" y1=\"86\" x2=\"170\" y2=\"140\"/><path d=\"M84 70 L84 50 L120 56 L156 50 L156 70\"/><line x1=\"120\" y1=\"56\" x2=\"120\" y2=\"70\"/><line x1=\"90\" y1=\"58\" x2=\"114\" y2=\"62\"/><line x1=\"126\" y1=\"62\" x2=\"150\" y2=\"58\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">お金の記録</text></svg>"
+  },
+  "etymology": "lay / lie(置く・横たわる)→ いつも同じ場所に置いてある本 → 会計の元帳・帳簿 → (記録全体)台帳",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a book or computer file in which a company records the money it receives and spends."
+    }
+  ],
+  "cautions": [
+    "account=(一つの)口座・勘定/ledger=取引を全部書きこむ帳簿そのもの",
+    "比ゆ:on the other side of the ledger=反対の面では(マイナス面・プラス面)",
+    "blockchain は「分散型台帳(distributed ledger)」と説明される",
+    "book(s) も「帳簿」の意味になる(keep the books=帳簿をつける)"
+  ],
+  "patterns": [
+    {
+      "form": "keep a ledger",
+      "meaning": "帳簿をつける"
+    },
+    {
+      "form": "record A in a ledger",
+      "meaning": "A を帳簿に記録する"
+    },
+    {
+      "form": "on the other side of the ledger",
+      "meaning": "反対の面から見ると"
+    },
+    {
+      "form": "a distributed ledger",
+      "meaning": "分散型台帳"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "Every sale was recorded in the ledger.",
+      "ja": "売上はすべて帳簿に記録された。"
+    },
+    {
+      "source": "original",
+      "label": "つける",
+      "en": "The shop owner keeps a ledger of all expenses.",
+      "ja": "店主はすべての出費の帳簿をつけている。"
+    },
+    {
+      "source": "original",
+      "label": "昔",
+      "en": "Old merchants' ledgers tell us a lot about trade in the past.",
+      "ja": "昔の商人の帳簿は、過去の商いについて多くを教えてくれる。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "On the other side of the ledger, the plan will create new jobs.",
+      "ja": "その一方で、その計画は新しい仕事を生むだろう。"
+    },
+    {
+      "source": "original",
+      "label": "技術",
+      "en": "Blockchain works like a shared digital ledger.",
+      "ja": "ブロックチェーンは共有されたデジタル台帳のように働く。"
+    },
+    {
+      "source": "original",
+      "label": "確認",
+      "en": "The accountant checked the ledger for mistakes.",
+      "ja": "会計士は帳簿に誤りがないか確かめた。"
+    }
+  ],
+  "check_points": [
+    "ledger の意味(帳簿・台帳)が言えるか",
+    "on the other side of the ledger の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の歴史・経済・IT の話題で「帳簿・台帳」。比ゆ表現も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4157
+    }
+  ]
+}

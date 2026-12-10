@@ -1,0 +1,98 @@
+{
+  "word": "deflation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/dɪˈfleɪʃn/",
+  "core_image": {
+    "text": "ふくらんだ物価から空気がぬけて下がり続ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"70\" cy=\"76\" rx=\"34\" ry=\"28\"/><line x1=\"70\" y1=\"104\" x2=\"70\" y2=\"126\"/><ellipse cx=\"180\" cy=\"114\" rx=\"18\" ry=\"14\"/><line x1=\"180\" y1=\"128\" x2=\"180\" y2=\"140\"/><line x1=\"108\" y1=\"80\" x2=\"156\" y2=\"106\"/><polyline points=\"151.7,99.3 156,106 148,106\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しぼむ物価</text></svg>"
+  },
+  "etymology": "de-(下へ・ぬく)+flare(吹く)→ 吹き入れた空気をぬく → しぼむこと → 物価が下がり続けること(デフレ)/(自信・気分が)しぼむこと",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a fall in the general level of prices in an economy."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of letting air out of something."
+    }
+  ],
+  "cautions": [
+    "inflation=物価が上がり続ける ⇔ deflation=物価が下がり続ける",
+    "物が安くなる=いいこと、とは限らない(給料も下がり、景気が悪くなる「デフレの悪循環」)",
+    "動詞 deflate=空気をぬく・(自信を)しぼませる、形容詞 deflated=がっかりした",
+    "recession=景気後退(生産・雇用が落ちる)/deflation=物価の下落(別のもの)"
+  ],
+  "patterns": [
+    {
+      "form": "a period of deflation",
+      "meaning": "デフレの時期"
+    },
+    {
+      "form": "fall into deflation",
+      "meaning": "デフレにおちいる"
+    },
+    {
+      "form": "deflate A",
+      "meaning": "A の空気をぬく・A をしぼませる"
+    },
+    {
+      "form": "feel deflated",
+      "meaning": "がっかりする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "時期",
+      "en": "Japan suffered from a long period of deflation.",
+      "ja": "日本は長いデフレの時期に苦しんだ。"
+    },
+    {
+      "source": "original",
+      "label": "悪循環",
+      "en": "Deflation can lead people to delay buying things.",
+      "ja": "デフレは人々に買い物を先のばしさせることがある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Unlike inflation, deflation makes money worth more over time.",
+      "ja": "インフレとちがい、デフレではお金の価値が時とともに上がる。"
+    },
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "The central bank lowered interest rates to fight deflation.",
+      "ja": "中央銀行はデフレと戦うために金利を下げた。"
+    },
+    {
+      "source": "original",
+      "label": "空気",
+      "en": "The tire's slow deflation was caused by a small hole.",
+      "ja": "タイヤがゆっくりしぼんだのは小さな穴のせいだった。"
+    },
+    {
+      "source": "original",
+      "label": "deflated",
+      "en": "He felt deflated when his idea was rejected.",
+      "ja": "自分の案を却下されて、彼はしょんぼりした。"
+    }
+  ],
+  "check_points": [
+    "deflation と inflation のちがいが言えるか",
+    "deflated(気分)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文・グラフ問題で inflation と対比。deflated=がっかりした、も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4156
+    }
+  ]
+}
