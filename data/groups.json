@@ -1689,7 +1689,7 @@
     },
     {
       "title": "使い分け:奪う・盗む",
-      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する)",
+      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所)",
       "words": [
         "steal",
         "rob",
@@ -1708,7 +1708,8 @@
         "filch",
         "wrest",
         "commandeer",
-        "annex"
+        "annex",
+        "pillage"
       ]
     },
     {
@@ -2673,13 +2674,14 @@
     },
     {
       "title": "使い分け:探し回る",
-      "note": "search=ふつうに探す(search A for B=Bを求めてAを探す) ／ rummage=中身をがさごそかき回して手さぐりで(自分のかばん・引き出し) ／ ransack=部屋じゅうを荒らし回って探す(泥棒・被害が残る) ／ scour=こすり取るようにすみずみまで徹底的に(広い範囲・ネットも) ／ forage=(動物・人が)食べ物を求めて広くあちこちあさる(forage for A)",
+      "note": "search=ふつうに探す(search A for B=Bを求めてAを探す) ／ rummage=中身をがさごそかき回して手さぐりで(自分のかばん・引き出し) ／ ransack=部屋じゅうを荒らし回って探す(泥棒・被害が残る) ／ scour=こすり取るようにすみずみまで徹底的に(広い範囲・ネットも) ／ forage=(動物・人が)食べ物を求めて広くあちこちあさる(forage for A) ／ scavenge=他が捨てた・残した物をあさって拾う(scavenge for A)",
       "words": [
         "search",
         "rummage",
         "ransack",
         "scour",
-        "forage"
+        "forage",
+        "scavenge"
       ]
     },
     {
@@ -2748,7 +2750,7 @@
     },
     {
       "title": "使い分け:壊す",
-      "note": "break=力を加えて割る・折る(最も広い) ／ damage=傷をつける(直せる) ／ destroy=元に戻らないほど壊す ／ ruin=めちゃくちゃにして価値をなくす ／ demolish=建物を計画的に取り壊す ／ wreck=ぶつかって形がなくなるほどぐしゃっと壊す(計画・人生にも) ／ crumble=かたまりが小さなかけらになってぽろぽろ少しずつくずれる ／ dismantle=組み立てたものを部品ごとにばらす(制度の解体にも) ／ disintegrate=まとまりがほどけてばらばらにくずれる(組織・国家の崩壊にも)",
+      "note": "break=力を加えて割る・折る(最も広い) ／ damage=傷をつける(直せる) ／ destroy=元に戻らないほど壊す ／ ruin=めちゃくちゃにして価値をなくす ／ demolish=建物を計画的に取り壊す ／ wreck=ぶつかって形がなくなるほどぐしゃっと壊す(計画・人生にも) ／ crumble=かたまりが小さなかけらになってぽろぽろ少しずつくずれる ／ dismantle=組み立てたものを部品ごとにばらす(制度の解体にも) ／ disintegrate=まとまりがほどけてばらばらにくずれる(組織・国家の崩壊にも) ／ devastate=一帯を丸ごと荒れ野にする(be devastated=心が打ちのめされる) ／ ravage=戦争・災害・病気が暴れまわってあちこちに爪あとを残す ／ raze=建物・町を地面の高さまで削り取る(raze A to the ground) ／ obliterate=塗りつぶしたように跡形もなく消す(記憶・景色にも) ／ annihilate=丸ごと「無(ゼロ)」にする・完敗させる ／ exterminate=害虫などを一匹残らず根だやしにする ／ decimate=集団の大部分をばっさり減らす(少し残る)",
       "words": [
         "break",
         "damage",
@@ -2758,7 +2760,14 @@
         "wreck",
         "crumble",
         "dismantle",
-        "disintegrate"
+        "disintegrate",
+        "devastate",
+        "ravage",
+        "raze",
+        "obliterate",
+        "annihilate",
+        "exterminate",
+        "decimate"
       ]
     },
     {
@@ -5636,7 +5645,7 @@
     },
     {
       "title": "使い分け:燃える・火を消す",
-      "note": "burn=火がついて燃えながら形が減っていく ／ flame=ゆらゆら立ちのぼる目に見える炎 ／ ignite=最初の火をつけて燃え始めさせる(論争に火をつける) ／ spark=パッと飛ぶ小さな火花(大きなことのきっかけ) ／ smoke=燃えたあとにもくもく立ちのぼる煙 ／ extinguish=燃えている火を押さえこんで消す(=put out) ／ kindle=小さな火をつけて燃え上がらせる(興味も) ／ smolder=炎を上げずに煙を出してじわじわくすぶる(怒り・対立も) ／ quench=水で火やのどのかわきをしずめきる(quench one’s thirst) ／ douse=水をざぶっと浴びせて一気に火を消す(douse A with B) ／ scorch=強い熱で表面を茶色くこがす(scorching=焼けつくように暑い) ／ singe=炎がかすめて毛や端だけちりっと焼く ／ scald=熱い湯・湯気で肌をやけどさせる(火なら burn) ／ sizzle=熱い油の上でジューッと音を立てて焼ける",
+      "note": "burn=火がついて燃えながら形が減っていく ／ flame=ゆらゆら立ちのぼる目に見える炎 ／ ignite=最初の火をつけて燃え始めさせる(論争に火をつける) ／ spark=パッと飛ぶ小さな火花(大きなことのきっかけ) ／ smoke=燃えたあとにもくもく立ちのぼる煙 ／ extinguish=燃えている火を押さえこんで消す(=put out) ／ kindle=小さな火をつけて燃え上がらせる(興味も) ／ smolder=炎を上げずに煙を出してじわじわくすぶる(怒り・対立も) ／ quench=水で火やのどのかわきをしずめきる(quench one’s thirst) ／ douse=水をざぶっと浴びせて一気に火を消す(douse A with B) ／ scorch=強い熱で表面を茶色くこがす(scorching=焼けつくように暑い) ／ singe=炎がかすめて毛や端だけちりっと焼く ／ scald=熱い湯・湯気で肌をやけどさせる(火なら burn) ／ sizzle=熱い油の上でジューッと音を立てて焼ける ／ char=表面が黒い炭になるまで焼きこがす(charred=黒こげの)",
       "words": [
         "burn",
         "flame",
@@ -5651,7 +5660,8 @@
         "scorch",
         "singe",
         "scald",
-        "sizzle"
+        "sizzle",
+        "char"
       ]
     },
     {

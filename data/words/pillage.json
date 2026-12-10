@@ -1,0 +1,85 @@
+{
+  "word": "pillage",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈpɪlɪdʒ/",
+  "core_image": {
+    "text": "戦いの勢いで、町じゅうから奪い荒らす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"46\" y2=\"86\"/><line x1=\"70\" y1=\"74\" x2=\"96\" y2=\"94\"/><circle cx=\"36\" cy=\"96\" r=\"11\"/><polygon points=\"150,140 150,96 180,72 210,96 210,140\"/><line x1=\"160\" y1=\"104\" x2=\"174\" y2=\"118\"/><line x1=\"174\" y1=\"104\" x2=\"160\" y2=\"118\"/><line x1=\"140\" y1=\"110\" x2=\"104\" y2=\"110\" stroke-dasharray=\"5 5\"/><polyline points=\"111,113.8 104,110 111,106.2\"/></g><text x=\"180\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">町じゅうから</text><text x=\"30\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">奪う</text></svg>"
+  },
+  "etymology": "古フランス語 piller(奪う・引き裂く)→ 町じゅうを荒らして奪う → ①(戦争で町・村を)略奪する ②(名)略奪",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to steal things from a place using violence, especially during a war."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of stealing things violently in war."
+    }
+  ],
+  "cautions": [
+    "目的語は町・村などの「場所」(rob と違い of は取らない)",
+    "loot=騒ぎに乗じて店などの物を盗む(現代の暴動にも)/pillage=戦争で町全体を荒らして奪う(歴史の文)",
+    "plunder=力ずくで大量に奪う(物が目的語でもよい)",
+    "loot and pillage / rape and pillage と並べて使われる"
+  ],
+  "patterns": [
+    {
+      "form": "pillage A",
+      "meaning": "A(町など)を略奪する"
+    },
+    {
+      "form": "looting and pillaging",
+      "meaning": "略奪(並べて強める)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The invaders pillaged the town and burned the church.",
+      "ja": "侵略者たちは町を略奪し、教会を焼いた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The monastery was pillaged by Vikings in 793.",
+      "ja": "その修道院は793年にヴァイキングに略奪された。"
+    },
+    {
+      "source": "original",
+      "label": "並べる",
+      "en": "The soldiers spent days looting and pillaging.",
+      "ja": "兵士たちは何日も略奪を続けた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Foreign companies pillaged the country's natural resources.",
+      "ja": "外国企業がその国の天然資源を奪い取った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Many treasures were lost during the pillage of the city.",
+      "ja": "都市の略奪の間に多くの宝が失われた。"
+    }
+  ],
+  "check_points": [
+    "pillage の目的語が場所になることが言えるか",
+    "loot とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "世界史の長文に出る。plunder / loot との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4095
+    }
+  ]
+}

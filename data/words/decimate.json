@@ -1,0 +1,79 @@
+{
+  "word": "decimate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈdesɪmeɪt/",
+  "core_image": {
+    "text": "集団の大部分をばっさり減らす(少しだけ残る)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"40\" y1=\"72\" x2=\"40\" y2=\"112\"/><line x1=\"56\" y1=\"72\" x2=\"56\" y2=\"112\"/><line x1=\"72\" y1=\"72\" x2=\"72\" y2=\"112\"/><line x1=\"88\" y1=\"72\" x2=\"88\" y2=\"112\"/><line x1=\"104\" y1=\"72\" x2=\"104\" y2=\"112\"/><line x1=\"120\" y1=\"72\" x2=\"120\" y2=\"112\"/><line x1=\"136\" y1=\"72\" x2=\"136\" y2=\"112\"/><line x1=\"152\" y1=\"72\" x2=\"152\" y2=\"112\"/><line x1=\"176\" y1=\"72\" x2=\"176\" y2=\"112\"/><line x1=\"192\" y1=\"72\" x2=\"192\" y2=\"112\"/><line x1=\"32\" y1=\"100\" x2=\"160\" y2=\"84\"/></g><text x=\"96\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大部分が消える</text><text x=\"184\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">少し残る</text></svg>"
+  },
+  "etymology": "ラテン語 decimare(10人に1人を処刑する:反乱を起こした軍への罰。decimal と同じ仲間)→ 集団を大きく間引く → いまは:大部分を殺す・激減させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to kill or destroy a large part of a group; to reduce something greatly."
+    }
+  ],
+  "cautions": [
+    "いまは「10分の1」ではなく「大部分を失わせる」意味(言いかえ:greatly reduce)",
+    "主語は病気・戦争・不況・乱獲など、受け身が多い:be decimated by disease",
+    "annihilate=全部ゼロ/decimate=大部分が失われ、少しだけ残る"
+  ],
+  "patterns": [
+    {
+      "form": "decimate A",
+      "meaning": "A を激減させる"
+    },
+    {
+      "form": "be decimated by A",
+      "meaning": "A によって激減する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "The disease decimated the native population.",
+      "ja": "その病気は先住民の人口を激減させた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Bee populations have been decimated by pesticides.",
+      "ja": "ミツバチの数は農薬によって激減している。"
+    },
+    {
+      "source": "original",
+      "label": "漁業",
+      "en": "Overfishing has decimated cod stocks in the Atlantic.",
+      "ja": "乱獲で大西洋のタラの資源は激減した。"
+    },
+    {
+      "source": "original",
+      "label": "戦争",
+      "en": "The regiment was decimated in the first week of the war.",
+      "ja": "その連隊は開戦1週間で大部分を失った。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The recession decimated small businesses in the area.",
+      "ja": "不況でその地域の小さな店の多くがつぶれた。"
+    }
+  ],
+  "check_points": [
+    "decimate のいまの意味(大部分を減らす)が言えるか",
+    "annihilate とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "生態系・歴史・医療の長文。greatly reduce との言いかえ問題に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4094
+    }
+  ]
+}

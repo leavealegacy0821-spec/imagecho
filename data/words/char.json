@@ -1,0 +1,83 @@
+{
+  "word": "char",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/tʃɑːr/",
+  "core_image": {
+    "text": "表面が黒い炭になるまで焼きこがす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"104\" width=\"120\" height=\"26\"/><ellipse cx=\"60\" cy=\"117\" rx=\"8\" ry=\"13\"/><line x1=\"80\" y1=\"104\" x2=\"92\" y2=\"130\"/><line x1=\"104\" y1=\"104\" x2=\"116\" y2=\"130\"/><line x1=\"128\" y1=\"104\" x2=\"140\" y2=\"130\"/><line x1=\"152\" y1=\"104\" x2=\"164\" y2=\"130\"/><path d=\"M90 100 Q84 80 96 66 Q100 82 108 76 Q112 60 122 50 Q126 72 136 70 Q144 80 140 100\"/></g><text x=\"120\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">黒こげの炭</text><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">強い火</text></svg>"
+  },
+  "etymology": "charcoal(炭)から生まれた語 → 炭になるまで焼く → ①黒こげにする・黒こげになる ②(料理で)表面を強火であぶる ※活用 char-charred-charred(r を重ねる)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to burn something so that its surface becomes black."
+    }
+  ],
+  "cautions": [
+    "過去分詞 charred が形容詞でよく出る:charred wood / charred remains(黒こげの残骸)",
+    "r を重ねる:charred, charring",
+    "scorch=表面を茶色くこがす/singe=端をちりっと焼く/char=黒い炭になるまで焼く"
+  ],
+  "patterns": [
+    {
+      "form": "char A",
+      "meaning": "A を黒こげにする"
+    },
+    {
+      "form": "be charred",
+      "meaning": "黒こげになる"
+    },
+    {
+      "form": "charred remains / wood",
+      "meaning": "黒こげの残骸・木"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "火事",
+      "en": "The fire charred the walls of the house.",
+      "ja": "火事で家の壁が黒こげになった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Firefighters found charred remains in the building.",
+      "ja": "消防士は建物の中で黒こげの残骸を見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "Char the peppers over an open flame until the skin turns black.",
+      "ja": "皮が黒くなるまでピーマンを直火であぶりなさい。"
+    },
+    {
+      "source": "original",
+      "label": "山火事",
+      "en": "After the wildfire, only charred trees were left on the hill.",
+      "ja": "山火事のあと、丘には黒こげの木しか残らなかった。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "The toast began to char at the edges.",
+      "ja": "トーストのふちが黒くこげ始めた。"
+    }
+  ],
+  "check_points": [
+    "charred の意味が言えるか",
+    "scorch・singe との程度のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "火事・災害の文で charred。scorch / burn との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4097
+    }
+  ]
+}

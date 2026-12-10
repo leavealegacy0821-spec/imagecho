@@ -1,0 +1,80 @@
+{
+  "word": "raze",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/reɪz/",
+  "core_image": {
+    "text": "建物を地面の高さまで削り取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"36\" y=\"56\" width=\"44\" height=\"84\"/><line x1=\"46\" y1=\"70\" x2=\"56\" y2=\"70\"/><line x1=\"62\" y1=\"70\" x2=\"72\" y2=\"70\"/><line x1=\"46\" y1=\"90\" x2=\"56\" y2=\"90\"/><line x1=\"62\" y1=\"90\" x2=\"72\" y2=\"90\"/><line x1=\"96\" y1=\"98\" x2=\"136\" y2=\"98\"/><polyline points=\"129,94.2 136,98 129,101.8\"/><polyline points=\"150,140 160,134 172,138 186,132 200,137 214,140\"/></g><text x=\"58\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">建物</text><text x=\"182\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地面と同じ高さ</text></svg>"
+  },
+  "etymology": "ラテン語 radere(こする・削る。erase と同じ仲間)→ 地面すれすれまで削り取る → (町・建物を)跡形もなく取り壊す:raze A to the ground",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to completely destroy a building or town so that nothing is left standing."
+    }
+  ],
+  "cautions": [
+    "raze A to the ground の形がほとんど(「地面まで」で強める)",
+    "raise(上げる)と発音が同じ /reɪz/ なのに意味はほぼ反対",
+    "demolish=計画的に取り壊す/raze=地面の高さまで完全になくす(戦火・火事・命令で)",
+    "受け身 be razed (to the ground) が多い"
+  ],
+  "patterns": [
+    {
+      "form": "raze A (to the ground)",
+      "meaning": "A を跡形もなく取り壊す"
+    },
+    {
+      "form": "be razed by fire",
+      "meaning": "火事で焼け落ちる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "戦争",
+      "en": "The army razed the village to the ground.",
+      "ja": "軍はその村を跡形もなく破壊した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The old factory was razed to make way for a park.",
+      "ja": "公園を作るため、古い工場は取り壊された。"
+    },
+    {
+      "source": "original",
+      "label": "火事",
+      "en": "Much of the city was razed by the great fire.",
+      "ja": "大火で町の大部分が焼け落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The castle was razed after the war and never rebuilt.",
+      "ja": "城は戦後に取り壊され、二度と建て直されなかった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "They did not just damage the temple; they razed it.",
+      "ja": "彼らは寺院を傷つけただけでなく、跡形もなく壊した。"
+    }
+  ],
+  "check_points": [
+    "raze A to the ground の意味が言えるか",
+    "raise と発音が同じだと知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史の長文で razed to the ground。demolish・destroy との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4090
+    }
+  ]
+}
