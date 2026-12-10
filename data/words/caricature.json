@@ -1,0 +1,93 @@
+{
+  "word": "caricature",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkærɪkətʃər/",
+  "core_image": {
+    "text": "特徴をぐっと盛って描く、からかいの似顔絵",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"60\" cy=\"80\" r=\"20\"/><line x1=\"60\" y1=\"78\" x2=\"60\" y2=\"86\"/><line x1=\"52\" y1=\"94\" x2=\"68\" y2=\"94\"/><line x1=\"88\" y1=\"80\" x2=\"128\" y2=\"80\"/><polyline points=\"121,76.2 128,80 121,83.8\"/><circle cx=\"176\" cy=\"80\" r=\"28\"/><ellipse cx=\"176\" cy=\"88\" rx=\"8\" ry=\"18\"/><ellipse cx=\"146\" cy=\"78\" rx=\"6\" ry=\"12\"/><ellipse cx=\"206\" cy=\"78\" rx=\"6\" ry=\"12\"/><circle cx=\"166\" cy=\"70\" r=\"3\"/><circle cx=\"186\" cy=\"70\" r=\"3\"/></g><text x=\"108\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">特徴を大きく</text></svg>"
+  },
+  "etymology": "イタリア語 caricare(荷を積みすぎる・誇張する)→ 特徴を盛りすぎた絵 → 風刺画・似顔絵(カリカチュア)→ ゆがめた描き方、まるで戯画のような人・もの",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a funny drawing or description of someone that makes some of their features bigger than they really are."
+    },
+    {
+      "pos": "名詞",
+      "text": "a description of someone or something that is too simple or exaggerated to be true."
+    },
+    {
+      "pos": "動詞",
+      "text": "to draw or describe someone in an exaggerated way."
+    }
+  ],
+  "cautions": [
+    "似顔絵だけでなく「単純化・誇張しすぎた(不正確な)描き方」の意味が長文で多い",
+    "a caricature of A=A のゆがんだ・誇張しすぎた姿",
+    "cartoon=漫画全般/caricature=特徴を誇張した人物の絵",
+    "動詞 caricature A as B=A を B として誇張して描く"
+  ],
+  "patterns": [
+    {
+      "form": "a caricature of A",
+      "meaning": "A の似顔絵/A のゆがんだ姿"
+    },
+    {
+      "form": "caricature A as B",
+      "meaning": "A を B として誇張して描く"
+    },
+    {
+      "form": "draw a caricature",
+      "meaning": "似顔絵を描く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "似顔絵",
+      "en": "The artist drew a caricature of the prime minister with huge ears.",
+      "ja": "画家は首相を大きな耳の似顔絵に描いた。"
+    },
+    {
+      "source": "original",
+      "label": "誇張",
+      "en": "The movie presents a caricature of scientists as cold and strange.",
+      "ja": "その映画は科学者を冷たく変わった人として誇張して描いている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Tourists are often caricatured as loud and rude.",
+      "ja": "観光客はしばしばうるさく無礼な人として誇張して描かれる。"
+    },
+    {
+      "source": "original",
+      "label": "ゆがみ",
+      "en": "His speech was a caricature of his opponent's real views.",
+      "ja": "彼の演説は相手の本当の考えをゆがめて描いたものだった。"
+    },
+    {
+      "source": "original",
+      "label": "旅行",
+      "en": "At the fair, I had my caricature drawn for five dollars.",
+      "ja": "お祭りで5ドルで似顔絵を描いてもらった。"
+    }
+  ],
+  "check_points": [
+    "caricature の「誇張しすぎた描き方」の意味が言えるか",
+    "stereotype との関係(ステレオタイプの誇張)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で「誇張された人物像」の意味。stereotype と一緒に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4137
+    }
+  ]
+}
