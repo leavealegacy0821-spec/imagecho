@@ -1,0 +1,90 @@
+{
+  "word": "inoculate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈnɑːkjuleɪt/",
+  "core_image": {
+    "text": "小さな芽を植えつけ、本番に強くする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"72\" width=\"78\" height=\"24\"/><circle cx=\"80\" cy=\"84\" r=\"2\"/><circle cx=\"70\" cy=\"79\" r=\"2\"/><circle cx=\"72\" cy=\"90\" r=\"2\"/><line x1=\"120\" y1=\"84\" x2=\"100\" y2=\"84\"/><rect x=\"120\" y=\"77\" width=\"70\" height=\"14\"/><line x1=\"190\" y1=\"84\" x2=\"210\" y2=\"84\"/><line x1=\"210\" y1=\"75\" x2=\"210\" y2=\"93\"/></g><text x=\"60\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小さく植えつける</text></svg>"
+  },
+  "etymology": "in-(中に)+ oculus(ラテン語「目」→ 植物の「芽」)→ 芽を接ぎ木する → (弱めた菌を)植えつける → 予防接種する/(悪い考えに)前もって免疫をつける",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put a weak form of a disease into a person or animal so that they become protected against it."
+    }
+  ],
+  "cautions": [
+    "inoculate A against B(AにBの予防接種をする)/inoculate A with B(AにBを植えつける)",
+    "比喩:inoculate A against B=Aが悪い影響に流されないよう前もって備えさせる(inoculate students against propaganda)",
+    "ジェンナーの種痘(ワクチンの始まり)の話の長文によく出る",
+    "immunize=免疫がつく結果/inoculate=小さく植えつけるやり方"
+  ],
+  "patterns": [
+    {
+      "form": "inoculate A against B",
+      "meaning": "AにBの予防接種をする・Bに備えさせる"
+    },
+    {
+      "form": "inoculate A with B",
+      "meaning": "AにBを植えつける"
+    },
+    {
+      "form": "inoculation",
+      "meaning": "予防接種"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予防",
+      "en": "Jenner inoculated a boy against smallpox in 1796.",
+      "ja": "ジェンナーは1796年に少年に天然痘の予防接種をした。"
+    },
+    {
+      "source": "original",
+      "label": "方法",
+      "en": "The animals were inoculated with a weak form of the virus.",
+      "ja": "動物たちは、弱めたウイルスを接種された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Inoculation saved millions of lives in the twentieth century.",
+      "ja": "予防接種は20世紀に何百万もの命を救った。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Teaching critical thinking can inoculate students against fake news.",
+      "ja": "批判的に考える力を教えれば、生徒をにせのニュースに流されにくくできる。"
+    },
+    {
+      "source": "original",
+      "label": "旅行",
+      "en": "Travelers to the region must be inoculated against yellow fever.",
+      "ja": "その地域へ行く旅行者は、黄熱病の予防接種を受けなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Inoculating people with a mild form of a disease protects them from the real thing.",
+      "ja": "病気を弱い形で植えつけておくと、本物から身を守れる。"
+    }
+  ],
+  "check_points": [
+    "oculus(目・芽)から「芽を植えつける」が言えるか",
+    "比喩の「前もって備えさせる」が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "inoculate = vaccinate / immunize の言いかえ。種痘の歴史の長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4286
+    }
+  ]
+}

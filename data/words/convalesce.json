@@ -1,0 +1,89 @@
+{
+  "word": "convalesce",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌkɑːnvəˈles/",
+  "core_image": {
+    "text": "病みあがりの体で、静かに力をたくわえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"85\" y1=\"75\" x2=\"85\" y2=\"140\"/><line x1=\"85\" y1=\"114\" x2=\"140\" y2=\"114\"/><line x1=\"140\" y1=\"114\" x2=\"140\" y2=\"140\"/><circle cx=\"102\" cy=\"72\" r=\"10\"/><line x1=\"102\" y1=\"82\" x2=\"102\" y2=\"108\"/><line x1=\"102\" y1=\"108\" x2=\"132\" y2=\"108\"/><line x1=\"132\" y1=\"108\" x2=\"132\" y2=\"138\"/><line x1=\"102\" y1=\"90\" x2=\"122\" y2=\"100\"/><circle cx=\"195\" cy=\"45\" r=\"12\"/><line x1=\"195\" y1=\"25\" x2=\"195\" y2=\"29\"/><line x1=\"215\" y1=\"45\" x2=\"211\" y2=\"45\"/><line x1=\"175\" y1=\"45\" x2=\"179\" y2=\"45\"/></g><text x=\"170\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">療養の日々</text></svg>"
+  },
+  "etymology": "con-(すっかり)+ valescere(ラテン語「強くなり始める」。valere「強い」:value / valid と同じ根)→ すっかり強くなっていく → (病後に)療養する・回復期にある",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to spend time resting and getting well after an illness."
+    }
+  ],
+  "cautions": [
+    "病気そのものが治る瞬間ではなく、治ったあとの「療養期間」を過ごすこと",
+    "名詞 convalescence(回復期・療養)と形容詞 convalescent(回復期の)も長文に出る",
+    "recuperate=力を取り戻していく/convalesce=その間を静かに休んで過ごす"
+  ],
+  "patterns": [
+    {
+      "form": "convalesce at home",
+      "meaning": "家で療養する"
+    },
+    {
+      "form": "a period of convalescence",
+      "meaning": "回復期・療養期間"
+    },
+    {
+      "form": "a convalescent home",
+      "meaning": "療養所"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "療養",
+      "en": "After leaving the hospital, he convalesced at his parents' house.",
+      "ja": "退院後、彼は両親の家で療養した。"
+    },
+    {
+      "source": "original",
+      "label": "場所",
+      "en": "In the past, rich people went to the seaside to convalesce.",
+      "ja": "昔は、お金持ちは海辺へ行って療養した。"
+    },
+    {
+      "source": "original",
+      "label": "期間",
+      "en": "She needs a long period of convalescence after the surgery.",
+      "ja": "手術のあと、彼女には長い療養期間が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "施設",
+      "en": "The soldiers were sent to a convalescent home in the country.",
+      "ja": "兵士たちは田舎の療養所に送られた。"
+    },
+    {
+      "source": "original",
+      "label": "過ごし方",
+      "en": "While convalescing, he read dozens of novels.",
+      "ja": "療養している間に、彼は何十冊も小説を読んだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He has recovered from the flu, but he is still convalescing.",
+      "ja": "彼はインフルエンザは治ったが、まだ療養中だ。"
+    }
+  ],
+  "check_points": [
+    "valere(強い)から「すっかり強くなっていく」が言えるか",
+    "recuperate とのちがい(療養期間を過ごす)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "convalesce = recover / rest after illness の言いかえ。名詞 convalescence も長文に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4282
+    }
+  ]
+}

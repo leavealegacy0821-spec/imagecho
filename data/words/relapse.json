@@ -1,0 +1,99 @@
+{
+  "word": "relapse",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/rɪˈlæps/",
+  "core_image": {
+    "text": "治りかけた坂を、ずるずる滑り戻る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"140\" x2=\"210\" y2=\"50\"/><circle cx=\"150\" cy=\"70\" r=\"8\"/><line x1=\"135\" y1=\"70\" x2=\"70\" y2=\"101\"/><polyline points=\"78,101.4 70,101 74.7,94.5\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すべり戻る</text><text x=\"205\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">回復</text></svg>"
+  },
+  "etymology": "re-(元へ・後ろへ)+ labi(ラテン語「すべる」。lapse と同じ根)→ 元の状態へすべり戻る → (病気が)ぶり返す・(悪いくせに)逆戻りする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to become ill again after seeming to get better, or to start behaving badly again."
+    },
+    {
+      "pos": "名詞",
+      "text": "the fact of becoming ill again, or of returning to a bad habit."
+    }
+  ],
+  "cautions": [
+    "relapse into A(Aへ逆戻りする):into を使う。relapse into silence(また黙りこむ)のようにも",
+    "名詞は have / suffer a relapse(ぶり返す)",
+    "recover=回復する(上り坂)/relapse=いったん良くなってから悪い方へすべり戻る(下り坂)",
+    "lapse=ちょっとすべること(a lapse of memory=度忘れ)。re- がついて「元へすべり戻る」"
+  ],
+  "patterns": [
+    {
+      "form": "relapse into A",
+      "meaning": "Aに逆戻りする"
+    },
+    {
+      "form": "have / suffer a relapse",
+      "meaning": "(病気が)ぶり返す"
+    },
+    {
+      "form": "relapse into silence",
+      "meaning": "また黙りこむ"
+    },
+    {
+      "form": "the risk of relapse",
+      "meaning": "再発の危険"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "He seemed to be getting better, but then he relapsed.",
+      "ja": "彼は良くなっているように見えたが、その後ぶり返した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "She suffered a relapse and had to go back to the hospital.",
+      "ja": "彼女は病気がぶり返して、また入院しなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "くせ",
+      "en": "After a month without smoking, he relapsed into his old habit.",
+      "ja": "1か月禁煙したあと、彼は昔のくせに逆戻りした。"
+    },
+    {
+      "source": "original",
+      "label": "沈黙",
+      "en": "The boy answered once and then relapsed into silence.",
+      "ja": "少年は一度答えたが、また黙りこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "Getting enough rest reduces the risk of relapse.",
+      "ja": "十分に休めば、再発の危険が減る。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Recovering takes weeks, but relapsing can happen in a day.",
+      "ja": "回復には何週間もかかるが、ぶり返すのは1日で起こりうる。"
+    }
+  ],
+  "check_points": [
+    "re-+lapse(すべる)から「すべり戻る」が言えるか",
+    "relapse into A の into が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "relapse = become ill again / return to a bad habit の言いかえ。relapse into の into が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4280
+    }
+  ]
+}

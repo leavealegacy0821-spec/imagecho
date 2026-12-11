@@ -1,0 +1,94 @@
+{
+  "word": "immunize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɪmjunaɪz/",
+  "core_image": {
+    "text": "からだに盾を持たせ、病気をはね返させる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"74\" x2=\"136\" y2=\"78\"/><line x1=\"150\" y1=\"74\" x2=\"164\" y2=\"98\"/><path d=\"M115 62 L135 62 L135 94 Q125 108 115 94 Z\"/><line x1=\"30\" y1=\"72\" x2=\"108\" y2=\"76\"/><polyline points=\"101.2,71.8 108,76 100.8,79.5\"/><line x1=\"108\" y1=\"86\" x2=\"50\" y2=\"116\" stroke-dasharray=\"5 5\"/><polyline points=\"58,116.2 50,116 54.5,109.4\"/></g><text x=\"60\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はね返す</text></svg>"
+  },
+  "etymology": "immune(ラテン語 immunis「務め・負担を免れた」:in-(ない)+ munus(務め))+ -ize(〜にする)→ (病気を)免れた状態にする → 免疫をつける・予防接種する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to protect a person or animal from a disease, especially by giving them a vaccine."
+    }
+  ],
+  "cautions": [
+    "immunize A against B(AにBへの免疫をつける):against を使う",
+    "vaccinate=ワクチンを打つ行為/immunize=免疫がついて守られる結果まで言う/inoculate=少量の菌を植えつける(歴史・比喩でも)",
+    "形容詞 immune:be immune to A(Aに免疫がある・動じない)は比喩で頻出:immune to criticism",
+    "名詞 immunity は「免疫」のほか「(罰や義務の)免除」:diplomatic immunity"
+  ],
+  "patterns": [
+    {
+      "form": "immunize A against B",
+      "meaning": "AにBへの免疫をつける"
+    },
+    {
+      "form": "be immunized",
+      "meaning": "予防接種を受ける"
+    },
+    {
+      "form": "be immune to A",
+      "meaning": "Aに免疫がある・動じない"
+    },
+    {
+      "form": "the immune system",
+      "meaning": "免疫系"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予防",
+      "en": "All children should be immunized against measles.",
+      "ja": "子どもはみなはしかの予防接種を受けるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "The program aims to immunize millions of people in poor areas.",
+      "ja": "その計画は、貧しい地域の何百万人に予防接種することを目ざしている。"
+    },
+    {
+      "source": "original",
+      "label": "しくみ",
+      "en": "The immune system protects the body from viruses.",
+      "ja": "免疫系はウイルスから体を守る。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "She seems to be immune to criticism.",
+      "ja": "彼女は批判に動じないようだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Having the disease once gives you lifelong immunity.",
+      "ja": "その病気に一度かかると、一生免疫がつく。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Being vaccinated does not always mean being fully immunized.",
+      "ja": "ワクチンを打っても、完全に免疫がつくとはかぎらない。"
+    }
+  ],
+  "check_points": [
+    "immunize A against B の against が言えるか",
+    "vaccinate / inoculate とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "immune to A(Aに動じない)の比喩と、immunize against の against が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4285
+    }
+  ]
+}
