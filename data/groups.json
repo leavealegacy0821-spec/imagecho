@@ -3404,7 +3404,7 @@
     },
     {
       "title": "使い分け:医療・感染症(長文の用語)",
-      "note": "quarantine=うつらないよう囲いの中にしばらく離しておく(由来は40日) ／ surgery=手で体を開いて中から治す(外科・手術) ／ transplant=根ごと別の場所へ植えかえて生かす(移植) ／ dose=1回に与えるぶんだけはかった量 ／ vaccine=かかる前に弱い病原体で守りを覚えさせる ／ antibiotic=入りこんだ細菌をやっつける薬(ウイルスには効かない) ／ infect=病原体が中に入りこんで相手を染める(動き) ／ contagious=触れ合うだけで人から人へうつりやすい(性質) ／ epidemic=ひとつの地域の人々にいっせいに広がる ／ pandemic=世界じゅうのすべての人々に広がる",
+      "note": "quarantine=うつらないよう囲いの中にしばらく離しておく(由来は40日) ／ surgery=手で体を開いて中から治す(外科・手術) ／ transplant=根ごと別の場所へ植えかえて生かす(移植) ／ dose=1回に与えるぶんだけはかった量 ／ vaccine=かかる前に弱い病原体で守りを覚えさせる ／ antibiotic=入りこんだ細菌をやっつける薬(ウイルスには効かない) ／ infect=病原体が中に入りこんで相手を染める(動き) ／ contagious=触れ合うだけで人から人へうつりやすい(性質) ／ epidemic=ひとつの地域の人々にいっせいに広がる ／ pandemic=世界じゅうのすべての人々に広がる ／ infectious=病原体が入りこんで次々うつる(感染症 an infectious disease。contagious より広い) ／ pathogen=体に入って病気を生むもと(病原体。virus・bacteria の総称) ／ benign=おだやかで広がらない(良性) ／ malignant=まわりへしみ出して広がる(悪性)",
       "words": [
         "quarantine",
         "surgery",
@@ -3415,12 +3415,27 @@
         "infect",
         "contagious",
         "epidemic",
-        "pandemic"
+        "pandemic",
+        "infectious",
+        "pathogen",
+        "benign",
+        "malignant"
+      ]
+    },
+    {
+      "title": "使い分け:毒・有害",
+      "note": "toxic=体に入ると内側からむしばむ(化学物質・環境) ／ poisonous=食べたり触れたりすると毒(きのこ・植物) ／ venomous=かんだり刺したりして毒を注ぎこむ(ヘビ・ハチ) ／ noxious=吸いこむと害がある・いやな(煙・ガス) ／ lethal=一撃で命をうばう力がある(致死量・凶器。fatal は結果として死んだ)",
+      "words": [
+        "toxic",
+        "poisonous",
+        "venomous",
+        "noxious",
+        "lethal"
       ]
     },
     {
       "title": "使い分け:治す・診る",
-      "note": "examine=細かく調べて診察する ／ diagnosis=見通して病気を見分ける診断 ／ treatment=手をかけて扱う治療(過程) ／ therapy=そばで世話して回復させる療法 ／ cure=すっかり治す(結果) ／ remedy=悪い所を治す手立て ／ heal=(傷・心が)自然に元どおりになる",
+      "note": "examine=細かく調べて診察する ／ diagnosis=見通して病気を見分ける診断 ／ treatment=手をかけて扱う治療(過程) ／ therapy=そばで世話して回復させる療法 ／ cure=すっかり治す(結果) ／ remedy=悪い所を治す手立て ／ heal=(傷・心が)自然に元どおりになる ／ prognosis=この先どうなるかを前もって見通す(予後。diagnosis は今を見分ける)",
       "words": [
         "examine",
         "diagnosis",
@@ -3428,7 +3443,8 @@
         "therapy",
         "cure",
         "remedy",
-        "heal"
+        "heal",
+        "prognosis"
       ]
     },
     {

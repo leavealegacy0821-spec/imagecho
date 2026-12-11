@@ -1,0 +1,90 @@
+{
+  "word": "benign",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/bɪˈnaɪn/",
+  "core_image": {
+    "text": "おだやかで、まわりに害をあたえない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"110\" cy=\"90\" r=\"45\"/><ellipse cx=\"110\" cy=\"90\" rx=\"14\" ry=\"10\"/></g><text x=\"110\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">広がらない</text><text x=\"198\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">良性</text></svg>"
+  },
+  "etymology": "bene(ラテン語:よく)+ gen(生まれ)→ 生まれつきやさしい → 温和な・やさしい →(腫瘍が)良性の・(環境に)害のない",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "gentle and kind; not harmful; (of a tumor) not cancerous."
+    }
+  ],
+  "cautions": [
+    "a benign tumor=良性の腫瘍(広がらない)↔ a malignant tumor=悪性の腫瘍",
+    "人・ほほえみ=温和な(a benign smile)/気候=おだやかな",
+    "environmentally benign=環境にやさしい(害がない)",
+    "発音は「ビナイン」(g は読まない)"
+  ],
+  "patterns": [
+    {
+      "form": "a benign tumor",
+      "meaning": "良性腫瘍"
+    },
+    {
+      "form": "environmentally benign",
+      "meaning": "環境に害のない"
+    },
+    {
+      "form": "a benign smile",
+      "meaning": "やさしいほほえみ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "腫瘍",
+      "en": "Fortunately, the tumor turned out to be benign.",
+      "ja": "幸い、その腫瘍は良性だとわかった。"
+    },
+    {
+      "source": "original",
+      "label": "対",
+      "en": "Doctors must decide whether a tumor is benign or malignant.",
+      "ja": "医師は腫瘍が良性か悪性かを見きわめなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "We need energy sources that are environmentally benign.",
+      "ja": "私たちには環境に害のないエネルギー源が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The old man gave the children a benign smile.",
+      "ja": "老人は子どもたちにやさしくほほえみかけた。"
+    },
+    {
+      "source": "original",
+      "label": "気候",
+      "en": "The island has a benign climate all year round.",
+      "ja": "その島は一年じゅうおだやかな気候だ。"
+    },
+    {
+      "source": "original",
+      "label": "害なし",
+      "en": "Most bacteria in the body are benign.",
+      "ja": "体内の細菌のほとんどは害のないものだ。"
+    }
+  ],
+  "check_points": [
+    "a benign tumor の意味が言えるか",
+    "malignant と対で言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療の長文で benign ↔ malignant。environmentally benign。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4204
+    }
+  ]
+}

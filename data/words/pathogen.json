@@ -1,0 +1,90 @@
+{
+  "word": "pathogen",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpæθədʒən/",
+  "core_image": {
+    "text": "体に入りこんで病気を生み出す小さなもと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"80\" r=\"9\"/><line x1=\"50\" y1=\"66\" x2=\"50\" y2=\"71\"/><line x1=\"50\" y1=\"89\" x2=\"50\" y2=\"94\"/><line x1=\"36\" y1=\"80\" x2=\"41\" y2=\"80\"/><line x1=\"59\" y1=\"80\" x2=\"64\" y2=\"80\"/><circle cx=\"74\" cy=\"106\" r=\"6\"/><line x1=\"84\" y1=\"96\" x2=\"146\" y2=\"90\"/><polyline points=\"138.6,86.9 146,90 139.4,94.5\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"154\" y2=\"100\"/><line x1=\"170\" y1=\"74\" x2=\"186\" y2=\"100\"/></g><text x=\"50\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">病のもと</text></svg>"
+  },
+  "etymology": "pathos(ギリシャ語:苦しみ・病)+ gen(生む)→ 病気を生むもの → 病原体。pathology(病理学)・sympathy(共に感じる)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a microorganism, such as a virus or bacterium, that causes disease."
+    }
+  ],
+  "cautions": [
+    "virus(ウイルス)・bacteria(細菌)・fungi(カビ)などをまとめて言う語",
+    "germ=口語の「ばい菌」/pathogen=科学・医学の語",
+    "形容詞 pathogenic=病原性の",
+    "発音は「パソジェン」。アクセントは前"
+  ],
+  "patterns": [
+    {
+      "form": "a pathogen that causes A",
+      "meaning": "Aを引き起こす病原体"
+    },
+    {
+      "form": "airborne pathogens",
+      "meaning": "空気でうつる病原体"
+    },
+    {
+      "form": "exposure to pathogens",
+      "meaning": "病原体にさらされること"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "定義",
+      "en": "Viruses and bacteria are common types of pathogens.",
+      "ja": "ウイルスと細菌は病原体のよくある種類だ。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Scientists identified the pathogen that causes the disease.",
+      "ja": "科学者たちはその病気を引き起こす病原体を特定した。"
+    },
+    {
+      "source": "original",
+      "label": "免疫",
+      "en": "The immune system protects the body against pathogens.",
+      "ja": "免疫系は体を病原体から守る。"
+    },
+    {
+      "source": "original",
+      "label": "水",
+      "en": "Boiling water kills most pathogens.",
+      "ja": "水を沸騰させると、ほとんどの病原体は死ぬ。"
+    },
+    {
+      "source": "original",
+      "label": "空気",
+      "en": "Masks can reduce the spread of airborne pathogens.",
+      "ja": "マスクは空気でうつる病原体の広がりを減らせる。"
+    },
+    {
+      "source": "original",
+      "label": "食べ物",
+      "en": "Washing your hands removes pathogens from your skin.",
+      "ja": "手を洗うと皮膚から病原体を取りのぞける。"
+    }
+  ],
+  "check_points": [
+    "germ とのちがいが言えるか",
+    "pathogen の語のつくりが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医学・生物の長文で。virus / bacteria の言いかえとして。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4206
+    }
+  ]
+}

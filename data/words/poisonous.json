@@ -1,0 +1,90 @@
+{
+  "word": "poisonous",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈpɔɪzənəs/",
+  "core_image": {
+    "text": "口に入れたり触れたりすると害になる毒をもつ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M26 112 Q56 66 86 112 Z\"/><rect x=\"48\" y=\"112\" width=\"16\" height=\"28\"/><circle cx=\"46\" cy=\"96\" r=\"4\"/><circle cx=\"66\" cy=\"94\" r=\"4\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"130\" y2=\"92\"/><line x1=\"170\" y1=\"74\" x2=\"186\" y2=\"100\"/><line x1=\"94\" y1=\"104\" x2=\"124\" y2=\"96\" stroke-dasharray=\"5 5\"/><polyline points=\"116.2,94.1 124,96 118.2,101.5\"/></g><text x=\"56\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">食べると毒</text></svg>"
+  },
+  "etymology": "potio(ラテン語:飲み物。potion と同じ根)→ poison(毒を入れた飲み物 → 毒)→ poisonous=毒をもつ・有毒な",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "causing illness or death if eaten, drunk, or touched."
+    }
+  ],
+  "cautions": [
+    "poisonous mushrooms / plants / berries=毒きのこ・毒草(食べると危ない)",
+    "poisonous=毒をもっている(性質)/poisoned=毒を盛られた(された側)。a poisoned drink=毒入りの飲み物",
+    "かむ・刺すヘビやクモは venomous が正確(口語では poisonous snake とも言う)",
+    "poison は名詞「毒」・動詞「毒を盛る/汚染する」"
+  ],
+  "patterns": [
+    {
+      "form": "poisonous mushrooms / plants",
+      "meaning": "毒きのこ・毒草"
+    },
+    {
+      "form": "be poisonous to A",
+      "meaning": "Aにとって毒だ"
+    },
+    {
+      "form": "highly poisonous",
+      "meaning": "猛毒の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "きのこ",
+      "en": "Never eat wild mushrooms; some of them are poisonous.",
+      "ja": "野生のきのこは決して食べてはいけない。毒をもつものもある。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "These berries are poisonous to humans but safe for birds.",
+      "ja": "この実は人間には毒だが、鳥には安全だ。"
+    },
+    {
+      "source": "original",
+      "label": "猛毒",
+      "en": "The plant is highly poisonous if swallowed.",
+      "ja": "その植物は飲みこむと猛毒になる。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "The soup was poisoned, not naturally poisonous.",
+      "ja": "そのスープはもともと毒があったのではなく、毒を盛られたのだった。"
+    },
+    {
+      "source": "original",
+      "label": "生き物",
+      "en": "Some frogs are poisonous to touch.",
+      "ja": "触れると毒のあるカエルもいる。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The rumor had a poisonous effect on their friendship.",
+      "ja": "そのうわさは二人の友情に毒のような悪い影響をあたえた。"
+    }
+  ],
+  "check_points": [
+    "poisoned とのちがいが言えるか",
+    "venomous とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "poisoned / poisonous の区別、venomous との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4199
+    }
+  ]
+}

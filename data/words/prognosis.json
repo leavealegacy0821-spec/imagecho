@@ -1,0 +1,90 @@
+{
+  "word": "prognosis",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/prɑːɡˈnoʊsɪs/",
+  "core_image": {
+    "text": "病気がこの先どうなるかを前もって見通す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"72\" y2=\"62\"/><line x1=\"50\" y1=\"74\" x2=\"40\" y2=\"100\"/><line x1=\"82\" y1=\"60\" x2=\"206\" y2=\"40\" stroke-dasharray=\"5 5\"/><polyline points=\"198.5,37.3 206,40 199.7,44.9\"/><polyline points=\"90,110 120,100 150,104 180,92 206,86\"/></g><text x=\"150\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この先の見通し</text></svg>"
+  },
+  "etymology": "pro(前もって)+ gnosis(ギリシャ語:知ること)→ 前もって知る → (病気の)予後・(物事の)見通し",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a judgment about how a disease or situation is likely to develop."
+    }
+  ],
+  "cautions": [
+    "diagnosis=いま何の病気かを見分ける(診断)/prognosis=これからどうなるかの見通し(予後)",
+    "a good / poor prognosis=見通しが明るい・暗い(poor をよく使う)",
+    "経済・事業の見通しにも使う(the prognosis for the economy)",
+    "複数形は prognoses(-is → -es)"
+  ],
+  "patterns": [
+    {
+      "form": "a good / poor prognosis",
+      "meaning": "よい・悪い見通し"
+    },
+    {
+      "form": "the prognosis for A",
+      "meaning": "Aの見通し"
+    },
+    {
+      "form": "make / give a prognosis",
+      "meaning": "見通しを立てる・告げる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予後",
+      "en": "The doctor said the prognosis was good.",
+      "ja": "医師は予後は良好だと言った。"
+    },
+    {
+      "source": "original",
+      "label": "悪い",
+      "en": "Patients with this disease have a poor prognosis.",
+      "ja": "この病気の患者は見通しが厳しい。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "The diagnosis was cancer, but the prognosis was hopeful.",
+      "ja": "診断はがんだったが、予後には希望があった。"
+    },
+    {
+      "source": "original",
+      "label": "早期",
+      "en": "Early treatment greatly improves the prognosis.",
+      "ja": "早く治療すると予後は大きくよくなる。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The prognosis for the economy is uncertain.",
+      "ja": "経済の見通しははっきりしない。"
+    },
+    {
+      "source": "original",
+      "label": "告げる",
+      "en": "It is hard for doctors to give a prognosis at this stage.",
+      "ja": "この段階では、医師が見通しを告げるのはむずかしい。"
+    }
+  ],
+  "check_points": [
+    "diagnosis とのちがいが言えるか",
+    "a poor prognosis の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療の長文で diagnosis と並べて出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4207
+    }
+  ]
+}
