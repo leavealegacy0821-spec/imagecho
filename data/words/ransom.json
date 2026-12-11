@@ -1,0 +1,99 @@
+{
+  "word": "ransom",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈrænsəm/",
+  "core_image": {
+    "text": "とらわれた人を、お金と引きかえに買いもどす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"40\" y2=\"96\"/><line x1=\"50\" y1=\"74\" x2=\"60\" y2=\"96\"/><circle cx=\"130\" cy=\"112\" r=\"16\"/><path d=\"M122 98 l8 -8 l8 8\"/><line x1=\"150\" y1=\"100\" x2=\"182\" y2=\"100\"/><polyline points=\"175,96.2 182,100 175,103.8\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"205\" y1=\"74\" x2=\"190\" y2=\"94\"/><line x1=\"205\" y1=\"74\" x2=\"220\" y2=\"94\"/><line x1=\"182\" y1=\"134\" x2=\"74\" y2=\"134\" stroke-dasharray=\"5 5\"/><polyline points=\"81,137.8 74,134 81,130.2\"/></g><text x=\"130\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">身代金</text></svg>"
+  },
+  "etymology": "redemptio(ラテン語「買いもどし」。redeem と同じ根)→ 古フランス語 rançon → (とらわれた人を)買いもどすお金 → 身代金・身代金を払って取りもどす",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "money that is demanded for the release of someone who is being held prisoner."
+    },
+    {
+      "pos": "動詞",
+      "text": "to pay money so that someone who is being held prisoner is set free."
+    }
+  ],
+  "cautions": [
+    "demand / pay a ransom(身代金を要求する・払う)。動詞は ransom A(Aを身代金を払って取りもどす)",
+    "hold A to ransom(Aを人質にとって要求をのませる)は比喩でも使う(イギリス英語。米は hold A for ransom)",
+    "hostage=とらえられた人/ransom=その人と引きかえのお金",
+    "ransomware(データを人質に取ってお金を要求するウイルス)も同じ発想"
+  ],
+  "patterns": [
+    {
+      "form": "demand a ransom",
+      "meaning": "身代金を要求する"
+    },
+    {
+      "form": "pay a ransom (for A)",
+      "meaning": "(Aの)身代金を払う"
+    },
+    {
+      "form": "hold A for / to ransom",
+      "meaning": "Aを人質に取って要求する"
+    },
+    {
+      "form": "a ransom note",
+      "meaning": "身代金を要求する手紙"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "要求",
+      "en": "The kidnappers demanded a huge ransom for the boy.",
+      "ja": "誘拐犯たちは少年の身代金として大金を要求した。"
+    },
+    {
+      "source": "original",
+      "label": "支払い",
+      "en": "The family paid the ransom, and their daughter was released.",
+      "ja": "家族が身代金を払い、娘は解放された。"
+    },
+    {
+      "source": "original",
+      "label": "手紙",
+      "en": "A ransom note was found on the doorstep.",
+      "ja": "身代金を要求する手紙が玄関先で見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "In the Middle Ages, kings were sometimes ransomed by their people.",
+      "ja": "中世には、王が民によって身代金で買いもどされることもあった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The union accused the company of holding the town to ransom.",
+      "ja": "組合は、会社が町を人質にとって無理を通していると非難した。"
+    },
+    {
+      "source": "original",
+      "label": "IT",
+      "en": "The hospital's computers were attacked by ransomware.",
+      "ja": "その病院のコンピューターはランサムウェアに攻撃された。"
+    }
+  ],
+  "check_points": [
+    "redeem と同じ根(買いもどす)が言えるか",
+    "hostage とのちがい(人か、お金か)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ransom は事件の長文、hold A to ransom は比喩の読解で出る。demand / pay a ransom の組み合わせが大切。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4294
+    }
+  ]
+}

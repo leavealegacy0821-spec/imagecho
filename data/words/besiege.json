@@ -1,0 +1,94 @@
+{
+  "word": "besiege",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/bɪˈsiːdʒ/",
+  "core_image": {
+    "text": "まわりにぐるりと陣どって、攻めたてる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"70\" width=\"60\" height=\"70\"/><polyline points=\"90,70 90,60 100,60 100,70 110,70 110,60 120,60 120,70 130,70 130,60 140,60 140,70 150,70 150,60\"/><line x1=\"20\" y1=\"105\" x2=\"82\" y2=\"105\"/><polyline points=\"75,101.2 82,105 75,108.8\"/><line x1=\"222\" y1=\"105\" x2=\"158\" y2=\"105\"/><polyline points=\"165,108.8 158,105 165,101.2\"/><line x1=\"120\" y1=\"14\" x2=\"120\" y2=\"52\"/><polyline points=\"123.8,45 120,52 116.2,45\"/></g><text x=\"48\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">包囲</text><text x=\"192\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">攻めたてる</text></svg>"
+  },
+  "etymology": "be-(まわりに)+ siege(包囲。ラテン語 sedere「すわる」:sit / sediment と同じ根)→ まわりにすわりこむ → 包囲する → (質問・人が)どっと押し寄せる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to surround a place with an army to make it surrender; to crowd around someone, or to send them many questions or requests."
+    }
+  ],
+  "cautions": [
+    "受け身で比喩に多い:be besieged by reporters(記者に取り囲まれる)/be besieged with questions(質問攻めにあう)",
+    "surround=まわりを取り巻く(攻めるとは限らない)/besiege=取り囲んで、出られないまま攻めたてる",
+    "名詞は siege:under siege(包囲されて・非難にさらされて)",
+    "cordon=近づけないよう線で囲う(守る側)/besiege=攻める側が囲む"
+  ],
+  "patterns": [
+    {
+      "form": "besiege a city / castle",
+      "meaning": "町・城を包囲する"
+    },
+    {
+      "form": "be besieged by A",
+      "meaning": "Aに取り囲まれる"
+    },
+    {
+      "form": "be besieged with A",
+      "meaning": "A(質問・依頼)が殺到する"
+    },
+    {
+      "form": "under siege",
+      "meaning": "包囲されて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "戦い",
+      "en": "The army besieged the castle for six months.",
+      "ja": "軍はその城を6か月間包囲した。"
+    },
+    {
+      "source": "original",
+      "label": "記者",
+      "en": "The singer was besieged by reporters at the airport.",
+      "ja": "その歌手は空港で記者たちに取り囲まれた。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "After the announcement, the office was besieged with calls.",
+      "ja": "発表のあと、事務所には電話が殺到した。"
+    },
+    {
+      "source": "original",
+      "label": "不安",
+      "en": "She was besieged by doubts the night before the exam.",
+      "ja": "試験の前夜、彼女は不安に襲われた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The city was under siege for nearly a year.",
+      "ja": "その町は1年近く包囲されていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Fans surrounded the stage, but reporters besieged the actor with questions.",
+      "ja": "ファンは舞台を取り巻き、記者は俳優を質問攻めにした。"
+    }
+  ],
+  "check_points": [
+    "be-+siege(すわりこむ)から「包囲する」が言えるか",
+    "be besieged by / with の比喩がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be besieged with questions / requests の比喩が長文で出る。surround との使い分けに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4295
+    }
+  ]
+}

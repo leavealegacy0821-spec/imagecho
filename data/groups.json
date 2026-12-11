@@ -973,6 +973,16 @@
       ]
     },
     {
+      "title": "使い分け:置き去り・とり残す",
+      "words": [
+        "abandon",
+        "desert",
+        "maroon",
+        "strand"
+      ],
+      "note": "abandon=見捨てて置き去りにする(去る側に注目) ／ desert=いるべき人・場所から離れて去る(義務をすてる) ／ maroon=逃げ場のない島などにひとり残す(残された側の出られなさ) ／ strand=波が引いて岸に乗り上げたように、交通・お金がなくて立ち往生する(be stranded)"
+    },
+    {
       "title": "使い分け:解放する",
       "note": "release=持っていた・閉じこめていたものを放す ／ liberate=支配やしばりを外して自由にする ／ emancipate=法・身分の上で権利を与えて自由にする ／ unleash=おさえていた強い力を一気に解き放つ",
       "words": [
@@ -1716,7 +1726,7 @@
     },
     {
       "title": "使い分け:奪う・盗む",
-      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所)",
+      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作)",
       "words": [
         "steal",
         "rob",
@@ -1736,18 +1746,24 @@
         "wrest",
         "commandeer",
         "annex",
-        "pillage"
+        "pillage",
+        "ransom"
       ]
     },
     {
       "title": "使い分け:引きとめる・閉じこめる・取り上げる",
-      "note": "detain=行かせずにその場に引きとめる・拘留する ／ arrest=法にもとづき逮捕する ／ imprison=刑として牢屋に入れる ／ confine=せまい範囲に閉じこめる・限る ／ confiscate=決まりにもとづき持ち物を取り上げる(steal・rob は不法に奪う)",
+      "note": "detain=行かせずにその場に引きとめる・拘留する ／ arrest=法にもとづき逮捕する ／ imprison=刑として牢屋に入れる ／ confine=せまい範囲に閉じこめる・限る ／ confiscate=決まりにもとづき持ち物を取り上げる(steal・rob は不法に奪う) ／ incarcerate=刑として鉄格子の中へ長く入れる(硬い語) ／ intern=罪とは関係なく戦争・政治の理由で囲いの内側に入れておく(名詞は研修生) ／ sequester=ほかから引き離して別の所にしまっておく(陪審員の隔離・炭素の封じこめ) ／ custody=番をして手元に預かっている状態(in custody=拘留されて/親権) ／ captive=つかまって縄の先から逃げられない(hold A captive / in captivity)",
       "words": [
         "detain",
         "arrest",
         "imprison",
         "confine",
-        "confiscate"
+        "confiscate",
+        "incarcerate",
+        "intern",
+        "sequester",
+        "custody",
+        "captive"
       ]
     },
     {
@@ -6294,14 +6310,16 @@
     },
     {
       "title": "使い分け:囲む・包む",
-      "note": "surround=まわりをぐるりと取り巻く(すき間があってもよい) ／ wrap=紙・布を手で巻いて包む ／ enclose=すき間なく閉じて中に入れる(同封する) ／ encompass=大きな円の中に丸ごとおさめる(幅広くふくむ) ／ envelop=霧・暗やみがやわらかくすっぽり包みこむ ／ engulf=大波のようにのみこんで押しつぶす(炎・戦争)",
+      "note": "surround=まわりをぐるりと取り巻く(すき間があってもよい) ／ wrap=紙・布を手で巻いて包む ／ enclose=すき間なく閉じて中に入れる(同封する) ／ encompass=大きな円の中に丸ごとおさめる(幅広くふくむ) ／ envelop=霧・暗やみがやわらかくすっぽり包みこむ ／ engulf=大波のようにのみこんで押しつぶす(炎・戦争) ／ besiege=攻めるためにぐるりと陣どって出られなくする(be besieged with=殺到する) ／ cordon=人を入れないためにひもや人の列で区切る(cordon off)",
       "words": [
         "surround",
         "wrap",
         "enclose",
         "encompass",
         "envelop",
-        "engulf"
+        "engulf",
+        "besiege",
+        "cordon"
       ]
     },
     {

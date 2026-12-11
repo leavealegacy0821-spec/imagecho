@@ -1,0 +1,99 @@
+{
+  "word": "intern",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈɪntɜːrn/",
+  "core_image": {
+    "text": "組織や囲いの「内側」に入れておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"110\" y=\"35\" width=\"100\" height=\"105\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"160\" y1=\"74\" x2=\"146\" y2=\"94\"/><line x1=\"160\" y1=\"74\" x2=\"174\" y2=\"94\"/><line x1=\"30\" y1=\"100\" x2=\"100\" y2=\"100\"/><polyline points=\"93,96.2 100,100 93,103.8\"/></g><text x=\"62\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">内側へ</text></svg>"
+  },
+  "etymology": "internus(ラテン語「内側の」。internal と同じ根)→ 内側にとどめておく → (戦時に外国人などを)抑留する/組織の内側で働いて学ぶ人 → 研修生・インターン",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a student or recent graduate who works for a short time to gain experience."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put someone in prison for political or military reasons, especially during a war."
+    }
+  ],
+  "cautions": [
+    "名詞(研修生)は第1音節、動詞(抑留する)は第2音節を強く読むことが多い",
+    "動詞はふつう受け身:be interned in a camp(収容所に抑留される)。名詞 internment(抑留)",
+    "incarcerate=罪を犯した人を牢に入れる/intern=罪とは関係なく、戦争・政治の理由で囲いに入れておく",
+    "名詞 internship(インターンシップ)は就職の長文で頻出"
+  ],
+  "patterns": [
+    {
+      "form": "work as an intern at A",
+      "meaning": "Aでインターンとして働く"
+    },
+    {
+      "form": "do an internship",
+      "meaning": "インターンシップをする"
+    },
+    {
+      "form": "be interned in a camp",
+      "meaning": "収容所に抑留される"
+    },
+    {
+      "form": "internment camps",
+      "meaning": "強制収容所"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "研修",
+      "en": "She worked as an intern at a publishing company last summer.",
+      "ja": "彼女は去年の夏、出版社でインターンとして働いた。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "Interns often do simple tasks while learning how the office works.",
+      "ja": "インターン生は職場のしくみを学びながら、簡単な仕事をすることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "制度",
+      "en": "Many students do an internship before looking for a job.",
+      "ja": "多くの学生は就職活動の前にインターンシップをする。"
+    },
+    {
+      "source": "original",
+      "label": "抑留",
+      "en": "During the war, many foreign citizens were interned in camps.",
+      "ja": "戦争中、多くの外国人が収容所に抑留された。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "Thousands of Japanese Americans were sent to internment camps.",
+      "ja": "何千人もの日系アメリカ人が強制収容所に送られた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He was not a criminal; he was interned simply because of his nationality.",
+      "ja": "彼は犯罪者ではなく、国籍だけを理由に抑留された。"
+    }
+  ],
+  "check_points": [
+    "internal と同じ根(内側)から研修生と抑留が言えるか",
+    "incarcerate とのちがい(罪とは関係ない)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "名詞 intern / internship は就職の長文で頻出。歴史の長文で internment camp が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4292
+    }
+  ]
+}

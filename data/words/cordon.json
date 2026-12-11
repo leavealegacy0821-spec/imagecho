@@ -1,0 +1,99 @@
+{
+  "word": "cordon",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkɔːrdn/",
+  "core_image": {
+    "text": "ひもを張りめぐらせて、中へ入れない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"80\" y2=\"84\"/><line x1=\"50\" y1=\"74\" x2=\"38\" y2=\"94\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"108\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"108\"/><line x1=\"210\" y1=\"140\" x2=\"210\" y2=\"108\"/><path d=\"M110 110 q25 12 50 0 q25 12 50 0\"/></g><text x=\"160\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">立入禁止の線</text></svg>"
+  },
+  "etymology": "corde(古フランス語「ひも・綱」。cord と同じ根)+ 小さい → 細いひも・飾りひも → 人の列やひもで囲む線 → 非常線・(非常線で)封鎖する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a line of police, soldiers or vehicles, or a rope, that stops people entering an area."
+    },
+    {
+      "pos": "動詞",
+      "text": "to stop people from entering an area by surrounding it (cordon off)."
+    }
+  ],
+  "cautions": [
+    "動詞はふつう cordon off A(Aを封鎖する):off(切り離す)がつく",
+    "名詞は a police cordon(警察の非常線)/break through the cordon(非常線を突破する)",
+    "besiege=攻めるために囲む/cordon=人を入れないために囲う(守る・調べる側)",
+    "enclose=すき間なく閉じて中に入れる/cordon off=線で区切って立ち入りを止める"
+  ],
+  "patterns": [
+    {
+      "form": "cordon off A",
+      "meaning": "Aを封鎖する"
+    },
+    {
+      "form": "a police cordon",
+      "meaning": "警察の非常線"
+    },
+    {
+      "form": "throw a cordon around A",
+      "meaning": "Aに非常線を張る"
+    },
+    {
+      "form": "break through the cordon",
+      "meaning": "非常線を突破する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "封鎖",
+      "en": "The police cordoned off the street after the accident.",
+      "ja": "事故のあと、警察は通りを封鎖した。"
+    },
+    {
+      "source": "original",
+      "label": "非常線",
+      "en": "A police cordon kept the crowd away from the building.",
+      "ja": "警察の非常線が群衆を建物から遠ざけた。"
+    },
+    {
+      "source": "original",
+      "label": "張る",
+      "en": "Soldiers threw a cordon around the area.",
+      "ja": "兵士たちはその地域に非常線を張った。"
+    },
+    {
+      "source": "original",
+      "label": "突破",
+      "en": "Some fans tried to break through the cordon.",
+      "ja": "一部のファンが非常線を突破しようとした。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "The site was cordoned off while experts investigated.",
+      "ja": "専門家が調べている間、現場は封鎖された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The army besieged the town, while the police cordoned off the bridge.",
+      "ja": "軍は町を包囲し、警察は橋を封鎖した。"
+    }
+  ],
+  "check_points": [
+    "cord(ひも)から「ひもで囲う」が言えるか",
+    "cordon off A の off が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "cordon off = close off / seal off の言いかえ。事件・事故の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4296
+    }
+  ]
+}

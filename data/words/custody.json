@@ -1,0 +1,94 @@
+{
+  "word": "custody",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkʌstədi/",
+  "core_image": {
+    "text": "責任をもって、自分の手元に預かっておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"124\" y2=\"102\"/><line x1=\"80\" y1=\"74\" x2=\"66\" y2=\"96\"/><circle cx=\"130\" cy=\"92\" r=\"7\"/><line x1=\"130\" y1=\"99\" x2=\"130\" y2=\"120\"/><line x1=\"130\" y1=\"120\" x2=\"124\" y2=\"140\"/><line x1=\"130\" y1=\"120\" x2=\"136\" y2=\"140\"/></g><text x=\"180\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手元で預かる</text></svg>"
+  },
+  "etymology": "custos(ラテン語「番人・守る人」。custodian と同じ根)→ 見張って守ること → (子どもの)保護・親権/(容疑者の)身柄の拘束",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the legal right to look after a child; the state of being kept in prison, especially while waiting for a trial."
+    }
+  ],
+  "cautions": [
+    "2つの意味の根は同じ「番をして手元に預かる」:子どもを預かる=親権・養育権/容疑者を預かる=拘留",
+    "in custody(拘留されて)/take A into custody(Aの身柄を拘束する)/have custody of A(Aの親権をもつ)",
+    "detain=引きとめる動作/custody=預かって手元に置いている状態",
+    "custom(習慣)とは別語:つづりが似ているので注意"
+  ],
+  "patterns": [
+    {
+      "form": "in custody",
+      "meaning": "拘留されて"
+    },
+    {
+      "form": "take A into custody",
+      "meaning": "Aを拘束する"
+    },
+    {
+      "form": "have / get custody of A",
+      "meaning": "Aの親権をもつ・得る"
+    },
+    {
+      "form": "in the custody of A",
+      "meaning": "Aに保管されて・預けられて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "拘留",
+      "en": "The suspect is now in police custody.",
+      "ja": "容疑者は今、警察に拘留されている。"
+    },
+    {
+      "source": "original",
+      "label": "拘束",
+      "en": "Two men were taken into custody after the robbery.",
+      "ja": "強盗のあと、2人の男が身柄を拘束された。"
+    },
+    {
+      "source": "original",
+      "label": "親権",
+      "en": "After the divorce, the mother got custody of the children.",
+      "ja": "離婚後、母親が子どもたちの親権を得た。"
+    },
+    {
+      "source": "original",
+      "label": "共同",
+      "en": "The parents share joint custody of their son.",
+      "ja": "両親は息子の共同親権をもっている。"
+    },
+    {
+      "source": "original",
+      "label": "保管",
+      "en": "The documents are in the custody of the museum.",
+      "ja": "その書類は博物館に保管されている。"
+    },
+    {
+      "source": "original",
+      "label": "番人",
+      "en": "The custodian of the library keeps the rare books safe.",
+      "ja": "図書館の管理人は貴重な本を大切に守っている。"
+    }
+  ],
+  "check_points": [
+    "custos(番人)から親権と拘留が言えるか",
+    "in custody / take A into custody の形が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "in custody / custody of A がニュース・家族の長文で出る。親権と拘留の2つの意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4297
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "sequester",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/sɪˈkwestər/",
+  "core_image": {
+    "text": "ほかから引き離して、別の所にしまっておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"35\" width=\"80\" height=\"105\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"58\" y2=\"94\"/><line x1=\"70\" y1=\"74\" x2=\"82\" y2=\"94\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"155\" y2=\"92\"/><line x1=\"205\" y1=\"74\" x2=\"220\" y2=\"92\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">別にしまう</text><text x=\"188\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外とは切りはなす</text></svg>"
+  },
+  "etymology": "sequester(ラテン語「(争いの品を)第三者に預ける」。sequi「ついて行く」の仲間)→ 間に置いて引き離す → 隔離する・(財産を)差し押さえる・(二酸化炭素を)閉じこめる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to keep a person or group away from other people; to take and keep property; to store a substance such as carbon so it cannot escape."
+    }
+  ],
+  "cautions": [
+    "陪審員の隔離(the jury was sequestered)、財産の差し押さえ、炭素の封じこめ(sequester carbon)と、分野ごとに訳が変わるが「引き離してしまっておく」は同じ",
+    "sequester oneself(ひきこもる)の形もある",
+    "isolate=ひとつだけ離す(一般的)/sequester=公的・計画的に引き離して保管する",
+    "名詞 sequestration は環境の長文で carbon sequestration(炭素隔離)としてよく出る"
+  ],
+  "patterns": [
+    {
+      "form": "sequester oneself in A",
+      "meaning": "Aに引きこもる"
+    },
+    {
+      "form": "sequester carbon (dioxide)",
+      "meaning": "二酸化炭素を閉じこめる"
+    },
+    {
+      "form": "the jury is sequestered",
+      "meaning": "陪審員が隔離される"
+    },
+    {
+      "form": "carbon sequestration",
+      "meaning": "炭素の隔離・貯留"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "陪審",
+      "en": "The jury was sequestered in a hotel during the trial.",
+      "ja": "裁判の間、陪審員はホテルに隔離された。"
+    },
+    {
+      "source": "original",
+      "label": "自分",
+      "en": "The writer sequestered herself in a cabin to finish the book.",
+      "ja": "その作家は本を書き上げるために山小屋に引きこもった。"
+    },
+    {
+      "source": "original",
+      "label": "森",
+      "en": "Forests sequester large amounts of carbon dioxide.",
+      "ja": "森林は大量の二酸化炭素を閉じこめる。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Carbon sequestration may help slow global warming.",
+      "ja": "炭素の隔離は地球温暖化を遅らせる助けになるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "財産",
+      "en": "The court ordered the company's assets to be sequestered.",
+      "ja": "裁判所はその会社の資産を差し押さえるよう命じた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "We isolated the sick cat, but the documents were sequestered by the police.",
+      "ja": "病気のネコは隔離しただけだが、書類は警察に押収された。"
+    }
+  ],
+  "check_points": [
+    "「引き離してしまっておく」から隔離・差し押さえ・炭素の封じこめが言えるか",
+    "sequester oneself(ひきこもる)の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "sequester = isolate / store の言いかえ。環境の長文で sequester carbon の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4290
+    }
+  ]
+}
