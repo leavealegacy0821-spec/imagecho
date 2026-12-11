@@ -1,0 +1,90 @@
+{
+  "word": "connive",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kəˈnaɪv/",
+  "core_image": {
+    "text": "目をつぶって見逃す=裏でこっそり手を貸す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"54\" y1=\"50\" x2=\"66\" y2=\"50\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"104\"/><line x1=\"60\" y1=\"74\" x2=\"72\" y2=\"104\"/><rect x=\"150\" y=\"100\" width=\"34\" height=\"40\"/><circle cx=\"190\" cy=\"84\" r=\"8\"/><line x1=\"190\" y1=\"92\" x2=\"200\" y2=\"120\"/><line x1=\"70\" y1=\"34\" x2=\"150\" y2=\"70\" stroke-dasharray=\"5 5\"/><polyline points=\"145.2,63.6 150,70 142,70.6\"/></g><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見て見ぬふり</text></svg>"
+  },
+  "etymology": "connivere(ラテン語:目を閉じる・まばたきする)→ 悪いことに目をつぶる(黙認する)→ ひそかに手を貸す・たくらむ(conniving=ずる賢い)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to secretly allow something wrong to happen; to secretly plan something with someone."
+    }
+  ],
+  "cautions": [
+    "connive at A=A(不正)を見て見ぬふりする・黙認する(at が大事)",
+    "connive with A (to do)=A とひそかに手を組む(collude に近い)",
+    "collude=自分も積極的に手を組む/connive at=自分は手を出さず、目をつぶることで不正を許す",
+    "conniving=ずる賢い・たくらみ好きな(人をけなす形容詞)"
+  ],
+  "patterns": [
+    {
+      "form": "connive at A",
+      "meaning": "A を黙認する"
+    },
+    {
+      "form": "connive with A to do",
+      "meaning": "A と組んでひそかに〜する"
+    },
+    {
+      "form": "a conniving person",
+      "meaning": "ずる賢い人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "黙認",
+      "en": "The guards connived at the prisoners' escape.",
+      "ja": "看守たちは囚人の脱走を見て見ぬふりをした。"
+    },
+    {
+      "source": "original",
+      "label": "不正",
+      "en": "The manager was accused of conniving at fraud.",
+      "ja": "部長は不正を黙認したとして非難された。"
+    },
+    {
+      "source": "original",
+      "label": "手を組む",
+      "en": "She connived with her brother to cheat their parents.",
+      "ja": "彼女は兄と組んで両親をだまそうとした。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "He is a conniving liar who cannot be trusted.",
+      "ja": "彼は信用できないずる賢いうそつきだ。"
+    },
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The government connived at the illegal trade.",
+      "ja": "政府はその違法な取引を黙認した。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The witch connived to keep the princess in the tower.",
+      "ja": "魔女は王女を塔に閉じこめておこうとたくらんだ。"
+    }
+  ],
+  "check_points": [
+    "connive at A の意味が言えるか",
+    "collude とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "connive at A(黙認する)が語法問題・長文で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4196
+    }
+  ]
+}
