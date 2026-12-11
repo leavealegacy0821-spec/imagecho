@@ -539,14 +539,15 @@
     },
     {
       "title": "使い分け:簡潔・くどい",
-      "note": "concise=むだを切り落として要点だけ(ほめる) ／ succinct=帯を締めたようにひきしまってずばり(ほめる) ／ terse=そぎ落としすぎてそっけない(冷たい) ／ verbose=言葉があふれてくどい ／ redundant=あふれて要らない余り・重複(英:人員整理で解雇) ／ lengthy=(時間・文章・話が)ずるずる長い",
+      "note": "concise=むだを切り落として要点だけ(ほめる) ／ succinct=帯を締めたようにひきしまってずばり(ほめる) ／ terse=そぎ落としすぎてそっけない(冷たい) ／ verbose=言葉があふれてくどい ／ redundant=あふれて要らない余り・重複(英:人員整理で解雇) ／ lengthy=(時間・文章・話が)ずるずる長い ／ wordy=言葉を詰めこみすぎてふくれた文(verbose のやさしい語)",
       "words": [
         "concise",
         "succinct",
         "terse",
         "verbose",
         "redundant",
-        "lengthy"
+        "lengthy",
+        "wordy"
       ]
     },
     {
@@ -5198,12 +5199,14 @@
     },
     {
       "title": "使い分け:疲れる・眠い",
-      "note": "exhausted=力を出しつくしてへとへと ／ weary=長く続いて心も体も疲れはてた(wary=用心深い) ／ sleepy=まぶたが重くうとうと(asleep=眠っている) ／ fatigue=(名詞)積み重なってたまった疲れ",
+      "note": "exhausted=力を出しつくしてへとへと ／ weary=長く続いて心も体も疲れはてた(wary=用心深い) ／ sleepy=まぶたが重くうとうと(asleep=眠っている) ／ fatigue=(名詞)積み重なってたまった疲れ ／ drowsy=まぶたが重く眠りに落ちかけ(薬の眠気) ／ jaded=くり返しに疲れ、何を見ても心が動かない",
       "words": [
         "exhausted",
         "weary",
         "sleepy",
-        "fatigue"
+        "fatigue",
+        "drowsy",
+        "jaded"
       ]
     },
     {
@@ -6133,14 +6136,16 @@
     },
     {
       "title": "使い分け:元気な・だるい",
-      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態)",
+      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性)",
       "words": [
         "vigorous",
         "energetic",
         "dynamic",
         "brisk",
         "sluggish",
-        "lethargic"
+        "lethargic",
+        "listless",
+        "inertia"
       ]
     },
     {
@@ -6155,14 +6160,19 @@
     },
     {
       "title": "使い分け:口数・口の重さ",
-      "note": "talkative=言葉が次々あふれ出て止まらない(話し好き) ／ outspoken=思ったことを遠慮なく外へずばり言う ／ reserved=気持ちを内にとっておき表に出さない(控えめ) ／ reticent=言えることがあっても(その話題に)口を閉ざす ／ taciturn=性格としていつも口数が少ない(無口) ／ laconic=話すときもひと言でぴしっと短く言い切る(a laconic reply)",
+      "note": "talkative=言葉が次々あふれ出て止まらない(話し好き) ／ outspoken=思ったことを遠慮なく外へずばり言う ／ reserved=気持ちを内にとっておき表に出さない(控えめ) ／ reticent=言えることがあっても(その話題に)口を閉ざす ／ taciturn=性格としていつも口数が少ない(無口) ／ laconic=話すときもひと言でぴしっと短く言い切る(a laconic reply) ／ garrulous=どうでもいい話をいつまでもぺちゃくちゃ(悪い意味) ／ loquacious=言葉が口から次々流れ出る(量が多い) ／ voluble=舌がくるくる回り、勢いよくまくしたてる ／ glib=つるつる口がうまいが中身が浅い ／ forthright=遠回しにせずまっすぐはっきり言う(ほめ言葉)",
       "words": [
         "talkative",
         "outspoken",
         "reserved",
         "reticent",
         "taciturn",
-        "laconic"
+        "laconic",
+        "garrulous",
+        "loquacious",
+        "voluble",
+        "glib",
+        "forthright"
       ]
     },
     {
