@@ -2337,7 +2337,7 @@
     },
     {
       "title": "使い分け:はっきりしない",
-      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed)",
+      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed) ／ nebulous=雲のように輪郭が定まらず、考え・計画がまだ形にならない(vague よりかたい) ／ elusive=あるのに追うとするりと逃げて、つかめない・手に入らない",
       "words": [
         "vague",
         "ambiguous",
@@ -2352,7 +2352,21 @@
         "inscrutable",
         "blur",
         "hazy",
-        "misty"
+        "misty",
+        "nebulous",
+        "elusive"
+      ]
+    },
+    {
+      "title": "使い分け:理解をこえた",
+      "note": "incomprehensible=頭の手でつかみきれない(中身が頭に入らない) ／ inexplicable=折りたたまれたまま広げられず、わけを説明できない(理由がわからない) ／ unfathomable=深すぎて底まで測れない(計り知れない) ／ impenetrable=厚い壁のように中へ通さない(森・霧・難解な文章) ／ esoteric=内輪の少数の人だけにわかる(知る人が少ない) ／ abstruse=奥へ押しやられ深くかくれて難しい(中身が難解)",
+      "words": [
+        "incomprehensible",
+        "inexplicable",
+        "unfathomable",
+        "impenetrable",
+        "esoteric",
+        "abstruse"
       ]
     },
     {
@@ -4909,7 +4923,7 @@
     },
     {
       "title": "使い分け:やさしい・むずかしい",
-      "note": "easy=やさしい(広い) ／ simple=ひとえで重なりのないわかりやすさ ／ straightforward=まっすぐで迷うところがない ／ elementary=基本要素にあたる初歩の ／ difficult=たやすくなく進めない(A is difficult to do) ／ hard=むずかしい(口語) ／ complex=いくつも折り重なって入り組んだ ／ complicated=もつれてややこしい ／ demanding=あれこれ求めて骨が折れる ／ challenging=手ごわいがやりがいがある ／ advanced=先へ進んだ上級の ／ sophisticated=知恵をこらして高度にみがかれた ／ arduous=険しい坂を長く登るように根気がいる(task・journey) ／ strenuous=その場で体じゅうの力を激しく使う(exercise) ／ laborious=ひとつひとつ手間がかかって進まない(process) ／ grueling=体も心もしぼりとられてへとへとになる(schedule・race) ／ onerous=負わされた義務・責任が重くのしかかる(duty)",
+      "note": "easy=やさしい(広い) ／ simple=ひとえで重なりのないわかりやすさ ／ straightforward=まっすぐで迷うところがない ／ elementary=基本要素にあたる初歩の ／ difficult=たやすくなく進めない(A is difficult to do) ／ hard=むずかしい(口語) ／ complex=いくつも折り重なって入り組んだ ／ complicated=もつれてややこしい ／ demanding=あれこれ求めて骨が折れる ／ challenging=手ごわいがやりがいがある ／ advanced=先へ進んだ上級の ／ sophisticated=知恵をこらして高度にみがかれた ／ arduous=険しい坂を長く登るように根気がいる(task・journey) ／ strenuous=その場で体じゅうの力を激しく使う(exercise) ／ laborious=ひとつひとつ手間がかかって進まない(process) ／ grueling=体も心もしぼりとられてへとへとになる(schedule・race) ／ onerous=負わされた義務・責任が重くのしかかる(duty) ／ intricate=細い糸が何重にも編みこまれた精巧さ(ほめることも) ／ convoluted=ぐるぐる曲がりくねって筋が追えない回りくどさ(けなす)",
       "words": [
         "simple",
         "straightforward",
@@ -4925,7 +4939,9 @@
         "strenuous",
         "laborious",
         "grueling",
-        "onerous"
+        "onerous",
+        "intricate",
+        "convoluted"
       ]
     },
     {

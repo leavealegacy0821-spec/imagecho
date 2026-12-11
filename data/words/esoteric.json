@@ -1,0 +1,93 @@
+{
+  "word": "esoteric",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˌesəˈterɪk/",
+  "core_image": {
+    "text": "内輪の少数の人だけにわかる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"18\" y=\"22\" width=\"112\" height=\"118\"/><circle cx=\"52\" cy=\"52\" r=\"10\"/><line x1=\"52\" y1=\"62\" x2=\"52\" y2=\"106\"/><line x1=\"52\" y1=\"106\" x2=\"42\" y2=\"140\"/><line x1=\"52\" y1=\"106\" x2=\"62\" y2=\"140\"/><circle cx=\"96\" cy=\"52\" r=\"10\"/><line x1=\"96\" y1=\"62\" x2=\"96\" y2=\"106\"/><line x1=\"96\" y1=\"106\" x2=\"86\" y2=\"140\"/><line x1=\"96\" y1=\"106\" x2=\"106\" y2=\"140\"/><line x1=\"52\" y1=\"74\" x2=\"74\" y2=\"70\"/><line x1=\"96\" y1=\"74\" x2=\"74\" y2=\"70\"/><circle cx=\"192\" cy=\"52\" r=\"10\"/><line x1=\"192\" y1=\"62\" x2=\"192\" y2=\"106\"/><line x1=\"192\" y1=\"106\" x2=\"182\" y2=\"140\"/><line x1=\"192\" y1=\"106\" x2=\"202\" y2=\"140\"/><line x1=\"192\" y1=\"74\" x2=\"176\" y2=\"96\"/><line x1=\"192\" y1=\"74\" x2=\"208\" y2=\"96\"/><line x1=\"178\" y1=\"62\" x2=\"136\" y2=\"62\" stroke-dasharray=\"5 5\"/><polyline points=\"143,65.8 136,62 143,58.2\"/></g><text x=\"74\" y=\"14\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">内輪だけ</text><text x=\"192\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わからない</text></svg>"
+  },
+  "etymology": "ギリシャ語 esōterikos(内側の)。eso-(内へ)→ 内側の限られた仲間のための → ごく一部の人にしか理解されない・難解な",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "understood by or meant for only a small number of people with special knowledge or interest."
+    }
+  ],
+  "cautions": [
+    "難しさの原因は「中身」より「知っている人が少ない」こと:esoteric knowledge / hobby",
+    "反対は exoteric(外向けの)だが、まず出ない。popular / mainstream と対比されやすい",
+    "abstruse=中身が奥深くて難解/esoteric=内輪向けで一般の人には通じない"
+  ],
+  "patterns": [
+    {
+      "form": "esoteric knowledge",
+      "meaning": "一部の人だけの知識"
+    },
+    {
+      "form": "an esoteric subject",
+      "meaning": "マニアックな分野"
+    },
+    {
+      "form": "esoteric terms",
+      "meaning": "内輪の専門用語"
+    },
+    {
+      "form": "esoteric to most people",
+      "meaning": "たいていの人にはなじみがない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "知識",
+      "en": "He has an esoteric knowledge of old train timetables.",
+      "ja": "彼は昔の列車の時刻表について、ごく一部の人しか知らない知識をもっている。"
+    },
+    {
+      "source": "original",
+      "label": "趣味",
+      "en": "Collecting ancient coins seemed an esoteric hobby to his friends.",
+      "ja": "古代の硬貨集めは、友人たちには変わった趣味に思えた。"
+    },
+    {
+      "source": "original",
+      "label": "用語",
+      "en": "The discussion was full of esoteric terms only experts use.",
+      "ja": "議論は専門家しか使わない内輪の用語だらけだった。"
+    },
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "Quantum physics is no longer such an esoteric subject.",
+      "ja": "量子物理学は、もうそれほど一部の人だけの分野ではない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The professor made esoteric ideas accessible to ordinary readers.",
+      "ja": "その教授は難解な考えを、ふつうの読者にもわかるようにした。"
+    },
+    {
+      "source": "original",
+      "label": "宗教",
+      "en": "The ancient group practiced esoteric rituals in secret.",
+      "ja": "その古代の集団は、秘密の儀式をひそかに行っていた。"
+    }
+  ],
+  "check_points": [
+    "eso(内側)から「内輪の少数にだけわかる」が言えるか",
+    "abstruse とのちがい(難しさの理由)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "esoteric = understood by only a few people の言いかえ。accessible / mainstream と対比で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4275
+    }
+  ]
+}
