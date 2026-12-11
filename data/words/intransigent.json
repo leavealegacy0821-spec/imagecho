@@ -1,0 +1,90 @@
+{
+  "word": "intransigent",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ɪnˈtrænzɪdʒənt/",
+  "core_image": {
+    "text": "交渉の席で、一歩もゆずらず線を動かさない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"84\" y2=\"82\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"98\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"166\" y1=\"80\" x2=\"194\" y2=\"86\"/><line x1=\"166\" y1=\"86\" x2=\"194\" y2=\"80\"/><line x1=\"120\" y1=\"96\" x2=\"120\" y2=\"140\"/><line x1=\"90\" y1=\"84\" x2=\"114\" y2=\"92\" stroke-dasharray=\"5 5\"/><polyline points=\"108.6,86.1 114,92 106.1,93.4\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一歩もゆずらない</text></svg>"
+  },
+  "etymology": "in-(〜ない)+ transigere(ラテン語「話をつける・折り合う」。transact と同じ根)→ 折り合わない → 妥協しない・かたくなな",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "refusing to change your opinions or behavior, especially in a negotiation."
+    }
+  ],
+  "cautions": [
+    "悪い意味が中心:交渉・話し合いで相手にまったくゆずらない",
+    "政府・組合・相手側などに使う:an intransigent government",
+    "uncompromising=基準を下げない(ほめる場合も)/intransigent=交渉でかたくな(悪い)",
+    "名詞は intransigence(かたくなさ)"
+  ],
+  "patterns": [
+    {
+      "form": "remain intransigent",
+      "meaning": "かたくなな態度を崩さない"
+    },
+    {
+      "form": "an intransigent attitude",
+      "meaning": "妥協しない態度"
+    },
+    {
+      "form": "intransigent on A",
+      "meaning": "Aについてゆずらない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The talks failed because both sides remained intransigent.",
+      "ja": "両者がかたくなな態度を崩さなかったので、交渉は失敗した。"
+    },
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The intransigent government refused every proposal for peace.",
+      "ja": "かたくなな政府は和平の提案をすべて拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "論点",
+      "en": "The union was intransigent on the issue of wages.",
+      "ja": "組合は賃金の問題については一歩もゆずらなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Their intransigence made it impossible to reach an agreement.",
+      "ja": "彼らのかたくなさのせいで、合意に達することができなかった。"
+    },
+    {
+      "source": "original",
+      "label": "家庭",
+      "en": "My father is intransigent about the curfew: home by ten, no exceptions.",
+      "ja": "父は門限について一歩もゆずらない。10時までに帰宅、例外なしだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A good leader is firm but not intransigent.",
+      "ja": "よいリーダーはきっぱりしているが、かたくなではない。"
+    }
+  ],
+  "check_points": [
+    "交渉・話し合いの場面で使う悪い意味だとわかるか",
+    "uncompromising とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "国際関係・労使交渉の長文に出る。stubborn / inflexible の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4262
+    }
+  ]
+}
