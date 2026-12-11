@@ -1,0 +1,94 @@
+{
+  "word": "metaphor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmetəfɔːr/",
+  "core_image": {
+    "text": "AをBだと言い切って、意味を運びこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"55\" cy=\"90\" r=\"30\"/><circle cx=\"185\" cy=\"90\" r=\"30\"/><line x1=\"90\" y1=\"90\" x2=\"150\" y2=\"90\"/><polyline points=\"143,86.2 150,90 143,93.8\"/><line x1=\"45\" y1=\"80\" x2=\"65\" y2=\"100\"/><line x1=\"65\" y1=\"80\" x2=\"45\" y2=\"100\"/><polygon points=\"185,70 205,105 165,105\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">意味を運ぶ</text></svg>"
+  },
+  "etymology": "ギリシャ語 meta(越えて・別の所へ)+ pherein(運ぶ)→ 意味を別の物へ運ぶ → 隠喩(like / as を使わないたとえ)→ 象徴",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a way of describing something by saying it is something else, without using \"like\" or \"as\"; a symbol."
+    }
+  ],
+  "cautions": [
+    "simile=like / as を使う「〜のような」(直喩)/metaphor=使わず言い切る(Life is a journey.)",
+    "a metaphor for A(Aの象徴・たとえ)の形が多い",
+    "形容詞 metaphorical(比喩的な)/metaphorically speaking(たとえて言えば)",
+    "literally(文字どおりに)と対になる"
+  ],
+  "patterns": [
+    {
+      "form": "a metaphor for A",
+      "meaning": "Aのたとえ・象徴"
+    },
+    {
+      "form": "use a metaphor",
+      "meaning": "隠喩を使う"
+    },
+    {
+      "form": "in a metaphorical sense",
+      "meaning": "比喩的な意味で"
+    },
+    {
+      "form": "metaphorically speaking",
+      "meaning": "たとえて言えば"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "言い切る",
+      "en": "\"Time is money\" is a well-known metaphor.",
+      "ja": "「時は金なり」はよく知られた隠喩だ。"
+    },
+    {
+      "source": "original",
+      "label": "象徴",
+      "en": "In the novel, the storm is a metaphor for the hero's anger.",
+      "ja": "その小説では、嵐は主人公の怒りのたとえになっている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "\"She is like a rose\" is a simile, but \"She is a rose\" is a metaphor.",
+      "ja": "「彼女はバラのようだ」は直喩だが、「彼女はバラだ」は隠喩だ。"
+    },
+    {
+      "source": "original",
+      "label": "比喩的",
+      "en": "He did not mean it literally; he was speaking metaphorically.",
+      "ja": "彼は文字どおりの意味で言ったのではなく、たとえて言ったのだ。"
+    },
+    {
+      "source": "original",
+      "label": "詩",
+      "en": "Poets often use metaphors to express strong feelings.",
+      "ja": "詩人は強い気持ちを表すのに、よく隠喩を使う。"
+    },
+    {
+      "source": "original",
+      "label": "考え",
+      "en": "The brain is often described with the metaphor of a computer.",
+      "ja": "脳はしばしばコンピューターのたとえで説明される。"
+    }
+  ],
+  "check_points": [
+    "simile とのちがい(like / as の有無)が言えるか",
+    "a metaphor for A の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "metaphor = figurative comparison。下線部の比喩の意味を問う設問や評論文で頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4304
+    }
+  ]
+}

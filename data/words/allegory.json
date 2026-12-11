@@ -1,0 +1,90 @@
+{
+  "word": "allegory",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæləɡɔːri/",
+  "core_image": {
+    "text": "表の物語の下に、別の意味がまるごと隠れている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"22\" width=\"140\" height=\"50\"/><circle cx=\"70\" cy=\"40\" r=\"7\"/><line x1=\"70\" y1=\"47\" x2=\"70\" y2=\"64\"/><path d=\"M100 60 q20 -24 40 0\"/><rect x=\"30\" y=\"96\" width=\"140\" height=\"50\"/><line x1=\"100\" y1=\"74\" x2=\"100\" y2=\"94\" stroke-dasharray=\"5 5\"/><polyline points=\"103.8,87 100,94 96.2,87\"/><line x1=\"55\" y1=\"120\" x2=\"145\" y2=\"120\"/></g><text x=\"205\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">表の話</text><text x=\"205\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">裏の意味</text></svg>"
+  },
+  "etymology": "ギリシャ語 allos(ほかの)+ agoreuein(人前で語る)→ 別のことを語る → 表の物語でほかの意味(政治・道徳など)を表す作品 → 寓意・寓話",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a story, poem or picture in which the characters and events stand for a hidden meaning, such as a political or moral one."
+    }
+  ],
+  "cautions": [
+    "登場人物・できごと一つ一つが別のもの(国・思想など)を表す「仕組み」全体を言う",
+    "an allegory of / for A(Aの寓意)、形容詞 allegorical(寓意的な)",
+    "metaphor=一語・一文の比喩/allegory=物語全体に広げた比喩",
+    "例:Animal Farm は旧ソ連の政治の allegory"
+  ],
+  "patterns": [
+    {
+      "form": "an allegory of / for A",
+      "meaning": "Aを表した寓意物語"
+    },
+    {
+      "form": "a political allegory",
+      "meaning": "政治的な寓話"
+    },
+    {
+      "form": "allegorical meaning",
+      "meaning": "寓意的な意味"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "Animal Farm is an allegory of the Russian Revolution.",
+      "ja": "『動物農場』はロシア革命を表した寓話だ。"
+    },
+    {
+      "source": "original",
+      "label": "意味",
+      "en": "Each character in the story stands for an idea in this allegory.",
+      "ja": "この寓意物語では、登場人物それぞれが1つの考え方を表している。"
+    },
+    {
+      "source": "original",
+      "label": "読む",
+      "en": "The novel can be read as an allegory for the dangers of power.",
+      "ja": "その小説は、権力の危険をたとえた話として読むことができる。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Scholars disagree about the allegorical meaning of the poem.",
+      "ja": "学者たちはその詩の寓意的な意味について意見が分かれている。"
+    },
+    {
+      "source": "original",
+      "label": "絵",
+      "en": "The painting is an allegory of the four seasons.",
+      "ja": "その絵は四季を寓意的に表したものだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A metaphor is a single comparison, but an allegory is a whole story built on one.",
+      "ja": "隠喩は1つのたとえだが、寓話はたとえで物語全体を組み立てたものだ。"
+    }
+  ],
+  "check_points": [
+    "「表の話の下に別の意味が全部隠れる」と言えるか",
+    "metaphor とのちがい(一語か、物語全体か)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "allegory = a story with a hidden meaning。文学・評論の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4301
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "connotation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌkɑːnəˈteɪʃn/",
+  "core_image": {
+    "text": "言葉に、いっしょにくっついてくる気分や印象",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"85\" y=\"60\" width=\"70\" height=\"36\"/><line x1=\"98\" y1=\"78\" x2=\"142\" y2=\"78\"/><circle cx=\"40\" cy=\"40\" r=\"10\"/><circle cx=\"200\" cy=\"40\" r=\"10\"/><circle cx=\"40\" cy=\"130\" r=\"10\"/><circle cx=\"200\" cy=\"130\" r=\"10\"/><line x1=\"85\" y1=\"66\" x2=\"50\" y2=\"46\" stroke-dasharray=\"5 5\"/><polyline points=\"54.2,52.8 50,46 58,46.2\"/><line x1=\"155\" y1=\"66\" x2=\"190\" y2=\"46\" stroke-dasharray=\"5 5\"/><polyline points=\"182,46.2 190,46 185.8,52.8\"/><line x1=\"85\" y1=\"92\" x2=\"50\" y2=\"124\" stroke-dasharray=\"5 5\"/><polyline points=\"57.8,122.1 50,124 52.6,116.4\"/><line x1=\"155\" y1=\"92\" x2=\"190\" y2=\"124\" stroke-dasharray=\"5 5\"/><polyline points=\"187.4,116.4 190,124 182.2,122.1\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くっつく印象</text><text x=\"120\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">含み</text></svg>"
+  },
+  "etymology": "con(いっしょに)+ notare(しるしをつける)→ 本来の意味といっしょに示されるもの → 言外の意味・含み(⇔ denotation 辞書どおりの意味)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a feeling or idea that a word makes you think of, in addition to its basic meaning."
+    }
+  ],
+  "cautions": [
+    "denotation=辞書どおりの意味/connotation=そこにくっつく良い・悪いの印象",
+    "have a positive / negative connotation(良い・悪い含みがある)の形で頻出",
+    "例:slim(ほめる)と skinny(けなす)は denotation は同じでも connotation がちがう",
+    "動詞 connote(含みとして意味する)"
+  ],
+  "patterns": [
+    {
+      "form": "have a positive / negative connotation",
+      "meaning": "良い・悪い含みをもつ"
+    },
+    {
+      "form": "the connotations of A",
+      "meaning": "Aの言外の意味"
+    },
+    {
+      "form": "carry connotations of A",
+      "meaning": "Aの含みをもつ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "悪い",
+      "en": "The word \"cheap\" often has a negative connotation.",
+      "ja": "「cheap」という語にはよく悪い含みがある。"
+    },
+    {
+      "source": "original",
+      "label": "良い",
+      "en": "\"Slim\" has a positive connotation, while \"skinny\" does not.",
+      "ja": "「slim」は良い含みをもつが、「skinny」はそうではない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The denotation of \"home\" is a place to live, but its connotation is warmth and safety.",
+      "ja": "「home」の辞書的な意味は住む場所だが、その含みは温かさと安心だ。"
+    },
+    {
+      "source": "original",
+      "label": "文化",
+      "en": "Colors can carry different connotations in different cultures.",
+      "ja": "色は文化によってちがう含みをもつことがある。"
+    },
+    {
+      "source": "original",
+      "label": "選ぶ",
+      "en": "Writers choose words carefully because of their connotations.",
+      "ja": "書き手は含みを考えて言葉を注意深く選ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The term has political connotations that some people dislike.",
+      "ja": "その語には、一部の人がきらう政治的な含みがある。"
+    }
+  ],
+  "check_points": [
+    "denotation とのちがいが言えるか",
+    "have a negative connotation の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "connotation = implied meaning。語の含みを問う評論文・言語の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4307
+    }
+  ]
+}
