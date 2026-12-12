@@ -1,0 +1,90 @@
+{
+  "word": "bode",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/bəʊd/",
+  "core_image": {
+    "text": "これから先の良し悪しを、前もって告げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"72\" y2=\"88\"/><line x1=\"50\" y1=\"72\" x2=\"35\" y2=\"95\"/><line x1=\"78\" y1=\"95\" x2=\"120\" y2=\"95\"/><line x1=\"120\" y1=\"95\" x2=\"172\" y2=\"58\"/><polyline points=\"164.1,58.9 172,58 168.5,65.2\"/><line x1=\"120\" y1=\"95\" x2=\"172\" y2=\"128\"/><polyline points=\"168.1,121 172,128 164,127.5\"/><circle cx=\"195\" cy=\"45\" r=\"10\"/><line x1=\"195\" y1=\"28\" x2=\"195\" y2=\"22\"/><line x1=\"212\" y1=\"45\" x2=\"218\" y2=\"45\"/><line x1=\"207\" y1=\"33\" x2=\"212\" y2=\"28\"/><line x1=\"183\" y1=\"33\" x2=\"178\" y2=\"28\"/><path d=\"M182 138 Q182 123 195 125 Q202 113 215 122 Q228 123 226 138 Z\"/></g><text x=\"115\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">先ゆきを告げる</text></svg>"
+  },
+  "etymology": "古い英語 bodian(告げる・知らせる)※ forebode・bid の仲間 → これから起こることを前もって告げる → bode well / ill for A(Aにとって幸先がよい/悪い)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be a sign of what will happen in the future (used in bode well / ill)."
+    }
+  ],
+  "cautions": [
+    "ほぼ bode well / ill (for A) の形だけで使う。主語は「出来事・兆し」(人ではない)",
+    "bode well=幸先がよい・よい前ぶれ/bode ill=悪い前ぶれ・先行きが暗い(not bode well も多い)",
+    "augur well / ill for A と同じ意味(言いかえ問題で出る)。forebode=悪いことを前もって感じる(悪い一方)",
+    "bide(待つ)・abode(住まい)とまぎれやすい。bode の過去形は boded"
+  ],
+  "patterns": [
+    {
+      "form": "bode well for A",
+      "meaning": "Aにとって幸先がよい"
+    },
+    {
+      "form": "bode ill for A",
+      "meaning": "Aにとって先行きが暗い"
+    },
+    {
+      "form": "not bode well for A",
+      "meaning": "Aにとってよい兆しではない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "well",
+      "en": "The strong sales this month bode well for the company's future.",
+      "ja": "今月の好調な売り上げは会社の将来にとって幸先がよい。"
+    },
+    {
+      "source": "original",
+      "label": "ill",
+      "en": "The dark clouds bode ill for our picnic.",
+      "ja": "黒い雲は私たちのピクニックにとって悪い前ぶれだ。"
+    },
+    {
+      "source": "original",
+      "label": "not",
+      "en": "His injury does not bode well for the team's chances.",
+      "ja": "彼のけがはチームの勝ち目にとってよい兆しではない。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The talks broke down, which bodes ill for peace in the region.",
+      "ja": "交渉は決裂し、地域の平和の先行きは暗い。"
+    },
+    {
+      "source": "original",
+      "label": "過去",
+      "en": "The early results boded well for the new medicine.",
+      "ja": "初期の結果は新薬にとって幸先のよいものだった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "This news bodes well for us. = This news augurs well for us.",
+      "ja": "この知らせは私たちにとって幸先がよい。"
+    }
+  ],
+  "check_points": [
+    "bode well / ill for A の意味が言えるか",
+    "augur well for A と同じとわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "bode well / ill (for A) = be a good / bad sign。長文・言いかえ問題で出る(augur well と同義)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4387
+    }
+  ]
+}

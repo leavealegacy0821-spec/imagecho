@@ -265,13 +265,14 @@
     },
     {
       "title": "使い分け:指示する・定める",
-      "note": "instruct=手順を伝えて指示する・教える(instruct A to do) ／ decree=権力者が上から決めて言いわたす ／ stipulate=契約・法の中に条件として書きこむ ／ specify=ぼんやりではなく1つに特定してはっきり示す ／ designate=しるしをつけてこの役・この場所と指定する",
+      "note": "instruct=手順を伝えて指示する・教える(instruct A to do) ／ decree=権力者が上から決めて言いわたす ／ stipulate=契約・法の中に条件として書きこむ ／ specify=ぼんやりではなく1つに特定してはっきり示す ／ designate=しるしをつけてこの役・この場所と指定する ／ mandate=上から手にゆだねられた任務・権限/法で義務づける(mandatory=義務の)",
       "words": [
         "instruct",
         "decree",
         "stipulate",
         "specify",
-        "designate"
+        "designate",
+        "mandate"
       ]
     },
     {
@@ -2338,7 +2339,7 @@
     },
     {
       "title": "使い分け:手がかり・前兆",
-      "note": "clue=謎を解くためにたぐる糸の端(手がかり) ／ cue=「さあ今だ」と動き出させる合図 ／ omen=これから来るよい・悪いことを先に告げる前ぶれ ／ portent=重大で不吉なことの前に差し出されるしるし(かたい) ／ harbinger=本隊より先に来て到来を知らせる先ぶれ(a harbinger of spring) ／ herald=先に立って「もうすぐ来る」と告げる(動詞 A herald B) ／ foreshadow=本体より先に影が届くように、それとなく前もって示す(伏線) ／ ominous=悪いことが来そうな前ぶれで不気味な(形) ／ auspicious=鳥占いで「うまくいく」と出た、幸先のよい(形) ／ foreboding=悪いことが来ると胸の内で先に感じる予感(名) ／ presage=大きな出来事の前に小さなしるしが先に来る(良い・悪い両方。A presages B) ／ portend=悪いことの方へ前もって指をさし向ける(不吉寄り。名詞 portent) ／ augur=鳥の飛び方で先行きを占う(augur well / ill for A=幸先がよい/暗い) ／ forebode=悪いことが来る前に胸がざわつく(悪い一方。名詞 foreboding)",
+      "note": "clue=謎を解くためにたぐる糸の端(手がかり) ／ cue=「さあ今だ」と動き出させる合図 ／ omen=これから来るよい・悪いことを先に告げる前ぶれ ／ portent=重大で不吉なことの前に差し出されるしるし(かたい) ／ harbinger=本隊より先に来て到来を知らせる先ぶれ(a harbinger of spring) ／ herald=先に立って「もうすぐ来る」と告げる(動詞 A herald B) ／ foreshadow=本体より先に影が届くように、それとなく前もって示す(伏線) ／ ominous=悪いことが来そうな前ぶれで不気味な(形) ／ auspicious=鳥占いで「うまくいく」と出た、幸先のよい(形) ／ foreboding=悪いことが来ると胸の内で先に感じる予感(名) ／ presage=大きな出来事の前に小さなしるしが先に来る(良い・悪い両方。A presages B) ／ portend=悪いことの方へ前もって指をさし向ける(不吉寄り。名詞 portent) ／ augur=鳥の飛び方で先行きを占う(augur well / ill for A=幸先がよい/暗い) ／ forebode=悪いことが来る前に胸がざわつく(悪い一方。名詞 foreboding) ／ bode=出来事が先ゆきの良し悪しを前もって告げる(bode well / ill for A)",
       "words": [
         "clue",
         "cue",
@@ -2353,7 +2354,8 @@
         "presage",
         "portend",
         "augur",
-        "forebode"
+        "forebode",
+        "bode"
       ]
     },
     {
@@ -2480,7 +2482,7 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気)",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem)",
       "words": [
         "permanent",
         "eternal",
@@ -2493,7 +2495,8 @@
         "ephemeral",
         "momentary",
         "lasting",
-        "enduring"
+        "enduring",
+        "perennial"
       ]
     },
     {
@@ -3743,7 +3746,7 @@
     },
     {
       "title": "使い分け:注意深い・用心深い",
-      "note": "careful=気を配って、まちがいのないよう慎重に ／ cautious=危険がないか、一歩ずつ確かめて進む ／ wary=「あやしい」と身がまえて、目を離さない ／ vigilant=寝ずの番のように、ずっと目を光らせる ／ attentive=相手のほうへ心をぴんと向けている ／ meticulous=小さなところまで1つ残らず、きっちり気をくばる ／ thorough=端から端まで、すき間なく通しきる ／ conscientious=良心にてらして、手をぬかずにやりとげる ／ watchful=身近な人や物から目を離さず見守っている ／ beware=(動詞)この先の危険に気をつけよと身がまえる(Beware of A) ／ scrupulous=良心にひっかかる点がないよう細心に(unscrupulous=悪どい) ／ painstaking=手間と苦労を惜しまず、時間をかけて念入りに(take pains の形容詞) ／ fastidious=少しの乱れ・よごれも許せない神経質なきちょうめんさ(about) ／ mindful=大事なことを忘れず心に留めて行動する(be mindful of A)",
+      "note": "careful=気を配って、まちがいのないよう慎重に ／ cautious=危険がないか、一歩ずつ確かめて進む ／ wary=「あやしい」と身がまえて、目を離さない ／ vigilant=寝ずの番のように、ずっと目を光らせる ／ attentive=相手のほうへ心をぴんと向けている ／ meticulous=小さなところまで1つ残らず、きっちり気をくばる ／ thorough=端から端まで、すき間なく通しきる ／ conscientious=良心にてらして、手をぬかずにやりとげる ／ watchful=身近な人や物から目を離さず見守っている ／ beware=(動詞)この先の危険に気をつけよと身がまえる(Beware of A) ／ scrupulous=良心にひっかかる点がないよう細心に(unscrupulous=悪どい) ／ painstaking=手間と苦労を惜しまず、時間をかけて念入りに(take pains の形容詞) ／ fastidious=少しの乱れ・よごれも許せない神経質なきちょうめんさ(about) ／ mindful=大事なことを忘れず心に留めて行動する(be mindful of A) ／ fussy=小さなことにいちいち口を出してうるさい(be fussy about A。fastidious の日常語)",
       "words": [
         "careful",
         "cautious",
@@ -3758,7 +3761,8 @@
         "scrupulous",
         "painstaking",
         "fastidious",
-        "mindful"
+        "mindful",
+        "fussy"
       ]
     },
     {
@@ -3773,18 +3777,23 @@
     },
     {
       "title": "使い分け:わざと・うっかり・勝手に",
-      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める",
+      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence)",
       "words": [
         "deliberate",
         "intentional",
         "inadvertent",
         "accidental",
-        "arbitrary"
+        "arbitrary",
+        "capricious",
+        "whimsical",
+        "erratic",
+        "wanton",
+        "gratuitous"
       ]
     },
     {
       "title": "使い分け:粘り強い・ゆるがない",
-      "note": "tenacious=つかんだら握って離さない粘り(ほめる) ／ resolute=迷いをときって心を決めた固い決意(ほめる) ／ steadfast=その場に固定されたようにぶれない忠実さ(信念・支持) ／ obstinate=説得されても立ちはだかって変えない強情(悪い意味) ／ stubborn=切り株のようにてこでも動かない頑固さ ／ persistent=はね返されても何度もくり返してやめない(しつこい・長引くにも) ／ adamant=割れない石のように確信をもってきっぱりゆずらない(be adamant that SV) ／ dogged=犬のようにしつこく食らいつく地味な粘り(努力・行動。ほめる) ／ indomitable=何度たたかれても手なずけられない不屈の心(indomitable spirit) ／ unwavering=風がふいてもまっすぐ一本のままぶれない(支持・信念。unwavering support) ／ unflinching=危ないものが来てもびくっと身を引かず直視する(an unflinching look at A) ／ intransigent=交渉の席で一歩もゆずらないかたくなさ(悪い意味) ／ obdurate=心が石のようにかたく固まり、頼みにも情にも動かない(悪い意味) ／ inflexible=曲げようとしても曲がらない棒→規則・人が融通がきかない ／ intractable=引っぱっても扱えないもつれ→問題が解決困難・人が手に負えない ／ uncompromising=基準・信念から一段も下げない(徹底した=ほめる/歩みよらない=悪い) ／ implacable=怒り・敵意をどうなだめても静まらない(an implacable enemy)",
+      "note": "tenacious=つかんだら握って離さない粘り(ほめる) ／ resolute=迷いをときって心を決めた固い決意(ほめる) ／ steadfast=その場に固定されたようにぶれない忠実さ(信念・支持) ／ obstinate=説得されても立ちはだかって変えない強情(悪い意味) ／ stubborn=切り株のようにてこでも動かない頑固さ ／ persistent=はね返されても何度もくり返してやめない(しつこい・長引くにも) ／ adamant=割れない石のように確信をもってきっぱりゆずらない(be adamant that SV) ／ dogged=犬のようにしつこく食らいつく地味な粘り(努力・行動。ほめる) ／ indomitable=何度たたかれても手なずけられない不屈の心(indomitable spirit) ／ unwavering=風がふいてもまっすぐ一本のままぶれない(支持・信念。unwavering support) ／ unflinching=危ないものが来てもびくっと身を引かず直視する(an unflinching look at A) ／ intransigent=交渉の席で一歩もゆずらないかたくなさ(悪い意味) ／ obdurate=心が石のようにかたく固まり、頼みにも情にも動かない(悪い意味) ／ inflexible=曲げようとしても曲がらない棒→規則・人が融通がきかない ／ intractable=引っぱっても扱えないもつれ→問題が解決困難・人が手に負えない ／ uncompromising=基準・信念から一段も下げない(徹底した=ほめる/歩みよらない=悪い) ／ implacable=怒り・敵意をどうなだめても静まらない(an implacable enemy) ／ staunch=何があっても味方の側を離れない筋金入りの支持(a staunch supporter)",
       "words": [
         "tenacious",
         "resolute",
@@ -3802,7 +3811,8 @@
         "inflexible",
         "intractable",
         "uncompromising",
-        "implacable"
+        "implacable",
+        "staunch"
       ]
     },
     {
