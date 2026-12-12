@@ -1,0 +1,99 @@
+{
+  "word": "frost",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/frɔːst/",
+  "core_image": {
+    "text": "冷えこみで、表面に白い氷の粉がびっしりつく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"30\" width=\"12\" height=\"80\"/><circle cx=\"36\" cy=\"120\" r=\"10\"/><line x1=\"36\" y1=\"120\" x2=\"36\" y2=\"100\"/><line x1=\"100\" y1=\"140\" x2=\"96\" y2=\"112\"/><line x1=\"125\" y1=\"140\" x2=\"128\" y2=\"110\"/><line x1=\"150\" y1=\"140\" x2=\"146\" y2=\"114\"/><line x1=\"175\" y1=\"140\" x2=\"178\" y2=\"112\"/><line x1=\"92\" y1=\"108\" x2=\"100\" y2=\"108\"/><line x1=\"96\" y1=\"104\" x2=\"96\" y2=\"112\"/><line x1=\"124\" y1=\"106\" x2=\"132\" y2=\"106\"/><line x1=\"128\" y1=\"102\" x2=\"128\" y2=\"110\"/><line x1=\"142\" y1=\"110\" x2=\"150\" y2=\"110\"/><line x1=\"146\" y1=\"106\" x2=\"146\" y2=\"114\"/><line x1=\"174\" y1=\"108\" x2=\"182\" y2=\"108\"/><line x1=\"178\" y1=\"104\" x2=\"178\" y2=\"112\"/></g><text x=\"78\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0℃以下</text><text x=\"140\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">白い霜</text></svg>"
+  },
+  "etymology": "古い英語 forst / frost(freeze「凍る」と同じ語源)→ 凍ること → 霜・霜がおりるほどの寒さ → (比ゆ)冷ややかさ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a thin white layer of ice that forms on surfaces when the air is very cold; very cold weather when water freezes."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cover or become covered with frost."
+    }
+  ],
+  "cautions": [
+    "「霜」と「霜がおりる寒さ(氷点下の冷えこみ)」の2つ。数えない名詞が基本:a hard frost は例外的に a がつく",
+    "形容詞 frosty は「霜の降りた」と「(態度が)冷ややかな」:a frosty reception",
+    "frostbite(しもやけ・凍傷)、frosted glass(すりガラス)",
+    "freeze(凍る=液体が固まる)とのちがい:frost は表面に白い氷の粒がつくこと"
+  ],
+  "patterns": [
+    {
+      "form": "a hard / heavy frost",
+      "meaning": "ひどい霜・強い冷えこみ"
+    },
+    {
+      "form": "be covered with frost",
+      "meaning": "霜でおおわれている"
+    },
+    {
+      "form": "frost damage",
+      "meaning": "霜の害"
+    },
+    {
+      "form": "a frosty reception",
+      "meaning": "冷ややかな出迎え"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "霜",
+      "en": "The grass was covered with frost this morning.",
+      "ja": "今朝は芝生が霜でおおわれていた。"
+    },
+    {
+      "source": "original",
+      "label": "寒さ",
+      "en": "There was a hard frost last night, so the pond froze.",
+      "ja": "ゆうべは強い冷えこみで、池が凍った。"
+    },
+    {
+      "source": "original",
+      "label": "農業",
+      "en": "Late spring frosts can damage fruit trees.",
+      "ja": "遅い春の霜は、果樹に害をあたえることがある。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The windows frosted over during the night.",
+      "ja": "夜のうちに窓が霜で白くなった。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The new manager got a frosty reception from the staff.",
+      "ja": "新しい部長は社員から冷ややかに迎えられた。"
+    },
+    {
+      "source": "original",
+      "label": "けが",
+      "en": "The climbers suffered from frostbite on their fingers.",
+      "ja": "登山者たちは指に凍傷を負った。"
+    }
+  ],
+  "check_points": [
+    "「表面に白い氷の粉がつく」イメージが言えるか",
+    "frosty(冷ややかな)の比ゆがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "frost = 霜・冷えこみ。農業・気候の長文で出る。frosty(冷ややかな)・frostbite も合わせて押さえる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4316
+    }
+  ]
+}
