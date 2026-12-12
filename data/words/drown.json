@@ -1,0 +1,102 @@
+{
+  "word": "drown",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/draʊn/",
+  "core_image": {
+    "text": "水にのまれて息ができず、沈みこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 90 Q35 80 50 90 Q65 100 80 90 Q95 80 110 90 Q125 100 140 90 Q155 80 170 90 Q185 100 200 90 Q212 82 220 90\"/><path d=\"M20 118 Q35 108 50 118 Q65 128 80 118 Q95 108 110 118 Q125 128 140 118 Q155 108 170 118 Q185 128 200 118\"/><circle cx=\"120\" cy=\"88\" r=\"10\"/><line x1=\"128\" y1=\"82\" x2=\"145\" y2=\"52\"/><line x1=\"145\" y1=\"52\" x2=\"140\" y2=\"42\"/><line x1=\"145\" y1=\"52\" x2=\"152\" y2=\"44\"/><circle cx=\"98\" cy=\"70\" r=\"3\"/><circle cx=\"104\" cy=\"58\" r=\"2\"/></g><text x=\"60\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水にのまれる</text></svg>"
+  },
+  "etymology": "水に沈んで息ができなくなる → おぼれ死ぬ・溺死させる → 水びたしにする → (大きな音が小さな音を)かき消す(drown out)→ (悲しみを酒で)まぎらす・(仕事・借金に)埋もれる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to die from being under water too long; to kill someone in this way."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cover something completely with liquid; (drown out) to make a sound impossible to hear."
+    }
+  ],
+  "cautions": [
+    "drown は「おぼれ死ぬ」まで含む:He drowned.=溺死した。助かったなら He almost drowned. / He was drowning.(おぼれかけていた)",
+    "be drowned も「溺死した」。「おぼれる」=drown と覚えると「助かった」場面で誤る",
+    "drown out A=Aをかき消す(騒音で声が聞こえない)/be drowning in A=Aに埋もれている(仕事・借金・情報)",
+    "sink=物が沈む/drown=人・動物が水にのまれて息が絶える。ことわざ:A drowning man will catch at a straw.(溺れる者はわらをもつかむ)"
+  ],
+  "patterns": [
+    {
+      "form": "drown in A",
+      "meaning": "Aでおぼれ死ぬ"
+    },
+    {
+      "form": "almost / nearly drown",
+      "meaning": "おぼれかける"
+    },
+    {
+      "form": "drown out A",
+      "meaning": "Aをかき消す"
+    },
+    {
+      "form": "be drowning in A",
+      "meaning": "Aに埋もれている"
+    },
+    {
+      "form": "drown one's sorrows",
+      "meaning": "(酒で)悲しみをまぎらす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "溺死",
+      "en": "Two people drowned when the boat turned over.",
+      "ja": "ボートが転覆して2人が溺死した。"
+    },
+    {
+      "source": "original",
+      "label": "おぼれかけ",
+      "en": "He nearly drowned while swimming in the sea, but a lifeguard saved him.",
+      "ja": "彼は海で泳いでいておぼれかけたが、ライフガードが助けてくれた。"
+    },
+    {
+      "source": "original",
+      "label": "かき消す",
+      "en": "The music was so loud that it drowned out our conversation.",
+      "ja": "音楽がうるさくて、私たちの会話はかき消された。"
+    },
+    {
+      "source": "original",
+      "label": "埋もれる",
+      "en": "I'm drowning in homework this week.",
+      "ja": "今週は宿題に埋もれている。"
+    },
+    {
+      "source": "original",
+      "label": "悲しみ",
+      "en": "He went to a bar to drown his sorrows.",
+      "ja": "彼は悲しみを酒でまぎらそうとバーに行った。"
+    },
+    {
+      "source": "original",
+      "label": "ことわざ",
+      "en": "A drowning man will catch at a straw.",
+      "ja": "溺れる者はわらをもつかむ。"
+    }
+  ],
+  "check_points": [
+    "drown が「おぼれ死ぬ」まで含むとわかるか(助かったら almost drowned)",
+    "drown out(かき消す)が使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "drown = die under water。「おぼれかけた」は nearly drowned となる点、drown out(かき消す)、ことわざ A drowning man will catch at a straw が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4355
+    }
+  ]
+}
