@@ -1,0 +1,99 @@
+{
+  "word": "nick",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/nɪk/",
+  "core_image": {
+    "text": "刃がちょっとかすめてできた小さな刻み目",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"30,65 110,65 117,80 124,65 210,65 210,125 30,125 30,65\"/><line x1=\"160\" y1=\"35\" x2=\"126\" y2=\"60\"/><polyline points=\"133.9,58.9 126,60 129.4,52.8\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちょっと欠く</text></svg>"
+  },
+  "etymology": "刃の先がちょっとかすめる → 表面の小さな刻み目・浅い切り傷(nick oneself shaving)→ 時の刻み目にぴったり → in the nick of time(間一髪で・ぎりぎり間に合って)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small cut in the surface or edge of something."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a small cut in something, often by accident."
+    }
+  ],
+  "cautions": [
+    "in the nick of time=ぎりぎり間に合って・間一髪で(入試の熟語問題の定番。just in time と言いかえ)",
+    "in good / bad nick=(英口語)状態がよい・悪い",
+    "gash=深く長い傷/nick=ちょっとかすっただけの小さな浅い傷・刻み",
+    "英口語では「盗む」「逮捕する」の意味もある(The police nicked him.)"
+  ],
+  "patterns": [
+    {
+      "form": "in the nick of time",
+      "meaning": "間一髪で・ぎりぎり間に合って"
+    },
+    {
+      "form": "nick oneself (shaving)",
+      "meaning": "(ひげそりで)ちょっと切る"
+    },
+    {
+      "form": "a nick in A",
+      "meaning": "Aの小さな刻み・欠け"
+    },
+    {
+      "form": "in good / bad nick",
+      "meaning": "(英)状態がよい・悪い"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "間一髪",
+      "en": "The ambulance arrived in the nick of time.",
+      "ja": "救急車は間一髪で到着した。"
+    },
+    {
+      "source": "original",
+      "label": "ぎりぎり",
+      "en": "We caught the last train just in the nick of time.",
+      "ja": "私たちはぎりぎりのところで終電に間に合った。"
+    },
+    {
+      "source": "original",
+      "label": "小さな傷",
+      "en": "He nicked himself while shaving this morning.",
+      "ja": "彼は今朝ひげをそっていてちょっと切ってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "刻み",
+      "en": "There is a small nick in the edge of the table.",
+      "ja": "テーブルのへりに小さな欠けがある。"
+    },
+    {
+      "source": "original",
+      "label": "かすめる",
+      "en": "The bullet only nicked his arm.",
+      "ja": "弾丸は彼の腕をかすめただけだった。"
+    },
+    {
+      "source": "original",
+      "label": "状態",
+      "en": "The old bike is still in good nick.",
+      "ja": "その古い自転車はまだ状態がいい。"
+    }
+  ],
+  "check_points": [
+    "in the nick of time = just in time が言えるか",
+    "gash(深い傷)とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "in the nick of time = just in time / at the last moment。熟語の言いかえ問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4370
+    }
+  ]
+}

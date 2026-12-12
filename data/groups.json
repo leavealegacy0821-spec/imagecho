@@ -1440,7 +1440,7 @@
     },
     {
       "title": "使い分け:広げる・伸ばす",
-      "note": "expand=中からふくらむ ／ extend=先へ伸ばす(期間・範囲) ／ spread=一面に広げる ／ stretch=引っぱって伸ばす ／ scatter=ばらまく ／ span=端から端まで渡る ／ widen=幅を横に広げる(差・道) ／ strew=小さな物を床・地面一面にばらまいて散らかす(be strewn with)",
+      "note": "expand=中からふくらむ ／ extend=先へ伸ばす(期間・範囲) ／ spread=一面に広げる ／ stretch=引っぱって伸ばす ／ scatter=ばらまく ／ span=端から端まで渡る ／ widen=幅を横に広げる(差・道) ／ strew=小さな物を床・地面一面にばらまいて散らかす(be strewn with) ／ unfurl=巻いてたたんだ旗・帆・葉がぱっと広がる(unfold は折った物を開く)",
       "words": [
         "expand",
         "extend",
@@ -1449,7 +1449,8 @@
         "scatter",
         "span",
         "widen",
-        "strew"
+        "strew",
+        "unfurl"
       ]
     },
     {
@@ -1866,7 +1867,7 @@
     },
     {
       "title": "使い分け:傷つける・損なう",
-      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす)",
+      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす) ／ scuff=こすれて表面に浅いすれ跡をつける(scratch はひっかく線) ／ chip=かたい物のふちが小さく欠けとれる(chip in=出し合う) ／ fray=端がこすれて糸がほつれる/神経がすり減る(tempers fray)",
       "words": [
         "hurt",
         "injure",
@@ -1885,7 +1886,10 @@
         "bruise",
         "sprain",
         "scar",
-        "dent"
+        "dent",
+        "scuff",
+        "chip",
+        "fray"
       ]
     },
     {
@@ -3880,7 +3884,7 @@
     },
     {
       "title": "使い分け:切る・彫る",
-      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク) ／ sever=つながりをぷつりと完全に断ち切る(sever ties) ／ cleave=重い刃でずばっと一撃でまっ二つに割る(cleave to=くっつく も) ／ hack=刃を何度もふり下ろして乱暴にたたき切る(hack into=不正侵入) ／ hew=斧をふるって木や石を切り出す(hewn out of rock) ／ chisel=のみを当てて少しずつ削り出す ／ sculpt=かたまりから作品の形を彫り上げる(粘土・地形・体にも) ／ mince=包丁でさらに細かくみじんに刻む(not mince one's words)",
+      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク) ／ sever=つながりをぷつりと完全に断ち切る(sever ties) ／ cleave=重い刃でずばっと一撃でまっ二つに割る(cleave to=くっつく も) ／ hack=刃を何度もふり下ろして乱暴にたたき切る(hack into=不正侵入) ／ hew=斧をふるって木や石を切り出す(hewn out of rock) ／ chisel=のみを当てて少しずつ削り出す ／ sculpt=かたまりから作品の形を彫り上げる(粘土・地形・体にも) ／ mince=包丁でさらに細かくみじんに刻む(not mince one's words) ／ slit=刃をすっと走らせて細くまっすぐな切れ目を入れる(slit-slit-slit) ／ gash=ぱっくり口を開けた深く長いひどい切り傷 ／ nick=刃がちょっとかすめた小さな刻み(in the nick of time=間一髪) ／ gouge=丸い刃で深くえぐり取る(price gouging=ぼったくり) ／ perforate=向こうまで通る穴を点々とあける(perforated line=ミシン目)",
       "words": [
         "cut",
         "chop",
@@ -3901,7 +3905,12 @@
         "hew",
         "chisel",
         "sculpt",
-        "mince"
+        "mince",
+        "slit",
+        "gash",
+        "nick",
+        "gouge",
+        "perforate"
       ]
     },
     {
@@ -4104,7 +4113,7 @@
     },
     {
       "title": "使い分け:抱く・握る",
-      "note": "hold=持つ ／ hug=両腕でぎゅっと親しみをこめて抱く ／ embrace=(堅く)抱きしめる・受け入れる ／ clasp=しっかり握り合わせる・留める ／ clutch=放すまいと必死にしがみつく ／ grip=強く握りしめる ／ clench=こぶし・歯をぎゅっとかたく閉じる(怒り・がまん) ／ cuddle=やさしく長く腕で包んでぬくもりを寄せる(hug はぎゅっと) ／ nestle=巣にこもるように自分が心地よく身をうずめる(村が谷に抱かれてある)",
+      "note": "hold=持つ ／ hug=両腕でぎゅっと親しみをこめて抱く ／ embrace=(堅く)抱きしめる・受け入れる ／ clasp=しっかり握り合わせる・留める ／ clutch=放すまいと必死にしがみつく ／ grip=強く握りしめる ／ clench=こぶし・歯をぎゅっとかたく閉じる(怒り・がまん) ／ cuddle=やさしく長く腕で包んでぬくもりを寄せる(hug はぎゅっと) ／ nestle=巣にこもるように自分が心地よく身をうずめる(村が谷に抱かれてある) ／ cradle=揺りかごのように下からそっと包んで支える(the cradle of civilization)",
       "words": [
         "hold",
         "hug",
@@ -4114,7 +4123,8 @@
         "grip",
         "clench",
         "cuddle",
-        "nestle"
+        "nestle",
+        "cradle"
       ]
     },
     {
