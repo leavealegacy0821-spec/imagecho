@@ -1,0 +1,103 @@
+{
+  "word": "discount",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈdɪskaʊnt/",
+  "core_image": {
+    "text": "数に入れずに外す(値段から外す・話を外す)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"60,40 150,40 170,70 150,100 60,100\"/><circle cx=\"145\" cy=\"70\" r=\"5\"/><line x1=\"80\" y1=\"60\" x2=\"120\" y2=\"60\"/><line x1=\"80\" y1=\"80\" x2=\"110\" y2=\"80\"/><line x1=\"180\" y1=\"70\" x2=\"220\" y2=\"110\"/><polyline points=\"217.7,102.3 220,110 212.3,107.7\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">割引</text></svg>"
+  },
+  "etymology": "dis-(離して・外して)+ count(数える)→ 数に入れずに外す → 値段から一部を外す(割引)→ 話・可能性を勘定に入れない(軽視する・信じない)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount of money taken off the usual price."
+    },
+    {
+      "pos": "動詞",
+      "text": "to reduce the price of something; to consider something unimportant or untrue."
+    }
+  ],
+  "cautions": [
+    "名詞の「割引」は a discount on A(A の割引)/at a discount(割引価格で)/give A a 10% discount(A に1割引きする)",
+    "動詞の「軽視する・真に受けない」が入試で狙われる:discount the possibility that 〜(〜の可能性を否定する・考えに入れない)",
+    "deduct=決まった額を差し引く/discount=値段を割り引く・勘定に入れない/ignore=無視する",
+    "形容詞的に a discount store(安売り店)/discounted price(割引価格)"
+  ],
+  "patterns": [
+    {
+      "form": "a discount on A",
+      "meaning": "A の割引"
+    },
+    {
+      "form": "at a discount",
+      "meaning": "割引価格で"
+    },
+    {
+      "form": "give A a X% discount",
+      "meaning": "A に X% 割引する"
+    },
+    {
+      "form": "discount A",
+      "meaning": "A を割り引く/A を軽視する・真に受けない"
+    },
+    {
+      "form": "discount the possibility that 〜",
+      "meaning": "〜の可能性を除外する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "割引",
+      "en": "Students can get a 20% discount on train tickets.",
+      "ja": "学生は列車の切符を2割引きで買える。"
+    },
+    {
+      "source": "original",
+      "label": "割引",
+      "en": "I bought this jacket at a discount during the sale.",
+      "ja": "セールでこの上着を割引価格で買った。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The store discounted all summer clothes by half.",
+      "ja": "その店は夏服をすべて半額に値下げした。"
+    },
+    {
+      "source": "original",
+      "label": "軽視",
+      "en": "We cannot discount the possibility that the data is wrong.",
+      "ja": "データが間違っている可能性を否定することはできない。"
+    },
+    {
+      "source": "original",
+      "label": "真に受けない",
+      "en": "She discounted the rumor as mere gossip.",
+      "ja": "彼女はそのうわさをただのゴシップとして相手にしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "My parents usually shop at a discount store near the station.",
+      "ja": "両親はたいてい駅近くの安売り店で買い物をする。"
+    }
+  ],
+  "check_points": [
+    "discount に「軽視する・真に受けない」の意味があるとわかるか",
+    "a discount on A / at a discount の前置詞がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "名詞の割引は会話・広告文に頻出。動詞 discount the possibility(可能性を除外する)は長文で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4416
+    }
+  ]
+}

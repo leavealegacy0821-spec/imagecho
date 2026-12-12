@@ -1,0 +1,99 @@
+{
+  "word": "cancel",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈkænsəl/",
+  "core_image": {
+    "text": "予定の上に×の線を引いて、なかったことにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"30\" width=\"100\" height=\"80\"/><line x1=\"70\" y1=\"50\" x2=\"170\" y2=\"50\"/><line x1=\"90\" y1=\"65\" x2=\"150\" y2=\"65\"/><line x1=\"90\" y1=\"80\" x2=\"140\" y2=\"80\"/><line x1=\"80\" y1=\"40\" x2=\"160\" y2=\"105\"/><line x1=\"160\" y1=\"40\" x2=\"80\" y2=\"105\"/></g><text x=\"205\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取り消し</text></svg>"
+  },
+  "etymology": "ラテン語 cancelli(格子)→ 文字の上に格子状の×線を引いて消す → 取り消す・中止する → (効果を)打ち消す(cancel out)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to decide that an event, order or arrangement will not happen; to make something no longer valid."
+    },
+    {
+      "pos": "名詞",
+      "text": "an act of cancelling (a cancellation)."
+    }
+  ],
+  "cautions": [
+    "他動詞:cancel the meeting(×cancel to the meeting)。名詞は cancellation(キャンセル・取り消し)",
+    "call off=(予定していた行事を)中止する(口語の句動詞)/cancel=予約・注文・契約も含めて取り消す/postpone=中止せずに延期する",
+    "cancel out=プラスとマイナスが打ち消し合ってゼロになる(The gains canceled out the losses.)",
+    "名詞の「キャンセル待ち」は be on the waiting list。英語で a cancel より a cancellation がふつう"
+  ],
+  "patterns": [
+    {
+      "form": "cancel A",
+      "meaning": "A(予定・予約・注文)を取り消す・中止する"
+    },
+    {
+      "form": "A is canceled due to B",
+      "meaning": "A が B のため中止になる"
+    },
+    {
+      "form": "cancel out (A)",
+      "meaning": "(A を)打ち消し合う・相殺する"
+    },
+    {
+      "form": "a cancellation fee",
+      "meaning": "キャンセル料"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "中止",
+      "en": "The outdoor concert was canceled because of the typhoon.",
+      "ja": "台風のため野外コンサートは中止になった。"
+    },
+    {
+      "source": "original",
+      "label": "予約",
+      "en": "I had to cancel my dentist appointment because I caught a cold.",
+      "ja": "かぜをひいたので歯医者の予約を取り消さなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "注文",
+      "en": "If you cancel the order within 24 hours, you will get a full refund.",
+      "ja": "24時間以内に注文を取り消せば全額返金されます。"
+    },
+    {
+      "source": "original",
+      "label": "契約",
+      "en": "She canceled her gym membership after moving to another city.",
+      "ja": "別の市に引っ越したあと、彼女はジムの会員契約を解約した。"
+    },
+    {
+      "source": "original",
+      "label": "打ち消す",
+      "en": "The benefits of exercise can be canceled out by a poor diet.",
+      "ja": "運動の効果は悪い食生活で打ち消されてしまうことがある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A cancellation fee will be charged if you cancel on the day.",
+      "ja": "当日に取り消すとキャンセル料がかかります。"
+    }
+  ],
+  "check_points": [
+    "cancel と postpone・call off のちがいがわかるか",
+    "cancel out(打ち消し合う)の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be canceled due to / because of A が会話・長文に頻出。cancel = call off の言いかえ、cancel out(相殺する)も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4410
+    }
+  ]
+}

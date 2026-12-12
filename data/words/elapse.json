@@ -1,0 +1,94 @@
+{
+  "word": "elapse",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈlæps/",
+  "core_image": {
+    "text": "時間がするりと流れ去っていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"75\" r=\"35\"/><line x1=\"80\" y1=\"75\" x2=\"80\" y2=\"50\"/><line x1=\"80\" y1=\"75\" x2=\"98\" y2=\"85\"/><path d=\"M130 60 Q165 45 200 60\"/><path d=\"M130 85 Q165 70 200 85\"/><line x1=\"200\" y1=\"60\" x2=\"220\" y2=\"70\"/><polyline points=\"215.4,63.4 220,70 212,70.3\"/></g><text x=\"140\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">時が過ぎる</text></svg>"
+  },
+  "etymology": "ラテン語 e-(外へ)+ labi(すべる)→ すべって出ていく → (時間が)いつのまにか過ぎる・経過する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of time) to pass."
+    }
+  ],
+  "cautions": [
+    "主語は time / years / weeks など「時間」だけ。人を主語にしない(×I elapsed three years)",
+    "自動詞なので受け身にしない。Three years have elapsed since 〜(〜から3年が経った)= It has been three years since 〜",
+    "名詞 elapsed time(経過時間)。lapse(すべり落ちる・時の経過)と同じ根",
+    "expire=決められた期間が終わる(期限切れ)/elapse=時間がただ過ぎていく/pass=過ぎる(いちばんふつうの語)"
+  ],
+  "patterns": [
+    {
+      "form": "time elapses",
+      "meaning": "時間が経過する"
+    },
+    {
+      "form": "X years have elapsed since 〜",
+      "meaning": "〜から X 年が経った"
+    },
+    {
+      "form": "before X days elapse",
+      "meaning": "X 日が過ぎる前に"
+    },
+    {
+      "form": "the elapsed time",
+      "meaning": "経過時間"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "経過",
+      "en": "Ten years have elapsed since the factory was closed.",
+      "ja": "その工場が閉鎖されてから10年が経った。"
+    },
+    {
+      "source": "original",
+      "label": "経過",
+      "en": "Several minutes elapsed before anyone spoke.",
+      "ja": "だれかが口を開くまで数分が過ぎた。"
+    },
+    {
+      "source": "original",
+      "label": "期間",
+      "en": "If 30 days elapse without payment, the order will be canceled.",
+      "ja": "支払いがないまま30日が過ぎると、注文は取り消されます。"
+    },
+    {
+      "source": "original",
+      "label": "感覚",
+      "en": "So much time had elapsed that she could not remember his face.",
+      "ja": "とても長い時間が経っていたので、彼女は彼の顔を思い出せなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞句",
+      "en": "The machine records the elapsed time for each runner.",
+      "ja": "その機械は走者ごとの経過時間を記録する。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Little time had elapsed before the rumor spread across the school.",
+      "ja": "時をおかずにうわさは学校じゅうに広まった。"
+    }
+  ],
+  "check_points": [
+    "主語が「時間」に限られるとわかるか",
+    "X years have elapsed since 〜 = It has been X years since 〜 に言いかえられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "pass の堅い言い方として長文・言いかえに出る。主語は時間だけ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4409
+    }
+  ]
+}

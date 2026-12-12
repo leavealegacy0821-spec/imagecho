@@ -1,0 +1,99 @@
+{
+  "word": "repay",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈpeɪ/",
+  "core_image": {
+    "text": "受けたものを、もとの人へ払い戻す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><rect x=\"108\" y=\"70\" width=\"24\" height=\"16\"/><line x1=\"150\" y1=\"78\" x2=\"85\" y2=\"78\"/><polyline points=\"92,81.8 85,78 92,74.2\"/><line x1=\"85\" y1=\"100\" x2=\"150\" y2=\"100\"/><polyline points=\"143,96.2 150,100 143,103.8\"/></g><text x=\"95\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">返す</text></svg>"
+  },
+  "etymology": "re-(もとへ)+ pay(払う)→ 借りたお金をもとの人へ払う → 返済する → 受けた親切・恩に報いる(repay A for B)。過去形・過去分詞は repaid",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to pay back money that you have borrowed; to do something for someone in return for help or kindness."
+    }
+  ],
+  "cautions": [
+    "repay A(お金・借金)/repay A(人)/repay A B(A に B を返す)。お金にも人にも使う",
+    "repay A for B=B(親切など)に対して A(人)に報いる。repay A's kindness(〜の親切に報いる)",
+    "変化は pay と同じで repay - repaid - repaid(×repayed)",
+    "return=物を返す(いちばん広い)/refund=払った代金を払い戻す(店→客)/repay=借りたお金・受けた恩を返す(借り手→貸し手)"
+  ],
+  "patterns": [
+    {
+      "form": "repay A",
+      "meaning": "A(借金・お金)を返す"
+    },
+    {
+      "form": "repay A (B)",
+      "meaning": "A(人)に(B を)返す"
+    },
+    {
+      "form": "repay A for B",
+      "meaning": "B のことで A に報いる"
+    },
+    {
+      "form": "repay A's kindness",
+      "meaning": "A の親切に報いる"
+    },
+    {
+      "form": "repayment",
+      "meaning": "返済"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "返済",
+      "en": "He promised to repay the loan within five years.",
+      "ja": "彼は5年以内にローンを返済すると約束した。"
+    },
+    {
+      "source": "original",
+      "label": "人に",
+      "en": "I will repay you as soon as I get my paycheck.",
+      "ja": "給料が入りしだい、あなたにお返しします。"
+    },
+    {
+      "source": "original",
+      "label": "A B",
+      "en": "She repaid her brother the money she had borrowed.",
+      "ja": "彼女は借りていたお金を兄に返した。"
+    },
+    {
+      "source": "original",
+      "label": "恩",
+      "en": "How can I ever repay you for all your help?",
+      "ja": "いろいろ助けていただいたことに、どうお報いすればよいでしょうか。"
+    },
+    {
+      "source": "original",
+      "label": "恩",
+      "en": "He repaid her kindness by working harder than anyone else.",
+      "ja": "彼はだれよりも一生懸命働くことで彼女の親切に報いた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The bank offers several plans for the repayment of student loans.",
+      "ja": "その銀行は奨学金ローンの返済方法をいくつか用意している。"
+    }
+  ],
+  "check_points": [
+    "repay A for B(恩に報いる)の意味がわかるか",
+    "refund・return とのちがいがわかるか",
+    "repaid と活用できるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "repay A for B / repay A's kindness が言いかえ・整序で出る。過去形 repaid にも注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4417
+    }
+  ]
+}

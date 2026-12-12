@@ -1,0 +1,94 @@
+{
+  "word": "deduct",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈdʌkt/",
+  "core_image": {
+    "text": "全体から一部を引き出して、差し引く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"50\" width=\"80\" height=\"60\"/><line x1=\"40\" y1=\"70\" x2=\"120\" y2=\"70\"/><rect x=\"170\" y=\"70\" width=\"40\" height=\"30\"/><line x1=\"120\" y1=\"85\" x2=\"165\" y2=\"85\"/><polyline points=\"158,81.2 165,85 158,88.8\"/><line x1=\"60\" y1=\"90\" x2=\"100\" y2=\"90\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">差し引く</text></svg>"
+  },
+  "etymology": "ラテン語 de-(下へ・離れて)+ ducere(導く)→ 全体から導き出して取りのける → (金額・点数を)差し引く・控除する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take away an amount or part from a total."
+    }
+  ],
+  "cautions": [
+    "deduct A from B(B から A を差し引く)。A は金額・点数・税など",
+    "主語は会社・先生・制度など「差し引く側」。給料から税を引く、減点する、などお金・点数の場面",
+    "subtract=計算で数を引く(算数)/deduct=決まった額を全体(給料・点数)から差し引く/discount=値段を割り引く",
+    "名詞 deduction(控除・差し引き額)。deduce(推論する=前提から導き出す)と形が似ているが別語"
+  ],
+  "patterns": [
+    {
+      "form": "deduct A from B",
+      "meaning": "B から A を差し引く"
+    },
+    {
+      "form": "A is deducted from B",
+      "meaning": "A が B から差し引かれる"
+    },
+    {
+      "form": "deduct points for A",
+      "meaning": "A のことで減点する"
+    },
+    {
+      "form": "a tax deduction",
+      "meaning": "税金の控除"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "給料",
+      "en": "Income tax is automatically deducted from your salary.",
+      "ja": "所得税は給料から自動的に差し引かれる。"
+    },
+    {
+      "source": "original",
+      "label": "点数",
+      "en": "The teacher deducted five points for each spelling mistake.",
+      "ja": "先生はつづりの間違い1つにつき5点減点した。"
+    },
+    {
+      "source": "original",
+      "label": "料金",
+      "en": "The cost of the broken window will be deducted from your deposit.",
+      "ja": "割れた窓の費用はあなたの敷金から差し引かれる。"
+    },
+    {
+      "source": "original",
+      "label": "手数料",
+      "en": "A small fee is deducted each time you withdraw money.",
+      "ja": "お金を引き出すたびに少額の手数料が差し引かれる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "After all the deductions, his take-home pay was quite small.",
+      "ja": "すべて差し引かれたあと、彼の手取りはかなり少なかった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "If you subtract 3 from 10, you get 7, but the bank deducts a fee as well.",
+      "ja": "10から3を引けば7だが、銀行はさらに手数料も差し引く。"
+    }
+  ],
+  "check_points": [
+    "deduct A from B の語順がわかるか",
+    "deduce(推論する)と区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "給料・点数・料金の文脈で deduct A from B が出る。deduce との混同注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4414
+    }
+  ]
+}

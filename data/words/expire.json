@@ -1,0 +1,98 @@
+{
+  "word": "expire",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪkˈspaɪər/",
+  "core_image": {
+    "text": "最後の息を吐ききって、効き目が切れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"90\" height=\"60\"/><line x1=\"52\" y1=\"58\" x2=\"118\" y2=\"58\"/><line x1=\"52\" y1=\"72\" x2=\"104\" y2=\"72\"/><line x1=\"40\" y1=\"40\" x2=\"130\" y2=\"100\"/><line x1=\"130\" y1=\"40\" x2=\"40\" y2=\"100\"/><path d=\"M160 70 Q180 60 200 70 Q215 78 225 70\"/><line x1=\"140\" y1=\"70\" x2=\"158\" y2=\"70\"/><polyline points=\"151,66.2 158,70 151,73.8\"/></g><text x=\"185\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">期限切れ</text></svg>"
+  },
+  "etymology": "ラテン語 ex-(外へ)+ spirare(息をする)→ 最後の息を外へ吐ききる → (命が)尽きる → (期限・効力が)切れる・満了する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a document, agreement, etc.) to stop being valid after a fixed period of time; to come to an end."
+    }
+  ],
+  "cautions": [
+    "自動詞。「期限が切れる」は My passport expires next month. で、be expired より expire / has expired を使うのがふつう(expired は形容詞的に an expired ticket)",
+    "主語は passport / license / contract / visa / term(任期)など「効力のあるもの」。人が主語だと「息を引きとる」の堅い言い方",
+    "名詞 expiration / expiry(満了)。expiration date=有効期限・賞味期限",
+    "elapse=時間そのものが過ぎていく/expire=決められた期間が終わって効力がなくなる。inspire(息を吹きこむ)・respire と同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "A expires",
+      "meaning": "A(書類・契約)の期限が切れる"
+    },
+    {
+      "form": "A has expired",
+      "meaning": "A の期限が切れている"
+    },
+    {
+      "form": "an expired A",
+      "meaning": "期限切れの A"
+    },
+    {
+      "form": "the expiration / expiry date",
+      "meaning": "有効期限"
+    },
+    {
+      "form": "when one's term expires",
+      "meaning": "任期が満了すると"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "期限",
+      "en": "My driver's license expires at the end of this year.",
+      "ja": "私の運転免許は今年の終わりに期限が切れる。"
+    },
+    {
+      "source": "original",
+      "label": "期限",
+      "en": "You cannot enter the country because your visa has expired.",
+      "ja": "ビザの期限が切れているので入国できません。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The store refused to accept the expired coupon.",
+      "ja": "その店は期限切れのクーポンを受けつけなかった。"
+    },
+    {
+      "source": "original",
+      "label": "契約",
+      "en": "The contract will expire in March unless both sides agree to renew it.",
+      "ja": "双方が更新に同意しない限り、契約は3月に満了する。"
+    },
+    {
+      "source": "original",
+      "label": "任期",
+      "en": "When the president's term expires, a new election will be held.",
+      "ja": "大統領の任期が満了すると、新しい選挙が行われる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Check the expiration date before you drink the milk.",
+      "ja": "牛乳を飲む前に賞味期限を確かめなさい。"
+    }
+  ],
+  "check_points": [
+    "「期限が切れる」が自動詞 expire で言えるか",
+    "ex-(外へ)+ spire(息)の絵がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "My passport has expired. の形で会話・長文に出る。expiration date(有効期限)も頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4408
+    }
+  ]
+}

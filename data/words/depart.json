@@ -1,0 +1,94 @@
+{
+  "word": "depart",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈpɑːrt/",
+  "core_image": {
+    "text": "いまいる所から切り離れて出ていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"60\" width=\"50\" height=\"80\"/><line x1=\"20\" y1=\"80\" x2=\"70\" y2=\"80\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"140\" y1=\"95\" x2=\"210\" y2=\"95\"/><polyline points=\"203,91.2 210,95 203,98.8\"/></g><text x=\"165\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">出発</text></svg>"
+  },
+  "etymology": "古フランス語 departir(分ける)← de-(離れて)+ partir(分かれる)→ いる場所から分かれて離れる → 出発する → (慣習・計画から)それる(depart from)→ 名詞 department(分けられた部門)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to leave a place, especially to start a journey; to do something different from what is usual or expected."
+    }
+  ],
+  "cautions": [
+    "自動詞:depart from Tokyo(東京を出発する)/depart for Osaka(大阪へ向けて出発する)。他動詞の leave Tokyo と前置詞の有無を混同しない",
+    "depart from A には「A(慣習・計画・事実)からはずれる」の意味もある(depart from tradition)",
+    "名詞は departure(出発)。arrival(到着)と対で「出発・到着ロビー」",
+    "leave=(どこかを)去る・出る(いちばんふつう、他動詞)/depart=(乗り物・旅が)出発する(堅め、自動詞)/vacate=明けわたして空にする"
+  ],
+  "patterns": [
+    {
+      "form": "depart from A",
+      "meaning": "A を出発する/A からそれる"
+    },
+    {
+      "form": "depart for A",
+      "meaning": "A へ向けて出発する"
+    },
+    {
+      "form": "depart at + 時刻",
+      "meaning": "〜時に出発する"
+    },
+    {
+      "form": "departure",
+      "meaning": "出発(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "出発",
+      "en": "The train for Kyoto departs from platform 3 at 9:15.",
+      "ja": "京都行きの列車は9時15分に3番線から発車する。"
+    },
+    {
+      "source": "original",
+      "label": "出発",
+      "en": "We departed for London early in the morning.",
+      "ja": "私たちは朝早くロンドンへ向けて出発した。"
+    },
+    {
+      "source": "original",
+      "label": "それる",
+      "en": "The new plan departs from the original idea in several ways.",
+      "ja": "新しい計画はいくつかの点でもとの考えからはずれている。"
+    },
+    {
+      "source": "original",
+      "label": "それる",
+      "en": "He refused to depart from the traditional way of making pottery.",
+      "ja": "彼は伝統的な焼き物の作り方からはずれることを拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Please arrive at the airport two hours before departure.",
+      "ja": "出発の2時間前に空港へ着いてください。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Flights arrive and depart every few minutes at this airport.",
+      "ja": "この空港では数分ごとに飛行機が到着し出発する。"
+    }
+  ],
+  "check_points": [
+    "depart from / depart for の前置詞を使い分けられるか",
+    "depart from tradition(慣習からはずれる)の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "depart from A = leave A の言いかえ(前置詞の有無)が狙われる。departure も頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4411
+    }
+  ]
+}

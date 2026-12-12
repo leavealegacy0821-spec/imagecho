@@ -1,0 +1,94 @@
+{
+  "word": "subtract",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/səbˈtrækt/",
+  "core_image": {
+    "text": "下から引っぱって取りのけ、数を減らす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"70\" r=\"12\"/><circle cx=\"95\" cy=\"70\" r=\"12\"/><circle cx=\"130\" cy=\"70\" r=\"12\"/><circle cx=\"185\" cy=\"110\" r=\"12\"/><line x1=\"140\" y1=\"80\" x2=\"175\" y2=\"105\"/><polyline points=\"171.5,97.8 175,105 167.1,104\"/><line x1=\"40\" y1=\"40\" x2=\"150\" y2=\"40\"/></g><text x=\"60\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引き算</text></svg>"
+  },
+  "etymology": "ラテン語 sub-(下から)+ trahere(引く)→ 下から引っぱって取りのける → (数を)引く・引き算する(tract=引く:attract, extract と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take a number or amount away from another number or amount."
+    }
+  ],
+  "cautions": [
+    "subtract A from B(B から A を引く)。from の後ろが「もとの数」",
+    "算数の「引き算」が中心。add(足す)/subtract(引く)/multiply(かける)/divide(割る)",
+    "名詞 subtraction(引き算)。比喩で「〜を取りのぞいて価値を減らす」(subtract from the value)も",
+    "deduct=決まった額を全体から差し引く(お金・点数)/subtract=計算で数を引く"
+  ],
+  "patterns": [
+    {
+      "form": "subtract A from B",
+      "meaning": "B から A を引く"
+    },
+    {
+      "form": "add, subtract, multiply and divide",
+      "meaning": "足す・引く・かける・割る"
+    },
+    {
+      "form": "subtract from A",
+      "meaning": "A(価値・魅力)を損なう"
+    },
+    {
+      "form": "subtraction",
+      "meaning": "引き算"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "計算",
+      "en": "If you subtract 15 from 40, you get 25.",
+      "ja": "40から15を引くと25になる。"
+    },
+    {
+      "source": "original",
+      "label": "計算",
+      "en": "Children learn to add and subtract before they learn to multiply.",
+      "ja": "子どもはかけ算を習う前に足し算と引き算を習う。"
+    },
+    {
+      "source": "original",
+      "label": "手順",
+      "en": "Subtract your expenses from your income to find your profit.",
+      "ja": "利益を出すには、収入から支出を引きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The noisy crowd did not subtract from the beauty of the view.",
+      "ja": "騒がしい人ごみでも、その景色の美しさは損なわれなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The test included simple problems of addition and subtraction.",
+      "ja": "そのテストには簡単な足し算と引き算の問題があった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Instead of subtracting, he accidentally added the two numbers.",
+      "ja": "彼は引き算をするかわりに、うっかり2つの数を足してしまった。"
+    }
+  ],
+  "check_points": [
+    "subtract A from B の語順がわかるか",
+    "add / subtract / multiply / divide を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "グラフ・計算問題、四則演算の語彙として出る。deduct との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4415
+    }
+  ]
+}

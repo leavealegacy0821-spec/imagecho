@@ -1,0 +1,94 @@
+{
+  "word": "evacuate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈvækjueɪt/",
+  "core_image": {
+    "text": "危ない場所から人を出して、そこを空にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"70\" width=\"60\" height=\"70\"/><path d=\"M30 70 Q40 50 50 65 Q60 40 70 70\"/><circle cx=\"130\" cy=\"52\" r=\"10\"/><line x1=\"130\" y1=\"62\" x2=\"130\" y2=\"106\"/><line x1=\"130\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"130\" y1=\"106\" x2=\"140\" y2=\"140\"/><circle cx=\"175\" cy=\"52\" r=\"10\"/><line x1=\"175\" y1=\"62\" x2=\"175\" y2=\"106\"/><line x1=\"175\" y1=\"106\" x2=\"165\" y2=\"140\"/><line x1=\"175\" y1=\"106\" x2=\"185\" y2=\"140\"/><line x1=\"90\" y1=\"100\" x2=\"115\" y2=\"100\"/><polyline points=\"108,96.2 115,100 108,103.8\"/><line x1=\"195\" y1=\"100\" x2=\"230\" y2=\"100\"/><polyline points=\"223,96.2 230,100 223,103.8\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">避難</text></svg>"
+  },
+  "etymology": "ラテン語 e-(外へ)+ vacuus(空の)→ 中のものを外へ出して空にする → (危険な場所から)住民を避難させる・(場所から)避難する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move people from a dangerous place to somewhere safe; to leave a dangerous place."
+    }
+  ],
+  "cautions": [
+    "evacuate A(人)=A を避難させる/evacuate A(場所)=A から避難する・A を空にする。どちらも他動詞",
+    "be evacuated from A to B(A から B へ避難させられる)の受け身が多い。自動詞の「避難する」も使える(We evacuated.)",
+    "名詞 evacuation(避難)、evacuee(避難者)。evacuation drill=避難訓練",
+    "vacate=後の人のために空ける/evacuate=危険から逃がして空にする/flee=自分が危険から逃げる"
+  ],
+  "patterns": [
+    {
+      "form": "evacuate A (from B)",
+      "meaning": "A(人)を(B から)避難させる"
+    },
+    {
+      "form": "be evacuated to A",
+      "meaning": "A へ避難させられる"
+    },
+    {
+      "form": "evacuate A",
+      "meaning": "A(建物・地域)から避難する・A を空にする"
+    },
+    {
+      "form": "an evacuation order / drill",
+      "meaning": "避難命令/避難訓練"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "人を",
+      "en": "Thousands of residents were evacuated from the town before the hurricane hit.",
+      "ja": "ハリケーンが来る前に何千人もの住民が町から避難させられた。"
+    },
+    {
+      "source": "original",
+      "label": "人を",
+      "en": "The teachers quickly evacuated the students to the playground.",
+      "ja": "先生たちはすばやく生徒を運動場へ避難させた。"
+    },
+    {
+      "source": "original",
+      "label": "場所を",
+      "en": "Police ordered everyone to evacuate the building after a bomb threat.",
+      "ja": "爆破予告のあと、警察は全員に建物から避難するよう命じた。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "When the alarm rang, we evacuated calmly.",
+      "ja": "警報が鳴ると私たちは落ち着いて避難した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The government issued an evacuation order for the coastal area.",
+      "ja": "政府は沿岸地域に避難命令を出した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We have an evacuation drill twice a year at our school.",
+      "ja": "私たちの学校では年に2回避難訓練がある。"
+    }
+  ],
+  "check_points": [
+    "evacuate の目的語が「人」でも「場所」でもよいとわかるか",
+    "vacate とのちがい(危険から逃がす)がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "災害・事故の長文で be evacuated from / to が頻出。evacuation(避難)も覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4413
+    }
+  ]
+}

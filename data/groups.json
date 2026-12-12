@@ -934,7 +934,7 @@
     },
     {
       "title": "使い分け:やめる・終える",
-      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ ／ culminate=積み上がって最後に頂上にたどり着く(culminate in A)",
+      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ ／ culminate=積み上がって最後に頂上にたどり着く(culminate in A) ／ cancel=予定の上に×を引いてなかったことにする(予約・注文も。延期は postpone)",
       "words": [
         "stop",
         "cease",
@@ -950,7 +950,8 @@
         "discontinue",
         "shelve",
         "adjourn",
-        "culminate"
+        "culminate",
+        "cancel"
       ]
     },
     {
@@ -1004,6 +1005,37 @@
         "withdraw",
         "retreat",
         "abdicate"
+      ]
+    },
+    {
+      "title": "使い分け:去る・立ちのく",
+      "note": "leave=(場所を)去る・出る(いちばんふつう、他動詞) ／ depart=いる所から切り離れて出発する(depart from / for、堅め) ／ vacate=中から出て、後の人のために場所を空にする(部屋・席・職) ／ evacuate=危険な場所から人を出して空にする(避難させる・避難する) ／ flee=危険から自分が逃げ去る",
+      "words": [
+        "leave",
+        "depart",
+        "vacate",
+        "evacuate",
+        "flee"
+      ]
+    },
+    {
+      "title": "使い分け:時が過ぎる・期限が切れる",
+      "note": "pass=時が過ぎる(いちばんふつう) ／ elapse=時間がするりと流れ去る(主語は時間だけ、堅め) ／ lapse=すべり落ちるように途切れる・失効する ／ expire=最後の息を吐ききって、決められた期限・効力が切れる",
+      "words": [
+        "pass",
+        "elapse",
+        "lapse",
+        "expire"
+      ]
+    },
+    {
+      "title": "使い分け:差し引く・割り引く",
+      "note": "subtract=下から引っぱって数を引く(引き算) ／ deduct=全体(給料・点数)から決まった額を差し引く ／ discount=数に入れずに外す(値引き・真に受けない) ／ reduce=全体を小さくする・減らす",
+      "words": [
+        "subtract",
+        "deduct",
+        "discount",
+        "reduce"
       ]
     },
     {
@@ -2061,7 +2093,7 @@
     },
     {
       "title": "使い分け:償う・払い戻す",
-      "note": "compensate=損失をつり合う分で埋め合わせる(compensate for) ／ atone=割れた関係をつぐなって「1つ」に戻す(atone for) ／ redeem=代価を払って失ったものを買いもどす(名誉挽回・引きかえ) ／ reimburse=人が立てかえたお金を財布に戻す ／ refund=払った代金をもとの人へ流し返す(返金) ／ offset=反対側におもりを置いて打ち消し合わせる(for 不要) ／ redress=かたむいた天秤を水平に戻すように不正・不均衡を正す(redress the balance/seek redress=救済を求める)",
+      "note": "compensate=損失をつり合う分で埋め合わせる(compensate for) ／ atone=割れた関係をつぐなって「1つ」に戻す(atone for) ／ redeem=代価を払って失ったものを買いもどす(名誉挽回・引きかえ) ／ reimburse=人が立てかえたお金を財布に戻す ／ refund=払った代金をもとの人へ流し返す(返金) ／ offset=反対側におもりを置いて打ち消し合わせる(for 不要) ／ redress=かたむいた天秤を水平に戻すように不正・不均衡を正す(redress the balance/seek redress=救済を求める) ／ repay=借りたお金・受けた恩をもとの人へ返す(repay A for B)",
       "words": [
         "compensate",
         "atone",
@@ -2069,7 +2101,8 @@
         "reimburse",
         "refund",
         "offset",
-        "redress"
+        "redress",
+        "repay"
       ]
     },
     {
