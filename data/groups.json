@@ -2353,7 +2353,7 @@
     },
     {
       "title": "使い分け:はっきりしない",
-      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed) ／ nebulous=雲のように輪郭が定まらず、考え・計画がまだ形にならない(vague よりかたい) ／ elusive=あるのに追うとするりと逃げて、つかめない・手に入らない",
+      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed) ／ nebulous=雲のように輪郭が定まらず、考え・計画がまだ形にならない(vague よりかたい) ／ elusive=あるのに追うとするりと逃げて、つかめない・手に入らない ／ evasive=まっすぐな質問をひょいと横にかわす(an evasive answer) ／ equivocal=わざと2方向を同じだけ指してどちらとも取れる(⇔unequivocal)",
       "words": [
         "vague",
         "ambiguous",
@@ -2370,7 +2370,9 @@
         "hazy",
         "misty",
         "nebulous",
-        "elusive"
+        "elusive",
+        "evasive",
+        "equivocal"
       ]
     },
     {
@@ -3152,7 +3154,7 @@
     },
     {
       "title": "使い分け:まちがった・うその",
-      "note": "wrong=まっすぐからねじれてずれた(広い) ／ false=見かけだけで事実でない・にせの ／ mistaken=(人の)判断・思いこみが的からずれている(be mistaken) ／ inaccurate=おおむね合っていても細部がずれている(数字・情報) ／ erroneous=正しい道からさまよい出た(mistaken・wrong の堅い言い方) ／ fallacy=多くの人が信じているが理屈のまちがった考え(名詞) ／ fictitious=頭の中でこしらえた・実在しない(偽名・作り話)",
+      "note": "wrong=まっすぐからねじれてずれた(広い) ／ false=見かけだけで事実でない・にせの ／ mistaken=(人の)判断・思いこみが的からずれている(be mistaken) ／ inaccurate=おおむね合っていても細部がずれている(数字・情報) ／ erroneous=正しい道からさまよい出た(mistaken・wrong の堅い言い方) ／ fallacy=多くの人が信じているが理屈のまちがった考え(名詞) ／ fictitious=頭の中でこしらえた・実在しない(偽名・作り話) ／ spurious=本物のふりをした根拠のないにせ(a spurious correlation) ／ fallacious=推論の途中に穴がある(fallacyの形容詞)",
       "words": [
         "wrong",
         "false",
@@ -3160,7 +3162,9 @@
         "inaccurate",
         "erroneous",
         "fallacy",
-        "fictitious"
+        "fictitious",
+        "spurious",
+        "fallacious"
       ]
     },
     {
@@ -3631,7 +3635,7 @@
     },
     {
       "title": "使い分け:礼儀・正直",
-      "note": "polite=みがきをかけたていねいなふるまい ／ rude=みがかれていないざらざらした無作法 ／ honest=うそやごまかしのないまっすぐな心 ／ sincere=まじりけのない心からの気持ち ／ frank=包み隠さず思ったままを言う ／ candid=隠しごとなくありのまま打ち明ける ／ tactful=相手の心にそっと触れて傷つけない言い方 ／ discreet=見分けて口を閉じ、目立たないようにふるまう ／ courteous=相手を立てて気づかう丁重さ(courtesy・接客で) ／ gracious=目下・客にもおおらかに優しい上品さ(graceful=動きが優美 と区別) ／ insolent=目上を見下してつっかかる横柄さ ／ impudent=恥を知らずに口答えするずうずうしさ(have the impudence to do)",
+      "note": "polite=みがきをかけたていねいなふるまい ／ rude=みがかれていないざらざらした無作法 ／ honest=うそやごまかしのないまっすぐな心 ／ sincere=まじりけのない心からの気持ち ／ frank=包み隠さず思ったままを言う ／ candid=隠しごとなくありのまま打ち明ける ／ tactful=相手の心にそっと触れて傷つけない言い方 ／ discreet=見分けて口を閉じ、目立たないようにふるまう ／ courteous=相手を立てて気づかう丁重さ(courtesy・接客で) ／ gracious=目下・客にもおおらかに優しい上品さ(graceful=動きが優美 と区別) ／ insolent=目上を見下してつっかかる横柄さ ／ impudent=恥を知らずに口答えするずうずうしさ(have the impudence to do) ／ curt=返事をぷつりと短く切ってそっけない(a curt reply) ／ brusque=急いで払いのけるように態度全体がぶっきらぼう",
       "words": [
         "polite",
         "rude",
@@ -3644,7 +3648,9 @@
         "courteous",
         "gracious",
         "insolent",
-        "impudent"
+        "impudent",
+        "curt",
+        "brusque"
       ]
     },
     {
@@ -6140,7 +6146,7 @@
     },
     {
       "title": "使い分け:筋が通った・ばかげた",
-      "note": "reasonable=常識から見て無理がなく、ほどよい(値段なら手ごろな) ／ rational=感情でなく理性で判断する(⇔irrational) ／ logical=考えの段がつながり、当然その結論になる ／ plausible=聞いた感じでは「ありそう」(本当かは別) ／ credible=信じてよいだけの裏づけがある(credulous=だまされやすい と区別) ／ absurd=筋がまったく通らず、ばかげている ／ valid=中身に力があって通用する(妥当な・有効な) ／ compelling=ぐいっと押して思わずうなずかせる(引きこまれる) ／ persuasive=ことばで相手を動かす力がある ／ convincing=疑いを打ち負かして信じさせる(人なら convinced) ／ dubious=二つの間でゆれて信じきれない・怪しい ／ ridiculous=思わず笑いものにしたくなるほどばかげた(値段なら法外な) ／ ludicrous=遊び半分の芝居のようで、まともに取りあえない ／ preposterous=前と後ろがあべこべの常識はずれ(腹が立つほど) ／ laughable=出来が悪すぎて笑われるしかない(お粗末な) ／ farcical=手続き・行事がドタバタ喜劇のような茶番",
+      "note": "reasonable=常識から見て無理がなく、ほどよい(値段なら手ごろな) ／ rational=感情でなく理性で判断する(⇔irrational) ／ logical=考えの段がつながり、当然その結論になる ／ plausible=聞いた感じでは「ありそう」(本当かは別) ／ credible=信じてよいだけの裏づけがある(credulous=だまされやすい と区別) ／ absurd=筋がまったく通らず、ばかげている ／ valid=中身に力があって通用する(妥当な・有効な) ／ compelling=ぐいっと押して思わずうなずかせる(引きこまれる) ／ persuasive=ことばで相手を動かす力がある ／ convincing=疑いを打ち負かして信じさせる(人なら convinced) ／ dubious=二つの間でゆれて信じきれない・怪しい ／ ridiculous=思わず笑いものにしたくなるほどばかげた(値段なら法外な) ／ ludicrous=遊び半分の芝居のようで、まともに取りあえない ／ preposterous=前と後ろがあべこべの常識はずれ(腹が立つほど) ／ laughable=出来が悪すぎて笑われるしかない(お粗末な) ／ farcical=手続き・行事がドタバタ喜劇のような茶番 ／ cogent=論理がまとまって相手をまっすぐ動かす(a cogent argument) ／ tenable=批判に攻められても持ちこたえる(untenable=支持できない) ／ specious=見かけはりっぱで中身はからっぽ(plausibleより悪い) ／ facile=深く考えずに手軽に片づけた・浅はかな",
       "words": [
         "reasonable",
         "rational",
@@ -6157,7 +6163,11 @@
         "ludicrous",
         "preposterous",
         "laughable",
-        "farcical"
+        "farcical",
+        "cogent",
+        "tenable",
+        "specious",
+        "facile"
       ]
     },
     {

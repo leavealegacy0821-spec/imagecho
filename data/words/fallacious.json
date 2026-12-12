@@ -1,0 +1,90 @@
+{
+  "word": "fallacious",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/fəˈleɪʃəs/",
+  "core_image": {
+    "text": "途中に穴があって、正しい結論までたどり着けない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"15\" y=\"100\" width=\"45\" height=\"40\"/><rect x=\"180\" y=\"100\" width=\"45\" height=\"40\"/><line x1=\"60\" y1=\"100\" x2=\"105\" y2=\"100\"/><line x1=\"135\" y1=\"118\" x2=\"180\" y2=\"100\"/></g><text x=\"120\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">論理の穴</text></svg>"
+  },
+  "etymology": "ラテン語 fallere(だます・あざむく)→ fallacy(誤った考え・誤謬)→ 理屈に穴があってまちがった・人をあざむく",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "based on a false idea or on reasoning that is not correct."
+    }
+  ],
+  "cautions": [
+    "名詞 fallacy(誤った考え・誤謬)の形容詞:a fallacious argument",
+    "wrong・false より堅く「推論の筋道がまちがっている」ことに重点",
+    "specious=聞こえはいいが誤り/fallacious=推論そのものに穴がある",
+    "同じ語源:false・fail・fault"
+  ],
+  "patterns": [
+    {
+      "form": "a fallacious argument / belief",
+      "meaning": "誤った主張・信念"
+    },
+    {
+      "form": "fallacious reasoning",
+      "meaning": "誤った推論"
+    },
+    {
+      "form": "prove A fallacious",
+      "meaning": "Aが誤りだと証明する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "推論",
+      "en": "His conclusion rests on fallacious reasoning.",
+      "ja": "彼の結論は誤った推論にもとづいている。"
+    },
+    {
+      "source": "original",
+      "label": "信念",
+      "en": "The belief that the earth is flat was proved fallacious.",
+      "ja": "地球は平らだという信念は誤りだと証明された。"
+    },
+    {
+      "source": "original",
+      "label": "主張",
+      "en": "It is fallacious to argue that something is good just because it is popular.",
+      "ja": "人気があるというだけで何かを良いと主張するのは誤りだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞と",
+      "en": "The fallacious idea that money brings happiness is a common fallacy.",
+      "ja": "お金が幸せをもたらすという誤った考えは、よくある誤謬だ。"
+    },
+    {
+      "source": "original",
+      "label": "見抜く",
+      "en": "The teacher pointed out the fallacious step in my proof.",
+      "ja": "先生は私の証明のまちがった一段を指摘した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A specious argument sounds right; a fallacious one may not even sound right, but its logic is wrong.",
+      "ja": "見せかけの主張は正しく聞こえる。誤った主張は正しく聞こえないこともあるが、論理がまちがっている。"
+    }
+  ],
+  "check_points": [
+    "「途中に穴があって結論に届かない」と言えるか",
+    "fallacy とのつながりがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "fallacious = based on a fallacy, wrong。名詞 fallacy とセットで評論に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4336
+    }
+  ]
+}

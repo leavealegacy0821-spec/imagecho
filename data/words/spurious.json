@@ -1,0 +1,94 @@
+{
+  "word": "spurious",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈspjʊriəs/",
+  "core_image": {
+    "text": "本物のふりをした、根も葉もないにせもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"95\" r=\"28\"/><circle cx=\"70\" cy=\"95\" r=\"20\"/><circle cx=\"170\" cy=\"95\" r=\"28\" stroke-dasharray=\"4 4\"/><circle cx=\"170\" cy=\"95\" r=\"20\" stroke-dasharray=\"4 4\"/></g><text x=\"70\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本物</text><text x=\"170\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">にせ</text></svg>"
+  },
+  "etymology": "ラテン語 spurius(私生児・正統でない)→ 正しい出どころでない → にせの・偽りの → (主張・関係が)根拠のない・見せかけの",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "false or fake, although seeming to be genuine."
+    },
+    {
+      "pos": "形容詞",
+      "text": "(of an argument or connection) based on false ideas or reasoning."
+    }
+  ],
+  "cautions": [
+    "統計の「見せかけの相関」= a spurious correlation(評論・データの話で出る)",
+    "false=事実でない(広い)/spurious=本物らしく見せかけたにせ",
+    "specious=もっともらしいが誤り(議論)/spurious=出どころ・根拠そのものがうそ",
+    "反対は genuine / authentic(本物の)"
+  ],
+  "patterns": [
+    {
+      "form": "a spurious claim",
+      "meaning": "根拠のない主張"
+    },
+    {
+      "form": "a spurious correlation",
+      "meaning": "見せかけの相関"
+    },
+    {
+      "form": "spurious documents",
+      "meaning": "にせの書類"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "主張",
+      "en": "The report was based on spurious claims.",
+      "ja": "その報告は根拠のない主張にもとづいていた。"
+    },
+    {
+      "source": "original",
+      "label": "相関",
+      "en": "Ice cream sales and crime both rise in summer, but the link between them is spurious.",
+      "ja": "アイスの売上と犯罪はどちらも夏に増えるが、その関連は見せかけだ。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "He entered the country with spurious documents.",
+      "ja": "彼はにせの書類で入国した。"
+    },
+    {
+      "source": "original",
+      "label": "言いわけ",
+      "en": "She left early on some spurious excuse.",
+      "ja": "彼女はでっちあげの言いわけで早退した。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Remove spurious data before you analyze the results.",
+      "ja": "結果を分析する前に、まちがったデータを取りのぞきなさい。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The painting looked genuine, but experts said its signature was spurious.",
+      "ja": "その絵は本物に見えたが、専門家は署名がにせものだと言った。"
+    }
+  ],
+  "check_points": [
+    "「本物のふりをしたにせもの」と言えるか",
+    "a spurious correlation の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "spurious = false, fake。a spurious correlation(見せかけの相関)がデータ系の評論で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4335
+    }
+  ]
+}
