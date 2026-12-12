@@ -1,0 +1,106 @@
+{
+  "word": "marginal",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈmɑːdʒɪnəl/",
+  "core_image": {
+    "text": "真ん中ではなく、ふちのほうにあるだけ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"15\" width=\"130\" height=\"110\"/><line x1=\"100\" y1=\"15\" x2=\"100\" y2=\"125\" stroke-dasharray=\"4 4\"/><line x1=\"110\" y1=\"35\" x2=\"190\" y2=\"35\"/><line x1=\"110\" y1=\"50\" x2=\"190\" y2=\"50\"/><line x1=\"110\" y1=\"65\" x2=\"190\" y2=\"65\"/><line x1=\"110\" y1=\"80\" x2=\"190\" y2=\"80\"/><line x1=\"110\" y1=\"95\" x2=\"190\" y2=\"95\"/><line x1=\"110\" y1=\"110\" x2=\"170\" y2=\"110\"/><line x1=\"78\" y1=\"58\" x2=\"92\" y2=\"58\"/><line x1=\"78\" y1=\"64\" x2=\"88\" y2=\"64\"/></g><text x=\"135\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふちの・わずかな</text></svg>"
+  },
+  "etymology": "ラテン語 margo(ふち・へり)→ margin(余白・ふち・差)→ ふちにある → 中心から外れた・重要でない → 差・効果がわずかな(a marginal increase)→ ぎりぎりの",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "small and not important; very slight."
+    },
+    {
+      "pos": "形容詞",
+      "text": "not part of the main group; on the edge."
+    },
+    {
+      "pos": "形容詞",
+      "text": "written in the margin of a page."
+    }
+  ],
+  "cautions": [
+    "量・差なら「わずかな」:a marginal increase / difference(わずかな増加・差)",
+    "人・集団なら「社会の端に追いやられた」:marginal groups。動詞 marginalize(隅に追いやる)",
+    "ノートなら「余白の」:marginal notes(欄外の書きこみ)",
+    "slight=少しの(中立)/marginal=中心でなくふちにあるだけで、ほとんど影響しない"
+  ],
+  "patterns": [
+    {
+      "form": "a marginal increase / difference",
+      "meaning": "わずかな増加・差"
+    },
+    {
+      "form": "of marginal importance",
+      "meaning": "あまり重要でない"
+    },
+    {
+      "form": "marginal groups",
+      "meaning": "社会の周辺にいる人々"
+    },
+    {
+      "form": "marginal notes",
+      "meaning": "欄外の書きこみ"
+    },
+    {
+      "form": "marginally",
+      "meaning": "わずかに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "差",
+      "en": "There was only a marginal difference between the two results.",
+      "ja": "二つの結果にはわずかな差しかなかった。"
+    },
+    {
+      "source": "original",
+      "label": "増加",
+      "en": "Sales showed a marginal increase last month.",
+      "ja": "先月の売り上げはわずかに増えた。"
+    },
+    {
+      "source": "original",
+      "label": "重要さ",
+      "en": "The issue is of marginal importance to most voters.",
+      "ja": "その問題は大半の有権者にとってあまり重要ではない。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "The charity helps marginal groups who are often ignored.",
+      "ja": "その慈善団体は、無視されがちな社会の周辺の人々を助けている。"
+    },
+    {
+      "source": "original",
+      "label": "余白",
+      "en": "The book was full of marginal notes written by its former owner.",
+      "ja": "その本は前の持ち主が書いた欄外の書きこみでいっぱいだった。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The new model is only marginally faster than the old one.",
+      "ja": "新型は旧型よりわずかに速いだけだ。"
+    }
+  ],
+  "check_points": [
+    "margin(ふち・余白)とつながるとわかるか",
+    "marginalize(隅に追いやる)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "marginal = slight / minor、marginalize = push to the edge。評論(社会・経済)と言いかえ問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4392
+    }
+  ]
+}

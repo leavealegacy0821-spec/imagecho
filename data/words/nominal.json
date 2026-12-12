@@ -1,0 +1,102 @@
+{
+  "word": "nominal",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈnɒmɪnəl/",
+  "core_image": {
+    "text": "名前だけはあるが、中身はほんのわずか",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"35\" width=\"110\" height=\"45\"/><line x1=\"45\" y1=\"52\" x2=\"125\" y2=\"52\"/><line x1=\"45\" y1=\"65\" x2=\"105\" y2=\"65\"/><circle cx=\"190\" cy=\"133\" r=\"6\"/></g><text x=\"85\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">名ばかり</text><text x=\"190\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わずか</text></svg>"
+  },
+  "etymology": "ラテン語 nomen(名前)→ 名前の・名目上の → 名前だけで実質がない(nominal leader)→ 名目だけの、ほんのわずかな金額(a nominal fee)→ 経済で「名目の」(nominal GDP)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "being something in name only, and not in reality."
+    },
+    {
+      "pos": "形容詞",
+      "text": "(of a sum of money) very small, much less than the real value."
+    }
+  ],
+  "cautions": [
+    "人・地位なら「名ばかりの」:the nominal head(名目上のトップ、実権はない)",
+    "金額なら「ごくわずかな・形だけの」:for a nominal fee(わずかな料金で)。「高い」ではない",
+    "経済では nominal(名目の)↔ real(実質の):nominal wages / real wages",
+    "exorbitant=軌道をはずれて高すぎる/nominal=名前だけの、ほんのわずかな額"
+  ],
+  "patterns": [
+    {
+      "form": "the nominal head / leader",
+      "meaning": "名目上のトップ"
+    },
+    {
+      "form": "for a nominal fee / charge",
+      "meaning": "わずかな料金で"
+    },
+    {
+      "form": "a nominal sum",
+      "meaning": "形だけの金額"
+    },
+    {
+      "form": "nominal GDP / wages",
+      "meaning": "名目GDP・名目賃金"
+    },
+    {
+      "form": "nominally",
+      "meaning": "名目上は"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "地位",
+      "en": "The king is only the nominal head of state; the prime minister holds real power.",
+      "ja": "国王は名目上の国家元首にすぎず、実権は首相が握っている。"
+    },
+    {
+      "source": "original",
+      "label": "料金",
+      "en": "The museum lets students in for a nominal fee.",
+      "ja": "その博物館は学生をわずかな料金で入れてくれる。"
+    },
+    {
+      "source": "original",
+      "label": "金額",
+      "en": "He sold the old house to his son for a nominal sum.",
+      "ja": "彼は古い家を形だけの金額で息子に売った。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Nominal wages rose, but real wages fell because of inflation.",
+      "ja": "名目賃金は上がったが、インフレのせいで実質賃金は下がった。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The company is nominally independent, but it is controlled by a larger firm.",
+      "ja": "その会社は名目上は独立しているが、大企業に支配されている。"
+    },
+    {
+      "source": "original",
+      "label": "名ばかり",
+      "en": "She was the nominal leader of the group, but everyone listened to Tom.",
+      "ja": "彼女はグループの名ばかりのリーダーで、みんなはトムの言うことを聞いていた。"
+    }
+  ],
+  "check_points": [
+    "a nominal fee が「わずかな料金」とわかるか",
+    "nominal ↔ real(名目・実質)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "nominal = in name only / very small。a nominal fee・名目賃金が長文と言いかえ問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4389
+    }
+  ]
+}
