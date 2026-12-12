@@ -1,0 +1,90 @@
+{
+  "word": "replica",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈreplɪkə/",
+  "core_image": {
+    "text": "本物を見ながら、そっくりに作り直した複製",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"20,140 60,70 100,140\"/><polygon points=\"140,140 180,70 220,140\"/><line x1=\"75\" y1=\"55\" x2=\"165\" y2=\"55\" stroke-dasharray=\"5 5\"/><polyline points=\"158,51.2 165,55 158,58.8\"/></g><text x=\"60\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本物</text><text x=\"180\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">複製</text></svg>"
+  },
+  "etymology": "イタリア語 replica(くり返し)← ラテン語 replicare(折り返す・くり返す)→ 同じものをもう一度作る → 実物そっくりの複製・模型",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a very good or exact copy of something, especially a building, statue or work of art."
+    }
+  ],
+  "cautions": [
+    "a replica of A(Aの複製)。a full-size / exact / life-size replica",
+    "fake / forgery=だます目的のにせ物/replica=複製とわかったうえで展示・記念に作るもの",
+    "動詞 replicate=(実験・結果を)再現する。綴りが近いので区別",
+    "copy=写し全般(広い)/replica=形や大きさまで実物そっくりに作った立体の複製"
+  ],
+  "patterns": [
+    {
+      "form": "a replica of A",
+      "meaning": "Aの複製"
+    },
+    {
+      "form": "a full-size replica",
+      "meaning": "実物大の複製"
+    },
+    {
+      "form": "an exact replica",
+      "meaning": "そっくりの複製"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "複製",
+      "en": "The museum displays a replica of the ancient statue.",
+      "ja": "その博物館は古代の像の複製を展示している。"
+    },
+    {
+      "source": "original",
+      "label": "実物大",
+      "en": "Visitors can walk inside a full-size replica of the ship.",
+      "ja": "見学者は実物大に作られたその船の中を歩くことができる。"
+    },
+    {
+      "source": "original",
+      "label": "本物",
+      "en": "The original painting is kept in a safe; this is only a replica.",
+      "ja": "原画は金庫に保管されていて、これは複製にすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "模型",
+      "en": "He made a small replica of Tokyo Tower out of toothpicks.",
+      "ja": "彼はつまようじで東京タワーの小さな模型を作った。"
+    },
+    {
+      "source": "original",
+      "label": "そっくり",
+      "en": "The new building is an exact replica of the one destroyed in the war.",
+      "ja": "その新しい建物は戦争で壊された建物をそっくり再現したものだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A replica is honest about being a copy, but a forgery tries to deceive.",
+      "ja": "複製は写しであることを隠さないが、偽造品はだまそうとする。"
+    }
+  ],
+  "check_points": [
+    "「くり返して作る」から「実物そっくりの複製」へつなげられるか",
+    "forgery(だますにせ物)とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "replica = exact copy。博物館・歴史の長文で出る。replicate(再現する)との区別に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4362
+    }
+  ]
+}

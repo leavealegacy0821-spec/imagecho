@@ -1,0 +1,94 @@
+{
+  "word": "prototype",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈproʊtətaɪp/",
+  "core_image": {
+    "text": "量産の前に作ってみる、最初の試しの1台",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"95\" width=\"80\" height=\"25\"/><polyline points=\"55,95 65,75 100,75 110,95\"/><circle cx=\"60\" cy=\"130\" r=\"10\"/><circle cx=\"100\" cy=\"130\" r=\"10\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"140\" y2=\"90\"/><line x1=\"180\" y1=\"72\" x2=\"195\" y2=\"95\"/></g><text x=\"80\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">試作1号</text></svg>"
+  },
+  "etymology": "ギリシャ語 protos(最初の)+ typos(型)→ 最初に作った型 → (製品の)試作品・原型 → (あとのものの)手本",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the first model or design of something, from which later forms are developed."
+    }
+  ],
+  "cautions": [
+    "a prototype of / for A(Aの試作品)。build / develop / test a prototype",
+    "archetype=物語・人物などの抽象的な元型/prototype=工業製品などの実物の試作品",
+    "proto-=最初の(protagonist=主人公、protocol=手順と同じ仲間)と覚えると推測がきく",
+    "「完成品」ではない点に注意:改良を重ねる前の1台目"
+  ],
+  "patterns": [
+    {
+      "form": "a prototype of / for A",
+      "meaning": "Aの試作品"
+    },
+    {
+      "form": "build / develop a prototype",
+      "meaning": "試作品を作る"
+    },
+    {
+      "form": "test a prototype",
+      "meaning": "試作品を試験する"
+    },
+    {
+      "form": "prototype design",
+      "meaning": "試作設計"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "試作品",
+      "en": "The company showed a prototype of its new electric car.",
+      "ja": "その会社は新しい電気自動車の試作品を公開した。"
+    },
+    {
+      "source": "original",
+      "label": "試験",
+      "en": "Engineers spent months testing the prototype.",
+      "ja": "技術者たちは何か月もかけて試作品を試験した。"
+    },
+    {
+      "source": "original",
+      "label": "改良",
+      "en": "After many failures, the third prototype finally flew.",
+      "ja": "何度も失敗したあと、3号目の試作機がついに飛んだ。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "The students built a prototype for a cheap water filter.",
+      "ja": "学生たちは安い浄水器の試作品を作った。"
+    },
+    {
+      "source": "original",
+      "label": "原型",
+      "en": "This small machine was the prototype of the modern computer.",
+      "ja": "この小さな機械が現代のコンピューターの原型だった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A prototype is not the final product; it is made to find problems.",
+      "ja": "試作品は完成品ではなく、問題点を見つけるために作られる。"
+    }
+  ],
+  "check_points": [
+    "proto(最初の)+type(型)から「試しの1台目」が言えるか",
+    "archetype とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "prototype = first model / trial version。技術・発明の長文でよく出る。proto- の意味から推測させる問題も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4361
+    }
+  ]
+}
