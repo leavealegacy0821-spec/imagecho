@@ -1,0 +1,120 @@
+{
+  "word": "slack",
+  "pos": [
+    "形容詞",
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/slæk/",
+  "core_image": {
+    "text": "張りが抜けて、だらりとたるんでいる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"60\"/><line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"60\"/><path d=\"M40 65 q80 60 160 0\"/></g><text x=\"120\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">だらりとたるむ</text></svg>"
+  },
+  "etymology": "古い英語 slæc(ゆるい・だらけた)→ たるんだ → (気持ちが)たるんだ・いいかげんな → (商売が)活気のない・暇な → (名詞)たるみ・ゆとり",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of a rope) loose, not pulled tight."
+    },
+    {
+      "pos": "形容詞",
+      "text": "(of business) not busy; having little activity."
+    },
+    {
+      "pos": "形容詞",
+      "text": "not careful or strict enough."
+    },
+    {
+      "pos": "名詞",
+      "text": "the part of a rope that is loose; extra room or freedom."
+    },
+    {
+      "pos": "動詞",
+      "text": "to work less hard than usual (often slack off)."
+    }
+  ],
+  "cautions": [
+    "ロープ(たるんだ)→ 仕事ぶり(いいかげんな)→ 商売(暇な・不景気な)と、どれも「張りがない」",
+    "cut A some slack=Aに大目に見る・ゆとりをやる(会話で頻出)",
+    "slack off=手を抜く・さぼる(slack off on A)",
+    "taut の反対。lax=規則・管理がゆるい(slack より硬い語)"
+  ],
+  "patterns": [
+    {
+      "form": "go slack",
+      "meaning": "たるむ"
+    },
+    {
+      "form": "business is slack",
+      "meaning": "商売が暇だ"
+    },
+    {
+      "form": "be slack about A",
+      "meaning": "Aにいいかげんだ"
+    },
+    {
+      "form": "cut A some slack",
+      "meaning": "Aを大目に見る"
+    },
+    {
+      "form": "take up the slack",
+      "meaning": "たるみを取る・不足分を補う"
+    },
+    {
+      "form": "slack off",
+      "meaning": "手を抜く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ロープ",
+      "en": "The rope went slack, and the boat drifted away.",
+      "ja": "ロープがたるみ、ボートは流されていった。"
+    },
+    {
+      "source": "original",
+      "label": "商売",
+      "en": "Business is always slack in February.",
+      "ja": "2月はいつも商売が暇だ。"
+    },
+    {
+      "source": "original",
+      "label": "仕事ぶり",
+      "en": "The accident happened because safety checks had become slack.",
+      "ja": "安全点検がいいかげんになっていたため、その事故が起きた。"
+    },
+    {
+      "source": "original",
+      "label": "大目に",
+      "en": "He's new here, so cut him some slack.",
+      "ja": "彼はここに来たばかりなんだから、大目に見てやって。"
+    },
+    {
+      "source": "original",
+      "label": "補う",
+      "en": "When one member left, the others had to take up the slack.",
+      "ja": "メンバーが一人抜けたとき、ほかの人が不足分を補わなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Don't slack off just because the exam is weeks away.",
+      "ja": "試験が何週間も先だからといって手を抜くな。"
+    }
+  ],
+  "check_points": [
+    "「張りが抜けてたるんでいる」と言えるか",
+    "cut A some slack / slack off の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "slack = loose / not busy / careless。cut A some slack・slack off が会話文、business is slack が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4323
+    }
+  ]
+}

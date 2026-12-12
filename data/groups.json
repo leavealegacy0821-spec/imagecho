@@ -3683,7 +3683,7 @@
     },
     {
       "title": "使い分け:まじめ・怠け・頑固",
-      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A) ／ impetuous=考えるより先に感情の勢いで突き進む ／ indolent=苦労をいやがりのんびり楽をする怠惰(lazy のかたい語)",
+      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A) ／ impetuous=考えるより先に感情の勢いで突き進む ／ indolent=苦労をいやがりのんびり楽をする怠惰(lazy のかたい語) ／ assiduous=そばに座りこんでこつこつ念入りに続ける(diligent より硬い) ／ cursory=表面をさっと走るだけで奥を見ない(a cursory glance) ／ perfunctory=心をこめず義務だから形だけすませる ／ circumspect=まわりをぐるりと見回してから慎重に動く(cautious より硬い)",
       "words": [
         "diligent",
         "careful",
@@ -3700,7 +3700,11 @@
         "negligent",
         "heedless",
         "impetuous",
-        "indolent"
+        "indolent",
+        "assiduous",
+        "cursory",
+        "perfunctory",
+        "circumspect"
       ]
     },
     {
@@ -4435,7 +4439,7 @@
     },
     {
       "title": "使い分け:丈夫な・もろい",
-      "note": "sturdy=作りや体つきがどっしりして倒れない ／ robust=中から力があふれ、衝撃や変化に強い(robust economy) ／ durable=時間がたってもすり減らず長もちする ／ resilient=へこんでもはね返って立ち直る(resilience) ／ frail=年や病気で体がか細く弱々しい(人) ／ feeble=出てくる力・声・光・言いわけが弱く効き目がない ／ brittle=かたいのに曲がらず、ポキッと折れる ／ fragile=こわれやすく、そっと扱う必要がある(物) ／ delicate=そっと扱わないとこわれる繊細さ・微妙な",
+      "note": "sturdy=作りや体つきがどっしりして倒れない ／ robust=中から力があふれ、衝撃や変化に強い(robust economy) ／ durable=時間がたってもすり減らず長もちする ／ resilient=へこんでもはね返って立ち直る(resilience) ／ frail=年や病気で体がか細く弱々しい(人) ／ feeble=出てくる力・声・光・言いわけが弱く効き目がない ／ brittle=かたいのに曲がらず、ポキッと折れる ／ fragile=こわれやすく、そっと扱う必要がある(物) ／ delicate=そっと扱わないとこわれる繊細さ・微妙な ／ flimsy=つくりが薄っぺらで押すとすぐこわれる(a flimsy excuse=見えすいた言い訳) ／ tenuous=細い糸一本でかろうじてつながる(つながり・根拠がもろい)",
       "words": [
         "sturdy",
         "robust",
@@ -4445,7 +4449,9 @@
         "feeble",
         "brittle",
         "fragile",
-        "delicate"
+        "delicate",
+        "flimsy",
+        "tenuous"
       ]
     },
     {
@@ -4520,7 +4526,7 @@
     },
     {
       "title": "使い分け:かたい・しなやか",
-      "note": "firm=しっかりしてぐらつかない ／ solid=中身が詰まってかたい ／ rigid=曲がらずこちこち(規則が融通のきかない) ／ flexible=しなやかに曲がる・融通がきく ／ fragile=こわれやすくもろい ／ stiff=こわばって曲がりにくい(a stiff neck=首のこり) ／ tight=すき間なくぎゅっとしまった(⇔loose) ／ elastic=伸ばしても元にもどる ／ supple=体や革がやわらかくしなう ／ pliable=手で曲げて形を変えやすい・言いなり",
+      "note": "firm=しっかりしてぐらつかない ／ solid=中身が詰まってかたい ／ rigid=曲がらずこちこち(規則が融通のきかない) ／ flexible=しなやかに曲がる・融通がきく ／ fragile=こわれやすくもろい ／ stiff=こわばって曲がりにくい(a stiff neck=首のこり) ／ tight=すき間なくぎゅっとしまった(⇔loose) ／ elastic=伸ばしても元にもどる ／ supple=体や革がやわらかくしなう ／ pliable=手で曲げて形を変えやすい・言いなり ／ malleable=たたくと形が変わりそのままになる(人なら影響されやすい) ／ pliant=押されると折れずにしなる(人なら言いなり) ／ taut=両側から引っぱられてぴんと張る(⇔slack) ／ slack=張りが抜けてだらりとたるむ(商売が暇・仕事がいいかげん)",
       "words": [
         "firm",
         "solid",
@@ -4531,7 +4537,11 @@
         "tight",
         "elastic",
         "supple",
-        "pliable"
+        "pliable",
+        "malleable",
+        "pliant",
+        "taut",
+        "slack"
       ]
     },
     {
