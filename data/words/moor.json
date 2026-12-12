@@ -1,0 +1,95 @@
+{
+  "word": "moor",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/mʊr/",
+  "core_image": {
+    "text": "船をロープで岸につなぎとめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 128 q15 -6 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0\"/><rect x=\"20\" y=\"100\" width=\"60\" height=\"10\"/><line x1=\"30\" y1=\"110\" x2=\"30\" y2=\"140\"/><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"140\"/><path d=\"M76 100 Q100 118 128 112\"/><polygon points=\"120,112 210,112 196,126 134,126\"/><line x1=\"165\" y1=\"112\" x2=\"165\" y2=\"62\"/><polygon points=\"165,64 165,104 195,104\"/></g><text x=\"90\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">岸につなぐ</text></svg>"
+  },
+  "etymology": "中世オランダ語系 mēren(つなぐ)→ 船をロープ・鎖でつなぎとめる → 係留する。(「荒れ野」の moor は別の語)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to tie a boat or ship to the land or to a fixed object so that it stays in one place."
+    },
+    {
+      "pos": "名詞",
+      "text": "a wide open area of high land covered with rough grass (usually moors)."
+    }
+  ],
+  "cautions": [
+    "anchor=いかりを海底に下ろして止まる/moor=ロープ・鎖で岸・ブイなどにつなぐ",
+    "名詞 mooring(係留・係留場所)/be moored at / in / off A(Aに係留されている)",
+    "「荒れ野」の moor(イギリスの丘の荒れ地)は別の語。『嵐が丘』の舞台は the moors",
+    "比喩:be moored in A(Aに根を下ろしている)はまれ。入試では船の意味と荒れ野の意味が中心"
+  ],
+  "patterns": [
+    {
+      "form": "moor a boat / ship",
+      "meaning": "船を係留する"
+    },
+    {
+      "form": "be moored at / in A",
+      "meaning": "Aに係留されている"
+    },
+    {
+      "form": "the moors",
+      "meaning": "荒れ野・荒野"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "係留",
+      "en": "We moored the boat at the end of the pier.",
+      "ja": "私たちは桟橋の端にボートをつないだ。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Several fishing boats were moored in the harbor.",
+      "ja": "何そうかの漁船が港に係留されていた。"
+    },
+    {
+      "source": "original",
+      "label": "嵐",
+      "en": "The ship stayed moored in port until the storm passed.",
+      "ja": "船は嵐が過ぎるまで港につながれたままだった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The yacht broke loose from its mooring during the night.",
+      "ja": "ヨットは夜のうちに係留場所から離れてしまった。"
+    },
+    {
+      "source": "original",
+      "label": "荒れ野",
+      "en": "They walked for hours across the windy moors.",
+      "ja": "彼らは風の強い荒れ野を何時間も歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Instead of anchoring offshore, the ship moored at the dock.",
+      "ja": "その船は沖にいかりを下ろすのではなく、波止場に係留された。"
+    }
+  ],
+  "check_points": [
+    "「ロープで岸につなぐ」と言えるか",
+    "anchor とのちがい、荒れ野の moor を区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "moor = tie up a boat。anchor との区別、名詞 mooring、the moors(荒れ野)が物語文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4346
+    }
+  ]
+}

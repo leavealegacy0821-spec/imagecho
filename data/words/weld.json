@@ -1,0 +1,99 @@
+{
+  "word": "weld",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/weld/",
+  "core_image": {
+    "text": "熱で溶かして、2つを1つにつなぐ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"100\" width=\"75\" height=\"20\"/><rect x=\"125\" y=\"100\" width=\"75\" height=\"20\"/><polyline points=\"115,100 125,105 115,110 125,115 115,120\"/><line x1=\"120\" y1=\"92\" x2=\"120\" y2=\"76\"/><line x1=\"112\" y1=\"92\" x2=\"100\" y2=\"80\"/><line x1=\"128\" y1=\"92\" x2=\"140\" y2=\"80\"/></g><text x=\"120\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">溶かして一体に</text></svg>"
+  },
+  "etymology": "古い英語 well(熱して溶かす・わき出る)→ 金属を熱で溶かしてつなぐ → 溶接する → (人々を)かたく結束させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to join metal parts together by heating them until they melt."
+    },
+    {
+      "pos": "動詞",
+      "text": "to unite people or things closely."
+    },
+    {
+      "pos": "名詞",
+      "text": "a joint made by welding."
+    }
+  ],
+  "cautions": [
+    "weld A to B / weld A together(AをBに・Aどうしを溶接する)",
+    "fuse=溶けて混ざり合う(自然にも)/weld=人が熱を加えてつなぐ作業。比喩で「結束させる」",
+    "weld A into B(AをまとめてBにする):weld the players into a team",
+    "名詞 welder(溶接工)/welding(溶接)"
+  ],
+  "patterns": [
+    {
+      "form": "weld A to B",
+      "meaning": "AをBに溶接する"
+    },
+    {
+      "form": "weld A together",
+      "meaning": "Aどうしを溶接する"
+    },
+    {
+      "form": "weld A into B",
+      "meaning": "AをまとめてBにする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "溶接",
+      "en": "The worker welded the metal pipe to the frame.",
+      "ja": "作業員は金属のパイプを枠に溶接した。"
+    },
+    {
+      "source": "original",
+      "label": "together",
+      "en": "The two pieces of steel were welded together.",
+      "ja": "2枚の鋼板は溶接してつながれた。"
+    },
+    {
+      "source": "original",
+      "label": "結束",
+      "en": "The coach welded the young players into a strong team.",
+      "ja": "監督は若い選手たちをまとめて強いチームにした。"
+    },
+    {
+      "source": "original",
+      "label": "共通の敵",
+      "en": "Shared hardship welded the villagers together.",
+      "ja": "共通の苦難が村人たちをかたく結びつけた。"
+    },
+    {
+      "source": "original",
+      "label": "職業",
+      "en": "My uncle works as a welder at a shipyard.",
+      "ja": "おじは造船所で溶接工として働いている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The weld broke because it was not done properly.",
+      "ja": "溶接がきちんとできていなかったので、つなぎ目が割れた。"
+    }
+  ],
+  "check_points": [
+    "「熱で溶かして1つにする」と言えるか",
+    "比喩で「結束させる」と言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "weld = join metal by heating / unite。weld A into B の比喩が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4343
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "clamp",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/klæmp/",
+  "core_image": {
+    "text": "両側からぎゅっとはさんで、動けなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"72\" width=\"130\" height=\"12\"/><rect x=\"40\" y=\"86\" width=\"130\" height=\"12\"/><path d=\"M130 45 H205 V125 H130\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"68\"/><polyline points=\"153.8,61 150,68 146.2,61\"/><line x1=\"150\" y1=\"125\" x2=\"150\" y2=\"102\"/><polyline points=\"146.2,109 150,102 153.8,109\"/></g><text x=\"75\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぎゅっと</text></svg>"
+  },
+  "etymology": "古いオランダ語系 klampe(留め金)→ はさんで固定する道具 → 締めつけて動かなくする → (規制で)きびしく押さえこむ(clamp down)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a tool for holding two things tightly together."
+    },
+    {
+      "pos": "動詞",
+      "text": "to hold something tightly in position; to press firmly."
+    }
+  ],
+  "cautions": [
+    "clamp down on A(Aをきびしく取り締まる)が最頻出:clamp down on crime / illegal parking。crack down on と同じ意味",
+    "clamp A to B(AをBに固定する)/clamp A between B(AをBではさむ)",
+    "手・口・歯にも:clamp one's hand over A's mouth(手でAの口をふさぐ)/clamp one's mouth shut(口をかたく閉じる)",
+    "fasten=留めてはずれないようにする(ボタン・ベルト)/clamp=両側から強くはさんで押さえる"
+  ],
+  "patterns": [
+    {
+      "form": "clamp down on A",
+      "meaning": "Aをきびしく取り締まる"
+    },
+    {
+      "form": "clamp A to B",
+      "meaning": "AをBに固定する"
+    },
+    {
+      "form": "clamp one's hand over A",
+      "meaning": "手でAをふさぐ"
+    },
+    {
+      "form": "clamp one's mouth shut",
+      "meaning": "口をかたく閉じる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "取り締まり",
+      "en": "The police are clamping down on drunk driving.",
+      "ja": "警察は飲酒運転をきびしく取り締まっている。"
+    },
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The government clamped down on illegal imports.",
+      "ja": "政府は違法な輸入を取り締まった。"
+    },
+    {
+      "source": "original",
+      "label": "固定",
+      "en": "Clamp the board to the table before you cut it.",
+      "ja": "切る前に板をテーブルに固定しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "手で",
+      "en": "She clamped her hand over her mouth to stop herself from screaming.",
+      "ja": "彼女は叫ばないように手で口をふさいだ。"
+    },
+    {
+      "source": "original",
+      "label": "口",
+      "en": "He clamped his mouth shut and refused to say anything.",
+      "ja": "彼は口をかたく閉じ、何も言おうとしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Hold the two pieces together with a clamp until the glue dries.",
+      "ja": "のりが乾くまで、留め具で2つをはさんでおきなさい。"
+    }
+  ],
+  "check_points": [
+    "「両側からはさんで押さえる」と言えるか",
+    "clamp down on = crack down on がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "clamp down on = crack down on(取り締まる)の言いかえが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4344
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "word": "tether",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈteðər/",
+  "core_image": {
+    "text": "綱でつないで、決まった範囲から離れられなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"72\"/><path d=\"M60 82 Q100 122 138 106\"/><ellipse cx=\"160\" cy=\"106\" rx=\"22\" ry=\"10\"/><line x1=\"148\" y1=\"114\" x2=\"148\" y2=\"140\"/><line x1=\"172\" y1=\"114\" x2=\"172\" y2=\"140\"/><circle cx=\"189\" cy=\"94\" r=\"7\"/></g><text x=\"125\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">つながれて離れない</text></svg>"
+  },
+  "etymology": "古ノルド語 tjóðr(つなぎ綱)→ (動物を)綱でつなぐ → 行動範囲を縛る → (仕事・スマホに)縛りつけられる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to tie an animal to a post so that it can only move within a small area."
+    },
+    {
+      "pos": "名詞",
+      "text": "a rope or chain used to tie an animal."
+    }
+  ],
+  "cautions": [
+    "be tethered to A(Aにつながれている・縛られている):be tethered to one's desk / phone(机・スマホから離れられない)",
+    "at the end of one's tether(我慢の限界で)= at the end of one's rope",
+    "tie=結ぶ(一般)/tether=動けるけれど範囲が限られるようにつなぐ",
+    "スマホの「テザリング」もこの語(電話にパソコンをつなぐ)"
+  ],
+  "patterns": [
+    {
+      "form": "tether A to B",
+      "meaning": "AをBにつなぐ"
+    },
+    {
+      "form": "be tethered to A",
+      "meaning": "Aに縛られている"
+    },
+    {
+      "form": "at the end of one's tether",
+      "meaning": "我慢の限界で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "The farmer tethered the goat to a post in the field.",
+      "ja": "農夫はヤギを畑のくいにつないだ。"
+    },
+    {
+      "source": "original",
+      "label": "縛られる",
+      "en": "Many office workers feel tethered to their desks all day.",
+      "ja": "多くの会社員は一日じゅう机に縛りつけられていると感じている。"
+    },
+    {
+      "source": "original",
+      "label": "スマホ",
+      "en": "Teenagers today seem tethered to their smartphones.",
+      "ja": "今の十代はスマホから離れられないように見える。"
+    },
+    {
+      "source": "original",
+      "label": "限界",
+      "en": "After three sleepless nights, she was at the end of her tether.",
+      "ja": "3晩眠れずに過ごして、彼女は我慢の限界だった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The horse broke its tether and ran away.",
+      "ja": "馬はつなぎ綱を切って逃げ出した。"
+    },
+    {
+      "source": "original",
+      "label": "宇宙",
+      "en": "The astronaut was tethered to the spacecraft during the spacewalk.",
+      "ja": "宇宙遊泳の間、宇宙飛行士は宇宙船に命綱でつながれていた。"
+    }
+  ],
+  "check_points": [
+    "「綱でつないで範囲から出られなくする」と言えるか",
+    "be tethered to one's phone の比喩がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "tether = tie / restrict。be tethered to (縛られる)と at the end of one's tether が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4345
+    }
+  ]
+}
