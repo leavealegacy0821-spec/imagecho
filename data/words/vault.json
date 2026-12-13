@@ -1,0 +1,98 @@
+{
+  "word": "vault",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/vɔːlt/",
+  "core_image": {
+    "text": "手や棒で体を支え、ひと跳びで上を越える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"150\" y1=\"140\" x2=\"150\" y2=\"70\"/><line x1=\"205\" y1=\"140\" x2=\"205\" y2=\"70\"/><line x1=\"150\" y1=\"70\" x2=\"205\" y2=\"70\"/><line x1=\"115\" y1=\"140\" x2=\"160\" y2=\"45\"/><circle cx=\"178\" cy=\"35\" r=\"8\"/><line x1=\"170\" y1=\"42\" x2=\"160\" y2=\"48\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひと跳び</text><text x=\"178\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">越える</text></svg>"
+  },
+  "etymology": "ラテン語 volvere(転がす・曲げる)→ 曲がった形 → 丸天井・アーチ形の地下室・金庫室 → 弧をえがいて跳び越える → (地位・順位を)一気に跳び上がる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to jump over something using your hands or a pole; to move suddenly to a much better position."
+    },
+    {
+      "pos": "名詞",
+      "text": "a room with thick walls for keeping money or valuables safe; an arched roof; a jump."
+    }
+  ],
+  "cautions": [
+    "vault over A=手をついて・棒でAを跳び越える。leap=大きく跳ぶ(支えなし)",
+    "比ゆ:vault into / to first place=一気に首位に躍り出る",
+    "名詞は「金庫室・地下納骨所・丸天井」の意味もあり、長文で別物に見えるので注意"
+  ],
+  "patterns": [
+    {
+      "form": "vault over A",
+      "meaning": "Aを跳び越える"
+    },
+    {
+      "form": "the pole vault",
+      "meaning": "棒高跳び"
+    },
+    {
+      "form": "vault into / to A",
+      "meaning": "一気にAに躍り出る"
+    },
+    {
+      "form": "a bank vault",
+      "meaning": "銀行の金庫室"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "跳ぶ",
+      "en": "He vaulted over the fence and ran away.",
+      "ja": "彼は柵に手をついて跳び越え、逃げていった。"
+    },
+    {
+      "source": "original",
+      "label": "競技",
+      "en": "She won a gold medal in the pole vault.",
+      "ja": "彼女は棒高跳びで金メダルをとった。"
+    },
+    {
+      "source": "original",
+      "label": "順位",
+      "en": "The team vaulted into first place after the win.",
+      "ja": "その勝利でチームは一気に首位に躍り出た。"
+    },
+    {
+      "source": "original",
+      "label": "出世",
+      "en": "The film vaulted her to stardom.",
+      "ja": "その映画で彼女は一躍スターになった。"
+    },
+    {
+      "source": "original",
+      "label": "金庫",
+      "en": "The gold is kept in a bank vault.",
+      "ja": "金は銀行の金庫室に保管されている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The deer leapt across the stream, but the boy vaulted it with a long pole.",
+      "ja": "シカは小川を大きく跳び越えたが、少年は長い棒を使って跳び越えた。"
+    }
+  ],
+  "check_points": [
+    "vault into first place を訳せるか",
+    "leap とのちがい(手・棒で支える)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "vault into(一躍〜になる)と名詞「金庫室」が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4516
+    }
+  ]
+}

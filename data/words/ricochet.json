@@ -1,0 +1,94 @@
+{
+  "word": "ricochet",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈrɪkəʃeɪ/",
+  "core_image": {
+    "text": "かたい面に当たって、角度を変えてはね飛ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"140\"/><line x1=\"30\" y1=\"30\" x2=\"197\" y2=\"85\"/><polyline points=\"191.5,79.2 197,85 189.1,86.4\"/><line x1=\"197\" y1=\"85\" x2=\"70\" y2=\"135\"/><polyline points=\"77.9,136 70,135 75.1,128.9\"/></g><text x=\"110\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">当たって</text><text x=\"100\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はね返る</text></svg>"
+  },
+  "etymology": "フランス語 ricochet(水切り遊びで石が水面をはねること)→ 弾・石が面に当たって斜めにはね飛ぶ → (影響が)はね返って思わぬ所に及ぶ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a moving object) to hit a surface and come off it fast at a different angle."
+    },
+    {
+      "pos": "名詞",
+      "text": "a ricocheting bullet or other object."
+    }
+  ],
+  "cautions": [
+    "ricochet off A=Aに当たってはね飛ぶ。前置詞 off を使う",
+    "bounce=上下にはずむ・はね返る(一般)/rebound=元の方へはね返る・回復する/ricochet=斜めに角度を変えて別の方向へ飛ぶ",
+    "比ゆ:問題・影響が ricochet through=次々と波及する"
+  ],
+  "patterns": [
+    {
+      "form": "ricochet off A",
+      "meaning": "Aに当たってはね飛ぶ"
+    },
+    {
+      "form": "ricochet around A",
+      "meaning": "A(部屋など)の中をはね回る"
+    },
+    {
+      "form": "ricochet through A",
+      "meaning": "Aに次々と波及する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "弾",
+      "en": "The bullet ricocheted off the wall.",
+      "ja": "弾丸は壁に当たってはね飛んだ。"
+    },
+    {
+      "source": "original",
+      "label": "ボール",
+      "en": "The ball ricocheted off a defender and into the goal.",
+      "ja": "ボールはディフェンダーに当たってはね、ゴールに入った。"
+    },
+    {
+      "source": "original",
+      "label": "石",
+      "en": "The stone ricocheted across the surface of the lake.",
+      "ja": "石は湖面をはねながら飛んでいった。"
+    },
+    {
+      "source": "original",
+      "label": "音",
+      "en": "Their laughter ricocheted around the empty hall.",
+      "ja": "彼らの笑い声が誰もいないホールに響き回った。"
+    },
+    {
+      "source": "original",
+      "label": "波及",
+      "en": "The crisis ricocheted through the world's financial markets.",
+      "ja": "その危機は世界の金融市場に次々と波及した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The ball bounced on the floor, then ricocheted off the post at a sharp angle.",
+      "ja": "ボールは床ではずみ、それからポストに当たって鋭い角度ではね飛んだ。"
+    }
+  ],
+  "check_points": [
+    "ricochet off A の off がわかるか",
+    "bounce / rebound とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「はね返る・波及する」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4517
+    }
+  ]
+}
