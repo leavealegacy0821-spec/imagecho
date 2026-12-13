@@ -1,0 +1,99 @@
+{
+  "word": "dispatch",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/dɪˈspætʃ/",
+  "core_image": {
+    "text": "目的地へ向けて、すばやく送り出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"80\" y2=\"80\"/><rect x=\"85\" y=\"68\" width=\"30\" height=\"24\"/><line x1=\"120\" y1=\"80\" x2=\"215\" y2=\"80\"/><polyline points=\"208,76.2 215,80 208,83.8\"/></g><text x=\"170\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">急送</text></svg>"
+  },
+  "etymology": "スペイン語・イタリア語 despachar / dispacciare(さばく・急がせる)から → じゃまを取りのけて早く進める → すばやく送り出す・派遣する → (仕事を)手早く片づける",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to send someone or something somewhere for a particular purpose, especially quickly."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of sending; an official report or message."
+    }
+  ],
+  "cautions": [
+    "目的語は人(軍隊・救急隊・記者)にも物(荷物・手紙)にも使える:dispatch troops / dispatch the goods",
+    "dispatch A to B(A を B へ派遣・発送する)。send より「公式に・急いで・任務で」の響き",
+    "名詞 with dispatch=手早く(堅い)。news dispatches=特派員の報告",
+    "send=送る(いちばんふつう)/deliver=相手の手もとまで届ける/forward=受けたものを先へ回す/dispatch=任務のために急いで送り出す"
+  ],
+  "patterns": [
+    {
+      "form": "dispatch A to B",
+      "meaning": "A を B へ派遣・発送する"
+    },
+    {
+      "form": "dispatch troops / ambulances",
+      "meaning": "軍隊・救急車を急派する"
+    },
+    {
+      "form": "be dispatched within 24 hours",
+      "meaning": "24時間以内に発送される"
+    },
+    {
+      "form": "with dispatch",
+      "meaning": "手早く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "派遣",
+      "en": "The government dispatched rescue teams to the earthquake area.",
+      "ja": "政府は地震の被災地へ救助隊を急派した。"
+    },
+    {
+      "source": "original",
+      "label": "救急",
+      "en": "An ambulance was dispatched as soon as the call came in.",
+      "ja": "通報が入るとすぐに救急車が送られた。"
+    },
+    {
+      "source": "original",
+      "label": "発送",
+      "en": "Your order will be dispatched within two working days.",
+      "ja": "ご注文は2営業日以内に発送されます。"
+    },
+    {
+      "source": "original",
+      "label": "記者",
+      "en": "The newspaper dispatched a reporter to cover the election.",
+      "ja": "新聞社は選挙を取材するため記者を派遣した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The general sent a dispatch reporting the victory.",
+      "ja": "将軍は勝利を伝える報告を送った。"
+    },
+    {
+      "source": "original",
+      "label": "手早く",
+      "en": "She handled the complaints with dispatch.",
+      "ja": "彼女は苦情を手早く処理した。"
+    }
+  ],
+  "check_points": [
+    "dispatch A to B(派遣・発送する)が使えるか",
+    "send とのニュアンスのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "dispatch troops / be dispatched の形で長文・ニュース英語に出る。send の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4424
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "demote",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈmoʊt/",
+  "core_image": {
+    "text": "上の段から下の段へ引きずり下ろす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"30,140 30,110 80,110 80,80 130,80 130,50 180,50 180,140\"/><circle cx=\"150\" cy=\"40\" r=\"6\"/><line x1=\"150\" y1=\"48\" x2=\"105\" y2=\"70\"/><polyline points=\"113,70.4 105,70 109.6,63.5\"/></g><text x=\"60\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">降格</text></svg>"
+  },
+  "etymology": "de-(下へ)+ (pro)mote(動かす)→ 下へ動かす → 地位・階級を下げる・降格させる。promote(前へ動かす=昇進させる)の反対",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move someone to a lower rank or position, often as a punishment."
+    }
+  ],
+  "cautions": [
+    "人が目的語で、ふつう受け身:He was demoted to sales clerk.(販売員に降格された)",
+    "be demoted from A to B=A から B へ降格される",
+    "反対は promote(be promoted to manager=部長に昇進する)",
+    "relegate=低い地位・重要でない場所へ追いやる(スポーツの下位リーグ降格にも)/demote=組織の中の階級を下げる/fire=辞めさせる"
+  ],
+  "patterns": [
+    {
+      "form": "be demoted (to A)",
+      "meaning": "(A に)降格される"
+    },
+    {
+      "form": "be demoted from A to B",
+      "meaning": "A から B へ降格される"
+    },
+    {
+      "form": "demote A for B",
+      "meaning": "B を理由に A を降格させる"
+    },
+    {
+      "form": "demotion",
+      "meaning": "降格(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "降格",
+      "en": "The manager was demoted after the scandal.",
+      "ja": "その部長は不祥事のあと降格された。"
+    },
+    {
+      "source": "original",
+      "label": "A から B へ",
+      "en": "He was demoted from captain to an ordinary player.",
+      "ja": "彼はキャプテンから一選手に格下げされた。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "The company demoted her for repeatedly missing deadlines.",
+      "ja": "締め切りを何度も守らなかったため、会社は彼女を降格させた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Some employees were promoted, while others were demoted.",
+      "ja": "昇進した社員もいれば、降格された社員もいた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Pluto was demoted to a \"dwarf planet\" in 2006.",
+      "ja": "冥王星は2006年に「準惑星」へ格下げされた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The demotion came as a shock to everyone in the office.",
+      "ja": "その降格は職場のだれにとっても衝撃だった。"
+    }
+  ],
+  "check_points": [
+    "promote ⇔ demote の対がわかるか",
+    "be demoted to A の形が使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "promote の反意語として語彙問題・長文に出る。be demoted の受け身で使う。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4426
+    }
+  ]
+}

@@ -86,12 +86,13 @@
     },
     {
       "title": "使い分け:支持する・擁護する",
-      "note": "support=広く下から支える ／ endorse=公式に承認・推薦する ／ advocate=新しい考え・政策を声を上げて推す(advocate doing) ／ uphold=今ある法・原則・判決を守り支える",
+      "note": "support=広く下から支える ／ endorse=公式に承認・推薦する ／ advocate=新しい考え・政策を声を上げて推す(advocate doing) ／ uphold=今ある法・原則・判決を守り支える ／ espouse=考え・主義をめとるように自分の信条として抱きこむ",
       "words": [
         "support",
         "endorse",
         "advocate",
-        "uphold"
+        "uphold",
+        "espouse"
       ]
     },
     {
@@ -811,12 +812,14 @@
     },
     {
       "title": "使い分け:招く・迎える",
-      "note": "invite=こちらへどうぞと呼びこむ ／ welcome=来た人を両手を広げて喜んで迎える ／ greet=顔を合わせてあいさつする(喜びとは限らない) ／ beckon=手招きして身ぶりでこっちへ呼び寄せる",
+      "note": "invite=こちらへどうぞと呼びこむ ／ welcome=来た人を両手を広げて喜んで迎える ／ greet=顔を合わせてあいさつする(喜びとは限らない) ／ beckon=手招きして身ぶりでこっちへ呼び寄せる ／ usher=入口に立って中へ案内する(usher in=幕を開ける) ／ host=自分が場所を用意してもてなす・開催する",
       "words": [
         "invite",
         "welcome",
         "greet",
-        "beckon"
+        "beckon",
+        "usher",
+        "host"
       ]
     },
     {
@@ -1123,11 +1126,14 @@
     },
     {
       "title": "使い分け:お互いの・共通の",
-      "note": "common=多くの人が同じものを持つ ／ mutual=二人が同じ気持ちを互いに向け合う(a mutual friend=共通の友人) ／ reciprocal=受けたら同じだけ返す、行き来のある",
+      "note": "common=多くの人が同じものを持つ ／ mutual=二人が同じ気持ちを互いに向け合う(a mutual friend=共通の友人) ／ reciprocal=受けたら同じだけ返す、行き来のある ／ joint=別々のものがつなぎ目でつながり一緒に行う(joint research) ／ collective=一人ひとりを集めて一つのかたまりとして持つ(collective memory) ／ communal=共同体で一つのものを分け合って使う(a communal kitchen)",
       "words": [
         "common",
         "mutual",
-        "reciprocal"
+        "reciprocal",
+        "joint",
+        "collective",
+        "communal"
       ]
     },
     {
@@ -1315,7 +1321,7 @@
     },
     {
       "title": "使い分け:運ぶ・伝える",
-      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする ／ impart=自分の持つ知識を相手の中に分け入れる(impart A to B) ／ relay=受け取ったものを次の人へ取り次ぐ・中継する ／ lug=重い物をよいしょと苦労して運ぶ・持ち歩く(lugged)",
+      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする ／ impart=自分の持つ知識を相手の中に分け入れる(impart A to B) ／ relay=受け取ったものを次の人へ取り次ぐ・中継する ／ lug=重い物をよいしょと苦労して運ぶ・持ち歩く(lugged) ／ dispatch=任務のため目的地へすばやく送り出す・派遣する ／ forward=受け取ったものを先へ回す・転送する",
       "words": [
         "carry",
         "bring",
@@ -1328,7 +1334,9 @@
         "ferry",
         "impart",
         "relay",
-        "lug"
+        "lug",
+        "dispatch",
+        "forward"
       ]
     },
     {
@@ -2042,6 +2050,15 @@
         "recruit",
         "fire",
         "dismiss"
+      ]
+    },
+    {
+      "title": "使い分け:昇進・降格させる",
+      "note": "promote=前へ・上へ押し上げる(昇進させる・促進する) ／ demote=組織の階級を一段下へ引きずり下ろす ／ relegate=目立たない下の場所へ送りやって片づける(わき役・下位リーグへ)",
+      "words": [
+        "promote",
+        "demote",
+        "relegate"
       ]
     },
     {
