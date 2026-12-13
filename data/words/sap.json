@@ -1,0 +1,98 @@
+{
+  "word": "sap",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/sæp/",
+  "core_image": {
+    "text": "木の樹液を抜くように、中の力をじわじわ吸い取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"140\" x2=\"120\" y2=\"40\"/><line x1=\"120\" y1=\"70\" x2=\"95\" y2=\"50\"/><line x1=\"120\" y1=\"80\" x2=\"145\" y2=\"58\"/><circle cx=\"135\" cy=\"112\" r=\"4\"/><circle cx=\"135\" cy=\"124\" r=\"3\"/><line x1=\"135\" y1=\"100\" x2=\"180\" y2=\"100\"/><polyline points=\"173,96.2 180,100 173,103.8\"/></g><text x=\"40\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">樹液</text><text x=\"200\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">力が抜ける</text></svg>"
+  },
+  "etymology": "古英語 sæp(樹液)→ 木の命の汁 → 樹液を抜くように(体力・自信・やる気を)じわじわ奪う → 坑道を掘って城壁を弱らせる意味も重なった",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to gradually make something weaker or destroy it."
+    },
+    {
+      "pos": "名詞",
+      "text": "the liquid that carries food through a plant."
+    }
+  ],
+  "cautions": [
+    "sap A of B / sap B from A ではなく、ふつうは sap A(Aを弱らせる)。主語は暑さ・病気・心配など",
+    "いっぺんに壊すのではなく「じわじわ」がポイント",
+    "undermine=土台を下から崩す/sap=中の力を吸い取って弱らせる/drain=中身を抜いて空にする"
+  ],
+  "patterns": [
+    {
+      "form": "sap A's strength / energy",
+      "meaning": "Aの体力/気力を奪う"
+    },
+    {
+      "form": "sap A's confidence",
+      "meaning": "Aの自信をくじく"
+    },
+    {
+      "form": "sap one's will to ~",
+      "meaning": "〜する気力を奪う"
+    },
+    {
+      "form": "sap(名詞)",
+      "meaning": "樹液"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "体力",
+      "en": "The heat sapped our energy.",
+      "ja": "暑さで私たちの気力が奪われた。"
+    },
+    {
+      "source": "original",
+      "label": "自信",
+      "en": "Repeated failures sapped his confidence.",
+      "ja": "くり返しの失敗が彼の自信をじわじわ奪った。"
+    },
+    {
+      "source": "original",
+      "label": "やる気",
+      "en": "The long meeting sapped everyone's will to work.",
+      "ja": "長い会議でみんなの働く気力がなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "The illness had sapped her strength.",
+      "ja": "病気で彼女の体力は弱っていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Maple syrup is made from the sap of trees.",
+      "ja": "メープルシロップは木の樹液から作られる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The scandal undermined the minister's position, and the stress sapped his health.",
+      "ja": "スキャンダルは大臣の立場を揺るがし、ストレスは彼の健康をむしばんだ。"
+    }
+  ],
+  "check_points": [
+    "The heat sapped our energy. を自然に訳せるか",
+    "undermine とのちがい(中の力を吸い取る)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「(力を)奪う・弱らせる」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4500
+    }
+  ]
+}

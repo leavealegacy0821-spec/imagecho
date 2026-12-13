@@ -1,0 +1,94 @@
+{
+  "word": "siphon",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsaɪfn/",
+  "core_image": {
+    "text": "管を通して、中身をよそへこっそり抜き取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"80\" width=\"60\" height=\"60\"/><rect x=\"160\" y=\"110\" width=\"50\" height=\"30\"/><path d=\"M50 120 L50 60 Q50 45 70 45 L170 45 Q185 45 185 60 L185 105\"/><line x1=\"185\" y1=\"85\" x2=\"185\" y2=\"105\"/><polyline points=\"188.8,98 185,105 181.2,98\"/></g><text x=\"73\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中身</text><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">管で抜く</text></svg>"
+  },
+  "etymology": "ギリシャ語 siphōn(管)→ 管で液体を吸い出す → (お金・資源・人材を)横へ流してこっそり抜き取る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove liquid from a container using a tube; to take money from somewhere, especially dishonestly, and use it for another purpose."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tube used for moving liquid from one container to another."
+    }
+  ],
+  "cautions": [
+    "siphon off A / siphon A off (from B)(Bから Aを抜き取る)の形が多い",
+    "お金なら「横領する・流用する」の悪い意味が多い",
+    "drain=全部抜いて空にする/siphon=管で別の所へ流し出す(少しずつ・こっそり)"
+  ],
+  "patterns": [
+    {
+      "form": "siphon (off) A from B",
+      "meaning": "BからAを(管で)抜き取る"
+    },
+    {
+      "form": "siphon off money / funds",
+      "meaning": "お金/資金を横領・流用する"
+    },
+    {
+      "form": "siphon A into B",
+      "meaning": "AをBへ流しこむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "液体",
+      "en": "He siphoned gasoline from the car into a can.",
+      "ja": "彼は車からガソリンを管で缶に抜き取った。"
+    },
+    {
+      "source": "original",
+      "label": "水",
+      "en": "We siphoned the water out of the fish tank.",
+      "ja": "私たちは水槽の水を管で抜いた。"
+    },
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "The manager was caught siphoning off company funds.",
+      "ja": "その部長は会社の資金を横領しているのが見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "流用",
+      "en": "Money meant for schools was siphoned off into private accounts.",
+      "ja": "学校向けのお金が個人の口座に流用された。"
+    },
+    {
+      "source": "original",
+      "label": "人材",
+      "en": "Big cities siphon young people away from the countryside.",
+      "ja": "大都市は地方から若者を吸い取っていく。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "They drained the pool completely, but he only siphoned off a little water at a time.",
+      "ja": "彼らはプールを完全に空にしたが、彼は少しずつ水を抜いただけだった。"
+    }
+  ],
+  "check_points": [
+    "siphon off funds を「資金を横領する」と訳せるか",
+    "drain とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で資金の流用・人口流出の文脈で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4501
+    }
+  ]
+}

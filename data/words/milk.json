@@ -1,0 +1,93 @@
+{
+  "word": "milk",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/mɪlk/",
+  "core_image": {
+    "text": "乳を搾るように、相手から最後まで搾り取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"140\" cy=\"80\" rx=\"55\" ry=\"25\"/><line x1=\"105\" y1=\"100\" x2=\"105\" y2=\"140\"/><line x1=\"175\" y1=\"100\" x2=\"175\" y2=\"140\"/><path d=\"M135 105 L135 118\"/><circle cx=\"135\" cy=\"124\" r=\"3\"/><rect x=\"120\" y=\"128\" width=\"30\" height=\"12\"/></g><text x=\"40\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">搾り取る</text></svg>"
+  },
+  "etymology": "古英語 meolc(乳)→ 乳を搾る → (人・状況から)お金・情報・利益を最大限に搾り取る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to get as much money or advantage as possible from a person or situation, often unfairly; to take milk from a cow."
+    }
+  ],
+  "cautions": [
+    "動詞の milk は「(状況・人を)利用しつくす」の意味で長文に出る",
+    "milk A for B(AからBを搾り取る)/milk A dry(Aを搾りつくす)",
+    "exploit=資源・人を食い物にする/milk=乳を搾るように最後の一滴まで取り出す"
+  ],
+  "patterns": [
+    {
+      "form": "milk A for B",
+      "meaning": "AからBを搾り取る"
+    },
+    {
+      "form": "milk A dry",
+      "meaning": "Aを搾りつくす"
+    },
+    {
+      "form": "milk the situation",
+      "meaning": "状況を最大限利用する"
+    },
+    {
+      "form": "milk a cow",
+      "meaning": "牛の乳を搾る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "乳",
+      "en": "She milks the cows every morning at five.",
+      "ja": "彼女は毎朝5時に牛の乳を搾る。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "The reporter tried to milk her for information.",
+      "ja": "記者は彼女から情報を搾り出そうとした。"
+    },
+    {
+      "source": "original",
+      "label": "状況",
+      "en": "He milked his injury to get out of cleaning duty.",
+      "ja": "彼はけがをうまく利用して掃除当番をのがれた。"
+    },
+    {
+      "source": "original",
+      "label": "dry",
+      "en": "The con man milked the old couple dry.",
+      "ja": "その詐欺師は老夫婦から金を搾りつくした。"
+    },
+    {
+      "source": "original",
+      "label": "人気",
+      "en": "The studio milked the popular film with five sequels.",
+      "ja": "その映画会社は人気作で続編を5本作って稼ぎまくった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Companies exploit cheap labor, and some politicians milk every scandal for attention.",
+      "ja": "企業は安い労働力を食い物にし、一部の政治家はあらゆるスキャンダルを注目集めに使いつくす。"
+    }
+  ],
+  "check_points": [
+    "milk A for B の意味がわかるか",
+    "動詞の milk を「利用しつくす」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞用法「搾り取る・利用しつくす」が長文で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4503
+    }
+  ]
+}

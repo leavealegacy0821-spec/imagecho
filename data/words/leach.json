@@ -1,0 +1,89 @@
+{
+  "word": "leach",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/liːtʃ/",
+  "core_image": {
+    "text": "しみこんだ水が、中の成分を少しずつ溶かし出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"70\" x2=\"225\" y2=\"70\"/><line x1=\"15\" y1=\"120\" x2=\"225\" y2=\"120\"/><circle cx=\"70\" cy=\"95\" r=\"4\"/><circle cx=\"120\" cy=\"100\" r=\"4\"/><circle cx=\"170\" cy=\"92\" r=\"4\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,53 120,60 116.2,53\"/><line x1=\"120\" y1=\"125\" x2=\"120\" y2=\"150\"/><polyline points=\"123.8,143 120,150 116.2,143\"/></g><text x=\"165\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">雨水</text><text x=\"180\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">溶け出る</text></svg>"
+  },
+  "etymology": "古英語 leccan(水をかけて湿らせる)から → 水をしみこませて中の成分を流し出す → (土・物から化学物質・栄養が)溶け出す/溶かし出す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a chemical or mineral) to be removed from soil or another material by water passing through it; to remove something in this way."
+    }
+  ],
+  "cautions": [
+    "自動詞(A leaches out / into B)も他動詞(water leaches A from B)もある",
+    "環境の長文で「有害物質が土・水に溶け出す」の文脈が定番",
+    "leak=すき間から漏れる/seep=しみ出る/leach=水が中を通って成分を溶かし出す。発音が同じ leech(ヒル)と混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "leach (out) from A",
+      "meaning": "Aから溶け出す"
+    },
+    {
+      "form": "leach into A",
+      "meaning": "Aへ溶けこむ"
+    },
+    {
+      "form": "leach A from B",
+      "meaning": "BからAを溶かし出す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "有害物質",
+      "en": "Chemicals from the old factory leached into the river.",
+      "ja": "古い工場の化学物質が川に溶け出した。"
+    },
+    {
+      "source": "original",
+      "label": "土",
+      "en": "Heavy rain leaches nutrients from the soil.",
+      "ja": "大雨は土から栄養分を流し出す。"
+    },
+    {
+      "source": "original",
+      "label": "容器",
+      "en": "Some plastics may leach harmful substances into food.",
+      "ja": "ある種のプラスチックは食べ物に有害物質を溶け出させるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "out",
+      "en": "Minerals slowly leached out of the rocks.",
+      "ja": "鉱物がゆっくりと岩から溶け出した。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Years of hard work had leached the joy out of his life.",
+      "ja": "長年の重労働が彼の人生から喜びを少しずつ奪っていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Water leaked from the pipe, and the chemicals in it leached into the ground.",
+      "ja": "水が管から漏れ、その中の化学物質が地中に溶けこんだ。"
+    }
+  ],
+  "check_points": [
+    "leach into A / leach A from B の両方の型がわかるか",
+    "leak とのちがい(成分が溶け出す)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・農業の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4502
+    }
+  ]
+}
