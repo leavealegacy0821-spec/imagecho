@@ -1,0 +1,90 @@
+{
+  "word": "heckle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈhekəl/",
+  "core_image": {
+    "text": "話している人に、横からやじを飛ばしてじゃまする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"100\" width=\"40\" height=\"40\"/><circle cx=\"160\" cy=\"12\" r=\"10\"/><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"66\"/><line x1=\"160\" y1=\"66\" x2=\"150\" y2=\"100\"/><line x1=\"160\" y1=\"66\" x2=\"170\" y2=\"100\"/><line x1=\"160\" y1=\"35\" x2=\"185\" y2=\"25\"/><line x1=\"160\" y1=\"35\" x2=\"140\" y2=\"50\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"75\" y2=\"55\"/><line x1=\"50\" y1=\"75\" x2=\"35\" y2=\"95\"/><line x1=\"80\" y1=\"50\" x2=\"133\" y2=\"40\"/><polyline points=\"125.4,37.5 133,40 126.8,45.1\"/></g><text x=\"100\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">やじ</text><text x=\"215\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">演説</text></svg>"
+  },
+  "etymology": "中英語 hekele(麻の繊維をすくくし)→ くしで繊維をひっかく → 話し手をひっかき回す → (演説者・演者に)やじを飛ばす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to interrupt a speaker or performer by shouting rude comments or questions."
+    }
+  ],
+  "cautions": [
+    "目的語は「話している人・演じている人」:heckle a speaker / a comedian",
+    "名詞 heckler=やじる人",
+    "jeer=(群衆が)ばかにしてはやし立てる/heckle=話の途中に割りこんでやじ・質問をぶつけ、話をじゃまする",
+    "interrupt=さえぎる(中立)/heckle=失礼な言葉で意図的にじゃまする"
+  ],
+  "patterns": [
+    {
+      "form": "heckle a speaker",
+      "meaning": "演説者にやじを飛ばす"
+    },
+    {
+      "form": "be heckled by A",
+      "meaning": "A にやじられる"
+    },
+    {
+      "form": "heckler",
+      "meaning": "やじる人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "演説",
+      "en": "The prime minister was heckled during his speech.",
+      "ja": "首相は演説中にやじを飛ばされた。"
+    },
+    {
+      "source": "original",
+      "label": "会場",
+      "en": "A few people in the audience heckled the comedian.",
+      "ja": "観客の何人かがそのお笑い芸人をやじった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Security guards removed the hecklers from the hall.",
+      "ja": "警備員がやじる人たちを会場から連れ出した。"
+    },
+    {
+      "source": "original",
+      "label": "対応",
+      "en": "She answered the man who heckled her with a joke.",
+      "ja": "彼女は自分をやじった男に冗談で切り返した。"
+    },
+    {
+      "source": "original",
+      "label": "じゃま",
+      "en": "Protesters heckled the minister until he stopped talking.",
+      "ja": "抗議者たちは大臣が話をやめるまでやじり続けた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The crowd jeered at the losing team, but no one heckled the coach's speech.",
+      "ja": "群衆は負けたチームをはやし立てたが、監督のスピーチをやじる者はいなかった。"
+    }
+  ],
+  "check_points": [
+    "jeer・interrupt とのちがいがわかるか",
+    "be heckled の受け身がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・社会の長文で be heckled / heckler が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4437
+    }
+  ]
+}

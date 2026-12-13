@@ -1,0 +1,94 @@
+{
+  "word": "implicate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɪmplɪkeɪt/",
+  "core_image": {
+    "text": "悪い事件の糸の中に人を折りこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"75\" x2=\"50\" y2=\"95\"/><line x1=\"70\" y1=\"75\" x2=\"90\" y2=\"95\"/><path d=\"M120 40 Q150 20 170 50 Q190 80 160 95 Q130 110 145 70 Q160 40 200 60\"/><path d=\"M95 80 Q110 60 130 75\"/><line x1=\"135\" y1=\"70\" x2=\"82\" y2=\"82\"/><polyline points=\"89.7,84.2 82,82 88,76.7\"/></g><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">事件の糸</text><text x=\"200\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">関与を示す</text></svg>"
+  },
+  "etymology": "im-(中に)+ plic(折る)→ 中に折りこむ → (犯罪・不正に)人を巻きこむ・関わっていると示す → (研究で)〜が原因の一つだと示す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to show or suggest that someone is involved in a crime or something bad; to show that something is a cause of a problem."
+    }
+  ],
+  "cautions": [
+    "受け身 be implicated in A(A に関与している)の形が最頻出。A は crime / scandal / murder など悪いこと",
+    "implicate A in B=A が B に関わっていると示す(×implicate A to B)",
+    "imply(ほのめかす)と混同しない。同じ「折りこむ」の根だが、implicate は人を事件に、imply は意味を言葉に折りこむ",
+    "involve=広く関わらせる(よい事にも)/implicate=悪い事への関与を示す/embroil=もめごとの渦に引きずりこむ"
+  ],
+  "patterns": [
+    {
+      "form": "be implicated in A",
+      "meaning": "A(犯罪など)に関与している"
+    },
+    {
+      "form": "implicate A in B",
+      "meaning": "A が B に関わっていると示す"
+    },
+    {
+      "form": "be implicated as a cause of A",
+      "meaning": "A の原因の一つとされる"
+    },
+    {
+      "form": "implication",
+      "meaning": "関与/(暗に示す)含み"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "関与",
+      "en": "Several officials were implicated in the bribery scandal.",
+      "ja": "何人かの役人がその贈収賄事件に関与していた。"
+    },
+    {
+      "source": "original",
+      "label": "示す",
+      "en": "The letter implicated his brother in the robbery.",
+      "ja": "その手紙は、彼の兄が強盗に関わっていることを示していた。"
+    },
+    {
+      "source": "original",
+      "label": "証言",
+      "en": "She refused to say anything that might implicate her friends.",
+      "ja": "彼女は友人を巻きこむかもしれないことは何も言おうとしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Smoking has been implicated as a cause of many diseases.",
+      "ja": "喫煙は多くの病気の原因の一つとされてきた。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The study implicates air pollution in the rise of asthma.",
+      "ja": "その研究は、ぜんそくの増加に大気汚染が関わっていることを示している。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He was involved in the project, but he was not implicated in the fraud.",
+      "ja": "彼はその事業に関わってはいたが、詐欺には関与していなかった。"
+    }
+  ],
+  "check_points": [
+    "be implicated in A の形がわかるか",
+    "imply・involve とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be implicated in A が長文・内容一致に出る。involve の言いかえ、imply との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4428
+    }
+  ]
+}

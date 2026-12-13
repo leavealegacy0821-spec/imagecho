@@ -1,0 +1,94 @@
+{
+  "word": "irrigate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɪrɪɡeɪt/",
+  "core_image": {
+    "text": "水路を引いて、乾いた土地に水を行きわたらせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"20,60 60,60 60,100 200,100\"/><polyline points=\"20,72 48,72 48,112 200,112\"/><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"140\"/><line x1=\"130\" y1=\"100\" x2=\"130\" y2=\"140\"/><line x1=\"170\" y1=\"100\" x2=\"170\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"120\" y2=\"106\"/><polyline points=\"113,102.2 120,106 113,109.8\"/></g><text x=\"135\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水を引く</text></svg>"
+  },
+  "etymology": "ir-(〜へ)+ rigare(水をやる・ぬらす)→ 水を注ぎこむ → (土地を)灌漑する/(医)(傷口を)水で洗い流す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to supply water to land or crops through pipes or channels; to wash a wound with a flow of liquid."
+    }
+  ],
+  "cautions": [
+    "目的語は land / fields / crops / farmland。「(植物に)水をやる」日常の動作は water を使う",
+    "名詞 irrigation(灌漑)が長文に多い:an irrigation system / irrigation canals",
+    "water=じょうろなどで水をかける/irrigate=水路・配管で広い土地に水を回す(しくみ)",
+    "医療では「(傷口・目を)洗浄する」の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "irrigate land / fields",
+      "meaning": "土地・畑に水を引く"
+    },
+    {
+      "form": "irrigated farmland",
+      "meaning": "灌漑された農地"
+    },
+    {
+      "form": "irrigation",
+      "meaning": "灌漑"
+    },
+    {
+      "form": "an irrigation system",
+      "meaning": "灌漑設備"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "灌漑",
+      "en": "Farmers irrigate their fields with water from the river.",
+      "ja": "農家は川の水で畑を灌漑している。"
+    },
+    {
+      "source": "original",
+      "label": "しくみ",
+      "en": "The ancient people built canals to irrigate the desert.",
+      "ja": "古代の人々は砂漠に水を引くために運河を造った。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Most of the rice paddies here are irrigated by mountain streams.",
+      "ja": "ここの田んぼの多くは山の小川から水を引いている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Irrigation made it possible to grow crops all year round.",
+      "ja": "灌漑によって一年中作物を育てられるようになった。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Too much irrigation can make the soil salty.",
+      "ja": "灌漑をしすぎると土に塩分がたまることがある。"
+    },
+    {
+      "source": "original",
+      "label": "医療",
+      "en": "The nurse irrigated the wound with clean water.",
+      "ja": "看護師はきれいな水で傷口を洗浄した。"
+    }
+  ],
+  "check_points": [
+    "water とのちがいがわかるか",
+    "irrigation(名詞)がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "農業・環境・古代文明の長文で irrigation が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4434
+    }
+  ]
+}
