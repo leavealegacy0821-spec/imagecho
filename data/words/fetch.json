@@ -1,0 +1,94 @@
+{
+  "word": "fetch",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/fetʃ/",
+  "core_image": {
+    "text": "行って取ってきて、手元に持ち帰る(往復)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"45\" y1=\"80\" x2=\"30\" y2=\"100\"/><line x1=\"45\" y1=\"80\" x2=\"60\" y2=\"100\"/><rect x=\"180\" y=\"115\" width=\"25\" height=\"25\"/><line x1=\"70\" y1=\"80\" x2=\"170\" y2=\"80\"/><polyline points=\"163,76.2 170,80 163,83.8\"/><line x1=\"170\" y1=\"125\" x2=\"70\" y2=\"125\" stroke-dasharray=\"5 5\"/><polyline points=\"77,128.8 70,125 77,121.2\"/></g><text x=\"120\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">行って</text><text x=\"120\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">持ち帰る</text></svg>"
+  },
+  "etymology": "古英語 feccan(取ってくる)から → 行って物・人を取って戻ってくる → (品物が)ある値で売れる(=買い手から金を持ち帰る)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to go to another place and bring back a person or thing; to be sold for a particular amount of money."
+    }
+  ],
+  "cautions": [
+    "「行って+持ち帰る」の往復が核。get より「取りに行って戻る」がはっきりする",
+    "fetch A B / fetch B for A(AにBを取ってくる)の二つの型",
+    "「(ある値)で売れる」:The painting fetched $1 million. 主語は売られる物",
+    "bring=こちらへ持ってくる(片道)/fetch=行って取ってくる(往復)"
+  ],
+  "patterns": [
+    {
+      "form": "fetch A B / fetch B for A",
+      "meaning": "AにBを取ってきてやる"
+    },
+    {
+      "form": "go and fetch ~",
+      "meaning": "〜を取りに行ってくる"
+    },
+    {
+      "form": "fetch + 金額",
+      "meaning": "(品物が)〜で売れる"
+    },
+    {
+      "form": "fetch a doctor",
+      "meaning": "医者を呼んでくる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "取ってくる",
+      "en": "Could you fetch me a glass of water?",
+      "ja": "水を一杯持ってきてくれる?"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "She went upstairs to fetch a blanket for her son.",
+      "ja": "彼女は息子に毛布を取りに2階へ行った。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Run and fetch a doctor!",
+      "ja": "走って医者を呼んできて!"
+    },
+    {
+      "source": "original",
+      "label": "犬",
+      "en": "The dog fetched the ball and dropped it at my feet.",
+      "ja": "犬はボールを取ってきて私の足もとに落とした。"
+    },
+    {
+      "source": "original",
+      "label": "売れる",
+      "en": "The old painting fetched over a million dollars at auction.",
+      "ja": "その古い絵はオークションで100万ドル以上で売れた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Bring your notebook tomorrow, and fetch the one you left in the car now.",
+      "ja": "明日はノートを持ってきて。それと、車に置いてきたのは今取ってきて。"
+    }
+  ],
+  "check_points": [
+    "fetch me a glass の型(SVOO)がわかるか",
+    "The vase fetched $500. を「500ドルで売れた」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "fetch A B の型と「〜で売れる」の意味が語法・長文で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4488
+    }
+  ]
+}

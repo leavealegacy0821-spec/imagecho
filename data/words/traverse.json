@@ -1,0 +1,89 @@
+{
+  "word": "traverse",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/trəˈvɜːrs/",
+  "core_image": {
+    "text": "広い場所を、端から端まで横切って渡りきる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"130\" x2=\"225\" y2=\"130\"/><path d=\"M30 130 q30 -45 60 -20 q30 -50 60 -10 q30 -40 60 30\"/><line x1=\"30\" y1=\"145\" x2=\"210\" y2=\"145\" stroke-dasharray=\"5 5\"/><polyline points=\"203,141.2 210,145 203,148.8\"/><circle cx=\"30\" cy=\"118\" r=\"5\"/></g><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">端から</text><text x=\"200\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">端まで</text></svg>"
+  },
+  "etymology": "trans(横切って)+ vert(向ける・回す)→ 向こう側へ横切る → (山・砂漠・国・橋などを)横断する・渡る → (話題・分野を)広く扱う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move across an area of land or water, especially a large or difficult one."
+    }
+  ],
+  "cautions": [
+    "他動詞:traverse the desert(across は不要)。cross the desert のかたい言い方",
+    "広くて大変な場所(砂漠・山脈・大陸)を通り抜けるときに使うことが多い",
+    "cross=向こう側へ渡る一般語/traverse=広い場所を横断しきる/transcend=限界を上に超える"
+  ],
+  "patterns": [
+    {
+      "form": "traverse a desert / mountain range",
+      "meaning": "砂漠/山脈を横断する"
+    },
+    {
+      "form": "traverse the country",
+      "meaning": "国じゅうを渡り歩く"
+    },
+    {
+      "form": "be traversed by ~",
+      "meaning": "〜が横切っている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "砂漠",
+      "en": "The explorers traversed the desert on camels.",
+      "ja": "探検家たちはラクダで砂漠を横断した。"
+    },
+    {
+      "source": "original",
+      "label": "山",
+      "en": "It took them a week to traverse the mountain range.",
+      "ja": "彼らが山脈を越えるのに1週間かかった。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "The railway traverses the whole continent.",
+      "ja": "その鉄道は大陸全体を横断している。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The city is traversed by three rivers.",
+      "ja": "その町には3本の川が横切って流れている。"
+    },
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "Her research traverses several fields, from biology to art.",
+      "ja": "彼女の研究は生物学から芸術までいくつもの分野にまたがる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "We crossed the street in seconds, but traversing the ice field took days.",
+      "ja": "通りは数秒で渡ったが、氷原を横断するには何日もかかった。"
+    }
+  ],
+  "check_points": [
+    "traverse は前置詞なしで目的語をとるとわかるか",
+    "cross とのちがい(広い所を横断しきる)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「横断する」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4490
+    }
+  ]
+}

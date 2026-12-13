@@ -1,0 +1,93 @@
+{
+  "word": "procure",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/prəˈkjʊr/",
+  "core_image": {
+    "text": "あれこれ手を回して、苦労して手に入れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"80\" x2=\"45\" y2=\"100\"/><line x1=\"60\" y1=\"80\" x2=\"85\" y2=\"72\"/><rect x=\"180\" y=\"105\" width=\"30\" height=\"35\"/><line x1=\"90\" y1=\"70\" x2=\"130\" y2=\"40\" stroke-dasharray=\"5 5\"/><polyline points=\"122.1,41.1 130,40 126.7,47.3\"/><line x1=\"130\" y1=\"40\" x2=\"175\" y2=\"100\" stroke-dasharray=\"5 5\"/><polyline points=\"173.9,92.1 175,100 167.7,96.7\"/></g><text x=\"140\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手を回す</text><text x=\"195\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">物資</text></svg>"
+  },
+  "etymology": "pro(前に・〜のために)+ cure(世話をする・気を配る)→ 必要なものに気を配って用意する → (物資・資金・証拠などを)調達する・入手する → procurement(調達)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to obtain something, especially with effort or difficulty."
+    }
+  ],
+  "cautions": [
+    "かたい語。苦労・手配をして「調達する」ニュアンス(食料・武器・資金・臓器など)",
+    "procure A for B / procure B A(BのためにAを手に入れてやる)",
+    "obtain=努力して手に入れる一般語/acquire=身につける・獲得する/procure=手配して調達する"
+  ],
+  "patterns": [
+    {
+      "form": "procure supplies / food",
+      "meaning": "物資/食料を調達する"
+    },
+    {
+      "form": "procure A for B",
+      "meaning": "BのためにAを手に入れる"
+    },
+    {
+      "form": "procure funding",
+      "meaning": "資金を確保する"
+    },
+    {
+      "form": "procurement",
+      "meaning": "(名)調達"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "物資",
+      "en": "The aid group struggled to procure food and medicine.",
+      "ja": "その支援団体は食料と薬を調達するのに苦労した。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "He managed to procure a ticket for his sister.",
+      "ja": "彼は妹のためになんとか切符を手に入れた。"
+    },
+    {
+      "source": "original",
+      "label": "資金",
+      "en": "We need to procure funding before the project starts.",
+      "ja": "計画が始まる前に資金を確保する必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "The police procured enough evidence to arrest him.",
+      "ja": "警察は彼を逮捕するのに十分な証拠を手に入れた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The government changed its rules for the procurement of weapons.",
+      "ja": "政府は武器調達の規則を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "You can easily get a pen, but procuring rare parts takes time.",
+      "ja": "ペンはすぐ手に入るが、めずらしい部品を調達するには時間がかかる。"
+    }
+  ],
+  "check_points": [
+    "procure を「調達する」と訳せるか",
+    "obtain との差(手配・苦労のニュアンス)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で procure / procurement の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4492
+    }
+  ]
+}

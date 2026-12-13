@@ -1,0 +1,89 @@
+{
+  "word": "ameliorate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈmiːliəreɪt/",
+  "core_image": {
+    "text": "悪い状態を、少しずつましな方へ引き上げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"140\" x2=\"210\" y2=\"140\"/><line x1=\"30\" y1=\"140\" x2=\"30\" y2=\"30\"/><polyline points=\"45,125 85,115 125,95 165,75 200,55\"/><line x1=\"170\" y1=\"72\" x2=\"205\" y2=\"52\"/><polyline points=\"197,52.2 205,52 200.8,58.8\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まし</text><text x=\"185\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">悪い</text></svg>"
+  },
+  "etymology": "ラテン語 melior(よりよい)から → よりよくする → (悪い状態・条件・苦しみを)改善する・和らげる → amelioration(改善)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a bad or unpleasant situation better."
+    }
+  ],
+  "cautions": [
+    "目的語は「悪いもの」(poverty, conditions, suffering)。もともとよいものをさらに伸ばすのではない",
+    "improve のかたい言いかえ。言いかえ問題で improve / better と結ばれる",
+    "alleviate / relieve=苦痛を軽くする(減らす)/ameliorate=状態全体をましにする/mitigate=被害・影響を小さくする"
+  ],
+  "patterns": [
+    {
+      "form": "ameliorate the situation",
+      "meaning": "状況を改善する"
+    },
+    {
+      "form": "ameliorate poverty / suffering",
+      "meaning": "貧困/苦しみを和らげる"
+    },
+    {
+      "form": "ameliorate (working) conditions",
+      "meaning": "(労働)条件を改善する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "状況",
+      "en": "The new law did little to ameliorate the situation.",
+      "ja": "新しい法律は状況の改善にほとんど役立たなかった。"
+    },
+    {
+      "source": "original",
+      "label": "条件",
+      "en": "The union fought to ameliorate working conditions.",
+      "ja": "組合は労働条件を改善しようと闘った。"
+    },
+    {
+      "source": "original",
+      "label": "貧困",
+      "en": "Education can help ameliorate poverty.",
+      "ja": "教育は貧困を和らげるのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "苦しみ",
+      "en": "Doctors tried to ameliorate the patients' suffering.",
+      "ja": "医師たちは患者の苦しみを和らげようとした。"
+    },
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "Planting trees may ameliorate the effects of heat in cities.",
+      "ja": "木を植えれば都市の暑さの影響が和らぐかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The medicine alleviated his pain, and the new job ameliorated his whole life.",
+      "ja": "薬で彼の痛みは和らぎ、新しい仕事で暮らし全体がましになった。"
+    }
+  ],
+  "check_points": [
+    "ameliorate を improve と言いかえられるか",
+    "目的語が「悪い状態」だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文・言いかえで improve の意味として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4495
+    }
+  ]
+}

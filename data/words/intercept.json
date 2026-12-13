@@ -1,0 +1,93 @@
+{
+  "word": "intercept",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌɪntərˈsept/",
+  "core_image": {
+    "text": "行く途中のものを、横から割り込んで取ってしまう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"80\" x2=\"105\" y2=\"62\"/><line x1=\"120\" y1=\"80\" x2=\"135\" y2=\"62\"/><line x1=\"25\" y1=\"60\" x2=\"95\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"88,56.2 95,60 88,63.8\"/><line x1=\"145\" y1=\"60\" x2=\"215\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"208,56.2 215,60 208,63.8\"/><circle cx=\"100\" cy=\"60\" r=\"5\"/></g><text x=\"45\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">向かう途中</text><text x=\"190\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">届かない</text></svg>"
+  },
+  "etymology": "inter(あいだで)+ cept(取る)→ 二者のあいだで取ってしまう → (ボール・手紙・通信・ミサイルを)途中で奪う・傍受する・迎え撃つ → interception(途中で奪うこと)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stop and catch someone or something that is moving from one place to another before it arrives."
+    }
+  ],
+  "cautions": [
+    "送り手と受け手の「あいだ」で取るのが核。目的地に着く前に止める",
+    "手紙・電話・メールなら「傍受する・横取りする」、ミサイルなら「迎撃する」",
+    "prevent=起こらないようにする/block=通り道をふさぐ/intercept=動いている途中でつかまえる"
+  ],
+  "patterns": [
+    {
+      "form": "intercept a pass / ball",
+      "meaning": "パス/ボールをカットする"
+    },
+    {
+      "form": "intercept a letter / message",
+      "meaning": "手紙/通信を横取り・傍受する"
+    },
+    {
+      "form": "intercept a missile",
+      "meaning": "ミサイルを迎撃する"
+    },
+    {
+      "form": "be intercepted by ~",
+      "meaning": "〜に途中で止められる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ボール",
+      "en": "The defender intercepted the pass and ran toward the goal.",
+      "ja": "ディフェンダーがパスをカットしてゴールへ走った。"
+    },
+    {
+      "source": "original",
+      "label": "手紙",
+      "en": "The spy's letters were intercepted by the police.",
+      "ja": "そのスパイの手紙は警察に途中で押さえられた。"
+    },
+    {
+      "source": "original",
+      "label": "通信",
+      "en": "The emails were intercepted before they reached the company.",
+      "ja": "そのメールは会社に届く前に傍受された。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Reporters intercepted the minister on his way to the car.",
+      "ja": "記者たちは車へ向かう大臣を途中でつかまえた。"
+    },
+    {
+      "source": "original",
+      "label": "ミサイル",
+      "en": "The system is designed to intercept incoming missiles.",
+      "ja": "そのシステムは飛んでくるミサイルを迎撃するよう作られている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A wall blocks the road, but a goalkeeper intercepts the ball in flight.",
+      "ja": "壁は道をふさぐが、ゴールキーパーは飛んでいるボールを途中で取る。"
+    }
+  ],
+  "check_points": [
+    "intercept a pass / letter の意味がわかるか",
+    "block とのちがい(動いている途中で取る)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で通信の傍受・パスカットの意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4489
+    }
+  ]
+}
