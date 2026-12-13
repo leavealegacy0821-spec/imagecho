@@ -1,0 +1,107 @@
+{
+  "word": "bet",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/bet/",
+  "core_image": {
+    "text": "これから起きることの結果に、お金や自分の言葉をかける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"85\" y2=\"92\"/><line x1=\"50\" y1=\"75\" x2=\"32\" y2=\"100\"/><line x1=\"100\" y1=\"112\" x2=\"200\" y2=\"112\"/><line x1=\"110\" y1=\"112\" x2=\"110\" y2=\"140\"/><line x1=\"190\" y1=\"112\" x2=\"190\" y2=\"140\"/><ellipse cx=\"135\" cy=\"106\" rx=\"12\" ry=\"4\"/><ellipse cx=\"135\" cy=\"100\" rx=\"12\" ry=\"4\"/><ellipse cx=\"135\" cy=\"94\" rx=\"12\" ry=\"4\"/><line x1=\"88\" y1=\"93\" x2=\"118\" y2=\"98\"/><polyline points=\"111.7,93.1 118,98 110.4,100.6\"/></g><text x=\"170\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結果に</text><text x=\"170\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かける</text></svg>"
+  },
+  "etymology": "語源ははっきりしない(16世紀〜)→ 結果を予想してお金をかける → I bet ~(かけてもいい=きっと〜だ)/You bet!(かけていい=もちろん)/best bet(いちばん当たりそうな手=最善策)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to risk money on the result of a future event; to feel sure that something is true."
+    },
+    {
+      "pos": "名詞",
+      "text": "an arrangement to risk money on a result; an opinion about what will happen."
+    }
+  ],
+  "cautions": [
+    "活用は bet - bet - bet(過去形・過去分詞も bet)。betting は t を重ねる",
+    "bet (A) on B=B に(A を)かける/bet A that ~=〜だと A に賭ける(I bet you 10 dollars that ~)",
+    "I bet ~=「きっと〜だ」(会話の定番)/You bet!=「もちろん!」。お金の話でないことが多い",
+    "gamble=当たるか外れるか運まかせの危ない勝負/bet=結果を予想して何かをかける(予想が中心)"
+  ],
+  "patterns": [
+    {
+      "form": "bet (A) on B",
+      "meaning": "B に(A を)かける"
+    },
+    {
+      "form": "bet (A) that ~",
+      "meaning": "〜だと(A を)かける"
+    },
+    {
+      "form": "I bet ~",
+      "meaning": "きっと〜だ"
+    },
+    {
+      "form": "You bet!",
+      "meaning": "もちろん!"
+    },
+    {
+      "form": "make a bet",
+      "meaning": "賭けをする"
+    },
+    {
+      "form": "one's best bet",
+      "meaning": "いちばんよい手"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "かける",
+      "en": "He bet fifty dollars on the horse.",
+      "ja": "彼はその馬に50ドルかけた。"
+    },
+    {
+      "source": "original",
+      "label": "that節",
+      "en": "I bet you a lunch that it will rain tomorrow.",
+      "ja": "明日は雨が降るほうに昼ごはんを賭けるよ。"
+    },
+    {
+      "source": "original",
+      "label": "きっと",
+      "en": "I bet she is tired after such a long trip.",
+      "ja": "あんなに長い旅のあとだから、彼女はきっと疲れているよ。"
+    },
+    {
+      "source": "original",
+      "label": "もちろん",
+      "en": "\"Are you coming to the party?\" \"You bet!\"",
+      "ja": "「パーティーに来る?」「もちろん!」"
+    },
+    {
+      "source": "original",
+      "label": "最善策",
+      "en": "If you want to get there on time, your best bet is to take the train.",
+      "ja": "時間どおりに着きたいなら、電車に乗るのがいちばんだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We made a bet on who would win the game.",
+      "ja": "私たちは試合でどちらが勝つか賭けをした。"
+    }
+  ],
+  "check_points": [
+    "bet の過去形が bet だとわかるか",
+    "I bet ~ の「きっと〜だ」がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "会話文の I bet ~ / You bet! と、your best bet(最善策)の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4448
+    }
+  ]
+}

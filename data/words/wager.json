@@ -1,0 +1,99 @@
+{
+  "word": "wager",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈweɪdʒər/",
+  "core_image": {
+    "text": "お互いに約束して、かけ金を場に出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"72\" y2=\"95\"/><line x1=\"190\" y1=\"75\" x2=\"168\" y2=\"95\"/><ellipse cx=\"120\" cy=\"134\" rx=\"14\" ry=\"4\"/><ellipse cx=\"120\" cy=\"128\" rx=\"14\" ry=\"4\"/><line x1=\"75\" y1=\"98\" x2=\"102\" y2=\"124\"/><polyline points=\"99.6,116.4 102,124 94.3,121.9\"/><line x1=\"165\" y1=\"98\" x2=\"138\" y2=\"124\"/><polyline points=\"145.7,121.9 138,124 140.4,116.4\"/></g><text x=\"120\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かけ金</text><text x=\"120\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">約束</text></svg>"
+  },
+  "etymology": "古フランス語 wage(担保・約束)から → 約束の担保として出すもの → かけ金・賭け/I'd wager (that) ~(断言してもいい=きっと〜だ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount of money that you risk on the result of something; a bet."
+    },
+    {
+      "pos": "動詞",
+      "text": "to bet money; to say you are so sure of something that you would bet on it."
+    }
+  ],
+  "cautions": [
+    "bet とほぼ同じ意味だが、wager のほうが改まった・書き言葉的",
+    "wager A on B=B に A をかける(bet と同じ形)",
+    "I'd wager (that) ~=「きっと〜だと思う」(I bet ~ の堅い言い方)",
+    "wage(賃金)と語源が同じ(どちらも「約束して渡すもの」)。つづりの混同に注意"
+  ],
+  "patterns": [
+    {
+      "form": "wager A on B",
+      "meaning": "B に A をかける"
+    },
+    {
+      "form": "make a wager",
+      "meaning": "賭けをする"
+    },
+    {
+      "form": "I'd wager (that) ~",
+      "meaning": "きっと〜だと思う"
+    },
+    {
+      "form": "place a wager",
+      "meaning": "かけ金を置く・賭ける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "かける",
+      "en": "He wagered his entire savings on a single race.",
+      "ja": "彼はたった1つのレースに全財産をかけた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "They made a wager on the outcome of the election.",
+      "ja": "彼らは選挙の結果について賭けをした。"
+    },
+    {
+      "source": "original",
+      "label": "きっと",
+      "en": "I'd wager that most students prefer online lessons.",
+      "ja": "たいていの生徒はオンライン授業のほうが好きだと思うね。"
+    },
+    {
+      "source": "original",
+      "label": "かけ金",
+      "en": "The wager was only a cup of coffee.",
+      "ja": "かけ金はたったコーヒー1杯だった。"
+    },
+    {
+      "source": "original",
+      "label": "場に出す",
+      "en": "Players must place their wagers before the cards are dealt.",
+      "ja": "カードが配られる前に、プレーヤーはかけ金を置かなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A bet among friends is fun, but a large wager can ruin you.",
+      "ja": "友だちどうしの賭けは楽しいが、大きなかけ金は身を滅ぼしうる。"
+    }
+  ],
+  "check_points": [
+    "bet との言いかえがわかるか",
+    "I'd wager ~ の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で bet の言いかえとして出る。I'd wager that ~ は筆者の確信を表す。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4449
+    }
+  ]
+}

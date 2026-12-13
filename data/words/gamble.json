@@ -1,0 +1,99 @@
+{
+  "word": "gamble",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈɡæmbl/",
+  "core_image": {
+    "text": "当たるか外れるか、運まかせで危ない勝負に出る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"45\" y1=\"75\" x2=\"75\" y2=\"80\"/><line x1=\"45\" y1=\"75\" x2=\"28\" y2=\"100\"/><rect x=\"88\" y=\"70\" width=\"22\" height=\"22\"/><circle cx=\"94\" cy=\"76\" r=\"2\"/><circle cx=\"104\" cy=\"86\" r=\"2\"/><rect x=\"112\" y=\"98\" width=\"22\" height=\"22\"/><circle cx=\"123\" cy=\"109\" r=\"2\"/><line x1=\"142\" y1=\"90\" x2=\"182\" y2=\"66\"/><polyline points=\"174,66.3 182,66 178,72.9\"/><line x1=\"142\" y1=\"102\" x2=\"182\" y2=\"126\"/><polyline points=\"178,119.1 182,126 174,125.7\"/></g><text x=\"210\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">当たり</text><text x=\"210\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外れ</text></svg>"
+  },
+  "etymology": "古英語 gamenian(遊ぶ・game と同系)→ 遊びでお金をかける → 賭け事をする/(大事なものを)運まかせで危険にさらす/gamble on A=A に望みをかけて思い切る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to risk money on a game or race; to take a risky action hoping for a good result."
+    },
+    {
+      "pos": "名詞",
+      "text": "a risky action or decision that may or may not succeed."
+    }
+  ],
+  "cautions": [
+    "gamble on A=A(うまくいくこと)に賭けて思い切る/gamble A away=A を賭け事ですってしまう",
+    "名詞 take a gamble=危ない橋を渡る/The gamble paid off.=賭けがうまくいった",
+    "bet=結果を予想してかける(I bet=きっと)/gamble=結果がわからないのに危険を冒す(損をする怖さが中心)",
+    "gambling=賭け事(名詞)。gambler=賭け事をする人"
+  ],
+  "patterns": [
+    {
+      "form": "gamble on A",
+      "meaning": "A に賭けて思い切る"
+    },
+    {
+      "form": "gamble A away",
+      "meaning": "A を賭け事でなくす"
+    },
+    {
+      "form": "take a gamble",
+      "meaning": "危ない賭けに出る"
+    },
+    {
+      "form": "The gamble pays off.",
+      "meaning": "賭けが当たる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "賭け事",
+      "en": "He lost a lot of money gambling at the casino.",
+      "ja": "彼はカジノで賭け事をして大金を失った。"
+    },
+    {
+      "source": "original",
+      "label": "思い切る",
+      "en": "The company gambled on a new product, and it became a hit.",
+      "ja": "その会社は新製品に賭けて思い切り、それがヒットした。"
+    },
+    {
+      "source": "original",
+      "label": "すってしまう",
+      "en": "He gambled away all the money his father left him.",
+      "ja": "彼は父が残したお金をすべて賭け事ですってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Quitting her job to start a business was a big gamble.",
+      "ja": "仕事を辞めて起業するのは大きな賭けだった。"
+    },
+    {
+      "source": "original",
+      "label": "うまくいく",
+      "en": "The coach put a young player in the final, and the gamble paid off.",
+      "ja": "監督は決勝に若手を起用し、その賭けは当たった。"
+    },
+    {
+      "source": "original",
+      "label": "危険にさらす",
+      "en": "Don't gamble with your health by skipping meals.",
+      "ja": "食事を抜いて健康を危険にさらしてはいけない。"
+    }
+  ],
+  "check_points": [
+    "gamble on A の意味がわかるか",
+    "take a gamble / pay off の組み合わせがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「思い切った決断」の意味で出る。gamble on / The gamble paid off. が定番。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4450
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "fleck",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/flek/",
+  "core_image": {
+    "text": "表面に、ぱらぱらと散った小さな色の点",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"160\" height=\"100\"/><circle cx=\"62\" cy=\"50\" r=\"2\"/><circle cx=\"95\" cy=\"44\" r=\"2\"/><circle cx=\"140\" cy=\"56\" r=\"2\"/><circle cx=\"178\" cy=\"46\" r=\"2\"/><circle cx=\"75\" cy=\"88\" r=\"2\"/><circle cx=\"118\" cy=\"80\" r=\"2\"/><circle cx=\"160\" cy=\"95\" r=\"2\"/><circle cx=\"185\" cy=\"112\" r=\"2\"/><circle cx=\"58\" cy=\"115\" r=\"2\"/><circle cx=\"105\" cy=\"112\" r=\"2\"/><circle cx=\"138\" cy=\"120\" r=\"2\"/></g><text x=\"120\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぱらぱら</text><text x=\"120\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">色の点</text></svg>"
+  },
+  "etymology": "古ノルド語 flekkr(しみ・点)から → 表面に散った小さな点 → 斑点・ぽつぽつ/be flecked with A=A の点々がついている",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a very small mark or spot, especially of color, on a surface."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cover something with small marks or spots."
+    }
+  ],
+  "cautions": [
+    "ふつう複数形 flecks of A(A の点々)。flecks of paint / gold",
+    "be flecked with A=A の点々がまじっている(hair flecked with gray=白髪まじりの髪)",
+    "speck=広い面にぽつんと1つ見える点/fleck=表面にいくつも散らばった色の点",
+    "spot=はっきりした丸い点(しみ・斑点の一般語)"
+  ],
+  "patterns": [
+    {
+      "form": "flecks of A",
+      "meaning": "A の点々"
+    },
+    {
+      "form": "be flecked with A",
+      "meaning": "A の点がまじっている"
+    },
+    {
+      "form": "a fleck of A",
+      "meaning": "A の小さな点"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "点々",
+      "en": "There were flecks of paint on his shoes.",
+      "ja": "彼の靴にはペンキの点々がついていた。"
+    },
+    {
+      "source": "original",
+      "label": "まじる",
+      "en": "His dark hair was flecked with gray.",
+      "ja": "彼の黒い髪には白髪がまじっていた。"
+    },
+    {
+      "source": "original",
+      "label": "金",
+      "en": "The stone was dark green with tiny flecks of gold.",
+      "ja": "その石は深い緑色に小さな金の粒が散っていた。"
+    },
+    {
+      "source": "original",
+      "label": "目",
+      "en": "Her brown eyes had flecks of green in them.",
+      "ja": "彼女の茶色の目には緑の斑点が入っていた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The sea was flecked with white foam.",
+      "ja": "海には白い泡が点々と浮かんでいた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "There was only one speck of dust, but the wall was covered in flecks of mud.",
+      "ja": "ほこりは1つぽつんとあるだけだったが、壁は泥の点々だらけだった。"
+    }
+  ],
+  "check_points": [
+    "be flecked with A の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の描写(髪・目・石の色)で be flecked with が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4454
+    }
+  ]
+}
