@@ -1,0 +1,89 @@
+{
+  "word": "outwit",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌaʊtˈwɪt/",
+  "core_image": {
+    "text": "力ではなく頭の回転で、相手の一枚上をいく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><circle cx=\"170\" cy=\"20\" r=\"8\"/><line x1=\"166\" y1=\"28\" x2=\"174\" y2=\"28\"/><line x1=\"70\" y1=\"80\" x2=\"95\" y2=\"72\"/></g><text x=\"70\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text><text x=\"208\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひらめき</text></svg>"
+  },
+  "etymology": "out(〜より上に)+ wit(知恵・機転)→ 相手より知恵が上回る → 知恵で出しぬく・裏をかく",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to gain an advantage over someone by being cleverer than them."
+    }
+  ],
+  "cautions": [
+    "過去形は outwitted(t を重ねる)",
+    "outwit A=Aを知恵で負かす。力・速さで勝つときは使わない",
+    "outsmart=ほぼ同じ(くだけた)/outdo=何でも上回る/outwit=頭の働き・機転で相手の裏をかく"
+  ],
+  "patterns": [
+    {
+      "form": "outwit A",
+      "meaning": "Aを出しぬく・Aの裏をかく"
+    },
+    {
+      "form": "manage to outwit A",
+      "meaning": "うまくAを出しぬく"
+    },
+    {
+      "form": "be outwitted by A",
+      "meaning": "Aにまんまと出しぬかれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "裏をかく",
+      "en": "The prisoner outwitted the guards and escaped.",
+      "ja": "その囚人は看守の裏をかいて逃げた。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "In the story, a clever fox outwits a hungry wolf.",
+      "ja": "その話では、かしこいキツネが腹をすかせたオオカミを出しぬく。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The detective was outwitted by the thief.",
+      "ja": "探偵は泥棒にまんまと出しぬかれた。"
+    },
+    {
+      "source": "original",
+      "label": "競争",
+      "en": "Small companies must outwit their bigger rivals.",
+      "ja": "小さな会社は大きなライバルを知恵で出しぬかなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "ゲーム",
+      "en": "She outwitted her opponent with a surprising move.",
+      "ja": "彼女は意外な一手で相手の裏をかいた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He could not outrun the dog, so he outwitted it by climbing a tree.",
+      "ja": "彼は犬より速く走れなかったので、木に登って知恵で出しぬいた。"
+    }
+  ],
+  "check_points": [
+    "outwit を「知恵で出しぬく」と訳せるか",
+    "outrun(速さで勝つ)とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文・語彙問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4520
+    }
+  ]
+}

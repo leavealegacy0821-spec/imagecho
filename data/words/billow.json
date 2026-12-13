@@ -1,0 +1,94 @@
+{
+  "word": "billow",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈbɪloʊ/",
+  "core_image": {
+    "text": "煙・布が中から押し上げられ、もくもく大きくふくらむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"90\" width=\"24\" height=\"50\"/><circle cx=\"76\" cy=\"75\" r=\"10\"/><circle cx=\"92\" cy=\"55\" r=\"14\"/><circle cx=\"115\" cy=\"32\" r=\"18\"/></g><text x=\"185\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もくもく</text></svg>"
+  },
+  "etymology": "古ノルド語 bylgja(大波)→ 大きくうねる波 → (煙・雲が)もくもくわき上がる → (帆・服が風で)大きくふくらむ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of smoke, cloud, etc.) to rise and move in a large mass; (of cloth) to fill with air and swell out."
+    },
+    {
+      "pos": "名詞",
+      "text": "a large mass of smoke or cloud that rises and moves."
+    }
+  ],
+  "cautions": [
+    "煙・雲・蒸気がもくもく出る(billow from / out of A)、帆・カーテン・スカートが風でふくらむ(billow in the wind)の2つの場面",
+    "名詞は複数で billows of smoke(もくもくの煙)",
+    "swell=中から増えてふくれる/bulge=一部がぽこっとふくらむ/billow=煙・布が大きくうねりながらふくらむ"
+  ],
+  "patterns": [
+    {
+      "form": "billow from / out of A",
+      "meaning": "Aからもくもく出る"
+    },
+    {
+      "form": "billow (out) in the wind",
+      "meaning": "風で大きくふくらむ"
+    },
+    {
+      "form": "billows of smoke",
+      "meaning": "もくもくの煙"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "煙",
+      "en": "Black smoke billowed from the burning building.",
+      "ja": "燃えている建物から黒い煙がもくもくと上がった。"
+    },
+    {
+      "source": "original",
+      "label": "帆",
+      "en": "The sails billowed in the wind.",
+      "ja": "帆が風を受けて大きくふくらんだ。"
+    },
+    {
+      "source": "original",
+      "label": "カーテン",
+      "en": "The curtains billowed out as the window opened.",
+      "ja": "窓が開くとカーテンが大きくふくらんだ。"
+    },
+    {
+      "source": "original",
+      "label": "雲",
+      "en": "Clouds billowed over the mountain.",
+      "ja": "雲が山の上にもくもくとわき上がった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Billows of steam rose from the hot spring.",
+      "ja": "温泉からもくもくと湯気が上がった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Her ankle swelled after the fall, and her skirt billowed as she ran.",
+      "ja": "転んだあと彼女の足首ははれ、走るとスカートが風で大きくふくらんだ。"
+    }
+  ],
+  "check_points": [
+    "煙と布、2つの場面で使えるか",
+    "swell とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の描写(火事・海)で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4526
+    }
+  ]
+}

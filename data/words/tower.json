@@ -1,0 +1,95 @@
+{
+  "word": "tower",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈtaʊər/",
+  "core_image": {
+    "text": "まわりよりずっと高く、上から見下ろすようにそびえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"100\" y=\"15\" width=\"40\" height=\"125\"/><line x1=\"100\" y1=\"15\" x2=\"120\" y2=\"2\"/><line x1=\"140\" y1=\"15\" x2=\"120\" y2=\"2\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"98\" y1=\"40\" x2=\"72\" y2=\"55\" stroke-dasharray=\"5 5\"/><polyline points=\"80,54.8 72,55 76.2,48.2\"/></g><text x=\"45\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見下ろす</text></svg>"
+  },
+  "etymology": "ラテン語 turris(塔)→ 塔 → (動詞)塔のように高くそびえる → tower over / above A(Aの上にそびえる・Aより抜きん出る)→ towering(そびえ立つ・ずば抜けた)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be much taller than the people or things around; to be much better than others."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tall narrow building or part of a building."
+    }
+  ],
+  "cautions": [
+    "動詞は tower over / above A の形で出る(他動詞にしない)",
+    "比喩で「(能力が)ずば抜ける」:He towers over other writers",
+    "形容詞 towering=そびえ立つ/(怒り・才能が)ものすごい(a towering rage)",
+    "loom=ぼんやり不気味にぬっと迫る/tower=はっきり高く上からまわりを見下ろす"
+  ],
+  "patterns": [
+    {
+      "form": "tower over / above A",
+      "meaning": "Aの上にそびえる・Aより抜きん出る"
+    },
+    {
+      "form": "towering(形)",
+      "meaning": "そびえ立つ・ずば抜けた"
+    },
+    {
+      "form": "a tower of strength",
+      "meaning": "頼りになる人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "背",
+      "en": "At two meters tall, he towers over his classmates.",
+      "ja": "2メートルもある彼は、クラスメートの上から見下ろすほど背が高い。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "Skyscrapers tower above the old streets.",
+      "ja": "高層ビルが古い通りの上にそびえている。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Shakespeare towers over all other English writers.",
+      "ja": "シェイクスピアはほかのすべての英語作家より抜きん出ている。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "We walked among towering trees.",
+      "ja": "私たちはそびえ立つ木々の間を歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "頼り",
+      "en": "My mother was a tower of strength during those hard times.",
+      "ja": "あのつらい時期、母はとても頼りになる存在だった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Dark clouds loomed on the horizon, while the castle towered above the town.",
+      "ja": "地平線には黒雲がぬっと迫り、城は町の上に高くそびえていた。"
+    }
+  ],
+  "check_points": [
+    "tower over A の型がわかるか",
+    "towering の意味(そびえ立つ・ずば抜けた)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "tower over / towering が長文・語彙で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4523
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "dwarf",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/dwɔːrf/",
+  "core_image": {
+    "text": "すぐ横に巨大なものが立ち、ほかを小人のように小さく見せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"55\" cy=\"52\" r=\"10\"/><line x1=\"55\" y1=\"62\" x2=\"55\" y2=\"106\"/><line x1=\"55\" y1=\"106\" x2=\"45\" y2=\"140\"/><line x1=\"55\" y1=\"106\" x2=\"65\" y2=\"140\"/><rect x=\"120\" y=\"10\" width=\"80\" height=\"130\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"45\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"45\"/><line x1=\"140\" y1=\"70\" x2=\"140\" y2=\"85\"/><line x1=\"180\" y1=\"70\" x2=\"180\" y2=\"85\"/></g><text x=\"55\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちっぽけ</text></svg>"
+  },
+  "etymology": "古英語 dweorg(小人)→ 小人・小さいもの → (動詞)そばの何かを小人のように見せる → 規模・重要さでほかを圧倒して小さく見せる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something seem small or unimportant by being much bigger or more impressive."
+    },
+    {
+      "pos": "名詞",
+      "text": "(in stories) a creature like a small man; a star that is relatively small."
+    }
+  ],
+  "cautions": [
+    "動詞 dwarf A=(大きいものが主語で)Aを小さく見せる。be dwarfed by A=Aのせいで小さく見える",
+    "規模・金額の比較にも使う:The cost dwarfs the benefits(費用にくらべると利益はちっぽけ)",
+    "overshadow=影をかぶせて目立たなくする/dwarf=大きさの差で相手を小さく見せる"
+  ],
+  "patterns": [
+    {
+      "form": "A dwarf(s) B",
+      "meaning": "AがBを小さく見せる"
+    },
+    {
+      "form": "be dwarfed by A",
+      "meaning": "Aにくらべて小さく見える"
+    },
+    {
+      "form": "a white / red dwarf",
+      "meaning": "白色・赤色わい星"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "The new tower dwarfs the houses around it.",
+      "ja": "新しいタワーのせいで周りの家が小さく見える。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "We felt dwarfed by the huge mountains.",
+      "ja": "巨大な山々を前に、私たちは自分がちっぽけに感じた。"
+    },
+    {
+      "source": "original",
+      "label": "金額",
+      "en": "This year's profits dwarf last year's.",
+      "ja": "今年の利益にくらべれば去年の利益はわずかなものだ。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "Our worries were dwarfed by the disaster.",
+      "ja": "その災害にくらべれば私たちの悩みなど小さなものだった。"
+    },
+    {
+      "source": "original",
+      "label": "星",
+      "en": "The Sun will eventually become a white dwarf.",
+      "ja": "太陽はいずれ白色わい星になる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "His fame overshadowed his brother, and his huge salary dwarfed everyone else's.",
+      "ja": "彼の名声は兄を目立たなくさせ、その巨額の給料はほかの人の給料をちっぽけに見せた。"
+    }
+  ],
+  "check_points": [
+    "be dwarfed by A を訳せるか",
+    "主語が「大きい側」だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「〜を小さく見せる・〜にくらべてわずか」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4522
+    }
+  ]
+}
