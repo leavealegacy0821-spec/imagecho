@@ -1,0 +1,94 @@
+{
+  "word": "dank",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/dæŋk/",
+  "core_image": {
+    "text": "日が入らず、冷たい湿気がこもってかびくさい",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"160\" height=\"100\"/><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"38\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"40\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"37\"/><circle cx=\"70\" cy=\"44\" r=\"2\"/><circle cx=\"170\" cy=\"43\" r=\"2\"/><path d=\"M50 130 q5 -8 10 0 q5 -8 10 0\"/><path d=\"M175 130 q5 -8 10 0 q5 -8 10 0\"/></g><text x=\"120\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">じめじめ</text><text x=\"120\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひんやり暗い</text></svg>"
+  },
+  "etymology": "語源ははっきりしない → 冷たく湿った → (地下室・洞窟・牢屋が)じめじめして不快 → 暗く陰気な場所の描写に使う",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of a place) unpleasantly wet and cold, usually without fresh air or light."
+    }
+  ],
+  "cautions": [
+    "「場所」に使う語(a dank cellar / cave / basement)。人や天気にはあまり使わない",
+    "冷たさ+湿気+暗さ+かびくささがセット。いつも不快なマイナスの語",
+    "damp=じめっと湿っている(広い)/dank=さらに冷たく暗く、空気がよどんだ場所",
+    "humid=暑くて蒸す(気候)/dank=冷たくじめじめ(閉じた場所)"
+  ],
+  "patterns": [
+    {
+      "form": "a dank cellar / basement",
+      "meaning": "じめじめした地下室"
+    },
+    {
+      "form": "a dank cave / dungeon",
+      "meaning": "じめじめした洞窟/地下牢"
+    },
+    {
+      "form": "dark and dank",
+      "meaning": "暗くじめじめした"
+    },
+    {
+      "form": "dank air / smell",
+      "meaning": "よどんだ湿った空気/かびくさいにおい"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "地下室",
+      "en": "They kept the potatoes in a dank cellar.",
+      "ja": "彼らはじゃがいもをじめじめした地下室にしまっていた。"
+    },
+    {
+      "source": "original",
+      "label": "洞窟",
+      "en": "The cave was dark and dank.",
+      "ja": "その洞窟は暗くじめじめしていた。"
+    },
+    {
+      "source": "original",
+      "label": "空気",
+      "en": "A dank smell came from the old basement.",
+      "ja": "古い地下室からかびくさい湿ったにおいがした。"
+    },
+    {
+      "source": "original",
+      "label": "牢屋",
+      "en": "The prisoner spent years in a dank cell.",
+      "ja": "その囚人はじめじめした独房で何年も過ごした。"
+    },
+    {
+      "source": "original",
+      "label": "描写",
+      "en": "The house felt cold and dank after being empty all winter.",
+      "ja": "冬じゅう空き家だったので、その家は冷たくじめじめしていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The summer air was humid, but the tunnel was cold and dank.",
+      "ja": "夏の空気は蒸し暑かったが、トンネルの中は冷たくじめじめしていた。"
+    }
+  ],
+  "check_points": [
+    "dank が「冷たく暗くじめじめした場所」だとわかるか",
+    "humid とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の情景描写(dank cellar / cave)で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4463
+    }
+  ]
+}

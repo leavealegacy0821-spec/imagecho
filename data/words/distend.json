@@ -1,0 +1,90 @@
+{
+  "word": "distend",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈstend/",
+  "core_image": {
+    "text": "内側からの圧力で、四方へぐっと押し広げられる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 70 L80 70 Q120 20 160 70 L220 70\"/><path d=\"M20 110 L80 110 Q120 160 160 110 L220 110\"/><line x1=\"120\" y1=\"90\" x2=\"120\" y2=\"56\"/><polyline points=\"116.2,63 120,56 123.8,63\"/><line x1=\"120\" y1=\"90\" x2=\"120\" y2=\"124\"/><polyline points=\"123.8,117 120,124 116.2,117\"/><line x1=\"120\" y1=\"90\" x2=\"98\" y2=\"90\"/><polyline points=\"105,93.8 98,90 105,86.2\"/><line x1=\"120\" y1=\"90\" x2=\"142\" y2=\"90\"/><polyline points=\"135,86.2 142,90 135,93.8\"/></g><text x=\"45\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">管</text><text x=\"195\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">内から押す</text></svg>"
+  },
+  "etymology": "dis(離れて・四方へ)+ tend(伸ばす)→ 内側から引き伸ばされて広がる → (お腹・血管・袋が)ふくれる → distended(ふくれた)/distension(膨張)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to swell or make something swell because of pressure from inside."
+    }
+  ],
+  "cautions": [
+    "医学・生物の文で使う堅い語(a distended stomach=ふくれたお腹)",
+    "形容詞 distended の形が多い(飢えた子どものふくれたお腹 など)",
+    "extend=先へ伸ばす/distend=内側の圧力で四方へふくらませる。同じ tend(伸ばす)の仲間",
+    "bloat=ガスでぶくっと(日常・マイナス)/distend=圧力で引き伸ばされる(医学的・客観的)"
+  ],
+  "patterns": [
+    {
+      "form": "a distended stomach / belly",
+      "meaning": "ふくれたお腹"
+    },
+    {
+      "form": "be distended with ~",
+      "meaning": "〜で(内側から)ふくれている"
+    },
+    {
+      "form": "distend the bladder / vessel",
+      "meaning": "膀胱/血管をふくらませる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "お腹",
+      "en": "The starving children had distended bellies.",
+      "ja": "飢えた子どもたちはお腹がふくれていた。"
+    },
+    {
+      "source": "original",
+      "label": "圧力",
+      "en": "The balloon distended as the gas filled it.",
+      "ja": "ガスが入るにつれて風船がふくらんだ。"
+    },
+    {
+      "source": "original",
+      "label": "医学",
+      "en": "The doctor noticed that the patient's veins were distended.",
+      "ja": "医者は患者の静脈がふくれていることに気づいた。"
+    },
+    {
+      "source": "original",
+      "label": "〜で",
+      "en": "His stomach was distended with gas.",
+      "ja": "彼の胃はガスでふくれていた。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "A snake's jaw can distend to swallow large prey.",
+      "ja": "ヘビのあごは大きな獲物をのみこむために大きく広がる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "We extend a road forward, but pressure distends a pipe outward.",
+      "ja": "道路は先へ延ばすが、圧力は管を外へふくらませる。"
+    }
+  ],
+  "check_points": [
+    "distended stomach の意味がわかるか",
+    "extend とのちがい(先へ/四方へ)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医学・生物系の長文で distended(ふくれた)の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4460
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "broil",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/brɔɪl/",
+  "core_image": {
+    "text": "真上からの強い熱を直接当てて焼く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"50,45 65,55 80,45 95,55 110,45 125,55 140,45 155,55 170,45 185,55\"/><line x1=\"85\" y1=\"62\" x2=\"85\" y2=\"88\"/><polyline points=\"88.8,81 85,88 81.2,81\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"88\"/><polyline points=\"153.8,81 150,88 146.2,81\"/><ellipse cx=\"118\" cy=\"100\" rx=\"38\" ry=\"8\"/><line x1=\"55\" y1=\"112\" x2=\"185\" y2=\"112\"/><line x1=\"65\" y1=\"112\" x2=\"65\" y2=\"135\"/><line x1=\"175\" y1=\"112\" x2=\"175\" y2=\"135\"/></g><text x=\"118\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上からの強い熱</text></svg>"
+  },
+  "etymology": "古フランス語 bruler(焼く・こがす)から → 強い熱を直接当てて焼く(米語)→ (人が)焼けつくように暑い(broiling hot)→ broiler(グリル・焼き用の若鶏)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(American English) to cook food under or over direct strong heat; to be or feel very hot."
+    }
+  ],
+  "cautions": [
+    "おもに米語。イギリスでは同じ意味で grill を使う",
+    "broiling (hot)=焼けつくように暑い(天気・日ざし)",
+    "roast=オーブンで長時間じっくり/bake=オーブンでまわりから/broil=真上(直火)の強い熱で短時間",
+    "boil(ゆでる)とつづり・音が似ているので混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "broil fish / steak",
+      "meaning": "魚/ステーキを直火で焼く"
+    },
+    {
+      "form": "broiled chicken",
+      "meaning": "焼いた鶏肉"
+    },
+    {
+      "form": "broiling hot",
+      "meaning": "焼けつくように暑い"
+    },
+    {
+      "form": "broil in the sun",
+      "meaning": "日なたで焼けつく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "焼く",
+      "en": "Broil the salmon for about eight minutes.",
+      "ja": "サケを約8分、直火で焼いてください。"
+    },
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "We had broiled chicken and salad for dinner.",
+      "ja": "夕食は焼いた鶏肉とサラダだった。"
+    },
+    {
+      "source": "original",
+      "label": "暑い",
+      "en": "It was a broiling hot day in July.",
+      "ja": "7月の焼けつくように暑い日だった。"
+    },
+    {
+      "source": "original",
+      "label": "日なた",
+      "en": "The workers were broiling in the afternoon sun.",
+      "ja": "作業員たちは午後の日ざしの中で焼けつくような暑さに耐えていた。"
+    },
+    {
+      "source": "original",
+      "label": "米英",
+      "en": "Americans broil steak, while the British grill it.",
+      "ja": "アメリカ人はステーキを broil し、イギリス人は grill する。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Boil the potatoes, but broil the fish.",
+      "ja": "じゃがいもはゆでて、魚は直火で焼きなさい。"
+    }
+  ],
+  "check_points": [
+    "broil=米語で grill と同じだとわかるか",
+    "boil と区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "レシピや会話文で、boil との区別や broiling hot(焼けつくように暑い)が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4465
+    }
+  ]
+}

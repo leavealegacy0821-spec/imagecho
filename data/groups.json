@@ -1360,7 +1360,7 @@
     },
     {
       "title": "使い分け:増える・高める",
-      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる ／ bulge=一部だけがぽこっと外へ出っぱる ／ proliferate=一つが次々に枝分かれして、短いあいだにあふれるほど数が増える(よくない響きが多い) ／ accrue=利子・利益が時間とともに自然に少しずつ積み上がる(accrue to A=Aに生じる) ／ wax=月のように少しずつ満ちて勢いを増す(⇔wane)",
+      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる ／ bulge=一部だけがぽこっと外へ出っぱる ／ proliferate=一つが次々に枝分かれして、短いあいだにあふれるほど数が増える(よくない響きが多い) ／ accrue=利子・利益が時間とともに自然に少しずつ積み上がる(accrue to A=Aに生じる) ／ wax=月のように少しずつ満ちて勢いを増す(⇔wane) ／ bloat=ガスや余分なものがたまってぶくっと不格好にふくれる(bloated budget) ／ puff=ぷっと短く吹き出す・ふわっとふくらむ(puff up) ／ distend=内側の圧力で四方へ押し広げられる(distended stomach) ／ dilate=ひとみ・血管など丸い穴が輪のまま大きく開く(↔ constrict)",
       "words": [
         "increase",
         "expand",
@@ -1383,7 +1383,11 @@
         "bulge",
         "proliferate",
         "accrue",
-        "wax"
+        "wax",
+        "bloat",
+        "puff",
+        "distend",
+        "dilate"
       ]
     },
     {
@@ -4014,7 +4018,7 @@
     },
     {
       "title": "使い分け:割れる・つぶす・ねじる",
-      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung) ／ splinter=細くとがったかけらに裂ける(とげ・分派) ／ squash=上から押してぺちゃんこにする・狭い所に押しこむ ／ mash=やわらかい物を形がなくなるまでどろどろにつぶす ／ explode=中から外へ一気にはじけ飛ぶ(感情・数の急増にも) ／ fracture=かたい物(骨)にピシッと割れ目が走る(骨折・分裂)",
+      "note": "break=力で壊す(広い) ／ crack=パキッと細いひびが入る ／ snap=パチンと一瞬で折れる ／ shatter=ガシャンとこなごなに砕け散る ／ crush=上からぐしゃっと押しつぶす ／ squeeze=両側からぎゅっとしぼる ／ twist=両端を逆に回してねじる ／ bend=力を加えて曲げる ／ grind=すりつぶす・ひく(ground) ／ rupture=内からの圧力で膜や管が裂ける(決裂) ／ burst=中の力で一気にぱんとはじける(burst into tears) ／ crumple=にぎってくしゃくしゃのしわにする ／ wring=両端を逆にねじって中の水をしぼり出す(wrung) ／ splinter=細くとがったかけらに裂ける(とげ・分派) ／ squash=上から押してぺちゃんこにする・狭い所に押しこむ ／ mash=やわらかい物を形がなくなるまでどろどろにつぶす ／ explode=中から外へ一気にはじけ飛ぶ(感情・数の急増にも) ／ fracture=かたい物(骨)にピシッと割れ目が走る(骨折・分裂) ／ pulverize=打ちくだいてこなごなの粉にする(相手を完敗させる も)",
       "words": [
         "break",
         "crack",
@@ -4033,7 +4037,8 @@
         "squash",
         "mash",
         "explode",
-        "fracture"
+        "fracture",
+        "pulverize"
       ]
     },
     {
@@ -4282,13 +4287,16 @@
     },
     {
       "title": "使い分け:ぬれる・かわく",
-      "note": "wet=表面に水がついてびしょっ ／ damp=乾ききらずじめっと不快 ／ moist=ほどよくしっとり ／ humid=空気がむしむし蒸し暑い ／ dry=水けがなくからから",
+      "note": "wet=表面に水がついてびしょっ ／ damp=乾ききらずじめっと不快 ／ moist=ほどよくしっとり ／ humid=空気がむしむし蒸し暑い ／ dry=水けがなくからから ／ soggy=水を吸いすぎてふにゃっとふやけた(↔ crisp) ／ dank=日が入らず冷たい湿気がこもった場所(地下室・洞窟) ／ clammy=冷や汗などで肌が冷たくじっとり張りつく",
       "words": [
         "wet",
         "damp",
         "moist",
         "humid",
-        "dry"
+        "dry",
+        "soggy",
+        "dank",
+        "clammy"
       ]
     },
     {
@@ -5287,7 +5295,7 @@
     },
     {
       "title": "使い分け:料理する(火の通し方)",
-      "note": "bake=パン・菓子をオーブンでまわりから焼く ／ roast=肉・豆を強い火でじっくり焼く ／ grill=網で直火じゅうじゅう ／ fry=熱い油でじゅっと焼く・揚げる ／ toast=パンをこんがり・乾杯 ／ steam=湯気で蒸す ／ stew=汁ごと長く煮こむ ／ simmer=沸騰寸前の弱火でふつふつ ／ sear=強火で表面だけを一気に焼きつける ／ brew=お茶をいれる・ビールを醸す、時間をかけてしみ出す(trouble is brewing)",
+      "note": "bake=パン・菓子をオーブンでまわりから焼く ／ roast=肉・豆を強い火でじっくり焼く ／ grill=網で直火じゅうじゅう ／ fry=熱い油でじゅっと焼く・揚げる ／ toast=パンをこんがり・乾杯 ／ steam=湯気で蒸す ／ stew=汁ごと長く煮こむ ／ simmer=沸騰寸前の弱火でふつふつ ／ sear=強火で表面だけを一気に焼きつける ／ brew=お茶をいれる・ビールを醸す、時間をかけてしみ出す(trouble is brewing) ／ broil=真上の強い直火で焼く(米語、英では grill) ／ blanch=さっと湯通しして色を抜く・青ざめる",
       "words": [
         "bake",
         "roast",
@@ -5298,7 +5306,9 @@
         "stew",
         "simmer",
         "sear",
-        "brew"
+        "brew",
+        "broil",
+        "blanch"
       ]
     },
     {

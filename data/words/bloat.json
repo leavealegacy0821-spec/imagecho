@@ -1,0 +1,93 @@
+{
+  "word": "bloat",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/bloʊt/",
+  "core_image": {
+    "text": "中にガスや水がたまって、ぶくっと不格好にふくれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"45\" cy=\"95\" r=\"14\"/><line x1=\"66\" y1=\"95\" x2=\"106\" y2=\"95\"/><polyline points=\"99,91.2 106,95 99,98.8\"/><ellipse cx=\"165\" cy=\"95\" rx=\"48\" ry=\"36\"/><path d=\"M150 85 q4 -4 8 0\"/><path d=\"M172 85 q4 -4 8 0\"/><line x1=\"160\" y1=\"108\" x2=\"170\" y2=\"108\"/><line x1=\"165\" y1=\"55\" x2=\"165\" y2=\"44\"/><polyline points=\"161.2,51 165,44 168.8,51\"/><line x1=\"217\" y1=\"95\" x2=\"228\" y2=\"95\"/><polyline points=\"221,91.2 228,95 221,98.8\"/><line x1=\"165\" y1=\"135\" x2=\"165\" y2=\"146\"/><polyline points=\"168.8,139 165,146 161.2,139\"/></g><text x=\"45\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふつう</text><text x=\"86\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たまってぶくっ</text></svg>"
+  },
+  "etymology": "語源ははっきりしない → 中に空気・水がたまってふくれる → (お腹が)張る/(予算・組織・ソフトが)むだにふくれあがる → bloated(ふくれた・肥大した)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to swell because of too much air, gas or liquid inside; to grow larger than is necessary or useful."
+    }
+  ],
+  "cautions": [
+    "よい意味の「大きくなる」ではなく、不快・不要にふくれる(マイナスの響き)",
+    "形容詞 bloated の形でよく使う(feel bloated=お腹が張っている/a bloated budget=ふくれあがった予算)",
+    "swell=けが・水位など中からふくらむ(中立)/bloat=ガスや余分なものでぶくぶくふくれて不格好"
+  ],
+  "patterns": [
+    {
+      "form": "feel bloated",
+      "meaning": "お腹が張る"
+    },
+    {
+      "form": "be bloated with ~",
+      "meaning": "〜でふくれている"
+    },
+    {
+      "form": "a bloated budget / bureaucracy",
+      "meaning": "ふくれあがった予算/官僚組織"
+    },
+    {
+      "form": "bloat (up)",
+      "meaning": "ふくれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "お腹",
+      "en": "I felt bloated after eating too much at the party.",
+      "ja": "パーティーで食べすぎて、お腹が張った。"
+    },
+    {
+      "source": "original",
+      "label": "ふくれる",
+      "en": "The dead fish had bloated in the warm water.",
+      "ja": "死んだ魚は温かい水の中でぶくぶくにふくれていた。"
+    },
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "Critics say the government has a bloated budget.",
+      "ja": "政府の予算はふくれあがっていると批判する人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "The company cut jobs to reduce its bloated management.",
+      "ja": "その会社はふくれあがった管理部門を減らすため人員を削った。"
+    },
+    {
+      "source": "original",
+      "label": "ソフト",
+      "en": "Too many features can bloat a simple app.",
+      "ja": "機能が多すぎると、シンプルなアプリがむだに重くなることがある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Her ankle swelled after the fall, but my stomach just bloated from soda.",
+      "ja": "彼女は転んで足首がはれたが、私のお腹は炭酸でふくれただけだ。"
+    }
+  ],
+  "check_points": [
+    "bloated が「むだにふくれた」というマイナスの意味だとわかるか",
+    "swell とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で bloated budget / bureaucracy(肥大化した予算・組織)の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4458
+    }
+  ]
+}
