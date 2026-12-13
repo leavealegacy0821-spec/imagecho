@@ -1,0 +1,93 @@
+{
+  "word": "duck",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dʌk/",
+  "core_image": {
+    "text": "さっと頭を下げて、飛んでくるものをかわす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"95\" r=\"12\"/><line x1=\"80\" y1=\"107\" x2=\"100\" y2=\"140\"/><line x1=\"80\" y1=\"107\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"100\" x2=\"55\" y2=\"85\"/><line x1=\"90\" y1=\"100\" x2=\"100\" y2=\"85\"/><circle cx=\"200\" cy=\"60\" r=\"8\"/><line x1=\"190\" y1=\"62\" x2=\"105\" y2=\"75\"/><polyline points=\"112.5,77.7 105,75 111.4,70.1\"/></g><text x=\"50\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さっとかがむ</text><text x=\"200\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かわす</text></svg>"
+  },
+  "etymology": "古英語 ducan(もぐる・身をかがめる)から(水鳥のカモもここから)→ さっと身をかがめる → (打撃を)よける → (質問・責任・仕事を)うまくかわす・逃げる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move your head or body down quickly to avoid being hit or seen; to avoid an unpleasant duty or question."
+    }
+  ],
+  "cautions": [
+    "名詞(カモ)は中学語だが、動詞の「さっとかがむ・かわす」が入試で狙われる",
+    "duck the question / responsibility(質問/責任をかわす)の比ゆ",
+    "dodge=体をひょいと横にかわす/duck=頭を下げてかわす/evade=ずるくうまく逃れる"
+  ],
+  "patterns": [
+    {
+      "form": "duck (down)",
+      "meaning": "さっとかがむ"
+    },
+    {
+      "form": "duck behind / under ~",
+      "meaning": "〜の陰/下にさっと隠れる"
+    },
+    {
+      "form": "duck the question",
+      "meaning": "質問をはぐらかす"
+    },
+    {
+      "form": "duck out of ~",
+      "meaning": "〜からこっそり抜け出す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "よける",
+      "en": "He ducked when the ball flew toward his head.",
+      "ja": "ボールが頭に飛んできたので、彼はさっとかがんだ。"
+    },
+    {
+      "source": "original",
+      "label": "隠れる",
+      "en": "She ducked behind a car to avoid being seen.",
+      "ja": "彼女は見られないよう車の陰に身をかがめた。"
+    },
+    {
+      "source": "original",
+      "label": "くぐる",
+      "en": "You have to duck under the low door.",
+      "ja": "低い戸口はかがんでくぐらないといけない。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "The minister ducked the reporter's question.",
+      "ja": "大臣は記者の質問をはぐらかした。"
+    },
+    {
+      "source": "original",
+      "label": "責任",
+      "en": "You can't duck your responsibilities forever.",
+      "ja": "いつまでも責任から逃げてはいられない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The boxer ducked the punch, then dodged to the side.",
+      "ja": "ボクサーはパンチを頭を下げてかわし、それから横にかわした。"
+    }
+  ],
+  "check_points": [
+    "duck が動詞で「さっとかがむ・かわす」だとわかるか",
+    "duck the question の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞 duck(かがむ・はぐらかす)が多義語問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4483
+    }
+  ]
+}

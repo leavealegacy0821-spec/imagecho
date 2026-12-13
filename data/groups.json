@@ -614,7 +614,7 @@
     },
     {
       "title": "使い分け:妨げる・防ぐ",
-      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語) ／ foil=たくらみを直前でつぶす ／ hindrance=足を引っぱるじゃまもの(名詞) ／ stymie=まっすぐ行く道の前に障害が置かれ、もうどうにもできない(be stymied by A) ／ encumber=重い荷物を背負わせて身動きをにぶらせる(be encumbered with A) ／ shackle=手首・足首を鎖でつないで自由を奪う(the shackles of A) ／ fetter=足に輪をはめて歩みそのものを縛る(unfettered=しばられない)",
+      "note": "prevent=前に立ちはだかって起こらせない ／ hinder=じゃまして遅らせる ／ inhibit=内側から抑えて妨げる ／ deter=恐れさせて思いとどまらせる ／ discourage=やる気をくじく ／ restrain=手綱を引いて抑える ／ obstruct=前に置いてふさぐ ／ impede=足かせのように進行を重くする ／ hamper=重荷がからんで動きをにぶらせる ／ thwart=横から立ちはだかって計画を途中でつぶす ／ curb=ブレーキをかけて行きすぎないよう抑える ／ forestall=相手が来る前に先回りして立ちふさがる(先手を打つ) ／ preclude=前もって扉を閉めて、起こる余地そのものをなくす(preclude A from doing。物が主語) ／ foil=たくらみを直前でつぶす ／ hindrance=足を引っぱるじゃまもの(名詞) ／ stymie=まっすぐ行く道の前に障害が置かれ、もうどうにもできない(be stymied by A) ／ encumber=重い荷物を背負わせて身動きをにぶらせる(be encumbered with A) ／ shackle=手首・足首を鎖でつないで自由を奪う(the shackles of A) ／ fetter=足に輪をはめて歩みそのものを縛る(unfettered=しばられない) ／ preempt=相手が動く前に先回りしてその手をつぶす(preemptive=先制の) ／ obviate=障害を前もって取りのけて必要そのものをなくす(obviate the need for ~)",
       "words": [
         "prevent",
         "hinder",
@@ -635,7 +635,9 @@
         "stymie",
         "encumber",
         "shackle",
-        "fetter"
+        "fetter",
+        "preempt",
+        "obviate"
       ]
     },
     {
@@ -2021,7 +2023,7 @@
     },
     {
       "title": "使い分け:避ける・逃れる",
-      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない ／ shirk=やるべき仕事・責任から怠けてこそこそ逃げる ／ skirt=中に入らずふちに沿ってぐるりと回る(skirt the issue=核心を避ける)",
+      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない ／ shirk=やるべき仕事・責任から怠けてこそこそ逃げる ／ skirt=中に入らずふちに沿ってぐるりと回る(skirt the issue=核心を避ける) ／ duck=さっと頭を下げてかわす(duck the question=質問をはぐらかす)",
       "words": [
         "avoid",
         "escape",
@@ -2038,7 +2040,8 @@
         "sidestep",
         "eschew",
         "shirk",
-        "skirt"
+        "skirt",
+        "duck"
       ]
     },
     {
@@ -3020,7 +3023,7 @@
     },
     {
       "title": "使い分け:なぐさめる・静める",
-      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる ／ solace=深い悲しみの中で心の支えになるなぐさめ(名詞中心。find solace in A) ／ reassure=不安な人に「大丈夫」と言って安心させる(reassure A that SV) ／ conciliate=歩み寄り・譲歩で対立をといてなだめる(conciliatory=融和的な) ／ propitiate=供え物で神や強い者の怒りを静める(propitious=幸先のよい) ／ humor=怒っていなくても、相手の気分に話を合わせておく(just humor me)",
+      "note": "comfort=そばで支えてほっと楽にする ／ console=大きな悲しみに寄り添ってなぐさめる ／ soothe=高ぶった気持ち・痛みをそっと静める ／ relieve=重荷を取り除いて楽にする ／ relax=張りつめたものをゆるめてほっとする ／ appease=要求をのんで怒りをしずめる ／ placate=ことばや配慮で怒りをなだめる ／ pacify=荒れたもの(泣く子・暴動)を平和な状態にもどす ／ mollify=かたくなった怒りをもみほぐして人をなだめる ／ assuage=不安・罪悪感・渇きそのものを甘くやわらげる(人は目的語にしない) ／ allay=波立つ不安・疑いを押さえて静める(allay fears / concerns。目的語は心配・疑い) ／ lull=子守歌のように静かにさせる・油断させる ／ solace=深い悲しみの中で心の支えになるなぐさめ(名詞中心。find solace in A) ／ reassure=不安な人に「大丈夫」と言って安心させる(reassure A that SV) ／ conciliate=歩み寄り・譲歩で対立をといてなだめる(conciliatory=融和的な) ／ propitiate=供え物で神や強い者の怒りを静める(propitious=幸先のよい) ／ humor=怒っていなくても、相手の気分に話を合わせておく(just humor me) ／ sedate=腰をすえて落ち着いた/薬で鎮静させる(at a sedate pace)",
       "words": [
         "comfort",
         "console",
@@ -3038,7 +3041,8 @@
         "reassure",
         "conciliate",
         "propitiate",
-        "humor"
+        "humor",
+        "sedate"
       ]
     },
     {
@@ -6049,7 +6053,7 @@
     },
     {
       "title": "使い分け:燃える・火を消す",
-      "note": "burn=火がついて燃えながら形が減っていく ／ flame=ゆらゆら立ちのぼる目に見える炎 ／ ignite=最初の火をつけて燃え始めさせる(論争に火をつける) ／ spark=パッと飛ぶ小さな火花(大きなことのきっかけ) ／ smoke=燃えたあとにもくもく立ちのぼる煙 ／ extinguish=燃えている火を押さえこんで消す(=put out) ／ kindle=小さな火をつけて燃え上がらせる(興味も) ／ smolder=炎を上げずに煙を出してじわじわくすぶる(怒り・対立も) ／ quench=水で火やのどのかわきをしずめきる(quench one’s thirst) ／ douse=水をざぶっと浴びせて一気に火を消す(douse A with B) ／ scorch=強い熱で表面を茶色くこがす(scorching=焼けつくように暑い) ／ singe=炎がかすめて毛や端だけちりっと焼く ／ scald=熱い湯・湯気で肌をやけどさせる(火なら burn) ／ sizzle=熱い油の上でジューッと音を立てて焼ける ／ char=表面が黒い炭になるまで焼きこがす(charred=黒こげの)",
+      "note": "burn=火がついて燃えながら形が減っていく ／ flame=ゆらゆら立ちのぼる目に見える炎 ／ ignite=最初の火をつけて燃え始めさせる(論争に火をつける) ／ spark=パッと飛ぶ小さな火花(大きなことのきっかけ) ／ smoke=燃えたあとにもくもく立ちのぼる煙 ／ extinguish=燃えている火を押さえこんで消す(=put out) ／ kindle=小さな火をつけて燃え上がらせる(興味も) ／ smolder=炎を上げずに煙を出してじわじわくすぶる(怒り・対立も) ／ quench=水で火やのどのかわきをしずめきる(quench one’s thirst) ／ douse=水をざぶっと浴びせて一気に火を消す(douse A with B) ／ scorch=強い熱で表面を茶色くこがす(scorching=焼けつくように暑い) ／ singe=炎がかすめて毛や端だけちりっと焼く ／ scald=熱い湯・湯気で肌をやけどさせる(火なら burn) ／ sizzle=熱い油の上でジューッと音を立てて焼ける ／ char=表面が黒い炭になるまで焼きこがす(charred=黒こげの) ／ stoke=燃えている火に燃料をくべてさらに強くする(stoke fears=恐怖をあおる) ／ rekindle=消えかけた火にもう一度火をともす(rekindle interest=関心をよみがえらせる) ／ snuff=ろうそくの小さな炎をつまんで消す(snuff out hope=希望を消し去る)",
       "words": [
         "burn",
         "flame",
@@ -6065,7 +6069,10 @@
         "singe",
         "scald",
         "sizzle",
-        "char"
+        "char",
+        "stoke",
+        "rekindle",
+        "snuff"
       ]
     },
     {
@@ -6212,6 +6219,17 @@
         "usurp",
         "capsize"
       ]
+    },
+    {
+      "title": "使い分け:ひっくり返す",
+      "words": [
+        "reverse",
+        "overturn",
+        "flip",
+        "invert",
+        "upend"
+      ],
+      "note": "reverse=向き・流れ・決定を逆に戻す ／ overturn=倒して上下を返す・判決をくつがえす ／ flip=指先でぱっとはじいてくるっと裏返す ／ invert=上下・順序をそっくり入れかえる(inversion=倒置) ／ upend=寝ていたものの端を上げて逆さにする・秩序を根底からくつがえす"
     },
     {
       "title": "使い分け:反乱・暴動",

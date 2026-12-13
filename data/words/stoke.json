@@ -1,0 +1,93 @@
+{
+  "word": "stoke",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/stoʊk/",
+  "core_image": {
+    "text": "燃えている火に、燃料をくべてさらに強くする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M60 140 L60 95 L180 95 L180 140\"/><path d=\"M95 95 q-5 -25 10 -40 q0 20 12 10 q10 -15 3 -35 q25 20 18 45 q10 -5 8 -20 q15 20 0 40\"/><rect x=\"150\" y=\"112\" width=\"40\" height=\"12\"/><line x1=\"222\" y1=\"118\" x2=\"194\" y2=\"118\"/><polyline points=\"201,121.8 194,118 201,114.2\"/></g><text x=\"40\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くべる</text><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もっと強く</text></svg>"
+  },
+  "etymology": "オランダ語 stoken(火をつつく・燃料をくべる)から → 炉に燃料をくべて火を強くする → (怒り・不安・うわさなどを)あおる・かき立てる → stoke up(火・感情をさらにかき立てる)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to add fuel to a fire to keep it burning strongly; to encourage a bad feeling or situation to grow stronger."
+    }
+  ],
+  "cautions": [
+    "すでにある火(感情)をさらに強くする語。ゼロから火をつけるのは ignite / kindle",
+    "比ゆ:stoke fears / anger / tensions(恐怖・怒り・緊張をあおる)の形で長文によく出る",
+    "fuel もほぼ同じ比ゆで使う(fuel speculation)。stoke は「せっせとくべ続ける」感じ"
+  ],
+  "patterns": [
+    {
+      "form": "stoke the fire / furnace",
+      "meaning": "火/炉に燃料をくべる"
+    },
+    {
+      "form": "stoke (up) fears / anger",
+      "meaning": "恐怖/怒りをあおる"
+    },
+    {
+      "form": "stoke tensions",
+      "meaning": "緊張を高める"
+    },
+    {
+      "form": "stoke demand / inflation",
+      "meaning": "需要/インフレをあおる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "火",
+      "en": "He stoked the fire with more logs.",
+      "ja": "彼は薪をもっとくべて火を強くした。"
+    },
+    {
+      "source": "original",
+      "label": "恐怖",
+      "en": "The news reports stoked fears of a war.",
+      "ja": "その報道は戦争への恐怖をあおった。"
+    },
+    {
+      "source": "original",
+      "label": "怒り",
+      "en": "His careless words only stoked her anger.",
+      "ja": "彼の不用意な言葉は彼女の怒りをあおるだけだった。"
+    },
+    {
+      "source": "original",
+      "label": "緊張",
+      "en": "The new policy stoked tensions between the two countries.",
+      "ja": "新しい政策は両国間の緊張を高めた。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Low interest rates may stoke inflation.",
+      "ja": "低金利はインフレをあおるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A match ignites the fire; you have to stoke it to keep it going.",
+      "ja": "マッチは火をつけるが、燃やし続けるには燃料をくべなければならない。"
+    }
+  ],
+  "check_points": [
+    "stoke fears / anger が「あおる」だとわかるか",
+    "ignite(火をつける)とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "時事系の長文で stoke fears / tensions の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4478
+    }
+  ]
+}

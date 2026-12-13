@@ -1,0 +1,93 @@
+{
+  "word": "invert",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈvɜːrt/",
+  "core_image": {
+    "text": "上と下(前と後)をそっくり入れかえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,120 80,60 110,120\"/><line x1=\"120\" y1=\"90\" x2=\"150\" y2=\"90\"/><polyline points=\"143,86.2 150,90 143,93.8\"/><polygon points=\"160,60 220,60 190,120\"/></g><text x=\"80\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上下を</text><text x=\"190\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">逆さに</text></svg>"
+  },
+  "etymology": "in(〜の方へ)+ vert(向ける・回す)→ 向きをくるりと回す → 上下・順序・関係を逆にする → inverse(逆の)/inversion(倒置・逆転)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to turn something upside down or put it in the opposite order or position."
+    }
+  ],
+  "cautions": [
+    "文法用語 inversion(倒置)の動詞:Never have I seen ~ は主語と動詞が inverted(倒置)されている",
+    "in inverse proportion to ~(〜に反比例して)も入試頻出",
+    "reverse=向き・流れ・決定を逆に戻す/invert=上下・順序をそっくり入れかえる/flip=ぱっと裏返す"
+  ],
+  "patterns": [
+    {
+      "form": "invert A",
+      "meaning": "Aを逆さにする・逆にする"
+    },
+    {
+      "form": "inverted commas",
+      "meaning": "(英)引用符"
+    },
+    {
+      "form": "in inverse proportion to ~",
+      "meaning": "〜に反比例して"
+    },
+    {
+      "form": "subject-verb inversion",
+      "meaning": "主語と動詞の倒置"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "逆さ",
+      "en": "Invert the cake onto a plate to remove it from the pan.",
+      "ja": "型から外すにはケーキを皿の上に逆さにして。"
+    },
+    {
+      "source": "original",
+      "label": "光学",
+      "en": "The lens inverts the image, so it appears upside down.",
+      "ja": "レンズは像を逆さにするので、上下逆に見える。"
+    },
+    {
+      "source": "original",
+      "label": "順序",
+      "en": "If you invert the order of the words, the meaning changes.",
+      "ja": "語順を逆にすると意味が変わる。"
+    },
+    {
+      "source": "original",
+      "label": "倒置",
+      "en": "In \"Rarely does he complain,\" the subject and verb are inverted.",
+      "ja": "\"Rarely does he complain\" では主語と動詞が倒置されている。"
+    },
+    {
+      "source": "original",
+      "label": "関係",
+      "en": "The new rule inverted the usual relationship between teacher and student.",
+      "ja": "新しい規則は先生と生徒のいつもの関係を逆転させた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He reversed the car, then inverted the bottle to pour the last drop.",
+      "ja": "彼は車をバックさせ、最後の一滴を注ぐためにびんを逆さにした。"
+    }
+  ],
+  "check_points": [
+    "invert / inversion が「逆さ・倒置」だとわかるか",
+    "reverse とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文法の「倒置(inversion)」と in inverse proportion to が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4485
+    }
+  ]
+}

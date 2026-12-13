@@ -1,0 +1,88 @@
+{
+  "word": "obviate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɑːbvieɪt/",
+  "core_image": {
+    "text": "道の上の障害を前もって取りのけ、いらなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"80\" x2=\"25\" y2=\"100\"/><line x1=\"40\" y1=\"80\" x2=\"55\" y2=\"100\"/><rect x=\"100\" y=\"110\" width=\"40\" height=\"30\"/><line x1=\"120\" y1=\"105\" x2=\"170\" y2=\"60\"/><polyline points=\"162.2,61.8 170,60 167.3,67.5\"/><line x1=\"160\" y1=\"40\" x2=\"200\" y2=\"80\"/><line x1=\"200\" y1=\"40\" x2=\"160\" y2=\"80\"/></g><text x=\"190\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もういらない</text></svg>"
+  },
+  "etymology": "ob(向かって)+ via(道)→ 道で前に立ちはだかるものに向かって先に手を打つ → (必要・問題・危険を)前もって取りのぞく → obviate the need for ~(〜を不要にする)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove a need or difficulty so that it is no longer necessary."
+    }
+  ],
+  "cautions": [
+    "ほとんど obviate the need for ~(〜の必要をなくす)の形で出る",
+    "主語は物・方法が多い(The new system obviates ~)。人が「避ける」の意味ではない",
+    "eliminate=取りのぞく一般語/obviate=前もって手を打って「必要・問題」そのものを消す/preclude=可能性を閉ざす"
+  ],
+  "patterns": [
+    {
+      "form": "obviate the need for ~",
+      "meaning": "〜の必要をなくす"
+    },
+    {
+      "form": "obviate a problem / difficulty",
+      "meaning": "問題/困難を取りのぞく"
+    },
+    {
+      "form": "obviate the risk of ~",
+      "meaning": "〜の危険を除く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "必要",
+      "en": "The new software obviates the need for paper forms.",
+      "ja": "新しいソフトで紙の書類が不要になる。"
+    },
+    {
+      "source": "original",
+      "label": "手術",
+      "en": "Early treatment can obviate the need for surgery.",
+      "ja": "早期治療で手術が不要になることがある。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "A clear contract obviates many problems later.",
+      "ja": "明確な契約はのちの多くの問題を取りのぞく。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "Wearing a helmet obviates much of the risk.",
+      "ja": "ヘルメットをかぶればその危険の多くが除かれる。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "An online vote obviated the need to meet in person.",
+      "ja": "オンライン投票で直接会う必要がなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The bridge obviated the need for a ferry, but a storm can still preclude any crossing.",
+      "ja": "橋でフェリーは不要になったが、嵐になれば渡ること自体ができなくなる。"
+    }
+  ],
+  "check_points": [
+    "obviate the need for ~ を「〜を不要にする」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文・語彙問題で obviate the need の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4482
+    }
+  ]
+}
