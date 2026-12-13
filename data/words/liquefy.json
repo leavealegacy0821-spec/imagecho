@@ -1,0 +1,93 @@
+{
+  "word": "liquefy",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈlɪkwɪfaɪ/",
+  "core_image": {
+    "text": "かたい物や気体が、とろりと流れる液体に変わる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"90\" width=\"50\" height=\"50\"/><line x1=\"95\" y1=\"115\" x2=\"140\" y2=\"115\"/><polyline points=\"133,111.2 140,115 133,118.8\"/><path d=\"M185 105 Q193 118 185 124 Q177 118 185 105\"/><ellipse cx=\"185\" cy=\"136\" rx=\"35\" ry=\"4\"/></g><text x=\"55\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">固体</text><text x=\"185\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">液体に</text></svg>"
+  },
+  "etymology": "liqu(流れる:liquid と同じ根)+ -efy(〜にする・なる)→ 液体にする・液体になる → (地盤が)液状化する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to become liquid, or to make something liquid."
+    }
+  ],
+  "cautions": [
+    "つづりは liquefy(liquify ではない)。名詞は liquefaction(液状化)",
+    "地震の長文で soil liquefaction(地盤の液状化)が出る",
+    "melt=熱で固体がとける/liquefy=熱に限らず、圧力・振動などでも液体の状態に変わる(気体→液体も)"
+  ],
+  "patterns": [
+    {
+      "form": "A liquefy / liquefies",
+      "meaning": "Aが液体になる"
+    },
+    {
+      "form": "liquefy A",
+      "meaning": "Aを液体にする"
+    },
+    {
+      "form": "liquefied natural gas (LNG)",
+      "meaning": "液化天然ガス"
+    },
+    {
+      "form": "soil liquefaction",
+      "meaning": "地盤の液状化"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "気体",
+      "en": "Natural gas is liquefied for transport by ship.",
+      "ja": "天然ガスは船で運ぶために液化される。"
+    },
+    {
+      "source": "original",
+      "label": "地震",
+      "en": "During the earthquake, the sandy ground liquefied.",
+      "ja": "地震の間に砂の地面が液状化した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Liquefaction caused many houses to sink.",
+      "ja": "液状化で多くの家が沈んだ。"
+    },
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "Blend the fruit until it is completely liquefied.",
+      "ja": "果物が完全に液状になるまでミキサーにかけなさい。"
+    },
+    {
+      "source": "original",
+      "label": "熱",
+      "en": "The rock liquefies at extremely high temperatures.",
+      "ja": "その岩は非常に高い温度で液体になる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Ice melts in the sun, but this gas must be cooled and pressed to liquefy.",
+      "ja": "氷は日なたでとけるが、この気体は冷やして圧縮しないと液体にならない。"
+    }
+  ],
+  "check_points": [
+    "liquefy のつづりを書けるか",
+    "soil liquefaction を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "地震・エネルギーの長文で liquefaction(液状化)として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4537
+    }
+  ]
+}

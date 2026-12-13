@@ -1,0 +1,89 @@
+{
+  "word": "coagulate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/koʊˈæɡjuleɪt/",
+  "core_image": {
+    "text": "液体の中にちらばった粒が寄り集まって、ひとつの塊に固まる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"50\" r=\"4\"/><circle cx=\"30\" cy=\"90\" r=\"4\"/><circle cx=\"45\" cy=\"125\" r=\"4\"/><line x1=\"50\" y1=\"55\" x2=\"112\" y2=\"78\"/><polyline points=\"106.8,72 112,78 104.1,79.2\"/><line x1=\"40\" y1=\"90\" x2=\"110\" y2=\"90\"/><polyline points=\"103,86.2 110,90 103,93.8\"/><line x1=\"52\" y1=\"120\" x2=\"112\" y2=\"102\"/><polyline points=\"104.2,100.3 112,102 106.4,107.7\"/><ellipse cx=\"140\" cy=\"90\" rx=\"22\" ry=\"18\"/></g><text x=\"195\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">寄り集まる</text><text x=\"140\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">凝固</text></svg>"
+  },
+  "etymology": "co(いっしょに)+ ag(追う・動かす)→ いっしょに追い集める → (液体の中の成分が)寄り集まる → 凝固する・固まる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a liquid, especially blood) to change to a solid or semi-solid state."
+    }
+  ],
+  "cautions": [
+    "理科・医学の文章で使うかたい語。日常語では clot / thicken",
+    "名詞は coagulation(凝固)",
+    "congeal=冷えて固まる/coagulate=熱・薬品・反応で成分が寄り集まって凝固する(卵白が熱で固まる など)"
+  ],
+  "patterns": [
+    {
+      "form": "A coagulate(s)",
+      "meaning": "Aが凝固する"
+    },
+    {
+      "form": "coagulate A",
+      "meaning": "Aを凝固させる"
+    },
+    {
+      "form": "blood coagulation",
+      "meaning": "血液の凝固"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "卵",
+      "en": "Egg whites coagulate when they are heated.",
+      "ja": "卵白は熱すると固まる。"
+    },
+    {
+      "source": "original",
+      "label": "血",
+      "en": "Vitamin K helps blood to coagulate.",
+      "ja": "ビタミンKは血が固まるのを助ける。"
+    },
+    {
+      "source": "original",
+      "label": "他動詞",
+      "en": "Acid coagulates the proteins in milk.",
+      "ja": "酸は牛乳の中のたんぱく質を凝固させる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Some snake venom prevents blood coagulation.",
+      "ja": "ヘビの毒の中には血液の凝固を妨げるものがある。"
+    },
+    {
+      "source": "original",
+      "label": "豆腐",
+      "en": "Tofu is made by coagulating soy milk.",
+      "ja": "豆腐は豆乳を凝固させて作られる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The fat congealed as it cooled, while the egg coagulated in the heat.",
+      "ja": "脂は冷えて固まり、一方で卵は熱で凝固した。"
+    }
+  ],
+  "check_points": [
+    "名詞形 coagulation を言えるか",
+    "congeal とのちがい(冷えて/熱や反応で)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理系の長文(医学・食品)で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4534
+    }
+  ]
+}
