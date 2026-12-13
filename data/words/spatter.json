@@ -1,0 +1,99 @@
+{
+  "word": "spatter",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈspætər/",
+  "core_image": {
+    "text": "しずくが細かく飛び散って、点々とかかる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M40 100 L70 130 L110 130 L140 100\"/><path d=\"M50 100 Q90 85 130 100\"/><circle cx=\"150\" cy=\"60\" r=\"3\"/><circle cx=\"175\" cy=\"45\" r=\"3\"/><circle cx=\"190\" cy=\"75\" r=\"3\"/><circle cx=\"165\" cy=\"85\" r=\"3\"/><circle cx=\"205\" cy=\"55\" r=\"3\"/><line x1=\"120\" y1=\"90\" x2=\"155\" y2=\"70\"/><polyline points=\"147,70.2 155,70 150.8,76.8\"/></g><text x=\"180\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">点々と</text><text x=\"90\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">飛び散る</text></svg>"
+  },
+  "etymology": "spat-(ぱっと散る音・擬音的)+ -er(くり返し)→ 細かいしずくが何度も飛び散る → (泥・油・血・ペンキが)点々とかかる/(雨が)ぱらぱら当たる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cover something with small drops of liquid; (of liquid) to fall in small drops."
+    },
+    {
+      "pos": "名詞",
+      "text": "a number of small drops of liquid."
+    }
+  ],
+  "cautions": [
+    "spatter A with B / spatter B on A=A に B を点々とはねかける(受け身 be spattered with mud が多い)",
+    "splash=ばしゃっと大量にはね散らす/spatter=細かいしずくが点々と散る",
+    "splatter=もっと大粒でべちゃっと散る(ほぼ同じ意味で使われることも)",
+    "sprinkle=意図してぱらぱらまく/spatter=はねて飛び散ってかかる(意図しないことが多い)"
+  ],
+  "patterns": [
+    {
+      "form": "be spattered with A",
+      "meaning": "A が点々とかかっている"
+    },
+    {
+      "form": "spatter A with B",
+      "meaning": "A に B をはねかける"
+    },
+    {
+      "form": "spatter on A",
+      "meaning": "A にぱらぱら当たる"
+    },
+    {
+      "form": "a spatter of A",
+      "meaning": "点々とした A"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "泥",
+      "en": "His trousers were spattered with mud.",
+      "ja": "彼のズボンには泥が点々とはねていた。"
+    },
+    {
+      "source": "original",
+      "label": "油",
+      "en": "Hot oil spattered from the pan onto the stove.",
+      "ja": "熱い油がフライパンからコンロに飛び散った。"
+    },
+    {
+      "source": "original",
+      "label": "雨",
+      "en": "Rain began to spatter against the window.",
+      "ja": "雨が窓にぱらぱらと当たり始めた。"
+    },
+    {
+      "source": "original",
+      "label": "ペンキ",
+      "en": "The floor was spattered with paint after we finished.",
+      "ja": "作業が終わると、床にはペンキが点々と飛んでいた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "There was a spatter of blood on his shirt.",
+      "ja": "彼のシャツには血が点々とついていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The bus splashed water all over us, but only a few drops spattered my bag.",
+      "ja": "バスは私たちに水をばしゃっとはねかけたが、かばんには数滴が点々とかかっただけだった。"
+    }
+  ],
+  "check_points": [
+    "be spattered with A の形がわかるか",
+    "splash とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で be spattered with mud / blood が出る。splash との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4445
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "bleach",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/bliːtʃ/",
+  "core_image": {
+    "text": "色をぬき取って、白っぽく変える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"60\" width=\"50\" height=\"60\"/><line x1=\"40\" y1=\"75\" x2=\"90\" y2=\"75\"/><line x1=\"40\" y1=\"90\" x2=\"90\" y2=\"90\"/><line x1=\"40\" y1=\"105\" x2=\"90\" y2=\"105\"/><rect x=\"150\" y=\"60\" width=\"50\" height=\"60\"/><line x1=\"100\" y1=\"90\" x2=\"140\" y2=\"90\"/><polyline points=\"133,86.2 140,90 133,93.8\"/><circle cx=\"120\" cy=\"40\" r=\"12\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"24\"/><line x1=\"140\" y1=\"40\" x2=\"136\" y2=\"40\"/><line x1=\"100\" y1=\"40\" x2=\"104\" y2=\"40\"/></g><text x=\"65\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">色つき</text><text x=\"175\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">白くなる</text></svg>"
+  },
+  "etymology": "古英語 blǣcan(白くする)、bleak(色のない・寒々しい)と同じ根 → 色をぬいて白くする → (日光で)色あせさせる/漂白剤",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something white or lighter in color, using chemicals or sunlight."
+    },
+    {
+      "pos": "名詞",
+      "text": "a strong chemical used to make things white or to clean them."
+    }
+  ],
+  "cautions": [
+    "dye=色をしみこませる/bleach=色をぬき取る(反対の動き)",
+    "be bleached by the sun=日に焼けて色あせる(fade は「しだいに薄れる」一般語)",
+    "coral bleaching=サンゴの白化(環境問題の長文で頻出)",
+    "名詞 bleach は「漂白剤」(不可算)"
+  ],
+  "patterns": [
+    {
+      "form": "bleach A",
+      "meaning": "A を漂白する・脱色する"
+    },
+    {
+      "form": "be bleached by the sun",
+      "meaning": "日に焼けて色あせる"
+    },
+    {
+      "form": "coral bleaching",
+      "meaning": "サンゴの白化"
+    },
+    {
+      "form": "bleach one's hair",
+      "meaning": "髪を脱色する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "漂白",
+      "en": "She bleached the white towels to remove the stains.",
+      "ja": "彼女はしみを取るために白いタオルを漂白した。"
+    },
+    {
+      "source": "original",
+      "label": "日光",
+      "en": "The old curtains had been bleached by the sun.",
+      "ja": "その古いカーテンは日に焼けて色あせていた。"
+    },
+    {
+      "source": "original",
+      "label": "サンゴ",
+      "en": "Rising sea temperatures are causing coral bleaching.",
+      "ja": "海水温の上昇がサンゴの白化を引き起こしている。"
+    },
+    {
+      "source": "original",
+      "label": "髪",
+      "en": "He bleached his hair before dyeing it blue.",
+      "ja": "彼は髪を青く染める前に脱色した。"
+    },
+    {
+      "source": "original",
+      "label": "漂白剤",
+      "en": "Never mix bleach with other cleaning products.",
+      "ja": "漂白剤をほかの洗剤と混ぜてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The color didn't just fade; it was bleached out completely.",
+      "ja": "色はただ薄れたのではなく、すっかりぬけてしまった。"
+    }
+  ],
+  "check_points": [
+    "dye との対比がわかるか",
+    "coral bleaching の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境の長文で coral bleaching が頻出。be bleached by the sun も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4442
+    }
+  ]
+}

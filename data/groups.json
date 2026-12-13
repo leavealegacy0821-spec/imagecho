@@ -170,7 +170,7 @@
     },
     {
       "title": "使い分け:隠す",
-      "note": "conceal=意図して見えないようにする ／ disguise=別の姿に見せかける ／ withhold=渡さず手元に止める ／ suppress=力で押さえ込む ／ hide=物かげに入れて見えなくする(日常語・隠れる も) ／ veil=うすい布をかけてぼんやりとしか見せない ／ mask=本当の顔に別の顔をかぶせて目立たなくする ／ camouflage=まわりの色や形に溶けこませる ／ shroud=霧や布ですっぽり包んでまったく見せない ／ cloak=鐘の形のマントでまるごと覆って正体を隠す(under the cloak of darkness)",
+      "note": "conceal=意図して見えないようにする ／ disguise=別の姿に見せかける ／ withhold=渡さず手元に止める ／ suppress=力で押さえ込む ／ hide=物かげに入れて見えなくする(日常語・隠れる も) ／ veil=うすい布をかけてぼんやりとしか見せない ／ mask=本当の顔に別の顔をかぶせて目立たなくする ／ camouflage=まわりの色や形に溶けこませる ／ shroud=霧や布ですっぽり包んでまったく見せない ／ cloak=鐘の形のマントでまるごと覆って正体を隠す(under the cloak of darkness) ／ stash=あとで使う物を秘密の場所にこっそりしまいこむ",
       "words": [
         "conceal",
         "disguise",
@@ -181,7 +181,8 @@
         "mask",
         "camouflage",
         "shroud",
-        "cloak"
+        "cloak",
+        "stash"
       ]
     },
     {
@@ -1772,7 +1773,7 @@
     },
     {
       "title": "使い分け:奪う・盗む",
-      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作)",
+      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作) ／ swipe=すきを見てさっとくすねる(口語)",
       "words": [
         "steal",
         "rob",
@@ -1793,7 +1794,8 @@
         "commandeer",
         "annex",
         "pillage",
-        "ransom"
+        "ransom",
+        "swipe"
       ]
     },
     {
@@ -1993,7 +1995,7 @@
     },
     {
       "title": "使い分け:捕まえる・つかむ",
-      "note": "catch=動くものをとらえる ／ capture=逃げるものを捕らえる ／ seize=急にぐいとつかむ ／ grasp=しっかりにぎる・理解する ／ grip=強くにぎりしめる ／ arrest=逮捕する ／ grab=手をのばしてぱっとつかむ ／ snatch=人の手からすきをついてひったくる ／ trap=入ったら出られない仕掛けでとらえる・閉じこめる ／ snare=輪なわで足をしめてからめとる ／ bait=えさをぶら下げておびき寄せる(えさ・おとり) ／ ambush=やぶに隠れて待ち、通る相手をおそう ／ ensnare=輪なわの中に入れてからめとる(be ensnared in A=巻きこまれる) ／ entrap=わなの中へおびき入れて出られなくする(entrap A into doing=だまして〜させる)",
+      "note": "catch=動くものをとらえる ／ capture=逃げるものを捕らえる ／ seize=急にぐいとつかむ ／ grasp=しっかりにぎる・理解する ／ grip=強くにぎりしめる ／ arrest=逮捕する ／ grab=手をのばしてぱっとつかむ ／ snatch=人の手からすきをついてひったくる ／ trap=入ったら出られない仕掛けでとらえる・閉じこめる ／ snare=輪なわで足をしめてからめとる ／ bait=えさをぶら下げておびき寄せる(えさ・おとり) ／ ambush=やぶに隠れて待ち、通る相手をおそう ／ ensnare=輪なわの中に入れてからめとる(be ensnared in A=巻きこまれる) ／ entrap=わなの中へおびき入れて出られなくする(entrap A into doing=だまして〜させる) ／ pluck=指先でつまんでぷつっと引き抜く",
       "words": [
         "catch",
         "capture",
@@ -2008,7 +2010,8 @@
         "bait",
         "ambush",
         "ensnare",
-        "entrap"
+        "entrap",
+        "pluck"
       ]
     },
     {
@@ -3630,7 +3633,7 @@
     },
     {
       "title": "使い分け:よごす・むだにする",
-      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす ／ adulterate=安いまぜものをわざと入れて質を落とす(adulterate A with B) ／ corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる ／ sully=きれいな名前・評判にしみをつけてけがす ／ blot=紙にぽたりと落ちたインクのしみ・経歴の汚点(blot out=さえぎる・消し去る)",
+      "note": "pollution=きれいなものをけがす汚染(不可算) ／ contaminate=触れて混ざりこみ中までよごす ／ waste=役立てずむだに捨てる・廃棄物 ／ spoil=台無しにする ／ squander=大切なお金・機会を湯水のようにまき散らしてふいにする ／ stain=しみこんで落ちない跡を残す ／ smear=べたっと塗り広げる(中傷も) ／ tarnish=ぴかぴかの表面(評判)をくもらせる ／ taint=ほんの少し悪いものが混ざって全体(評判)が汚れる ／ pollute=空気・水・土など環境に広くよごれを流しこむ ／ smudge=こすれてぼやっとにじんだ汚れ ／ fritter=(fritter away)お金・時間を小さく少しずつこぼして、いつの間にかなくす ／ adulterate=安いまぜものをわざと入れて質を落とす(adulterate A with B) ／ corrupt=中から腐らせて、まっすぐなものを不正・堕落へゆがめる ／ sully=きれいな名前・評判にしみをつけてけがす ／ blot=紙にぽたりと落ちたインクのしみ・経歴の汚点(blot out=さえぎる・消し去る) ／ dab=ちょんちょんと軽く押し当てる ／ daub=べたべたと雑に塗りたくる",
       "words": [
         "pollution",
         "contaminate",
@@ -3647,7 +3650,9 @@
         "adulterate",
         "corrupt",
         "sully",
-        "blot"
+        "blot",
+        "dab",
+        "daub"
       ]
     },
     {
@@ -4279,7 +4284,7 @@
     },
     {
       "title": "使い分け:水の動き",
-      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける ／ inundate=波がどっと押し寄せて水浸しにする→手紙・注文が殺到する ／ swamp=沼のように沈ませる→仕事に忙殺される(be swamped with) ／ overflow=ふちを越えて外へあふれ出る ／ squirt=容器を押して細い口からピュッとわざと飛ばす ／ drown=水にのまれて息が絶える(おぼれ死ぬまで含む/drown out=かき消す) ／ dunk=手に持った食べ物などを液体にとぷんとひたす",
+      "note": "soak=液体にひたしてしみこませる ／ drip=しずくがぽたぽた落ちる ／ leak=すき間からもれ出る ／ splash=ばしゃっとはね散らす ／ flood=あふれて一面をのみこむ ／ immerse=すっぽりひたす・没頭させる ／ pour=容器を傾けてどっと注ぐ(わざと) ／ spill=うっかりふちからこぼす ／ flow=とぎれずなめらかに流れつづける ／ stream=細い流れ・次々と続く流れ ／ sprinkle=上からぱらぱら少しずつふりかける ／ trickle=細い筋でちょろちょろ少しずつ ／ seep=すき間からじわじわしみ通る ／ ooze=どろっと濃いものがにじみ出る ／ gush=一気にどっと大量にあふれ出る ／ spurt=小さな口から短く一瞬ぴゅっと吹き出す ／ drench=上から浴びせて頭から足までずぶぬれにする ／ saturate=これ以上入らない限界までしみこませる・満たす ／ moisten=少しだけしめらせる ／ submerge=水面の下へ沈めて見えなくする(水没) ／ spout=細い口から勢いよく噴き出す ／ spray=細かいしぶきにして勢いよく吹きつける ／ inundate=波がどっと押し寄せて水浸しにする→手紙・注文が殺到する ／ swamp=沼のように沈ませる→仕事に忙殺される(be swamped with) ／ overflow=ふちを越えて外へあふれ出る ／ squirt=容器を押して細い口からピュッとわざと飛ばす ／ drown=水にのまれて息が絶える(おぼれ死ぬまで含む/drown out=かき消す) ／ dunk=手に持った食べ物などを液体にとぷんとひたす ／ spatter=細かいしずくが点々と飛び散ってかかる",
       "words": [
         "soak",
         "drip",
@@ -4308,7 +4313,8 @@
         "overflow",
         "squirt",
         "drown",
-        "dunk"
+        "dunk",
+        "spatter"
       ]
     },
     {
@@ -4682,7 +4688,7 @@
     },
     {
       "title": "使い分け:明るい・暗い・色",
-      "note": "bright=光があふれて明るい(賢い) ／ brilliant=まぶしいほど・ずばぬけてすばらしい ／ vivid=生きているようにくっきりあざやか(記憶も) ／ pale=色がぬけて青白い・淡い ／ dim=光が弱くうす暗い・ぼんやり ／ dark=光がとどかずまっくら ／ gloomy=どんより暗く気分も重い ／ transparent=向こうまですけて見える ／ translucent=光は通すが向こうの形はぼやける半透明(transparent=透明 ⇔ opaque=不透明) ／ hue=赤・青…という色の種類そのもの(色相) ／ tint=白を混ぜたような淡い色をうすく重ねて染める(tinted glass) ／ tinge=白地に一滴、色や気分がほんのり混じる(a tinge of sadness) ／ nuance=雲の色のような、ごくわずかなちがい(形 nuanced=細やかな)",
+      "note": "bright=光があふれて明るい(賢い) ／ brilliant=まぶしいほど・ずばぬけてすばらしい ／ vivid=生きているようにくっきりあざやか(記憶も) ／ pale=色がぬけて青白い・淡い ／ dim=光が弱くうす暗い・ぼんやり ／ dark=光がとどかずまっくら ／ gloomy=どんより暗く気分も重い ／ transparent=向こうまですけて見える ／ translucent=光は通すが向こうの形はぼやける半透明(transparent=透明 ⇔ opaque=不透明) ／ hue=赤・青…という色の種類そのもの(色相) ／ tint=白を混ぜたような淡い色をうすく重ねて染める(tinted glass) ／ tinge=白地に一滴、色や気分がほんのり混じる(a tinge of sadness) ／ nuance=雲の色のような、ごくわずかなちがい(形 nuanced=細やかな) ／ dye=色の液をしみこませて染める ／ bleach=色をぬき取って白くする",
       "words": [
         "bright",
         "brilliant",
@@ -4696,7 +4702,9 @@
         "hue",
         "tint",
         "tinge",
-        "nuance"
+        "nuance",
+        "dye",
+        "bleach"
       ]
     },
     {
@@ -5513,7 +5521,7 @@
     },
     {
       "title": "使い分け:書く・描く・読む・歌う",
-      "note": "scribble=急いでなぐり書き・落書き ／ jot=忘れないようさっと短くメモ(jot down) ／ sketch=細かくせずざっとえがく下絵 ／ recite=覚えたものを声に出してすらすら(暗唱) ／ depict=絵筆で目に見えるように描き出す(場面・物) ／ portray=人の姿・性格を写し取って描く・役を演じる ／ narrate=起きたことを順を追って語って聞かせる",
+      "note": "scribble=急いでなぐり書き・落書き ／ jot=忘れないようさっと短くメモ(jot down) ／ sketch=細かくせずざっとえがく下絵 ／ recite=覚えたものを声に出してすらすら(暗唱) ／ depict=絵筆で目に見えるように描き出す(場面・物) ／ portray=人の姿・性格を写し取って描く・役を演じる ／ narrate=起きたことを順を追って語って聞かせる ／ scrawl=大きく乱れた字で書きなぐる ／ doodle=ぼんやりしながらいたずら書きする",
       "words": [
         "scribble",
         "jot",
@@ -5521,7 +5529,9 @@
         "recite",
         "depict",
         "portray",
-        "narrate"
+        "narrate",
+        "scrawl",
+        "doodle"
       ]
     },
     {

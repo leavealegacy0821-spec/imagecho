@@ -1,0 +1,103 @@
+{
+  "word": "swipe",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/swaɪp/",
+  "core_image": {
+    "text": "手や物を横にさっと払うように動かす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"75\" x2=\"100\" y2=\"70\"/><line x1=\"60\" y1=\"75\" x2=\"45\" y2=\"100\"/><rect x=\"120\" y=\"45\" width=\"50\" height=\"80\"/><circle cx=\"145\" cy=\"115\" r=\"4\"/><line x1=\"125\" y1=\"70\" x2=\"165\" y2=\"70\"/><polyline points=\"158,66.2 165,70 158,73.8\"/></g><text x=\"205\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さっと</text><text x=\"205\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">横に</text></svg>"
+  },
+  "etymology": "もとは「大きく振って打つ」→ 腕を横にさっと振る → (画面を)指でスワイプする/(カードを)機械に通す/打ちかかる/(人の物を)さっとかすめ取る/批判を浴びせる(take a swipe at)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move your finger across a screen; to pass a card through a machine; to hit at something with a swinging movement; (informal) to steal something quickly."
+    },
+    {
+      "pos": "名詞",
+      "text": "a swinging blow; a criticism."
+    }
+  ],
+  "cautions": [
+    "swipe a card=カードを読み取り機に通す/swipe left/right=(画面を)左右にスワイプする",
+    "口語で「さっと盗む・くすねる」:Someone swiped my bike.(steal の口語)",
+    "take a swipe at A=A を(言葉で)攻撃する・皮肉る",
+    "steal=こっそり盗む(一般語)/swipe=すきを見てさっとかすめ取る(口語)/snatch=ひったくる"
+  ],
+  "patterns": [
+    {
+      "form": "swipe a card",
+      "meaning": "カードを通す"
+    },
+    {
+      "form": "swipe left / right",
+      "meaning": "左右にスワイプする"
+    },
+    {
+      "form": "swipe at A",
+      "meaning": "A に打ちかかる"
+    },
+    {
+      "form": "take a swipe at A",
+      "meaning": "A を批判する・皮肉る"
+    },
+    {
+      "form": "swipe A from B",
+      "meaning": "B から A をくすねる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "画面",
+      "en": "Swipe up to unlock the screen.",
+      "ja": "画面を上にスワイプしてロックを解除してください。"
+    },
+    {
+      "source": "original",
+      "label": "カード",
+      "en": "You need to swipe your card at the gate.",
+      "ja": "門のところでカードを通す必要があります。"
+    },
+    {
+      "source": "original",
+      "label": "盗む",
+      "en": "Somebody swiped my umbrella while I was in the shop.",
+      "ja": "店にいる間に、誰かに傘をくすねられた。"
+    },
+    {
+      "source": "original",
+      "label": "打つ",
+      "en": "The cat swiped at the toy with its paw.",
+      "ja": "猫は前足でおもちゃにさっと手を出した。"
+    },
+    {
+      "source": "original",
+      "label": "批判",
+      "en": "In his speech, the mayor took a swipe at the newspapers.",
+      "ja": "演説の中で、市長は新聞を皮肉った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A thief snatched her bag, but her wallet had already been swiped earlier.",
+      "ja": "泥棒が彼女のかばんをひったくったが、財布はそれより前にすでにくすねられていた。"
+    }
+  ],
+  "check_points": [
+    "swipe a card の意味がわかるか",
+    "take a swipe at A の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話・長文で swipe a card / swipe the screen が出る。口語の「くすねる」も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4440
+    }
+  ]
+}

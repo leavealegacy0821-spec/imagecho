@@ -1,0 +1,99 @@
+{
+  "word": "stash",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/stæʃ/",
+  "core_image": {
+    "text": "あとで使う物を秘密の場所にこっそりしまいこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"75\" x2=\"95\" y2=\"100\"/><line x1=\"60\" y1=\"75\" x2=\"40\" y2=\"100\"/><rect x=\"130\" y=\"80\" width=\"80\" height=\"60\"/><line x1=\"130\" y1=\"95\" x2=\"210\" y2=\"95\"/><rect x=\"150\" y=\"105\" width=\"25\" height=\"18\"/><line x1=\"100\" y1=\"100\" x2=\"145\" y2=\"112\"/><polyline points=\"139.2,106.5 145,112 137.2,113.9\"/></g><text x=\"170\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">秘密の場所</text><text x=\"170\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とっておく</text></svg>"
+  },
+  "etymology": "語源ははっきりしない(18世紀の俗語)→ 秘密の場所に物をしまう → (お金・食べ物を)ためこんで隠しておく/名詞:隠し場所・隠しておいた物",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to store something in a safe or secret place, especially to use later."
+    },
+    {
+      "pos": "名詞",
+      "text": "a secret supply of something, or the place where it is hidden."
+    }
+  ],
+  "cautions": [
+    "stash A away / stash A in B(A を B にしまいこむ)の形。away がつくと「とっておく」感じが強い",
+    "hide=見つからないようにする(人も物も)/stash=あとで使うためにこっそりためておく(物・お金)",
+    "hoard=(必要以上に)ためこむ、に近いが、stash は量よりも「隠し場所にしまう」点が中心",
+    "名詞 a stash of A=隠しておいた A のたくわえ(a stash of cash / candy)"
+  ],
+  "patterns": [
+    {
+      "form": "stash A away",
+      "meaning": "A をしまいこむ・とっておく"
+    },
+    {
+      "form": "stash A in B",
+      "meaning": "A を B に隠しておく"
+    },
+    {
+      "form": "a stash of A",
+      "meaning": "隠しておいた A のたくわえ"
+    },
+    {
+      "form": "secret stash",
+      "meaning": "秘密の隠し場所・へそくり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "しまう",
+      "en": "She stashed the letters in a box under her bed.",
+      "ja": "彼女はその手紙をベッドの下の箱にしまいこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "とっておく",
+      "en": "He has stashed away some money for emergencies.",
+      "ja": "彼は緊急時のためにいくらかお金をとってある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The children found a stash of chocolate in the kitchen.",
+      "ja": "子どもたちは台所で隠してあったチョコレートを見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "急いで",
+      "en": "I quickly stashed my phone in my pocket when the teacher came in.",
+      "ja": "先生が入ってきたので、私は急いで携帯をポケットにしまった。"
+    },
+    {
+      "source": "original",
+      "label": "へそくり",
+      "en": "My grandmother kept a secret stash of cash in an old tin.",
+      "ja": "祖母は古い缶にへそくりを隠していた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He didn't hide the food from us; he just stashed it for the trip.",
+      "ja": "彼は私たちから食べ物を隠したのではなく、旅行用にしまっておいただけだ。"
+    }
+  ],
+  "check_points": [
+    "stash A away の形がわかるか",
+    "hide とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・会話で stash away(しまっておく)が出る。hide / store の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4438
+    }
+  ]
+}
