@@ -1,0 +1,98 @@
+{
+  "word": "recount",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/rɪˈkaʊnt/",
+  "core_image": {
+    "text": "起きたことを一つずつ数え上げるように語る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"35\" y2=\"100\"/><line x1=\"50\" y1=\"80\" x2=\"72\" y2=\"66\"/><rect x=\"95\" y=\"50\" width=\"30\" height=\"24\"/><rect x=\"140\" y=\"50\" width=\"30\" height=\"24\"/><rect x=\"185\" y=\"50\" width=\"30\" height=\"24\"/><line x1=\"127\" y1=\"62\" x2=\"138\" y2=\"62\"/><polyline points=\"131,58.2 138,62 131,65.8\"/><line x1=\"172\" y1=\"62\" x2=\"183\" y2=\"62\"/><polyline points=\"176,58.2 183,62 176,65.8\"/></g><text x=\"155\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一つずつ語る</text></svg>"
+  },
+  "etymology": "re(ふたたび)+ count(数える)→ 出来事を一つずつ数え上げる → 順を追ってくわしく語る/(票などを)数え直す(この意味では re-count と書くことも。名詞 recount=数え直し)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to tell someone about something that happened, especially in detail; to count something again."
+    },
+    {
+      "pos": "名詞",
+      "text": "a second count of votes."
+    }
+  ],
+  "cautions": [
+    "「数え直す」より「(体験を)くわしく語る」の意味が長文でよく出る",
+    "recount + 物(経験・話)/recount how ~(どう〜したかを語る)。tell のように人を目的語に直接とらない(recount him × → recount the story to him)",
+    "narrate=物語として順に語って聞かせる/recount=自分が見聞きしたことを一つずつ思い出して語る"
+  ],
+  "patterns": [
+    {
+      "form": "recount one's experience(s)",
+      "meaning": "体験を語る"
+    },
+    {
+      "form": "recount A to B",
+      "meaning": "AをBに語る"
+    },
+    {
+      "form": "recount how / what ~",
+      "meaning": "どう/何を〜したかを語る"
+    },
+    {
+      "form": "demand a recount",
+      "meaning": "(票の)数え直しを要求する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "体験",
+      "en": "The old soldier recounted his experiences in the war.",
+      "ja": "その老兵は戦争での体験を語った。"
+    },
+    {
+      "source": "original",
+      "label": "A to B",
+      "en": "She recounted the whole story to the police.",
+      "ja": "彼女は一部始終を警察に話した。"
+    },
+    {
+      "source": "original",
+      "label": "how",
+      "en": "He recounted how he had escaped from the fire.",
+      "ja": "彼は火事からどうやって逃げたかを語った。"
+    },
+    {
+      "source": "original",
+      "label": "本",
+      "en": "The book recounts the life of a famous scientist.",
+      "ja": "その本はある有名な科学者の生涯を描いている。"
+    },
+    {
+      "source": "original",
+      "label": "数え直し",
+      "en": "The close election led to a recount of the votes.",
+      "ja": "接戦の選挙だったので票の数え直しになった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The narrator tells a fairy tale, while a witness recounts what really happened.",
+      "ja": "語り手はおとぎ話を語り、目撃者は実際に起きたことを一つずつ語る。"
+    }
+  ],
+  "check_points": [
+    "recount が「くわしく語る」だとわかるか",
+    "recount A to B の型がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で recount one's experience(s)(体験を語る)の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4476
+    }
+  ]
+}

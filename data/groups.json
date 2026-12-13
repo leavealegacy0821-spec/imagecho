@@ -992,12 +992,13 @@
     },
     {
       "title": "使い分け:解放する",
-      "note": "release=持っていた・閉じこめていたものを放す ／ liberate=支配やしばりを外して自由にする ／ emancipate=法・身分の上で権利を与えて自由にする ／ unleash=おさえていた強い力を一気に解き放つ",
+      "note": "release=持っていた・閉じこめていたものを放す ／ liberate=支配やしばりを外して自由にする ／ emancipate=法・身分の上で権利を与えて自由にする ／ unleash=おさえていた強い力を一気に解き放つ ／ extricate=からまったわな・困った状況から苦労して抜け出させる(extricate oneself from ~)",
       "words": [
         "release",
         "liberate",
         "emancipate",
-        "unleash"
+        "unleash",
+        "extricate"
       ]
     },
     {
@@ -4336,13 +4337,14 @@
     },
     {
       "title": "使い分け:こす・きれいにする",
-      "note": "filter=こし網を通して、通るものだけを通す(filter out=ふるい落とす) ／ purify=まじり物を取りのぞき、結果としてまっさらに清める ／ distill=熱してしずくだけを集め、エッセンスを取り出す(distill A into B=凝縮する) ／ refine=原料からむだを取って精製する・みがきあげる ／ sift=ふるいで細かいものをふるい分ける・くまなく調べる",
+      "note": "filter=こし網を通して、通るものだけを通す(filter out=ふるい落とす) ／ purify=まじり物を取りのぞき、結果としてまっさらに清める ／ distill=熱してしずくだけを集め、エッセンスを取り出す(distill A into B=凝縮する) ／ refine=原料からむだを取って精製する・みがきあげる ／ sift=ふるいで細かいものをふるい分ける・くまなく調べる ／ cleanse=よごれや罪を洗い流してまっさらに清める(cleanse A of B)",
       "words": [
         "filter",
         "purify",
         "distill",
         "refine",
-        "sift"
+        "sift",
+        "cleanse"
       ]
     },
     {
@@ -5553,7 +5555,7 @@
     },
     {
       "title": "使い分け:書く・描く・読む・歌う",
-      "note": "scribble=急いでなぐり書き・落書き ／ jot=忘れないようさっと短くメモ(jot down) ／ sketch=細かくせずざっとえがく下絵 ／ recite=覚えたものを声に出してすらすら(暗唱) ／ depict=絵筆で目に見えるように描き出す(場面・物) ／ portray=人の姿・性格を写し取って描く・役を演じる ／ narrate=起きたことを順を追って語って聞かせる ／ scrawl=大きく乱れた字で書きなぐる ／ doodle=ぼんやりしながらいたずら書きする",
+      "note": "scribble=急いでなぐり書き・落書き ／ jot=忘れないようさっと短くメモ(jot down) ／ sketch=細かくせずざっとえがく下絵 ／ recite=覚えたものを声に出してすらすら(暗唱) ／ depict=絵筆で目に見えるように描き出す(場面・物) ／ portray=人の姿・性格を写し取って描く・役を演じる ／ narrate=起きたことを順を追って語って聞かせる ／ scrawl=大きく乱れた字で書きなぐる ／ doodle=ぼんやりしながらいたずら書きする ／ recount=起きたことを一つずつ数え上げるように語る(体験を語る) ／ transcribe=声や記号を文字の形へそっくり書き写す(文字に起こす)",
       "words": [
         "scribble",
         "jot",
@@ -5563,7 +5565,9 @@
         "portray",
         "narrate",
         "scrawl",
-        "doodle"
+        "doodle",
+        "recount",
+        "transcribe"
       ]
     },
     {
@@ -6256,7 +6260,7 @@
     },
     {
       "title": "使い分け:植えつける・吹きこむ",
-      "note": "instill=一滴ずつ時間をかけて考えを心にしみこませる(instill A in B) ／ imbue=布を染めるように性質・気持ちが全体に染みこんでいる(be imbued with A) ／ infuse=中に注ぎこんで新しい力を全体に行きわたらせる(infuse A with B) ／ insert=形のある物をすき間に差しこむ(insert A into B) ／ inject=一点から勢いよく中へ押しこむ(資金・活気も。inject A into B) ／ inculcate=かかとで踏みこむように、くり返し言い聞かせてたたきこむ(inculcate A in B) ／ indoctrinate=疑わせずに1つの考えだけを頭へ流しこむ(洗脳。educate の反対)",
+      "note": "instill=一滴ずつ時間をかけて考えを心にしみこませる(instill A in B) ／ imbue=布を染めるように性質・気持ちが全体に染みこんでいる(be imbued with A) ／ infuse=中に注ぎこんで新しい力を全体に行きわたらせる(infuse A with B) ／ insert=形のある物をすき間に差しこむ(insert A into B) ／ inject=一点から勢いよく中へ押しこむ(資金・活気も。inject A into B) ／ inculcate=かかとで踏みこむように、くり返し言い聞かせてたたきこむ(inculcate A in B) ／ indoctrinate=疑わせずに1つの考えだけを頭へ流しこむ(洗脳。educate の反対) ／ embed=まわりに囲まれてがっちりはまっている(be embedded in ~=組みこまれている・根づいている) ／ implant=外から差しこんで一度に根づかせる(implant A in B。医療の埋めこみも) ／ entrench=堀にこもるように守りを固めて動かない(entrenched=制度・偏見・権益が根深い) ／ ingrain=色が繊維にしみこんで落ちない(ingrained=習慣・考え方が身にしみついた)",
       "words": [
         "instill",
         "imbue",
@@ -6264,7 +6268,11 @@
         "insert",
         "inject",
         "inculcate",
-        "indoctrinate"
+        "indoctrinate",
+        "embed",
+        "implant",
+        "entrench",
+        "ingrain"
       ]
     },
     {
@@ -6908,6 +6916,16 @@
         "pretense",
         "facade",
         "veneer"
+      ]
+    },
+    {
+      "title": "使い分け:練習する・即興でする",
+      "note": "practice=頭の中でなく実際にくり返しやって上達する(practice doing) ／ drill=きりのように同じ型を何度もたたきこむ(反復訓練) ／ rehearse=本番を想定して前もって通しでくり返す(頭の中で言うことを練習するも) ／ improvise=台本も準備もなしにその場でこしらえる(即興・ありあわせで間に合わせる)",
+      "words": [
+        "practice",
+        "drill",
+        "rehearse",
+        "improvise"
       ]
     },
     {

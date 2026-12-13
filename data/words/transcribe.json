@@ -1,0 +1,90 @@
+{
+  "word": "transcribe",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/trænˈskraɪb/",
+  "core_image": {
+    "text": "声や記号を、別の形の文字へそっくり書き写す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 70 q10 -15 20 0 q10 15 20 0 q10 -15 20 0\"/><line x1=\"92\" y1=\"70\" x2=\"132\" y2=\"70\"/><polyline points=\"125,66.2 132,70 125,73.8\"/><rect x=\"145\" y=\"30\" width=\"70\" height=\"80\"/><line x1=\"155\" y1=\"45\" x2=\"205\" y2=\"45\"/><line x1=\"155\" y1=\"60\" x2=\"205\" y2=\"60\"/><line x1=\"155\" y1=\"75\" x2=\"205\" y2=\"75\"/><line x1=\"155\" y1=\"90\" x2=\"190\" y2=\"90\"/></g><text x=\"50\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">話し言葉</text><text x=\"180\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">文字に写す</text></svg>"
+  },
+  "etymology": "trans(向こうへ・移して)+ scribe(書く)→ 別の所へ書き移す → (話・録音を)文字に起こす/(ほかの文字・記号に)書きかえる/(遺伝情報を)写し取る → transcript(書き起こし・成績証明書)/transcription",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to write down exactly what was said or recorded; to change spoken words or one writing system into another written form."
+    }
+  ],
+  "cautions": [
+    "録音・話を「文字に起こす」のが基本(transcribe an interview)",
+    "名詞 transcript=書き起こした文書/(大学の)成績証明書",
+    "生物の長文:DNA の情報を RNA に「転写する」も transcribe",
+    "copy=同じものを写す/translate=別の言語に訳す/transcribe=音や記号を文字の形に写しかえる"
+  ],
+  "patterns": [
+    {
+      "form": "transcribe an interview / a recording",
+      "meaning": "インタビュー/録音を文字に起こす"
+    },
+    {
+      "form": "transcribe A into B",
+      "meaning": "AをB(の文字・形)に書きかえる"
+    },
+    {
+      "form": "a transcript of ~",
+      "meaning": "〜の書き起こし"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "録音",
+      "en": "The reporter transcribed the interview word for word.",
+      "ja": "記者はインタビューを一語一句文字に起こした。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "Software can now transcribe meetings automatically.",
+      "ja": "今ではソフトが会議を自動で文字に起こせる。"
+    },
+    {
+      "source": "original",
+      "label": "文字",
+      "en": "The ancient text was transcribed into modern letters.",
+      "ja": "その古代の文書は現代の文字に書きかえられた。"
+    },
+    {
+      "source": "original",
+      "label": "音楽",
+      "en": "He transcribed the song for the piano.",
+      "ja": "彼はその歌をピアノ用に書き直した。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "DNA is transcribed into RNA inside the cell.",
+      "ja": "細胞の中でDNAはRNAに転写される。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She transcribed the Spanish speech first and then translated it into Japanese.",
+      "ja": "彼女はまずスペイン語の演説を文字に起こし、それから日本語に訳した。"
+    }
+  ],
+  "check_points": [
+    "transcribe が「文字に起こす」だとわかるか",
+    "translate とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で transcribe / transcript の意味が問われる。生物の「転写」でも出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4477
+    }
+  ]
+}
