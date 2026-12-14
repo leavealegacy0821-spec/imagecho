@@ -1565,7 +1565,7 @@
     },
     {
       "title": "使い分け:直す・改める",
-      "note": "revise=見直して手を入れる ／ reform=制度の形を作り直す ／ refine=磨いて洗練する ／ improve=よりよくする ／ remedy=悪い点を治す ／ cure=病気を治す ／ repair=こわれた機械・建物を元どおりに修理する ／ mend=やぶれた服などをつくろう ／ renovate=古い建物を新しくよみがえらせる(リフォーム) ／ amend=法律・文書の一部に手を入れて直す ／ rectify=ゆがんだ誤り・不正をまっすぐ正しい状態にもどす ／ patch=穴に当て布をしてとりあえずふさぐ(patch up=応急的に直す・仲直り) ／ overhaul=全部ばらしてすみずみまで総点検・全面的に見直す ／ revamp=店・制度・デザインを今風に作り替えて一新する ／ refurbish=使い古した部屋や品物をみがき直して新品同様にする ／ ameliorate=悪い状態を少しずつましな方へ引き上げる(improve のかたい語) ／ update=中身を最新の情報にそろえる ／ upgrade=一段上の性能・等級に入れかえる",
+      "note": "revise=見直して手を入れる ／ reform=制度の形を作り直す ／ refine=磨いて洗練する ／ improve=よりよくする ／ remedy=悪い点を治す ／ cure=病気を治す ／ repair=こわれた機械・建物を元どおりに修理する ／ mend=やぶれた服などをつくろう ／ renovate=古い建物を新しくよみがえらせる(リフォーム) ／ amend=法律・文書の一部に手を入れて直す ／ rectify=ゆがんだ誤り・不正をまっすぐ正しい状態にもどす ／ patch=穴に当て布をしてとりあえずふさぐ(patch up=応急的に直す・仲直り) ／ overhaul=全部ばらしてすみずみまで総点検・全面的に見直す ／ revamp=店・制度・デザインを今風に作り替えて一新する ／ refurbish=使い古した部屋や品物をみがき直して新品同様にする ／ ameliorate=悪い状態を少しずつましな方へ引き上げる(improve のかたい語) ／ update=中身を最新の情報にそろえる ／ upgrade=一段上の性能・等級に入れかえる ／ tweak=ほぼ良い物をつまんで少しだけひねって直す(微調整・overhaul の逆)",
       "words": [
         "revise",
         "reform",
@@ -1584,7 +1584,8 @@
         "refurbish",
         "ameliorate",
         "update",
-        "upgrade"
+        "upgrade",
+        "tweak"
       ]
     },
     {
@@ -2126,7 +2127,7 @@
     },
     {
       "title": "使い分け:借りる・貸す",
-      "note": "borrow=無料で借りる ／ lend=無料で貸す ／ rent=お金を払って借りる・貸す ／ hire=(短期で)お金を払って借りる ／ owe=借りがある ／ loan=返す約束で貸し借りするお金(ローン) ／ debt=背負っている返すべき借金 ／ mortgage=家を担保にした住宅ローン ／ collateral=借金の横にそえる担保(物) ／ creditor=信じて貸した側(債権者) ／ debtor=借りを背負って返す側(債務者)",
+      "note": "borrow=無料で借りる ／ lend=無料で貸す ／ rent=お金を払って借りる・貸す ／ hire=(短期で)お金を払って借りる ／ owe=借りがある ／ loan=返す約束で貸し借りするお金(ローン) ／ debt=背負っている返すべき借金 ／ mortgage=家を担保にした住宅ローン ／ collateral=借金の横にそえる担保(物) ／ creditor=信じて貸した側(債権者) ／ debtor=借りを背負って返す側(債務者) ／ lease=書面の契約で期間を決めて使わせる(lease A to B 貸す/from B 借りる・土地・建物・車) ／ charter=乗り物を乗員ごと一式まるごと借り切る(名詞:憲章)",
       "words": [
         "borrow",
         "lend",
@@ -2138,7 +2139,9 @@
         "mortgage",
         "collateral",
         "creditor",
-        "debtor"
+        "debtor",
+        "lease",
+        "charter"
       ]
     },
     {
@@ -4002,13 +4005,14 @@
     },
     {
       "title": "使い分け:始める",
-      "note": "begin=何もない所から最初の一歩(began ／ begun) ／ start=ぱっと動き出す(出発・機械・起業も) ／ commence=正式におごそかに開始 ／ initiate=口火を切って始めさせる ／ launch=勢いよく送り出す",
+      "note": "begin=何もない所から最初の一歩(began ／ begun) ／ start=ぱっと動き出す(出発・機械・起業も) ／ commence=正式におごそかに開始 ／ initiate=口火を切って始めさせる ／ launch=勢いよく送り出す ／ inaugurate=式をあげて正式に始める・就任させる(be inaugurated as president)",
       "words": [
         "begin",
         "start",
         "commence",
         "initiate",
-        "launch"
+        "launch",
+        "inaugurate"
       ]
     },
     {
@@ -4989,6 +4993,18 @@
         "import",
         "barter"
       ]
+    },
+    {
+      "title": "使い分け:売る・仲介する",
+      "words": [
+        "peddle",
+        "hawk",
+        "vend",
+        "auction",
+        "pawn",
+        "broker"
+      ],
+      "note": "peddle=品をかついで歩き回り押し売りする(peddle drugs / lies) ／ hawk=声を張りあげて客を呼びこんで売る(名詞:タカ派) ／ vend=機械や屋台から小さな品を1つずつ売る(vending machine, vendor) ／ auction=声で値をせり上げ一番高い人に売る(be sold at auction) ／ pawn=品を質に置いてお金を借りる(名詞:利用される駒) ／ broker=売り手と買い手のまん中に立って取引・合意をまとめる(broker a ceasefire)"
     },
     {
       "title": "使い分け:経済のしくみ(長文の用語)",

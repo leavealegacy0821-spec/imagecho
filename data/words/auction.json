@@ -1,0 +1,99 @@
+{
+  "word": "auction",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈɔːkʃn/",
+  "core_image": {
+    "text": "声で値をせり上げて、一番高い人に売る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"70\" y2=\"56\"/><line x1=\"70\" y1=\"56\" x2=\"76\" y2=\"46\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"94\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><polyline points=\"150,72 166,66 168,46\"/><line x1=\"150\" y1=\"72\" x2=\"138\" y2=\"94\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><polyline points=\"200,72 216,66 218,46\"/><line x1=\"200\" y1=\"72\" x2=\"188\" y2=\"94\"/><line x1=\"104\" y1=\"120\" x2=\"104\" y2=\"74\"/><polyline points=\"100.2,81 104,74 107.8,81\"/></g><text x=\"104\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">値上げ</text><text x=\"40\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はい!</text></svg>"
+  },
+  "etymology": "ラテン語 augere(増やす)→ auctio(増やしていくこと)→ 値段をどんどん上げていく売り方 → 競売・オークション → 競売にかける ※augment(増やす)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a public sale where things are sold to the person who offers the most money."
+    },
+    {
+      "pos": "動詞",
+      "text": "to sell something at an auction."
+    }
+  ],
+  "cautions": [
+    "動詞の形:auction A (off)=Aを競売にかける。be auctioned off for $1 million=100万ドルで落札される",
+    "sell at / by auction=競売で売る。前置詞 at / by に注意",
+    "bid=(競売で)値をつける。auction=その値のせり合い全体・売り方",
+    "sell=決まった値で売ることも。auction=値が決まっておらず、上がっていった最高値で売る"
+  ],
+  "patterns": [
+    {
+      "form": "be sold at auction",
+      "meaning": "競売で売られる"
+    },
+    {
+      "form": "auction A off",
+      "meaning": "Aを競売にかけて売り払う"
+    },
+    {
+      "form": "hold an auction",
+      "meaning": "競売を開く"
+    },
+    {
+      "form": "an online auction",
+      "meaning": "ネット・オークション"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "絵",
+      "en": "The painting was sold at auction for ten million dollars.",
+      "ja": "その絵は競売で1000万ドルで売れた。"
+    },
+    {
+      "source": "original",
+      "label": "処分",
+      "en": "The company auctioned off its old equipment.",
+      "ja": "会社は古い設備を競売にかけて売り払った。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "She bought the old camera in an online auction.",
+      "ja": "彼女はその古いカメラをネット・オークションで買った。"
+    },
+    {
+      "source": "original",
+      "label": "慈善",
+      "en": "The school held an auction to raise money for charity.",
+      "ja": "学校は慈善のお金を集めるため競売を開いた。"
+    },
+    {
+      "source": "original",
+      "label": "入札",
+      "en": "Several museums bid for the letter at the auction.",
+      "ja": "いくつかの美術館が競売でその手紙に値をつけた。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "The land will be auctioned next month.",
+      "ja": "その土地は来月競売にかけられる。"
+    }
+  ],
+  "check_points": [
+    "be sold at auction を訳せるか",
+    "auction A off の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be sold at auction / auction off の形で長文に出る。bid(値をつける)とセットで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4651
+    }
+  ]
+}

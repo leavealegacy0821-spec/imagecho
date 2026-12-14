@@ -1,0 +1,99 @@
+{
+  "word": "lease",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/liːs/",
+  "core_image": {
+    "text": "契約で期間を決めて、使う権利をわたす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"140,140 140,82 180,54 220,82 220,140\"/><rect x=\"170\" y=\"108\" width=\"20\" height=\"32\"/><rect x=\"40\" y=\"40\" width=\"44\" height=\"58\"/><line x1=\"48\" y1=\"56\" x2=\"76\" y2=\"56\"/><line x1=\"48\" y1=\"68\" x2=\"76\" y2=\"68\"/><line x1=\"48\" y1=\"80\" x2=\"68\" y2=\"80\"/><line x1=\"94\" y1=\"70\" x2=\"132\" y2=\"90\"/><polyline points=\"127.6,83.3 132,90 124,90.1\"/></g><text x=\"62\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">契約</text><text x=\"110\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2年間</text></svg>"
+  },
+  "etymology": "古いフランス語 lesser(手放す・まかせる・貸す)→ ラテン語 laxare(ゆるめる)→ 持ち主が手をゆるめて一定期間まかせる → 賃貸借契約・リース → 賃貸する/賃借する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a legal agreement that lets someone use land, a building, or equipment for a period of time in return for rent."
+    },
+    {
+      "pos": "動詞",
+      "text": "to let or take the use of land, a building, or equipment under a lease."
+    }
+  ],
+  "cautions": [
+    "動詞 lease は「貸す」にも「借りる」にもなる:lease A to B(BにAを貸す)/lease A from B(BからAを借りる)",
+    "rent=家賃を払って借りる・貸す(日常的・短期も)。lease=書面の契約で長期間(土地・建物・車・機械)",
+    "a new lease on / of life=(病気・不調のあとの)新たな活力・再出発。入試の定番表現",
+    "hire(英)=短期で借りる(車・道具)、charter=乗り物を一式まるごと借り切る"
+  ],
+  "patterns": [
+    {
+      "form": "lease A to B",
+      "meaning": "AをBに賃貸する"
+    },
+    {
+      "form": "lease A from B",
+      "meaning": "AをBから賃借する"
+    },
+    {
+      "form": "sign a lease",
+      "meaning": "賃貸契約を結ぶ"
+    },
+    {
+      "form": "a new lease on / of life",
+      "meaning": "新たな活力・再出発"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事務所",
+      "en": "The company leases its offices from a bank.",
+      "ja": "その会社は事務所を銀行から賃借している。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "The farmer leased the land to a young couple.",
+      "ja": "その農家は土地を若い夫婦に賃貸した。"
+    },
+    {
+      "source": "original",
+      "label": "契約",
+      "en": "We signed a two-year lease on the apartment.",
+      "ja": "私たちはそのアパートの2年間の賃貸契約を結んだ。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "Many people now lease cars instead of buying them.",
+      "ja": "いまは車を買わずにリースする人が多い。"
+    },
+    {
+      "source": "original",
+      "label": "再出発",
+      "en": "The operation gave my grandfather a new lease on life.",
+      "ja": "その手術で祖父は新たな活力を得た。"
+    },
+    {
+      "source": "original",
+      "label": "期限",
+      "en": "The lease runs out at the end of March.",
+      "ja": "賃貸契約は3月末で切れる。"
+    }
+  ],
+  "check_points": [
+    "lease A to B と lease A from B の向きを言えるか",
+    "a new lease on life を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "rent とのちがいと、a new lease on life(新たな活力)が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4654
+    }
+  ]
+}

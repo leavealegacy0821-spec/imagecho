@@ -1,0 +1,89 @@
+{
+  "word": "vend",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/vend/",
+  "core_image": {
+    "text": "台や機械から、1つずつ売りわたす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"70\" height=\"100\"/><rect x=\"50\" y=\"52\" width=\"50\" height=\"40\"/><line x1=\"50\" y1=\"72\" x2=\"100\" y2=\"72\"/><rect x=\"58\" y=\"112\" width=\"34\" height=\"14\"/><line x1=\"96\" y1=\"119\" x2=\"140\" y2=\"119\"/><polyline points=\"133,115.2 140,119 133,122.8\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"148\" y2=\"112\"/><line x1=\"170\" y1=\"72\" x2=\"188\" y2=\"94\"/></g><text x=\"210\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つ</text><text x=\"75\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自動販売機</text></svg>"
+  },
+  "etymology": "ラテン語 vendere(売る:venum 売り物 + dare 与える)→ 売りわたす → vending machine(自動販売機)・vendor(売り手)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to sell things, especially small items from a machine or a stall."
+    }
+  ],
+  "cautions": [
+    "動詞そのものより vending machine(自動販売機)と vendor(売り手・業者)の形でよく出る",
+    "vendor=露店・屋台の売り手/(会社に)製品を納める業者",
+    "sell=売る(広く一般)。vend=小さな品を、機械や台から客ひとりずつに売る(かたい語)",
+    "反対側は buyer / purchaser(買い手)"
+  ],
+  "patterns": [
+    {
+      "form": "a vending machine",
+      "meaning": "自動販売機"
+    },
+    {
+      "form": "a street vendor",
+      "meaning": "露天商・屋台の売り手"
+    },
+    {
+      "form": "vend A",
+      "meaning": "Aを(機械・屋台で)売る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "自販機",
+      "en": "Japan has more vending machines per person than any other country.",
+      "ja": "日本は人口あたりの自動販売機の数がどの国よりも多い。"
+    },
+    {
+      "source": "original",
+      "label": "屋台",
+      "en": "A street vendor was selling hot noodles.",
+      "ja": "屋台の売り手が温かい麺を売っていた。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "The machine vends drinks and snacks 24 hours a day.",
+      "ja": "その機械は1日24時間、飲み物と軽食を売っている。"
+    },
+    {
+      "source": "original",
+      "label": "業者",
+      "en": "The school chose a new vendor for its computers.",
+      "ja": "学校はコンピューターを納める新しい業者を選んだ。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "Vending without a license is not allowed in this park.",
+      "ja": "この公園では許可なく物を売ることは禁止されている。"
+    },
+    {
+      "source": "original",
+      "label": "祭り",
+      "en": "Food vendors lined the road to the shrine.",
+      "ja": "神社への道に食べ物の屋台が並んだ。"
+    }
+  ],
+  "check_points": [
+    "vending machine / vendor の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "vending machine(自動販売機)と vendor(売り手・業者)が長文・会話に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4650
+    }
+  ]
+}

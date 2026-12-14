@@ -1,0 +1,99 @@
+{
+  "word": "broker",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈbroʊkər/",
+  "core_image": {
+    "text": "2者のまん中に立って、取引をまとめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"40\" y1=\"72\" x2=\"56\" y2=\"86\"/><line x1=\"200\" y1=\"72\" x2=\"184\" y2=\"86\"/><line x1=\"120\" y1=\"72\" x2=\"94\" y2=\"86\"/><line x1=\"120\" y1=\"72\" x2=\"146\" y2=\"86\"/><line x1=\"70\" y1=\"30\" x2=\"104\" y2=\"30\" stroke-dasharray=\"5 5\"/><polyline points=\"97,26.2 104,30 97,33.8\"/><line x1=\"170\" y1=\"30\" x2=\"136\" y2=\"30\" stroke-dasharray=\"5 5\"/><polyline points=\"143,33.8 136,30 143,26.2\"/></g><text x=\"120\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まとめる</text></svg>"
+  },
+  "etymology": "古いフランス語 brokeor(酒だるを開けて小売りする人)→ 売り手と買い手の間に入る商人 → 仲買人・ブローカー → (取引・合意を)仲立ちしてまとめる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who buys and sells things such as shares or insurance for other people."
+    },
+    {
+      "pos": "動詞",
+      "text": "to arrange the details of an agreement between two or more groups."
+    }
+  ],
+  "cautions": [
+    "動詞では broker a deal / peace / ceasefire(取引・和平・停戦をまとめる)の形がニュース英文で頻出",
+    "名詞:a stockbroker(株の仲買人)、an insurance broker(保険の仲介業者)",
+    "mediate=争う2者の間に立って合意を助ける。broker=取引・合意を「まとめ上げる」(結果が中心)",
+    "agent=代わりに動く代理人(広い)。broker=売り手と買い手を結ぶ仲介人"
+  ],
+  "patterns": [
+    {
+      "form": "broker a deal / agreement",
+      "meaning": "取引・合意をまとめる"
+    },
+    {
+      "form": "broker a peace / ceasefire",
+      "meaning": "和平・停戦を仲介する"
+    },
+    {
+      "form": "a stockbroker",
+      "meaning": "株式仲買人"
+    },
+    {
+      "form": "an honest broker",
+      "meaning": "公平な仲介役"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "和平",
+      "en": "The UN helped broker a ceasefire between the two sides.",
+      "ja": "国連は両者の停戦の仲介に一役買った。"
+    },
+    {
+      "source": "original",
+      "label": "取引",
+      "en": "The deal was brokered by a Japanese bank.",
+      "ja": "その取引は日本の銀行が仲立ちしてまとめた。"
+    },
+    {
+      "source": "original",
+      "label": "株",
+      "en": "My uncle works as a stockbroker in Tokyo.",
+      "ja": "おじは東京で株式仲買人として働いている。"
+    },
+    {
+      "source": "original",
+      "label": "保険",
+      "en": "An insurance broker helped us choose a plan.",
+      "ja": "保険の仲介業者がプランを選ぶのを手伝ってくれた。"
+    },
+    {
+      "source": "original",
+      "label": "公平",
+      "en": "Japan wants to act as an honest broker in the region.",
+      "ja": "日本はその地域で公平な仲介役を務めたいと考えている。"
+    },
+    {
+      "source": "original",
+      "label": "合意",
+      "en": "She brokered an agreement between the club and the city.",
+      "ja": "彼女はクラブと市の合意をまとめた。"
+    }
+  ],
+  "check_points": [
+    "broker a ceasefire を訳せるか",
+    "mediate とのちがい(まとめ上げる結果が中心)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "broker a deal / peace がニュース・長文に出る。言いかえ(arrange, negotiate, mediate)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4653
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "pawn",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/pɔːn/",
+  "core_image": {
+    "text": "品を質に置いて、お金を借りる/人に動かされる駒",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"56\" width=\"80\" height=\"84\"/><line x1=\"140\" y1=\"80\" x2=\"220\" y2=\"80\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"86\" y2=\"88\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"94\"/><circle cx=\"96\" cy=\"88\" r=\"8\"/><line x1=\"106\" y1=\"88\" x2=\"136\" y2=\"88\"/><polyline points=\"129,84.2 136,88 129,91.8\"/><line x1=\"136\" y1=\"108\" x2=\"106\" y2=\"108\" stroke-dasharray=\"5 5\"/><polyline points=\"113,111.8 106,108 113,104.2\"/></g><text x=\"180\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">質屋</text><text x=\"90\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">お金</text></svg>"
+  },
+  "etymology": "(動詞)古いフランス語 pan(担保・質)→ 品を担保に置く → 質に入れる/(名詞・駒)ラテン語 pedo(歩兵)→ チェスのポーン → 人に利用される「駒」 ※2つは別の語",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to leave something with a pawnbroker in exchange for money, which you must pay back to get it again."
+    },
+    {
+      "pos": "名詞",
+      "text": "the least valuable piece in chess; a person who is used by others for their own purposes."
+    }
+  ],
+  "cautions": [
+    "動詞 pawn=質に入れる:pawn a watch / ring",
+    "名詞 pawn=(チェスの)ポーン/人に利用される駒・手先:be a pawn in A's game",
+    "mortgage=家などを担保に大金を借りる(長期)。pawn=手もとの品を質屋に預けて小金を借りる",
+    "pawnbroker=質屋(人)、pawnshop=質屋(店)"
+  ],
+  "patterns": [
+    {
+      "form": "pawn A",
+      "meaning": "Aを質に入れる"
+    },
+    {
+      "form": "a pawnshop / pawnbroker",
+      "meaning": "質屋(店/人)"
+    },
+    {
+      "form": "be a pawn (in A)",
+      "meaning": "(Aで)利用される駒にすぎない"
+    },
+    {
+      "form": "a political pawn",
+      "meaning": "政治の駒"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "質入れ",
+      "en": "He pawned his watch to pay the rent.",
+      "ja": "彼は家賃を払うために腕時計を質に入れた。"
+    },
+    {
+      "source": "original",
+      "label": "質屋",
+      "en": "She found her stolen ring in a pawnshop.",
+      "ja": "彼女は盗まれた指輪を質屋で見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "駒",
+      "en": "The workers felt like pawns in a power struggle.",
+      "ja": "労働者たちは権力争いの駒にすぎないと感じた。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The small country was used as a pawn by the great powers.",
+      "ja": "その小国は大国の駒として利用された。"
+    },
+    {
+      "source": "original",
+      "label": "チェス",
+      "en": "He moved his pawn forward one square.",
+      "ja": "彼はポーンを1マス前に進めた。"
+    },
+    {
+      "source": "original",
+      "label": "取り戻す",
+      "en": "She saved money to get back the guitar she had pawned.",
+      "ja": "彼女は質に入れたギターを取り戻すためにお金をためた。"
+    }
+  ],
+  "check_points": [
+    "pawn a watch を訳せるか",
+    "be a pawn in A's game の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "名詞「利用される駒」(be a pawn in …)が長文で狙われる。動詞「質に入れる」も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4652
+    }
+  ]
+}
