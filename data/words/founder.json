@@ -1,0 +1,95 @@
+{
+  "word": "founder",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfaʊndər/",
+  "core_image": {
+    "text": "水が入って沈む → 途中でだめになる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15,92 Q35,82 55,92 T95,92 T135,92 T175,92 T215,92\"/><polygon points=\"90,76 150,96 140,118 84,100\"/><line x1=\"118\" y1=\"86\" x2=\"128\" y2=\"56\"/><line x1=\"196\" y1=\"104\" x2=\"196\" y2=\"146\"/><polyline points=\"199.8,139 196,146 192.2,139\"/></g><text x=\"50\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">浸水</text><text x=\"204\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">失敗</text></svg>"
+  },
+  "etymology": "ラテン語 fundus(底)→ 底へ落ちる → (船が)浸水して沈む → (計画・事業・交渉が)途中で失敗する ※「創設者」の founder は found(土台=底を据える)から。根は同じ fundus",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a ship) to fill with water and sink; (of a plan or business) to fail."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who starts an organization or institution."
+    }
+  ],
+  "cautions": [
+    "名詞 founder=創設者(found=創設する から)と、動詞 founder=沈む・失敗する、の2つに注意",
+    "動詞は自動詞:The plan foundered on A=計画はAのせいで(Aにぶつかって)だめになった",
+    "flounder=泥の中でもがく・しどろもどろになる。founder=沈んでしまう(結果まで行く)",
+    "fail=失敗する(広い)。founder=進んでいる途中で問題にぶつかって沈んでいく"
+  ],
+  "patterns": [
+    {
+      "form": "founder on A",
+      "meaning": "Aのせいで失敗する(沈む)"
+    },
+    {
+      "form": "the founder of A",
+      "meaning": "Aの創設者"
+    },
+    {
+      "form": "a foundering business",
+      "meaning": "傾きかけた事業"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The ship foundered in heavy seas.",
+      "ja": "船は荒波の中で沈没した。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The talks foundered on the issue of money.",
+      "ja": "交渉はお金の問題でだめになった。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The project foundered due to a lack of support.",
+      "ja": "その計画は支持が得られず頓挫した。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company began to founder after the crisis.",
+      "ja": "危機のあと、その会社は傾き始めた。"
+    },
+    {
+      "source": "original",
+      "label": "創設者",
+      "en": "He was the founder of the school.",
+      "ja": "彼はその学校の創設者だった。"
+    },
+    {
+      "source": "original",
+      "label": "結婚",
+      "en": "Their marriage foundered after only two years.",
+      "ja": "二人の結婚はわずか2年で破綻した。"
+    }
+  ],
+  "check_points": [
+    "The talks foundered on A を訳せるか",
+    "founder と flounder のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "founder on A(Aで頓挫する)と名詞 founder(創設者)の見分けが長文で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4642
+    }
+  ]
+}

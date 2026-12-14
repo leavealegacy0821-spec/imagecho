@@ -1,0 +1,95 @@
+{
+  "word": "hamstring",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈhæmstrɪŋ/",
+  "core_image": {
+    "text": "ひざ裏の腱を切って、動けなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"90\" y1=\"72\" x2=\"115\" y2=\"84\"/><line x1=\"90\" y1=\"72\" x2=\"112\" y2=\"92\"/><line x1=\"66\" y1=\"112\" x2=\"76\" y2=\"122\"/><line x1=\"76\" y1=\"112\" x2=\"66\" y2=\"122\"/><line x1=\"130\" y1=\"96\" x2=\"186\" y2=\"96\"/><polyline points=\"179,92.2 186,96 179,99.8\"/><line x1=\"196\" y1=\"78\" x2=\"196\" y2=\"114\"/></g><text x=\"48\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">腱</text><text x=\"162\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動けない</text></svg>"
+  },
+  "etymology": "ham(ひざの裏・もも)+ string(すじ)→ ひざ裏の腱(ハムストリング)→ その腱を切って歩けなくする → (人・組織の)手足を縛って思うように動けなくする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "one of the tendons at the back of the upper leg."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make it difficult for a person or organization to act effectively."
+    }
+  ],
+  "cautions": [
+    "入試では動詞「(人・組織を)動けなくする・大きく妨げる」:be hamstrung by A",
+    "不規則変化:hamstring - hamstrung - hamstrung(string と同じ)。hamstringed も見かけるが hamstrung が多い",
+    "hamper=重荷がからんで動きをにぶらせる。hamstring=要の腱を切られたように、ほぼ身動きできなくなる",
+    "スポーツでは名詞:pull / injure a hamstring=太ももの裏を痛める"
+  ],
+  "patterns": [
+    {
+      "form": "be hamstrung by A",
+      "meaning": "Aのせいで身動きがとれない"
+    },
+    {
+      "form": "hamstring A",
+      "meaning": "Aの手足を縛る・大きく妨げる"
+    },
+    {
+      "form": "pull / injure a hamstring",
+      "meaning": "太もも裏の筋を痛める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "The project was hamstrung by a lack of money.",
+      "ja": "その計画は資金不足で身動きがとれなかった。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "Strict rules hamstring teachers who want to try new methods.",
+      "ja": "厳しい規則が、新しい方法を試したい先生たちの手足を縛っている。"
+    },
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The government is hamstrung by a weak majority.",
+      "ja": "政府は過半数ぎりぎりのため思うように動けない。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "The striker pulled a hamstring in the first half.",
+      "ja": "そのストライカーは前半に太もも裏を痛めた。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "Old computer systems hamstrung the company.",
+      "ja": "古いコンピューター・システムが会社の足を引っぱった。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "The police were hamstrung by a lack of evidence.",
+      "ja": "警察は証拠不足で手が出せなかった。"
+    }
+  ],
+  "check_points": [
+    "be hamstrung by A を訳せるか",
+    "hamstring の過去分詞を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be hamstrung by A(Aで身動きがとれない)の形で長文に出る。言いかえ(hinder, restrict, cripple)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4638
+    }
+  ]
+}
