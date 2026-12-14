@@ -1,0 +1,94 @@
+{
+  "word": "decode",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/diːˈkoʊd/",
+  "core_image": {
+    "text": "記号の箱を開けて、中の意味を取り出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"50\" width=\"70\" height=\"44\"/><circle cx=\"34\" cy=\"64\" r=\"3\"/><line x1=\"44\" y1=\"64\" x2=\"56\" y2=\"64\"/><circle cx=\"68\" cy=\"64\" r=\"3\"/><line x1=\"32\" y1=\"80\" x2=\"44\" y2=\"80\"/><circle cx=\"54\" cy=\"80\" r=\"3\"/><line x1=\"64\" y1=\"80\" x2=\"78\" y2=\"80\"/><line x1=\"98\" y1=\"72\" x2=\"146\" y2=\"72\"/><polyline points=\"139,68.2 146,72 139,75.8\"/><rect x=\"156\" y=\"50\" width=\"64\" height=\"44\"/><line x1=\"166\" y1=\"64\" x2=\"210\" y2=\"64\"/><line x1=\"166\" y1=\"78\" x2=\"202\" y2=\"78\"/></g><text x=\"55\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">暗号</text><text x=\"188\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">意味</text></svg>"
+  },
+  "etymology": "de(はずす・逆に)+ code(記号・暗号)→ 記号の形をはずす → 暗号を解読する → (読みにくいもの・ふるまいの)意味を読み取る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to discover the meaning of a code or of something that is difficult to understand."
+    }
+  ],
+  "cautions": [
+    "反対は encode。de- は「はずす・もとにもどす」",
+    "decipher=読みにくい字・暗号を苦労して読み解く(字に重点)。decode=記号のしくみ・ルールで意味に変える(信号・データ・ふるまいにも使う)",
+    "比ゆで「(表情・行動の)意味を読み取る」:decode body language",
+    "読解力の分野で「(文字を)音に変えて読む」の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "decode A",
+      "meaning": "Aを解読する"
+    },
+    {
+      "form": "decode a message / signal",
+      "meaning": "メッセージ・信号を解読する"
+    },
+    {
+      "form": "decode body language",
+      "meaning": "しぐさの意味を読み取る"
+    },
+    {
+      "form": "decoder",
+      "meaning": "解読器"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "暗号",
+      "en": "During the war, mathematicians decoded the enemy's secret messages.",
+      "ja": "戦争中、数学者たちが敵の秘密のメッセージを解読した。"
+    },
+    {
+      "source": "original",
+      "label": "信号",
+      "en": "The TV decodes the signal and turns it into pictures.",
+      "ja": "テレビは信号を解読して映像に変える。"
+    },
+    {
+      "source": "original",
+      "label": "ふるまい",
+      "en": "Babies quickly learn to decode their parents' facial expressions.",
+      "ja": "赤ちゃんは親の表情の意味をすぐに読み取れるようになる。"
+    },
+    {
+      "source": "original",
+      "label": "遺伝情報",
+      "en": "Scientists have decoded the genetic information of many animals.",
+      "ja": "科学者たちは多くの動物の遺伝情報を解読してきた。"
+    },
+    {
+      "source": "original",
+      "label": "読む",
+      "en": "Young children first learn to decode words letter by letter.",
+      "ja": "幼い子どもはまず、単語を1文字ずつ音にして読むことを学ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "意図",
+      "en": "It is hard to decode what he really means.",
+      "ja": "彼が本当は何を言いたいのか読み取るのは難しい。"
+    }
+  ],
+  "check_points": [
+    "decode と decipher のちがいを言えるか",
+    "decode body language を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "コミュニケーション・言語・情報の長文で出る。encode と対で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4579
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "word": "ingest",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈdʒest/",
+  "core_image": {
+    "text": "口から体の中へ取りこむ(食べ物も情報も)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"94\" y2=\"62\"/><line x1=\"70\" y1=\"74\" x2=\"56\" y2=\"98\"/><line x1=\"168\" y1=\"46\" x2=\"88\" y2=\"50\"/><polyline points=\"95.2,53.5 88,50 94.8,45.8\"/><circle cx=\"182\" cy=\"46\" r=\"9\"/></g><text x=\"182\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">食べ物</text><text x=\"130\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">体の中へ</text></svg>"
+  },
+  "etymology": "in(中へ)+ gest(運ぶ。digest、suggest と同じ根)→ 体の中へ運びこむ → (食べ物・薬・毒を)摂取する → (比ゆ)情報を取りこむ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take food, drugs, or other substances into the body, usually by swallowing."
+    }
+  ],
+  "cautions": [
+    "eat の硬い言い方で、医学・生物の文章で使う。食べ物だけでなく薬・毒・プラスチックなど「飲みこんでしまう」物にも",
+    "名詞 ingestion=摂取",
+    "digest=取りこんだものを分解して消化する。ingest=取りこむところまで(順番は ingest → digest)",
+    "swallow=のどを通す動作そのもの。ingest は「体内に入れる」結果に重点"
+  ],
+  "patterns": [
+    {
+      "form": "ingest A",
+      "meaning": "Aを摂取する"
+    },
+    {
+      "form": "accidentally ingest A",
+      "meaning": "うっかりAを飲みこむ"
+    },
+    {
+      "form": "ingestion",
+      "meaning": "摂取"
+    },
+    {
+      "form": "ingest information",
+      "meaning": "情報を取りこむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "食べ物",
+      "en": "Sea birds often ingest small pieces of plastic.",
+      "ja": "海鳥はよく小さなプラスチック片を飲みこんでしまう。"
+    },
+    {
+      "source": "original",
+      "label": "毒",
+      "en": "The child accidentally ingested some medicine and was taken to hospital.",
+      "ja": "その子は誤って薬を飲みこみ、病院に運ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "栄養",
+      "en": "Plants cannot ingest food; they make their own.",
+      "ja": "植物は食べ物を取りこめないので、自分で作る。"
+    },
+    {
+      "source": "original",
+      "label": "ingest → digest",
+      "en": "Animals ingest food and then digest it in the stomach.",
+      "ja": "動物は食べ物を取りこみ、それから胃で消化する。"
+    },
+    {
+      "source": "original",
+      "label": "量",
+      "en": "The amount of salt we ingest each day is too high.",
+      "ja": "私たちが毎日とる塩の量は多すぎる。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "People ingest huge amounts of information online every day.",
+      "ja": "人々は毎日ネットで大量の情報を取りこんでいる。"
+    }
+  ],
+  "check_points": [
+    "ingest と digest の順番・ちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境(海洋プラスチック)・医学の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4580
+    }
+  ]
+}

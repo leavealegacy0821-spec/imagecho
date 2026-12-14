@@ -1,0 +1,94 @@
+{
+  "word": "encode",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈkoʊd/",
+  "core_image": {
+    "text": "意味を「記号・暗号」の箱に詰めこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"50\" width=\"64\" height=\"44\"/><line x1=\"30\" y1=\"64\" x2=\"74\" y2=\"64\"/><line x1=\"30\" y1=\"78\" x2=\"66\" y2=\"78\"/><line x1=\"94\" y1=\"72\" x2=\"142\" y2=\"72\"/><polyline points=\"135,68.2 142,72 135,75.8\"/><rect x=\"150\" y=\"50\" width=\"70\" height=\"44\"/><circle cx=\"164\" cy=\"64\" r=\"3\"/><line x1=\"174\" y1=\"64\" x2=\"186\" y2=\"64\"/><circle cx=\"198\" cy=\"64\" r=\"3\"/><line x1=\"162\" y1=\"80\" x2=\"174\" y2=\"80\"/><circle cx=\"184\" cy=\"80\" r=\"3\"/><line x1=\"194\" y1=\"80\" x2=\"208\" y2=\"80\"/></g><text x=\"52\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">意味</text><text x=\"185\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">記号</text></svg>"
+  },
+  "etymology": "en(中に入れる)+ code(記号・暗号。もとはラテン語 codex=書きつけ)→ 意味を記号の形に詰めこむ → (情報を)符号化する・暗号にする → (脳が)記憶として取りこむ・(遺伝子が)情報をもつ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change information into a code or a form that can be stored or sent."
+    }
+  ],
+  "cautions": [
+    "反対は decode(記号から意味を取り出す)。en- と de- の向きをセットで",
+    "心理学の長文で「(脳が経験を)記憶として取りこむ」の意味が出る:encode information into memory",
+    "生物の長文:genes encode proteins=遺伝子がたんぱく質の情報をもつ(「暗号化する」と訳すと不自然)",
+    "translate(言語を移しかえる)とちがい、言葉以外の記号・信号・数値の形にする"
+  ],
+  "patterns": [
+    {
+      "form": "encode A into B",
+      "meaning": "AをBの形に符号化する"
+    },
+    {
+      "form": "encode A in memory",
+      "meaning": "Aを記憶に取りこむ"
+    },
+    {
+      "form": "A gene encodes B",
+      "meaning": "遺伝子がBの情報をもつ"
+    },
+    {
+      "form": "encoding",
+      "meaning": "符号化・記憶の取りこみ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "暗号",
+      "en": "The message was encoded so that only the spy could read it.",
+      "ja": "そのメッセージはスパイだけが読めるように暗号にされていた。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Music is encoded as digital data on the computer.",
+      "ja": "音楽はコンピューター上でデジタルデータとして符号化される。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "The brain encodes new experiences while we sleep.",
+      "ja": "脳は眠っている間に新しい経験を記憶として取りこむ。"
+    },
+    {
+      "source": "original",
+      "label": "encode A into",
+      "en": "Emotions help us encode events into long-term memory.",
+      "ja": "感情は出来事を長期記憶に取りこむのを助ける。"
+    },
+    {
+      "source": "original",
+      "label": "遺伝子",
+      "en": "This gene encodes a protein that controls growth.",
+      "ja": "この遺伝子は成長を調節するたんぱく質の情報をもっている。"
+    },
+    {
+      "source": "original",
+      "label": "意味をこめる",
+      "en": "Every culture encodes its values in its stories.",
+      "ja": "どの文化も物語の中に自分たちの価値観をこめている。"
+    }
+  ],
+  "check_points": [
+    "encode と decode の向きのちがいを言えるか",
+    "「脳が記憶として取りこむ」の意味で訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "記憶・言語・遺伝子の長文で出る。decode とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4578
+    }
+  ]
+}

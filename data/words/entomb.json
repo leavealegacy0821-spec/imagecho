@@ -1,0 +1,89 @@
+{
+  "word": "entomb",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈtuːm/",
+  "core_image": {
+    "text": "墓の中に納める・中に閉じこめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M120,140 L120,84 Q160,52 200,84 L200,140\"/><rect x=\"136\" y=\"110\" width=\"48\" height=\"16\"/><line x1=\"40\" y1=\"118\" x2=\"128\" y2=\"118\"/><polyline points=\"121,114.2 128,118 121,121.8\"/></g><text x=\"160\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">墓</text><text x=\"70\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中に納める</text></svg>"
+  },
+  "etymology": "en(中に入れる)+ tomb(墓)→ 墓の中に入れる → 埋葬する → (がれき・氷・岩などに)閉じこめる・生き埋めにする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put a dead body in a tomb; to bury or trap someone or something so that they cannot get out."
+    }
+  ],
+  "cautions": [
+    "受け身 be entombed in A=Aの中に閉じこめられている(化石・氷・がれき)がよく出る",
+    "bury=土の中に埋める(一般的)。entomb=墓・固い物の中にすっぽり閉じこめる",
+    "tomb の b は読まない(トゥーム)。entomb も「イントゥーム」"
+  ],
+  "patterns": [
+    {
+      "form": "be entombed in A",
+      "meaning": "Aの中に閉じこめられる"
+    },
+    {
+      "form": "entomb A",
+      "meaning": "Aを墓に納める"
+    },
+    {
+      "form": "tomb",
+      "meaning": "墓"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "墓",
+      "en": "The king was entombed in a huge pyramid.",
+      "ja": "王は巨大なピラミッドの中に葬られた。"
+    },
+    {
+      "source": "original",
+      "label": "がれき",
+      "en": "Several miners were entombed when the tunnel collapsed.",
+      "ja": "トンネルが崩れて、何人かの鉱夫が閉じこめられた。"
+    },
+    {
+      "source": "original",
+      "label": "化石",
+      "en": "Insects entombed in amber can survive for millions of years.",
+      "ja": "こはくの中に閉じこめられた昆虫は何百万年も形を保つ。"
+    },
+    {
+      "source": "original",
+      "label": "氷",
+      "en": "The ancient man was found entombed in ice.",
+      "ja": "その古代の男性は氷に閉じこめられた状態で見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Many old ideas lie entombed in forgotten books.",
+      "ja": "多くの古い考えが、忘れられた本の中に埋もれている。"
+    },
+    {
+      "source": "original",
+      "label": "bury とのちがい",
+      "en": "They buried the dog in the garden, but the pharaoh was entombed in stone.",
+      "ja": "犬は庭に埋められたが、ファラオは石の墓に納められた。"
+    }
+  ],
+  "check_points": [
+    "be entombed in A を訳せるか",
+    "entomb と bury のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・考古学・化石の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4584
+    }
+  ]
+}

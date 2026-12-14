@@ -1983,7 +1983,7 @@
     },
     {
       "title": "使い分け:守る",
-      "note": "protect=おおって害から守る ／ defend=攻撃をはね返して守る ／ preserve=元のまま保存する ／ conserve=むだにせず大切に保つ ／ secure=安全を確保する ／ guard=そばに立って見張って守る ／ shelter=屋根のように上からかばう ／ shield=盾をかざして正面からさえぎる ／ cherish=いとおしんで大切にする ／ escort=そばに付きそって送り届ける(動きながら守る) ／ safeguard=前もって柵を立てて害を防ぐ ／ fend=手で払いのける(fend off)・自分でやっていく(fend for oneself) ／ repel=押し返して寄せつけない ／ treasure=宝物としてしまっておき、大事にする(treasure the memory) ／ ward=見張りを置くように前もって寄せつけない(ward off a cold) ／ prize=高い値をつけて大事に手もとに置く(be prized for A=Aで重んじられる。cherish は愛情、prize は値打ち) ／ repulse=押し寄せた攻撃を押し返して追い払う/ぞっとさせる(repel は前もって寄せつけない)",
+      "note": "protect=おおって害から守る ／ defend=攻撃をはね返して守る ／ preserve=元のまま保存する ／ conserve=むだにせず大切に保つ ／ secure=安全を確保する ／ guard=そばに立って見張って守る ／ shelter=屋根のように上からかばう ／ shield=盾をかざして正面からさえぎる ／ cherish=いとおしんで大切にする ／ escort=そばに付きそって送り届ける(動きながら守る) ／ safeguard=前もって柵を立てて害を防ぐ ／ fend=手で払いのける(fend off)・自分でやっていく(fend for oneself) ／ repel=押し返して寄せつけない ／ treasure=宝物としてしまっておき、大事にする(treasure the memory) ／ ward=見張りを置くように前もって寄せつけない(ward off a cold) ／ prize=高い値をつけて大事に手もとに置く(be prized for A=Aで重んじられる。cherish は愛情、prize は値打ち) ／ repulse=押し寄せた攻撃を押し返して追い払う/ぞっとさせる(repel は前もって寄せつけない) ／ enshrine=大切な箱に納めるように、法律などに明記して守る",
       "words": [
         "protect",
         "defend",
@@ -2001,7 +2001,8 @@
         "treasure",
         "ward",
         "prize",
-        "repulse"
+        "repulse",
+        "enshrine"
       ]
     },
     {
@@ -2774,14 +2775,16 @@
     },
     {
       "title": "使い分け:出す・放つ",
-      "note": "emit=(光・熱・ガスを)出す ／ discharge=中身を放出する・解放する ／ release=解き放つ ／ shed=(葉・涙・光を)落とす・発する ／ exude=内側からじわじわにじみ出る(雰囲気にも) ／ vent=たまった感情・空気を出口から吐き出す(vent one's anger on ~)",
+      "note": "emit=(光・熱・ガスを)出す ／ discharge=中身を放出する・解放する ／ release=解き放つ ／ shed=(葉・涙・光を)落とす・発する ／ exude=内側からじわじわにじみ出る(雰囲気にも) ／ vent=たまった感情・空気を出口から吐き出す(vent one's anger on ~) ／ secrete=体・細胞が役立つ物を作ってしみ出させる(分泌) ／ excrete=いらない物を分けて体の外へ捨てる(排出)",
       "words": [
         "emit",
         "discharge",
         "release",
         "shed",
         "exude",
-        "vent"
+        "vent",
+        "secrete",
+        "excrete"
       ]
     },
     {
@@ -3121,13 +3124,15 @@
     },
     {
       "title": "使い分け:のぼる・おりる",
-      "note": "climb=手足を使ってよじ登る ／ ascend=(堅く)上へのぼる ／ descend=(堅く)下へおりる・子孫である ／ mount=(馬・壇に)上がる ／ scramble=手足を総動員してあわただしくよじ登る(scramble for=奪い合う)",
+      "note": "climb=手足を使ってよじ登る ／ ascend=(堅く)上へのぼる ／ descend=(堅く)下へおりる・子孫である ／ mount=(馬・壇に)上がる ／ scramble=手足を総動員してあわただしくよじ登る(scramble for=奪い合う) ／ clamber=手足でぎこちなく苦労してよじ登る ／ alight=乗り物から降りる・鳥がふわっととまる",
       "words": [
         "climb",
         "ascend",
         "descend",
         "mount",
-        "scramble"
+        "scramble",
+        "clamber",
+        "alight"
       ]
     },
     {
@@ -3491,7 +3496,7 @@
     },
     {
       "title": "使い分け:訳す・解釈する",
-      "note": "translate=(文書を)別の言語へ意味を運ぶ ／ interpret=(自分なりに)読み解く・通訳する ／ convey=意味を運んで伝える ／ construe=言葉や行動を「こういう意味だ」と受け取る(construe A as B) ／ paraphrase=同じ言語のまま別の言葉で言い直す ／ decipher=暗号や読みにくい字を苦労して読み解く ／ misinterpret=相手の意図とちがう意味に読み取る",
+      "note": "translate=(文書を)別の言語へ意味を運ぶ ／ interpret=(自分なりに)読み解く・通訳する ／ convey=意味を運んで伝える ／ construe=言葉や行動を「こういう意味だ」と受け取る(construe A as B) ／ paraphrase=同じ言語のまま別の言葉で言い直す ／ decipher=暗号や読みにくい字を苦労して読み解く ／ misinterpret=相手の意図とちがう意味に読み取る ／ encode=意味を記号・暗号の形に詰めこむ(記憶に取りこむ) ／ decode=記号・暗号の箱を開けて意味を取り出す(しぐさの意味も読む)",
       "words": [
         "translate",
         "interpret",
@@ -3499,7 +3504,9 @@
         "construe",
         "paraphrase",
         "decipher",
-        "misinterpret"
+        "misinterpret",
+        "encode",
+        "decode"
       ]
     },
     {
@@ -4291,7 +4298,7 @@
     },
     {
       "title": "使い分け:食べる・飲む",
-      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch)",
+      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも)",
       "words": [
         "eat",
         "bite",
@@ -4312,7 +4319,8 @@
         "guzzle",
         "voracious",
         "glutton",
-        "binge"
+        "binge",
+        "ingest"
       ]
     },
     {
@@ -6146,7 +6154,7 @@
     },
     {
       "title": "使い分け:掘る・埋める・まく・収穫する",
-      "note": "dig=土をかき出して下へ穴を掘る ／ bury=穴に入れて上から土をかぶせ見えなくする(dig の反対) ／ sow=種をぱらぱら一面にまく(始まり) ／ harvest=実ったものを刈り取って一度に集める(終わり) ／ unearth=埋もれていたものを掘り当てる・(事実を)見つけ出す ／ excavate=遺跡・地面を計画的に大きく掘る ／ dredge=水の底をさらう・(昔の話を)蒸し返す ／ plow=すきで土を押し割りながらぐいぐい進む(plow through=苦労して進める) ／ furrow=すきで引いた細長い溝・額の深いしわ(furrow one's brow=眉をひそめる) ／ irrigate=水路を引いて乾いた土地に水を回す(しくみ。植物に水をやるのは water) ／ fertilize=土に肥料をやって実りやすくする・受精させる(fertilizer=肥料)",
+      "note": "dig=土をかき出して下へ穴を掘る ／ bury=穴に入れて上から土をかぶせ見えなくする(dig の反対) ／ sow=種をぱらぱら一面にまく(始まり) ／ harvest=実ったものを刈り取って一度に集める(終わり) ／ unearth=埋もれていたものを掘り当てる・(事実を)見つけ出す ／ excavate=遺跡・地面を計画的に大きく掘る ／ dredge=水の底をさらう・(昔の話を)蒸し返す ／ plow=すきで土を押し割りながらぐいぐい進む(plow through=苦労して進める) ／ furrow=すきで引いた細長い溝・額の深いしわ(furrow one's brow=眉をひそめる) ／ irrigate=水路を引いて乾いた土地に水を回す(しくみ。植物に水をやるのは water) ／ fertilize=土に肥料をやって実りやすくする・受精させる(fertilizer=肥料) ／ burrow=動物が巣穴を掘ってもぐりこむ ／ entomb=墓・岩・氷の中にすっぽり閉じこめる",
       "words": [
         "dig",
         "bury",
@@ -6158,7 +6166,9 @@
         "plow",
         "furrow",
         "irrigate",
-        "fertilize"
+        "fertilize",
+        "burrow",
+        "entomb"
       ]
     },
     {
