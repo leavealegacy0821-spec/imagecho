@@ -1,0 +1,94 @@
+{
+  "word": "scuttle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈskʌtl/",
+  "core_image": {
+    "text": "自分で船底に穴をあけて沈める/ちょこちょこ逃げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M20,90 L110,90 L96,116 L34,116 Z\"/><line x1=\"64\" y1=\"90\" x2=\"64\" y2=\"56\"/><line x1=\"15\" y1=\"120\" x2=\"120\" y2=\"120\"/><line x1=\"64\" y1=\"124\" x2=\"64\" y2=\"150\"/><polyline points=\"67.8,143 64,150 60.2,143\"/><circle cx=\"170\" cy=\"128\" r=\"10\"/><line x1=\"160\" y1=\"138\" x2=\"154\" y2=\"140\"/><line x1=\"180\" y1=\"138\" x2=\"186\" y2=\"140\"/><line x1=\"186\" y1=\"120\" x2=\"222\" y2=\"120\"/><polyline points=\"215,116.2 222,120 215,123.8\"/></g><text x=\"64\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">沈める</text><text x=\"170\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちょこちょこ</text></svg>"
+  },
+  "etymology": "(1)scuttle=船の小窓・穴 → 船底に穴をあける → 自分の船をわざと沈める → (計画・取引を)自らつぶす・台無しにする (2)scud(さっと走る)と同じ系統 → 小走りにちょこちょこ逃げる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to deliberately cause something to fail; to sink your own ship on purpose; to run with short quick steps."
+    }
+  ],
+  "cautions": [
+    "入試では「(計画・取引・交渉を)だめにする」:scuttle the deal / plan",
+    "別の意味「(カニ・ネズミなどが)ちょこちょこ走る」:scuttle away / off",
+    "derail=途中で軌道から外して止める。scuttle=(多く内側から)わざと沈めてだめにする",
+    "torpedo=外から一撃でぶちこわす。scuttle=自分たちの手で沈める(内側から)"
+  ],
+  "patterns": [
+    {
+      "form": "scuttle the deal / plan",
+      "meaning": "取引・計画をだめにする"
+    },
+    {
+      "form": "scuttle a ship",
+      "meaning": "船を(わざと)沈める"
+    },
+    {
+      "form": "scuttle away / off",
+      "meaning": "ちょこちょこと逃げる"
+    },
+    {
+      "form": "scuttle across A",
+      "meaning": "Aをちょこまか横切る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "取引",
+      "en": "Last-minute demands scuttled the deal.",
+      "ja": "土壇場の要求のせいで取引はだめになった。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The government scuttled plans for a new airport.",
+      "ja": "政府は新空港の計画を取りやめた。"
+    },
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The crew scuttled the ship to keep it from the enemy.",
+      "ja": "乗組員は敵に渡さないよう船をわざと沈めた。"
+    },
+    {
+      "source": "original",
+      "label": "カニ",
+      "en": "A crab scuttled across the sand.",
+      "ja": "カニが砂の上をちょこちょこ横切った。"
+    },
+    {
+      "source": "original",
+      "label": "ネズミ",
+      "en": "The mouse scuttled away when I turned on the light.",
+      "ja": "明かりをつけるとネズミがちょろちょろ逃げていった。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "Their refusal to compromise scuttled the talks.",
+      "ja": "彼らが歩み寄らなかったので交渉は決裂した。"
+    }
+  ],
+  "check_points": [
+    "scuttle the deal を訳せるか",
+    "scuttle の「走る」意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "scuttle the plan / deal がニュース英文に出る。言いかえ(ruin, wreck, abandon)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4631
+    }
+  ]
+}

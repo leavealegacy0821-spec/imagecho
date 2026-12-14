@@ -1,0 +1,90 @@
+{
+  "word": "backtrack",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈbæktræk/",
+  "core_image": {
+    "text": "来た道をうしろへ引き返す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"72\" x2=\"130\" y2=\"88\"/><line x1=\"150\" y1=\"72\" x2=\"168\" y2=\"90\"/><line x1=\"40\" y1=\"30\" x2=\"200\" y2=\"30\" stroke-dasharray=\"5 5\"/><polyline points=\"193,26.2 200,30 193,33.8\"/><line x1=\"136\" y1=\"110\" x2=\"60\" y2=\"110\"/><polyline points=\"67,113.8 60,110 67,106.2\"/></g><text x=\"200\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">来た道</text><text x=\"96\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引き返す</text></svg>"
+  },
+  "etymology": "back(うしろへ)+ track(通った跡・道)→ 通ってきた道を引き返す → (発言・約束・方針から)後退する・前言を撤回する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to go back along the same path; to change your opinion or promise, often because of criticism."
+    }
+  ],
+  "cautions": [
+    "入試では「(発言・約束・方針から)後退する・ひっこめる」:backtrack on a promise",
+    "backtrack on A=Aから後退する(on を落とさない)",
+    "retract=言ったことをはっきり取り消す。backtrack=押されて少しずつ引き下がる・方針を後退させる",
+    "go back=もどる(広い)。backtrack=来たのと同じ道を逆にたどる"
+  ],
+  "patterns": [
+    {
+      "form": "backtrack on A",
+      "meaning": "A(約束・発言・方針)から後退する"
+    },
+    {
+      "form": "backtrack to A",
+      "meaning": "Aまで引き返す"
+    },
+    {
+      "form": "be forced to backtrack",
+      "meaning": "後退を余儀なくされる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "道",
+      "en": "We took a wrong turn and had to backtrack.",
+      "ja": "道をまちがえたので引き返さなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "約束",
+      "en": "The government backtracked on its promise to cut taxes.",
+      "ja": "政府は減税の約束から後退した。"
+    },
+    {
+      "source": "original",
+      "label": "発言",
+      "en": "After the criticism, the actor backtracked on his comments.",
+      "ja": "批判を受け、その俳優は自分の発言をひっこめた。"
+    },
+    {
+      "source": "original",
+      "label": "方針",
+      "en": "The company was forced to backtrack on the price increase.",
+      "ja": "その会社は値上げを撤回せざるを得なかった。"
+    },
+    {
+      "source": "original",
+      "label": "山",
+      "en": "The trail was blocked, so we backtracked to the hut.",
+      "ja": "道がふさがっていたので山小屋まで引き返した。"
+    },
+    {
+      "source": "original",
+      "label": "話",
+      "en": "Let me backtrack a little and explain the background.",
+      "ja": "少し話をもどして背景を説明させてください。"
+    }
+  ],
+  "check_points": [
+    "backtrack on a promise を訳せるか",
+    "backtrack と retract のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "backtrack on A(約束・方針から後退する)が長文・言いかえ(retreat, reverse)で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4634
+    }
+  ]
+}

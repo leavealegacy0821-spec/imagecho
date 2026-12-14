@@ -1,0 +1,98 @@
+{
+  "word": "torpedo",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/tɔːrˈpiːdoʊ/",
+  "core_image": {
+    "text": "魚雷の一撃で、計画をまるごと沈める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M130,96 L220,96 L206,124 L144,124 Z\"/><line x1=\"176\" y1=\"96\" x2=\"176\" y2=\"66\"/><line x1=\"15\" y1=\"128\" x2=\"225\" y2=\"128\"/><ellipse cx=\"60\" cy=\"110\" rx=\"26\" ry=\"6\"/><line x1=\"90\" y1=\"110\" x2=\"136\" y2=\"110\"/><polyline points=\"129,106.2 136,110 129,113.8\"/></g><text x=\"60\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">魚雷</text><text x=\"176\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一撃</text></svg>"
+  },
+  "etymology": "ラテン語 torpedo(シビレエイ。torpid=しびれた と同じ根)→ 敵をしびれさせる兵器 → 魚雷 → 魚雷で沈める → (計画・法案などを)一撃でつぶす",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a long weapon that travels underwater and explodes when it hits a ship."
+    },
+    {
+      "pos": "動詞",
+      "text": "to attack a ship with a torpedo; to completely ruin a plan or chance."
+    }
+  ],
+  "cautions": [
+    "入試では動詞「(計画・法案・可能性を)ぶちこわす」:torpedo the bill / one's chances",
+    "scuttle=(多く内側から)わざと沈める。torpedo=外から一撃で沈める・ぶちこわす",
+    "複数形は torpedoes(-es)。動詞は torpedoes - torpedoed"
+  ],
+  "patterns": [
+    {
+      "form": "torpedo a plan / bill",
+      "meaning": "計画・法案をぶちこわす"
+    },
+    {
+      "form": "torpedo one's chances",
+      "meaning": "チャンスをつぶす"
+    },
+    {
+      "form": "be torpedoed",
+      "meaning": "魚雷で撃沈される・ぶちこわされる"
+    },
+    {
+      "form": "fire a torpedo",
+      "meaning": "魚雷を発射する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "法案",
+      "en": "The opposition torpedoed the bill in the Senate.",
+      "ja": "野党は上院でその法案をつぶした。"
+    },
+    {
+      "source": "original",
+      "label": "チャンス",
+      "en": "One careless mistake torpedoed his chances of winning.",
+      "ja": "一つの不注意なミスで彼の優勝の可能性はつぶれた。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The scandal torpedoed the merger.",
+      "ja": "そのスキャンダルで合併はご破算になった。"
+    },
+    {
+      "source": "original",
+      "label": "戦争",
+      "en": "The ship was torpedoed and sank within minutes.",
+      "ja": "その船は魚雷攻撃を受け、数分で沈んだ。"
+    },
+    {
+      "source": "original",
+      "label": "兵器",
+      "en": "The submarine fired two torpedoes.",
+      "ja": "潜水艦は魚雷を2発発射した。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "A leaked email torpedoed the negotiations.",
+      "ja": "流出したメールで交渉はぶちこわしになった。"
+    }
+  ],
+  "check_points": [
+    "torpedo the bill を訳せるか",
+    "torpedo と scuttle のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞 torpedo(計画・可能性をつぶす)がニュース英文に出る。言いかえ(wreck, ruin, sink)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4632
+    }
+  ]
+}

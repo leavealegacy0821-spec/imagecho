@@ -1,0 +1,90 @@
+{
+  "word": "waylay",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/weɪˈleɪ/",
+  "core_image": {
+    "text": "道の途中で待ちぶせして、呼び止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"90\"/><line x1=\"60\" y1=\"72\" x2=\"42\" y2=\"90\"/><line x1=\"80\" y1=\"60\" x2=\"130\" y2=\"60\"/><polyline points=\"123,56.2 130,60 123,63.8\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"150\" y2=\"66\"/><line x1=\"180\" y1=\"72\" x2=\"196\" y2=\"92\"/><rect x=\"200\" y=\"96\" width=\"24\" height=\"44\"/></g><text x=\"40\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通り道</text><text x=\"210\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">待ちぶせ</text></svg>"
+  },
+  "etymology": "way(道)+ lay(置く・ひそませる)→ 道に人をひそませる → 待ちぶせして襲う → (人を)途中で呼び止めて足止めする → (be waylaid)用事で遅れる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stop someone who is going somewhere, especially to talk to them or attack them; to delay someone."
+    }
+  ],
+  "cautions": [
+    "いまは「襲う」より「(話しかけるために)途中で呼び止める・足止めする」が多い",
+    "be waylaid=途中で足止めを食う・用事で遅れる:I was waylaid by a phone call.",
+    "不規則変化:waylay - waylaid - waylaid(lay と同じ)",
+    "intercept=向かうものを横から割り込んで取る(物・情報)。waylay=通る人を待ちかまえて止める(人)"
+  ],
+  "patterns": [
+    {
+      "form": "waylay A",
+      "meaning": "Aを待ちぶせする・途中で呼び止める"
+    },
+    {
+      "form": "be waylaid (by A)",
+      "meaning": "(Aで)足止めされる・遅れる"
+    },
+    {
+      "form": "waylay A on the way to B",
+      "meaning": "Bへ行く途中のAを呼び止める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "呼び止める",
+      "en": "A reporter waylaid the actor at the airport.",
+      "ja": "記者が空港で俳優を待ちかまえて呼び止めた。"
+    },
+    {
+      "source": "original",
+      "label": "遅れる",
+      "en": "Sorry I'm late. I was waylaid by my boss.",
+      "ja": "遅れてごめん。上司につかまっていたんだ。"
+    },
+    {
+      "source": "original",
+      "label": "襲う",
+      "en": "The travelers were waylaid by bandits in the mountains.",
+      "ja": "旅人たちは山の中で盗賊に襲われた。"
+    },
+    {
+      "source": "original",
+      "label": "廊下",
+      "en": "A student waylaid the teacher in the hallway with a question.",
+      "ja": "生徒が廊下で先生を呼び止めて質問した。"
+    },
+    {
+      "source": "original",
+      "label": "用事",
+      "en": "I was waylaid on my way home by an old friend.",
+      "ja": "帰る途中で昔の友人に引き止められた。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "Our plans were waylaid by a sudden storm.",
+      "ja": "私たちの計画は突然の嵐で足止めされた。"
+    }
+  ],
+  "check_points": [
+    "I was waylaid by my boss. を訳せるか",
+    "waylay の過去形・過去分詞を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be waylaid(足止めされる)の形で物語文に出る。言いかえ(stop, delay, ambush)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4630
+    }
+  ]
+}

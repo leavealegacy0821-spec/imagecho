@@ -1,0 +1,93 @@
+{
+  "word": "sidetrack",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsaɪdtræk/",
+  "core_image": {
+    "text": "本線から横の引きこみ線へそらす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"70\" y2=\"88\"/><line x1=\"50\" y1=\"72\" x2=\"34\" y2=\"90\"/><line x1=\"70\" y1=\"40\" x2=\"220\" y2=\"40\"/><line x1=\"70\" y1=\"60\" x2=\"210\" y2=\"60\"/><polyline points=\"203,56.2 210,60 203,63.8\"/><path d=\"M120,60 Q150,60 170,96\"/><line x1=\"150\" y1=\"70\" x2=\"186\" y2=\"120\" stroke-dasharray=\"5 5\"/><polyline points=\"185,112.1 186,120 178.8,116.5\"/></g><text x=\"200\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本題</text><text x=\"214\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わき道</text></svg>"
+  },
+  "etymology": "side(わきの)+ track(線路)→ 列車を本線から待避線へ入れる → (人・話を)本題からそらす → be sidetracked=気がそれる・わき道にそれる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make someone stop doing what they intended and start doing or talking about something less important."
+    }
+  ],
+  "cautions": [
+    "ほとんど受け身で使う:get / be sidetracked (by A)=(Aに)気をとられて本題からそれる",
+    "distract=注意を別のものへ引っぱる(集中を乱す)。sidetrack=進んでいた本筋の作業・話から、わき道へそらしてしまう",
+    "derail=軌道から外して止める(頓挫)。sidetrack=止めはしないが本筋から横へずらす"
+  ],
+  "patterns": [
+    {
+      "form": "get / be sidetracked",
+      "meaning": "わき道にそれる・気がそれる"
+    },
+    {
+      "form": "be sidetracked by A",
+      "meaning": "Aに気をとられて本題からそれる"
+    },
+    {
+      "form": "sidetrack A",
+      "meaning": "A(人・話)を本題からそらす"
+    },
+    {
+      "form": "sidetrack A from B",
+      "meaning": "AをBからそらす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "勉強",
+      "en": "I meant to study, but I got sidetracked by my phone.",
+      "ja": "勉強するつもりだったが、スマホに気をとられてしまった。"
+    },
+    {
+      "source": "original",
+      "label": "話",
+      "en": "Sorry, I got sidetracked. Where was I?",
+      "ja": "ごめん、話がそれた。どこまで話したっけ。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "The meeting was sidetracked by an argument about money.",
+      "ja": "会議はお金をめぐる言い争いで本題からそれた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Don't let anyone sidetrack you from your goal.",
+      "ja": "だれにも目標からそらされないようにしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The minister tried to sidetrack the question.",
+      "ja": "大臣はその質問をはぐらかそうとした。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "We can't afford to be sidetracked now.",
+      "ja": "いまわき道にそれている余裕はない。"
+    }
+  ],
+  "check_points": [
+    "I got sidetracked. を訳せるか",
+    "sidetrack と derail のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "get sidetracked(気がそれる)の形で会話文・長文に出る。言いかえ(distract, divert)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4629
+    }
+  ]
+}
