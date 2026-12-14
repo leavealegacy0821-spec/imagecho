@@ -1,0 +1,103 @@
+{
+  "word": "override",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌoʊvərˈraɪd/",
+  "core_image": {
+    "text": "上から乗りこえて、決定や指示を押しのける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"96\" width=\"60\" height=\"44\"/><line x1=\"96\" y1=\"102\" x2=\"144\" y2=\"134\"/><line x1=\"144\" y1=\"102\" x2=\"96\" y2=\"134\"/><line x1=\"120\" y1=\"18\" x2=\"120\" y2=\"88\"/><polyline points=\"123.8,81 120,88 116.2,81\"/></g><text x=\"180\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上から</text></svg>"
+  },
+  "etymology": "over(上を)+ ride(馬で乗る)→ 上から踏みつけて乗りこえる → (他人の決定・反対を)くつがえす・無視する → (他のことより)優先する → (自動の制御を)手動で切りかえる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to use your authority to reject someone else's decision; to be more important than something else; to stop an automatic process and control it yourself."
+    },
+    {
+      "pos": "名詞",
+      "text": "a device or system for stopping an automatic process."
+    }
+  ],
+  "cautions": [
+    "活用は override - overrode - overridden(ride と同じ変化)",
+    "A override(s) B=AがBに優先する(take precedence over と同じ)。overriding concern=最優先の関心事",
+    "revoke=自分で出したものを取り消す/override=上の立場から他人の決定を押しのけて無効にする",
+    "override A's objections=Aの反対を押し切る"
+  ],
+  "patterns": [
+    {
+      "form": "override A",
+      "meaning": "Aをくつがえす・無効にする"
+    },
+    {
+      "form": "override A's objections",
+      "meaning": "Aの反対を押し切る"
+    },
+    {
+      "form": "A override(s) B",
+      "meaning": "AがBに優先する"
+    },
+    {
+      "form": "overriding",
+      "meaning": "最優先の"
+    },
+    {
+      "form": "manual override",
+      "meaning": "手動切りかえ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "くつがえす",
+      "en": "The president overrode the committee's decision.",
+      "ja": "大統領は委員会の決定をくつがえした。"
+    },
+    {
+      "source": "original",
+      "label": "押し切る",
+      "en": "The manager overrode our objections and started the project.",
+      "ja": "部長は私たちの反対を押し切って計画を始めた。"
+    },
+    {
+      "source": "original",
+      "label": "優先する",
+      "en": "Safety concerns override all other considerations.",
+      "ja": "安全への配慮は他のすべての考慮より優先する。"
+    },
+    {
+      "source": "original",
+      "label": "overriding",
+      "en": "Her overriding concern was her children's health.",
+      "ja": "彼女にとって最も大事な関心事は子どもたちの健康だった。"
+    },
+    {
+      "source": "original",
+      "label": "手動",
+      "en": "The pilot overrode the automatic system.",
+      "ja": "操縦士は自動システムを手動に切りかえた。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "His fear was overridden by curiosity.",
+      "ja": "彼の恐怖心は好奇心に押しのけられた。"
+    }
+  ],
+  "check_points": [
+    "override の過去形・過去分詞を言えるか",
+    "A overrides B の意味(優先する)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「決定をくつがえす」「〜に優先する」、overriding の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4549
+    }
+  ]
+}

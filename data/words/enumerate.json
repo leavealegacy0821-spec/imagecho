@@ -1,0 +1,90 @@
+{
+  "word": "enumerate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈnuːməreɪt/",
+  "core_image": {
+    "text": "1つ、2つ…と、順番に数え上げていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"80\" r=\"14\"/><circle cx=\"96\" cy=\"80\" r=\"14\"/><circle cx=\"142\" cy=\"80\" r=\"14\"/><circle cx=\"188\" cy=\"80\" r=\"14\"/><line x1=\"36\" y1=\"116\" x2=\"204\" y2=\"116\"/><polyline points=\"197,112.2 204,116 197,119.8\"/></g><text x=\"120\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つずつ順に</text></svg>"
+  },
+  "etymology": "e(外へ)+ numer(数。number・numerous・innumerable と同じ根)→ 数を外に出す → 一つ一つ数え上げる → (理由・項目を)列挙する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to name things on a list one by one."
+    }
+  ],
+  "cautions": [
+    "list=表・一覧にして並べる/enumerate=順番に一つずつ挙げていく(かたい語)",
+    "enumerate the reasons / advantages=理由・利点を列挙する",
+    "innumerable=数えきれない(in=〜ない+numer)、numerous=多数の と同じ根",
+    "名詞 enumeration=列挙"
+  ],
+  "patterns": [
+    {
+      "form": "enumerate A",
+      "meaning": "Aを列挙する"
+    },
+    {
+      "form": "enumerate the reasons for A",
+      "meaning": "Aの理由を一つずつ挙げる"
+    },
+    {
+      "form": "enumeration",
+      "meaning": "列挙"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "列挙",
+      "en": "The report enumerates the advantages of the new system.",
+      "ja": "報告書は新しい制度の利点を列挙している。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "He enumerated the reasons why he could not come.",
+      "ja": "彼は来られない理由を一つずつ挙げた。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "The rules are clearly enumerated in the handbook.",
+      "ja": "規則は手引きにはっきり列挙されている。"
+    },
+    {
+      "source": "original",
+      "label": "数える",
+      "en": "It is impossible to enumerate all the stars.",
+      "ja": "すべての星を数え上げるのは不可能だ。"
+    },
+    {
+      "source": "original",
+      "label": "手順",
+      "en": "Could you enumerate the steps in order?",
+      "ja": "手順を順番に挙げてもらえますか。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The speech was a long enumeration of problems.",
+      "ja": "その演説は問題点を長々と並べたものだった。"
+    }
+  ],
+  "check_points": [
+    "list とのちがいを言えるか",
+    "numer(数)を持つ語を2つ挙げられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で「(理由・特徴を)列挙する」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4554
+    }
+  ]
+}

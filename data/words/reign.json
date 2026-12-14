@@ -1,0 +1,99 @@
+{
+  "word": "reign",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/reɪn/",
+  "core_image": {
+    "text": "王座について、その場全体を治める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><polyline points=\"108,40 108,24 114,32 120,22 126,32 132,24 132,40\"/><line x1=\"120\" y1=\"74\" x2=\"96\" y2=\"92\"/><line x1=\"120\" y1=\"74\" x2=\"144\" y2=\"92\"/><line x1=\"150\" y1=\"64\" x2=\"200\" y2=\"50\"/><polyline points=\"192.2,48.2 200,50 194.3,55.6\"/><line x1=\"90\" y1=\"64\" x2=\"40\" y2=\"50\"/><polyline points=\"45.7,55.6 40,50 47.8,48.2\"/></g><text x=\"200\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">治める</text></svg>"
+  },
+  "etymology": "regnum(ラテン語:王の支配。regal・regime・region と同じ根)→ 王として治める → (名詞)治世・在位期間 → (ある気分・状態が)その場を支配する・広く行きわたる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be the king or queen of a country; (of a feeling or situation) to be the strongest or most important."
+    },
+    {
+      "pos": "名詞",
+      "text": "the period of time when a king or queen rules."
+    }
+  ],
+  "cautions": [
+    "発音は /reɪn/ で g を読まない。rain(雨)・rein(手綱)と同じ音",
+    "reign over A=Aを治める(自動詞なので over が要る)",
+    "rule=法・力で実際に治める/reign=王位にある(実権がなくてもよい)。The Queen reigns but does not rule.",
+    "Silence reigned.=静まりかえった(状態が支配する)。reigning champion=現チャンピオン"
+  ],
+  "patterns": [
+    {
+      "form": "reign over A",
+      "meaning": "Aを治める"
+    },
+    {
+      "form": "during the reign of A",
+      "meaning": "Aの治世の間に"
+    },
+    {
+      "form": "A reign(s)",
+      "meaning": "A(静けさ・混乱など)が支配する"
+    },
+    {
+      "form": "reigning",
+      "meaning": "現在王位にある・現…"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "治める",
+      "en": "Queen Victoria reigned over Britain for more than sixty years.",
+      "ja": "ヴィクトリア女王は60年以上イギリスを治めた。"
+    },
+    {
+      "source": "original",
+      "label": "治世",
+      "en": "The temple was built during the reign of the emperor.",
+      "ja": "その寺はその皇帝の治世に建てられた。"
+    },
+    {
+      "source": "original",
+      "label": "静けさ",
+      "en": "When the teacher entered, silence reigned in the classroom.",
+      "ja": "先生が入ってくると、教室は静まりかえった。"
+    },
+    {
+      "source": "original",
+      "label": "混乱",
+      "en": "Confusion reigned after the sudden announcement.",
+      "ja": "突然の発表の後、混乱が広がった。"
+    },
+    {
+      "source": "original",
+      "label": "reigning",
+      "en": "She is the reigning world champion.",
+      "ja": "彼女は現在の世界チャンピオンだ。"
+    },
+    {
+      "source": "original",
+      "label": "rule との差",
+      "en": "The king reigned, but the ministers actually ruled.",
+      "ja": "王は王位にあったが、実際に政治を行ったのは大臣たちだった。"
+    }
+  ],
+  "check_points": [
+    "reign の発音を言えるか",
+    "Silence reigned. を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「治世」、Silence / Chaos reigned の形で出る。発音問題にも出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4551
+    }
+  ]
+}
