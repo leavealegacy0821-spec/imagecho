@@ -1,0 +1,99 @@
+{
+  "word": "static",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈstætɪk/",
+  "core_image": {
+    "text": "ぴたりと止まって、動きも変化もない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"96\" width=\"44\" height=\"44\"/><line x1=\"30\" y1=\"86\" x2=\"30\" y2=\"70\"/><line x1=\"94\" y1=\"86\" x2=\"94\" y2=\"70\"/><polyline points=\"130,70 150,70 160,60 170,80 180,60 190,80 200,60 210,80 220,70\"/><rect x=\"140\" y=\"96\" width=\"70\" height=\"44\"/></g><text x=\"62\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">止まったまま</text><text x=\"175\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ザーッ</text></svg>"
+  },
+  "etymology": "ギリシャ語 statikos(立ち止まらせる。stand・state と同じ根)→ 1か所にとどまっている → 動き・変化がない・停滞した → (電気が)流れずにたまった・静電気 → (ラジオ・テレビの)雑音",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not moving or changing; staying at the same level."
+    },
+    {
+      "pos": "名詞",
+      "text": "electricity that collects on a surface; noise on a radio or television caused by electrical signals."
+    }
+  ],
+  "cautions": [
+    "「静かな」ではなく「動かない・変化がない」:Prices have remained static.(価格は横ばいだ)",
+    "名詞で「静電気」「(ラジオの)雑音」:static electricity / I can only hear static.",
+    "stagnant=流れるはずのものが止まってよどむ(悪い意味が強い)。static=単に動き・変化がない(中立)",
+    "反対は dynamic=動きのある・活発な"
+  ],
+  "patterns": [
+    {
+      "form": "remain static",
+      "meaning": "変わらないままである・横ばいだ"
+    },
+    {
+      "form": "a static population",
+      "meaning": "増えも減りもしない人口"
+    },
+    {
+      "form": "static electricity",
+      "meaning": "静電気"
+    },
+    {
+      "form": "static vs. dynamic",
+      "meaning": "静的⇔動的"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "価格",
+      "en": "House prices have remained static for two years.",
+      "ja": "住宅価格はこの2年横ばいのままだ。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "Language is not static; it is always changing.",
+      "ja": "言語は止まっているものではなく、いつも変化している。"
+    },
+    {
+      "source": "original",
+      "label": "人口",
+      "en": "The town's population has been static since 2010.",
+      "ja": "その町の人口は2010年から増えも減りもしていない。"
+    },
+    {
+      "source": "original",
+      "label": "写真",
+      "en": "A static image is less eye-catching than a video.",
+      "ja": "動かない画像は動画ほど人目を引かない。"
+    },
+    {
+      "source": "original",
+      "label": "静電気",
+      "en": "Static electricity made her hair stand up.",
+      "ja": "静電気で彼女の髪が逆立った。"
+    },
+    {
+      "source": "original",
+      "label": "雑音",
+      "en": "The radio was full of static during the storm.",
+      "ja": "嵐の間、ラジオは雑音だらけだった。"
+    }
+  ],
+  "check_points": [
+    "remain static を訳せるか",
+    "static の反対の語(dynamic)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "remain static(横ばい)や Language is not static. の形で長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4610
+    }
+  ]
+}
