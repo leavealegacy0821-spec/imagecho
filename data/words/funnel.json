@@ -1,0 +1,99 @@
+{
+  "word": "funnel",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfʌnl/",
+  "core_image": {
+    "text": "広い口で集めて、細い1か所へしぼりこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"30\" x2=\"110\" y2=\"90\"/><line x1=\"180\" y1=\"30\" x2=\"130\" y2=\"90\"/><line x1=\"60\" y1=\"30\" x2=\"180\" y2=\"30\"/><line x1=\"110\" y1=\"90\" x2=\"110\" y2=\"114\"/><line x1=\"130\" y1=\"90\" x2=\"130\" y2=\"114\"/><circle cx=\"92\" cy=\"42\" r=\"4\"/><circle cx=\"120\" cy=\"44\" r=\"4\"/><circle cx=\"148\" cy=\"42\" r=\"4\"/><circle cx=\"106\" cy=\"60\" r=\"4\"/><circle cx=\"134\" cy=\"60\" r=\"4\"/><line x1=\"120\" y1=\"118\" x2=\"120\" y2=\"150\"/><polyline points=\"123.8,143 120,150 116.2,143\"/></g><text x=\"38\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たくさん</text><text x=\"184\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1か所へ</text></svg>"
+  },
+  "etymology": "ラテン語 infundere(中へ注ぐ。fuse・refund と同じ「注ぐ」の根)から → (名)じょうご・(船・機関車の)煙突 → (動)じょうごで注ぐように、広く集めたものを細い出口へ流しこむ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move or send something through a narrow space, or to send money, people, etc. to a particular place."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tube that is wide at the top and narrow at the bottom, used for pouring things into a small opening."
+    }
+  ],
+  "cautions": [
+    "動詞は funnel A into / to B(AをBへ流しこむ・回す)。お金・人・情報が「たくさん集まって1か所へ」の絵",
+    "channel=決まった道すじで流す。funnel=広い入口から細い出口へしぼって集中させる",
+    "名詞「じょうご」のほか、船の「煙突」の意味も(Titanic's funnels)",
+    "比ゆで「(人の流れを)誘導する」:funnel customers to the store"
+  ],
+  "patterns": [
+    {
+      "form": "funnel A into B",
+      "meaning": "AをBに流しこむ"
+    },
+    {
+      "form": "funnel A to B",
+      "meaning": "AをBへ回す・送る"
+    },
+    {
+      "form": "funnel through A",
+      "meaning": "Aを通って流れこむ"
+    },
+    {
+      "form": "a funnel",
+      "meaning": "じょうご・煙突"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "液体",
+      "en": "He used a funnel to pour oil into the bottle.",
+      "ja": "彼はじょうごを使ってびんに油を注いだ。"
+    },
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "Donations were funneled to the victims of the earthquake.",
+      "ja": "寄付金は地震の被災者のもとへ回された。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The narrow gate funneled the crowd into a single line.",
+      "ja": "狭い門のせいで、群衆は1列になって流れこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "風",
+      "en": "The wind funnels through the narrow valley.",
+      "ja": "風は狭い谷を通って吹きこんでくる。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "All questions are funneled to one office.",
+      "ja": "すべての質問は1つの窓口に集められる。"
+    },
+    {
+      "source": "original",
+      "label": "煙突",
+      "en": "Smoke was pouring out of the ship's funnel.",
+      "ja": "船の煙突から煙がもくもくと出ていた。"
+    }
+  ],
+  "check_points": [
+    "funnel と channel のちがいを言えるか",
+    "funnel A to B を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "お金・人の流れを述べる長文で出る。名詞「じょうご」も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4589
+    }
+  ]
+}

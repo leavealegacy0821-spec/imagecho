@@ -1,0 +1,94 @@
+{
+  "word": "parry",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈpæri/",
+  "core_image": {
+    "text": "向かってきた攻撃や質問を、横へ受け流す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"98\" y2=\"66\"/><line x1=\"70\" y1=\"74\" x2=\"56\" y2=\"98\"/><line x1=\"92\" y1=\"82\" x2=\"112\" y2=\"32\"/><line x1=\"212\" y1=\"56\" x2=\"120\" y2=\"48\"/><polyline points=\"126.7,52.4 120,48 127.3,44.8\"/><line x1=\"116\" y1=\"44\" x2=\"158\" y2=\"14\" stroke-dasharray=\"5 5\"/><polyline points=\"150.1,15 158,14 154.5,21.2\"/></g><text x=\"180\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">攻撃・質問</text><text x=\"204\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">受け流す</text></svg>"
+  },
+  "etymology": "フランス語 parer(身構えて防ぐ。ラテン語 parare=準備する、prepare と同じ根)→ 剣で相手の突きを横へはじく → (質問・批判を)うまくかわす・はぐらかす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to push away a blow or weapon; to avoid answering a difficult question directly."
+    }
+  ],
+  "cautions": [
+    "フェンシング・剣の「受け流す」から、記者会見の「質問をはぐらかす」に広がる:parry questions",
+    "dodge=体ごとひょいとよける。parry=正面から受けて、自分の武器・言葉で横へそらす",
+    "evade=するりとかわして逃れる(責任・税)。parry は「その場でうまく言いかえす・切り返す」感じ",
+    "deflect=まっすぐ来たものを横へそらす(広く使う)。parry は剣や受け答えの技術に重点"
+  ],
+  "patterns": [
+    {
+      "form": "parry A",
+      "meaning": "Aを受け流す"
+    },
+    {
+      "form": "parry a question",
+      "meaning": "質問をはぐらかす"
+    },
+    {
+      "form": "parry a blow",
+      "meaning": "一撃をかわす"
+    },
+    {
+      "form": "parry A with B",
+      "meaning": "AをBで切り返す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "剣",
+      "en": "The knight parried the blow with his sword.",
+      "ja": "騎士は剣でその一撃を受け流した。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "The minister skillfully parried questions about the scandal.",
+      "ja": "大臣はスキャンダルについての質問をうまくはぐらかした。"
+    },
+    {
+      "source": "original",
+      "label": "批判",
+      "en": "She parried the criticism with a joke.",
+      "ja": "彼女は批判を冗談で切り返した。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "The goalkeeper parried the shot away.",
+      "ja": "ゴールキーパーはシュートをはじき出した。"
+    },
+    {
+      "source": "original",
+      "label": "会話",
+      "en": "He parried every attempt to find out his age.",
+      "ja": "彼は年齢を聞き出そうとするたびに、うまくかわした。"
+    },
+    {
+      "source": "original",
+      "label": "攻撃",
+      "en": "The army was able to parry the enemy's first attack.",
+      "ja": "軍は敵の最初の攻撃を食い止めることができた。"
+    }
+  ],
+  "check_points": [
+    "parry questions を訳せるか",
+    "parry と dodge のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治家・会見の場面の長文で「はぐらかす」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4595
+    }
+  ]
+}

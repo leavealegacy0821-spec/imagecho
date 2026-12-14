@@ -1,0 +1,94 @@
+{
+  "word": "neutralize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈnuːtrəlaɪz/",
+  "core_image": {
+    "text": "反対の力をぶつけて、効き目をゼロにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"70\" x2=\"110\" y2=\"70\"/><polyline points=\"103,66.2 110,70 103,73.8\"/><line x1=\"210\" y1=\"70\" x2=\"130\" y2=\"70\"/><polyline points=\"137,73.8 130,70 137,66.2\"/><line x1=\"120\" y1=\"52\" x2=\"120\" y2=\"88\"/><ellipse cx=\"120\" cy=\"124\" rx=\"10\" ry=\"14\"/></g><text x=\"70\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">＋の力</text><text x=\"170\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">－の力</text></svg>"
+  },
+  "etymology": "neutral(どちらでもない。ラテン語 neuter=ne(〜でない)+ uter(2つのうちどちらか))+ -ize(〜にする)→ どちらにも傾かない状態にする → 反対の力で打ち消す → (酸を)中和する・(毒・脅威を)無力にする・(国・地域を)中立化する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stop something from having an effect; to make an acid or alkali neutral; to make a country neutral."
+    }
+  ],
+  "cautions": [
+    "化学の「中和する」だけでなく、「(効果・脅威を)無力にする・打ち消す」が長文で多い",
+    "offset=プラスとマイナスで差し引きゼロにする(数量・お金)。neutralize=反対の働きで効き目そのものを消す(毒・脅威・におい)",
+    "counterbalance=反対側に同じ重さを置いてつり合わせる(両方残る)。neutralize=片方の働きが消える",
+    "軍事・警察の文脈では「敵を無力化する(殺す・倒す)」の遠回しな言い方にもなる"
+  ],
+  "patterns": [
+    {
+      "form": "neutralize A",
+      "meaning": "Aを無力にする・打ち消す"
+    },
+    {
+      "form": "neutralize an acid",
+      "meaning": "酸を中和する"
+    },
+    {
+      "form": "neutralize a threat",
+      "meaning": "脅威を取り除く"
+    },
+    {
+      "form": "neutralization",
+      "meaning": "中和・無力化"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "化学",
+      "en": "Adding a base will neutralize the acid.",
+      "ja": "塩基を加えると酸は中和される。"
+    },
+    {
+      "source": "original",
+      "label": "におい",
+      "en": "Baking soda helps neutralize bad smells.",
+      "ja": "重曹はいやなにおいを消すのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "The high price neutralized the advantages of the new product.",
+      "ja": "高い値段が新製品の長所を打ち消してしまった。"
+    },
+    {
+      "source": "original",
+      "label": "毒",
+      "en": "The doctor gave him a drug to neutralize the poison.",
+      "ja": "医者は毒の効き目を消す薬を彼に与えた。"
+    },
+    {
+      "source": "original",
+      "label": "脅威",
+      "en": "The police quickly neutralized the threat.",
+      "ja": "警察はすばやく脅威を取り除いた。"
+    },
+    {
+      "source": "original",
+      "label": "中立",
+      "en": "The treaty neutralized the area between the two countries.",
+      "ja": "その条約によって2国の間の地域は中立化された。"
+    }
+  ],
+  "check_points": [
+    "neutralize と offset のちがいを言えるか",
+    "neutralize the advantages を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "化学・環境・医学の長文で出る。「打ち消す」の訳で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4596
+    }
+  ]
+}

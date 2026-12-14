@@ -2052,7 +2052,7 @@
     },
     {
       "title": "使い分け:避ける・逃れる",
-      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない ／ shirk=やるべき仕事・責任から怠けてこそこそ逃げる ／ skirt=中に入らずふちに沿ってぐるりと回る(skirt the issue=核心を避ける) ／ duck=さっと頭を下げてかわす(duck the question=質問をはぐらかす)",
+      "note": "avoid=近づかないようにする ／ escape=束縛から逃れる ／ flee=危険から逃げる ／ steer clear of=かじを切って避ける ／ spare=(手間・害を)免れさせる ／ evade=するりとかわして逃れる(責任・税) ／ dodge=来たものをひょいと身をかわしてよける ／ elude=追う手や理解・記憶からつかまらずに抜け出す(The answer eludes me.) ／ shun=いやで・こわくて、いつも自分から遠ざける(be shunned=のけ者) ／ avert=迫るものの向きをそらして(目・災いを)外へ逃がす ／ circumvent=規則・障害を抜け道で回りこむ ／ bypass=まん中・手順を通らずわきを抜ける ／ sidestep=横へ一歩よけて質問・問題をはぐらかす ／ eschew=主義・方針として、わざと遠ざけて手を出さない ／ shirk=やるべき仕事・責任から怠けてこそこそ逃げる ／ skirt=中に入らずふちに沿ってぐるりと回る(skirt the issue=核心を避ける) ／ duck=さっと頭を下げてかわす(duck the question=質問をはぐらかす) ／ parry=向かってきた攻撃・質問を正面で受けて横へ受け流す(はぐらかす)",
       "words": [
         "avoid",
         "escape",
@@ -2070,7 +2070,8 @@
         "eschew",
         "shirk",
         "skirt",
-        "duck"
+        "duck",
+        "parry"
       ]
     },
     {
@@ -2164,6 +2165,15 @@
         "offset",
         "redress",
         "repay"
+      ]
+    },
+    {
+      "title": "使い分け:打ち消す・つり合わせる",
+      "note": "offset=プラスとマイナスで差し引きゼロにする(数量・費用) ／ neutralize=反対の働きをぶつけて効き目そのものを消す(酸・毒・脅威) ／ counterbalance=反対側に同じ重さを置いてつり合わせる(両方の力は残る)",
+      "words": [
+        "offset",
+        "neutralize",
+        "counterbalance"
       ]
     },
     {
@@ -2721,7 +2731,7 @@
     },
     {
       "title": "使い分け:ぶらつく・漂う",
-      "note": "wander=あてもなく歩き回る ／ drift=流れに任せて漂う ／ linger=名残惜しくぐずぐず残る ／ deviate=決まった道からそれる ／ roam=目的地を決めず、広い範囲を自由に歩きまわる(動物の群れにも) ／ loiter=用もないのに同じ場所でうろうろ・たむろする(迷惑がられる) ／ stray=決まった道・群れ・話題からふらりとはずれる(a stray dog=のら犬) ／ digress=話が本題からわき道へそれる",
+      "note": "wander=あてもなく歩き回る ／ drift=流れに任せて漂う ／ linger=名残惜しくぐずぐず残る ／ deviate=決まった道からそれる ／ roam=目的地を決めず、広い範囲を自由に歩きまわる(動物の群れにも) ／ loiter=用もないのに同じ場所でうろうろ・たむろする(迷惑がられる) ／ stray=決まった道・群れ・話題からふらりとはずれる(a stray dog=のら犬) ／ digress=話が本題からわき道へそれる ／ rove=広い範囲をあちこち移りながら動く(目が rove=見回す) ／ straggle=列からはぐれてばらばらに遅れる",
       "words": [
         "wander",
         "drift",
@@ -2730,7 +2740,9 @@
         "roam",
         "loiter",
         "stray",
-        "digress"
+        "digress",
+        "rove",
+        "straggle"
       ]
     },
     {
@@ -4542,7 +4554,7 @@
     },
     {
       "title": "使い分け:つなぐ・まぜる・分ける",
-      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植)",
+      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植) ／ meld=境目が消えるまで自然にとけ合う(味・文化) ／ whisk=泡立て器で空気を入れるようにさっと混ぜる ／ churn=中身全体をぐるぐる激しくかき回す(churn out=次々に量産)",
       "words": [
         "connect",
         "link",
@@ -4570,7 +4582,10 @@
         "interweave",
         "entwine",
         "splice",
-        "graft"
+        "graft",
+        "meld",
+        "whisk",
+        "churn"
       ]
     },
     {
@@ -7044,6 +7059,15 @@
         "siphon",
         "milk",
         "bleed"
+      ]
+    },
+    {
+      "title": "使い分け:流れを向ける・しぼりこむ",
+      "note": "divert=流れを本来の向きから横へそらす ／ channel=力・お金を決まった水路に流しこむ(channel A into B) ／ funnel=広い口で集めて細い1か所へしぼりこむ",
+      "words": [
+        "divert",
+        "channel",
+        "funnel"
       ]
     },
     {
