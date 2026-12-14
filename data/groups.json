@@ -71,7 +71,7 @@
     },
     {
       "title": "使い分け:主張する",
-      "note": "claim=本当だと言い張る(証拠なしでも) ／ insist=反対されても言い続ける ／ assert=自信をもってきっぱり言う ／ argue=理由を挙げて論じる ／ allege=証拠なしに(悪事を)言い立てる ／ contend=争って強く主張する ／ affirm=正しいと公にはっきり認めて固める(⇔ deny) ／ profess=人前で「私は〜だ」と言い切る(自称、本当とは限らない) ／ avow=心の内をごまかさず公然と認める(avowed=公言している)",
+      "note": "claim=本当だと言い張る(証拠なしでも) ／ insist=反対されても言い続ける ／ assert=自信をもってきっぱり言う ／ argue=理由を挙げて論じる ／ allege=証拠なしに(悪事を)言い立てる ／ contend=争って強く主張する ／ affirm=正しいと公にはっきり認めて固める(⇔ deny) ／ profess=人前で「私は〜だ」と言い切る(自称、本当とは限らない) ／ avow=心の内をごまかさず公然と認める(avowed=公言している) ／ purport=看板をかかげて「〜だ」と称する(purport to be A。本当かは怪しい、主語は文書・物が多い)",
       "words": [
         "claim",
         "insist",
@@ -82,7 +82,8 @@
         "maintain",
         "affirm",
         "profess",
-        "avow"
+        "avow",
+        "purport"
       ]
     },
     {
@@ -98,7 +99,7 @@
     },
     {
       "title": "使い分け:反論する・くつがえす",
-      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす ／ overturn=上下ごとぐるりとひっくり返す(判決・定説をくつがえす) ／ overrule=上の立場から下の決定・異議を却下する(Objection overruled.)",
+      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす ／ overturn=上下ごとぐるりとひっくり返す(判決・定説をくつがえす) ／ overrule=上の立場から下の決定・異議を却下する(Objection overruled.) ／ discredit=人・説から信用をはがし落とす(証明しなくても「信じられない」と思わせる)",
       "words": [
         "refute",
         "rebut",
@@ -107,7 +108,8 @@
         "deny",
         "debunk",
         "overturn",
-        "overrule"
+        "overrule",
+        "discredit"
       ]
     },
     {
@@ -214,7 +216,7 @@
     },
     {
       "title": "使い分け:前提とする・疑う",
-      "note": "assume=証拠なしに当然だと思う ／ presume=ある程度根拠をもって推定する ／ doubt=〜ではないと思う ／ suspect=〜ではないかと思う ／ postulate=理論を組み立てる土台として「これを認める」と置く(硬い) ／ hypothesize=確かめるための仮の説を立てる",
+      "note": "assume=証拠なしに当然だと思う ／ presume=ある程度根拠をもって推定する ／ doubt=〜ではないと思う ／ suspect=〜ではないかと思う ／ postulate=理論を組み立てる土台として「これを認める」と置く(硬い) ／ hypothesize=確かめるための仮の説を立てる ／ presuppose=(考え・計画が)前もって下に置いて、それがないと成り立たない ／ posit=議論の土台として考えを「置く」(postulate とほぼ同じ、証明はまだ)",
       "words": [
         "assume",
         "presume",
@@ -222,7 +224,9 @@
         "doubt",
         "suspect",
         "postulate",
-        "hypothesize"
+        "hypothesize",
+        "presuppose",
+        "posit"
       ]
     },
     {
@@ -456,7 +460,7 @@
     },
     {
       "title": "使い分け:必要とする",
-      "note": "need=足りなくて要る ／ require=(規則・状況が)要求する ／ demand=強く求める ／ want=欠けている",
+      "note": "need=足りなくて要る ／ require=(規則・状況が)要求する ／ demand=強く求める ／ want=欠けている ／ necessitate=(状況・出来事が主語で)必要な状態を生み出す(硬い語。人が要求するのは require)",
       "words": [
         "need",
         "require",
@@ -465,7 +469,8 @@
         "lack",
         "necessary",
         "essential",
-        "vital"
+        "vital",
+        "necessitate"
       ]
     },
     {
@@ -1936,7 +1941,7 @@
     },
     {
       "title": "使い分け:傷つける・損なう",
-      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす) ／ scuff=こすれて表面に浅いすれ跡をつける(scratch はひっかく線) ／ chip=かたい物のふちが小さく欠けとれる(chip in=出し合う) ／ fray=端がこすれて糸がほつれる/神経がすり減る(tempers fray) ／ maim=手足など体の一部を一生使えないほど傷つける ／ mutilate=切り取り刻んで元の形を損なう(作品・文章にも) ／ debase=混ぜ物・安っぽさで本来の価値・品位を落とす",
+      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす) ／ scuff=こすれて表面に浅いすれ跡をつける(scratch はひっかく線) ／ chip=かたい物のふちが小さく欠けとれる(chip in=出し合う) ／ fray=端がこすれて糸がほつれる/神経がすり減る(tempers fray) ／ maim=手足など体の一部を一生使えないほど傷つける ／ mutilate=切り取り刻んで元の形を損なう(作品・文章にも) ／ debase=混ぜ物・安っぽさで本来の価値・品位を落とす ／ detract=(detract from A)価値・魅力の一部を引きはがして減らす(distract=気をそらす と区別)",
       "words": [
         "hurt",
         "injure",
@@ -1961,7 +1966,8 @@
         "fray",
         "maim",
         "mutilate",
-        "debase"
+        "debase",
+        "detract"
       ]
     },
     {
@@ -1977,7 +1983,7 @@
     },
     {
       "title": "使い分け:守る",
-      "note": "protect=おおって害から守る ／ defend=攻撃をはね返して守る ／ preserve=元のまま保存する ／ conserve=むだにせず大切に保つ ／ secure=安全を確保する ／ guard=そばに立って見張って守る ／ shelter=屋根のように上からかばう ／ shield=盾をかざして正面からさえぎる ／ cherish=いとおしんで大切にする ／ escort=そばに付きそって送り届ける(動きながら守る) ／ safeguard=前もって柵を立てて害を防ぐ ／ fend=手で払いのける(fend off)・自分でやっていく(fend for oneself) ／ repel=押し返して寄せつけない ／ treasure=宝物としてしまっておき、大事にする(treasure the memory) ／ ward=見張りを置くように前もって寄せつけない(ward off a cold)",
+      "note": "protect=おおって害から守る ／ defend=攻撃をはね返して守る ／ preserve=元のまま保存する ／ conserve=むだにせず大切に保つ ／ secure=安全を確保する ／ guard=そばに立って見張って守る ／ shelter=屋根のように上からかばう ／ shield=盾をかざして正面からさえぎる ／ cherish=いとおしんで大切にする ／ escort=そばに付きそって送り届ける(動きながら守る) ／ safeguard=前もって柵を立てて害を防ぐ ／ fend=手で払いのける(fend off)・自分でやっていく(fend for oneself) ／ repel=押し返して寄せつけない ／ treasure=宝物としてしまっておき、大事にする(treasure the memory) ／ ward=見張りを置くように前もって寄せつけない(ward off a cold) ／ prize=高い値をつけて大事に手もとに置く(be prized for A=Aで重んじられる。cherish は愛情、prize は値打ち) ／ repulse=押し寄せた攻撃を押し返して追い払う/ぞっとさせる(repel は前もって寄せつけない)",
       "words": [
         "protect",
         "defend",
@@ -1993,7 +1999,9 @@
         "fend",
         "repel",
         "treasure",
-        "ward"
+        "ward",
+        "prize",
+        "repulse"
       ]
     },
     {
@@ -5909,7 +5917,7 @@
     },
     {
       "title": "使い分け:使う・利用する",
-      "note": "use=使う(いちばん広い) ／ utilize=手もとのものを役に立つように使いこなす(かたい語) ／ employ=方法・技術を用いる・人を雇う ／ apply=当てはめて使う ／ exploit=資源を開発して使う・人を食い物にする ／ wield=権力・道具を手に握って振るう(wield power) ／ brandish=武器や物を見せつけるために振りかざす(wield は使うために振るう)",
+      "note": "use=使う(いちばん広い) ／ utilize=手もとのものを役に立つように使いこなす(かたい語) ／ employ=方法・技術を用いる・人を雇う ／ apply=当てはめて使う ／ exploit=資源を開発して使う・人を食い物にする ／ wield=権力・道具を手に握って振るう(wield power) ／ brandish=武器や物を見せつけるために振りかざす(wield は使うために振るう) ／ leverage=てこにして、小さな手持ちで大きな成果を引き出す(名詞=影響力・交渉の強み)",
       "words": [
         "use",
         "utilize",
@@ -5917,7 +5925,8 @@
         "apply",
         "exploit",
         "wield",
-        "brandish"
+        "brandish",
+        "leverage"
       ]
     },
     {
@@ -6277,14 +6286,15 @@
     },
     {
       "title": "使い分け:倒す・座から下ろす",
-      "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする ／ capsize=船が水の上でひっくり返る(船専用)",
+      "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする ／ capsize=船が水の上でひっくり返る(船専用) ／ subvert=体制・価値観を下から・内側からじわじわひっくり返す(overthrow は力で一気に倒す)",
       "words": [
         "overthrow",
         "topple",
         "depose",
         "oust",
         "usurp",
-        "capsize"
+        "capsize",
+        "subvert"
       ]
     },
     {

@@ -1,0 +1,94 @@
+{
+  "word": "necessitate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/nəˈsesɪteɪt/",
+  "core_image": {
+    "text": "ある状況が「必要」を生み出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30 140 L30 100 Q50 80 70 100 L70 140\"/><line x1=\"80\" y1=\"110\" x2=\"130\" y2=\"110\"/><polyline points=\"123,106.2 130,110 123,113.8\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><polyline points=\"180,74 200,60 212,48\"/><line x1=\"180\" y1=\"74\" x2=\"168\" y2=\"96\"/><rect x=\"204\" y=\"28\" width=\"22\" height=\"22\"/></g><text x=\"50\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">状況</text><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">必要になる</text></svg>"
+  },
+  "etymology": "necessity(必要)+ ate(〜にする)→ 必要な状態にする → (状況・物事が)〜を必要とさせる・余儀なくさせる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something necessary."
+    }
+  ],
+  "cautions": [
+    "主語は人ではなく「状況・出来事」:The change necessitated new rules.=その変化で新しい規則が必要になった",
+    "necessitate A / doing。to do はとらないのが基本(require A to do とちがう)",
+    "require は「(規則・人が)要求する」、necessitate は「(状況が)必要にさせる」(硬い語)",
+    "人に〜させるには necessitate that S V も使う"
+  ],
+  "patterns": [
+    {
+      "form": "necessitate A",
+      "meaning": "Aを必要にする"
+    },
+    {
+      "form": "necessitate doing",
+      "meaning": "〜することを必要にする"
+    },
+    {
+      "form": "necessity",
+      "meaning": "必要"
+    },
+    {
+      "form": "necessarily",
+      "meaning": "必ずしも(not 〜)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "状況が主語",
+      "en": "The heavy snow necessitated the closing of the school.",
+      "ja": "大雪のため学校を閉める必要が生じた。"
+    },
+    {
+      "source": "original",
+      "label": "necessitate A",
+      "en": "Rising costs necessitated a change in our plans.",
+      "ja": "費用が上がったので、計画の変更が必要になった。"
+    },
+    {
+      "source": "original",
+      "label": "doing",
+      "en": "His injury will necessitate staying in the hospital for a week.",
+      "ja": "けがのため彼は1週間入院しなければならないだろう。"
+    },
+    {
+      "source": "original",
+      "label": "require との比較",
+      "en": "The rules require a passport, and the long trip necessitates careful planning.",
+      "ja": "規則はパスポートを求めており、長旅なので入念な計画が必要になる。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "The job necessitates frequent travel abroad.",
+      "ja": "その仕事では海外出張がたびたび必要になる。"
+    },
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "A smaller budget necessitates cuts in spending.",
+      "ja": "予算が減ったので支出を削る必要が出てくる。"
+    }
+  ],
+  "check_points": [
+    "necessitate の主語がふつう何かを言えるか",
+    "necessitate と require のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "硬い文章で「〜を必要とさせる」。require の言い換えとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4572
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "posit",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈpɑːzɪt/",
+  "core_image": {
+    "text": "議論の土台として、ある考えを「置く」",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><polyline points=\"60,74 96,92 110,104\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"96\"/><rect x=\"110\" y=\"104\" width=\"100\" height=\"36\"/><line x1=\"130\" y1=\"104\" x2=\"130\" y2=\"70\"/><line x1=\"190\" y1=\"104\" x2=\"190\" y2=\"70\"/><line x1=\"124\" y1=\"70\" x2=\"196\" y2=\"70\"/></g><text x=\"160\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">考え</text><text x=\"160\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">議論</text></svg>"
+  },
+  "etymology": "ラテン語 ponere(置く)の過去分詞 positum。position、positive と同じ根 → (考えを)置く → 〜と仮定する・(議論の前提として)主張する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to suggest that something is true, as a basis for an argument or theory."
+    }
+  ],
+  "cautions": [
+    "posit that S V / posit A=〜を(理論の土台として)仮定する・提示する",
+    "postulate とほぼ同じ(硬い学術語)。hypothesize は「確かめるための仮説を立てる」",
+    "「仮に置く」だけで、証明されたわけではない",
+    "position(位置)、positive(はっきり置かれた → 確かな)と同じ仲間"
+  ],
+  "patterns": [
+    {
+      "form": "posit that S V",
+      "meaning": "〜と仮定する"
+    },
+    {
+      "form": "posit A",
+      "meaning": "Aを(前提として)提示する"
+    },
+    {
+      "form": "postulate",
+      "meaning": "仮定する(類語)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仮定する",
+      "en": "Some scientists posit that life began in the deep sea.",
+      "ja": "生命は深海で始まったと仮定する科学者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "posit A",
+      "en": "The theory posits the existence of dark matter.",
+      "ja": "その理論は暗黒物質の存在を前提として置いている。"
+    },
+    {
+      "source": "original",
+      "label": "議論",
+      "en": "The author posits that language shapes the way we think.",
+      "ja": "著者は言語が考え方を形づくると主張している。"
+    },
+    {
+      "source": "original",
+      "label": "証明ではない",
+      "en": "They posited a cause, but they could not prove it.",
+      "ja": "彼らはある原因を想定したが、それを証明することはできなかった。"
+    },
+    {
+      "source": "original",
+      "label": "哲学",
+      "en": "The philosopher posited two kinds of truth.",
+      "ja": "その哲学者は2種類の真理を想定した。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Economists posit that people always act in their own interest.",
+      "ja": "経済学者は人々が常に自分の利益のために行動すると仮定する。"
+    }
+  ],
+  "check_points": [
+    "posit の意味を言えるか",
+    "position と同じ「置く」のつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の評論文で「〜と仮定する・主張する」。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4575
+    }
+  ]
+}

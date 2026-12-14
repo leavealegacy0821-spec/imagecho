@@ -1,0 +1,99 @@
+{
+  "word": "purport",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/pərˈpɔːrt/",
+  "core_image": {
+    "text": "看板をかかげて「〜だ」と名乗るが、本当かは怪しい",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"112\" y2=\"60\"/><line x1=\"112\" y1=\"60\" x2=\"112\" y2=\"20\"/><rect x=\"100\" y=\"20\" width=\"80\" height=\"34\"/><line x1=\"80\" y1=\"74\" x2=\"68\" y2=\"96\"/></g><text x=\"140\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本物です</text><text x=\"180\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本当?</text></svg>"
+  },
+  "etymology": "pur(pro=前へ)+ port(運ぶ。export、support と同じ)→ 前へ持ち出して見せる → 「〜だ」と称する・主張する(本当とは限らない)→ (名詞)趣旨",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to claim to be or do something, especially when this may not be true."
+    },
+    {
+      "pos": "名詞",
+      "text": "the general meaning of something."
+    }
+  ],
+  "cautions": [
+    "purport to be A / to do=Aだと称する・〜すると称する(主語は人より文書・物が多い)",
+    "「本当かどうか怪しい」という含みがある。claim to be とほぼ同じ",
+    "purported=〜とされている・うわさの(the purported cure)。purportedly=伝えられるところでは",
+    "purpose(目的)と形が似ているが別の語"
+  ],
+  "patterns": [
+    {
+      "form": "purport to be A",
+      "meaning": "Aだと称する"
+    },
+    {
+      "form": "purport to do",
+      "meaning": "〜すると称する"
+    },
+    {
+      "form": "purported",
+      "meaning": "〜とされている"
+    },
+    {
+      "form": "purportedly",
+      "meaning": "伝えられるところでは"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "to be",
+      "en": "The letter purports to be from the king.",
+      "ja": "その手紙は王からのものだと称している。"
+    },
+    {
+      "source": "original",
+      "label": "to do",
+      "en": "The book purports to explain the secret of success.",
+      "ja": "その本は成功の秘密を説明すると称している。"
+    },
+    {
+      "source": "original",
+      "label": "怪しい",
+      "en": "The ad purports to show a miracle diet, but nobody believes it.",
+      "ja": "その広告は奇跡のダイエットを示すとうたっているが、だれも信じていない。"
+    },
+    {
+      "source": "original",
+      "label": "purported",
+      "en": "The purported cure had no scientific basis.",
+      "ja": "その治療法とされるものには科学的な根拠がなかった。"
+    },
+    {
+      "source": "original",
+      "label": "purportedly",
+      "en": "The painting is purportedly a work by Picasso.",
+      "ja": "その絵はピカソの作品だと伝えられている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞(趣旨)",
+      "en": "I understood the purport of his speech.",
+      "ja": "私は彼の演説の趣旨を理解した。"
+    }
+  ],
+  "check_points": [
+    "purport to be A を訳せるか",
+    "claim to be と同じく「本当とは限らない」含みを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で purport to be / purportedly として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4571
+    }
+  ]
+}

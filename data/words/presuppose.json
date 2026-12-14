@@ -1,0 +1,90 @@
+{
+  "word": "presuppose",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌpriːsəˈpoʊz/",
+  "core_image": {
+    "text": "前もって下に置いて、それがないと成り立たない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"112\" width=\"120\" height=\"28\"/><rect x=\"80\" y=\"70\" width=\"80\" height=\"42\"/><polygon points=\"80,70 120,40 160,70\"/><line x1=\"210\" y1=\"126\" x2=\"186\" y2=\"126\"/><polyline points=\"193,129.8 186,126 193,122.2\"/></g><text x=\"210\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">前提</text><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この上に立つ</text></svg>"
+  },
+  "etymology": "pre(前もって)+ suppose(sub=下に + pose=置く)→ 前もって下に置く → 〜を前提とする・〜があることを必要とする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to require that something exists or is true before something else is possible."
+    }
+  ],
+  "cautions": [
+    "主語は「考え・計画・行為」が多い:A presupposes B=AはBを前提としている(Bがないと成り立たない)",
+    "assume は「(人が)証拠なしに当然と思う」、presuppose は「(物事が)前提としてふくむ」",
+    "presuppose that S V の形もある",
+    "名詞 presupposition=前提"
+  ],
+  "patterns": [
+    {
+      "form": "A presuppose(s) B",
+      "meaning": "AはBを前提としている"
+    },
+    {
+      "form": "presuppose that S V",
+      "meaning": "〜ということを前提とする"
+    },
+    {
+      "form": "presupposition",
+      "meaning": "前提"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "前提",
+      "en": "The plan presupposes that everyone will agree.",
+      "ja": "その計画は全員が賛成することを前提としている。"
+    },
+    {
+      "source": "original",
+      "label": "成り立たない",
+      "en": "Democracy presupposes the freedom of speech.",
+      "ja": "民主主義は言論の自由を前提としている。"
+    },
+    {
+      "source": "original",
+      "label": "テスト",
+      "en": "This question presupposes some knowledge of history.",
+      "ja": "この問いはある程度の歴史の知識を前提としている。"
+    },
+    {
+      "source": "original",
+      "label": "assume との比較",
+      "en": "I assumed he knew the rule, but the game presupposes that all players know it.",
+      "ja": "私は彼がルールを知っていると思い込んでいたが、そのゲームは全員がルールを知っていることが前提だ。"
+    },
+    {
+      "source": "original",
+      "label": "会話",
+      "en": "Asking \"When did you stop?\" presupposes that you did it before.",
+      "ja": "「いつやめたの?」と聞くのは、以前それをしていたことを前提にしている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The argument rests on a false presupposition.",
+      "ja": "その議論はまちがった前提の上に成り立っている。"
+    }
+  ],
+  "check_points": [
+    "presuppose と assume のちがいを言えるか",
+    "A presupposes B を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で「〜を前提とする」。sup-pose の「下に置く」から推測できるとよい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4573
+    }
+  ]
+}
