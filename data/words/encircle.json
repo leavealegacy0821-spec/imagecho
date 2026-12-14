@@ -1,0 +1,90 @@
+{
+  "word": "encircle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈsɜːrkl/",
+  "core_image": {
+    "text": "まわりにぐるりと輪を描いて、すき間なく囲む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"84\" rx=\"90\" ry=\"54\"/><circle cx=\"120\" cy=\"84\" r=\"16\"/><circle cx=\"40\" cy=\"84\" r=\"5\"/><circle cx=\"200\" cy=\"84\" r=\"5\"/><circle cx=\"120\" cy=\"32\" r=\"5\"/><circle cx=\"120\" cy=\"136\" r=\"5\"/><circle cx=\"62\" cy=\"48\" r=\"5\"/><circle cx=\"178\" cy=\"48\" r=\"5\"/><circle cx=\"62\" cy=\"120\" r=\"5\"/><circle cx=\"178\" cy=\"120\" r=\"5\"/></g><text x=\"120\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">輪で囲む</text></svg>"
+  },
+  "etymology": "en(中に入れる)+ circle(円)→ 円の中に入れる → (人・物が)ぐるりと取り囲む → (軍が)包囲する → (地図・答えに)丸をつける",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to surround something completely in a circle."
+    }
+  ],
+  "cautions": [
+    "encircle A (with B)=(Bで)Aをぐるりと囲む。be encircled by A=Aに取り囲まれる",
+    "surround=まわりにある(すき間があってもよい)/encircle=輪の形ですき間なく一周囲む",
+    "besiege=攻めるために包囲する/encircle=輪になって取り囲む(攻撃でなくてもよい)",
+    "circle とほぼ同じ意味でも使う:encircle the correct answer=正しい答えに丸をつける"
+  ],
+  "patterns": [
+    {
+      "form": "encircle A",
+      "meaning": "Aをぐるりと囲む"
+    },
+    {
+      "form": "be encircled by A",
+      "meaning": "Aに取り囲まれる"
+    },
+    {
+      "form": "encircle A with B",
+      "meaning": "BでAを囲む"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "山",
+      "en": "The village is encircled by high mountains.",
+      "ja": "その村は高い山々にぐるりと囲まれている。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Fans encircled the singer as she left the hall.",
+      "ja": "歌手がホールを出ると、ファンがぐるりと取り囲んだ。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "She encircled the date on the calendar with a red pen.",
+      "ja": "彼女はカレンダーのその日付を赤ペンで丸く囲んだ。"
+    },
+    {
+      "source": "original",
+      "label": "軍",
+      "en": "The army encircled the city.",
+      "ja": "軍はその都市を包囲した。"
+    },
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "A ring road encircles the old town.",
+      "ja": "環状道路が旧市街をぐるりと囲んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "腕",
+      "en": "He encircled her waist with his arm.",
+      "ja": "彼は腕を彼女の腰にまわした。"
+    }
+  ],
+  "check_points": [
+    "be encircled by A を訳せるか",
+    "surround とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「(山・人・軍が)取り囲む」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4567
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "upgrade",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ʌpˈɡreɪd/",
+  "core_image": {
+    "text": "段を一つ上がって、性能や格を上に上げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 40,112 100,112 100,84 160,84 160,56 220,56\"/><circle cx=\"70\" cy=\"24\" r=\"10\"/><line x1=\"70\" y1=\"34\" x2=\"70\" y2=\"78\"/><line x1=\"70\" y1=\"78\" x2=\"60\" y2=\"112\"/><line x1=\"70\" y1=\"78\" x2=\"80\" y2=\"112\"/><line x1=\"70\" y1=\"46\" x2=\"56\" y2=\"64\"/><line x1=\"70\" y1=\"46\" x2=\"84\" y2=\"64\"/><line x1=\"100\" y1=\"30\" x2=\"200\" y2=\"30\"/><polyline points=\"193,26.2 200,30 193,33.8\"/></g><text x=\"194\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一段上へ</text></svg>"
+  },
+  "etymology": "up(上へ)+ grade(段・等級。gradual・graduate と同じ根)→ 等級を上げる → (設備・ソフトを)性能のよいものに入れかえる → (座席・部屋を)上のクラスにする → (評価・格付けを)上げる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to improve a machine, system or building by adding new parts or replacing old ones; to give someone a better seat, room, etc."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of making something better or more modern; a better seat or room."
+    }
+  ],
+  "cautions": [
+    "upgrade A to B=AをBに格上げする。be upgraded to business class=ビジネスクラスに格上げされる",
+    "update=情報を最新にする/upgrade=もっと上の性能・等級に変える(段が上がる)",
+    "反対は downgrade(格下げする)",
+    "improve=よくする(一般)/upgrade=新しい部品や等級に入れかえて上げる"
+  ],
+  "patterns": [
+    {
+      "form": "upgrade A",
+      "meaning": "Aの性能を上げる"
+    },
+    {
+      "form": "upgrade A to B",
+      "meaning": "AをBに格上げする"
+    },
+    {
+      "form": "be upgraded (to A)",
+      "meaning": "(Aに)格上げされる"
+    },
+    {
+      "form": "an upgrade",
+      "meaning": "性能の向上・格上げ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "I need to upgrade my computer.",
+      "ja": "私はコンピュータの性能を上げる必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "設備",
+      "en": "The city is upgrading its old water pipes.",
+      "ja": "市は古い水道管を新しくしている。"
+    },
+    {
+      "source": "original",
+      "label": "座席",
+      "en": "We were upgraded to first class for free.",
+      "ja": "私たちは無料でファーストクラスに格上げされた。"
+    },
+    {
+      "source": "original",
+      "label": "格付け",
+      "en": "The storm was upgraded to a hurricane.",
+      "ja": "その嵐はハリケーンに格上げされた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The software needs an upgrade.",
+      "ja": "そのソフトは性能を上げる必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "技能",
+      "en": "She took a course to upgrade her skills.",
+      "ja": "彼女は技能を高めるために講座を受けた。"
+    }
+  ],
+  "check_points": [
+    "update とのちがいを言えるか",
+    "反意語(downgrade)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・会話で設備・座席の「格上げ」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4561
+    }
+  ]
+}

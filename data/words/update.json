@@ -1,0 +1,103 @@
+{
+  "word": "update",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ʌpˈdeɪt/",
+  "core_image": {
+    "text": "古い中身を、今日の日付の最新の状態にそろえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"40\" width=\"60\" height=\"80\"/><line x1=\"40\" y1=\"60\" x2=\"80\" y2=\"60\"/><line x1=\"40\" y1=\"76\" x2=\"70\" y2=\"76\"/><rect x=\"150\" y=\"40\" width=\"60\" height=\"80\"/><line x1=\"160\" y1=\"60\" x2=\"200\" y2=\"60\"/><line x1=\"160\" y1=\"76\" x2=\"200\" y2=\"76\"/><line x1=\"160\" y1=\"92\" x2=\"200\" y2=\"92\"/><line x1=\"160\" y1=\"106\" x2=\"190\" y2=\"106\"/><line x1=\"98\" y1=\"80\" x2=\"142\" y2=\"80\"/><polyline points=\"135,76.2 142,80 135,83.8\"/></g><text x=\"60\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">古い</text><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">最新</text></svg>"
+  },
+  "etymology": "up(すっかり)+ date(日付)→ 日付を今日まで進める → (情報・記録を)最新にする → (人に)最新の情報を伝える(update A on B) → (名詞)最新情報・更新",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something more modern or add the latest information to it; to give someone the latest information."
+    },
+    {
+      "pos": "名詞",
+      "text": "the most recent news or information; a newer version of something."
+    }
+  ],
+  "cautions": [
+    "update A on B=AにBについての最新情報を伝える(keep A updated on B=Aに随時知らせる)",
+    "up to date=最新の(名詞の前では up-to-date)。反対は out of date。動詞のアクセントは後ろ、名詞は前(úpdate)",
+    "upgrade=性能・等級を上げる/update=内容を最新の情報にする",
+    "renew=期限を延ばす・新しくし直す(パスポートの更新は renew)"
+  ],
+  "patterns": [
+    {
+      "form": "update A",
+      "meaning": "Aを最新のものにする"
+    },
+    {
+      "form": "update A on B",
+      "meaning": "AにBの最新情報を伝える"
+    },
+    {
+      "form": "keep A updated",
+      "meaning": "Aに随時最新情報を伝える"
+    },
+    {
+      "form": "an update on A",
+      "meaning": "Aについての最新情報"
+    },
+    {
+      "form": "up to date",
+      "meaning": "最新の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "The website is updated every day.",
+      "ja": "そのウェブサイトは毎日更新される。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "Could you update me on the progress of the project?",
+      "ja": "計画の進み具合について最新の情報を教えてもらえますか。"
+    },
+    {
+      "source": "original",
+      "label": "keep",
+      "en": "Please keep us updated on the situation.",
+      "ja": "状況について随時お知らせください。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Here is the latest update on the weather.",
+      "ja": "天気についての最新情報です。"
+    },
+    {
+      "source": "original",
+      "label": "考え",
+      "en": "We need to update our ideas about education.",
+      "ja": "教育についての考えを今の時代に合わせて新しくする必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "out of date",
+      "en": "This map is out of date, so we should update it.",
+      "ja": "この地図は古くなっているので、最新のものにすべきだ。"
+    }
+  ],
+  "check_points": [
+    "update A on B を訳せるか",
+    "renew・upgrade とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話文で keep A updated / an update on A の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4562
+    }
+  ]
+}

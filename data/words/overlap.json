@@ -1,0 +1,99 @@
+{
+  "word": "overlap",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌoʊvərˈlæp/",
+  "core_image": {
+    "text": "2つのものの端が、一部だけ重なり合う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"95\" cy=\"88\" r=\"46\"/><circle cx=\"150\" cy=\"88\" r=\"46\"/><line x1=\"122\" y1=\"58\" x2=\"122\" y2=\"118\"/></g><text x=\"122\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">重なり</text></svg>"
+  },
+  "etymology": "over(上に)+ lap(ひざ・折り重なる部分)→ 端が上にかぶさる → (物が)一部重なる → (時間・期間が)かち合う → (役割・関心・分野が)共通部分を持つ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "if two things overlap, part of one covers part of the other; to share some but not all features, times or areas."
+    },
+    {
+      "pos": "名詞",
+      "text": "the amount by which two things overlap; a shared part."
+    }
+  ],
+  "cautions": [
+    "全部ではなく「一部が」重なるのがポイント。完全に同じなら coincide",
+    "overlap with A=Aと重なる(自動詞が多い)。The two meetings overlap.=2つの会議の時間がかち合う",
+    "分野・役割にも使う:Their interests overlap.=2人の関心は一部共通している",
+    "名詞 There is some overlap between A and B.=AとBには重なる部分がある"
+  ],
+  "patterns": [
+    {
+      "form": "A and B overlap",
+      "meaning": "AとBが(一部)重なる"
+    },
+    {
+      "form": "overlap with A",
+      "meaning": "Aと重なる"
+    },
+    {
+      "form": "overlapping",
+      "meaning": "重なり合った"
+    },
+    {
+      "form": "overlap between A and B",
+      "meaning": "AとBの重なり(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "物",
+      "en": "The roof tiles overlap to keep the rain out.",
+      "ja": "屋根がわらは雨が入らないように少しずつ重なっている。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "My vacation overlaps with my sister's, so we can travel together.",
+      "ja": "私の休暇は姉の休暇と重なっているので、一緒に旅行できる。"
+    },
+    {
+      "source": "original",
+      "label": "予定",
+      "en": "The two classes overlap, so I can't take both.",
+      "ja": "2つの授業の時間がかち合うので、両方は取れない。"
+    },
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "Biology and chemistry overlap in many areas.",
+      "ja": "生物学と化学は多くの分野で重なっている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "There is a lot of overlap between the two reports.",
+      "ja": "2つの報告書には重なる部分が多い。"
+    },
+    {
+      "source": "original",
+      "label": "overlapping",
+      "en": "The problem has several overlapping causes.",
+      "ja": "その問題にはいくつかの重なり合った原因がある。"
+    }
+  ],
+  "check_points": [
+    "overlap が「全部」ではなく「一部」重なることを言えるか",
+    "overlap with A を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で時間・分野が「重なる」の意味で出る。名詞 overlap も多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4558
+    }
+  ]
+}

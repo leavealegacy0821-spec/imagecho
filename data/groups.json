@@ -1545,7 +1545,7 @@
     },
     {
       "title": "使い分け:直す・改める",
-      "note": "revise=見直して手を入れる ／ reform=制度の形を作り直す ／ refine=磨いて洗練する ／ improve=よりよくする ／ remedy=悪い点を治す ／ cure=病気を治す ／ repair=こわれた機械・建物を元どおりに修理する ／ mend=やぶれた服などをつくろう ／ renovate=古い建物を新しくよみがえらせる(リフォーム) ／ amend=法律・文書の一部に手を入れて直す ／ rectify=ゆがんだ誤り・不正をまっすぐ正しい状態にもどす ／ patch=穴に当て布をしてとりあえずふさぐ(patch up=応急的に直す・仲直り) ／ overhaul=全部ばらしてすみずみまで総点検・全面的に見直す ／ revamp=店・制度・デザインを今風に作り替えて一新する ／ refurbish=使い古した部屋や品物をみがき直して新品同様にする ／ ameliorate=悪い状態を少しずつましな方へ引き上げる(improve のかたい語)",
+      "note": "revise=見直して手を入れる ／ reform=制度の形を作り直す ／ refine=磨いて洗練する ／ improve=よりよくする ／ remedy=悪い点を治す ／ cure=病気を治す ／ repair=こわれた機械・建物を元どおりに修理する ／ mend=やぶれた服などをつくろう ／ renovate=古い建物を新しくよみがえらせる(リフォーム) ／ amend=法律・文書の一部に手を入れて直す ／ rectify=ゆがんだ誤り・不正をまっすぐ正しい状態にもどす ／ patch=穴に当て布をしてとりあえずふさぐ(patch up=応急的に直す・仲直り) ／ overhaul=全部ばらしてすみずみまで総点検・全面的に見直す ／ revamp=店・制度・デザインを今風に作り替えて一新する ／ refurbish=使い古した部屋や品物をみがき直して新品同様にする ／ ameliorate=悪い状態を少しずつましな方へ引き上げる(improve のかたい語) ／ update=中身を最新の情報にそろえる ／ upgrade=一段上の性能・等級に入れかえる",
       "words": [
         "revise",
         "reform",
@@ -1562,7 +1562,9 @@
         "overhaul",
         "revamp",
         "refurbish",
-        "ameliorate"
+        "ameliorate",
+        "update",
+        "upgrade"
       ]
     },
     {
@@ -1676,7 +1678,7 @@
     },
     {
       "title": "使い分け:起こる・現れる",
-      "note": "happen=(偶然)起こる ／ occur=(事が)起こる・頭に浮かぶ ／ arise=(問題が)生じる ／ emerge=中から外へ現れ出る ／ appear=姿を見せる ／ loom=大きくぼんやり不気味な影がぬっと迫る(危機・試験が迫る)",
+      "note": "happen=(偶然)起こる ／ occur=(事が)起こる・頭に浮かぶ ／ arise=(問題が)生じる ／ emerge=中から外へ現れ出る ／ appear=姿を見せる ／ loom=大きくぼんやり不気味な影がぬっと迫る(危機・試験が迫る) ／ befall=不幸が上から人に降りかかる(happen to の文語)",
       "words": [
         "happen",
         "occur",
@@ -1684,7 +1686,8 @@
         "emerge",
         "appear",
         "come",
-        "loom"
+        "loom",
+        "befall"
       ]
     },
     {
@@ -1758,7 +1761,7 @@
     },
     {
       "title": "使い分け:取り除く",
-      "note": "remove=取り去る ／ eliminate=締め出して完全になくす ／ rid A of B=AからBを取り除く ／ strip=はぎ取る ／ exclude=外に締め出す ／ omit=(うっかり・意図的に)抜かす ／ extract=引き抜く ／ expel=中にいた者を外へ押し出す(退学・追放) ／ banish=遠くへ追いやり戻らせない・(考えを)追い払う ／ eradicate=根っこから引き抜いて完全になくす ／ erase=こすって跡を残さず消す ／ dispel=たちこめた不安・疑い・俗説を追い散らして消す ／ dislodge=はまりこんだものを力を入れて外す(lodge=はさまるの反対)",
+      "note": "remove=取り去る ／ eliminate=締め出して完全になくす ／ rid A of B=AからBを取り除く ／ strip=はぎ取る ／ exclude=外に締め出す ／ omit=(うっかり・意図的に)抜かす ／ extract=引き抜く ／ expel=中にいた者を外へ押し出す(退学・追放) ／ banish=遠くへ追いやり戻らせない・(考えを)追い払う ／ eradicate=根っこから引き抜いて完全になくす ／ erase=こすって跡を残さず消す ／ dispel=たちこめた不安・疑い・俗説を追い散らして消す ／ dislodge=はまりこんだものを力を入れて外す(lodge=はさまるの反対) ／ uproot=根ごと引き抜く(人を住み慣れた土地から引き離す)",
       "words": [
         "remove",
         "eliminate",
@@ -1772,7 +1775,8 @@
         "eradicate",
         "erase",
         "dispel",
-        "dislodge"
+        "dislodge",
+        "uproot"
       ]
     },
     {
@@ -6316,7 +6320,7 @@
     },
     {
       "title": "使い分け:苦しめる・つきまとう",
-      "note": "oppress=上から重くのしかかって人々の自由を奪う ／ persecute=目をつけた相手を(信仰・人種で)どこまでも追い回す ／ harass=何度も小さくつついてしつこく嫌がらせをする ／ torment=ねじ上げるように長く激しく苦しめる ／ afflict=病気・災いが打ちつけて苦しめる(主語は病気など) ／ plague=問題が次々とわいてしつこく悩ませる ／ haunt=記憶・幽霊が何度も戻ってきてつきまとう ／ pester=小さな頼みを何度もくり返してうるさくせがむ(悪意はない) ／ badger=相手が折れるまで食い下がって迫る(badger A into doing) ／ hassle=手間とごたごたでうんざりさせる・面倒(hassle-free)",
+      "note": "oppress=上から重くのしかかって人々の自由を奪う ／ persecute=目をつけた相手を(信仰・人種で)どこまでも追い回す ／ harass=何度も小さくつついてしつこく嫌がらせをする ／ torment=ねじ上げるように長く激しく苦しめる ／ afflict=病気・災いが打ちつけて苦しめる(主語は病気など) ／ plague=問題が次々とわいてしつこく悩ませる ／ haunt=記憶・幽霊が何度も戻ってきてつきまとう ／ pester=小さな頼みを何度もくり返してうるさくせがむ(悪意はない) ／ badger=相手が折れるまで食い下がって迫る(badger A into doing) ／ hassle=手間とごたごたでうんざりさせる・面倒(hassle-free) ／ beset=いくつもの問題が四方から取りついて悩ます(be beset by)",
       "words": [
         "oppress",
         "persecute",
@@ -6327,7 +6331,8 @@
         "haunt",
         "pester",
         "badger",
-        "hassle"
+        "hassle",
+        "beset"
       ]
     },
     {
@@ -6603,7 +6608,7 @@
     },
     {
       "title": "使い分け:囲む・包む",
-      "note": "surround=まわりをぐるりと取り巻く(すき間があってもよい) ／ wrap=紙・布を手で巻いて包む ／ enclose=すき間なく閉じて中に入れる(同封する) ／ encompass=大きな円の中に丸ごとおさめる(幅広くふくむ) ／ envelop=霧・暗やみがやわらかくすっぽり包みこむ ／ engulf=大波のようにのみこんで押しつぶす(炎・戦争) ／ besiege=攻めるためにぐるりと陣どって出られなくする(be besieged with=殺到する) ／ cordon=人を入れないためにひもや人の列で区切る(cordon off)",
+      "note": "surround=まわりをぐるりと取り巻く(すき間があってもよい) ／ wrap=紙・布を手で巻いて包む ／ enclose=すき間なく閉じて中に入れる(同封する) ／ encompass=大きな円の中に丸ごとおさめる(幅広くふくむ) ／ envelop=霧・暗やみがやわらかくすっぽり包みこむ ／ engulf=大波のようにのみこんで押しつぶす(炎・戦争) ／ besiege=攻めるためにぐるりと陣どって出られなくする(be besieged with=殺到する) ／ cordon=人を入れないためにひもや人の列で区切る(cordon off) ／ encircle=輪の形ですき間なくぐるりと一周囲む(丸をつける)",
       "words": [
         "surround",
         "wrap",
@@ -6612,7 +6617,8 @@
         "envelop",
         "engulf",
         "besiege",
-        "cordon"
+        "cordon",
+        "encircle"
       ]
     },
     {
