@@ -2713,7 +2713,7 @@
     },
     {
       "title": "使い分け:曲げる・巻く",
-      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる ／ warp=熱・湿気・悪い影響でじわじわゆがみ、元に戻らない(warp one's judgment)",
+      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる ／ warp=熱・湿気・悪い影響でじわじわゆがみ、元に戻らない(warp one's judgment) ／ buckle=重さ・圧力に負けてぐにゃっと折れ曲がる(buckle down=本腰を入れる) ／ contort=ねじって不自然な形にゆがめる(顔・体)",
       "words": [
         "bend",
         "turn",
@@ -2724,7 +2724,9 @@
         "wrinkle",
         "crease",
         "tangle",
-        "warp"
+        "warp",
+        "buckle",
+        "contort"
       ]
     },
     {
@@ -4195,7 +4197,7 @@
     },
     {
       "title": "使い分け:触れる・たたく",
-      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉) ／ caress=愛しいものを手でやさしくゆっくりなでる(stroke より愛情がこもる)",
+      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉) ／ caress=愛しいものを手でやさしくゆっくりなでる(stroke より愛情がこもる) ／ pound=重い力でどんどんと何度も打ちつける(心臓がどきどき も) ／ batter=何度も打ちつけてぼろぼろに傷めつける(battered=ぼろぼろの) ／ thump=こぶしや重い物でどすんと鈍い音で打つ ／ smack=手のひらでぴしゃっと鋭い音で打つ(smack of A=〜の気味がある) ／ pummel=こぶしで何発もなぐり続ける(punch は1発) ／ lash=むちのようにびしっと打つ(lash out at A=激しく非難する) ／ knead=手のひらで押しては折り返してこねる・もむ",
       "words": [
         "touch",
         "stroke",
@@ -4218,7 +4220,14 @@
         "graze",
         "prod",
         "jab",
-        "caress"
+        "caress",
+        "pound",
+        "batter",
+        "thump",
+        "smack",
+        "pummel",
+        "lash",
+        "knead"
       ]
     },
     {
@@ -5327,12 +5336,13 @@
     },
     {
       "title": "使い分け:飛ぶ・泳ぐ",
-      "note": "flutter=小きざみにぱたぱたひらひら ／ hover=移動せず空中の1か所にふわっと止まる ／ dive=頭からまっさかさまに飛びこむ ／ sail=帆に風を受けて進む・楽々こなす",
+      "note": "flutter=小きざみにぱたぱたひらひら ／ hover=移動せず空中の1か所にふわっと止まる ／ dive=頭からまっさかさまに飛びこむ ／ sail=帆に風を受けて進む・楽々こなす ／ flap=大きく平たいものがばたばたと上下に動く・羽ばたく(flutter は小きざみにひらひら)",
       "words": [
         "flutter",
         "hover",
         "dive",
-        "sail"
+        "sail",
+        "flap"
       ]
     },
     {

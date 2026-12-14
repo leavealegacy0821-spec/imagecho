@@ -1,0 +1,99 @@
+{
+  "word": "flap",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/flæp/",
+  "core_image": {
+    "text": "うすく平たいものが、上下にぱたぱたと動く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"50\" y1=\"30\" x2=\"50\" y2=\"140\"/><path d=\"M50 30 Q80 20 100 34 Q125 48 150 36 L150 76 Q125 88 100 74 Q80 60 50 70 Z\"/><line x1=\"160\" y1=\"108\" x2=\"214\" y2=\"108\" stroke-dasharray=\"5 5\"/><polyline points=\"207,104.2 214,108 207,111.8\"/></g><text x=\"196\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぱたぱた</text></svg>"
+  },
+  "etymology": "「パタッ」という音から → うすく平たいものがぱたぱた動く → (鳥が)羽ばたく・(旗が)はためく → 名詞 たれぶた(封筒・ポケットのふた)→ (ぱたぱた落ち着かない)=あわてふためき(in a flap)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a bird) to move the wings up and down; (of something flat) to move quickly up and down or from side to side."
+    },
+    {
+      "pos": "名詞",
+      "text": "a flat piece that covers an opening; a state of worry or excitement."
+    }
+  ],
+  "cautions": [
+    "flap one's wings=(鳥が)羽ばたく(他動詞)/flags flap in the wind=旗が風にはためく(自動詞)",
+    "flutter=軽く小きざみにひらひら(蝶・木の葉)/flap=大きくばたばた(大きな鳥・旗・帆)",
+    "名詞 a flap=封筒のふた・ポケットのたれぶた",
+    "be in a flap / get into a flap=あわてふためいている(口語)"
+  ],
+  "patterns": [
+    {
+      "form": "flap one's wings",
+      "meaning": "羽ばたく"
+    },
+    {
+      "form": "A flap(s) in the wind",
+      "meaning": "Aが風にはためく"
+    },
+    {
+      "form": "the flap of an envelope",
+      "meaning": "封筒のふた"
+    },
+    {
+      "form": "be in a flap",
+      "meaning": "あわてている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "羽ばたく",
+      "en": "The eagle flapped its huge wings and flew away.",
+      "ja": "ワシは大きな翼を羽ばたかせて飛び去った。"
+    },
+    {
+      "source": "original",
+      "label": "はためく",
+      "en": "The flags were flapping in the strong wind.",
+      "ja": "旗が強い風にばたばたとはためいていた。"
+    },
+    {
+      "source": "original",
+      "label": "腕",
+      "en": "The child flapped his arms like a bird.",
+      "ja": "子どもは鳥のように腕をぱたぱた動かした。"
+    },
+    {
+      "source": "original",
+      "label": "帆",
+      "en": "The sails flapped as the wind changed.",
+      "ja": "風向きが変わり、帆がばたついた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞(ふた)",
+      "en": "He opened the flap of the envelope.",
+      "ja": "彼は封筒のふたを開けた。"
+    },
+    {
+      "source": "original",
+      "label": "あわて",
+      "en": "She got into a flap when she lost her passport.",
+      "ja": "パスポートをなくして彼女はあわてふためいた。"
+    }
+  ],
+  "check_points": [
+    "flutter とのちがいを言えるか",
+    "flap one's wings の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・物語文で鳥・旗の描写として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4547
+    }
+  ]
+}
