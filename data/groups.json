@@ -3,7 +3,7 @@
   "groups": [
     {
       "title": "使い分け:見る",
-      "note": "see=自然に目に入る ／ look=自分から目を向ける ／ watch=動きを目で追う ／ stare=じっと見つめる ／ glance=ちらっと見る ／ observe=注意して観察する ／ witness=その場で目撃する ／ gaze=うっとり長く見つめる ／ glimpse=(たまたま)一瞬ちらりと見える ／ glare=怒ってぎらっとにらみつける ／ scrutinize=すみずみまで目をこらして念入りに調べる ／ peep=すき間からこっそり少しだけのぞく ／ peek=隠れたところからこっそりすばやくのぞき見る ／ squint=まぶしさ・見えにくさで目を細めて見る ／ gape=驚いて口をぽかんと開けたまま見入る ／ gawk=やじうまがぶしつけにじろじろ見る(迷惑) ／ behold=すばらしい光景をしっかり目に受けとめる(文語・beheld)",
+      "note": "see=自然に目に入る ／ look=自分から目を向ける ／ watch=動きを目で追う ／ stare=じっと見つめる ／ glance=ちらっと見る ／ observe=注意して観察する ／ witness=その場で目撃する ／ gaze=うっとり長く見つめる ／ glimpse=(たまたま)一瞬ちらりと見える ／ glare=怒ってぎらっとにらみつける ／ scrutinize=すみずみまで目をこらして念入りに調べる ／ peep=すき間からこっそり少しだけのぞく ／ peek=隠れたところからこっそりすばやくのぞき見る ／ squint=まぶしさ・見えにくさで目を細めて見る ／ gape=驚いて口をぽかんと開けたまま見入る ／ gawk=やじうまがぶしつけにじろじろ見る(迷惑) ／ behold=すばらしい光景をしっかり目に受けとめる(文語・beheld) ／ ogle=欲しい気持ちむき出しで物欲しげにじろじろ見る ／ leer=下心・悪意の横目でにやりと見る(leer at)",
       "words": [
         "see",
         "look",
@@ -22,7 +22,9 @@
         "squint",
         "gape",
         "gawk",
-        "behold"
+        "behold",
+        "ogle",
+        "leer"
       ]
     },
     {
@@ -1522,7 +1524,7 @@
     },
     {
       "title": "使い分け:広げる・伸ばす",
-      "note": "expand=中からふくらむ ／ extend=先へ伸ばす(期間・範囲) ／ spread=一面に広げる ／ stretch=引っぱって伸ばす ／ scatter=ばらまく ／ span=端から端まで渡る ／ widen=幅を横に広げる(差・道) ／ strew=小さな物を床・地面一面にばらまいて散らかす(be strewn with) ／ unfurl=巻いてたたんだ旗・帆・葉がぱっと広がる(unfold は折った物を開く)",
+      "note": "expand=中からふくらむ ／ extend=先へ伸ばす(期間・範囲) ／ spread=一面に広げる ／ stretch=引っぱって伸ばす ／ scatter=ばらまく ／ span=端から端まで渡る ／ widen=幅を横に広げる(差・道) ／ strew=小さな物を床・地面一面にばらまいて散らかす(be strewn with) ／ unfurl=巻いてたたんだ旗・帆・葉がぱっと広がる(unfold は折った物を開く) ／ straddle=両足を広げて両側にまたがる(span は上を渡る)",
       "words": [
         "expand",
         "extend",
@@ -1532,7 +1534,8 @@
         "span",
         "widen",
         "strew",
-        "unfurl"
+        "unfurl",
+        "straddle"
       ]
     },
     {
@@ -2771,7 +2774,7 @@
     },
     {
       "title": "使い分け:曲げる・巻く",
-      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる ／ warp=熱・湿気・悪い影響でじわじわゆがみ、元に戻らない(warp one's judgment) ／ buckle=重さ・圧力に負けてぐにゃっと折れ曲がる(buckle down=本腰を入れる) ／ contort=ねじって不自然な形にゆがめる(顔・体)",
+      "note": "bend=力を加えて曲げる ／ turn=向きを変える ／ wind=くるくる巻く ／ fold=たたむ ／ coil=長いものを輪に重ねてぐるぐるまとめる ／ curl=先からくるっと小さく丸まる ／ wrinkle=平らな面に細い波のしわがいくつも寄る ／ crease=折ってできたくっきり1本の折り目 ／ tangle=糸がからまり合ってほどけなくなる ／ warp=熱・湿気・悪い影響でじわじわゆがみ、元に戻らない(warp one's judgment) ／ buckle=重さ・圧力に負けてぐにゃっと折れ曲がる(buckle down=本腰を入れる) ／ contort=ねじって不自然な形にゆがめる(顔・体) ／ crinkle=紙・目じりに細かいしわがちりちり寄る ／ rumple=整った服・髪・シーツをくしゃくしゃに乱す(rumpled) ／ pucker=1点へすぼめてきゅっとしわを集める(口びる)",
       "words": [
         "bend",
         "turn",
@@ -2784,7 +2787,10 @@
         "tangle",
         "warp",
         "buckle",
-        "contort"
+        "contort",
+        "crinkle",
+        "rumple",
+        "pucker"
       ]
     },
     {
@@ -5361,7 +5367,7 @@
     },
     {
       "title": "使い分け:笑う・顔をしかめる",
-      "note": "grin=歯を見せてにやっ ／ giggle=照れてくすくす ／ chuckle=口を閉じてくっくっ(満足げ) ／ sneer=口のはしをゆがめてふんとばかにする ／ frown=まゆを寄せてむっとしかめる(frown on=よく思わない) ／ scowl=まゆを下げて不機嫌ににらむ(frown より怒りが強い) ／ smirk=口のはしだけ上げて得意げ・いやみににやり ／ grimace=痛み・嫌悪で顔全体がぎゅっとゆがむ ／ glower=怒りをこめて黙ってじっとにらみつづける(glower at) ／ pout=不満でくちびるをつんと突き出す(ふくれっ面) ／ beam=顔じゅう輝かせて満面の笑み(喜び・誇り) ／ snicker=口をおさえて人をばかにしてこっそりくすくす(giggle は悪意なし) ／ cackle=ニワトリのようにけたたましく甲高く笑う(chuckle は低く静か)",
+      "note": "grin=歯を見せてにやっ ／ giggle=照れてくすくす ／ chuckle=口を閉じてくっくっ(満足げ) ／ sneer=口のはしをゆがめてふんとばかにする ／ frown=まゆを寄せてむっとしかめる(frown on=よく思わない) ／ scowl=まゆを下げて不機嫌ににらむ(frown より怒りが強い) ／ smirk=口のはしだけ上げて得意げ・いやみににやり ／ grimace=痛み・嫌悪で顔全体がぎゅっとゆがむ ／ glower=怒りをこめて黙ってじっとにらみつづける(glower at) ／ pout=不満でくちびるをつんと突き出す(ふくれっ面) ／ beam=顔じゅう輝かせて満面の笑み(喜び・誇り) ／ snicker=口をおさえて人をばかにしてこっそりくすくす(giggle は悪意なし) ／ cackle=ニワトリのようにけたたましく甲高く笑う(chuckle は低く静か) ／ titter=気まずさ・照れで声をおさえて小さくくすくす(場ちがい) ／ guffaw=大口をあけて大声でがははと豪快に(chuckle の正反対) ／ chortle=うれしくて鼻を鳴らすようにくっくっ(chuckle+snort) ／ snort=鼻から息をふんっと吹き出す(ばかにして・吹き出して)",
       "words": [
         "grin",
         "giggle",
@@ -5375,7 +5381,11 @@
         "pout",
         "beam",
         "snicker",
-        "cackle"
+        "cackle",
+        "titter",
+        "guffaw",
+        "chortle",
+        "snort"
       ]
     },
     {
