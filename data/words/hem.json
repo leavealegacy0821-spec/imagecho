@@ -1,0 +1,99 @@
+{
+  "word": "hem",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/hem/",
+  "core_image": {
+    "text": "布のへりのように、まわりを囲んで閉じこめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"108\" y2=\"96\"/><line x1=\"120\" y1=\"72\" x2=\"132\" y2=\"96\"/><rect x=\"70\" y=\"24\" width=\"100\" height=\"116\"/><line x1=\"40\" y1=\"90\" x2=\"64\" y2=\"90\"/><polyline points=\"57,86.2 64,90 57,93.8\"/><line x1=\"200\" y1=\"90\" x2=\"176\" y2=\"90\"/><polyline points=\"183,93.8 176,90 183,86.2\"/></g><text x=\"36\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">四方から</text><text x=\"204\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動けない</text></svg>"
+  },
+  "etymology": "古英語 hem(布のへり・ふち)→ 布の端を折り返して縫う → へりのように周りを取り囲む → hem in=囲んで動けなくする・自由をうばう",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the edge of a piece of cloth that is folded over and sewn."
+    },
+    {
+      "pos": "動詞",
+      "text": "to sew a hem on cloth; (hem in) to surround someone or something so they cannot move or act freely."
+    }
+  ],
+  "cautions": [
+    "動詞はほぼ hem A in / be hemmed in (by A)=(Aに)囲まれて動けない・自由がない の形",
+    "比喩:be hemmed in by rules / mountains=規則・山に囲まれて身動きがとれない",
+    "活用:hem – hemmed – hemmed(m を重ねる)",
+    "hem and haw=口ごもる・はっきり言わない は、せきばらいの音から来た別のことば"
+  ],
+  "patterns": [
+    {
+      "form": "hem A in / hem in A",
+      "meaning": "Aを囲んで動けなくする"
+    },
+    {
+      "form": "be hemmed in (by A)",
+      "meaning": "(Aに)囲まれて身動きがとれない"
+    },
+    {
+      "form": "the hem of a skirt",
+      "meaning": "スカートのすそ"
+    },
+    {
+      "form": "hem and haw",
+      "meaning": "口ごもる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "囲む",
+      "en": "The town is hemmed in by mountains on three sides.",
+      "ja": "その町は三方を山に囲まれている。"
+    },
+    {
+      "source": "original",
+      "label": "群衆",
+      "en": "We were hemmed in by the crowd and could not move.",
+      "ja": "私たちは人ごみに囲まれて動けなかった。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "Young teachers often feel hemmed in by school rules.",
+      "ja": "若い先生は学校の規則にしばられていると感じることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "軍",
+      "en": "The enemy troops were hemmed in on all sides.",
+      "ja": "敵軍は四方から包囲されていた。"
+    },
+    {
+      "source": "original",
+      "label": "すそ",
+      "en": "My mother took up the hem of my trousers.",
+      "ja": "母がズボンのすそを上げてくれた。"
+    },
+    {
+      "source": "original",
+      "label": "口ごもる",
+      "en": "When I asked him for an answer, he just hemmed and hawed.",
+      "ja": "答えを求めると、彼はただ口ごもるばかりだった。"
+    }
+  ],
+  "check_points": [
+    "be hemmed in by A を訳せるか",
+    "hem and haw の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で be hemmed in の形が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4704
+    }
+  ]
+}

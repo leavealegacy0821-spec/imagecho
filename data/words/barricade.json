@@ -1,0 +1,99 @@
+{
+  "word": "barricade",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌbærɪˈkeɪd/",
+  "core_image": {
+    "text": "物を積み上げて、道や入口をふさぐ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"110\" width=\"30\" height=\"30\"/><rect x=\"122\" y=\"110\" width=\"30\" height=\"30\"/><rect x=\"106\" y=\"80\" width=\"30\" height=\"30\"/><line x1=\"80\" y1=\"140\" x2=\"160\" y2=\"96\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"72\" x2=\"184\" y2=\"96\"/><line x1=\"200\" y1=\"72\" x2=\"216\" y2=\"96\"/><circle cx=\"36\" cy=\"52\" r=\"10\"/><line x1=\"36\" y1=\"62\" x2=\"36\" y2=\"106\"/><line x1=\"36\" y1=\"106\" x2=\"26\" y2=\"140\"/><line x1=\"36\" y1=\"106\" x2=\"46\" y2=\"140\"/><line x1=\"36\" y1=\"72\" x2=\"60\" y2=\"84\"/><line x1=\"36\" y1=\"72\" x2=\"24\" y2=\"96\"/><line x1=\"62\" y1=\"90\" x2=\"84\" y2=\"96\"/><polyline points=\"78.2,90.5 84,96 76.2,97.9\"/></g><text x=\"120\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">積んでふさぐ</text><text x=\"200\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中</text></svg>"
+  },
+  "etymology": "フランス語 barricade < barrique(たる)→ たるを積み上げて道をふさいだもの → バリケード → 物を積んで(道・入口を)ふさぐ/ barricade oneself in=立てこもる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to block a road, door, etc. with objects so that people cannot get through."
+    },
+    {
+      "pos": "名詞",
+      "text": "a line of objects put across a road or entrance to stop people getting past."
+    }
+  ],
+  "cautions": [
+    "barricade oneself in (A)=(Aに)立てこもる(中から入口をふさぐ)の形が頻出",
+    "名詞:put up / set up barricades=バリケードを築く、behind the barricades=バリケードの向こうで",
+    "blockade=軍が港・国を外から囲んで出入りを止める。barricade=物を積んでその場の道・戸口をふさぐ",
+    "発音は最後の -cade にアクセント(/ˌbærɪˈkeɪd/)。blockade も同じく後ろが強い"
+  ],
+  "patterns": [
+    {
+      "form": "barricade A",
+      "meaning": "Aをバリケードでふさぐ"
+    },
+    {
+      "form": "barricade oneself in (A)",
+      "meaning": "(Aに)立てこもる"
+    },
+    {
+      "form": "put up / set up barricades",
+      "meaning": "バリケードを築く"
+    },
+    {
+      "form": "be barricaded",
+      "meaning": "封鎖されている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ふさぐ",
+      "en": "Protesters barricaded the main road with cars and tires.",
+      "ja": "デモ隊は車やタイヤで大通りをふさいだ。"
+    },
+    {
+      "source": "original",
+      "label": "立てこもる",
+      "en": "The robber barricaded himself in the bank.",
+      "ja": "強盗は銀行に立てこもった。"
+    },
+    {
+      "source": "original",
+      "label": "戸口",
+      "en": "We barricaded the door with a heavy desk.",
+      "ja": "私たちは重い机で戸口をふさいだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The police set up barricades around the stadium.",
+      "ja": "警察は競技場の周りにバリケードを築いた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "All the streets near the palace were barricaded.",
+      "ja": "宮殿の近くの通りはすべて封鎖されていた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The villagers barricaded the bridge, but the enemy navy blockaded the whole port.",
+      "ja": "村人たちは橋をバリケードでふさいだが、敵の海軍は港全体を封鎖した。"
+    }
+  ],
+  "check_points": [
+    "barricade oneself in を訳せるか",
+    "barricade と blockade のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・物語の長文で出る。立てこもるの形を押さえる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4702
+    }
+  ]
+}

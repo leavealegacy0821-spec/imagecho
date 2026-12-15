@@ -1,0 +1,99 @@
+{
+  "word": "blockade",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/blɑːˈkeɪd/",
+  "core_image": {
+    "text": "港や国を外から囲み、出入りを止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"80\" width=\"60\" height=\"60\"/><line x1=\"100\" y1=\"100\" x2=\"140\" y2=\"100\"/><path d=\"M30,60 L60,60 L54,68 L36,68 Z\"/><path d=\"M180,60 L210,60 L204,68 L186,68 Z\"/><path d=\"M105,30 L135,30 L129,38 L111,38 Z\"/><line x1=\"64\" y1=\"72\" x2=\"86\" y2=\"86\"/><line x1=\"176\" y1=\"72\" x2=\"154\" y2=\"86\"/><line x1=\"120\" y1=\"44\" x2=\"120\" y2=\"74\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,67 120,74 116.2,67\"/></g><text x=\"120\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">港</text><text x=\"45\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">包囲</text></svg>"
+  },
+  "etymology": "block(ふさぐ)+ -ade(行為。barricade, crusade と同じ語尾)→ ふさぐこと → 軍艦・軍が港や国を囲んで出入りを止める → 封鎖・経済封鎖",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the action of surrounding a place, especially a port, to stop goods or people from entering or leaving."
+    },
+    {
+      "pos": "動詞",
+      "text": "to surround a place and stop people or goods from going in or out."
+    }
+  ],
+  "cautions": [
+    "名詞でよく使う:impose a blockade on A=Aに封鎖を課す、lift / break a blockade=封鎖を解く・破る",
+    "主語・場面は国・軍・海軍など大きな単位(港・国・都市)。物の行き来(食料・物資)を止めるのが目的",
+    "barricade=その場の道・戸口を物でふさぐ、besiege=攻め落とすために囲む。blockade=物資・人の出入りを外から断つ",
+    "economic / naval blockade=経済封鎖・海上封鎖"
+  ],
+  "patterns": [
+    {
+      "form": "impose a blockade on A",
+      "meaning": "Aを封鎖する"
+    },
+    {
+      "form": "lift / break a blockade",
+      "meaning": "封鎖を解く・破る"
+    },
+    {
+      "form": "naval / economic blockade",
+      "meaning": "海上・経済封鎖"
+    },
+    {
+      "form": "blockade A",
+      "meaning": "Aを封鎖する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "海上",
+      "en": "The navy blockaded the port for six months.",
+      "ja": "海軍は6か月間その港を封鎖した。"
+    },
+    {
+      "source": "original",
+      "label": "課す",
+      "en": "The allies imposed a blockade on the enemy's coast.",
+      "ja": "連合国は敵の沿岸を封鎖した。"
+    },
+    {
+      "source": "original",
+      "label": "物資",
+      "en": "The blockade cut off food and fuel to the island.",
+      "ja": "封鎖でその島への食料と燃料が断たれた。"
+    },
+    {
+      "source": "original",
+      "label": "解く",
+      "en": "The blockade was finally lifted after the peace talks.",
+      "ja": "和平交渉のあと、ようやく封鎖が解かれた。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Many people suffered under the economic blockade.",
+      "ja": "経済封鎖のもとで多くの人々が苦しんだ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The army besieged the city to capture it, while the navy blockaded the harbor to starve it of supplies.",
+      "ja": "陸軍は町を落とすために包囲し、海軍は物資を断つために港を封鎖した。"
+    }
+  ],
+  "check_points": [
+    "lift a blockade の意味を言えるか",
+    "blockade と besiege のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・国際関係の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4703
+    }
+  ]
+}

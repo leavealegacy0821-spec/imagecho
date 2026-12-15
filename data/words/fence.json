@@ -1,0 +1,103 @@
+{
+  "word": "fence",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/fens/",
+  "core_image": {
+    "text": "柵で囲って、外から守る・区切る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"40\" y1=\"90\" x2=\"200\" y2=\"90\"/><line x1=\"40\" y1=\"114\" x2=\"200\" y2=\"114\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"140\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"140\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"140\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"140\"/><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"140\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"70\"/><polyline points=\"123.8,63 120,70 116.2,63\"/></g><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">守る</text><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">区切る</text></svg>"
+  },
+  "etymology": "defence(守ること)の de- が落ちた形 → 守るもの → 柵・囲い → 柵で囲う・区切る/剣で身を守る(fencing=フェンシング)→ 質問をかわす",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a structure like a wall made of wood or wire, used to mark or protect an area."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put a fence around an area; to fight with a sword as a sport; to avoid answering questions directly."
+    }
+  ],
+  "cautions": [
+    "fence A in=Aを柵で囲いこむ(中に閉じこめる)、fence A off=Aを柵で区切って入れなくする",
+    "sit on the fence=どっちつかずの態度をとる(柵の上に座ってどちら側にも降りない)",
+    "fence with A=Aの質問をはぐらかす(剣で受け流すイメージ)",
+    "hem in=四方から囲んで動けなくする(比喩が多い)。fence=柵という物で囲う・区切る"
+  ],
+  "patterns": [
+    {
+      "form": "fence A in",
+      "meaning": "Aを柵で囲う"
+    },
+    {
+      "form": "fence A off",
+      "meaning": "Aを柵で区切る"
+    },
+    {
+      "form": "sit on the fence",
+      "meaning": "どっちつかずの態度をとる"
+    },
+    {
+      "form": "mend fences (with A)",
+      "meaning": "(Aとの)関係を修復する"
+    },
+    {
+      "form": "fencing",
+      "meaning": "フェンシング"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "区切る",
+      "en": "The area around the old well has been fenced off.",
+      "ja": "古い井戸の周りは柵で立ち入り禁止になっている。"
+    },
+    {
+      "source": "original",
+      "label": "囲う",
+      "en": "The farmer fenced in his sheep for the night.",
+      "ja": "農夫は夜のあいだ羊を柵の中に囲った。"
+    },
+    {
+      "source": "original",
+      "label": "どっちつかず",
+      "en": "You can't sit on the fence forever; you have to choose.",
+      "ja": "いつまでもどっちつかずではいられない。選ばなくてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "修復",
+      "en": "The president visited China to mend fences after the dispute.",
+      "ja": "大統領は対立のあと関係修復のため中国を訪れた。"
+    },
+    {
+      "source": "original",
+      "label": "かわす",
+      "en": "The minister fenced with reporters for an hour.",
+      "ja": "大臣は1時間、記者たちの質問をはぐらかした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A tall fence separates the two gardens.",
+      "ja": "高い柵が2つの庭を分けている。"
+    }
+  ],
+  "check_points": [
+    "fence off と fence in のちがいを言えるか",
+    "sit on the fence / mend fences を訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "熟語 sit on the fence, mend fences が長文・言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4706
+    }
+  ]
+}
