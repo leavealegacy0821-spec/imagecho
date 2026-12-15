@@ -1,0 +1,103 @@
+{
+  "word": "barge",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/bɑːrdʒ/",
+  "core_image": {
+    "text": "重い平底船のように、ずかずか強引に押し入る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"80\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"66\"/><line x1=\"86\" y1=\"74\" x2=\"120\" y2=\"74\"/><polyline points=\"113,70.2 120,74 113,77.8\"/><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"140\"/><rect x=\"140\" y=\"40\" width=\"40\" height=\"100\"/><line x1=\"140\" y1=\"40\" x2=\"166\" y2=\"54\"/><line x1=\"166\" y1=\"54\" x2=\"166\" y2=\"140\"/></g><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ずかずか</text><text x=\"30\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ノックなし</text></svg>"
+  },
+  "etymology": "barge(荷物を運ぶ平底の大きな船)→ ぶつかってもおかまいなしに重く進む → 人ごみ・部屋・話に強引に押し入る(barge in / into)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move or push in a rough, careless way, or to enter a place or conversation rudely."
+    },
+    {
+      "pos": "名詞",
+      "text": "a long flat-bottomed boat used for carrying goods on rivers or canals."
+    }
+  ],
+  "cautions": [
+    "動詞は前置詞とセットで使う:barge in(ずかずか入ってくる・話に割りこむ)/ barge into A(Aにずかずか入る・ぶつかる)/ barge through A(Aを押しのけて進む)",
+    "barge in on A=Aの話・会合に割りこむ(interrupt より強引で無礼)",
+    "jostle=人ごみで肩をぶつけ合う、shove=乱暴にぐいっと押す。barge=まわりを気にせず突き進んで入っていく(無礼さが核)",
+    "名詞 barge=運河・川の平底の荷船(はしけ)"
+  ],
+  "patterns": [
+    {
+      "form": "barge in",
+      "meaning": "ずかずか入ってくる・口をはさむ"
+    },
+    {
+      "form": "barge in on A",
+      "meaning": "Aに割りこむ"
+    },
+    {
+      "form": "barge into A",
+      "meaning": "Aにずかずか入る・ぶつかる"
+    },
+    {
+      "form": "barge through / past A",
+      "meaning": "Aを押しのけて進む"
+    },
+    {
+      "form": "barge one's way through A",
+      "meaning": "Aを押し分けて進む"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "部屋",
+      "en": "He barged into my room without knocking.",
+      "ja": "彼はノックもせずに私の部屋にずかずか入ってきた。"
+    },
+    {
+      "source": "original",
+      "label": "会話",
+      "en": "Sorry to barge in, but there's a phone call for you.",
+      "ja": "割りこんですみませんが、お電話です。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "She barged in on our meeting and started complaining.",
+      "ja": "彼女は私たちの会議に押し入ってきて文句を言いはじめた。"
+    },
+    {
+      "source": "original",
+      "label": "人ごみ",
+      "en": "A man barged past me and got on the train first.",
+      "ja": "男が私を押しのけて先に電車に乗った。"
+    },
+    {
+      "source": "original",
+      "label": "ぶつかる",
+      "en": "The child barged into a table and knocked over a glass.",
+      "ja": "その子はテーブルにぶつかってコップを倒した。"
+    },
+    {
+      "source": "original",
+      "label": "船",
+      "en": "Barges carry coal along the canal.",
+      "ja": "はしけが運河に沿って石炭を運ぶ。"
+    }
+  ],
+  "check_points": [
+    "barge in on A を訳せるか",
+    "barge と jostle のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で「無礼に入ってくる」描写として出る。barge in=interrupt の言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4679
+    }
+  ]
+}

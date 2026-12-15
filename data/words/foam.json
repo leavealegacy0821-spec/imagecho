@@ -1,0 +1,98 @@
+{
+  "word": "foam",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/foʊm/",
+  "core_image": {
+    "text": "表面に白くふくらんだ、細かい泡のかたまり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M70,60 L80,140 L160,140 L170,60\"/><path d=\"M68,60 Q78,46 90,56 Q100,42 114,54 Q126,40 140,54 Q152,44 162,56 Q174,52 172,62\"/><line x1=\"76\" y1=\"78\" x2=\"164\" y2=\"78\"/><circle cx=\"100\" cy=\"66\" r=\"3\"/><circle cx=\"130\" cy=\"68\" r=\"3\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あわ</text><text x=\"200\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">液体</text></svg>"
+  },
+  "etymology": "古英語 fam(泡)→ 液体の表面にたまる白い細かな泡のかたまり → 泡立つ/泡状の素材(スポンジ状の発泡材)/怒って口から泡を吹く",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a mass of very small bubbles on the surface of a liquid; a soft light material full of small holes."
+    },
+    {
+      "pos": "動詞",
+      "text": "to produce a lot of small bubbles."
+    }
+  ],
+  "cautions": [
+    "foam=表面にたまった白くふくらんだ泡のかたまり(波・ビール・消火剤)。bubble=1つ1つの泡、froth=かき立てられた軽い泡、lather=石けんの泡",
+    "foam at the mouth=口から泡を吹く→激怒する(比ゆでよく出る)",
+    "素材の「発泡材」も foam:foam rubber / styrofoam(発泡スチロール)"
+  ],
+  "patterns": [
+    {
+      "form": "foam at the mouth",
+      "meaning": "口から泡を吹く・激怒する"
+    },
+    {
+      "form": "sea foam",
+      "meaning": "海の泡"
+    },
+    {
+      "form": "shaving foam",
+      "meaning": "ひげそり用の泡"
+    },
+    {
+      "form": "foam rubber",
+      "meaning": "フォームラバー(発泡ゴム)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "海",
+      "en": "White foam covered the beach after the storm.",
+      "ja": "嵐のあと、白い泡が浜辺をおおっていた。"
+    },
+    {
+      "source": "original",
+      "label": "ビール",
+      "en": "The beer was topped with thick foam.",
+      "ja": "ビールの上には厚い泡がのっていた。"
+    },
+    {
+      "source": "original",
+      "label": "激怒",
+      "en": "He was foaming at the mouth about the unfair decision.",
+      "ja": "彼はその不公平な決定にかんかんに怒っていた。"
+    },
+    {
+      "source": "original",
+      "label": "消火",
+      "en": "Firefighters sprayed foam on the burning oil.",
+      "ja": "消防士は燃えている油に泡を吹きつけた。"
+    },
+    {
+      "source": "original",
+      "label": "素材",
+      "en": "The seat is made of soft foam.",
+      "ja": "その座席はやわらかい発泡材でできている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A single bubble is small, but foam is made of thousands of them.",
+      "ja": "泡1つは小さいが、foam(泡のかたまり)は何千もの泡でできている。"
+    }
+  ],
+  "check_points": [
+    "foam at the mouth の比ゆの意味を言えるか",
+    "foam と bubble のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境系(海洋汚染)・物語文で出る。foam at the mouth=激怒の比ゆに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4684
+    }
+  ]
+}

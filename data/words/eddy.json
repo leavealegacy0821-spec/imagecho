@@ -1,0 +1,99 @@
+{
+  "word": "eddy",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈedi/",
+  "core_image": {
+    "text": "流れの中で、くるくると逆に巻く小さなうず",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M20,70 Q60,60 100,70 Q140,80 180,70 Q210,62 230,68\"/><path d=\"M20,110 Q60,100 100,110 Q140,120 180,110\"/><path d=\"M120,90 Q120,80 130,82 Q140,86 136,96 Q128,104 116,98 Q106,90 112,78\"/><line x1=\"30\" y1=\"90\" x2=\"70\" y2=\"90\"/><polyline points=\"63,86.2 70,90 63,93.8\"/></g><text x=\"50\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">流れ</text><text x=\"180\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うず</text></svg>"
+  },
+  "etymology": "古ノルド語 iða(うず・逆流)に由来するとされる → 本流に逆らってくるくる回る小さな流れ → 水・風・煙・人の流れのうず、うずを巻く",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a circular movement of water, wind, dust or smoke, often against the main current."
+    },
+    {
+      "pos": "動詞",
+      "text": "to move around in a circle like a small whirlpool."
+    }
+  ],
+  "cautions": [
+    "eddy=本流のわきで小さくくるくる逆に巻くうず(静かで小規模)。whirlpool=船を吸いこむほどの大きなうず、vortex=中心へ強く引きこむうず(比ゆ的にも)",
+    "動詞 eddy=うずを巻いて回る:Leaves eddied in the wind.(木の葉が風にくるくる舞った)",
+    "swirl=くるくる回る(液体・スカートなど何でも)。eddy は「流れの中の小さなうず」に限られる",
+    "比ゆ:eddies of history / eddies of conversation(歴史・会話の小さな流れの乱れ)"
+  ],
+  "patterns": [
+    {
+      "form": "an eddy of A",
+      "meaning": "Aのうず(an eddy of dust / smoke)"
+    },
+    {
+      "form": "eddy around A",
+      "meaning": "Aのまわりをうずを巻いて回る"
+    },
+    {
+      "form": "swirl and eddy",
+      "meaning": "くるくるうずを巻く"
+    },
+    {
+      "form": "eddies in the river",
+      "meaning": "川のうず"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "川",
+      "en": "The fallen leaves were caught in an eddy near the rock.",
+      "ja": "落ち葉は岩の近くのうずに巻きこまれた。"
+    },
+    {
+      "source": "original",
+      "label": "風",
+      "en": "Dust eddied across the empty street.",
+      "ja": "ほこりが人けのない通りをくるくると舞った。"
+    },
+    {
+      "source": "original",
+      "label": "煙",
+      "en": "Smoke eddied around the campfire.",
+      "ja": "煙がたき火のまわりでうずを巻いた。"
+    },
+    {
+      "source": "original",
+      "label": "釣り",
+      "en": "Fish often rest in the eddies behind large stones.",
+      "ja": "魚は大きな石の陰のうずでよく休む。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Eddies of people moved slowly around the station.",
+      "ja": "人の流れが駅のまわりでゆっくりうずを巻いていた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A small eddy is harmless, but a whirlpool can pull a boat under.",
+      "ja": "小さなうずは無害だが、大きな渦潮は船を引きずりこむことがある。"
+    }
+  ],
+  "check_points": [
+    "eddy と whirlpool の大きさのちがいを言えるか",
+    "Dust eddied across the street. を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "自然科学・環境系の長文(川・大気の流れ)や物語文の描写で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4681
+    }
+  ]
+}
