@@ -1,0 +1,99 @@
+{
+  "word": "spawn",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/spɔːn/",
+  "core_image": {
+    "text": "魚が卵をどっと産むように、次々と生み出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M40,80 Q70,56 100,80 Q70,104 40,80\"/><polygon points=\"40,80 24,68 24,92\"/><circle cx=\"84\" cy=\"76\" r=\"2\"/><circle cx=\"112\" cy=\"70\" r=\"4\"/><circle cx=\"124\" cy=\"82\" r=\"4\"/><circle cx=\"136\" cy=\"72\" r=\"4\"/><circle cx=\"148\" cy=\"86\" r=\"4\"/><circle cx=\"160\" cy=\"74\" r=\"4\"/><circle cx=\"172\" cy=\"88\" r=\"4\"/><circle cx=\"186\" cy=\"78\" r=\"4\"/><line x1=\"120\" y1=\"110\" x2=\"200\" y2=\"110\"/><polyline points=\"193,106.2 200,110 193,113.8\"/></g><text x=\"150\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次々</text></svg>"
+  },
+  "etymology": "古フランス語 espandre(広げる・まき散らす。expand と同じ語源)→ 卵を水中にまき散らす → 産卵する → (一つのものが)次々と大量に生み出す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of fish or frogs) to lay eggs; to cause something to develop or be produced, often in large numbers."
+    },
+    {
+      "pos": "名詞",
+      "text": "the eggs of fish or frogs."
+    }
+  ],
+  "cautions": [
+    "自動詞=(魚・カエルが)産卵する、他動詞 spawn A=Aを次々と生み出す(続編・まね・産業・問題など)",
+    "「1つの成功が多くの後続を生む」の文脈が多い(The hit spawned many imitations.)",
+    "名詞 spawn=(魚・カエルの)卵の集まり。ゲームで「出現する」意味でも使う",
+    "generate=力・結果を生み出す、engender=感情・状態を生む。spawn=1つの元から同じようなものが大量に湧き出す"
+  ],
+  "patterns": [
+    {
+      "form": "spawn",
+      "meaning": "産卵する"
+    },
+    {
+      "form": "spawn A",
+      "meaning": "Aを次々と生み出す"
+    },
+    {
+      "form": "spawn imitations / sequels",
+      "meaning": "模倣品・続編を生む"
+    },
+    {
+      "form": "frog spawn",
+      "meaning": "カエルの卵"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "産卵",
+      "en": "Salmon return to the river where they were born to spawn.",
+      "ja": "サケは産卵のため生まれた川へ戻る。"
+    },
+    {
+      "source": "original",
+      "label": "続編",
+      "en": "The hit movie spawned three sequels.",
+      "ja": "そのヒット映画から続編が3本生まれた。"
+    },
+    {
+      "source": "original",
+      "label": "まね",
+      "en": "The success of the app spawned many imitations.",
+      "ja": "そのアプリの成功は多くの模倣品を生んだ。"
+    },
+    {
+      "source": "original",
+      "label": "産業",
+      "en": "The invention of the car spawned a whole new industry.",
+      "ja": "自動車の発明はまったく新しい産業を生み出した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The children found frog spawn in the pond.",
+      "ja": "子どもたちは池でカエルの卵を見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The scandal engendered distrust and spawned dozens of angry websites.",
+      "ja": "その不祥事は不信を生み、怒りのウェブサイトを何十も生んだ。"
+    }
+  ],
+  "check_points": [
+    "spawn の自動詞・他動詞の意味を言えるか",
+    "The book spawned a TV series. を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で produce / give rise to の言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4695
+    }
+  ]
+}

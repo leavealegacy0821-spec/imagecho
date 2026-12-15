@@ -1,0 +1,94 @@
+{
+  "word": "insulate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɪnsəleɪt/",
+  "core_image": {
+    "text": "すき間なく包み、外の熱や影響を遮る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"20\" width=\"100\" height=\"120\"/><rect x=\"80\" y=\"30\" width=\"80\" height=\"110\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"108\" y2=\"92\"/><line x1=\"120\" y1=\"72\" x2=\"132\" y2=\"92\"/><line x1=\"20\" y1=\"60\" x2=\"60\" y2=\"60\"/><line x1=\"20\" y1=\"90\" x2=\"60\" y2=\"90\"/><line x1=\"20\" y1=\"120\" x2=\"60\" y2=\"120\"/><line x1=\"180\" y1=\"60\" x2=\"220\" y2=\"60\"/><line x1=\"180\" y1=\"90\" x2=\"220\" y2=\"90\"/><line x1=\"180\" y1=\"120\" x2=\"220\" y2=\"120\"/></g><text x=\"40\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">寒さ</text><text x=\"204\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">断熱</text></svg>"
+  },
+  "etymology": "ラテン語 insula(島。isolate, peninsula と同じ語源)→ 島のように切り離す → 熱・電気・音を通さないよう包む(断熱・絶縁)→ (人を悪影響から)守る・隔てる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cover something with material that stops heat, electricity or sound from passing through; to protect someone from unpleasant influences."
+    }
+  ],
+  "cautions": [
+    "insulate A from / against B=AをBから遮断する・守る(前置詞 from / against)",
+    "物理(断熱・絶縁・防音)と比喩(厳しい現実から守る)の両方がよく出る。be insulated from reality=現実から隔てられている(悪い意味も)",
+    "名詞 insulation=断熱材・絶縁",
+    "isolate=切り離して孤立させる、seclude=閉ざして引きこもる。insulate=間に層をはさんで外の影響が届かないようにする"
+  ],
+  "patterns": [
+    {
+      "form": "insulate A from / against B",
+      "meaning": "AをBから遮断する"
+    },
+    {
+      "form": "be insulated from A",
+      "meaning": "Aから守られている・隔てられている"
+    },
+    {
+      "form": "well-insulated",
+      "meaning": "断熱のよい"
+    },
+    {
+      "form": "insulation",
+      "meaning": "断熱(材)・絶縁"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "断熱",
+      "en": "We insulated the roof to keep the house warm in winter.",
+      "ja": "冬に家を暖かく保つため屋根に断熱を施した。"
+    },
+    {
+      "source": "original",
+      "label": "絶縁",
+      "en": "Electric wires are insulated with plastic.",
+      "ja": "電線はプラスチックで絶縁されている。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Rich parents cannot insulate their children from every hardship.",
+      "ja": "裕福な親でも子どもをあらゆる苦労から守ることはできない。"
+    },
+    {
+      "source": "original",
+      "label": "現実",
+      "en": "Some politicians seem insulated from the problems of ordinary people.",
+      "ja": "一部の政治家は庶民の問題から隔てられているように見える。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Good insulation can cut your heating bills in half.",
+      "ja": "断熱がよければ暖房費を半分にできる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The thick walls insulate the room from noise, but they also isolate the people inside.",
+      "ja": "厚い壁は部屋を騒音から守るが、中の人を孤立させもする。"
+    }
+  ],
+  "check_points": [
+    "insulate A from B を訳せるか",
+    "insulate と isolate の共通の語源(島)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "環境・エネルギーの長文と、比喩の be insulated from が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4697
+    }
+  ]
+}

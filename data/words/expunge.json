@@ -1,0 +1,93 @@
+{
+  "word": "expunge",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪkˈspʌndʒ/",
+  "core_image": {
+    "text": "記録の一部に印をつけ、そこを削り取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"24\" width=\"90\" height=\"110\"/><line x1=\"72\" y1=\"44\" x2=\"138\" y2=\"44\"/><line x1=\"72\" y1=\"60\" x2=\"138\" y2=\"60\"/><line x1=\"72\" y1=\"76\" x2=\"138\" y2=\"76\"/><line x1=\"66\" y1=\"76\" x2=\"144\" y2=\"76\"/><circle cx=\"76\" cy=\"70\" r=\"1.5\"/><circle cx=\"96\" cy=\"70\" r=\"1.5\"/><circle cx=\"116\" cy=\"70\" r=\"1.5\"/><line x1=\"72\" y1=\"92\" x2=\"138\" y2=\"92\"/><line x1=\"72\" y1=\"108\" x2=\"120\" y2=\"108\"/><line x1=\"156\" y1=\"76\" x2=\"200\" y2=\"76\"/><polyline points=\"193,72.2 200,76 193,79.8\"/></g><text x=\"205\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">削除</text><text x=\"105\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">記録</text></svg>"
+  },
+  "etymology": "ラテン語 expungere(ex=外へ + pungere=刺す。puncture, point と同じ語源)→ 写本で消す語に点を打って印をつける → 削除する → 記録・記憶から抹消する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove something completely from a list, record or document; to remove a memory or feeling completely."
+    }
+  ],
+  "cautions": [
+    "目的語は名前・記録・前科・発言など。expunge A from B=BからAを削除・抹消する(法律・公文書の語)",
+    "記憶・感情を「完全に消し去る」比喩でも使う(expunge the guilt)",
+    "delete=データ・文字を消す一般語、efface=表面の跡が消える。expunge=正式な記録から完全に取り除く"
+  ],
+  "patterns": [
+    {
+      "form": "expunge A",
+      "meaning": "Aを抹消する"
+    },
+    {
+      "form": "expunge A from B",
+      "meaning": "BからAを削除する"
+    },
+    {
+      "form": "expunge a record",
+      "meaning": "記録を抹消する"
+    },
+    {
+      "form": "expunge a memory",
+      "meaning": "記憶を消し去る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "His name was expunged from the list of members.",
+      "ja": "彼の名前は会員名簿から抹消された。"
+    },
+    {
+      "source": "original",
+      "label": "前科",
+      "en": "After five years, the court agreed to expunge her criminal record.",
+      "ja": "5年後、裁判所は彼女の前科記録を抹消することに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "発言",
+      "en": "The judge ordered the remark to be expunged from the record.",
+      "ja": "裁判官はその発言を記録から削除するよう命じた。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "She tried hard to expunge the painful memory from her mind.",
+      "ja": "彼女はつらい記憶を心から消し去ろうと懸命だった。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The dictator tried to expunge his rivals from the history books.",
+      "ja": "独裁者はライバルたちを歴史書から消そうとした。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "You can delete a file, but expunging a criminal record requires a court order.",
+      "ja": "ファイルは削除できるが、前科を抹消するには裁判所の命令が必要だ。"
+    }
+  ],
+  "check_points": [
+    "expunge A from B を訳せるか",
+    "expunge と delete のちがい(正式な記録から/一般に消す)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の難語・語彙問題で remove / erase の言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4693
+    }
+  ]
+}

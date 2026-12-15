@@ -1,0 +1,93 @@
+{
+  "word": "efface",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈfeɪs/",
+  "core_image": {
+    "text": "表面をこすって、跡が見えなくなるまで消す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"120\" height=\"70\"/><line x1=\"56\" y1=\"60\" x2=\"96\" y2=\"60\"/><line x1=\"56\" y1=\"76\" x2=\"84\" y2=\"76\"/><line x1=\"104\" y1=\"60\" x2=\"144\" y2=\"60\" stroke-dasharray=\"3 5\"/><line x1=\"96\" y1=\"90\" x2=\"144\" y2=\"90\" stroke-dasharray=\"2 6\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"72\" x2=\"170\" y2=\"76\"/><line x1=\"200\" y1=\"72\" x2=\"214\" y2=\"92\"/><rect x=\"156\" y=\"70\" width=\"12\" height=\"12\"/></g><text x=\"100\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うすれる</text><text x=\"60\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">跡</text></svg>"
+  },
+  "etymology": "e(x)(外へ)+ face(顔・表面)→ 表面から取り去る → 文字・跡を消す → 記憶・印象を消す/ efface oneself=自分を目立たなくする(self-effacing=控えめな)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to rub out or remove something so it can no longer be seen; to make a memory or feeling disappear."
+    }
+  ],
+  "cautions": [
+    "物の表面の文字・模様だけでなく、記憶・印象を消す意味でもよく使う(efface the memory of A)",
+    "efface oneself=人目につかないようにふるまう。形容詞 self-effacing=控えめな・出しゃばらない(長文・人物描写で頻出)",
+    "erase=消しゴムなどでさっと消す、expunge=記録から削除する。efface=時の流れや摩耗で表面が消えていく・消し去る"
+  ],
+  "patterns": [
+    {
+      "form": "efface A",
+      "meaning": "Aを消す"
+    },
+    {
+      "form": "efface A from B",
+      "meaning": "BからAを消し去る"
+    },
+    {
+      "form": "efface oneself",
+      "meaning": "目立たないようにする"
+    },
+    {
+      "form": "self-effacing",
+      "meaning": "控えめな"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "碑文",
+      "en": "Centuries of wind and rain had effaced the words on the stone.",
+      "ja": "何世紀もの風雨で石に刻まれた文字は消えていた。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "Nothing could efface the memory of that terrible day.",
+      "ja": "あの恐ろしい日の記憶は何をもってしても消せなかった。"
+    },
+    {
+      "source": "original",
+      "label": "控えめ",
+      "en": "He was a self-effacing man who never talked about his success.",
+      "ja": "彼は自分の成功を決して話さない控えめな人だった。"
+    },
+    {
+      "source": "original",
+      "label": "oneself",
+      "en": "At parties she tended to efface herself and listen to others.",
+      "ja": "パーティーでは彼女は目立たないようにして人の話を聞くことが多かった。"
+    },
+    {
+      "source": "original",
+      "label": "消し去る",
+      "en": "The new government tried to efface all traces of the old regime.",
+      "ja": "新政府は旧体制の痕跡をすべて消し去ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "You can erase a pencil mark in a second, but time slowly effaces carvings in stone.",
+      "ja": "鉛筆の跡は一瞬で消せるが、石の彫刻は時がゆっくりと消していく。"
+    }
+  ],
+  "check_points": [
+    "self-effacing の意味を言えるか",
+    "efface と erase のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "self-effacing が人物描写・語彙問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4692
+    }
+  ]
+}

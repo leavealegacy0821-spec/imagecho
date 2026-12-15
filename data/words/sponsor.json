@@ -1,0 +1,103 @@
+{
+  "word": "sponsor",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈspɑːnsər/",
+  "core_image": {
+    "text": "責任を引き受け、後ろから名前とお金で支える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"56\" y2=\"92\"/><line x1=\"70\" y1=\"72\" x2=\"84\" y2=\"92\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"150\" y2=\"84\"/><line x1=\"170\" y1=\"72\" x2=\"184\" y2=\"92\"/><line x1=\"146\" y1=\"88\" x2=\"96\" y2=\"82\"/><polyline points=\"102.5,86.6 96,82 103.4,79\"/></g><text x=\"170\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">後援者</text><text x=\"70\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">選手</text></svg>"
+  },
+  "etymology": "ラテン語 sponsor(保証人)< spondere(おごそかに約束する。respond, spouse と同じ語源)→ 約束して責任を引き受ける人 → 保証人・後援者 → 後援する・(法案を)提出する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to support a person, event or activity by paying for it, often for advertising; to officially propose a law."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person or company that supports an event or person with money; a person who takes responsibility for someone."
+    }
+  ],
+  "cautions": [
+    "名詞(スポンサー・後援者)と動詞(後援する)が同じ形。be sponsored by A=Aに後援されている",
+    "企業の sponsor はふつう見返り(名前を出す・宣伝)がある点が subsidize(国の補助)とちがう",
+    "議会では sponsor a bill=法案を提出する・発議する(お金の話ではない)",
+    "慈善のための sponsored walk=歩いた距離に応じて寄付してもらうイベント"
+  ],
+  "patterns": [
+    {
+      "form": "sponsor A",
+      "meaning": "Aを後援する"
+    },
+    {
+      "form": "be sponsored by A",
+      "meaning": "Aに後援されている"
+    },
+    {
+      "form": "sponsor a bill",
+      "meaning": "法案を提出する"
+    },
+    {
+      "form": "a corporate sponsor",
+      "meaning": "企業スポンサー"
+    },
+    {
+      "form": "sponsorship",
+      "meaning": "後援・協賛"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "後援",
+      "en": "A local car company sponsors our soccer team.",
+      "ja": "地元の自動車会社が私たちのサッカーチームを後援している。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The concert is sponsored by a major bank.",
+      "ja": "そのコンサートは大手銀行の協賛だ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The event lost its main sponsor and had to be canceled.",
+      "ja": "そのイベントは主なスポンサーを失い、中止になった。"
+    },
+    {
+      "source": "original",
+      "label": "法案",
+      "en": "Two senators sponsored a bill to protect wild animals.",
+      "ja": "2人の上院議員が野生動物を守る法案を提出した。"
+    },
+    {
+      "source": "original",
+      "label": "保証人",
+      "en": "She agreed to act as a sponsor for the refugee family.",
+      "ja": "彼女はその難民家族の身元保証人になることに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The company sponsors the race in exchange for advertising, while the city subsidizes the stadium.",
+      "ja": "会社は広告と引きかえにレースを後援し、市は競技場に補助金を出している。"
+    }
+  ],
+  "check_points": [
+    "sponsor a bill の意味を言えるか",
+    "sponsor と subsidize のちがい(見返りあり/国の補助)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・会話で頻出。名詞・動詞の両方の働きと sponsorship を押さえる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4690
+    }
+  ]
+}

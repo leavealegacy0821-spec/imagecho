@@ -1,0 +1,93 @@
+{
+  "word": "engender",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈdʒendər/",
+  "core_image": {
+    "text": "ある状況が、感情や状態を中から生み出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"90\" cy=\"100\" rx=\"56\" ry=\"30\"/><path d=\"M90,70 Q84,50 96,36\"/><circle cx=\"100\" cy=\"30\" r=\"8\"/><path d=\"M110,76 Q130,56 150,50\"/><circle cx=\"158\" cy=\"48\" r=\"8\"/><path d=\"M70,74 Q56,56 44,50\"/><circle cx=\"36\" cy=\"48\" r=\"8\"/></g><text x=\"90\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">状況</text><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">信頼・不安</text></svg>"
+  },
+  "etymology": "古フランス語 engendrer < ラテン語 ingenerare(in=中に + generare=生む。generate, gene と同じ語源)→ 中から生む → (状況が感情・状態を)生み出す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(formal) to cause a feeling, situation or condition to exist."
+    }
+  ],
+  "cautions": [
+    "主語は状況・行動・政策など、目的語は感情・状態(trust, fear, hostility, debate など)",
+    "cause より硬い書きことば。生き物を「生む」意味ではまず使わない",
+    "generate=エネルギーや結果を生み出す、provoke=(反応を)刺激して起こす。engender=状況の中から感情・雰囲気がじわじわ育つように生まれる"
+  ],
+  "patterns": [
+    {
+      "form": "engender A",
+      "meaning": "Aを生む・引き起こす"
+    },
+    {
+      "form": "engender trust / fear",
+      "meaning": "信頼・恐れを生む"
+    },
+    {
+      "form": "engender A in B",
+      "meaning": "BにAを生じさせる"
+    },
+    {
+      "form": "engender debate",
+      "meaning": "議論を呼ぶ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "信頼",
+      "en": "Honest communication engenders trust between people.",
+      "ja": "正直なやりとりは人と人との信頼を生む。"
+    },
+    {
+      "source": "original",
+      "label": "恐怖",
+      "en": "The news of the attack engendered fear throughout the city.",
+      "ja": "攻撃の知らせは街中に恐怖を生んだ。"
+    },
+    {
+      "source": "original",
+      "label": "in B",
+      "en": "The teacher's praise engendered confidence in the shy student.",
+      "ja": "先生のほめことばが内気な生徒に自信を生んだ。"
+    },
+    {
+      "source": "original",
+      "label": "議論",
+      "en": "The new law has engendered a great deal of debate.",
+      "ja": "新しい法律は大きな議論を呼んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "悪循環",
+      "en": "Poverty often engenders crime, and crime deepens poverty.",
+      "ja": "貧困はしばしば犯罪を生み、犯罪は貧困を深める。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The power plant generates electricity; the unfair policy engendered anger.",
+      "ja": "発電所は電気を生み出し、不公平な政策は怒りを生んだ。"
+    }
+  ],
+  "check_points": [
+    "engender の目的語になりやすい名詞を2つ言えるか",
+    "engender と generate のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論の長文で cause / produce の言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4694
+    }
+  ]
+}

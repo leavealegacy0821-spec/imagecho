@@ -1656,7 +1656,7 @@
     },
     {
       "title": "使い分け:作り出す",
-      "note": "produce=前へ出して生み出す ／ generate=(電気・感情を)次々生む ／ invent=新しい物を発明する ／ devise=工夫して考え出す ／ found=土台を置いて創設する ／ establish=しっかり立てて設立する ／ form=形づくる ／ concoct=あり合わせを混ぜてこしらえる→言いわけ・話をでっち上げる ／ contrive=あれこれ組み合わせてうまい手をひねり出す・なんとかやってのける(contrived=わざとらしい)",
+      "note": "produce=前へ出して生み出す ／ generate=(電気・感情を)次々生む ／ invent=新しい物を発明する ／ devise=工夫して考え出す ／ found=土台を置いて創設する ／ establish=しっかり立てて設立する ／ form=形づくる ／ concoct=あり合わせを混ぜてこしらえる→言いわけ・話をでっち上げる ／ contrive=あれこれ組み合わせてうまい手をひねり出す・なんとかやってのける(contrived=わざとらしい) ／ spawn=1つの元から同じようなものを次々と大量に生む",
       "words": [
         "produce",
         "generate",
@@ -1667,7 +1667,8 @@
         "form",
         "compose",
         "concoct",
-        "contrive"
+        "contrive",
+        "spawn"
       ]
     },
     {
@@ -1717,7 +1718,7 @@
     },
     {
       "title": "使い分け:引き起こす",
-      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do) ／ instigate=最初の火をつけて、調査・暴動などの出来事を始めさせる(出来事が目的語) ／ foment=くすぶる不満を裏から温めて大きくあおる(目的語は悪いもの) ／ awaken=眠っていた関心・意識の目を開かせる(awaken A to B=AにBを気づかせる) ／ pique=ちくりと刺して急に「おや?」と興味をそそる(pique A's curiosity)",
+      "note": "cause=原因となる ／ bring about=もたらす ／ trigger=引き金を引く ／ provoke=(反応・怒りを)誘う ／ induce=誘発する ／ evoke=(記憶・感情を)呼び起こす ／ arouse=(感情を)目覚めさせる ／ generate=生み出す ／ elicit=奥にある答え・反応を働きかけて外へ引き出す(elicit A from B) ／ incite=人の心に火をつけて暴力・暴動へあおり立てる(incite A to do) ／ instigate=最初の火をつけて、調査・暴動などの出来事を始めさせる(出来事が目的語) ／ foment=くすぶる不満を裏から温めて大きくあおる(目的語は悪いもの) ／ awaken=眠っていた関心・意識の目を開かせる(awaken A to B=AにBを気づかせる) ／ pique=ちくりと刺して急に「おや?」と興味をそそる(pique A's curiosity) ／ engender=状況の中から感情・状態をじわじわ生み出す",
       "words": [
         "cause",
         "bring",
@@ -1732,7 +1733,8 @@
         "instigate",
         "foment",
         "awaken",
-        "pique"
+        "pique",
+        "engender"
       ]
     },
     {
@@ -2192,6 +2194,16 @@
         "redress",
         "repay"
       ]
+    },
+    {
+      "title": "使い分け:お金を出して支える",
+      "words": [
+        "defray",
+        "subsidize",
+        "sponsor",
+        "underwrite"
+      ],
+      "note": "defray=かかる費用を代わりに引き受けて払う ／ subsidize=国などが下から支え、費用の一部を補う ／ sponsor=責任を引き受け、見返りに名前を出してお金で支える ／ underwrite=証書の下に名を書き、損が出たら払うと保証する"
     },
     {
       "title": "使い分け:打ち消す・つり合わせる",
@@ -6330,6 +6342,16 @@
       ]
     },
     {
+      "title": "使い分け:消し去る",
+      "words": [
+        "erase",
+        "efface",
+        "expunge",
+        "obliterate"
+      ],
+      "note": "erase=消しゴムなどでこすって消す ／ efface=表面の跡を見えなくなるまで消す(時の流れで消える) ／ expunge=正式な記録から印をつけて削り取る ／ obliterate=跡形もなく完全に消し去る"
+    },
+    {
       "title": "使い分け:ためらう・ぐらつく",
       "note": "hesitate=やる直前に足が止まる ／ waver=決めた気持ちが波のようにぐらつく ／ falter=勢いが落ちてよろめく ／ vacillate=二つの間をふりこのように行ったり来たりする ／ dither=決められずにあっちこっちとおろおろ時間をかける(くだけた) ／ oscillate=振り子のように両端のあいだを行ったり来たりする(oscillate between A and B。気分・意見にも) ／ ambivalent=好きと嫌いの二つの気持ちに同時に引っぱられる(ambiguous=ことばの意味が2通り)",
       "words": [
@@ -6735,15 +6757,27 @@
     },
     {
       "title": "使い分け:孤独な・人里離れた・さびれた",
-      "note": "lonely=ひとりで「さびしい」(気持ち) ／ solitary=ただひとりで「いる・する」(事実。さびしいとは限らない) ／ remote=遠く離れている(距離) ／ secluded=人目から引っこんでひっそり(静かでよい意味) ／ deserted=いた人がみんな去ってからっぽ ／ desolate=人も緑もなく荒れはてて寒々しい(気持ちにも)",
+      "note": "lonely=ひとりで「さびしい」(気持ち) ／ solitary=ただひとりで「いる・する」(事実。さびしいとは限らない) ／ remote=遠く離れている(距離) ／ secluded=人目から引っこんでひっそり(静かでよい意味) ／ deserted=いた人がみんな去ってからっぽ ／ desolate=人も緑もなく荒れはてて寒々しい(気持ちにも) ／ seclude=扉を閉めて自ら外の世界から離れる(secluded の動詞)",
       "words": [
         "lonely",
         "solitary",
         "remote",
         "secluded",
         "deserted",
-        "desolate"
+        "desolate",
+        "seclude"
       ]
+    },
+    {
+      "title": "使い分け:切り離す・隔てる",
+      "words": [
+        "isolate",
+        "insulate",
+        "seclude",
+        "quarantine",
+        "segregate"
+      ],
+      "note": "isolate=島のように切り離して孤立させる ／ insulate=すき間なく包んで外の熱・影響を遮る ／ seclude=扉を閉めて外の世界から引き離す ／ quarantine=病気が広がらないよう一定期間隔離する ／ segregate=集団を分けて別々にする"
     },
     {
       "title": "使い分け:囲む・包む",

@@ -1,0 +1,94 @@
+{
+  "word": "underwrite",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌʌndərˈraɪt/",
+  "core_image": {
+    "text": "証書の下に名を書き、損失を引き受ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"30\" width=\"80\" height=\"100\"/><line x1=\"52\" y1=\"48\" x2=\"108\" y2=\"48\"/><line x1=\"52\" y1=\"62\" x2=\"108\" y2=\"62\"/><line x1=\"52\" y1=\"76\" x2=\"108\" y2=\"76\"/><path d=\"M54,112 Q66,98 74,112 T96,108\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"150\" y2=\"96\"/><line x1=\"180\" y1=\"72\" x2=\"194\" y2=\"92\"/><line x1=\"146\" y1=\"100\" x2=\"126\" y2=\"106\"/><polyline points=\"133.8,107.7 126,106 131.6,100.3\"/></g><text x=\"80\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">証書</text><text x=\"200\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">損は私が</text></svg>"
+  },
+  "etymology": "under(下に)+ write(書く)→ 保険証書の下に署名する → 損失の責任を引き受ける → (保険を)引き受ける・(事業の費用・損失を)保証する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to accept financial responsibility for something, such as an insurance risk or the possible losses of a project."
+    }
+  ],
+  "cautions": [
+    "不規則変化:underwrite – underwrote – underwritten(write と同じ)",
+    "主語は保険会社・銀行・政府など。「もし損が出たら払う」と約束して支える点が sponsor・subsidize とちがう",
+    "underwrite the cost(s) / loss(es) of A=Aの費用・損失を保証する。名詞 underwriter=保険引受業者",
+    "比喩的に「(考え・計画を)支持する・裏づける」の意味でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "underwrite A",
+      "meaning": "Aを(財政的に)保証する"
+    },
+    {
+      "form": "underwrite the cost of A",
+      "meaning": "Aの費用を保証する"
+    },
+    {
+      "form": "underwrite a policy",
+      "meaning": "保険を引き受ける"
+    },
+    {
+      "form": "underwriter",
+      "meaning": "保険引受業者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "保証",
+      "en": "The government agreed to underwrite the cost of the Olympic Games.",
+      "ja": "政府はオリンピックの費用を保証することに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "保険",
+      "en": "The insurance company refused to underwrite such a risky voyage.",
+      "ja": "保険会社はそんな危険な航海の保険を引き受けるのを断った。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The project is underwritten by three major banks.",
+      "ja": "その事業は3つの大手銀行が財政的に保証している。"
+    },
+    {
+      "source": "original",
+      "label": "損失",
+      "en": "A wealthy patron underwrote the theater's losses for ten years.",
+      "ja": "裕福な後援者が10年間その劇場の赤字を引き受けた。"
+    },
+    {
+      "source": "original",
+      "label": "過去形",
+      "en": "Her father underwrote the loan so that she could open a shop.",
+      "ja": "彼女が店を開けるよう、父親がそのローンを保証した。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The bank only sponsored the event; it did not underwrite its losses.",
+      "ja": "銀行はイベントを後援しただけで、損失まで保証したわけではない。"
+    }
+  ],
+  "check_points": [
+    "underwrite の過去形・過去分詞を言えるか",
+    "under + write がなぜ「保証する」になるか説明できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で出る。guarantee の言いかえとして問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4691
+    }
+  ]
+}
