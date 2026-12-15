@@ -1,0 +1,94 @@
+{
+  "word": "asylum",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈsaɪləm/",
+  "core_image": {
+    "text": "国を逃れ、よその国に守ってもらう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 5\"/><line x1=\"30\" y1=\"100\" x2=\"160\" y2=\"100\"/><polyline points=\"153,96.2 160,100 153,103.8\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><path d=\"M155 40 Q190 5 225 40\"/></g><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">母国を逃れ</text><text x=\"175\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">よその国が守る</text></svg>"
+  },
+  "etymology": "ギリシャ語 a-(ない)+ sylon(つかみ取る権利)→ 奪われることのない所 → 聖域・避難所 → (他国による)保護・亡命 / 昔は精神病者の収容施設の意味も",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "protection that a government gives to people who have left their own country because they were in danger."
+    }
+  ],
+  "cautions": [
+    "political asylum=政治亡命。seek / apply for / be granted asylum の動詞との組み合わせが狙われる",
+    "asylum seeker=亡命希望者(長文の移民・難民の話題で頻出)",
+    "refugee=戦争・迫害から逃れた人(状態)。asylum seeker=よその国に保護を申請中の人",
+    "refuge=逃げこむ場所。asylum=国家が与える法的な保護"
+  ],
+  "patterns": [
+    {
+      "form": "seek / apply for asylum",
+      "meaning": "亡命(保護)を求める・申請する"
+    },
+    {
+      "form": "grant A asylum",
+      "meaning": "Aに亡命を認める"
+    },
+    {
+      "form": "political asylum",
+      "meaning": "政治亡命"
+    },
+    {
+      "form": "an asylum seeker",
+      "meaning": "亡命希望者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "申請",
+      "en": "The journalist applied for political asylum in France.",
+      "ja": "その記者はフランスに政治亡命を申請した。"
+    },
+    {
+      "source": "original",
+      "label": "認める",
+      "en": "The government granted him asylum after hearing his story.",
+      "ja": "政府は彼の話を聞いたあと、亡命を認めた。"
+    },
+    {
+      "source": "original",
+      "label": "求める",
+      "en": "Many people seek asylum to escape persecution at home.",
+      "ja": "母国での迫害から逃れるために亡命を求める人は多い。"
+    },
+    {
+      "source": "original",
+      "label": "希望者",
+      "en": "The number of asylum seekers has increased this year.",
+      "ja": "今年は亡命希望者の数が増えた。"
+    },
+    {
+      "source": "original",
+      "label": "拒否",
+      "en": "Her request for asylum was rejected, and she had to leave the country.",
+      "ja": "彼女の亡命の申請は却下され、彼女は国を出なければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A refugee may become an asylum seeker when asking another country for protection.",
+      "ja": "難民は、ほかの国に保護を求めると亡命希望者になる。"
+    }
+  ],
+  "check_points": [
+    "political asylum / asylum seeker を訳せるか",
+    "grant A asylum の型を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "移民・難民の長文で asylum seeker が定番。refugee との区別が内容問題に絡む。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4751
+    }
+  ]
+}

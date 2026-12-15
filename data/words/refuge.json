@@ -1,0 +1,94 @@
+{
+  "word": "refuge",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈrefjuːdʒ/",
+  "core_image": {
+    "text": "追われて逃げこみ、ひと息つける所",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"68\" y2=\"90\"/><line x1=\"50\" y1=\"72\" x2=\"34\" y2=\"58\"/><line x1=\"72\" y1=\"96\" x2=\"148\" y2=\"100\"/><polyline points=\"141.2,95.8 148,100 140.8,103.5\"/><polyline points=\"150,80 190,50 230,80\"/><rect x=\"155\" y=\"80\" width=\"70\" height=\"60\"/></g><text x=\"190\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">逃げ場</text><text x=\"108\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">逃げこむ</text></svg>"
+  },
+  "etymology": "re-(後ろへ)+ fugere(逃げる。fugitive と同じ根)→ 逃げ帰る先 → 避難・保護 / 逃げ場・避難所 / (つらさからの)心のよりどころ → refugee=逃げこむ人=難民",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "protection or shelter from danger or trouble; a place that gives this protection."
+    }
+  ],
+  "cautions": [
+    "take refuge (in / from A)=(Aに/Aから)避難する、seek refuge=避難先を求める。動詞のように使う型が狙われる",
+    "無冠詞で「避難・保護」(不可算)、a refuge で「避難所」(可算)",
+    "refugee(難民)とつづり・意味を混同しない。refuge は場所・保護、refugee は人",
+    "shelter=雨風・危険をさえぎる屋根。refuge=追われる者が逃げこむ先。sanctuary=聖域として手出しされない所"
+  ],
+  "patterns": [
+    {
+      "form": "take refuge in A",
+      "meaning": "Aに避難する・Aに逃げこむ"
+    },
+    {
+      "form": "seek refuge from A",
+      "meaning": "Aからの避難先を求める"
+    },
+    {
+      "form": "a refuge for A",
+      "meaning": "Aのための避難所"
+    },
+    {
+      "form": "find refuge in A",
+      "meaning": "A(本・音楽など)に心のよりどころを見つける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "避難",
+      "en": "During the storm, the hikers took refuge in a cave.",
+      "ja": "嵐のあいだ、登山者たちは洞くつに避難した。"
+    },
+    {
+      "source": "original",
+      "label": "戦争",
+      "en": "Thousands of families sought refuge from the war in nearby countries.",
+      "ja": "何千もの家族が戦争から逃れて近隣諸国に避難先を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "避難所",
+      "en": "The church became a refuge for people who had lost their homes.",
+      "ja": "その教会は家を失った人々の避難所になった。"
+    },
+    {
+      "source": "original",
+      "label": "心",
+      "en": "She found refuge in music when life was hard.",
+      "ja": "生活がつらいとき、彼女は音楽に心のよりどころを見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "The island is a refuge for rare birds.",
+      "ja": "その島は珍しい鳥たちの避難場所だ。"
+    },
+    {
+      "source": "original",
+      "label": "refugee",
+      "en": "Refugees are people who have had to seek refuge outside their country.",
+      "ja": "難民とは、国の外に避難先を求めざるをえなかった人々のことだ。"
+    }
+  ],
+  "check_points": [
+    "take refuge in A を訳せるか",
+    "refuge と refugee のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "take / seek refuge の型が空所補充・長文で出る。refugee(難民)との区別も定番。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4748
+    }
+  ]
+}
