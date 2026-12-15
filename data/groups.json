@@ -5885,7 +5885,7 @@
     },
     {
       "title": "使い分け:強調する・誇張する",
-      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる ／ hyperbole=的を越えてわざと大げさに投げる表現技法(本気でないと互いにわかっている誇張)",
+      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる ／ hyperbole=的を越えてわざと大げさに投げる表現技法(本気でないと互いにわかっている誇張) ／ downplay=わざと音量を下げて、重要性・危険を実際より小さく見せる ／ minimize=できるかぎり最小まで押し下げる(危険・費用を最小限に/軽く見る) ／ trivialize=重いことをささいなことに格下げして軽んじる(不当・失礼) ／ overplay=役を大げさにやりすぎて重要性をふくらませる(downplayの反対) ／ sugarcoat=中身はそのまま、苦い事実を砂糖でくるんで言い方を甘くする ／ whitewash=汚れ(悪事)の上から白く塗りつぶして見えなくする(もみ消し) ／ embroider=糸で飾りを縫いこむように、話に細かい作り話を足す",
       "words": [
         "emphasize",
         "stress",
@@ -5896,7 +5896,14 @@
         "understate",
         "tout",
         "hype",
-        "hyperbole"
+        "hyperbole",
+        "downplay",
+        "minimize",
+        "trivialize",
+        "overplay",
+        "sugarcoat",
+        "whitewash",
+        "embroider"
       ]
     },
     {
@@ -6919,9 +6926,12 @@
         "empathy",
         "compassion",
         "sympathetic",
-        "compassionate"
+        "compassionate",
+        "sympathize",
+        "empathize",
+        "commiserate"
       ],
-      "note": "pity=上から見て「かわいそうに」と思う(It is a pity that=残念だ) ／ sympathy=外から相手の気持ちに寄りそい気の毒に思う(お悔やみ・賛同も) ／ empathy=相手の心の中に入って同じ気持ちを感じる共感 ／ compassion=苦しむ人の痛みをともに感じ、手を差しのべたくなる思いやり ／ sympathetic=気持ちに寄りそう同情的な・(考えに)好意的な(形容詞。感じのいい ではない) ／ compassionate=苦しむ人の痛みをともに感じ助けたくなる情け深さ(形容詞)"
+      "note": "pity=上から見て「かわいそうに」と思う(It is a pity that=残念だ) ／ sympathy=外から相手の気持ちに寄りそい気の毒に思う(お悔やみ・賛同も) ／ empathy=相手の心の中に入って同じ気持ちを感じる共感 ／ compassion=苦しむ人の痛みをともに感じ、手を差しのべたくなる思いやり ／ sympathetic=気持ちに寄りそう同情的な・(考えに)好意的な(形容詞。感じのいい ではない) ／ compassionate=苦しむ人の痛みをともに感じ助けたくなる情け深さ(形容詞) ／ sympathize=外から相手の気持ちのそばに寄りそう(with。賛成もする) ／ empathize=相手の心の中に入って同じ気持ちを感じる(with) ／ commiserate=同じ不運を言葉に出していっしょに嘆き合う(with A on B)"
     },
     {
       "title": "使い分け:苦しみ・絶望",
