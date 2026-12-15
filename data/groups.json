@@ -4751,7 +4751,7 @@
     },
     {
       "title": "使い分け:器用・手なれた",
-      "note": "nimble=指先・足さばきが小さくすばやく軽い ／ agile=全身をしなやかに使いすぐ向きを変えられる ／ deft=むだなく手ぎわよくさっと片づける(うまさ) ／ clumsy=手足がこわばってぎこちなく物を落とす ／ proficient=練習で上達して使いこなせる ／ competent=求められる水準にちょうど見合う力がある ／ dexterity=指先が思いどおりに細かく動く器用さ(名詞) ／ inept=やり方が的外れでへまばかり ／ versatile=向きを変えて何でもこなす(人にも物にも)",
+      "note": "nimble=指先・足さばきが小さくすばやく軽い ／ agile=全身をしなやかに使いすぐ向きを変えられる ／ deft=むだなく手ぎわよくさっと片づける(うまさ) ／ clumsy=手足がこわばってぎこちなく物を落とす ／ proficient=練習で上達して使いこなせる ／ competent=求められる水準にちょうど見合う力がある ／ dexterity=指先が思いどおりに細かく動く器用さ(名詞) ／ inept=やり方が的外れでへまばかり ／ versatile=向きを変えて何でもこなす(人にも物にも) ／ dexterous=指先が右手のように思いどおりに細かく動く(手先の能力) ／ adroit=頭をはたらかせて難しい場面・人をするりとさばく(be adroit at doing) ／ maladroit=扱い方・言い方がへたで裏目に出る(a maladroit remark。adroit の反対) ／ ungainly=失敗しなくても動く姿そのものがぶかっこう(⇔ graceful) ／ gawky=背が急に伸びた若者が長い手足をもてあますぎこちなさ ／ lumbering=重い体でのっしのっしと鈍く動く(鈍重な組織にも)",
       "words": [
         "nimble",
         "agile",
@@ -4761,7 +4761,13 @@
         "competent",
         "dexterity",
         "inept",
-        "versatile"
+        "versatile",
+        "dexterous",
+        "adroit",
+        "maladroit",
+        "ungainly",
+        "gawky",
+        "lumbering"
       ]
     },
     {
@@ -6724,7 +6730,7 @@
     },
     {
       "title": "使い分け:元気な・だるい",
-      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性) ／ lively=生き生き動きまわってにぎやか(人・場所・議論) ／ animated=命が吹きこまれたように表情・身ぶりが動く(会話) ／ spirited=中に気力が満ち、逆風にも負けずに向かう ／ vivacious=命がはじけて人を引きつける快活さ(人だけ)",
+      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性) ／ lively=生き生き動きまわってにぎやか(人・場所・議論) ／ animated=命が吹きこまれたように表情・身ぶりが動く(会話) ／ spirited=中に気力が満ち、逆風にも負けずに向かう ／ vivacious=命がはじけて人を引きつける快活さ(人だけ) ／ sprightly=妖精のようにぴょんと軽やかで気持ちも弾む(-ly だが形容詞) ／ spry=年をとっても足腰が達者できびきび動く(お年寄り専用) ／ languid=力が抜けてだらりとけだるい(けだるく心地よい午後にも) ／ torpid=冬眠のようにしびれてほとんど動かない(停滞した経済にも)",
       "words": [
         "vigorous",
         "energetic",
@@ -6737,7 +6743,11 @@
         "lively",
         "animated",
         "spirited",
-        "vivacious"
+        "vivacious",
+        "sprightly",
+        "spry",
+        "languid",
+        "torpid"
       ]
     },
     {
