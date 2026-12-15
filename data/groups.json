@@ -1739,7 +1739,7 @@
     },
     {
       "title": "使い分け:やる気にさせる・駆り立てる",
-      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do) ／ exhort=熱のこもった言葉で「さあ、やれ」と奮い立たせる(exhort A to do) ／ hearten=しぼんだ心に希望を入れて元気づける(be heartened by A) ／ embolden=背中を押してぐっと大胆・強気にさせる(be emboldened by A)",
+      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do) ／ exhort=熱のこもった言葉で「さあ、やれ」と奮い立たせる(exhort A to do) ／ hearten=しぼんだ心に希望を入れて元気づける(be heartened by A) ／ embolden=背中を押してぐっと大胆・強気にさせる(be emboldened by A) ／ dishearten=(hearten の反対)胸の火を消して気持ちをしぼませる(be disheartened by A) ／ demoralize=チームや軍の士気そのものをがくっと崩す(morale=士気)",
       "words": [
         "encourage",
         "inspire",
@@ -1752,7 +1752,9 @@
         "impel",
         "exhort",
         "hearten",
-        "embolden"
+        "embolden",
+        "dishearten",
+        "demoralize"
       ]
     },
     {
@@ -2651,7 +2653,7 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem)",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life)",
       "words": [
         "permanent",
         "eternal",
@@ -2665,7 +2667,10 @@
         "momentary",
         "lasting",
         "enduring",
-        "perennial"
+        "perennial",
+        "interim",
+        "makeshift",
+        "transitory"
       ]
     },
     {
@@ -3494,6 +3499,16 @@
         "proof",
         "sign",
         "prove"
+      ]
+    },
+    {
+      "title": "使い分け:決定的な",
+      "note": "conclusive=議論の扉をばたんと閉じ、疑いをなくす(conclusive evidence) ／ inconclusive=結論の扉が閉じず宙ぶらりん(The results were inconclusive.) ／ decisive=迷いを断ち切り勝負の行方を決める・決断力のある(play a decisive role) ／ definitive=もう書きかえ不要の最終版・決定版(a definitive answer。definite=はっきりした と区別)",
+      "words": [
+        "conclusive",
+        "inconclusive",
+        "decisive",
+        "definitive"
       ]
     },
     {
@@ -5326,7 +5341,7 @@
     },
     {
       "title": "使い分け:有頂天・しょんぼり(気分の形容詞)",
-      "note": "melancholy=理由もなく灰色の雲がしみじみかかる物悲しさ(名詞・形容詞) ／ nostalgic=過ぎた良い時代を遠くから温かくなつかしむ(homesick=家に帰りたい) ／ wistful=戻らない・手に入らないものを切なく見つめる未練 ／ despondent=望みを手放して肩を落とす(もうだめだ) ／ dejected=下へ投げ落とされたようにしょげる(見た目に出る) ／ forlorn=みんな去ってひとりぽつんと取り残されたわびしさ(a forlorn hope=はかない望み) ／ elated=うれしい結果に胸がぐんと持ち上がる意気揚々 ／ jubilant=勝利を祝って歓声をあげ、喜びを外に表す ／ ecstatic=うれしさで自分の外へ飛び出し我を忘れる(いちばん強い) ／ exuberant=元気・喜びが草木のようにあふれ出しておさえられない ／ jovial=人を迎えてにこにこ陽気(人柄) ／ merry=笑い声がひびく楽しいにぎわい(場面・集団) ／ gleeful=おもしろがって大喜び、人の失敗にほくそえむことも ／ triumphant=勝ってこぶしを突き上げ胸を張る ／ glum=がっかりして口をへの字にだまりこむ",
+      "note": "melancholy=理由もなく灰色の雲がしみじみかかる物悲しさ(名詞・形容詞) ／ nostalgic=過ぎた良い時代を遠くから温かくなつかしむ(homesick=家に帰りたい) ／ wistful=戻らない・手に入らないものを切なく見つめる未練 ／ despondent=望みを手放して肩を落とす(もうだめだ) ／ dejected=下へ投げ落とされたようにしょげる(見た目に出る) ／ forlorn=みんな去ってひとりぽつんと取り残されたわびしさ(a forlorn hope=はかない望み) ／ elated=うれしい結果に胸がぐんと持ち上がる意気揚々 ／ jubilant=勝利を祝って歓声をあげ、喜びを外に表す ／ ecstatic=うれしさで自分の外へ飛び出し我を忘れる(いちばん強い) ／ exuberant=元気・喜びが草木のようにあふれ出しておさえられない ／ jovial=人を迎えてにこにこ陽気(人柄) ／ merry=笑い声がひびく楽しいにぎわい(場面・集団) ／ gleeful=おもしろがって大喜び、人の失敗にほくそえむことも ／ triumphant=勝ってこぶしを突き上げ胸を張る ／ glum=がっかりして口をへの字にだまりこむ ／ crestfallen=得意で立っていたとさかが、期待外れでしゅんと垂れる(look crestfallen)",
       "words": [
         "melancholy",
         "nostalgic",
@@ -5342,7 +5357,8 @@
         "merry",
         "gleeful",
         "triumphant",
-        "glum"
+        "glum",
+        "crestfallen"
       ]
     },
     {

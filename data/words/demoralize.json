@@ -1,0 +1,94 @@
+{
+  "word": "demoralize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈmɔːrəlaɪz/",
+  "core_image": {
+    "text": "チーム全体の士気をがくっと崩す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"50\" y2=\"98\"/><line x1=\"60\" y1=\"72\" x2=\"70\" y2=\"98\"/><circle cx=\"110\" cy=\"52\" r=\"10\"/><line x1=\"110\" y1=\"62\" x2=\"110\" y2=\"106\"/><line x1=\"110\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"110\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"110\" y1=\"72\" x2=\"100\" y2=\"98\"/><line x1=\"110\" y1=\"72\" x2=\"120\" y2=\"98\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"160\" y1=\"72\" x2=\"150\" y2=\"98\"/><line x1=\"160\" y1=\"72\" x2=\"170\" y2=\"98\"/><line x1=\"196\" y1=\"140\" x2=\"228\" y2=\"96\"/><polygon points=\"228,96 214,86 206,102\"/><line x1=\"22\" y1=\"40\" x2=\"22\" y2=\"120\" stroke-dasharray=\"5 5\"/><polyline points=\"25.8,113 22,120 18.2,113\"/></g><text x=\"110\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">士気が下がる</text><text x=\"212\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">旗が倒れる</text></svg>"
+  },
+  "etymology": "de-(取り去る)+ moral(フランス語で「気力・精神」。morale=士気)→ 気力・士気を取り去る → やる気をなくさせる・士気をくじく(もとは「道徳を堕落させる」の意味もあった)→ demoralized(士気をなくした)/ demoralizing",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a person or group lose confidence, hope and the will to keep trying."
+    }
+  ],
+  "cautions": [
+    "morale(士気)とつながる語。moral(道徳的な)と見た目が似ているので、意味を「道徳をなくさせる」とまちがえない",
+    "チーム・軍隊・社員など「集団の士気」を主語・目的語にとることが多い:The defeat demoralized the troops.",
+    "受け身 be demoralized by A、形容詞 demoralizing(士気をくじくような)。-ed/-ing の区別",
+    "dishearten=一人の気持ちをしぼませる。demoralize=集団の戦う気力そのものを崩す(より強い)"
+  ],
+  "patterns": [
+    {
+      "form": "demoralize A",
+      "meaning": "Aの士気をくじく"
+    },
+    {
+      "form": "be demoralized by A",
+      "meaning": "Aで士気をなくす"
+    },
+    {
+      "form": "a demoralizing defeat / loss",
+      "meaning": "士気をくじく敗北・損失"
+    },
+    {
+      "form": "feel demoralized",
+      "meaning": "やる気をなくしている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "敗北",
+      "en": "The heavy defeat completely demoralized the players.",
+      "ja": "大敗で選手たちは完全に士気をなくした。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "Constant criticism from managers can demoralize employees.",
+      "ja": "上司からの絶え間ない批判は社員の士気をくじきかねない。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The soldiers were demoralized by the lack of food and supplies.",
+      "ja": "兵士たちは食料や物資の不足で士気をなくしていた。"
+    },
+    {
+      "source": "original",
+      "label": "-ing",
+      "en": "Losing the final in the last minute was a demoralizing experience.",
+      "ja": "最後の1分で決勝に負けたのは、やる気をくじかれる経験だった。"
+    },
+    {
+      "source": "original",
+      "label": "気持ち",
+      "en": "After months of job hunting, he felt tired and demoralized.",
+      "ja": "何か月も仕事を探したあと、彼は疲れ果ててやる気をなくしていた。"
+    },
+    {
+      "source": "original",
+      "label": "回復",
+      "en": "The coach tried to lift the morale of the demoralized team.",
+      "ja": "コーチは士気をなくしたチームの士気を上げようとした。"
+    }
+  ],
+  "check_points": [
+    "demoralize と morale のつながりを言えるか",
+    "demoralized / demoralizing を使い分けられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツ・職場・戦争の長文で出る。morale(士気)との関連、moral との混同が語彙問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4759
+    }
+  ]
+}
