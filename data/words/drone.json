@@ -1,0 +1,99 @@
+{
+  "word": "drone",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/drəʊn/",
+  "core_image": {
+    "text": "低く単調な「ブーン」が、ずっと続く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"34\" y2=\"94\"/><line x1=\"50\" y1=\"72\" x2=\"70\" y2=\"56\"/><rect x=\"150\" y=\"40\" width=\"24\" height=\"10\"/><line x1=\"150\" y1=\"40\" x2=\"138\" y2=\"32\"/><line x1=\"174\" y1=\"40\" x2=\"186\" y2=\"32\"/><ellipse cx=\"134\" cy=\"30\" rx=\"12\" ry=\"3\"/><ellipse cx=\"190\" cy=\"30\" rx=\"12\" ry=\"3\"/><line x1=\"156\" y1=\"50\" x2=\"152\" y2=\"58\"/><line x1=\"168\" y1=\"50\" x2=\"172\" y2=\"58\"/><path d=\"M130 64 Q162 76 194 64\"/><path d=\"M122 74 Q162 90 202 74\"/></g><text x=\"162\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ブーン…</text></svg>"
+  },
+  "etymology": "古い英語 drān(雄バチ)→ 雄バチの低く単調な羽音「ブーン」→ ①ブーンという低い音・ブーンとうなる ②(羽音のような音で飛ぶ)無人機・ドローン ③単調な声でだらだら話す(drone on)④(働かない雄バチから)なまけ者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an unmanned aircraft controlled from a distance; a continuous low humming sound; a male bee."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a continuous low humming sound; to talk for a long time in a boring voice (drone on)."
+    }
+  ],
+  "cautions": [
+    "「無人機(ドローン)」だけで覚えると、the drone of traffic(車の低い騒音がずっと続く音)が読めない。根は「単調に続くブーン」",
+    "drone on (about A)=(Aについて)単調な声でだらだら話しつづける。退屈な話・演説に使う悪い意味",
+    "hum=口を閉じた鼻歌・機械のやさしいうなり。buzz=ハチ・電気のブンブン、ざわざわ。drone=低く単調で、終わらない退屈な音",
+    "もとは雄バチ。「働かずにほかの者に頼って暮らす人」の意味も長文に出ることがある"
+  ],
+  "patterns": [
+    {
+      "form": "a military / delivery drone",
+      "meaning": "軍用・配達用の無人機"
+    },
+    {
+      "form": "the drone of traffic / engines",
+      "meaning": "車・エンジンの低くつづく音"
+    },
+    {
+      "form": "drone on (about A)",
+      "meaning": "(A について)だらだら話しつづける"
+    },
+    {
+      "form": "fly a drone",
+      "meaning": "ドローンを飛ばす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "無人機",
+      "en": "The company plans to deliver packages by drone.",
+      "ja": "その会社はドローンで荷物を配達する計画だ。"
+    },
+    {
+      "source": "original",
+      "label": "音",
+      "en": "I couldn't sleep because of the constant drone of traffic.",
+      "ja": "車の音がずっと低く続いていたので眠れなかった。"
+    },
+    {
+      "source": "original",
+      "label": "うなる",
+      "en": "A small plane droned overhead all afternoon.",
+      "ja": "小型機が午後のあいだずっと頭上でブーンとうなっていた。"
+    },
+    {
+      "source": "original",
+      "label": "だらだら",
+      "en": "The speaker droned on about statistics for an hour.",
+      "ja": "講演者は統計について1時間だらだらと話しつづけた。"
+    },
+    {
+      "source": "original",
+      "label": "撮影",
+      "en": "Farmers use drones to check the condition of their crops.",
+      "ja": "農家は作物の状態を確かめるためにドローンを使う。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The fridge hummed quietly, but the drone of the generator never stopped.",
+      "ja": "冷蔵庫は静かにうなっていたが、発電機の低く単調な音はやむことがなかった。"
+    }
+  ],
+  "check_points": [
+    "drone の「無人機」と「低い音」を1つの絵でつなげるか",
+    "drone on の意味と、どんな場面で使うか言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "技術・物流・環境の長文で「無人機」として頻出。drone on は会話・小説文で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4788
+    }
+  ]
+}

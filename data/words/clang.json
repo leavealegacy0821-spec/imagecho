@@ -1,0 +1,95 @@
+{
+  "word": "clang",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/klæŋ/",
+  "core_image": {
+    "text": "大きな金属どうしがぶつかり、ガーンと響く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"70\" height=\"100\"/><line x1=\"40\" y1=\"60\" x2=\"110\" y2=\"60\"/><line x1=\"40\" y1=\"120\" x2=\"110\" y2=\"120\"/><line x1=\"58\" y1=\"40\" x2=\"58\" y2=\"140\"/><line x1=\"75\" y1=\"40\" x2=\"75\" y2=\"140\"/><line x1=\"92\" y1=\"40\" x2=\"92\" y2=\"140\"/><line x1=\"160\" y1=\"90\" x2=\"120\" y2=\"90\"/><polyline points=\"127,93.8 120,90 127,86.2\"/><path d=\"M124 50 Q136 60 124 70\"/><path d=\"M130 42 Q148 60 130 78\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"72\" x2=\"164\" y2=\"86\"/><line x1=\"190\" y1=\"72\" x2=\"200\" y2=\"96\"/></g><text x=\"170\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ガーン</text></svg>"
+  },
+  "etymology": "擬音語(重い金属のぶつかる音そのもの)→ 鉄の門・扉・鐘・なべなど、大きな金属がぶつかって長く響く音 → clang shut(ガシャンと閉まる)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a loud ringing sound like metal being hit."
+    },
+    {
+      "pos": "名詞",
+      "text": "a loud ringing sound made when metal objects hit each other."
+    }
+  ],
+  "cautions": [
+    "clang shut=(鉄の門・扉が)ガシャーンと閉まる。shut は形容詞的に「閉まった状態」",
+    "clang=大きな金属のガーン(重く響く)。clink=グラス・硬貨の小さなカチン。clank=重い金属がガチャッと鈍く(響かない)。clatter=固い物がいくつもガチャガチャ",
+    "bang=何でもバン・ドン(突然の大きな音)。clang は「金属が響く」に限る",
+    "名詞の the clang of A も多い:the clang of the prison gate(監獄の門のガシャンという音)"
+  ],
+  "patterns": [
+    {
+      "form": "clang shut",
+      "meaning": "ガシャーンと閉まる"
+    },
+    {
+      "form": "the clang of metal / a bell",
+      "meaning": "金属・鐘のガーンという音"
+    },
+    {
+      "form": "clang against A",
+      "meaning": "A にぶつかってガーンと鳴る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "門",
+      "en": "The iron gate clanged shut behind us.",
+      "ja": "鉄の門がわたしたちの後ろでガシャーンと閉まった。"
+    },
+    {
+      "source": "original",
+      "label": "なべ",
+      "en": "A pot fell off the shelf and clanged on the floor.",
+      "ja": "なべが棚から落ちて床でガラーンと鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "鐘",
+      "en": "The fire bell clanged loudly in the old station.",
+      "ja": "古い消防署で火事の鐘がガンガン鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "ぶつかる",
+      "en": "The ball clanged against the goalpost.",
+      "ja": "ボールがゴールポストに当たってガーンと鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We heard the clang of hammers from the factory.",
+      "ja": "工場からハンマーのガーンという音が聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The heavy door clanged, but the glasses only clinked softly.",
+      "ja": "重い扉はガーンと響いたが、グラスはカチンと小さく鳴っただけだった。"
+    }
+  ],
+  "check_points": [
+    "clang と clink のちがいを音の大きさで言えるか",
+    "clang shut を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "小説の場面描写で出る。clink / clank / clatter との区別が語彙問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4793
+    }
+  ]
+}
