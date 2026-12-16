@@ -4511,7 +4511,7 @@
     },
     {
       "title": "使い分け:ぬれる・かわく",
-      "note": "wet=表面に水がついてびしょっ ／ damp=乾ききらずじめっと不快 ／ moist=ほどよくしっとり ／ humid=空気がむしむし蒸し暑い ／ dry=水けがなくからから ／ soggy=水を吸いすぎてふにゃっとふやけた(↔ crisp) ／ dank=日が入らず冷たい湿気がこもった場所(地下室・洞窟) ／ clammy=冷や汗などで肌が冷たくじっとり張りつく",
+      "note": "wet=表面に水がついてびしょっ ／ damp=乾ききらずじめっと不快 ／ moist=ほどよくしっとり ／ humid=空気がむしむし蒸し暑い ／ dry=水けがなくからから ／ soggy=水を吸いすぎてふにゃっとふやけた(↔ crisp) ／ dank=日が入らず冷たい湿気がこもった場所(地下室・洞窟) ／ clammy=冷や汗などで肌が冷たくじっとり張りつく ／ sodden=布・地面が水を吸いきってずっしり重い(soggy はふやける) ／ waterlogged=土が水を吸いきって水がひかず水びたし(flooded は上からおおう) ／ desiccate=水けを最後の一滴まで抜きとってからからにする(dry より強くかたい)",
       "words": [
         "wet",
         "damp",
@@ -4520,7 +4520,10 @@
         "dry",
         "soggy",
         "dank",
-        "clammy"
+        "clammy",
+        "sodden",
+        "waterlogged",
+        "desiccate"
       ]
     },
     {
@@ -4852,12 +4855,19 @@
     },
     {
       "title": "使い分け:肥えた・不毛の",
-      "note": "fertile=土に実を生み出す力が詰まっている ／ lush=水けたっぷりの緑が実際に生い茂る(見た目) ／ barren=何も生えず何も生まれない(結果) ／ arid=雨がなく、からからに乾ききった(原因)",
+      "note": "fertile=土に実を生み出す力が詰まっている ／ lush=水けたっぷりの緑が実際に生い茂る(見た目) ／ barren=何も生えず何も生まれない(結果) ／ arid=雨がなく、からからに乾ききった(原因) ／ arable=すきで耕して作物を植えられる(用途。arable land) ／ fallow=土の力を戻すためわざと休ませて何も植えない(lie fallow。一時的でよい目的) ／ verdant=見わたすかぎり一面みずみずしい緑(色) ／ sterile=菌も命もゼロ・何も生まない(無菌の・不毛な議論) ／ overgrown=手入れされず草木がのび放題(放置のマイナス。be overgrown with) ／ infertile=土・体に実をつける力がない(fertile の反対・やせた・不妊の) ／ luxuriant=厚くのびのびと見事に茂る(髪にも。luxurious とは別)",
       "words": [
         "fertile",
         "lush",
         "barren",
-        "arid"
+        "arid",
+        "arable",
+        "fallow",
+        "verdant",
+        "sterile",
+        "overgrown",
+        "infertile",
+        "luxuriant"
       ]
     },
     {

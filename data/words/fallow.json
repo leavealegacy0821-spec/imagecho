@@ -1,0 +1,99 @@
+{
+  "word": "fallow",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfæləʊ/",
+  "core_image": {
+    "text": "わざと休ませて何も植えない畑",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"110\" y=\"120\" width=\"110\" height=\"20\"/><line x1=\"125\" y1=\"128\" x2=\"135\" y2=\"128\"/><line x1=\"160\" y1=\"132\" x2=\"170\" y2=\"132\"/><line x1=\"195\" y1=\"127\" x2=\"205\" y2=\"127\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"30\" y2=\"94\"/><line x1=\"50\" y1=\"72\" x2=\"70\" y2=\"94\"/></g><text x=\"165\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">休ませる</text></svg>"
+  },
+  "etymology": "古英語 fealh(耕した土地)→ 耕しただけで種をまかない土地 → わざと休ませて何も植えない畑 → ①(畑が)休閑中の(lie fallow) ②(比喩)(才能・時期が)活動していない・眠っている ③(名詞)休閑地",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of farmland) plowed but left unplanted for a period to restore its fertility; (of a period) inactive."
+    },
+    {
+      "pos": "名詞",
+      "text": "land that is left unplanted for a period."
+    }
+  ],
+  "cautions": [
+    "lie fallow / leave A fallow の形がよく出る(lie は自動詞の lie=横たわる)",
+    "barren=何も生まない(だめな土地)。fallow=土の力を取りもどすため、わざと一時的に休ませている(よい目的)",
+    "比喩で a fallow period=仕事・創作が止まっている時期(後でまた動く含み)",
+    "名詞 fallow / 古い農法 crop rotation(輪作)と組で出る"
+  ],
+  "patterns": [
+    {
+      "form": "lie fallow",
+      "meaning": "(畑が)休閑中である・(才能が)眠っている"
+    },
+    {
+      "form": "leave A fallow",
+      "meaning": "A を休ませておく"
+    },
+    {
+      "form": "fallow land / fields",
+      "meaning": "休閑地"
+    },
+    {
+      "form": "a fallow period / year",
+      "meaning": "活動の止まった時期"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "lie",
+      "en": "The field lies fallow every third year.",
+      "ja": "その畑は3年に1度休ませてある。"
+    },
+    {
+      "source": "original",
+      "label": "leave",
+      "en": "Farmers left the land fallow to restore its fertility.",
+      "ja": "農民たちは地力を回復させるために土地を休ませた。"
+    },
+    {
+      "source": "original",
+      "label": "輪作",
+      "en": "In the old system, one of three fields was kept fallow.",
+      "ja": "昔の方式では、3つの畑のうち1つを休ませておいた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "His talent for music lay fallow for many years.",
+      "ja": "彼の音楽の才能は長年眠ったままだった。"
+    },
+    {
+      "source": "original",
+      "label": "時期",
+      "en": "After a fallow period, the writer published two novels in a year.",
+      "ja": "活動の止まった時期のあと、その作家は1年に2冊の小説を出した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A fallow field is resting, not barren.",
+      "ja": "休閑中の畑は休んでいるのであって、不毛なのではない。"
+    }
+  ],
+  "check_points": [
+    "lie fallow の lie の意味・活用を言えるか",
+    "barren とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "農業史・環境の長文に出る語。比喩の lie fallow=be unused も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4872
+    }
+  ]
+}
