@@ -1,0 +1,94 @@
+{
+  "word": "rule out",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ruːl ˈaʊt/",
+  "core_image": {
+    "text": "可能性のリストから線を引いて外へ出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"20\" width=\"100\" height=\"110\"/><line x1=\"86\" y1=\"44\" x2=\"154\" y2=\"44\"/><line x1=\"86\" y1=\"72\" x2=\"154\" y2=\"72\"/><line x1=\"80\" y1=\"82\" x2=\"160\" y2=\"62\"/><line x1=\"86\" y1=\"100\" x2=\"154\" y2=\"100\"/><line x1=\"172\" y1=\"72\" x2=\"220\" y2=\"72\"/><polyline points=\"213,68.2 220,72 213,75.8\"/></g><text x=\"196\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外す</text></svg>"
+  },
+  "etymology": "rule(定規で線を引く)+ out(外へ)→ 線を引いて消し、外へ出す → (可能性・選択肢を)除外する・ありえないとする",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to decide that something is not possible or not suitable."
+    }
+  ],
+  "cautions": [
+    "= exclude / eliminate。目的語はふつう可能性・選択肢(possibility, option)",
+    "rule out A / rule A out。代名詞なら rule it out",
+    "否定とセットで多い:cannot rule out the possibility that …(…の可能性も否定できない)",
+    "rule(支配する・規則)の意味と混同しない。ここは「定規で線を引く」"
+  ],
+  "patterns": [
+    {
+      "form": "rule out A",
+      "meaning": "A を除外する"
+    },
+    {
+      "form": "rule out the possibility of A / that …",
+      "meaning": "A・…の可能性を否定する"
+    },
+    {
+      "form": "cannot rule out A",
+      "meaning": "A を否定できない・ありうる"
+    },
+    {
+      "form": "= exclude / eliminate",
+      "meaning": "言いかえ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "除外",
+      "en": "The police have ruled out murder.",
+      "ja": "警察は殺人の可能性を除外した。"
+    },
+    {
+      "source": "original",
+      "label": "可能性",
+      "en": "Doctors cannot rule out the possibility that the illness will return.",
+      "ja": "医師たちは病気が再発する可能性を否定できない。"
+    },
+    {
+      "source": "original",
+      "label": "選択肢",
+      "en": "The price of the house ruled it out for us.",
+      "ja": "値段のせいで、その家は私たちには選択肢から外れた。"
+    },
+    {
+      "source": "original",
+      "label": "代名詞",
+      "en": "A rise in taxes? The minister did not rule it out.",
+      "ja": "増税は?大臣はその可能性を否定しなかった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "We can rule out (= exclude) that plan because it is too expensive.",
+      "ja": "その案は費用がかかりすぎるので除外できる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The scientist pointed out a new cause and ruled out the old explanation.",
+      "ja": "その科学者は新しい原因を指摘し、古い説明を除外した。"
+    }
+  ],
+  "check_points": [
+    "exclude / eliminate に言いかえられるか",
+    "cannot rule out の意味(ありうる)が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "exclude への言いかえ。cannot rule out the possibility that … が長文によく出る。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 70
+    }
+  ]
+}

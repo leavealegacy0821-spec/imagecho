@@ -1,0 +1,94 @@
+{
+  "word": "give rise to",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ɡɪv ˈraɪz tə/",
+  "core_image": {
+    "text": "下から何かを立ち上がらせて生み出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"90\" y2=\"96\"/><line x1=\"50\" y1=\"72\" x2=\"30\" y2=\"94\"/><circle cx=\"160\" cy=\"70\" r=\"14\"/><line x1=\"160\" y1=\"84\" x2=\"160\" y2=\"120\"/><line x1=\"130\" y1=\"136\" x2=\"130\" y2=\"90\"/><polyline points=\"126.2,97 130,90 133.8,97\"/><line x1=\"190\" y1=\"136\" x2=\"190\" y2=\"90\"/><polyline points=\"186.2,97 190,90 193.8,97\"/></g><text x=\"160\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">生まれる</text></svg>"
+  },
+  "etymology": "give(与える)+ rise(立ち上がること)+ to(〜に)→ 〜に立ち上がるきっかけを与える → (問題・感情・うわさなどを)生む・引き起こす",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to cause something to happen or exist."
+    }
+  ],
+  "cautions": [
+    "= cause / bring about / lead to / result in。主語は原因",
+    "to のあとは名詞(give rise to problems)。to do にしない",
+    "give は不規則変化:gave rise to / has given rise to",
+    "rise は名詞。raise と混同しない(give raise to は誤り)"
+  ],
+  "patterns": [
+    {
+      "form": "A give rise to B",
+      "meaning": "A が B を生む・引き起こす"
+    },
+    {
+      "form": "give rise to problems / concern",
+      "meaning": "問題・心配を生む"
+    },
+    {
+      "form": "give rise to rumors",
+      "meaning": "うわさを生む"
+    },
+    {
+      "form": "= cause / bring about",
+      "meaning": "言いかえ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "引き起こす",
+      "en": "The new law gave rise to many problems.",
+      "ja": "その新しい法律は多くの問題を引き起こした。"
+    },
+    {
+      "source": "original",
+      "label": "心配",
+      "en": "His sudden absence gave rise to concern among his friends.",
+      "ja": "彼が突然いなくなったことで、友人たちのあいだに心配が広がった。"
+    },
+    {
+      "source": "original",
+      "label": "うわさ",
+      "en": "The photo gave rise to rumors that the couple had separated.",
+      "ja": "その写真から、2人が別れたといううわさが生まれた。"
+    },
+    {
+      "source": "original",
+      "label": "科学",
+      "en": "This discovery may give rise to new kinds of medicine.",
+      "ja": "この発見は新しい種類の薬を生むかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Poverty often gives rise to (= causes) crime.",
+      "ja": "貧困はしばしば犯罪を生む。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The rumor gave rise to panic; the panic stemmed from that single rumor.",
+      "ja": "そのうわさがパニックを生んだ。パニックはたった1つのうわさに根があった。"
+    }
+  ],
+  "check_points": [
+    "cause / bring about に言いかえられるか",
+    "rise と raise の区別ができるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "cause / bring about への言いかえ、空所補充(give ( ) to)で rise を問う問題が定番。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 64
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "result from",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/rɪˈzʌlt frʌm/",
+  "core_image": {
+    "text": "結果が原因から生まれ出てくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"80\" width=\"60\" height=\"60\"/><circle cx=\"50\" cy=\"110\" r=\"12\"/><line x1=\"156\" y1=\"118\" x2=\"86\" y2=\"118\"/><polyline points=\"93,121.8 86,118 93,114.2\"/><rect x=\"164\" y=\"96\" width=\"50\" height=\"44\"/></g><text x=\"50\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結果</text><text x=\"189\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原因</text></svg>"
+  },
+  "etymology": "result(はね返る → 結果になる)+ from(〜から)→ 原因からはね返って出てくる → (結果が)〜から生じる・〜が原因である",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to happen because of something else."
+    }
+  ],
+  "cautions": [
+    "向きに注意:結果 result from 原因。result in の逆。主語が「結果」になる",
+    "= arise from / stem from / be caused by の言いかえ",
+    "受け身にしない。be resulted from は誤り",
+    "stem from=根っこ(深い原因)から生える、result from=直接の原因から結果が出てくる"
+  ],
+  "patterns": [
+    {
+      "form": "B result from A",
+      "meaning": "B(結果)は A(原因)から生じる"
+    },
+    {
+      "form": "result from A's doing",
+      "meaning": "A が〜したことから生じる"
+    },
+    {
+      "form": "= arise from / stem from",
+      "meaning": "言いかえ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "生じる",
+      "en": "Most traffic accidents result from careless driving.",
+      "ja": "交通事故の大部分は不注意な運転から起こる。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "His illness resulted from overwork.",
+      "ja": "彼の病気は働きすぎが原因だった。"
+    },
+    {
+      "source": "original",
+      "label": "doing",
+      "en": "The damage resulted from the pipe bursting at night.",
+      "ja": "その被害は、夜に水道管が破裂したことから生じた。"
+    },
+    {
+      "source": "original",
+      "label": "変化",
+      "en": "Climate change results partly from human activity.",
+      "ja": "気候変動の一部は人間の活動から生じている。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "The fire resulted from (= was caused by) a cigarette.",
+      "ja": "その火事はたばこが原因だった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The flood resulted from heavy rain, and it resulted in the closure of the road.",
+      "ja": "洪水は大雨から起こり、その結果道路が閉鎖された。"
+    }
+  ],
+  "check_points": [
+    "主語が原因か結果かで in / from を選べるか",
+    "be caused by に言いかえられるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "result in との向きの区別が定番。arise from / stem from / be caused by の言いかえも問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 62
+    }
+  ]
+}
