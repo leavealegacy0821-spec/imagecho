@@ -1,0 +1,94 @@
+{
+  "word": "bacteria",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/bækˈtɪəriə/",
+  "core_image": {
+    "text": "ひとつの細胞だけで分かれて増える小さな生き物",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"56\" cy=\"80\" rx=\"24\" ry=\"9\"/><line x1=\"90\" y1=\"80\" x2=\"130\" y2=\"80\"/><polyline points=\"123,76.2 130,80 123,83.8\"/><ellipse cx=\"172\" cy=\"62\" rx=\"24\" ry=\"9\"/><ellipse cx=\"172\" cy=\"98\" rx=\"24\" ry=\"9\"/></g><text x=\"112\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">分かれて増える</text></svg>"
+  },
+  "etymology": "ギリシャ語 baktērion(小さな棒)→ 顕微鏡で見ると棒の形 → 細菌(ひとつの細胞の生き物)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "very small living things, each with only one cell, some of which cause disease."
+    }
+  ],
+  "cautions": [
+    "bacteria は複数形(単数は bacterium)。Bacteria are … と複数で受ける",
+    "virus とのちがい:bacteria=自分で分裂して増える生き物(抗生物質が効く)。virus=他の細胞の中でしか増えない(抗生物質は効かない)",
+    "悪いものだけでなく、腸や土の中で役に立つもの(good bacteria)も多い",
+    "形容詞 bacterial:a bacterial infection(細菌感染)"
+  ],
+  "patterns": [
+    {
+      "form": "harmful bacteria",
+      "meaning": "有害な細菌"
+    },
+    {
+      "form": "good / beneficial bacteria",
+      "meaning": "役に立つ細菌"
+    },
+    {
+      "form": "a bacterial infection",
+      "meaning": "細菌感染"
+    },
+    {
+      "form": "kill bacteria",
+      "meaning": "細菌を殺す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "細菌",
+      "en": "Bacteria are found almost everywhere on Earth.",
+      "ja": "細菌は地球上のほぼあらゆる場所にいる。"
+    },
+    {
+      "source": "original",
+      "label": "有害",
+      "en": "Washing your hands removes harmful bacteria.",
+      "ja": "手を洗うと有害な細菌が取り除かれる。"
+    },
+    {
+      "source": "original",
+      "label": "有益",
+      "en": "The bacteria in our gut help us digest food.",
+      "ja": "腸の中の細菌は食べ物の消化を助ける。"
+    },
+    {
+      "source": "original",
+      "label": "増える",
+      "en": "Bacteria can multiply quickly in warm conditions.",
+      "ja": "細菌は暖かい環境では急速に増えることがある。"
+    },
+    {
+      "source": "original",
+      "label": "薬",
+      "en": "Antibiotics kill bacteria but have no effect on viruses.",
+      "ja": "抗生物質は細菌は殺すが、ウイルスには効かない。"
+    },
+    {
+      "source": "original",
+      "label": "単数",
+      "en": "A single bacterium is far too small to see.",
+      "ja": "1つの細菌は小さすぎて見えない。"
+    }
+  ],
+  "check_points": [
+    "bacteria が複数形だとわかるか(単数 bacterium)",
+    "bacteria と virus のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "生物・健康の長文で頻出。複数形の主語と動詞の一致、virus との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4821
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "word": "antibody",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæntibɒdi/",
+  "core_image": {
+    "text": "入ってきた敵にくっついて止める体の中の兵",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"160\" cy=\"80\" r=\"22\"/><line x1=\"160\" y1=\"58\" x2=\"160\" y2=\"50\"/><line x1=\"160\" y1=\"102\" x2=\"160\" y2=\"110\"/><line x1=\"182\" y1=\"80\" x2=\"190\" y2=\"80\"/><line x1=\"176\" y1=\"64\" x2=\"182\" y2=\"58\"/><line x1=\"176\" y1=\"96\" x2=\"182\" y2=\"102\"/><line x1=\"70\" y1=\"80\" x2=\"110\" y2=\"80\"/><line x1=\"110\" y1=\"80\" x2=\"134\" y2=\"70\"/><line x1=\"110\" y1=\"80\" x2=\"134\" y2=\"90\"/><line x1=\"96\" y1=\"120\" x2=\"116\" y2=\"108\"/><line x1=\"116\" y1=\"108\" x2=\"140\" y2=\"104\"/><line x1=\"116\" y1=\"108\" x2=\"128\" y2=\"124\"/></g><text x=\"80\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">抗体</text><text x=\"192\" y=\"136\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">入ってきた敵</text></svg>"
+  },
+  "etymology": "anti(対抗する)+ body(物体)→ 外から入った異物に対抗する物質 → 抗体",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a substance produced in the blood that fights disease by attacking germs or foreign substances."
+    }
+  ],
+  "cautions": [
+    "数えられる名詞。ふつう複数 antibodies で使う",
+    "produce / develop antibodies=抗体をつくる(動詞の組み合わせが狙われる)",
+    "antibiotic(抗生物質)=外から飲む「薬」。antibody=体が自分でつくる「守りの物質」",
+    "antigen(抗原)=抗体がくっつく相手の異物"
+  ],
+  "patterns": [
+    {
+      "form": "produce antibodies",
+      "meaning": "抗体をつくる"
+    },
+    {
+      "form": "antibodies to / against A",
+      "meaning": "A に対する抗体"
+    },
+    {
+      "form": "an antibody test",
+      "meaning": "抗体検査"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "抗体",
+      "en": "The body produces antibodies to fight the infection.",
+      "ja": "体は感染と戦うために抗体をつくる。"
+    },
+    {
+      "source": "original",
+      "label": "ワクチン",
+      "en": "A vaccine teaches the body to make antibodies against a virus.",
+      "ja": "ワクチンは、ウイルスに対する抗体をつくることを体に教える。"
+    },
+    {
+      "source": "original",
+      "label": "検査",
+      "en": "An antibody test can show whether you have been infected before.",
+      "ja": "抗体検査で、以前感染したことがあるかどうかがわかる。"
+    },
+    {
+      "source": "original",
+      "label": "働き",
+      "en": "Antibodies attach to germs and mark them for destruction.",
+      "ja": "抗体は病原体にくっつき、それを壊すべきものとして目印をつける。"
+    },
+    {
+      "source": "original",
+      "label": "期間",
+      "en": "Antibody levels may fall over time.",
+      "ja": "抗体の量は時間がたつにつれて下がることがある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Antibiotics are medicines, but antibodies are made by your own body.",
+      "ja": "抗生物質は薬だが、抗体は自分の体がつくるものだ。"
+    }
+  ],
+  "check_points": [
+    "antibody と antibiotic のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・生物の長文で出る。antibiotic との区別、produce antibodies の型。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4820
+    }
+  ]
+}

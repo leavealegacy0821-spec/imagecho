@@ -1,0 +1,90 @@
+{
+  "word": "endemic",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/enˈdemɪk/",
+  "core_image": {
+    "text": "その土地の人々の中に根づいて居ついている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"120\" cy=\"116\" rx=\"86\" ry=\"20\"/><circle cx=\"76\" cy=\"112\" r=\"3\"/><circle cx=\"104\" cy=\"122\" r=\"3\"/><circle cx=\"128\" cy=\"108\" r=\"3\"/><circle cx=\"150\" cy=\"122\" r=\"3\"/><circle cx=\"170\" cy=\"110\" r=\"3\"/><path d=\"M60 116 Q120 86 180 116\" stroke-dasharray=\"4 4\"/></g><text x=\"120\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">その土地に居つく</text></svg>"
+  },
+  "etymology": "en(中に)+ demos(人々)→ ある土地の人々の中にずっとある → ①(病気が)その地方特有の・風土病の ②(動植物が)その土地固有の ③(問題が)はびこった・根深い",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of a disease or problem) regularly found in a particular place or group; (of a plant or animal) found only in one area."
+    }
+  ],
+  "cautions": [
+    "endemic to / in A=A に特有の・A に根づいた(to・in)",
+    "epidemic=人々の上に(epi)一時的にどっと広がる。endemic=人々の中に(en)ずっと居つく",
+    "比喩:Corruption is endemic in …=汚職が…にはびこっている(根深い問題)",
+    "native=その土地生まれの(広い)。endemic=その土地にしかいない・根づいて離れない"
+  ],
+  "patterns": [
+    {
+      "form": "be endemic to / in A",
+      "meaning": "A に特有だ・はびこっている"
+    },
+    {
+      "form": "an endemic disease",
+      "meaning": "風土病"
+    },
+    {
+      "form": "endemic species",
+      "meaning": "固有種"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "風土病",
+      "en": "Malaria is endemic in many tropical countries.",
+      "ja": "マラリアは多くの熱帯の国で風土病になっている。"
+    },
+    {
+      "source": "original",
+      "label": "固有",
+      "en": "This bird is endemic to the island.",
+      "ja": "この鳥はその島の固有種だ。"
+    },
+    {
+      "source": "original",
+      "label": "固有",
+      "en": "Many endemic species are threatened by climate change.",
+      "ja": "多くの固有種が気候変動によっておびやかされている。"
+    },
+    {
+      "source": "original",
+      "label": "根深い",
+      "en": "Corruption was endemic in the old government.",
+      "ja": "古い政府には汚職がはびこっていた。"
+    },
+    {
+      "source": "original",
+      "label": "根深い",
+      "en": "Poverty remains endemic in parts of the region.",
+      "ja": "その地域の一部では貧困が根深く残っている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The disease was once an epidemic, but now it is endemic.",
+      "ja": "その病気はかつては大流行だったが、今ではその土地に居ついている。"
+    }
+  ],
+  "check_points": [
+    "endemic と epidemic のちがいを言えるか",
+    "endemic to A を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "感染症・環境(固有種)の長文で出る。epidemic との区別、比喩の「はびこった」。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4827
+    }
+  ]
+}
