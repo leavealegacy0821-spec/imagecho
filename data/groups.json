@@ -1309,14 +1309,15 @@
     },
     {
       "title": "使い分け:助ける・役立つ",
-      "note": "help=助ける(最も広い) ／ assist=補助としてそばで手伝う ／ support=下から支える ／ serve=仕えて役に立つ ／ benefit=利益になる ／ contribute=寄与する",
+      "note": "help=助ける(最も広い) ／ assist=補助としてそばで手伝う ／ support=下から支える ／ serve=仕えて役に立つ ／ benefit=利益になる ／ contribute=寄与する ／ conducive=環境・条件がよい結果のほうへ導く(be conducive to A)",
       "words": [
         "help",
         "assist",
         "support",
         "serve",
         "benefit",
-        "contribute"
+        "contribute",
+        "conducive"
       ]
     },
     {
@@ -2630,19 +2631,20 @@
     },
     {
       "title": "使い分け:不足・余り(名詞)",
-      "note": "lack=そもそも欠けている(動詞にもなる) ／ shortage=欲しい人の数に物の数が追いつかない(a shortage of) ／ scarcity=もともと少なくてなかなか手に入らない(希少性) ／ deficiency=中にあるはずの成分がひとかけら欠けている(vitamin deficiency) ／ deficit=出る額が入る額を上回った差の分(赤字) ／ surplus=必要を満たしたうえにあふれた余り(黒字) ／ excess=決まった線を越えてはみ出した分(多すぎ)",
+      "note": "lack=そもそも欠けている(動詞にもなる) ／ shortage=欲しい人の数に物の数が追いつかない(a shortage of) ／ scarcity=もともと少なくてなかなか手に入らない(希少性) ／ deficiency=中にあるはずの成分がひとかけら欠けている(vitamin deficiency) ／ deficit=出る額が入る額を上回った差の分(赤字) ／ surplus=必要を満たしたうえにあふれた余り(黒字) ／ excess=決まった線を越えてはみ出した分(多すぎ) ／ superfluous=(形容詞)ふちを越えてあふれた、ないほうがよい余分(surplus は役立てられる余り)",
       "words": [
         "shortage",
         "scarcity",
         "deficiency",
         "deficit",
         "surplus",
-        "excess"
+        "excess",
+        "superfluous"
       ]
     },
     {
       "title": "使い分け:奇妙な・珍しい",
-      "note": "odd=ふつうと違って変な ／ peculiar=独特で変わった・特有の ／ curious=好奇心をそそる・好奇心が強い ／ novel=目新しい ／ strange=自分の世界の外の見なれない・へんな(広い) ／ weird=説明がつかずぞわっとするほど変 ／ bizarre=ふつうを飛びこえたとっぴさ ／ eccentric=中心からはずれた風変わりな人 ／ eerie=暗く静かで何かいそうな、背筋がぞっとする不気味さ ／ uncanny=よく知っているはずなのに説明がつかないほど(そっくり・鋭すぎる) ／ outlandish=ふつうの枠から遠く外れた、ばかげたほどとっぴな(主張・服) ／ quirky=小さなくせがあって変わっているけど憎めない(ほめ言葉)",
+      "note": "odd=ふつうと違って変な ／ peculiar=独特で変わった・特有の ／ curious=好奇心をそそる・好奇心が強い ／ novel=目新しい ／ strange=自分の世界の外の見なれない・へんな(広い) ／ weird=説明がつかずぞわっとするほど変 ／ bizarre=ふつうを飛びこえたとっぴさ ／ eccentric=中心からはずれた風変わりな人 ／ eerie=暗く静かで何かいそうな、背筋がぞっとする不気味さ ／ uncanny=よく知っているはずなのに説明がつかないほど(そっくり・鋭すぎる) ／ outlandish=ふつうの枠から遠く外れた、ばかげたほどとっぴな(主張・服) ／ quirky=小さなくせがあって変わっているけど憎めない(ほめ言葉) ／ unprecedented=前に踏まれた足あとが一つもない、歴史上はじめての(on an unprecedented scale)",
       "words": [
         "odd",
         "peculiar",
@@ -2655,19 +2657,21 @@
         "eerie",
         "uncanny",
         "outlandish",
-        "quirky"
+        "quirky",
+        "unprecedented"
       ]
     },
     {
       "title": "使い分け:変わらない・安定した",
-      "note": "constant=いつも同じ・絶え間ない ／ steady=ゆるがず一定の ／ stable=倒れずに安定した ／ consistent=首尾一貫した ／ firm=固くしっかりした ／ solid=中身が詰まった",
+      "note": "constant=いつも同じ・絶え間ない ／ steady=ゆるがず一定の ／ stable=倒れずに安定した ／ consistent=首尾一貫した ／ firm=固くしっかりした ／ solid=中身が詰まった ／ volatile=(反対)飛び立つように急に変わり、はじけやすい(市場・情勢・気性)",
       "words": [
         "constant",
         "steady",
         "stable",
         "consistent",
         "firm",
-        "solid"
+        "solid",
+        "volatile"
       ]
     },
     {
@@ -4085,7 +4089,7 @@
     },
     {
       "title": "使い分け:熱心な・無関心な",
-      "note": "enthusiastic=わくわくがあふれて乗り気(about) ／ eager=これからのことを待ちきれない(to do) ／ keen=刃のように鋭く、〜したがる ／ avid=好きなものをむさぼるように求め続ける(avid reader) ／ zealous=信じる目的に熱すぎるほどつき進む ／ ardent=支持・愛情が胸で燃える(ardent supporter) ／ fervent=願い・信念が内からわき立つ(fervent hope) ／ apathetic=何事にも心が動かない ／ indifferent=その物事に関心がない(to) ／ lukewarm=熱くも冷たくもない、気のない温度(反対はしないが熱意がうすい)",
+      "note": "enthusiastic=わくわくがあふれて乗り気(about) ／ eager=これからのことを待ちきれない(to do) ／ keen=刃のように鋭く、〜したがる ／ avid=好きなものをむさぼるように求め続ける(avid reader) ／ zealous=信じる目的に熱すぎるほどつき進む ／ ardent=支持・愛情が胸で燃える(ardent supporter) ／ fervent=願い・信念が内からわき立つ(fervent hope) ／ apathetic=何事にも心が動かない ／ indifferent=その物事に関心がない(to) ／ lukewarm=熱くも冷たくもない、気のない温度(反対はしないが熱意がうすい) ／ apathy=何に対しても心が動かず熱がない全体的な無気力(名詞。voter apathy)",
       "words": [
         "enthusiastic",
         "eager",
@@ -4096,7 +4100,8 @@
         "fervent",
         "apathetic",
         "indifferent",
-        "lukewarm"
+        "lukewarm",
+        "apathy"
       ]
     },
     {
@@ -5673,7 +5678,7 @@
     },
     {
       "title": "使い分け:賢い・愚かな",
-      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A)",
+      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A) ／ ingenious=今までにない仕掛け・方法を頭からひねり出す(名詞 ingenuity) ／ ingenuous=隠しごとがなく心が透けて見える無邪気さ(naive=世間知らずの甘さ)",
       "words": [
         "clever",
         "smart",
@@ -5694,7 +5699,9 @@
         "judicious",
         "canny",
         "perceptive",
-        "insightful"
+        "insightful",
+        "ingenious",
+        "ingenuous"
       ]
     },
     {
@@ -6261,12 +6268,13 @@
     },
     {
       "title": "使い分け:好き・嫌い",
-      "note": "adore=あがめるほど大好き(adorable) ／ detest=見るのもいやなほど嫌う ／ loathe=むかむかするほど嫌う(loath=気が進まない) ／ for ／ to・for good=永久に) ／ abhor=ぞっとして身を引くほど道徳的に嫌う",
+      "note": "adore=あがめるほど大好き(adorable) ／ detest=見るのもいやなほど嫌う ／ loathe=むかむかするほど嫌う(loath=気が進まない) ／ for ／ to・for good=永久に) ／ abhor=ぞっとして身を引くほど道徳的に嫌う ／ aversion=思わず顔をそむけて身を引くほどの嫌悪(名詞。have an aversion to A)",
       "words": [
         "adore",
         "detest",
         "loathe",
-        "abhor"
+        "abhor",
+        "aversion"
       ]
     },
     {
@@ -6379,11 +6387,12 @@
     },
     {
       "title": "使い分け:比べる(ちがい・似ている・質)",
-      "note": "difference=比べたときのちがい・差(make a difference) ／ similarity=にかよったところ(類似点・similar to) ／ quality=どれくらいよいかの質・資質(⇔quantity)",
+      "note": "difference=比べたときのちがい・差(make a difference) ／ similarity=にかよったところ(類似点・similar to) ／ quality=どれくらいよいかの質・資質(⇔quantity) ／ disparity=並べると釣り合わない、大きくて不公平な差(a disparity between A and B)",
       "words": [
         "difference",
         "similarity",
-        "quality"
+        "quality",
+        "disparity"
       ]
     },
     {
@@ -6895,11 +6904,12 @@
     },
     {
       "title": "使い分け:生まれつきの・本来の",
-      "note": "innate=人・動物が生まれたときから体の中に持っている(能力・性質) ／ inherent=物・制度にもともとくっついていて切り離せない(危険・問題にも) ／ intrinsic=外からの値札ではなく、それ自体の中身にある(価値・動機。反対 extrinsic)",
+      "note": "innate=人・動物が生まれたときから体の中に持っている(能力・性質) ／ inherent=物・制度にもともとくっついていて切り離せない(危険・問題にも) ／ intrinsic=外からの値札ではなく、それ自体の中身にある(価値・動機。反対 extrinsic) ／ indigenous=人ではなく、その土地にもとからいる(動植物・先住民。be indigenous to A)",
       "words": [
         "innate",
         "inherent",
-        "intrinsic"
+        "intrinsic",
+        "indigenous"
       ]
     },
     {
