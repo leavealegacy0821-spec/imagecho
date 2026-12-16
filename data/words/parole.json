@@ -1,0 +1,99 @@
+{
+  "word": "parole",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/pəˈrəʊl/",
+  "core_image": {
+    "text": "「二度としない」の約束で、刑期の途中に外へ出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"60\" width=\"50\" height=\"80\"/><line x1=\"32\" y1=\"60\" x2=\"32\" y2=\"140\"/><line x1=\"44\" y1=\"60\" x2=\"44\" y2=\"140\"/><line x1=\"56\" y1=\"60\" x2=\"56\" y2=\"140\"/><polyline points=\"70,60 92,70 92,140\"/><circle cx=\"124\" cy=\"52\" r=\"10\"/><line x1=\"124\" y1=\"62\" x2=\"124\" y2=\"106\"/><line x1=\"124\" y1=\"106\" x2=\"114\" y2=\"140\"/><line x1=\"124\" y1=\"106\" x2=\"134\" y2=\"140\"/><line x1=\"124\" y1=\"72\" x2=\"110\" y2=\"92\"/><line x1=\"124\" y1=\"72\" x2=\"138\" y2=\"92\"/><line x1=\"148\" y1=\"100\" x2=\"196\" y2=\"100\"/><polyline points=\"189,96.2 196,100 189,103.8\"/></g><text x=\"190\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仮に外へ</text></svg>"
+  },
+  "etymology": "フランス語 parole(ことば・約束)→ 「もう罪を犯しません」という誓いのことば → その約束を条件に刑期の途中で釈放すること → 仮釈放(on parole)、仮釈放する(be paroled)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the early release of a prisoner on condition of good behavior."
+    },
+    {
+      "pos": "動詞",
+      "text": "to release a prisoner on parole."
+    }
+  ],
+  "cautions": [
+    "on parole=仮釈放中。be released on parole=仮釈放される。動詞なら be paroled",
+    "life imprisonment without (the possibility of) parole=仮釈放なしの終身刑。長文・ニュースで頻出の形",
+    "probation=刑務所に入れずに社会で見守る。parole=いったん刑務所に入った人を、刑期の途中で約束つきで出す",
+    "もとはフランス語の「ことば」(言語学のパロール=実際に話されることば も同じ語)"
+  ],
+  "patterns": [
+    {
+      "form": "on parole",
+      "meaning": "仮釈放中で"
+    },
+    {
+      "form": "be released on parole / be paroled",
+      "meaning": "仮釈放される"
+    },
+    {
+      "form": "without (the possibility of) parole",
+      "meaning": "仮釈放なしの"
+    },
+    {
+      "form": "be eligible for parole",
+      "meaning": "仮釈放の資格がある"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仮釈放",
+      "en": "He was released on parole after serving five years.",
+      "ja": "彼は5年服役したあと、仮釈放された。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The prisoner was paroled for good behavior.",
+      "ja": "その受刑者は模範的な態度により仮釈放された。"
+    },
+    {
+      "source": "original",
+      "label": "終身刑",
+      "en": "She was sentenced to life without the possibility of parole.",
+      "ja": "彼女は仮釈放のない終身刑を言い渡された。"
+    },
+    {
+      "source": "original",
+      "label": "資格",
+      "en": "He will be eligible for parole in 2030.",
+      "ja": "彼は2030年に仮釈放の資格を得る。"
+    },
+    {
+      "source": "original",
+      "label": "違反",
+      "en": "He broke his parole and was sent back to prison.",
+      "ja": "彼は仮釈放の条件を破り、刑務所に戻された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Unlike probation, parole comes after time spent in prison.",
+      "ja": "保護観察とちがい、仮釈放は刑務所で過ごしたあとに来る。"
+    }
+  ],
+  "check_points": [
+    "on parole の意味を言えるか",
+    "parole と probation のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "犯罪・刑罰の長文で without parole が出る。probation と区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4807
+    }
+  ]
+}

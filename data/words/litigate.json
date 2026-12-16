@@ -1,0 +1,94 @@
+{
+  "word": "litigate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈlɪtɪɡeɪt/",
+  "core_image": {
+    "text": "争いを法廷へ持ちこんで進める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"96\" y=\"30\" width=\"48\" height=\"20\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"64\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"76\" y2=\"80\"/><line x1=\"50\" y1=\"72\" x2=\"38\" y2=\"96\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"72\" x2=\"164\" y2=\"80\"/><line x1=\"190\" y1=\"72\" x2=\"202\" y2=\"96\"/><line x1=\"82\" y1=\"84\" x2=\"114\" y2=\"84\"/><polyline points=\"107,80.2 114,84 107,87.8\"/><line x1=\"158\" y1=\"96\" x2=\"126\" y2=\"96\"/><polyline points=\"133,99.8 126,96 133,92.2\"/></g><text x=\"120\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法廷で争う</text></svg>"
+  },
+  "etymology": "ラテン語 lis / lit-(争い)+ agere(進める)→ 争いを法の場で進める → 訴訟を起こす・法廷で争う → litigation(訴訟)、litigious(すぐ訴える、訴訟好きな)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take a dispute to a court of law; to be involved in a lawsuit."
+    }
+  ],
+  "cautions": [
+    "sue は人を目的語にとる(sue A for B=A を B で訴える)。litigate は自動詞(法廷で争う)か、争点を目的語(litigate a case / claim)にとり、人は目的語にしない",
+    "長文では名詞 litigation(訴訟)の形が多い:costly litigation(費用のかかる訴訟)",
+    "litigious=何かあるとすぐ訴える(a litigious society=訴訟社会)",
+    "prosecute=国が刑事事件で起訴する。litigate=おもに民事の争いを法廷で進める"
+  ],
+  "patterns": [
+    {
+      "form": "litigate (a case / claim)",
+      "meaning": "(事件・請求を)法廷で争う"
+    },
+    {
+      "form": "decide to litigate",
+      "meaning": "訴訟に持ちこむと決める"
+    },
+    {
+      "form": "litigation (名詞)",
+      "meaning": "訴訟"
+    },
+    {
+      "form": "a litigious society",
+      "meaning": "訴訟社会"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "争う",
+      "en": "The two companies chose to litigate rather than settle.",
+      "ja": "2つの会社は和解するより法廷で争うことを選んだ。"
+    },
+    {
+      "source": "original",
+      "label": "事件",
+      "en": "Lawyers spent three years litigating the case.",
+      "ja": "弁護士たちはその事件を3年かけて法廷で争った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Patent litigation can cost millions of dollars.",
+      "ja": "特許訴訟には何百万ドルもかかることがある。"
+    },
+    {
+      "source": "original",
+      "label": "避ける",
+      "en": "Many disputes are resolved without litigation.",
+      "ja": "多くの争いは訴訟なしで解決される。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "Some people say we live in an increasingly litigious society.",
+      "ja": "わたしたちはますます訴訟社会になっていると言う人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She did not sue her neighbor; they agreed not to litigate.",
+      "ja": "彼女は隣人を訴えなかった。ふたりは法廷で争わないことに合意したのだ。"
+    }
+  ],
+  "check_points": [
+    "litigate と sue の目的語のちがいを言えるか",
+    "litigation・litigious の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "法・ビジネスの長文で名詞 litigation が出る。訴訟社会のテーマで litigious も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4804
+    }
+  ]
+}

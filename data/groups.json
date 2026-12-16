@@ -4540,7 +4540,7 @@
     },
     {
       "title": "使い分け:形・はば・厚さ",
-      "note": "straight=曲がらずまっすぐ(副詞:直行で) ／ curved=弓なりになめらかにカーブ ／ crooked=不規則にゆがんだ(不正な) ／ smooth=でこぼこなくすべすべ(⇔rough) ／ sharp=鋭い ／ blunt=先がとがらず鈍い(ずけずけ) ／ wide=はばが大きく開いている(X meters wide) ／ broad=横にゆったり広がった(範囲が幅広い) ／ narrow=はばがせまくぎりぎり ／ thick=ぎっしり詰まって厚い・濃い ／ thin=うすい・細い ／ dense=ぎっしり密集した・濃い ／ heavy=ずしりと重い・量や程度も大きい(heavy rain)",
+      "note": "straight=曲がらずまっすぐ(副詞:直行で) ／ curved=弓なりになめらかにカーブ ／ crooked=不規則にゆがんだ(不正な) ／ smooth=でこぼこなくすべすべ(⇔rough) ／ sharp=鋭い ／ blunt=先がとがらず鈍い(ずけずけ) ／ wide=はばが大きく開いている(X meters wide) ／ broad=横にゆったり広がった(範囲が幅広い) ／ narrow=はばがせまくぎりぎり ／ thick=ぎっしり詰まって厚い・濃い ／ thin=うすい・細い ／ dense=ぎっしり密集した・濃い ／ heavy=ずしりと重い・量や程度も大きい(heavy rain) ／ jagged=縁がのこぎりのようにギザギザととがって不ぞろい(rough は表面がざらざら)",
       "words": [
         "straight",
         "curved",
@@ -4554,12 +4554,13 @@
         "thick",
         "thin",
         "dense",
-        "heavy"
+        "heavy",
+        "jagged"
       ]
     },
     {
       "title": "使い分け:温度",
-      "note": "hot=熱がこもってあつい(からい) ／ warm=ほどよくぽかぽか心地よい ／ mild=きつくなくおだやか(温暖・甘口) ／ cool=ほどよく冷えてすっと涼しい(冷静・かっこいい) ／ chilly=ひんやり肌寒い ／ cold=熱がうばわれてひやりと冷たい(かぜ) ／ heat=中にこもるあつさの力",
+      "note": "hot=熱がこもってあつい(からい) ／ warm=ほどよくぽかぽか心地よい ／ mild=きつくなくおだやか(温暖・甘口) ／ cool=ほどよく冷えてすっと涼しい(冷静・かっこいい) ／ chilly=ひんやり肌寒い ／ cold=熱がうばわれてひやりと冷たい(かぜ) ／ heat=中にこもるあつさの力 ／ tepid=熱くも冷たくもなく、ぬるくて気が抜けている(反応が気のない) ／ scalding=さわればやけどするほど熱い湯・湯気 ／ sweltering=汗がふき出し、ぐったり弱るほどうだる暑さ(天気・部屋) ／ frigid=こおりつくほど冷たい(chilly より強い。態度が冷ややかも)",
       "words": [
         "hot",
         "warm",
@@ -4567,7 +4568,11 @@
         "cool",
         "chilly",
         "cold",
-        "heat"
+        "heat",
+        "tepid",
+        "scalding",
+        "sweltering",
+        "frigid"
       ]
     },
     {
@@ -5058,7 +5063,7 @@
     },
     {
       "title": "使い分け:裁判・法の手続き",
-      "note": "legislation=議会が運んできて置く法律(まとめて・不可算) ／ regulation=定規でそろえる役所の細かい規則・規制 ／ sue=相手のあとを追って訴える(個人・民事、sue A for B) ／ prosecute=国が罪を最後まで追いつめて起訴する(刑事) ／ lawsuit=法の場で相手を追う訴訟(名詞) ／ defendant=訴えられて身を守る被告 ／ testimony=証人がことばで差し出す証言 ／ jury=誓って判断するふつうの市民の一団 ／ verdict=真実はこれだと言い渡す評決 ／ penalty=決まりを破った痛みとして払う罰・罰金",
+      "note": "legislation=議会が運んできて置く法律(まとめて・不可算) ／ regulation=定規でそろえる役所の細かい規則・規制 ／ sue=相手のあとを追って訴える(個人・民事、sue A for B) ／ prosecute=国が罪を最後まで追いつめて起訴する(刑事) ／ lawsuit=法の場で相手を追う訴訟(名詞) ／ defendant=訴えられて身を守る被告 ／ testimony=証人がことばで差し出す証言 ／ jury=誓って判断するふつうの市民の一団 ／ verdict=真実はこれだと言い渡す評決 ／ penalty=決まりを破った痛みとして払う罰・罰金 ／ litigate=争いを法廷へ持ちこんで進める(人を目的語にしない。sue とちがう) ／ plaintiff=ひどい目にあったと訴え出た民事の原告(⇔defendant) ／ probation=刑務所に入れず社会で様子を見る保護観察(試用期間も) ／ parole=刑務所に入った人を、約束つきで刑期の途中に出す仮釈放",
       "words": [
         "legislation",
         "regulation",
@@ -5069,7 +5074,11 @@
         "testimony",
         "jury",
         "verdict",
-        "penalty"
+        "penalty",
+        "litigate",
+        "plaintiff",
+        "probation",
+        "parole"
       ]
     },
     {
@@ -8038,7 +8047,8 @@
         "intimate",
         "radical",
         "idle",
-        "hollow"
+        "hollow",
+        "crisp"
       ]
     },
     {
