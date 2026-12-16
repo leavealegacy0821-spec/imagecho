@@ -1,0 +1,98 @@
+{
+  "word": "depression",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/dɪˈpreʃn/",
+  "core_image": {
+    "text": "押し下げられて深く沈んだくぼみ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"100\" x2=\"80\" y2=\"100\"/><path d=\"M80 100 L100 140 L140 140 L160 100\"/><line x1=\"160\" y1=\"100\" x2=\"225\" y2=\"100\"/><line x1=\"120\" y1=\"36\" x2=\"120\" y2=\"116\"/><polyline points=\"123.8,109 120,116 116.2,109\"/></g><text x=\"48\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">沈む</text><text x=\"192\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くぼみ</text></svg>"
+  },
+  "etymology": "de(下へ)+ press(押す)→ 下へ押し下げられた状態 → 押し下げられて深く沈んだくぼみ → ①うつ病・ゆううつ(気分の沈み) ②不況・不景気(経済の沈み) ③くぼみ・低気圧",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a medical condition of feeling very sad and without hope; a long period of very bad economic activity; a hollow in a surface."
+    }
+  ],
+  "cautions": [
+    "気分・経済・地面の3つの「沈み」。訳は文脈で選ぶ",
+    "経済:recession(景気後退)より深く長い不況が depression。the Great Depression=1929年からの世界恐慌",
+    "動詞 depress(落ちこませる・押し下げる)、形容詞 depressed(人が落ちこんだ)・depressing(物事が気をめいらせる)の区別が狙われる",
+    "気象:a (tropical) depression=(熱帯)低気圧"
+  ],
+  "patterns": [
+    {
+      "form": "suffer from depression",
+      "meaning": "うつ病をわずらう"
+    },
+    {
+      "form": "the Great Depression",
+      "meaning": "世界恐慌(1929年〜)"
+    },
+    {
+      "form": "an economic depression",
+      "meaning": "経済不況"
+    },
+    {
+      "form": "a depression in the ground",
+      "meaning": "地面のくぼみ"
+    },
+    {
+      "form": "a tropical depression",
+      "meaning": "熱帯低気圧"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "うつ病",
+      "en": "She suffered from depression after her mother died.",
+      "ja": "母親が亡くなったあと、彼女はうつ病をわずらった。"
+    },
+    {
+      "source": "original",
+      "label": "不況",
+      "en": "Millions of people lost their jobs during the Great Depression.",
+      "ja": "世界恐慌のあいだ、何百万もの人が職を失った。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A recession can turn into a depression if nothing is done.",
+      "ja": "何も手を打たなければ、景気後退は深刻な不況に変わりうる。"
+    },
+    {
+      "source": "original",
+      "label": "くぼみ",
+      "en": "Rain water collected in a depression in the ground.",
+      "ja": "雨水が地面のくぼみにたまった。"
+    },
+    {
+      "source": "original",
+      "label": "低気圧",
+      "en": "The tropical depression is expected to become a typhoon.",
+      "ja": "その熱帯低気圧は台風に変わると予想されている。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "His depression was made worse by depressing news.",
+      "ja": "気のめいる知らせで、彼のうつはさらに悪くなった。"
+    }
+  ],
+  "check_points": [
+    "depression の3つの意味を言えるか",
+    "recession とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文(医学・経済・歴史)で頻出。the Great Depression、depressed / depressing の区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4853
+    }
+  ]
+}

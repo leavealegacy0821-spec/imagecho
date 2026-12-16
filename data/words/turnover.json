@@ -1,0 +1,94 @@
+{
+  "word": "turnover",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtɜːnəʊvə/",
+  "core_image": {
+    "text": "人や品がくるりと回って入れかわる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"30\" cy=\"52\" r=\"10\"/><line x1=\"30\" y1=\"62\" x2=\"30\" y2=\"106\"/><line x1=\"30\" y1=\"106\" x2=\"20\" y2=\"140\"/><line x1=\"30\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"30\" y1=\"72\" x2=\"48\" y2=\"84\"/><line x1=\"30\" y1=\"72\" x2=\"14\" y2=\"94\"/><circle cx=\"210\" cy=\"52\" r=\"10\"/><line x1=\"210\" y1=\"62\" x2=\"210\" y2=\"106\"/><line x1=\"210\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"210\" y1=\"106\" x2=\"220\" y2=\"140\"/><line x1=\"210\" y1=\"72\" x2=\"192\" y2=\"84\"/><line x1=\"210\" y1=\"72\" x2=\"226\" y2=\"94\"/><path d=\"M85 85 A35 35 0 0 1 155 85\"/><line x1=\"155\" y1=\"78\" x2=\"155\" y2=\"94\"/><polyline points=\"158.8,87 155,94 151.2,87\"/><path d=\"M155 85 A35 35 0 0 1 85 85\"/><line x1=\"85\" y1=\"92\" x2=\"85\" y2=\"76\"/><polyline points=\"81.2,83 85,76 88.8,83\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">入れかわり</text></svg>"
+  },
+  "etymology": "turn(回す)+ over(ひっくり返して)→ くるりと回して入れかえる → 人や品がくるりと回って入れかわる → ①(社員の)離職率・入れかわり ②(会社の)売上高・取引高(商品が回転した量) ③(在庫の)回転",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the rate at which people leave a company and are replaced; the total amount of business a company does in a period."
+    }
+  ],
+  "cautions": [
+    "「売上高」と「離職率」の2つの意味が長文で狙われる。staff turnover / annual turnover で判断",
+    "high turnover=人がよく辞めて入れかわる(悪い意味が多い)",
+    "turn over(ひっくり返す・引き渡す)は句動詞。名詞 turnover と区別",
+    "revenue=収入・歳入。turnover=期間中に回した取引の総額(イギリス英語で多い)"
+  ],
+  "patterns": [
+    {
+      "form": "staff / employee turnover",
+      "meaning": "社員の離職率・入れかわり"
+    },
+    {
+      "form": "a high / low turnover",
+      "meaning": "高い・低い離職率(回転)"
+    },
+    {
+      "form": "an annual turnover of A",
+      "meaning": "年間売上高 A"
+    },
+    {
+      "form": "turnover of stock",
+      "meaning": "在庫の回転"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "離職率",
+      "en": "The company has a high staff turnover.",
+      "ja": "その会社は社員の離職率が高い。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Low pay is one cause of the high turnover of nurses.",
+      "ja": "給料の安さは看護師の入れかわりが激しい原因の一つだ。"
+    },
+    {
+      "source": "original",
+      "label": "売上高",
+      "en": "The firm has an annual turnover of $50 million.",
+      "ja": "その会社の年間売上高は5000万ドルだ。"
+    },
+    {
+      "source": "original",
+      "label": "回転",
+      "en": "Supermarkets depend on a quick turnover of goods.",
+      "ja": "スーパーは商品をすばやく回転させることに頼っている。"
+    },
+    {
+      "source": "original",
+      "label": "低い",
+      "en": "A low turnover shows that workers are happy with their jobs.",
+      "ja": "離職率が低いのは、社員が仕事に満足していることを示している。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Turnover rose last year, but so did the number of workers who quit.",
+      "ja": "昨年、売上高は伸びたが、辞めた社員の数も増えた。"
+    }
+  ],
+  "check_points": [
+    "turnover の2つの意味(売上高・離職率)を言えるか",
+    "high turnover が何を表すかわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(ビジネス・労働)に出る。staff turnover と annual turnover の区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4856
+    }
+  ]
+}

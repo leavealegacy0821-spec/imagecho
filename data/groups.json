@@ -3209,7 +3209,7 @@
     },
     {
       "title": "使い分け:グラフの上がり下がり",
-      "note": "rise=上がる(ふつう) ／ climb=じわじわ上がる ／ soar=ぐんぐん高くまで急上昇 ／ surge=どっと押し寄せて急増 ／ peak=最高点に達する ／ fall・drop=下がる ／ plunge=勢いよく急落 ／ plummet=底まで一気に急落 ／ slump=がくんと落ちて低迷 ／ fluctuate=上下をくり返す ／ dip=ちょっとだけ下がってすぐ戻る(一時的)",
+      "note": "rise=上がる(ふつう) ／ climb=じわじわ上がる ／ soar=ぐんぐん高くまで急上昇 ／ surge=どっと押し寄せて急増 ／ peak=最高点に達する ／ fall・drop=下がる ／ plunge=勢いよく急落 ／ plummet=底まで一気に急落 ／ slump=がくんと落ちて低迷 ／ fluctuate=上下をくり返す ／ dip=ちょっとだけ下がってすぐ戻る(一時的) ／ downturn=上り調子が下向きに曲がる(景気の下降) ／ upturn=下がっていたものが上向きに曲がる(好転)",
       "words": [
         "rise",
         "climb",
@@ -3222,7 +3222,9 @@
         "plummet",
         "slump",
         "fluctuate",
-        "dip"
+        "dip",
+        "downturn",
+        "upturn"
       ]
     },
     {
@@ -5154,7 +5156,7 @@
     },
     {
       "title": "使い分け:経済のしくみ(長文の用語)",
-      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿",
+      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿 ／ boom=ドーンと一気にふくらむ好景気(⇔ bust) ／ depression=押し下げられて深く沈んだ不況(recession より深く長い。うつ病・くぼみも) ／ turnover=くるりと回って入れかわる(売上高・離職率) ／ installment=全体を分けた1回分(pay in installments)",
       "words": [
         "inflation",
         "recession",
@@ -5177,7 +5179,11 @@
         "solvent",
         "insolvent",
         "deflation",
-        "ledger"
+        "ledger",
+        "boom",
+        "depression",
+        "turnover",
+        "installment"
       ]
     },
     {
@@ -5875,14 +5881,17 @@
     },
     {
       "title": "使い分け:からっぽ・いっぱい",
-      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない)",
+      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない) ／ replete=ふちまでたっぷり満たされている(replete with A。よいもの・中立) ／ laden=重い荷をずっしり積んでいる(laden with A。物・重荷・借金) ／ fraught=危なっかしいものを積みこんでいる(fraught with danger。危険・問題)",
       "words": [
         "vacant",
         "blank",
         "crowded",
         "packed",
         "cram",
-        "void"
+        "void",
+        "replete",
+        "laden",
+        "fraught"
       ]
     },
     {
@@ -6679,13 +6688,14 @@
     },
     {
       "title": "使い分け:広く行きわたった",
-      "note": "widespread=地図に広げたように範囲が広い(中立。支持にも被害にも) ／ prevalent=その時代・集団でほかより強く広まり、よく見られる(病気・考え) ／ ubiquitous=物がいつどこを見回してもある ／ rampant=悪いものが手に負えないほどはびこる ／ pervasive=社会・組織の中にしみこんですみずみまで行きわたる(影響・雰囲気)",
+      "note": "widespread=地図に広げたように範囲が広い(中立。支持にも被害にも) ／ prevalent=その時代・集団でほかより強く広まり、よく見られる(病気・考え) ／ ubiquitous=物がいつどこを見回してもある ／ rampant=悪いものが手に負えないほどはびこる ／ pervasive=社会・組織の中にしみこんですみずみまで行きわたる(影響・雰囲気) ／ rife=悪いものがいたるところに生い茂っている(be rife / be rife with A。名詞の前に置かない)",
       "words": [
         "widespread",
         "prevalent",
         "ubiquitous",
         "rampant",
-        "pervasive"
+        "pervasive",
+        "rife"
       ]
     },
     {
