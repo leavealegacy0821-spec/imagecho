@@ -1,0 +1,94 @@
+{
+  "word": "beneficiary",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌbenɪˈfɪʃəri/",
+  "core_image": {
+    "text": "お金・利益が最後に流れこんで得をする人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"176\" cy=\"52\" r=\"10\"/><line x1=\"176\" y1=\"62\" x2=\"176\" y2=\"106\"/><line x1=\"176\" y1=\"106\" x2=\"166\" y2=\"140\"/><line x1=\"176\" y1=\"106\" x2=\"186\" y2=\"140\"/><line x1=\"176\" y1=\"72\" x2=\"150\" y2=\"84\"/><line x1=\"176\" y1=\"72\" x2=\"202\" y2=\"84\"/><path d=\"M150 84 Q176 100 202 84\"/><circle cx=\"60\" cy=\"40\" r=\"8\"/><circle cx=\"90\" cy=\"56\" r=\"8\"/><circle cx=\"50\" cy=\"76\" r=\"8\"/><line x1=\"100\" y1=\"64\" x2=\"144\" y2=\"80\"/><polyline points=\"138.7,74 144,80 136.1,81.2\"/><line x1=\"64\" y1=\"88\" x2=\"144\" y2=\"92\"/><polyline points=\"137.2,87.8 144,92 136.8,95.5\"/></g><text x=\"66\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">利益が来る</text></svg>"
+  },
+  "etymology": "ラテン語 beneficium(善い行い・恩恵)← bene(よく)+ facere(行う)→ 恩恵・利益を受け取る人 → ①(政策・変化の)受益者・恩恵を受ける人 ②(保険金・遺産の)受取人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who gains as a result of something; a person who receives money from a will or insurance policy."
+    }
+  ],
+  "cautions": [
+    "beneficiary=利益を「受ける」側 ⇔ benefactor=与える側。-ee / -ary は「される側」のことが多い",
+    "the main / biggest beneficiary of A=A でいちばん得をする人(評論・経済の長文で頻出):The rich are the main beneficiaries of the tax cut.",
+    "保険・遺言の受取人:the beneficiary of the policy / will",
+    "recipient=物を受け取った人(中立)。beneficiary=それで得をした人(利益・恩恵に注目)"
+  ],
+  "patterns": [
+    {
+      "form": "the main / biggest beneficiary of A",
+      "meaning": "A のいちばんの受益者"
+    },
+    {
+      "form": "the beneficiaries of a policy",
+      "meaning": "政策の恩恵を受ける人々"
+    },
+    {
+      "form": "the beneficiary of a will / an insurance policy",
+      "meaning": "遺言・保険の受取人"
+    },
+    {
+      "form": "be named as a beneficiary",
+      "meaning": "受取人に指定される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "受益者",
+      "en": "Small businesses will be the main beneficiaries of the new law.",
+      "ja": "新しい法律でいちばん得をするのは中小企業だろう。"
+    },
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "The beneficiaries of the program are mostly young families.",
+      "ja": "その制度の恩恵を受けるのは、おもに若い家族だ。"
+    },
+    {
+      "source": "original",
+      "label": "保険",
+      "en": "She was named as the beneficiary of her father's life insurance.",
+      "ja": "彼女は父の生命保険の受取人に指定されていた。"
+    },
+    {
+      "source": "original",
+      "label": "遺言",
+      "en": "His only beneficiary was a local animal shelter.",
+      "ja": "彼の遺産を受け取ったのは地元の動物保護施設だけだった。"
+    },
+    {
+      "source": "original",
+      "label": "変化",
+      "en": "Who are the real beneficiaries of globalization?",
+      "ja": "グローバル化で本当に得をしているのはだれなのか。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The benefactor remained unknown, but the beneficiaries were very grateful.",
+      "ja": "恩人はだれかわからないままだったが、恩恵を受けた人々はとても感謝した。"
+    }
+  ],
+  "check_points": [
+    "beneficiary と benefactor のどちらが「受ける側」か言えるか",
+    "the main beneficiary of A を自然に訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・政策の長文で the main beneficiaries が出る。benefactor との取りちがえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4817
+    }
+  ]
+}

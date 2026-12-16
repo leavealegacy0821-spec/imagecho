@@ -1,0 +1,94 @@
+{
+  "word": "heir",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/eə(r)/",
+  "core_image": {
+    "text": "前の人が持っていたものを、次に受け取る順番の人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"92\"/><line x1=\"60\" y1=\"72\" x2=\"86\" y2=\"80\"/><rect x=\"88\" y=\"72\" width=\"26\" height=\"18\"/><line x1=\"94\" y1=\"72\" x2=\"94\" y2=\"66\"/><line x1=\"108\" y1=\"72\" x2=\"108\" y2=\"66\"/><line x1=\"94\" y1=\"66\" x2=\"108\" y2=\"66\"/><line x1=\"122\" y1=\"80\" x2=\"152\" y2=\"80\"/><polyline points=\"145,76.2 152,80 145,83.8\"/><circle cx=\"176\" cy=\"52\" r=\"10\"/><line x1=\"176\" y1=\"62\" x2=\"176\" y2=\"106\"/><line x1=\"176\" y1=\"106\" x2=\"166\" y2=\"140\"/><line x1=\"176\" y1=\"106\" x2=\"186\" y2=\"140\"/><line x1=\"176\" y1=\"72\" x2=\"160\" y2=\"80\"/><line x1=\"176\" y1=\"72\" x2=\"192\" y2=\"92\"/></g><text x=\"176\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次に受け取る人</text></svg>"
+  },
+  "etymology": "ラテン語 heres(相続人)(heritage・inherit・heredity と同じ根)→ 前の人の財産・地位を次に受け取る順番の人 → ①相続人 ②(王位・地位の)継承者 ③(考え・伝統の)後継者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who has the legal right to receive the property or title of another person when that person dies."
+    }
+  ],
+  "cautions": [
+    "h は発音しない(air と同じ音)。an heir となる。heiress=女性の相続人",
+    "heir to A=A の相続人・継承者(to を使う):the heir to the throne(王位継承者)",
+    "successor=前の人が去った席に入る人(会社の社長など広く)。heir=血筋・法で財産や王位を受け取る権利のある人",
+    "inherit(相続する)・heritage(遺産)と同じ根。名詞 inheritance(相続財産)"
+  ],
+  "patterns": [
+    {
+      "form": "heir to A",
+      "meaning": "A の相続人・継承者"
+    },
+    {
+      "form": "the heir to the throne",
+      "meaning": "王位継承者"
+    },
+    {
+      "form": "the sole heir",
+      "meaning": "ただ一人の相続人"
+    },
+    {
+      "form": "an heir apparent",
+      "meaning": "確実な後継者・法定推定相続人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "相続人",
+      "en": "She was the only heir to her uncle's fortune.",
+      "ja": "彼女はおじの財産のただ一人の相続人だった。"
+    },
+    {
+      "source": "original",
+      "label": "王位",
+      "en": "The prince is the heir to the throne.",
+      "ja": "その王子は王位継承者だ。"
+    },
+    {
+      "source": "original",
+      "label": "発音",
+      "en": "He became an heir at the age of ten.",
+      "ja": "彼は10歳で相続人になった。"
+    },
+    {
+      "source": "original",
+      "label": "後継者",
+      "en": "Many see her as the heir to the founder's vision.",
+      "ja": "多くの人が、彼女を創業者の理想の後継者だと見ている。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The president has not yet named an heir to the family business.",
+      "ja": "社長は家業の後継ぎをまだ決めていない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The king had no heir, so his cousin became his successor.",
+      "ja": "王には跡継ぎがいなかったので、いとこが後任になった。"
+    }
+  ],
+  "check_points": [
+    "heir の発音と冠詞(an heir)に注意できるか",
+    "heir と successor のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史(王位)・家族・ビジネスの長文で出る。発音問題で h の黙字。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4808
+    }
+  ]
+}

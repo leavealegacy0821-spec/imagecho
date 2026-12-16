@@ -1,0 +1,94 @@
+{
+  "word": "predecessor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpriːdɪsesə(r)/",
+  "core_image": {
+    "text": "自分より前にその席にいた人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"104\" y=\"96\" width=\"32\" height=\"10\"/><line x1=\"108\" y1=\"106\" x2=\"108\" y2=\"140\"/><line x1=\"132\" y1=\"106\" x2=\"132\" y2=\"140\"/><line x1=\"132\" y1=\"96\" x2=\"132\" y2=\"64\"/><circle cx=\"186\" cy=\"52\" r=\"10\"/><line x1=\"186\" y1=\"62\" x2=\"186\" y2=\"106\"/><line x1=\"186\" y1=\"106\" x2=\"176\" y2=\"140\"/><line x1=\"186\" y1=\"106\" x2=\"196\" y2=\"140\"/><line x1=\"186\" y1=\"72\" x2=\"172\" y2=\"92\"/><line x1=\"186\" y1=\"72\" x2=\"200\" y2=\"92\"/><circle cx=\"44\" cy=\"52\" r=\"10\"/><line x1=\"44\" y1=\"62\" x2=\"44\" y2=\"106\"/><line x1=\"44\" y1=\"106\" x2=\"34\" y2=\"140\"/><line x1=\"44\" y1=\"106\" x2=\"54\" y2=\"140\"/><line x1=\"44\" y1=\"72\" x2=\"30\" y2=\"92\"/><line x1=\"44\" y1=\"72\" x2=\"58\" y2=\"92\"/><line x1=\"98\" y1=\"118\" x2=\"62\" y2=\"118\" stroke-dasharray=\"5 5\"/><polyline points=\"69,121.8 62,118 69,114.2\"/></g><text x=\"40\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">前にいた人</text></svg>"
+  },
+  "etymology": "ラテン語 prae-(前に)+ decessor(去っていった人)← decedere(去る)→ 自分より前にその席を去っていった人 → 前任者・(製品・制度の)前のもの",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who had a job or position before someone else; a thing that has been replaced by another."
+    }
+  ],
+  "cautions": [
+    "predecessor=前任者 ⇔ successor=後任者。pre-(前)をヒントに",
+    "ancestor=血筋の上の世代(先祖)。predecessor=同じ席・役目の前の人(血のつながりは関係ない)",
+    "物にも使う:The new model is lighter than its predecessor.(新モデルは前のモデルより軽い)。比較の文で its predecessor の形が頻出",
+    "アクセントは最初(PRE-)。米では /ˈpredəsesər/ も"
+  ],
+  "patterns": [
+    {
+      "form": "A's predecessor",
+      "meaning": "A の前任者"
+    },
+    {
+      "form": "than its predecessor",
+      "meaning": "前のもの(前のモデル)より"
+    },
+    {
+      "form": "succeed one's predecessor",
+      "meaning": "前任者のあとをつぐ"
+    },
+    {
+      "form": "unlike his / her predecessor",
+      "meaning": "前任者とちがって"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "前任者",
+      "en": "The new principal is much stricter than her predecessor.",
+      "ja": "新しい校長は前任者よりずっときびしい。"
+    },
+    {
+      "source": "original",
+      "label": "製品",
+      "en": "This laptop is twice as fast as its predecessor.",
+      "ja": "このノートパソコンは前のモデルの2倍速い。"
+    },
+    {
+      "source": "original",
+      "label": "とちがって",
+      "en": "Unlike his predecessor, the new mayor listens to young people.",
+      "ja": "前任者とちがって、新しい市長は若者の声に耳を傾ける。"
+    },
+    {
+      "source": "original",
+      "label": "引きつぐ",
+      "en": "She inherited many problems from her predecessor.",
+      "ja": "彼女は前任者から多くの問題を引きついだ。"
+    },
+    {
+      "source": "original",
+      "label": "制度",
+      "en": "The new law is fairer than its predecessor.",
+      "ja": "新しい法律は前の法律より公平だ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A predecessor came before you in the job; an ancestor came before you in your family.",
+      "ja": "前任者は仕事で自分より前にいた人、先祖は家系で自分より前にいた人だ。"
+    }
+  ],
+  "check_points": [
+    "predecessor と ancestor のちがいを言えるか",
+    "than its predecessor を自然に訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "ビジネス・技術の長文で than its predecessor の形が出る。successor との対で語彙問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4810
+    }
+  ]
+}
