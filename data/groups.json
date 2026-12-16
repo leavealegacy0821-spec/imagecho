@@ -556,7 +556,7 @@
     },
     {
       "title": "使い分け:簡潔・くどい",
-      "note": "concise=むだを切り落として要点だけ(ほめる) ／ succinct=帯を締めたようにひきしまってずばり(ほめる) ／ terse=そぎ落としすぎてそっけない(冷たい) ／ verbose=言葉があふれてくどい ／ redundant=あふれて要らない余り・重複(英:人員整理で解雇) ／ lengthy=(時間・文章・話が)ずるずる長い ／ wordy=言葉を詰めこみすぎてふくれた文(verbose のやさしい語)",
+      "note": "concise=むだを切り落として要点だけ(ほめる) ／ succinct=帯を締めたようにひきしまってずばり(ほめる) ／ terse=そぎ落としすぎてそっけない(冷たい) ／ verbose=言葉があふれてくどい ／ redundant=あふれて要らない余り・重複(英:人員整理で解雇) ／ lengthy=(時間・文章・話が)ずるずる長い ／ wordy=言葉を詰めこみすぎてふくれた文(verbose のやさしい語) ／ pithy=短いうえに中身がぎゅっと詰まって的を射る",
       "words": [
         "concise",
         "succinct",
@@ -564,7 +564,8 @@
         "verbose",
         "redundant",
         "lengthy",
-        "wordy"
+        "wordy",
+        "pithy"
       ]
     },
     {
@@ -2257,13 +2258,16 @@
     },
     {
       "title": "使い分け:派手な・気取った",
-      "note": "showy=目を引くように、ぱっと見せる(花ならほめ言葉) ／ gaudy=色・飾りをごてごて盛りすぎて安っぽい(けなす) ／ ostentatious=富・持ち物を「見て見て」と人前に突き出す ／ flaunt=(動詞)これ見よがしに見せびらかす ／ pretentious=実際より偉く・賢く見せようと背のびして気取る",
+      "note": "showy=目を引くように、ぱっと見せる(花ならほめ言葉) ／ gaudy=色・飾りをごてごて盛りすぎて安っぽい(けなす) ／ ostentatious=富・持ち物を「見て見て」と人前に突き出す ／ flaunt=(動詞)これ見よがしに見せびらかす ／ pretentious=実際より偉く・賢く見せようと背のびして気取る ／ garish=目に刺さるほどけばけばしい色・光(趣味が悪い) ／ flashy=ぱっと目を引くが安っぽい(車・服で見せびらかす) ／ flamboyant=人が炎のように自分を演出して目立つ(性格にも)",
       "words": [
         "showy",
         "gaudy",
         "ostentatious",
         "flaunt",
-        "pretentious"
+        "pretentious",
+        "garish",
+        "flashy",
+        "flamboyant"
       ]
     },
     {
@@ -4248,7 +4252,7 @@
     },
     {
       "title": "使い分け:光る",
-      "note": "shine=光を放って明るく照らす(shone) ／ glow=炎を出さずぼうっと温かく光る ／ flash=ぴかっと一瞬だけ強く光る ／ flicker=消えそうにちらちらゆれる ／ sparkle=火花のようにきらきらまたたく ／ twinkle=遠くの星のようにちかちかまたたく ／ glitter=金属・宝石がちかちか反射する ／ gleam=みがかれた面がつやつや光る ／ blaze=ごうごうと激しく燃え上がる ／ dazzle=強い光で目をくらませる ／ shimmer=水面や熱気のようにゆらゆらゆれて淡く光る ／ radiant=中心から光が四方へあふれ出る(喜びで顔が輝く) ／ luminous=暗がりの中で自分からぼうっと光る(夜光の) ／ glimmer=暗がりの奥で弱い光がかすかに見える(a glimmer of hope) ／ glisten=ぬれた表面がしっとりつやつや光る(glisten with sweat) ／ glint=金属・ガラスなどかたい面が一瞬きらっと光を返す(目のきらめき) ／ flare=炎がぱっと急に燃え上がる(flare up=争い・病気が再燃)",
+      "note": "shine=光を放って明るく照らす(shone) ／ glow=炎を出さずぼうっと温かく光る ／ flash=ぴかっと一瞬だけ強く光る ／ flicker=消えそうにちらちらゆれる ／ sparkle=火花のようにきらきらまたたく ／ twinkle=遠くの星のようにちかちかまたたく ／ glitter=金属・宝石がちかちか反射する ／ gleam=みがかれた面がつやつや光る ／ blaze=ごうごうと激しく燃え上がる ／ dazzle=強い光で目をくらませる ／ shimmer=水面や熱気のようにゆらゆらゆれて淡く光る ／ radiant=中心から光が四方へあふれ出る(喜びで顔が輝く) ／ luminous=暗がりの中で自分からぼうっと光る(夜光の) ／ glimmer=暗がりの奥で弱い光がかすかに見える(a glimmer of hope) ／ glisten=ぬれた表面がしっとりつやつや光る(glisten with sweat) ／ glint=金属・ガラスなどかたい面が一瞬きらっと光を返す(目のきらめき) ／ flare=炎がぱっと急に燃え上がる(flare up=争い・病気が再燃) ／ glossy=表面がつるつるで光をはね返す(紙・葉・塗装) ／ lustrous=内側からしっとり深い光がにじむ(髪・真珠) ／ sleek=形が流れるようになめらかでつやがある(デザイン・毛並み)",
       "words": [
         "shine",
         "glow",
@@ -4266,7 +4270,10 @@
         "glimmer",
         "glisten",
         "glint",
-        "flare"
+        "flare",
+        "glossy",
+        "lustrous",
+        "sleek"
       ]
     },
     {
@@ -5000,7 +5007,7 @@
     },
     {
       "title": "使い分け:におい・味",
-      "note": "smell=鼻で感じるにおい(広い・smell+形容詞) ／ sniff=くんくん短く吸ってかぐ ／ scent=ふわりとただようほのかなよい香り ／ aroma=食べ物から立ついい香り ／ fragrance=花・香水のあまく上品な芳香 ／ odor=はっきり感じるいやなにおい ／ stink=鼻がまがるほどの悪臭 ／ taste=味(感覚) ／ flavor=その食べ物ならではの風味 ／ sweet=あまい ／ sour=すっぱい ／ bitter=苦い ／ tasty=しっかり味があってうまい(tasteful=上品な) ／ salty=しょっぱい ／ spicy=香辛料でぴりっと辛い",
+      "note": "smell=鼻で感じるにおい(広い・smell+形容詞) ／ sniff=くんくん短く吸ってかぐ ／ scent=ふわりとただようほのかなよい香り ／ aroma=食べ物から立ついい香り ／ fragrance=花・香水のあまく上品な芳香 ／ odor=はっきり感じるいやなにおい ／ stink=鼻がまがるほどの悪臭 ／ taste=味(感覚) ／ flavor=その食べ物ならではの風味 ／ sweet=あまい ／ sour=すっぱい ／ bitter=苦い ／ tasty=しっかり味があってうまい(tasteful=上品な) ／ salty=しょっぱい ／ spicy=香辛料でぴりっと辛い ／ fragrant=花のように甘くいい香り ／ aromatic=料理・ハーブの鼻をくすぐる強めのいい香り ／ putrid=腐って鼻をつく悪臭",
       "words": [
         "smell",
         "sniff",
@@ -5016,7 +5023,10 @@
         "bitter",
         "tasty",
         "salty",
-        "spicy"
+        "spicy",
+        "fragrant",
+        "aromatic",
+        "putrid"
       ]
     },
     {
