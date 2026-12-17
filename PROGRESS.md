@@ -166,3 +166,6 @@
 - gen/723:exhilarate elate deject prosaic hackneyed vapid premeditated impromptu inborn extrinsic
 - gen/724:belligerent pugnacious aggressive inexorable conceivable veneration derision incriminate defunct legitimate
 - イディオムのまとまりを6個追加(理由・おかげ/逆らっても・関係なく/観点・目的・代理・手段/組み立てる・くずれる・落ち着く/取りこむ・身につける・引き受ける/外す・抜ける・消す)。単語は既存の「使い分け:〜」に足した
+- gen/725(副詞句):on purpose, by accident, at random, in advance, for good, in vain, at a loss, in the long run, on the whole, at all costs
+- gen/726(句動詞):hand in, give off, come down with, pass away, wear out, see off, look up, think over, put aside, get by
+- イディオムのまとまりをさらに7個追加。イディオムは計121

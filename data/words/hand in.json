@@ -1,0 +1,90 @@
+{
+  "word": "hand in",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/hænd ˈɪn/",
+  "core_image": {
+    "text": "手で相手の中へ差し入れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"80\" x2=\"110\" y2=\"80\"/><rect x=\"112\" y=\"72\" width=\"22\" height=\"16\"/><rect x=\"160\" y=\"60\" width=\"60\" height=\"80\"/><line x1=\"138\" y1=\"80\" x2=\"155\" y2=\"80\"/><polyline points=\"148,76.2 155,80 148,83.8\"/></g><text x=\"190\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">提出</text></svg>"
+  },
+  "etymology": "hand(手でわたす) + in(中へ) → 手で相手の手元(中)へ差し入れる → 提出する",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to give something such as homework or a report to someone in authority."
+    }
+  ],
+  "cautions": [
+    "= submit・turn in",
+    "hand in one's resignation=辞表を出す",
+    "hand over=引きわたす(権力・物を人に)",
+    "hand out=配る と区別"
+  ],
+  "patterns": [
+    {
+      "form": "hand in A",
+      "meaning": "Aを提出する"
+    },
+    {
+      "form": "hand A in to B",
+      "meaning": "AをBに提出する"
+    },
+    {
+      "form": "= submit / turn in",
+      "meaning": "提出する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "提出",
+      "en": "Hand in your homework by Friday.",
+      "ja": "金曜までに宿題を提出しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "Please hand your reports in to me.",
+      "ja": "レポートは私に提出してください。"
+    },
+    {
+      "source": "original",
+      "label": "辞表",
+      "en": "He handed in his resignation.",
+      "ja": "彼は辞表を出した。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Submit the form online. = Hand in the form online.",
+      "ja": "用紙はオンラインで提出してください。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The teacher handed out the test, and we handed it in an hour later.",
+      "ja": "先生がテストを配り、私たちは1時間後に提出した。"
+    },
+    {
+      "source": "original",
+      "label": "落とし物",
+      "en": "She handed in the wallet to the police.",
+      "ja": "彼女は財布を警察に届けた。"
+    }
+  ],
+  "check_points": [
+    "submit に言いかえられるか",
+    "hand out とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "submit・turn in への言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 112
+    }
+  ]
+}

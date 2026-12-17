@@ -1,0 +1,89 @@
+{
+  "word": "give off",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ɡɪv ˈɔːf/",
+  "core_image": {
+    "text": "自分から離して外へ出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"100\" cy=\"80\" r=\"28\"/><line x1=\"130\" y1=\"80\" x2=\"190\" y2=\"80\"/><polyline points=\"183,76.2 190,80 183,83.8\"/><line x1=\"125\" y1=\"60\" x2=\"175\" y2=\"30\"/><polyline points=\"167,30.3 175,30 171,36.9\"/><line x1=\"125\" y1=\"100\" x2=\"175\" y2=\"130\"/><polyline points=\"171,123.1 175,130 167,129.7\"/></g><text x=\"60\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放つ</text></svg>"
+  },
+  "etymology": "give(出す) + off(離れて) → 自分から離して外へ出す → (光・熱・におい・ガスを)発する・放つ",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to produce light, heat, a smell or a gas."
+    }
+  ],
+  "cautions": [
+    "= emit・release・give out",
+    "目的語は light・heat・smell・gas・radiation",
+    "give off an air of A=Aの雰囲気を漂わせる",
+    "give out=配る・(力が)尽きる/give away=ただでやる・(秘密を)もらす"
+  ],
+  "patterns": [
+    {
+      "form": "give off A",
+      "meaning": "A(光・熱・におい)を発する"
+    },
+    {
+      "form": "give off an air of A",
+      "meaning": "Aの雰囲気を漂わせる"
+    },
+    {
+      "form": "= emit",
+      "meaning": "放つ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "におい",
+      "en": "The flowers give off a sweet smell.",
+      "ja": "その花は甘い香りを放つ。"
+    },
+    {
+      "source": "original",
+      "label": "熱",
+      "en": "The stove gives off a lot of heat.",
+      "ja": "ストーブはたくさんの熱を出す。"
+    },
+    {
+      "source": "original",
+      "label": "ガス",
+      "en": "Cars give off harmful gases.",
+      "ja": "車は有害なガスを出す。"
+    },
+    {
+      "source": "original",
+      "label": "光",
+      "en": "The moon does not give off its own light.",
+      "ja": "月は自ら光を発しない。"
+    },
+    {
+      "source": "original",
+      "label": "雰囲気",
+      "en": "He gives off an air of confidence.",
+      "ja": "彼は自信に満ちた雰囲気を漂わせている。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "The sun emits light. = The sun gives off light.",
+      "ja": "太陽は光を放つ。"
+    }
+  ],
+  "check_points": [
+    "emit に言いかえられるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "emit への言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 113
+    }
+  ]
+}

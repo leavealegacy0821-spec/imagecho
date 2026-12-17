@@ -1,0 +1,85 @@
+{
+  "word": "come down with",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/kʌm ˈdaʊn wɪð/",
+  "core_image": {
+    "text": "病気をかかえて下へ倒れる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"110\" width=\"110\" height=\"20\"/><circle cx=\"105\" cy=\"100\" r=\"10\"/><line x1=\"115\" y1=\"104\" x2=\"180\" y2=\"104\"/><path d=\"M60 30 q8 -8 16 0 q8 8 16 0\"/><line x1=\"76\" y1=\"45\" x2=\"100\" y2=\"85\"/><polyline points=\"99.7,77 100,85 93.1,81\"/></g><text x=\"170\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">寝こむ</text></svg>"
+  },
+  "etymology": "come down(下へ来る・倒れる) + with(〜をかかえて) → 病気をかかえて倒れる → (病気に)かかる",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to become ill with a particular disease."
+    }
+  ],
+  "cautions": [
+    "目的語は病名(a cold・the flu・a fever)。病気以外には使わない",
+    "= catch・get・develop",
+    "break out=(病気が地域に)広まる。come down with=人がかかる",
+    "with を落とさない"
+  ],
+  "patterns": [
+    {
+      "form": "come down with A",
+      "meaning": "A(病気)にかかる"
+    },
+    {
+      "form": "come down with a cold / the flu",
+      "meaning": "風邪・インフルエンザにかかる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "風邪",
+      "en": "I think I'm coming down with a cold.",
+      "ja": "風邪をひきかけているみたいだ。"
+    },
+    {
+      "source": "original",
+      "label": "熱",
+      "en": "She came down with a high fever.",
+      "ja": "彼女は高熱を出した。"
+    },
+    {
+      "source": "original",
+      "label": "インフル",
+      "en": "Half the class came down with the flu.",
+      "ja": "クラスの半分がインフルエンザにかかった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "He caught the flu. = He came down with the flu.",
+      "ja": "彼はインフルエンザにかかった。"
+    },
+    {
+      "source": "original",
+      "label": "旅行",
+      "en": "He came down with food poisoning on the trip.",
+      "ja": "彼は旅行中に食中毒になった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A disease broke out in the town, and many came down with it.",
+      "ja": "町で病気が広まり、多くの人がかかった。"
+    }
+  ],
+  "check_points": [
+    "break out とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "catch への言いかえ。with の空所補充。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 114
+    }
+  ]
+}
