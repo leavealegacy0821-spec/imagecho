@@ -1,0 +1,94 @@
+{
+  "word": "hearsay",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈhɪrseɪ/",
+  "core_image": {
+    "text": "自分で見ずに、人から聞いただけの話",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"130\" cy=\"52\" r=\"10\"/><line x1=\"130\" y1=\"62\" x2=\"130\" y2=\"106\"/><line x1=\"130\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"130\" y1=\"106\" x2=\"140\" y2=\"140\"/><path d=\"M62 48 Q90 34 118 48\"/><line x1=\"112\" y1=\"44\" x2=\"120\" y2=\"48\"/><polyline points=\"115.4,41.4 120,48 112,48.3\"/><ellipse cx=\"200\" cy=\"70\" rx=\"18\" ry=\"10\"/><circle cx=\"200\" cy=\"70\" r=\"4\"/><line x1=\"182\" y1=\"60\" x2=\"218\" y2=\"80\"/></g><text x=\"90\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">聞いた話</text><text x=\"200\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見ていない</text></svg>"
+  },
+  "etymology": "hear(聞く)+ say(言う)→「誰かが言うのを聞いた」だけのこと → 伝聞・うわさ(自分で確かめていない話)→ 法律では「伝聞証拠」",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "information that you have heard from other people but do not know to be true."
+    }
+  ],
+  "cautions": [
+    "数えられない名詞(a hearsay とは言わない)",
+    "「見ていない・確かめていない」に重心:based on hearsay=人から聞いた話だけをもとに",
+    "rumor=人から人へ広がる真偽不明の話。hearsay=自分の目で見ず「聞いた」だけの話(法廷で証拠にならない)",
+    "evidence(証拠)と対になる:hearsay is not evidence"
+  ],
+  "patterns": [
+    {
+      "form": "based on hearsay",
+      "meaning": "伝聞にもとづいて"
+    },
+    {
+      "form": "mere hearsay",
+      "meaning": "ただの伝聞"
+    },
+    {
+      "form": "hearsay evidence",
+      "meaning": "伝聞証拠"
+    },
+    {
+      "form": "by hearsay",
+      "meaning": "人づてに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "伝聞",
+      "en": "His story is based only on hearsay.",
+      "ja": "彼の話は人から聞いたことだけにもとづいている。"
+    },
+    {
+      "source": "original",
+      "label": "ただの",
+      "en": "That is mere hearsay; nobody actually saw it.",
+      "ja": "それはただの伝聞で、実際に見た人は誰もいない。"
+    },
+    {
+      "source": "original",
+      "label": "法廷",
+      "en": "The judge said the witness's statement was hearsay.",
+      "ja": "裁判官は証人の発言が伝聞だと述べた。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "Hearsay is not accepted as evidence in court.",
+      "ja": "伝聞は法廷で証拠として認められない。"
+    },
+    {
+      "source": "original",
+      "label": "人づて",
+      "en": "I only know about the accident by hearsay.",
+      "ja": "その事故のことは人づてに知っているだけだ。"
+    },
+    {
+      "source": "original",
+      "label": "確かめる",
+      "en": "Don't believe hearsay; check the facts yourself.",
+      "ja": "聞いただけの話を信じず、事実を自分で確かめなさい。"
+    }
+  ],
+  "check_points": [
+    "hearsay は数えられるか",
+    "rumor とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の法律・情報リテラシーの話題で出る。evidence との対比。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4927
+    }
+  ]
+}

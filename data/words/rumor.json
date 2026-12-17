@@ -1,0 +1,107 @@
+{
+  "word": "rumor",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈruːmər/",
+  "core_image": {
+    "text": "出どころのわからない話が、人から人へ伝わっていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"30\" cy=\"52\" r=\"10\"/><line x1=\"30\" y1=\"62\" x2=\"30\" y2=\"106\"/><line x1=\"30\" y1=\"106\" x2=\"20\" y2=\"140\"/><line x1=\"30\" y1=\"106\" x2=\"40\" y2=\"140\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><path d=\"M42 48 Q64 34 86 48\"/><path d=\"M112 48 Q134 34 156 48\"/><line x1=\"150\" y1=\"44\" x2=\"158\" y2=\"50\"/><polyline points=\"154.7,42.7 158,50 150.1,48.9\"/><circle cx=\"214\" cy=\"40\" r=\"4\"/><circle cx=\"222\" cy=\"30\" r=\"3\"/></g><text x=\"100\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜らしいよ</text><text x=\"214\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">?</text></svg>"
+  },
+  "etymology": "ラテン語 rumor(ざわめき・世間の声)→ 人々がざわざわ言いふらす話 → うわさ(真偽はわからない)→ 動詞は受け身で It is rumored that 〜",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "information or a story that is passed from person to person but may not be true."
+    },
+    {
+      "pos": "動詞",
+      "text": "(usually passive) to be said by people, although it may not be true."
+    }
+  ],
+  "cautions": [
+    "イギリス式つづりは rumour",
+    "動詞はほぼ受け身:It is rumored that S V/S is rumored to do(〜とうわさされている)",
+    "gossip=他人の私生活についてのおしゃべり。rumor=真偽のわからない話そのもの。hearsay=人から聞いただけで確かめていない話",
+    "spread a rumor=うわさを広める/Rumor has it that 〜=うわさでは〜"
+  ],
+  "patterns": [
+    {
+      "form": "There is a rumor that S V",
+      "meaning": "〜といううわさがある"
+    },
+    {
+      "form": "Rumor has it that S V",
+      "meaning": "うわさでは〜らしい"
+    },
+    {
+      "form": "It is rumored that S V",
+      "meaning": "〜とうわさされている"
+    },
+    {
+      "form": "S is rumored to do",
+      "meaning": "Sは〜するとうわさされている"
+    },
+    {
+      "form": "spread a rumor",
+      "meaning": "うわさを広める"
+    },
+    {
+      "form": "deny a rumor",
+      "meaning": "うわさを否定する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "うわさ",
+      "en": "There is a rumor that our school will close next year.",
+      "ja": "うちの学校が来年なくなるといううわさがある。"
+    },
+    {
+      "source": "original",
+      "label": "Rumor has it",
+      "en": "Rumor has it that the singer is getting married.",
+      "ja": "うわさでは、その歌手は結婚するらしい。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "He is rumored to be the next captain.",
+      "ja": "彼が次のキャプテンだとうわさされている。"
+    },
+    {
+      "source": "original",
+      "label": "広める",
+      "en": "Someone spread a false rumor about her on the internet.",
+      "ja": "誰かがネットで彼女についての嘘のうわさを広めた。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "The company quickly denied the rumor.",
+      "ja": "会社はすぐにそのうわさを否定した。"
+    },
+    {
+      "source": "original",
+      "label": "It is",
+      "en": "It is rumored that the store will open a new branch.",
+      "ja": "その店が新しい支店を出すとうわさされている。"
+    }
+  ],
+  "check_points": [
+    "「〜とうわさされている」を2通りの形で言えるか",
+    "gossip・hearsay とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "It is rumored that / be rumored to do の書きかえが頻出。Rumor has it も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4926
+    }
+  ]
+}
