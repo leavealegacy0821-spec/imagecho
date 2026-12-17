@@ -1,0 +1,94 @@
+{
+  "word": "culprit",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkʌlprɪt/",
+  "core_image": {
+    "text": "悪いことをした張本人(原因にも)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"72\" y2=\"90\"/><line x1=\"120\" y1=\"74\" x2=\"132\" y2=\"90\"/><line x1=\"180\" y1=\"74\" x2=\"168\" y2=\"90\"/><line x1=\"180\" y1=\"22\" x2=\"180\" y2=\"36\"/><polyline points=\"183.8,29 180,36 176.2,29\"/></g><text x=\"150\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こいつだ</text><text x=\"90\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">犯人は</text></svg>"
+  },
+  "etymology": "昔の法廷記録の決まり文句(culpable=罪がある、で始まる)から → 罪があるとされた者 → 悪いことをした張本人 → (比ゆ)問題の原因 → culpable(とがめられるべき)は同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the person who has done something wrong or illegal; the thing that is causing a problem."
+    }
+  ],
+  "cautions": [
+    "人だけでなく「問題を引き起こした原因」にも使う:The main culprit is sugar.(主な原因は砂糖だ)",
+    "criminal=犯罪者(一般)。culprit=ある特定の悪いことをやった張本人(いたずらの犯人など軽い場面にも)",
+    "suspect=疑われている人(まだ犯人と決まっていない)。culprit=実際にやった人",
+    "the real culprit=真犯人"
+  ],
+  "patterns": [
+    {
+      "form": "the culprit",
+      "meaning": "犯人・張本人"
+    },
+    {
+      "form": "the real culprit",
+      "meaning": "真犯人"
+    },
+    {
+      "form": "the main culprit",
+      "meaning": "主な原因"
+    },
+    {
+      "form": "catch the culprit",
+      "meaning": "犯人をつかまえる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "犯人",
+      "en": "The police finally caught the culprit.",
+      "ja": "警察はついに犯人をつかまえた。"
+    },
+    {
+      "source": "original",
+      "label": "いたずら",
+      "en": "Who broke the window? The culprit must be one of the boys.",
+      "ja": "窓を割ったのは誰だ?犯人は男の子たちの1人にちがいない。"
+    },
+    {
+      "source": "original",
+      "label": "真犯人",
+      "en": "The man in prison was innocent; the real culprit was never found.",
+      "ja": "服役中の男は無実で、真犯人は見つからなかった。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Experts say plastic is the main culprit behind ocean pollution.",
+      "ja": "専門家によれば、海洋汚染の主な原因はプラスチックだ。"
+    },
+    {
+      "source": "original",
+      "label": "物",
+      "en": "The culprit behind the power failure was a broken cable.",
+      "ja": "停電の原因は切れたケーブルだった。"
+    },
+    {
+      "source": "original",
+      "label": "suspect",
+      "en": "There were three suspects, but only one was the culprit.",
+      "ja": "容疑者は3人いたが、犯人はそのうち1人だけだった。"
+    }
+  ],
+  "check_points": [
+    "culprit が「人」以外(原因)に使えるか",
+    "suspect とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「原因」の比ゆ的な意味が狙われる。cause への言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4916
+    }
+  ]
+}

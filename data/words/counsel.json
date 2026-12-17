@@ -1,0 +1,103 @@
+{
+  "word": "counsel",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkaʊnsəl/",
+  "core_image": {
+    "text": "相談を受けて、どうすべきか助言する(人)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"92\" y2=\"66\"/><line x1=\"170\" y1=\"74\" x2=\"160\" y2=\"90\"/><path d=\"M96 34 Q120 18 144 34\"/><line x1=\"140\" y1=\"32\" x2=\"148\" y2=\"40\"/><polyline points=\"145.7,32.3 148,40 140.3,37.7\"/></g><text x=\"120\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">助言</text></svg>"
+  },
+  "etymology": "ラテン語 consilium(相談・助言)← con-(いっしょに)→ 集まって相談する → 助言(する)→ 法の助言をする人=弁護人/council(会議)とは別語",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "advice, especially from someone older or with more experience; a lawyer who gives advice and represents a person in court."
+    },
+    {
+      "pos": "動詞",
+      "text": "to give advice, especially professional advice about personal problems."
+    }
+  ],
+  "cautions": [
+    "名詞は「助言」(不可算、硬い)と「弁護人」の2つ。the counsel for the defense=被告側弁護人",
+    "動詞 counsel A to do=Aに〜するよう助言する / counsel A against doing=Aに〜しないよう忠告する",
+    "council(議会・評議会)と発音が同じで混同しやすい。counsel=助言・弁護人",
+    "counselor / counselling=悩みの相談にのる人・カウンセリング"
+  ],
+  "patterns": [
+    {
+      "form": "counsel A to do",
+      "meaning": "Aに〜するよう助言する"
+    },
+    {
+      "form": "counsel A against doing",
+      "meaning": "Aに〜しないよう忠告する"
+    },
+    {
+      "form": "seek counsel",
+      "meaning": "助言を求める"
+    },
+    {
+      "form": "legal counsel",
+      "meaning": "法律顧問・弁護人"
+    },
+    {
+      "form": "keep one's own counsel",
+      "meaning": "考えを人に言わない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "助言",
+      "en": "She always gives wise counsel to younger teachers.",
+      "ja": "彼女はいつも若い先生たちに賢明な助言をする。"
+    },
+    {
+      "source": "original",
+      "label": "to do",
+      "en": "The doctor counseled him to stop smoking.",
+      "ja": "医者は彼にたばこをやめるよう助言した。"
+    },
+    {
+      "source": "original",
+      "label": "against",
+      "en": "His friends counseled him against quitting his job.",
+      "ja": "友人たちは彼に仕事をやめないよう忠告した。"
+    },
+    {
+      "source": "original",
+      "label": "弁護人",
+      "en": "The accused man has the right to legal counsel.",
+      "ja": "被告人には弁護人をつける権利がある。"
+    },
+    {
+      "source": "original",
+      "label": "相談",
+      "en": "Students who are worried can be counseled by the school nurse.",
+      "ja": "悩んでいる生徒は保健の先生に相談にのってもらえる。"
+    },
+    {
+      "source": "original",
+      "label": "own counsel",
+      "en": "He kept his own counsel and said nothing at the meeting.",
+      "ja": "彼は自分の考えを胸にしまい、会議では何も言わなかった。"
+    }
+  ],
+  "check_points": [
+    "counsel と council を区別できるか",
+    "counsel A against doing の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "語法 counsel A to do / against doing と council との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4915
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "prosecutor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈprɑːsɪkjuːtər/",
+  "core_image": {
+    "text": "国の側から、罪を最後まで追いつめる人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"96\" y2=\"68\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"166\" y2=\"90\"/><line x1=\"180\" y1=\"74\" x2=\"194\" y2=\"90\"/><line x1=\"100\" y1=\"68\" x2=\"156\" y2=\"68\"/><polyline points=\"149,64.2 156,68 149,71.8\"/></g><text x=\"56\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">検察官</text><text x=\"128\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">起訴する</text></svg>"
+  },
+  "etymology": "prosecute(最後まで追う → 起訴する)← pro-(前へ)+ sequi(ついて行く)→ 罪を前へ前へと追いつめていく人 → 検察官 → follow・sequence と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a lawyer who represents the state or government in a court case and tries to prove that a person is guilty of a crime."
+    }
+  ],
+  "cautions": [
+    "刑事裁判で国の側に立ち、被告人の罪を証明しようとする人(検察官)",
+    "defense lawyer / attorney=被告人を守る弁護人。prosecutor は「責める側」",
+    "plaintiff=民事で自分から訴える人(原告)。prosecutor は国の代わりに起訴する人",
+    "動詞 prosecute(起訴する)、名詞 prosecution(起訴・検察側)"
+  ],
+  "patterns": [
+    {
+      "form": "the prosecutor",
+      "meaning": "検察官"
+    },
+    {
+      "form": "public prosecutor",
+      "meaning": "検察官(英)"
+    },
+    {
+      "form": "prosecute A for B",
+      "meaning": "BのことでAを起訴する"
+    },
+    {
+      "form": "the prosecution",
+      "meaning": "検察側"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The prosecutor argued that the man was guilty.",
+      "ja": "検察官はその男は有罪だと主張した。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "The prosecutor presented new evidence to the jury.",
+      "ja": "検察官は陪審に新しい証拠を示した。"
+    },
+    {
+      "source": "original",
+      "label": "求刑",
+      "en": "The prosecutor asked for a ten-year sentence.",
+      "ja": "検察官は懲役10年を求刑した。"
+    },
+    {
+      "source": "original",
+      "label": "prosecute",
+      "en": "The prosecutor decided to prosecute him for drunk driving.",
+      "ja": "検察官は彼を飲酒運転で起訴することにした。"
+    },
+    {
+      "source": "original",
+      "label": "対立",
+      "en": "The prosecutor and the defense lawyer disagreed about the facts.",
+      "ja": "検察官と弁護人は事実をめぐって対立した。"
+    },
+    {
+      "source": "original",
+      "label": "決定",
+      "en": "The prosecutor decided not to bring charges.",
+      "ja": "検察官は起訴しないことを決めた。"
+    }
+  ],
+  "check_points": [
+    "prosecutor と defense lawyer はどちらが「責める側」か",
+    "plaintiff とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・社会問題の長文で出る。prosecute(起訴する)の名詞形として問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4913
+    }
+  ]
+}

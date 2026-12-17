@@ -1,0 +1,94 @@
+{
+  "word": "occupant",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɑːkjəpənt/",
+  "core_image": {
+    "text": "いまその場所・席を占めている人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"30\" width=\"120\" height=\"110\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"104\" y2=\"88\"/><line x1=\"120\" y1=\"74\" x2=\"136\" y2=\"88\"/></g><text x=\"120\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">その中にいる人</text></svg>"
+  },
+  "etymology": "occupy(つかんで場所を埋める)← ob-(上に)+ capere(つかむ)→ 場所をつかんでそこにいる → -ant(〜する人)→ いま家・部屋・車・席にいる人(住人・乗っている人)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who lives in a house or room, or who is in a vehicle, seat, or place at a particular time."
+    }
+  ],
+  "cautions": [
+    "「いまそこにいる」に重心:建物の住人だけでなく、車の乗員・席の人・役職についている人にも",
+    "resident=そこに住みつく人。occupant=その時点でそこを占めている人(短期でもよい)",
+    "tenant=借りて家賃を払う人。occupant は持ち家か借家かを問わない",
+    "動詞 occupy・名詞 occupation(占領・職業)と同じ家族"
+  ],
+  "patterns": [
+    {
+      "form": "the occupant(s) of A",
+      "meaning": "Aにいる人・Aの住人"
+    },
+    {
+      "form": "the occupants of the car",
+      "meaning": "車の乗員"
+    },
+    {
+      "form": "previous occupant",
+      "meaning": "前の住人"
+    },
+    {
+      "form": "occupancy",
+      "meaning": "使用・入居(率)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "住人",
+      "en": "The occupants of the building were asked to leave because of the fire.",
+      "ja": "火事のため建物の住人は避難を求められた。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "None of the occupants of the car were injured.",
+      "ja": "車に乗っていた人は誰もけがをしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "前の",
+      "en": "The previous occupant left some old furniture behind.",
+      "ja": "前の住人が古い家具をいくつか残していった。"
+    },
+    {
+      "source": "original",
+      "label": "席",
+      "en": "The occupant of the seat next to me was asleep.",
+      "ja": "私の隣の席の人は眠っていた。"
+    },
+    {
+      "source": "original",
+      "label": "役職",
+      "en": "The current occupant of the White House is facing criticism.",
+      "ja": "現在のホワイトハウスの主(大統領)は批判にさらされている。"
+    },
+    {
+      "source": "original",
+      "label": "手紙",
+      "en": "The letter was addressed simply to \"The Occupant.\"",
+      "ja": "その手紙のあて名は「居住者様」とだけ書かれていた。"
+    }
+  ],
+  "check_points": [
+    "occupant と resident のちがいを言えるか",
+    "「車の乗員」を英語で言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース英語・長文で「住人・乗員」の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4910
+    }
+  ]
+}

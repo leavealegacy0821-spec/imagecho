@@ -1,0 +1,98 @@
+{
+  "word": "tenant",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtenənt/",
+  "core_image": {
+    "text": "人の家を借りて住み、家賃を払う人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 40,70 90,36 140,70 140,140\"/><rect x=\"74\" y=\"104\" width=\"22\" height=\"36\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"172\" y2=\"86\"/><rect x=\"156\" y=\"84\" width=\"16\" height=\"10\"/><line x1=\"168\" y1=\"100\" x2=\"146\" y2=\"100\"/><polyline points=\"153,103.8 146,100 153,96.2\"/></g><text x=\"188\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">家賃</text><text x=\"90\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">借りた家</text></svg>"
+  },
+  "etymology": "古フランス語 tenant(持っている人)← ラテン語 tenere(保つ・持つ)→ 他人の物を一定期間「持たせてもらう」人 → 借りて住む人(借家人・テナント)→ 店のテナントも同じ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who pays rent to use a house, room, office, or land that belongs to someone else."
+    }
+  ],
+  "cautions": [
+    "「借りて使う側」:tenant=借家人 ⇔ landlord=貸す側(大家)",
+    "住宅だけでなく、ビルの店・会社・土地を借りる者にも使う(The building has ten tenants.)",
+    "resident=そこに住む人(持ち家でも借家でもよい)。tenant は「借りて家賃を払う」点に重心",
+    "語源 ten-(持つ)は contain・maintain・obtain と同じ"
+  ],
+  "patterns": [
+    {
+      "form": "a tenant of A",
+      "meaning": "Aの借り主"
+    },
+    {
+      "form": "evict a tenant",
+      "meaning": "借家人を追い出す"
+    },
+    {
+      "form": "tenant farmer",
+      "meaning": "小作人"
+    },
+    {
+      "form": "tenancy",
+      "meaning": "借りている期間・借家権"
+    },
+    {
+      "form": "landlord and tenant",
+      "meaning": "大家と借家人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "借家人",
+      "en": "The tenant pays rent to the landlord on the first day of every month.",
+      "ja": "借家人は毎月1日に家主へ家賃を払う。"
+    },
+    {
+      "source": "original",
+      "label": "店",
+      "en": "The new shopping mall is still looking for tenants.",
+      "ja": "新しいショッピングモールはまだテナントを探している。"
+    },
+    {
+      "source": "original",
+      "label": "evict",
+      "en": "The landlord tried to evict the tenants for not paying rent.",
+      "ja": "家主は家賃を払わない借家人を追い出そうとした。"
+    },
+    {
+      "source": "original",
+      "label": "権利",
+      "en": "Tenants have the right to ask for repairs.",
+      "ja": "借家人には修理を求める権利がある。"
+    },
+    {
+      "source": "original",
+      "label": "前の",
+      "en": "The previous tenant left the apartment very clean.",
+      "ja": "前の借り主は部屋をとてもきれいにして出ていった。"
+    },
+    {
+      "source": "original",
+      "label": "tenancy",
+      "en": "The new tenant signed a one-year tenancy agreement.",
+      "ja": "新しい借り主は1年間の賃貸契約に署名した。"
+    }
+  ],
+  "check_points": [
+    "tenant と landlord はどちらが家賃を払う側か",
+    "resident とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の住宅・都市問題で出る。landlord との対で意味を問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4908
+    }
+  ]
+}

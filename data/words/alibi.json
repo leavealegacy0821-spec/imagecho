@@ -1,0 +1,98 @@
+{
+  "word": "alibi",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæləbaɪ/",
+  "core_image": {
+    "text": "そのとき「別の場所にいた」という証明",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"70\" width=\"70\" height=\"70\"/><polyline points=\"20,70 55,46 90,70\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"154\" y2=\"88\"/><line x1=\"170\" y1=\"74\" x2=\"186\" y2=\"88\"/><line x1=\"150\" y1=\"40\" x2=\"100\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"107.9,61 100,60 105.1,53.8\"/></g><text x=\"54\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">現場</text><text x=\"184\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここにいた</text></svg>"
+  },
+  "etymology": "ラテン語 alibi(どこかほかの場所で)← alius(ほかの)+ ibi(そこで)→ 事件のとき別の場所にいた → 現場不在証明 →(くだけて)言いわけ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "proof that someone was in another place when a crime happened; (informal) an excuse."
+    }
+  ],
+  "cautions": [
+    "もとは「別の場所に」という意味。have an alibi=アリバイがある",
+    "alibi for A:A(事件・時刻)のアリバイ(an alibi for the night of the murder)",
+    "くだけて「言いわけ」の意味にも(excuse に近い)",
+    "excuse=遅刻・失敗などの言いわけ全般。alibi は本来「事件のとき別の場所にいた」という具体的な証明"
+  ],
+  "patterns": [
+    {
+      "form": "have an alibi",
+      "meaning": "アリバイがある"
+    },
+    {
+      "form": "an alibi for A",
+      "meaning": "Aのアリバイ"
+    },
+    {
+      "form": "a solid / perfect alibi",
+      "meaning": "崩れないアリバイ"
+    },
+    {
+      "form": "break an alibi",
+      "meaning": "アリバイを崩す"
+    },
+    {
+      "form": "provide an alibi",
+      "meaning": "アリバイを証言する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "証明",
+      "en": "The suspect had an alibi: he was at a concert that night.",
+      "ja": "容疑者にはアリバイがあった。その夜はコンサートにいたのだ。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "She has no alibi for the time of the robbery.",
+      "ja": "彼女には強盗があった時刻のアリバイがない。"
+    },
+    {
+      "source": "original",
+      "label": "崩す",
+      "en": "The detective finally broke his alibi.",
+      "ja": "刑事はついに彼のアリバイを崩した。"
+    },
+    {
+      "source": "original",
+      "label": "証言",
+      "en": "His wife provided an alibi for him.",
+      "ja": "彼の妻が彼のアリバイを証言した。"
+    },
+    {
+      "source": "original",
+      "label": "完ぺき",
+      "en": "The killer seemed to have a perfect alibi.",
+      "ja": "殺人犯には完ぺきなアリバイがあるように見えた。"
+    },
+    {
+      "source": "original",
+      "label": "言いわけ",
+      "en": "\"I was busy\" is not a good enough alibi for missing the meeting.",
+      "ja": "「忙しかった」は会議を休む言いわけとして十分ではない。"
+    }
+  ],
+  "check_points": [
+    "alibi の元の意味「別の場所で」を言えるか",
+    "くだけた意味(言いわけ)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "推理・事件の長文で出る。語源 alius(ほかの)は alien・alter と関連づけて覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4917
+    }
+  ]
+}

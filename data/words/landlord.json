@@ -1,0 +1,94 @@
+{
+  "word": "landlord",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlændlɔːrd/",
+  "core_image": {
+    "text": "自分の家や土地を貸して、家賃をもらう人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"100,140 100,70 150,36 200,70 200,140\"/><rect x=\"138\" y=\"104\" width=\"22\" height=\"36\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"70\" y2=\"86\"/><line x1=\"70\" y1=\"86\" x2=\"70\" y2=\"96\"/><circle cx=\"70\" cy=\"80\" r=\"4\"/><line x1=\"76\" y1=\"96\" x2=\"96\" y2=\"96\"/><polyline points=\"89,92.2 96,96 89,99.8\"/></g><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">貸す家</text><text x=\"46\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大家</text></svg>"
+  },
+  "etymology": "land(土地)+ lord(主人・領主)→ 土地の主人 → 土地や家を持ち、人に貸して家賃をとる人 → 大家・家主/(英)宿屋・パブの主人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or company that owns a house, room, or building and rents it to people."
+    }
+  ],
+  "cautions": [
+    "「貸す側」:landlord ⇔ tenant(借りる側)。女性は landlady とも言うが、今は landlord で男女どちらにも使う",
+    "lord が入っても貴族の意味ではない。「家主」の意味でふつうに使う",
+    "owner=持ち主(貸すかどうかは問わない)。landlord は「貸して家賃をもらう」持ち主",
+    "(英)パブや宿屋の主人の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "a landlord",
+      "meaning": "家主・大家"
+    },
+    {
+      "form": "pay rent to the landlord",
+      "meaning": "家主に家賃を払う"
+    },
+    {
+      "form": "the landlord raises the rent",
+      "meaning": "家主が家賃を上げる"
+    },
+    {
+      "form": "absentee landlord",
+      "meaning": "不在地主(遠くに住む家主)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大家",
+      "en": "Our landlord lives in the apartment downstairs.",
+      "ja": "うちの大家さんは下の階の部屋に住んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "家賃",
+      "en": "The landlord raised the rent by ten percent.",
+      "ja": "家主は家賃を10%上げた。"
+    },
+    {
+      "source": "original",
+      "label": "修理",
+      "en": "I called the landlord because the heater was broken.",
+      "ja": "暖房が壊れていたので家主に電話した。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The landlord of this office building is a large company.",
+      "ja": "このオフィスビルの貸し主は大企業だ。"
+    },
+    {
+      "source": "original",
+      "label": "関係",
+      "en": "A good relationship between landlord and tenant is important.",
+      "ja": "家主と借家人のよい関係は大切だ。"
+    },
+    {
+      "source": "original",
+      "label": "パブ",
+      "en": "The landlord of the pub greeted us warmly.",
+      "ja": "パブの主人が私たちを温かく迎えてくれた。"
+    }
+  ],
+  "check_points": [
+    "landlord は貸す側か借りる側か",
+    "owner とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話文・長文で「大家」の意味。tenant との対が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4909
+    }
+  ]
+}

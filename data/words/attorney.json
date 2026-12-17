@@ -1,0 +1,98 @@
+{
+  "word": "attorney",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈtɜːrni/",
+  "core_image": {
+    "text": "本人の代わりに、法の手続きをしてくれる人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"150\" y2=\"84\"/><rect x=\"134\" y=\"80\" width=\"16\" height=\"20\"/><line x1=\"90\" y1=\"60\" x2=\"150\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"143,56.2 150,60 143,63.8\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">代わりに動く</text></svg>"
+  },
+  "etymology": "古フランス語 atorner(〜に割り当てる)← a-(〜へ)+ torner(向ける)→ 仕事を「向けて任された」人 → 本人の代わりに動く代理人 → (米)弁護士/power of attorney(委任状)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "(especially US) a lawyer; a person who is legally allowed to act for another person in business or legal matters."
+    }
+  ],
+  "cautions": [
+    "(米)ふつうの「弁護士」は attorney。lawyer はより広い言い方",
+    "核は「代理人」:power of attorney=代理権・委任状",
+    "the Attorney General=(米)司法長官 /(英)法務長官",
+    "prosecutor=国の側で起訴する人。district attorney(米)は地方検事なので、attorney が「責める側」になることもある"
+  ],
+  "patterns": [
+    {
+      "form": "an attorney",
+      "meaning": "(米)弁護士"
+    },
+    {
+      "form": "defense attorney",
+      "meaning": "被告人の弁護人"
+    },
+    {
+      "form": "district attorney",
+      "meaning": "(米)地方検事"
+    },
+    {
+      "form": "power of attorney",
+      "meaning": "委任状・代理権"
+    },
+    {
+      "form": "Attorney General",
+      "meaning": "司法長官"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "弁護士",
+      "en": "You should talk to an attorney before you sign the contract.",
+      "ja": "契約書に署名する前に弁護士に相談するべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "弁護",
+      "en": "His defense attorney said he was innocent.",
+      "ja": "彼の弁護人は彼は無実だと述べた。"
+    },
+    {
+      "source": "original",
+      "label": "検事",
+      "en": "The district attorney charged him with fraud.",
+      "ja": "地方検事は彼を詐欺罪で起訴した。"
+    },
+    {
+      "source": "original",
+      "label": "代理",
+      "en": "She gave her son power of attorney to manage her money.",
+      "ja": "彼女は息子に自分のお金を管理する代理権を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "司法長官",
+      "en": "The Attorney General announced a new investigation.",
+      "ja": "司法長官は新たな捜査を発表した。"
+    },
+    {
+      "source": "original",
+      "label": "lawyer",
+      "en": "In America, lawyers are often called attorneys.",
+      "ja": "アメリカでは弁護士はよく attorney と呼ばれる。"
+    }
+  ],
+  "check_points": [
+    "attorney の核の意味「代理人」を言えるか",
+    "power of attorney の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "アメリカの話題の長文で「弁護士」の意味。lawyer への言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4914
+    }
+  ]
+}
