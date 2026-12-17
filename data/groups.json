@@ -3697,14 +3697,16 @@
     },
     {
       "title": "使い分け:出来事・災害",
-      "note": "event=外へ出てきた目立つ出来事・行事 ／ incident=ふと落ちてきたひとつの事件 ／ accident=思いがけずふりかかった事故(by accident=偶然) ／ disaster=大きな被害の出る災害 ／ catastrophe=すべてがひっくり返る大惨事 ／ calamity=突然上からふりかかる大きな不幸(disaster より硬い)",
+      "note": "event=外へ出てきた目立つ出来事・行事 ／ incident=ふと落ちてきたひとつの事件 ／ accident=思いがけずふりかかった事故(by accident=偶然) ／ disaster=大きな被害の出る災害 ／ catastrophe=すべてがひっくり返る大惨事 ／ calamity=突然上からふりかかる大きな不幸(disaster より硬い) ／ mishap=運が少し悪い方に転んだちょっとした事故(without mishap=無事に) ／ misfortune=運が悪い方へ回ってくる人生の不運・不幸(have the misfortune to do)",
       "words": [
         "event",
         "incident",
         "accident",
         "disaster",
         "catastrophe",
-        "calamity"
+        "calamity",
+        "mishap",
+        "misfortune"
       ]
     },
     {
@@ -5402,7 +5404,7 @@
     },
     {
       "title": "使い分け:勝ち負け・競争",
-      "note": "win=勝つ ／ victory=相手に打ち勝つ勝利 ／ triumph=喜びにわきかえる大勝利・大成功 ／ success=うまくいく成功(successful ／ successive) ／ champion=勝ちぬいた優勝者 ／ defeat=打ちくずして負かす・敗北 ／ beat=負かす ／ loss=もっていたものをなくすこと・損失・負け ／ failure=ねらいからはずれる失敗 ／ competition=同じものを求めてきそい合う競争・大会 ／ contest=どちらが上かを争うコンテスト ／ rival=同じ川をはさんできそう好敵手 ／ vanquish=完全に打ち負かして足もとにひれ伏させる(defeat より強い) ／ overpower=力の差で上からぐっと押さえこむ(取り押さえる・においに参る) ／ subjugate=征服した後、くびきの下に押さえつけて従わせつづける",
+      "note": "win=勝つ ／ victory=相手に打ち勝つ勝利 ／ triumph=喜びにわきかえる大勝利・大成功 ／ success=うまくいく成功(successful ／ successive) ／ champion=勝ちぬいた優勝者 ／ defeat=打ちくずして負かす・敗北 ／ beat=負かす ／ loss=もっていたものをなくすこと・損失・負け ／ failure=ねらいからはずれる失敗 ／ competition=同じものを求めてきそい合う競争・大会 ／ contest=どちらが上かを争うコンテスト ／ rival=同じ川をはさんできそう好敵手 ／ vanquish=完全に打ち負かして足もとにひれ伏させる(defeat より強い) ／ overpower=力の差で上からぐっと押さえこむ(取り押さえる・においに参る) ／ subjugate=征服した後、くびきの下に押さえつけて従わせつづける ／ debacle=せき止めていた氷が一気に崩れるような総崩れ・大敗 ／ fiasco=期待されていたのにぶざまに終わる笑いものの大失敗",
       "words": [
         "victory",
         "triumph",
@@ -5416,7 +5418,9 @@
         "rival",
         "vanquish",
         "overpower",
-        "subjugate"
+        "subjugate",
+        "debacle",
+        "fiasco"
       ]
     },
     {
@@ -5857,7 +5861,7 @@
     },
     {
       "title": "使い分け:有名・評判",
-      "note": "famous=多くの人に名前を知られている(for 理由 ／ as 立場) ／ renowned=すぐれた業績で名が広く聞こえている ／ eminent=その分野でひときわぬきん出た(imminent=差し迫った) ／ distinguished=ほかと区別されるほどすぐれて立派 ／ prominent=ぐっと突き出て目立つ・重要な ／ notorious=悪いことで名が知れわたった ／ infamous=ひどい悪事で名が残る(有名でない、ではない) ／ fame=名前が広く知られること(名声) ／ reputation=まわりが下すよい悪いの評判 ／ anonymous=名前がそもそも伏せられている(匿名の) ／ preeminent=名高い人たちの中でもさらに頭ひとつ上に突き出る",
+      "note": "famous=多くの人に名前を知られている(for 理由 ／ as 立場) ／ renowned=すぐれた業績で名が広く聞こえている ／ eminent=その分野でひときわぬきん出た(imminent=差し迫った) ／ distinguished=ほかと区別されるほどすぐれて立派 ／ prominent=ぐっと突き出て目立つ・重要な ／ notorious=悪いことで名が知れわたった ／ infamous=ひどい悪事で名が残る(有名でない、ではない) ／ fame=名前が広く知られること(名声) ／ reputation=まわりが下すよい悪いの評判 ／ anonymous=名前がそもそも伏せられている(匿名の) ／ preeminent=名高い人たちの中でもさらに頭ひとつ上に突き出る ／ renown=すぐれた業績で何度も呼ばれ広く響く名(よい意味だけ) ／ prestige=思わず見上げてしまう格の高さ(学校・職業・ブランドにも・prestigious) ／ notoriety=悪いことで知れわたってしまった名(notorious の名詞) ／ infamy=よい名を失って残る重い悪名(live in infamy)",
       "words": [
         "famous",
         "renowned",
@@ -5869,7 +5873,11 @@
         "fame",
         "reputation",
         "anonymous",
-        "preeminent"
+        "preeminent",
+        "renown",
+        "prestige",
+        "notoriety",
+        "infamy"
       ]
     },
     {
@@ -7131,12 +7139,14 @@
     },
     {
       "title": "使い分け:恥・不名誉",
-      "note": "shame=悪いことをしたと心で恥じる気持ち ／ embarrassment=人前で道をふさがれたような気まずさ(悪くなくても・to my embarrassment) ／ humiliation=人前で地面まで押し下げられる屈辱(自分から低くなる humility と逆) ／ disgrace=みんなの好意を失って名前に泥がつく不名誉(in disgrace・a disgrace to A)",
+      "note": "shame=悪いことをしたと心で恥じる気持ち ／ embarrassment=人前で道をふさがれたような気まずさ(悪くなくても・to my embarrassment) ／ humiliation=人前で地面まで押し下げられる屈辱(自分から低くなる humility と逆) ／ disgrace=みんなの好意を失って名前に泥がつく不名誉(in disgrace・a disgrace to A) ／ ignominy=名を消されて人前でさらされる公の恥(ignominious defeat) ／ stigma=本人に責任がなくても社会から押される消えない焼き印(偏見・the stigma attached to A)",
       "words": [
         "shame",
         "embarrassment",
         "humiliation",
-        "disgrace"
+        "disgrace",
+        "ignominy",
+        "stigma"
       ]
     },
     {
