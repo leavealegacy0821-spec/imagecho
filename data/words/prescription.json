@@ -1,0 +1,106 @@
+{
+  "word": "prescription",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/prɪˈskrɪpʃən/",
+  "core_image": {
+    "text": "医師が前もって書いて渡す、薬の指示書",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"104\" y2=\"80\"/><line x1=\"60\" y1=\"74\" x2=\"44\" y2=\"96\"/><rect x=\"106\" y=\"54\" width=\"40\" height=\"50\"/><line x1=\"112\" y1=\"66\" x2=\"140\" y2=\"66\"/><line x1=\"112\" y1=\"76\" x2=\"140\" y2=\"76\"/><line x1=\"112\" y1=\"86\" x2=\"132\" y2=\"86\"/><line x1=\"152\" y1=\"80\" x2=\"186\" y2=\"80\"/><polyline points=\"179,76.2 186,80 179,83.8\"/><rect x=\"192\" y=\"68\" width=\"20\" height=\"30\"/></g><text x=\"126\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">処方せん</text><text x=\"202\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">薬</text></svg>"
+  },
+  "etymology": "pre(前もって)+ scribere(書く。describe, subscribe と同じ根)→ 前もって書いておくこと → 処方(せん)→ (広く)指図・解決策",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a piece of paper on which a doctor writes what medicine you need."
+    },
+    {
+      "pos": "名詞",
+      "text": "a medicine that a doctor has ordered for you."
+    },
+    {
+      "pos": "名詞",
+      "text": "a suggestion or plan for solving a problem."
+    }
+  ],
+  "cautions": [
+    "動詞は prescribe(処方する/規定する):prescribe A for B(BにAを処方する)",
+    "for を使う:a prescription for painkillers(痛み止めの処方せん)",
+    "on prescription / by prescription(処方せんで)/ over the counter(処方せんなしで薬局で)と対で",
+    "比ゆで「解決策」:a prescription for economic recovery(経済回復の処方せん)"
+  ],
+  "patterns": [
+    {
+      "form": "write a prescription (for A)",
+      "meaning": "(Aの)処方せんを書く"
+    },
+    {
+      "form": "a prescription for A",
+      "meaning": "Aの処方せん"
+    },
+    {
+      "form": "on prescription",
+      "meaning": "処方せんで"
+    },
+    {
+      "form": "prescription drugs",
+      "meaning": "処方薬"
+    },
+    {
+      "form": "prescribe A for B",
+      "meaning": "BにAを処方する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "処方せん",
+      "en": "The doctor wrote me a prescription for antibiotics.",
+      "ja": "医師は私に抗生物質の処方せんを書いてくれた。"
+    },
+    {
+      "source": "original",
+      "label": "薬局",
+      "en": "Take this prescription to the pharmacy downstairs.",
+      "ja": "この処方せんを下の薬局に持っていってください。"
+    },
+    {
+      "source": "original",
+      "label": "on prescription",
+      "en": "This medicine is only available on prescription.",
+      "ja": "この薬は処方せんでしか手に入らない。"
+    },
+    {
+      "source": "original",
+      "label": "処方薬",
+      "en": "Prescription drugs should never be shared with others.",
+      "ja": "処方薬は決して他人と分けてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "prescribe",
+      "en": "The doctor prescribed sleeping pills for her insomnia.",
+      "ja": "医師は彼女の不眠に睡眠薬を処方した。"
+    },
+    {
+      "source": "original",
+      "label": "解決策",
+      "en": "There is no simple prescription for ending poverty.",
+      "ja": "貧困をなくす簡単な処方せんはない。"
+    }
+  ],
+  "check_points": [
+    "prescription の動詞",
+    "prescription の比ゆの意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療の長文と会話で出る。prescribe との品詞と、on prescription の形が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4996
+    }
+  ]
+}

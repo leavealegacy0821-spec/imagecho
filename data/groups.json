@@ -3772,7 +3772,7 @@
     },
     {
       "title": "使い分け:病気・症状",
-      "note": "health=体と心がまるごと無事な状態 ／ illness=調子が悪く病気でいる状態・期間 ／ disease=名前・原因のある特定の病気 ／ symptom=病気といっしょに表に出るしるし ／ fever=体が燃えるように熱い ／ ache=じわじわ続くにぶい痛み ／ pain=痛み(広い) ／ injury=事故などで体を痛めたけが(be injured) ／ ailment=体のどこかが長く・軽く具合が悪い(軽い不調・持病) ／ malady=体や社会に巣くうたちの悪い病(文語・社会の病の比喩) ／ inflame=中に火をつけて燃え上がらせる(炎症・対立をあおる) ／ numb=感覚のスイッチが切れて何も感じない ／ sore=こすれてひりひり痛む(ache は中からうずく) ／ syndrome=いくつもの症状がいっしょに走ってそろって出る(symptom はその1つ1つ) ／ disorder=きちんとした並び・働きがくずれた状態(心身の障害・混乱。disease は原因のある病気)",
+      "note": "health=体と心がまるごと無事な状態 ／ illness=調子が悪く病気でいる状態・期間 ／ disease=名前・原因のある特定の病気 ／ symptom=病気といっしょに表に出るしるし ／ fever=体が燃えるように熱い ／ ache=じわじわ続くにぶい痛み ／ pain=痛み(広い) ／ injury=事故などで体を痛めたけが(be injured) ／ ailment=体のどこかが長く・軽く具合が悪い(軽い不調・持病) ／ malady=体や社会に巣くうたちの悪い病(文語・社会の病の比喩) ／ inflame=中に火をつけて燃え上がらせる(炎症・対立をあおる) ／ numb=感覚のスイッチが切れて何も感じない ／ sore=こすれてひりひり痛む(ache は中からうずく) ／ syndrome=いくつもの症状がいっしょに走ってそろって出る(symptom はその1つ1つ) ／ disorder=きちんとした並び・働きがくずれた状態(心身の障害・混乱。disease は原因のある病気) ／ itch=肌がむずむずしてかきたくなる(かく動作は scratch) ／ blister=こすれ・やけどで皮の下に水がたまったふくらみ ／ dizzy=頭がぐるぐる回ってふらつく(気を失う手前) ／ nausea=胃がむかむかして吐きそうな気分 ／ insomnia=夜になっても目がさえて眠れない状態が続く ／ allergy=ふつうの物にまで体が過剰に反応する(allergy to A)",
       "words": [
         "health",
         "illness",
@@ -3788,12 +3788,18 @@
         "numb",
         "sore",
         "syndrome",
-        "disorder"
+        "disorder",
+        "itch",
+        "blister",
+        "dizzy",
+        "nausea",
+        "insomnia",
+        "allergy"
       ]
     },
     {
       "title": "使い分け:医療・感染症(長文の用語)",
-      "note": "quarantine=うつらないよう囲いの中にしばらく離しておく(由来は40日) ／ surgery=手で体を開いて中から治す(外科・手術) ／ transplant=根ごと別の場所へ植えかえて生かす(移植) ／ dose=1回に与えるぶんだけはかった量 ／ vaccine=かかる前に弱い病原体で守りを覚えさせる ／ antibiotic=入りこんだ細菌をやっつける薬(ウイルスには効かない) ／ infect=病原体が中に入りこんで相手を染める(動き) ／ contagious=触れ合うだけで人から人へうつりやすい(性質) ／ epidemic=ひとつの地域の人々にいっせいに広がる ／ pandemic=世界じゅうのすべての人々に広がる ／ infectious=病原体が入りこんで次々うつる(感染症 an infectious disease。contagious より広い) ／ pathogen=体に入って病気を生むもと(病原体。virus・bacteria の総称) ／ benign=おだやかで広がらない(良性) ／ malignant=まわりへしみ出して広がる(悪性) ／ immunize=盾を持たせて病気をはね返させる(免疫がつく結果) ／ inoculate=小さな芽を植えつけて本番に強くする(接種のやり方) ／ outbreak=閉じこめていたものが急に外へ破れ出る(発生・勃発の瞬間) ／ endemic=その土地の人々の中に根づいて居つく(epidemic は一時どっと広がる) ／ immunity=害や負担をはね返して受けずにすむ(免疫・免除) ／ antibody=入ってきた敵にくっついて止める体の中の兵(antibiotic は外から飲む薬) ／ bacteria=ひとつの細胞で分かれて増える生き物(抗生物質が効く) ／ virus=他の細胞にもぐりこんで自分を写させて増える粒(抗生物質は効かない) ／ germ=病気を育てる小さな芽(日常語のばい菌) ／ microbe=顕微鏡でしか見えない小さな命(よいものも含む中立の総称)",
+      "note": "quarantine=うつらないよう囲いの中にしばらく離しておく(由来は40日) ／ surgery=手で体を開いて中から治す(外科・手術) ／ transplant=根ごと別の場所へ植えかえて生かす(移植) ／ dose=1回に与えるぶんだけはかった量 ／ vaccine=かかる前に弱い病原体で守りを覚えさせる ／ antibiotic=入りこんだ細菌をやっつける薬(ウイルスには効かない) ／ infect=病原体が中に入りこんで相手を染める(動き) ／ contagious=触れ合うだけで人から人へうつりやすい(性質) ／ epidemic=ひとつの地域の人々にいっせいに広がる ／ pandemic=世界じゅうのすべての人々に広がる ／ infectious=病原体が入りこんで次々うつる(感染症 an infectious disease。contagious より広い) ／ pathogen=体に入って病気を生むもと(病原体。virus・bacteria の総称) ／ benign=おだやかで広がらない(良性) ／ malignant=まわりへしみ出して広がる(悪性) ／ immunize=盾を持たせて病気をはね返させる(免疫がつく結果) ／ inoculate=小さな芽を植えつけて本番に強くする(接種のやり方) ／ outbreak=閉じこめていたものが急に外へ破れ出る(発生・勃発の瞬間) ／ endemic=その土地の人々の中に根づいて居つく(epidemic は一時どっと広がる) ／ immunity=害や負担をはね返して受けずにすむ(免疫・免除) ／ antibody=入ってきた敵にくっついて止める体の中の兵(antibiotic は外から飲む薬) ／ bacteria=ひとつの細胞で分かれて増える生き物(抗生物質が効く) ／ virus=他の細胞にもぐりこんで自分を写させて増える粒(抗生物質は効かない) ／ germ=病気を育てる小さな芽(日常語のばい菌) ／ microbe=顕微鏡でしか見えない小さな命(よいものも含む中立の総称) ／ hygiene=清潔を保って病気をふせぐ習慣(設備は sanitation) ／ addiction=やめたくてもやめられない依存(addicted to doing) ／ prescription=医師が前もって書いて渡す薬の指示書 ／ stimulant=体や心をつついてしゃきっとさせる物(反対は sedative)",
       "words": [
         "quarantine",
         "surgery",
@@ -3818,7 +3824,11 @@
         "bacteria",
         "virus",
         "germ",
-        "microbe"
+        "microbe",
+        "hygiene",
+        "addiction",
+        "prescription",
+        "stimulant"
       ]
     },
     {
