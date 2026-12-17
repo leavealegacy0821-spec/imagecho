@@ -1,0 +1,89 @@
+{
+  "word": "incapacitate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌɪnkəˈpæsɪteɪt/",
+  "core_image": {
+    "text": "力を取り上げて、何もできなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"128\" r=\"10\"/><line x1=\"70\" y1=\"130\" x2=\"124\" y2=\"130\"/><line x1=\"124\" y1=\"130\" x2=\"158\" y2=\"126\"/><line x1=\"124\" y1=\"130\" x2=\"158\" y2=\"136\"/><line x1=\"176\" y1=\"138\" x2=\"206\" y2=\"128\"/></g><text x=\"120\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">力を取り上げる</text><text x=\"120\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">何もできない</text></svg>"
+  },
+  "etymology": "in(〜でない)+ capacity(能力・できる力)+ -ate(〜にする)→ 能力がない状態にする → (病気・けがで)働けなくする → (法律で)資格を奪う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make someone unable to work, move or live normally, for example because of illness or injury."
+    }
+  ],
+  "cautions": [
+    "capacity(能力)から:「できる力」をなくさせる。be incapacitated by illness(病気で働けなくなる)の受け身が多い",
+    "disable はけがや障害を「負わせる」、incapacitate は一時的なことも多く「何もできない状態」に重点",
+    "「殺す」までいかず、相手を戦えなくする場面(警察・軍事)でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "be incapacitated by ~",
+      "meaning": "〜で何もできなくなる"
+    },
+    {
+      "form": "temporarily incapacitate",
+      "meaning": "一時的に動けなくする"
+    },
+    {
+      "form": "an incapacitating illness",
+      "meaning": "何もできなくなる病気"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "She was incapacitated by a severe flu for a week.",
+      "ja": "彼女はひどいインフルエンザで1週間何もできなかった。"
+    },
+    {
+      "source": "original",
+      "label": "けが",
+      "en": "A knee injury incapacitated the star player for the rest of the season.",
+      "ja": "ひざのけがでスター選手は残りのシーズン出場できなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "警察",
+      "en": "The spray is designed to incapacitate an attacker without killing him.",
+      "ja": "そのスプレーは攻撃者を殺さずに動けなくするよう作られている。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "If the president is incapacitated, the vice president takes over.",
+      "ja": "大統領が職務を行えなくなれば、副大統領が引き継ぐ。"
+    },
+    {
+      "source": "original",
+      "label": "一時的",
+      "en": "The heat temporarily incapacitated several runners.",
+      "ja": "暑さで数人のランナーが一時的に動けなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Migraines can be incapacitating.",
+      "ja": "偏頭痛は何もできなくなるほどつらいことがある。"
+    }
+  ],
+  "check_points": [
+    "語の中にある名詞",
+    "disable とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "capacity から推測できると強い。受け身 be incapacitated が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5010
+    }
+  ]
+}

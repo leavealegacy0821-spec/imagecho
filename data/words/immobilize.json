@@ -1,0 +1,90 @@
+{
+  "word": "immobilize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪˈmoʊbəlaɪz/",
+  "core_image": {
+    "text": "しっかり固定して、動かせなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"66\" y2=\"100\"/><line x1=\"80\" y1=\"74\" x2=\"94\" y2=\"100\"/><rect x=\"82\" y=\"110\" width=\"16\" height=\"30\"/><line x1=\"82\" y1=\"118\" x2=\"98\" y2=\"118\"/><line x1=\"82\" y1=\"130\" x2=\"98\" y2=\"130\"/></g><text x=\"170\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">固定して</text><text x=\"170\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動かさない</text></svg>"
+  },
+  "etymology": "im(〜でない)+ mobile(動ける)+ -ize(〜にする)→ 動けない状態にする → (けがした部分を)固定する → (人・車・敵を)動けなくする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to prevent someone or something from moving or working normally."
+    }
+  ],
+  "cautions": [
+    "けがの手当てで:immobilize the broken leg(折れた脚を固定する)",
+    "paralyze(内側からしびれる)とちがい、外から押さえたり固めたりして動けなくする",
+    "車・機械にも:immobilize a car(車を動かないようにする)",
+    "形容詞 immobile(動かない)、反対は mobilize(動員する)"
+  ],
+  "patterns": [
+    {
+      "form": "immobilize the injured arm",
+      "meaning": "けがした腕を固定する"
+    },
+    {
+      "form": "be immobilized by ~",
+      "meaning": "〜で動けなくなる"
+    },
+    {
+      "form": "immobilize the enemy",
+      "meaning": "敵を動けなくする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "けが",
+      "en": "The doctor immobilized her wrist with a plaster cast.",
+      "ja": "医者は彼女の手首をギプスで固定した。"
+    },
+    {
+      "source": "original",
+      "label": "動けない",
+      "en": "He was immobilized by a back injury for two weeks.",
+      "ja": "彼は背中のけがで2週間動けなかった。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "The vet used a drug to immobilize the bear.",
+      "ja": "獣医は薬を使ってクマを動けなくした。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "The device immobilizes the car if the wrong key is used.",
+      "ja": "その装置はちがう鍵が使われると車を動かなくする。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The team was immobilized by fear of making mistakes.",
+      "ja": "チームは失敗を恐れて身動きがとれなかった。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "The government mobilized troops instead of keeping them immobile.",
+      "ja": "政府は部隊を動かさずにおく代わりに動員した。"
+    }
+  ],
+  "check_points": [
+    "paralyze とのちがい",
+    "反対の語"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・事故の長文で出る。mobile(動ける)からすぐ意味がわかるようにしておく。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5009
+    }
+  ]
+}

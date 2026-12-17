@@ -1,0 +1,89 @@
+{
+  "word": "enervate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈenərveɪt/",
+  "core_image": {
+    "text": "筋をぬかれたように、気力がぬける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"50\" width=\"100\" height=\"50\"/><rect x=\"160\" y=\"65\" width=\"8\" height=\"20\"/><rect x=\"64\" y=\"54\" width=\"16\" height=\"42\"/><line x1=\"150\" y1=\"124\" x2=\"80\" y2=\"124\" stroke-dasharray=\"5 5\"/><polyline points=\"87,127.8 80,124 87,120.2\"/></g><text x=\"114\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">気力がぬける</text><text x=\"200\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空っぽへ</text></svg>"
+  },
+  "etymology": "e(=ex 外へ)+ nervus(筋・腱)→ 筋をぬき取る → 力をなくさせる → (暑さ・退屈が)気力を奪う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make someone feel tired and weak, without energy."
+    }
+  ],
+  "cautions": [
+    "energize(元気づける)と形が似ているが意味は反対:「元気にする」と誤解しやすい入試の罠",
+    "nerve(神経)から「神経をたかぶらせる」と考えるのもまちがい。「筋をぬく」=気力を奪う",
+    "形容詞 enervating(気力を奪う)、enervated(ぐったりした)。debilitate は体の衰弱、enervate は気力・活力の消耗"
+  ],
+  "patterns": [
+    {
+      "form": "enervating heat",
+      "meaning": "気力を奪う暑さ"
+    },
+    {
+      "form": "feel enervated",
+      "meaning": "ぐったりする"
+    },
+    {
+      "form": "be enervated by ~",
+      "meaning": "〜で気力が失せる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "暑さ",
+      "en": "The enervating heat made it hard to study in the afternoon.",
+      "ja": "気力を奪う暑さで、午後は勉強しにくかった。"
+    },
+    {
+      "source": "original",
+      "label": "疲れ",
+      "en": "She felt enervated after the long, boring meeting.",
+      "ja": "長く退屈な会議のあと、彼女はぐったりした。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The team was enervated by a series of defeats.",
+      "ja": "チームは連敗で気力をなくしていた。"
+    },
+    {
+      "source": "original",
+      "label": "生活",
+      "en": "A life of luxury had enervated the once-brave king.",
+      "ja": "ぜいたくな暮らしが、かつて勇敢だった王を骨抜きにしていた。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "Exercise energizes me, but this weather enervates me.",
+      "ja": "運動は私を元気にするが、この天気は私の気力を奪う。"
+    },
+    {
+      "source": "original",
+      "label": "debilitate との差",
+      "en": "The illness debilitated his body; the boredom enervated his mind.",
+      "ja": "病気は彼の体を衰弱させ、退屈は彼の気力を奪った。"
+    }
+  ],
+  "check_points": [
+    "energize との関係",
+    "enervating heat の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "上位校の語彙問題で「energize と反対」の罠として狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5013
+    }
+  ]
+}
