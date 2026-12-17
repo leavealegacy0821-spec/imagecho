@@ -1,0 +1,88 @@
+{
+  "word": "antidote",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæntidoʊt/",
+  "core_image": {
+    "text": "体に入った毒の働きを打ち消す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"90\" width=\"30\" height=\"50\"/><rect x=\"48\" y=\"78\" width=\"14\" height=\"12\"/><line x1=\"46\" y1=\"104\" x2=\"64\" y2=\"126\"/><line x1=\"64\" y1=\"104\" x2=\"46\" y2=\"126\"/><rect x=\"170\" y=\"90\" width=\"30\" height=\"50\"/><rect x=\"178\" y=\"78\" width=\"14\" height=\"12\"/><line x1=\"185\" y1=\"104\" x2=\"185\" y2=\"126\"/><line x1=\"174\" y1=\"115\" x2=\"196\" y2=\"115\"/><line x1=\"160\" y1=\"110\" x2=\"80\" y2=\"110\"/><polyline points=\"87,113.8 80,110 87,106.2\"/></g><text x=\"56\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">毒</text><text x=\"186\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">解毒剤</text></svg>"
+  },
+  "etymology": "anti(反対に・対抗して)+ dote(与えられたもの。dose=1回分の薬 と同じ根)→ 対抗して与えられる薬 → 解毒剤 → (比ゆ)悪いものを打ち消す手段",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a substance that stops the harmful effects of a poison."
+    },
+    {
+      "pos": "名詞",
+      "text": "something that reduces the bad effects of a situation."
+    }
+  ],
+  "cautions": [
+    "前置詞は to [for]:an antidote to snake venom / an antidote to stress",
+    "比ゆでよく使う:Laughter is the best antidote to stress.(笑いはストレスに一番効く)",
+    "remedy=病気・問題を治す方法。antidote=毒・悪い影響を「打ち消す」もの",
+    "anecdote(逸話)と形が似ているので注意"
+  ],
+  "patterns": [
+    {
+      "form": "an antidote to [for] A",
+      "meaning": "Aの解毒剤・Aを打ち消すもの"
+    },
+    {
+      "form": "give A an antidote",
+      "meaning": "Aに解毒剤を与える"
+    },
+    {
+      "form": "the best antidote to A",
+      "meaning": "Aに一番効くもの"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "解毒剤",
+      "en": "There is no known antidote to this poison.",
+      "ja": "この毒に対する解毒剤は知られていない。"
+    },
+    {
+      "source": "original",
+      "label": "give",
+      "en": "The doctor quickly gave the boy an antidote for the snake bite.",
+      "ja": "医者はヘビにかまれた少年にすぐ解毒剤を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Laughter is the best antidote to stress.",
+      "ja": "笑いはストレスに一番よく効く。"
+    },
+    {
+      "source": "original",
+      "label": "打ち消す",
+      "en": "Reading is a good antidote to spending too much time online.",
+      "ja": "読書はネットに時間を使いすぎることへのよい対策になる。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "Education is often seen as an antidote to prejudice.",
+      "ja": "教育はしばしば偏見をなくす手段とみなされる。"
+    }
+  ],
+  "check_points": [
+    "antidote の後ろにくる前置詞",
+    "antidote と remedy のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "an antidote to A の語法と、比ゆの用法(the best antidote to stress)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4977
+    }
+  ]
+}

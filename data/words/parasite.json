@@ -1,0 +1,92 @@
+{
+  "word": "parasite",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpærəsaɪt/",
+  "core_image": {
+    "text": "ほかの生き物にくっつき、養分を吸って暮らす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"100\" cy=\"96\" rx=\"64\" ry=\"36\"/><circle cx=\"178\" cy=\"80\" r=\"12\"/><line x1=\"166\" y1=\"84\" x2=\"160\" y2=\"88\"/><line x1=\"168\" y1=\"90\" x2=\"162\" y2=\"96\"/><line x1=\"130\" y1=\"90\" x2=\"162\" y2=\"86\"/><polyline points=\"154.6,83.1 162,86 155.5,90.7\"/></g><text x=\"100\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">宿主</text><text x=\"200\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">寄生</text></svg>"
+  },
+  "etymology": "para(〜のそばで)+ sitos(食べ物)→ ほかの者のそばで食べる者 → 寄生生物 → (比ゆ)人にたかって暮らす人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a plant or animal that lives on or in another and takes food from it."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who lives off other people without giving anything back."
+    }
+  ],
+  "cautions": [
+    "寄生される側は host(宿主)。parasite と host の対で長文に出る",
+    "形容詞は parasitic(寄生する):a parasitic disease(寄生虫病)",
+    "symbiosis(共生)はふつう双方が得をする。parasite は相手から取るだけで相手に害を与える",
+    "人に使うと「人にたかる人・やっかい者」という強い悪口"
+  ],
+  "patterns": [
+    {
+      "form": "a parasite on [in] A",
+      "meaning": "Aに寄生する生物"
+    },
+    {
+      "form": "parasite and host",
+      "meaning": "寄生生物と宿主"
+    },
+    {
+      "form": "live as a parasite",
+      "meaning": "寄生して暮らす"
+    },
+    {
+      "form": "be a parasite on society",
+      "meaning": "社会のやっかい者だ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "寄生生物",
+      "en": "Fleas are parasites that live on dogs and cats.",
+      "ja": "ノミは犬や猫に寄生する生き物だ。"
+    },
+    {
+      "source": "original",
+      "label": "host",
+      "en": "A parasite needs a host to provide it with food and shelter.",
+      "ja": "寄生生物には食べ物とすみかを与えてくれる宿主が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "Malaria is caused by a parasite carried by mosquitoes.",
+      "ja": "マラリアは蚊が運ぶ寄生虫によって引き起こされる。"
+    },
+    {
+      "source": "original",
+      "label": "害",
+      "en": "The parasite slowly weakens the tree by taking its nutrients.",
+      "ja": "その寄生生物は木の養分を奪って少しずつ弱らせる。"
+    },
+    {
+      "source": "original",
+      "label": "人(比ゆ)",
+      "en": "He was called a parasite because he lived off his parents and never worked.",
+      "ja": "彼は親のすねをかじって働かなかったので、寄生虫呼ばわりされた。"
+    }
+  ],
+  "check_points": [
+    "parasite に対して寄生される側を表す語",
+    "parasite と symbiosis のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物の長文で host との対で出る。語源 para(そば)+ sitos(食べ物)を問う問題もある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4970
+    }
+  ]
+}

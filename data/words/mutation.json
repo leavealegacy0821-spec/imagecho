@@ -1,0 +1,98 @@
+{
+  "word": "mutation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/mjuːˈteɪʃən/",
+  "core_image": {
+    "text": "設計図の一部がふいに書きかわる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"90\" width=\"30\" height=\"30\"/><rect x=\"60\" y=\"90\" width=\"30\" height=\"30\"/><circle cx=\"115\" cy=\"105\" r=\"15\"/><rect x=\"140\" y=\"90\" width=\"30\" height=\"30\"/><rect x=\"180\" y=\"90\" width=\"30\" height=\"30\"/><line x1=\"115\" y1=\"60\" x2=\"115\" y2=\"84\"/><polyline points=\"118.8,77 115,84 111.2,77\"/></g><text x=\"115\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここだけ変わる</text></svg>"
+  },
+  "etymology": "mut(変わる。mutual, commute と同じ根)+ -ation(こと)→ 変わること → (生物)遺伝子の突然変異 → 形・性質の変化",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a change in the genes of a living thing that can be passed on to its offspring."
+    },
+    {
+      "pos": "名詞",
+      "text": "a change in form or structure."
+    }
+  ],
+  "cautions": [
+    "数えられる名詞:a genetic mutation / mutations in the virus",
+    "動詞は mutate(突然変異する/変化する):The virus mutated quickly.",
+    "evolution(進化)は長い時間をかけた全体の変化。mutation はそのきっかけとなる一つひとつの「書きかわり」",
+    "change より専門的。生物・ウイルスの話によく出る"
+  ],
+  "patterns": [
+    {
+      "form": "a genetic mutation",
+      "meaning": "遺伝子の突然変異"
+    },
+    {
+      "form": "cause a mutation",
+      "meaning": "突然変異を引き起こす"
+    },
+    {
+      "form": "a mutation in A",
+      "meaning": "Aの変異"
+    },
+    {
+      "form": "mutate into A",
+      "meaning": "変異してAになる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "突然変異",
+      "en": "A genetic mutation caused the plant to produce white flowers.",
+      "ja": "遺伝子の突然変異によって、その植物は白い花をつけた。"
+    },
+    {
+      "source": "original",
+      "label": "ウイルス",
+      "en": "Scientists are worried about new mutations in the virus.",
+      "ja": "科学者たちはそのウイルスの新たな変異を心配している。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Exposure to strong radiation can cause mutations.",
+      "ja": "強い放射線を浴びると突然変異が起こることがある。"
+    },
+    {
+      "source": "original",
+      "label": "進化",
+      "en": "Mutations provide the variety that natural selection acts on.",
+      "ja": "突然変異は、自然選択が働く材料となる多様性を生み出す。"
+    },
+    {
+      "source": "original",
+      "label": "mutate",
+      "en": "The bacteria mutated and became resistant to the drug.",
+      "ja": "その細菌は変異して薬が効かなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "変化",
+      "en": "The language has gone through many mutations over the centuries.",
+      "ja": "その言語は何世紀もの間に多くの変化を経てきた。"
+    }
+  ],
+  "check_points": [
+    "mutation の動詞形",
+    "mutation と evolution のちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・医療の長文で出る。mutate / mutation の品詞の書きかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4973
+    }
+  ]
+}

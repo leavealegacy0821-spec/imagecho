@@ -1,0 +1,103 @@
+{
+  "word": "prey",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/preɪ/",
+  "core_image": {
+    "text": "ねらわれて捕まえられ、食われる側",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"160\" cy=\"126\" rx=\"20\" ry=\"12\"/><circle cx=\"182\" cy=\"114\" r=\"7\"/><line x1=\"184\" y1=\"107\" x2=\"188\" y2=\"94\"/><polyline points=\"40,40 60,52 80,40\"/><polyline points=\"70,30 90,42 110,30\"/><line x1=\"96\" y1=\"50\" x2=\"148\" y2=\"108\" stroke-dasharray=\"5 5\"/><polyline points=\"146.2,100.2 148,108 140.5,105.3\"/></g><text x=\"200\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ねらわれる</text><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上から</text></svg>"
+  },
+  "etymology": "ラテン語 praeda(えもの。predator と同じ根)→ 捕まえられて食われる生き物 → (動詞)prey on 〜をえものにする → 〜を食いものにする・(不安が)〜を苦しめる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an animal that is hunted and killed by another animal for food."
+    },
+    {
+      "pos": "動詞",
+      "text": "prey on: to hunt and eat another animal; to harm or cheat weaker people."
+    }
+  ],
+  "cautions": [
+    "名詞は数えられない使い方が多い:catch prey(×a prey / preys)",
+    "動詞は prey on [upon] A の形で使う(A をえものにする/A を食いものにする)",
+    "fall prey to A=A のえじきになる・A にだまされる(病気・詐欺・誘惑にも):fall prey to scams",
+    "pray(祈る)と発音が同じ。つづりで区別する"
+  ],
+  "patterns": [
+    {
+      "form": "prey on A",
+      "meaning": "Aをえものにする・Aを食いものにする"
+    },
+    {
+      "form": "fall prey to A",
+      "meaning": "Aのえじきになる"
+    },
+    {
+      "form": "be easy prey for A",
+      "meaning": "Aにとって格好のえじきだ"
+    },
+    {
+      "form": "hunt for prey",
+      "meaning": "えものを探す"
+    },
+    {
+      "form": "prey on A's mind",
+      "meaning": "Aの心を苦しめる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The eagle circled high above, looking for prey.",
+      "ja": "ワシは空高く旋回しながらえものを探していた。"
+    },
+    {
+      "source": "original",
+      "label": "prey on",
+      "en": "Owls mainly prey on small animals such as mice.",
+      "ja": "フクロウはおもにネズミのような小動物をえものにする。"
+    },
+    {
+      "source": "original",
+      "label": "食いもの",
+      "en": "Some dishonest companies prey on elderly people who live alone.",
+      "ja": "一人暮らしの高齢者を食いものにする不正な会社もある。"
+    },
+    {
+      "source": "original",
+      "label": "fall prey to",
+      "en": "Many tourists fall prey to pickpockets in crowded stations.",
+      "ja": "多くの観光客が混雑した駅でスリの被害にあう。"
+    },
+    {
+      "source": "original",
+      "label": "easy prey",
+      "en": "Young animals that stray from the herd are easy prey for wolves.",
+      "ja": "群れからはぐれた子どもの動物はオオカミにとって格好のえじきだ。"
+    },
+    {
+      "source": "original",
+      "label": "心を苦しめる",
+      "en": "The mistake he had made preyed on his mind for weeks.",
+      "ja": "自分の犯したまちがいが何週間も彼の心を苦しめた。"
+    }
+  ],
+  "check_points": [
+    "prey を動詞で使うときの前置詞",
+    "fall prey to A の意味"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "prey on A / fall prey to A の語法が整序・空所補充で出る。名詞は不可算が基本。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4969
+    }
+  ]
+}
