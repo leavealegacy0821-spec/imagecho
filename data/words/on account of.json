@@ -1,0 +1,89 @@
+{
+  "word": "on account of",
+  "pos": [
+    "群前置詞"
+  ],
+  "ipa": "/ɑːn əˈkaʊnt əv/",
+  "core_image": {
+    "text": "〜という理由の上に立って",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 50 q10 -20 30 -8 q15 -14 30 0 q20 -4 22 12 z\"/><line x1=\"60\" y1=\"62\" x2=\"56\" y2=\"74\"/><line x1=\"85\" y1=\"62\" x2=\"81\" y2=\"74\"/><line x1=\"110\" y1=\"62\" x2=\"106\" y2=\"74\"/><line x1=\"125\" y1=\"60\" x2=\"165\" y2=\"60\"/><polyline points=\"158,56.2 165,60 158,63.8\"/><polygon points=\"170,90 200,65 230,90\"/><rect x=\"175\" y=\"90\" width=\"50\" height=\"50\"/></g><text x=\"85\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">理由</text></svg>"
+  },
+  "etymology": "on(〜を土台に) + account(勘定・理由の説明) + of → 〜という理由に基づいて → 〜のために・〜が理由で",
+  "en_definitions": [
+    {
+      "pos": "群前置詞",
+      "text": "because of."
+    }
+  ],
+  "cautions": [
+    "= because of・owing to",
+    "account for(説明する・占める)と混同しない",
+    "on no account=決して〜ない(文頭なら倒置:On no account must you ~)",
+    "on A's account=Aのために(Don't wait on my account.)"
+  ],
+  "patterns": [
+    {
+      "form": "on account of A",
+      "meaning": "Aのために"
+    },
+    {
+      "form": "on no account",
+      "meaning": "決して〜ない"
+    },
+    {
+      "form": "on A's account",
+      "meaning": "Aのために"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "The game was put off on account of the rain.",
+      "ja": "雨のため試合は延期された。"
+    },
+    {
+      "source": "original",
+      "label": "健康",
+      "en": "He retired on account of his poor health.",
+      "ja": "健康がすぐれないため彼は引退した。"
+    },
+    {
+      "source": "original",
+      "label": "決して",
+      "en": "On no account must you open this door.",
+      "ja": "決してこのドアを開けてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "人のため",
+      "en": "Please don't stay up on my account.",
+      "ja": "私のために起きていなくていいよ。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Owing to the fog, flights were canceled. = On account of the fog, flights were canceled.",
+      "ja": "霧のため欠航した。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "He couldn't account for his absence, which was on account of a family problem.",
+      "ja": "彼は欠席の説明ができなかったが、それは家庭の事情のためだった。"
+    }
+  ],
+  "check_points": [
+    "on no account の意味と語順を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "because of への言いかえ。on no account の倒置。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 84
+    }
+  ]
+}

@@ -158,3 +158,11 @@
 - gen/573〜575 にイディオム30個:count on, turn to, fall back on, look into, go over, go through, get rid of, do away with, part with, make use of / take advantage of, make the most of, take part in, take charge of, take care of, look forward to, long for, run into, come across, bump into / set out, take up, carry on, catch up with, stand for, account for, make sense of, get over, get along with, do without(イディオムは計50)
 - groups.json に「イディオム:〜」のまとまりを10個追加(頼る/調べる・見直す・経験する/取り除く・手ばなす/利用する・生かす/引き受ける・加わる/待ち望む/偶然会う・見つける/始める・続ける/表す・説明する・わかる/乗り越える・やっていく)。catch up with は「付き合いつづける・埋める」に追加
 - 例文の太字:go・do のような2文字の動詞も活用形(goes, going, gone, went, did など)を拾うようにした。sw.js は v99
+
+## 2026-12-17 イディオム21個と上級語20語を追加(本人:もっと増やせ・簡単な語はいらない)
+
+- gen/721(群前置詞):in spite of, regardless of, owing to, on account of, thanks to, for the sake of, in terms of, with regard to, on behalf of, in place of, by means of
+- gen/722(句動詞):set up, make up, break down, settle down, take in, pick up, take on, leave out, drop out, wipe out
+- gen/723:exhilarate elate deject prosaic hackneyed vapid premeditated impromptu inborn extrinsic
+- gen/724:belligerent pugnacious aggressive inexorable conceivable veneration derision incriminate defunct legitimate
+- イディオムのまとまりを6個追加(理由・おかげ/逆らっても・関係なく/観点・目的・代理・手段/組み立てる・くずれる・落ち着く/取りこむ・身につける・引き受ける/外す・抜ける・消す)。単語は既存の「使い分け:〜」に足した

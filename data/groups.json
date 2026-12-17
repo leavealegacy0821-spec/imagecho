@@ -553,7 +553,7 @@
     },
     {
       "title": "使い分け:義務の・任意の・自発的な",
-      "note": "compulsory=規則に押されてやらずにすまない(義務の・必修の) ／ voluntary=だれにも押されず自分の意志で(任意の・ボランティアの) ／ mandatory=法や規則で上から命じられた(義務の・必須の) ／ obligatory=義務やしきたりにしばられて(お決まりの〜も) ／ imperative=命令のように今すぐどうしても必要(It is imperative that S 原形) ／ optional=するかしないか自分で選べる(任意の・選択の) ／ spontaneous=計画も強制もなく、その場で内から自然にわき出る(自然発生的な・即興の)",
+      "note": "compulsory=規則に押されてやらずにすまない(義務の・必修の) ／ voluntary=だれにも押されず自分の意志で(任意の・ボランティアの) ／ mandatory=法や規則で上から命じられた(義務の・必須の) ／ obligatory=義務やしきたりにしばられて(お決まりの〜も) ／ imperative=命令のように今すぐどうしても必要(It is imperative that S 原形) ／ optional=するかしないか自分で選べる(任意の・選択の) ／ spontaneous=計画も強制もなく、その場で内から自然にわき出る(自然発生的な・即興の) ／ impromptu=その場ですぐ取り出した(即興)",
       "words": [
         "compulsory",
         "voluntary",
@@ -561,7 +561,8 @@
         "obligatory",
         "imperative",
         "optional",
-        "spontaneous"
+        "spontaneous",
+        "impromptu"
       ]
     },
     {
@@ -707,7 +708,7 @@
     },
     {
       "title": "使い分け:責める",
-      "note": "blame=責任を負わせる(blame A for B) ／ accuse=罪を言い立てる(accuse A of B) ／ criticize=欠点を批判する ／ condemn=厳しく非難・有罪とする ／ scold=(子どもを)しかる ／ charge=罪に問う・告発する ／ reproach=失望をこめてとがめる(reproach A for B) ／ rebuke=上の立場からぴしゃりと叱責する ／ reprimand=上司・役所が正式に処分としてしかる ／ admonish=これからのために穏やかに言い聞かせる(admonish A not to do) ／ censure=議会・団体が公式に「よくない」と判定する ／ denounce=みんなの前で悪だと公然と決めつける・告発する ／ chide=軽くたしなめるように小言を言う(chide A for doing) ／ nag=同じ小言をしつこく何度もくり返す(nag A to do) ／ berate=怒りにまかせて長々と激しくどなりつける(berate A for B) ／ indict=罪を指して正式に起訴する(c を読まない) ／ castigate=罰するように公の場できびしく非難する(castigate A for B) ／ upbraid=落ち度を突きつけて面と向かってとがめる(upbraid A for B。古風) ／ reprove=「よくない」と静かに首を振ってたしなめる(reprove A for B) ／ chastise=正そうとしてむちを当てるようにきびしくしかる(chastise A for B) ／ lambaste=四方から打ちのめすようにこてんぱんに酷評する(批評家・新聞) ／ harangue=演壇から一方的に長々とまくし立てる ／ hector=上からのしかかるようにいばってどなりつける(hector A into doing) ／ decry=みんなの前で声をあげて価値を下げるようにけなす(decry A as B)",
+      "note": "blame=責任を負わせる(blame A for B) ／ accuse=罪を言い立てる(accuse A of B) ／ criticize=欠点を批判する ／ condemn=厳しく非難・有罪とする ／ scold=(子どもを)しかる ／ charge=罪に問う・告発する ／ reproach=失望をこめてとがめる(reproach A for B) ／ rebuke=上の立場からぴしゃりと叱責する ／ reprimand=上司・役所が正式に処分としてしかる ／ admonish=これからのために穏やかに言い聞かせる(admonish A not to do) ／ censure=議会・団体が公式に「よくない」と判定する ／ denounce=みんなの前で悪だと公然と決めつける・告発する ／ chide=軽くたしなめるように小言を言う(chide A for doing) ／ nag=同じ小言をしつこく何度もくり返す(nag A to do) ／ berate=怒りにまかせて長々と激しくどなりつける(berate A for B) ／ indict=罪を指して正式に起訴する(c を読まない) ／ castigate=罰するように公の場できびしく非難する(castigate A for B) ／ upbraid=落ち度を突きつけて面と向かってとがめる(upbraid A for B。古風) ／ reprove=「よくない」と静かに首を振ってたしなめる(reprove A for B) ／ chastise=正そうとしてむちを当てるようにきびしくしかる(chastise A for B) ／ lambaste=四方から打ちのめすようにこてんぱんに酷評する(批評家・新聞) ／ harangue=演壇から一方的に長々とまくし立てる ／ hector=上からのしかかるようにいばってどなりつける(hector A into doing) ／ decry=みんなの前で声をあげて価値を下げるようにけなす(decry A as B) ／ incriminate=(証拠が)罪の中へ引きこむ",
       "words": [
         "blame",
         "accuse",
@@ -732,7 +733,8 @@
         "lambaste",
         "harangue",
         "hector",
-        "decry"
+        "decry",
+        "incriminate"
       ]
     },
     {
@@ -1751,7 +1753,7 @@
     },
     {
       "title": "使い分け:やる気にさせる・駆り立てる",
-      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do) ／ exhort=熱のこもった言葉で「さあ、やれ」と奮い立たせる(exhort A to do) ／ hearten=しぼんだ心に希望を入れて元気づける(be heartened by A) ／ embolden=背中を押してぐっと大胆・強気にさせる(be emboldened by A) ／ dishearten=(hearten の反対)胸の火を消して気持ちをしぼませる(be disheartened by A) ／ demoralize=チームや軍の士気そのものをがくっと崩す(morale=士気)",
+      "note": "encourage=外から声をかけて背中を押す ／ inspire=心に息を吹きこんで「やってみたい」と思わせる ／ motivate=心の中にエンジン(やる理由)を入れて自分から動かす ／ stimulate=刺激を与えて活発にする ／ spur=拍車をかけて速く進ませる ／ rouse=眠っているものをゆさぶって起こし、行動へ立たせる ／ goad=とがった棒で突っついて、いやがる相手をむりに進ませる(goad A into doing) ／ galvanize=電気ショックのように一気に行動へ駆り立てる(galvanize A into action) ／ impel=心の内から突き上げる力で〜せずにいられなくする(feel impelled to do) ／ exhort=熱のこもった言葉で「さあ、やれ」と奮い立たせる(exhort A to do) ／ hearten=しぼんだ心に希望を入れて元気づける(be heartened by A) ／ embolden=背中を押してぐっと大胆・強気にさせる(be emboldened by A) ／ dishearten=(hearten の反対)胸の火を消して気持ちをしぼませる(be disheartened by A) ／ demoralize=チームや軍の士気そのものをがくっと崩す(morale=士気) ／ deject=気分を下へ投げ落とす(dejected)",
       "words": [
         "encourage",
         "inspire",
@@ -1766,7 +1768,8 @@
         "hearten",
         "embolden",
         "dishearten",
-        "demoralize"
+        "demoralize",
+        "deject"
       ]
     },
     {
@@ -3164,13 +3167,15 @@
     },
     {
       "title": "使い分け:喜ばせる・楽しませる",
-      "note": "please=気に入らせてにっこりさせる ／ delight=胸が明るくなるほど大いに喜ばせる ／ amuse=くすっと笑わせる・退屈をまぎらす ／ entertain=もてなして楽しませる ／ thrill=ぞくぞくわくわくさせる",
+      "note": "please=気に入らせてにっこりさせる ／ delight=胸が明るくなるほど大いに喜ばせる ／ amuse=くすっと笑わせる・退屈をまぎらす ／ entertain=もてなして楽しませる ／ thrill=ぞくぞくわくわくさせる ／ exhilarate=体の中から陽気さがふき上がる(爽快) ／ elate=よい結果で気分を高く持ち上げる",
       "words": [
         "please",
         "delight",
         "amuse",
         "entertain",
-        "thrill"
+        "thrill",
+        "exhilarate",
+        "elate"
       ]
     },
     {
@@ -4037,7 +4042,7 @@
     },
     {
       "title": "使い分け:人当たり・敵意",
-      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも)",
+      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的)",
       "words": [
         "amiable",
         "cordial",
@@ -4045,7 +4050,10 @@
         "hostile",
         "amicable",
         "affable",
-        "detached"
+        "detached",
+        "belligerent",
+        "pugnacious",
+        "aggressive"
       ]
     },
     {
@@ -4092,7 +4100,7 @@
     },
     {
       "title": "使い分け:わざと・うっかり・勝手に",
-      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence)",
+      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence) ／ premeditated=前もってじっくり考えておいた(計画的な犯行)",
       "words": [
         "deliberate",
         "intentional",
@@ -4103,7 +4111,8 @@
         "whimsical",
         "erratic",
         "wanton",
-        "gratuitous"
+        "gratuitous",
+        "premeditated"
       ]
     },
     {
@@ -6188,7 +6197,7 @@
     },
     {
       "title": "使い分け:ばかにする・からかう",
-      "note": "mock=まねをして笑いものにする ／ tease=ちょっかいを出していじる(親しみもある) ／ ridicule=指さしてみんなで笑いものにする ／ scorn=見下して鼻であしらう(態度に出す) ／ despise=上から見下して心でさげすむ ／ sneer=口のはしをゆがめてふんとばかにする ／ taunt=弱みをつついてわざと怒らせようとはやし立てる ／ deride=考え・計画を価値がないと見下してあざ笑う(deride A as B) ／ belittle=相手や成果を実際より小さく見せてけなす(大したことないと言う) ／ disparage=対等の並びから格下げして、敬意なく悪く言う(かたい語) ／ jeer=(群衆が)声をあげてやじる ／ scoff=「ばかばかしい」と鼻で笑ってはねつける(scoff at) ／ disdain=あごを上げて「相手にする価値もない」とはねつける(disdain to do=〜を潔しとしない) ／ contempt=価値がないと見下す気持ちそのもの(名詞。contempt for A/contemptuous=軽蔑した・contemptible=軽蔑すべき) ／ humiliate=人前で低く押し下げて恥をかかせる(屈辱) ／ degrade=人の価値・等級そのものを一段下へ落とす(質の劣化にも) ／ demean=扱い方で相手(自分)の品位を引き下げる(demean oneself) ／ parody=元の作品・くせをおおげさにまねて笑わせる(a parody of justice=名ばかりの茶番) ／ satire=笑いの針で社会・権力の欠点を刺す批判(satirical/satirize) ／ lampoon=特定の人物を文・絵でこっけいに描いて笑いものにする ／ caricature=特徴を盛って描く似顔絵・誇張しすぎた人物像 ／ heckle=話している人に横からやじを飛ばしてじゃまする(heckler)",
+      "note": "mock=まねをして笑いものにする ／ tease=ちょっかいを出していじる(親しみもある) ／ ridicule=指さしてみんなで笑いものにする ／ scorn=見下して鼻であしらう(態度に出す) ／ despise=上から見下して心でさげすむ ／ sneer=口のはしをゆがめてふんとばかにする ／ taunt=弱みをつついてわざと怒らせようとはやし立てる ／ deride=考え・計画を価値がないと見下してあざ笑う(deride A as B) ／ belittle=相手や成果を実際より小さく見せてけなす(大したことないと言う) ／ disparage=対等の並びから格下げして、敬意なく悪く言う(かたい語) ／ jeer=(群衆が)声をあげてやじる ／ scoff=「ばかばかしい」と鼻で笑ってはねつける(scoff at) ／ disdain=あごを上げて「相手にする価値もない」とはねつける(disdain to do=〜を潔しとしない) ／ contempt=価値がないと見下す気持ちそのもの(名詞。contempt for A/contemptuous=軽蔑した・contemptible=軽蔑すべき) ／ humiliate=人前で低く押し下げて恥をかかせる(屈辱) ／ degrade=人の価値・等級そのものを一段下へ落とす(質の劣化にも) ／ demean=扱い方で相手(自分)の品位を引き下げる(demean oneself) ／ parody=元の作品・くせをおおげさにまねて笑わせる(a parody of justice=名ばかりの茶番) ／ satire=笑いの針で社会・権力の欠点を刺す批判(satirical/satirize) ／ lampoon=特定の人物を文・絵でこっけいに描いて笑いものにする ／ caricature=特徴を盛って描く似顔絵・誇張しすぎた人物像 ／ heckle=話している人に横からやじを飛ばしてじゃまする(heckler) ／ derision=上から笑いものにする(名詞)",
       "words": [
         "mock",
         "tease",
@@ -6211,7 +6220,8 @@
         "satire",
         "lampoon",
         "caricature",
-        "heckle"
+        "heckle",
+        "derision"
       ]
     },
     {
@@ -6772,7 +6782,7 @@
     },
     {
       "title": "使い分け:古い・時代遅れ",
-      "note": "ancient=大昔の(古代) ／ antique=古くなったぶん値うちが出た品(骨董) ／ archaic=昔の形のままで今では古めかしい ／ obsolete=新しいものに取って代わられ、もう使われない ／ old-fashioned=型が古い(まだ使える) ／ outdated=日付が過ぎて今に追い越された(情報・設備) ／ outmoded=流行・型の流れから外れた(考え・方法) ／ primitive=発達のいちばん最初の段階のまま ／ conventional=みんなで決めた世間おきまりの型どおり(ありきたり・従来の) ／ antiquated=古すぎて今の役に立たない(antique の逆の評価) ／ dated=その時代の日付がついたまま今見ると古くさい(look dated) ／ quaint=古風で、それが味・魅力になっている ／ vintage=当たり年に生まれ年月で値うちが出た(年代物) ／ bygone=そばを通りすぎてもう戻らない昔の(a bygone era)",
+      "note": "ancient=大昔の(古代) ／ antique=古くなったぶん値うちが出た品(骨董) ／ archaic=昔の形のままで今では古めかしい ／ obsolete=新しいものに取って代わられ、もう使われない ／ old-fashioned=型が古い(まだ使える) ／ outdated=日付が過ぎて今に追い越された(情報・設備) ／ outmoded=流行・型の流れから外れた(考え・方法) ／ primitive=発達のいちばん最初の段階のまま ／ conventional=みんなで決めた世間おきまりの型どおり(ありきたり・従来の) ／ antiquated=古すぎて今の役に立たない(antique の逆の評価) ／ dated=その時代の日付がついたまま今見ると古くさい(look dated) ／ quaint=古風で、それが味・魅力になっている ／ vintage=当たり年に生まれ年月で値うちが出た(年代物) ／ bygone=そばを通りすぎてもう戻らない昔の(a bygone era) ／ defunct=役目を終えてもう存在・機能しない",
       "words": [
         "antique",
         "archaic",
@@ -6785,7 +6795,8 @@
         "dated",
         "quaint",
         "vintage",
-        "bygone"
+        "bygone",
+        "defunct"
       ]
     },
     {
@@ -6800,7 +6811,7 @@
     },
     {
       "title": "使い分け:筋が通った・ばかげた",
-      "note": "reasonable=常識から見て無理がなく、ほどよい(値段なら手ごろな) ／ rational=感情でなく理性で判断する(⇔irrational) ／ logical=考えの段がつながり、当然その結論になる ／ plausible=聞いた感じでは「ありそう」(本当かは別) ／ credible=信じてよいだけの裏づけがある(credulous=だまされやすい と区別) ／ absurd=筋がまったく通らず、ばかげている ／ valid=中身に力があって通用する(妥当な・有効な) ／ compelling=ぐいっと押して思わずうなずかせる(引きこまれる) ／ persuasive=ことばで相手を動かす力がある ／ convincing=疑いを打ち負かして信じさせる(人なら convinced) ／ dubious=二つの間でゆれて信じきれない・怪しい ／ ridiculous=思わず笑いものにしたくなるほどばかげた(値段なら法外な) ／ ludicrous=遊び半分の芝居のようで、まともに取りあえない ／ preposterous=前と後ろがあべこべの常識はずれ(腹が立つほど) ／ laughable=出来が悪すぎて笑われるしかない(お粗末な) ／ farcical=手続き・行事がドタバタ喜劇のような茶番 ／ cogent=論理がまとまって相手をまっすぐ動かす(a cogent argument) ／ tenable=批判に攻められても持ちこたえる(untenable=支持できない) ／ specious=見かけはりっぱで中身はからっぽ(plausibleより悪い) ／ facile=深く考えずに手軽に片づけた・浅はかな",
+      "note": "reasonable=常識から見て無理がなく、ほどよい(値段なら手ごろな) ／ rational=感情でなく理性で判断する(⇔irrational) ／ logical=考えの段がつながり、当然その結論になる ／ plausible=聞いた感じでは「ありそう」(本当かは別) ／ credible=信じてよいだけの裏づけがある(credulous=だまされやすい と区別) ／ absurd=筋がまったく通らず、ばかげている ／ valid=中身に力があって通用する(妥当な・有効な) ／ compelling=ぐいっと押して思わずうなずかせる(引きこまれる) ／ persuasive=ことばで相手を動かす力がある ／ convincing=疑いを打ち負かして信じさせる(人なら convinced) ／ dubious=二つの間でゆれて信じきれない・怪しい ／ ridiculous=思わず笑いものにしたくなるほどばかげた(値段なら法外な) ／ ludicrous=遊び半分の芝居のようで、まともに取りあえない ／ preposterous=前と後ろがあべこべの常識はずれ(腹が立つほど) ／ laughable=出来が悪すぎて笑われるしかない(お粗末な) ／ farcical=手続き・行事がドタバタ喜劇のような茶番 ／ cogent=論理がまとまって相手をまっすぐ動かす(a cogent argument) ／ tenable=批判に攻められても持ちこたえる(untenable=支持できない) ／ specious=見かけはりっぱで中身はからっぽ(plausibleより悪い) ／ facile=深く考えずに手軽に片づけた・浅はかな ／ legitimate=法(ルール)にかない、もっともな",
       "words": [
         "reasonable",
         "rational",
@@ -6821,28 +6832,31 @@
         "cogent",
         "tenable",
         "specious",
-        "facile"
+        "facile",
+        "legitimate"
       ]
     },
     {
       "title": "使い分け:実現できる・現実的な",
-      "note": "possible=可能性がある(いちばん広い) ／ feasible=時間・お金・技術から見て実際にやれる(計画が主語) ／ viable=始めた後も生きのびて成り立つ(事業・代案) ／ practical=理屈より実際にやって役に立つ(practically=ほとんど) ／ realistic=夢でなく地に足のついた見通し・目標",
+      "note": "possible=可能性がある(いちばん広い) ／ feasible=時間・お金・技術から見て実際にやれる(計画が主語) ／ viable=始めた後も生きのびて成り立つ(事業・代案) ／ practical=理屈より実際にやって役に立つ(practically=ほとんど) ／ realistic=夢でなく地に足のついた見通し・目標 ／ conceivable=頭の中に宿せる(考えうる)",
       "words": [
         "feasible",
         "viable",
         "practical",
-        "realistic"
+        "realistic",
+        "conceivable"
       ]
     },
     {
       "title": "使い分け:近い・迫る",
-      "note": "adjacent=すぐ横に接して並ぶ(adjacent to A) ／ vicinity=ある場所のまわりの一帯(in the vicinity of A) ／ proximity=距離が短いという「近さ」(proximity to A) ／ imminent=頭上にのしかかり、今にも起こる(もう目の前) ／ impending=ぶら下がって近づいてくる(名詞の前で、少し先でもよい)",
+      "note": "adjacent=すぐ横に接して並ぶ(adjacent to A) ／ vicinity=ある場所のまわりの一帯(in the vicinity of A) ／ proximity=距離が短いという「近さ」(proximity to A) ／ imminent=頭上にのしかかり、今にも起こる(もう目の前) ／ impending=ぶら下がって近づいてくる(名詞の前で、少し先でもよい) ／ inexorable=頼んでも止まらず進んでくる",
       "words": [
         "adjacent",
         "vicinity",
         "proximity",
         "imminent",
-        "impending"
+        "impending",
+        "inexorable"
       ]
     },
     {
@@ -6864,14 +6878,15 @@
     },
     {
       "title": "使い分け:あがめる・崇拝する",
-      "note": "revere=はるか上の人を畏れをこめて仰ぎ見る(respect よりずっと強い) ／ worship=ひざまずいて神に心をささげる(人なら盲目的な熱愛) ／ venerate=年月をへた尊いもの(先祖・聖人・伝統)にうやうやしく頭を下げる ／ idolize=あこがれの人を台の上に乗せて夢中で見上げる(少し盲目的) ／ awe=大きすぎるものの前で身がすくみ息をのむ畏怖(in awe of A・awesome の元) ／ reverence=神聖なものに頭を深く下げてうやうやしく敬う心(revere の名詞・reverence for A)",
+      "note": "revere=はるか上の人を畏れをこめて仰ぎ見る(respect よりずっと強い) ／ worship=ひざまずいて神に心をささげる(人なら盲目的な熱愛) ／ venerate=年月をへた尊いもの(先祖・聖人・伝統)にうやうやしく頭を下げる ／ idolize=あこがれの人を台の上に乗せて夢中で見上げる(少し盲目的) ／ awe=大きすぎるものの前で身がすくみ息をのむ畏怖(in awe of A・awesome の元) ／ reverence=神聖なものに頭を深く下げてうやうやしく敬う心(revere の名詞・reverence for A) ／ veneration=神聖なものとしてあがめる気持ち",
       "words": [
         "revere",
         "worship",
         "venerate",
         "idolize",
         "awe",
-        "reverence"
+        "reverence",
+        "veneration"
       ]
     },
     {
@@ -6925,7 +6940,7 @@
     },
     {
       "title": "使い分け:退屈な・ありふれた",
-      "note": "dull=刃先が丸くて手ごたえがない→刺激がなく退屈(ふつうの語) ／ tedious=こまごました作業が長々と続いてうんざり(作業・手続き) ／ monotonous=高さも調子も変わらず同じことがずっと続く単調さ ／ tiresome=しつこくくり返されてこちらが疲れる(人にも) ／ dreary=どんよりした灰色の空のように暗く気がめいる(天気・場所・生活) ／ mundane=毎日くり返す地上のありふれたこと(雑用・日常) ／ commonplace=どこにでもあってもう珍しくもない(普及して当たり前) ／ banal=誰でも言いそうで目新しさも深みもない(発言・作品) ／ trite=使われすぎてすり減った言い回し(言葉・表現)",
+      "note": "dull=刃先が丸くて手ごたえがない→刺激がなく退屈(ふつうの語) ／ tedious=こまごました作業が長々と続いてうんざり(作業・手続き) ／ monotonous=高さも調子も変わらず同じことがずっと続く単調さ ／ tiresome=しつこくくり返されてこちらが疲れる(人にも) ／ dreary=どんよりした灰色の空のように暗く気がめいる(天気・場所・生活) ／ mundane=毎日くり返す地上のありふれたこと(雑用・日常) ／ commonplace=どこにでもあってもう珍しくもない(普及して当たり前) ／ banal=誰でも言いそうで目新しさも深みもない(発言・作品) ／ trite=使われすぎてすり減った言い回し(言葉・表現) ／ prosaic=詩にならない散文のように地味 ／ hackneyed=使われすぎてすり切れた表現 ／ vapid=気が抜けて中身がない",
       "words": [
         "dull",
         "tedious",
@@ -6935,7 +6950,10 @@
         "mundane",
         "commonplace",
         "banal",
-        "trite"
+        "trite",
+        "prosaic",
+        "hackneyed",
+        "vapid"
       ]
     },
     {
@@ -6986,12 +7004,14 @@
     },
     {
       "title": "使い分け:生まれつきの・本来の",
-      "note": "innate=人・動物が生まれたときから体の中に持っている(能力・性質) ／ inherent=物・制度にもともとくっついていて切り離せない(危険・問題にも) ／ intrinsic=外からの値札ではなく、それ自体の中身にある(価値・動機。反対 extrinsic) ／ indigenous=人ではなく、その土地にもとからいる(動植物・先住民。be indigenous to A)",
+      "note": "innate=人・動物が生まれたときから体の中に持っている(能力・性質) ／ inherent=物・制度にもともとくっついていて切り離せない(危険・問題にも) ／ intrinsic=外からの値札ではなく、それ自体の中身にある(価値・動機。反対 extrinsic) ／ indigenous=人ではなく、その土地にもとからいる(動植物・先住民。be indigenous to A) ／ inborn=生まれたときから中にある(acquired の反対) ／ extrinsic=中身でなく外からくっつく(intrinsic の反対)",
       "words": [
         "innate",
         "inherent",
         "intrinsic",
-        "indigenous"
+        "indigenous",
+        "inborn",
+        "extrinsic"
       ]
     },
     {
@@ -7733,6 +7753,63 @@
         "let down",
         "hold back"
       ]
+    },
+    {
+      "title": "イディオム:理由・おかげ(前置詞)",
+      "words": [
+        "owing to",
+        "on account of",
+        "thanks to"
+      ],
+      "note": "owing to=〜に借りがあるせいで(改まった because of) ／ on account of=〜という理由の上に立って(on no account=決して〜ない) ／ thanks to=〜のおかげで(皮肉で「せいで」)"
+    },
+    {
+      "title": "イディオム:逆らっても・関係なく",
+      "words": [
+        "in spite of",
+        "regardless of"
+      ],
+      "note": "in spite of=逆らうものをものともせず(= despite・of なし) ／ regardless of=〜には目もくれず(条件を問わず)"
+    },
+    {
+      "title": "イディオム:観点・目的・代理・手段",
+      "words": [
+        "in terms of",
+        "with regard to",
+        "for the sake of",
+        "on behalf of",
+        "in place of",
+        "by means of"
+      ],
+      "note": "in terms of=〜という物差しで測ると ／ with regard to=〜に目を向けて言うと(改まった about) ／ for the sake of=〜の利益になるように ／ on behalf of=〜の側に立って代表で ／ in place of=〜のいた場所に入れかわって ／ by means of=〜という道具を通して"
+    },
+    {
+      "title": "イディオム:組み立てる・くずれる・落ち着く",
+      "words": [
+        "set up",
+        "make up",
+        "break down",
+        "settle down"
+      ],
+      "note": "set up=立てて据えつける(設立) ／ make up=部品を寄せ集めて1つに(構成・でっち上げ・仲直り) ／ break down=くずれて下へ(故障・決裂) ／ settle down=舞っていたものが下に落ち着く"
+    },
+    {
+      "title": "イディオム:取りこむ・身につける・引き受ける",
+      "words": [
+        "take in",
+        "pick up",
+        "take on"
+      ],
+      "note": "take in=外のものを中へ取りこむ(理解・だます) ／ pick up=ひょいとつまみ上げる(自然に身につける・迎えに行く) ／ take on=自分の上に載せる(引き受ける・雇う)"
+    },
+    {
+      "title": "イディオム:外す・抜ける・消す",
+      "words": [
+        "leave out",
+        "drop out",
+        "wipe out"
+      ],
+      "note": "leave out=外に置いたままにする(省く) ／ drop out=列からぽとりと抜け落ちる(中退) ／ wipe out=ふいて跡形もなく消す(全滅)"
     },
     {
       "title": "語法:to do を取る",

@@ -1,0 +1,89 @@
+{
+  "word": "defunct",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/dɪˈfʌŋkt/",
+  "core_image": {
+    "text": "役目を終えて動かなくなった",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"70\" width=\"100\" height=\"70\"/><polygon points=\"70,70 120,35 170,70\"/><line x1=\"70\" y1=\"70\" x2=\"170\" y2=\"140\"/><line x1=\"170\" y1=\"70\" x2=\"70\" y2=\"140\"/></g><text x=\"120\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もうない</text></svg>"
+  },
+  "etymology": "de(すっかり) + funct(果たす・機能する:function と同じ根) → 役目をすっかり果たし終えた → もう存在しない・機能していない・廃れた",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "no longer existing or working."
+    }
+  ],
+  "cautions": [
+    "会社・組織・制度・機械に使う(a defunct company)",
+    "= obsolete(時代遅れで使われない)・extinct(種が絶滅した)",
+    "obsolete=新しい物に取って代わられた。defunct=もう存在・機能しない",
+    "function=機能 と同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "a defunct company",
+      "meaning": "つぶれた会社"
+    },
+    {
+      "form": "now-defunct A",
+      "meaning": "今はもうないA"
+    },
+    {
+      "form": "become defunct",
+      "meaning": "廃れる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "He used to work for a now-defunct bank.",
+      "ja": "彼は今はもうない銀行で働いていた。"
+    },
+    {
+      "source": "original",
+      "label": "制度",
+      "en": "The law has been defunct for years.",
+      "ja": "その法律は何年も前から機能していない。"
+    },
+    {
+      "source": "original",
+      "label": "廃れる",
+      "en": "The magazine became defunct in 2010.",
+      "ja": "その雑誌は2010年に廃刊になった。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "The satellite is now defunct.",
+      "ja": "その衛星はもう機能していない。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The old phone is obsolete; the company that made it is defunct.",
+      "ja": "古い電話は時代遅れで、作った会社はもうない。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "The defunct club still has a website.",
+      "ja": "つぶれたクラブのウェブサイトがまだ残っている。"
+    }
+  ],
+  "check_points": [
+    "obsolete・extinct とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "obsolete・extinct との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4946
+    }
+  ]
+}

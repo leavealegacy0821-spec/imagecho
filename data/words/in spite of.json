@@ -1,0 +1,94 @@
+{
+  "word": "in spite of",
+  "pos": [
+    "群前置詞"
+  ],
+  "ipa": "/ɪn ˈspaɪt əv/",
+  "core_image": {
+    "text": "逆らうものの中をものともせずに",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"220\" y1=\"50\" x2=\"145\" y2=\"50\" stroke-dasharray=\"5 5\"/><polyline points=\"152,53.8 145,50 152,46.2\"/><line x1=\"220\" y1=\"80\" x2=\"145\" y2=\"80\" stroke-dasharray=\"5 5\"/><polyline points=\"152,83.8 145,80 152,76.2\"/><line x1=\"100\" y1=\"120\" x2=\"40\" y2=\"120\"/><polyline points=\"47,123.8 40,120 47,116.2\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">それでも</text></svg>"
+  },
+  "etymology": "in(〜の中で) + spite(悪意・逆らうもの) + of → 逆らうものの中にあっても → 〜にもかかわらず",
+  "en_definitions": [
+    {
+      "pos": "群前置詞",
+      "text": "without being stopped by something; despite."
+    }
+  ],
+  "cautions": [
+    "= despite(despite には of を付けない:× despite of)",
+    "後ろは名詞・動名詞。節が来るなら though / although",
+    "in spite of the fact that ~=〜という事実にもかかわらず",
+    "regardless of=条件を問わず。in spite of=障害があるのに(逆接)"
+  ],
+  "patterns": [
+    {
+      "form": "in spite of A",
+      "meaning": "Aにもかかわらず"
+    },
+    {
+      "form": "in spite of doing",
+      "meaning": "〜したにもかかわらず"
+    },
+    {
+      "form": "in spite of the fact that ~",
+      "meaning": "〜にもかかわらず"
+    },
+    {
+      "form": "in spite of oneself",
+      "meaning": "思わず"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "逆接",
+      "en": "In spite of the rain, the game went on.",
+      "ja": "雨にもかかわらず試合は続いた。"
+    },
+    {
+      "source": "original",
+      "label": "doing",
+      "en": "In spite of being tired, she kept working.",
+      "ja": "疲れていたのに彼女は働き続けた。"
+    },
+    {
+      "source": "original",
+      "label": "the fact that",
+      "en": "In spite of the fact that he was ill, he came to school.",
+      "ja": "病気だったのに彼は登校した。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Despite his efforts, he failed. = In spite of his efforts, he failed.",
+      "ja": "努力したのに彼は失敗した。"
+    },
+    {
+      "source": "original",
+      "label": "思わず",
+      "en": "She laughed in spite of herself.",
+      "ja": "彼女は思わず笑ってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "節との比較",
+      "en": "Although it was cold, we swam. = In spite of the cold, we swam.",
+      "ja": "寒かったが泳いだ。"
+    }
+  ],
+  "check_points": [
+    "despite との書きかえで of をどうするか言えるか",
+    "後ろに節を置けるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "despite・although との書きかえ。despite of の誤り。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 81
+    }
+  ]
+}

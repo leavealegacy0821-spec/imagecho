@@ -1,0 +1,89 @@
+{
+  "word": "owing to",
+  "pos": [
+    "群前置詞"
+  ],
+  "ipa": "/ˈoʊɪŋ tuː/",
+  "core_image": {
+    "text": "〜に借りがあるせいで",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"60\" width=\"60\" height=\"40\"/><line x1=\"95\" y1=\"80\" x2=\"145\" y2=\"80\"/><polyline points=\"138,76.2 145,80 138,83.8\"/><rect x=\"150\" y=\"60\" width=\"60\" height=\"40\"/><line x1=\"160\" y1=\"80\" x2=\"200\" y2=\"80\"/></g><text x=\"60\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原因</text><text x=\"180\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結果</text></svg>"
+  },
+  "etymology": "owe(借りがある・〜のおかげだ) + -ing + to → 〜に負っている → 〜のために・〜が原因で",
+  "en_definitions": [
+    {
+      "pos": "群前置詞",
+      "text": "because of; as a result of."
+    }
+  ],
+  "cautions": [
+    "= because of・due to・on account of(やや改まった言い方)",
+    "後ろは名詞。節は置けない(節なら because)",
+    "due to は本来 be due to A(Aが原因だ)の形。owing to は副詞句として文頭にも",
+    "owe A to B=AはBのおかげ と同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "owing to A",
+      "meaning": "Aのために"
+    },
+    {
+      "form": "Owing to A, ~",
+      "meaning": "Aのために〜"
+    },
+    {
+      "form": "be owing to A",
+      "meaning": "Aが原因である"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "The train was delayed owing to heavy snow.",
+      "ja": "大雪のため電車が遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "文頭",
+      "en": "Owing to illness, he could not attend.",
+      "ja": "病気のため彼は出席できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "be",
+      "en": "The accident was owing to his carelessness.",
+      "ja": "事故は彼の不注意が原因だった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Because of the strike, there were no buses. = Owing to the strike, there were no buses.",
+      "ja": "ストのためバスがなかった。"
+    },
+    {
+      "source": "original",
+      "label": "owe",
+      "en": "I owe my success to my parents.",
+      "ja": "成功は両親のおかげだ。"
+    },
+    {
+      "source": "original",
+      "label": "中止",
+      "en": "The event was canceled owing to a lack of interest.",
+      "ja": "関心が集まらず行事は中止された。"
+    }
+  ],
+  "check_points": [
+    "because との使い分け(名詞か節か)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "because of・due to への言いかえ。後ろに節を置く誤り。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 83
+    }
+  ]
+}

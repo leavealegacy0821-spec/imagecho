@@ -1,0 +1,93 @@
+{
+  "word": "by means of",
+  "pos": [
+    "群前置詞"
+  ],
+  "ipa": "/baɪ ˈmiːnz əv/",
+  "core_image": {
+    "text": "〜という道具を通して",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"80\" y2=\"108\"/><line x1=\"80\" y1=\"110\" x2=\"200\" y2=\"70\"/><polygon points=\"130,110 140,95 150,110\"/><rect x=\"188\" y=\"42\" width=\"25\" height=\"25\"/></g><text x=\"110\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手段</text></svg>"
+  },
+  "etymology": "by(〜によって) + means(手段) + of → 〜という手段によって → 〜を使って",
+  "en_definitions": [
+    {
+      "pos": "群前置詞",
+      "text": "by using something; with the help of something."
+    }
+  ],
+  "cautions": [
+    "means は単複同形の「手段」(a means / means)",
+    "by means of A=Aを使って(改まった言い方)",
+    "by all means=ぜひどうぞ/by no means=決して〜ない",
+    "with=道具を使って(くだけた言い方)"
+  ],
+  "patterns": [
+    {
+      "form": "by means of A",
+      "meaning": "Aを使って"
+    },
+    {
+      "form": "by all means",
+      "meaning": "ぜひどうぞ"
+    },
+    {
+      "form": "by no means",
+      "meaning": "決して〜ない"
+    },
+    {
+      "form": "a means of A",
+      "meaning": "Aの手段"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手段",
+      "en": "They communicated by means of signs.",
+      "ja": "彼らは身ぶりで意思を伝えた。"
+    },
+    {
+      "source": "original",
+      "label": "道具",
+      "en": "The stone was lifted by means of a lever.",
+      "ja": "石はてこを使って持ち上げられた。"
+    },
+    {
+      "source": "original",
+      "label": "決して",
+      "en": "This problem is by no means easy.",
+      "ja": "この問題は決してやさしくない。"
+    },
+    {
+      "source": "original",
+      "label": "どうぞ",
+      "en": "\"May I use your pen?\" \"By all means.\"",
+      "ja": "「ペンを借りていい?」「どうぞどうぞ」"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The bicycle is a cheap means of transport.",
+      "ja": "自転車は安い交通手段だ。"
+    },
+    {
+      "source": "original",
+      "label": "技術",
+      "en": "Data is sent by means of radio waves.",
+      "ja": "データは電波で送られる。"
+    }
+  ],
+  "check_points": [
+    "by no means と by all means の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "by no means=not at all の言いかえ。means の単複。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 91
+    }
+  ]
+}
