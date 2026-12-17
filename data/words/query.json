@@ -1,0 +1,103 @@
+{
+  "word": "query",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkwɪri/",
+  "core_image": {
+    "text": "はっきりしない点に、「?」を投げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"104\" y2=\"60\"/><path d=\"M150 50 Q150 30 168 30 Q186 30 186 48 Q186 60 168 66 L168 84\"/><circle cx=\"168\" cy=\"96\" r=\"2\"/></g><text x=\"170\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">確かめたい</text></svg>"
+  },
+  "etymology": "ラテン語 quaere(たずねよ)← quaerere(求める・たずねる。question・inquire・request と同じ根)→ はっきりしない点に「?」を投げる → 質問・問い合わせ/疑問を投げかける=正しいかと疑う・問いただす",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a question, especially one asking for information or expressing a doubt."
+    },
+    {
+      "pos": "動詞",
+      "text": "to ask a question, especially to check if something is correct."
+    }
+  ],
+  "cautions": [
+    "動詞 query A=A に疑問を投げかける・正しいかを問いただす:query a bill(請求書に疑問を出す)",
+    "名詞 a query about A=A についての問い合わせ(客・利用者からの質問)",
+    "ask=一般にたずねる。query=確かめたい点・疑わしい点をたずねる(question と近い)",
+    "IT では「データベースへの検索の命令(クエリ)」"
+  ],
+  "patterns": [
+    {
+      "form": "a query about A",
+      "meaning": "A についての問い合わせ"
+    },
+    {
+      "form": "answer / deal with a query",
+      "meaning": "問い合わせに答える・対応する"
+    },
+    {
+      "form": "raise a query",
+      "meaning": "疑問を出す"
+    },
+    {
+      "form": "query A",
+      "meaning": "A に疑問を投げかける"
+    },
+    {
+      "form": "query whether ~",
+      "meaning": "〜かどうか問いただす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "問い合わせ",
+      "en": "If you have any queries about your order, please contact us.",
+      "ja": "ご注文について何かご質問があれば、ご連絡ください。"
+    },
+    {
+      "source": "original",
+      "label": "対応",
+      "en": "The staff deal with hundreds of customer queries a day.",
+      "ja": "職員は1日に何百件もの客の問い合わせに対応している。"
+    },
+    {
+      "source": "original",
+      "label": "疑う",
+      "en": "She queried the bill because it seemed too high.",
+      "ja": "高すぎると思ったので、彼女は請求書に疑問を出した。"
+    },
+    {
+      "source": "original",
+      "label": "whether",
+      "en": "Some scientists queried whether the results were reliable.",
+      "ja": "結果が信頼できるのかと問いただす科学者もいた。"
+    },
+    {
+      "source": "original",
+      "label": "raise",
+      "en": "The report raises several queries about safety.",
+      "ja": "その報告書は安全についていくつかの疑問を投げかけている。"
+    },
+    {
+      "source": "original",
+      "label": "たずねる",
+      "en": "\"Are you sure?\" he queried.",
+      "ja": "「本当に?」と彼はたずねた。"
+    }
+  ],
+  "check_points": [
+    "query と ask のちがいを言えるか",
+    "名詞と動詞の使い方を1つずつ言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "名詞 query=question / inquiry の言いかえ、動詞 query=疑問を投げかける が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4905
+    }
+  ]
+}

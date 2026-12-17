@@ -1,0 +1,103 @@
+{
+  "word": "remit",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/rɪˈmɪt/",
+  "core_image": {
+    "text": "手もとから送って、手放す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"104\" y2=\"70\"/><rect x=\"108\" y=\"60\" width=\"30\" height=\"20\"/><polyline points=\"108,60 123,72 138,60\"/><line x1=\"144\" y1=\"70\" x2=\"186\" y2=\"70\"/><polyline points=\"179,66.2 186,70 179,73.8\"/><polygon points=\"180,110 205,90 230,110\"/><rect x=\"185\" y=\"110\" width=\"40\" height=\"30\"/></g><text x=\"123\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">送る</text><text x=\"205\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">家族</text></svg>"
+  },
+  "etymology": "ラテン語 remittere ← re-(もとへ・後ろへ)+ mittere(送る。mission・transmit と同じ根)→ 手もとから送る・手放す → お金を送る=送金する/罰・借金を手放す=免除する・軽くする/案件を送り返す=差し戻す → 名詞 remittance(送金)、remission(軽減・寛解)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to send money to someone, to cancel a debt or punishment, or to send a matter to an authority for a decision."
+    },
+    {
+      "pos": "名詞",
+      "text": "(mainly British) the area of activity that a person or group has authority over."
+    }
+  ],
+  "cautions": [
+    "remit A to B=A(お金)を B に送る:remit money to one's family",
+    "罰・借金を「免除する・軽くする」:remit a debt / a sentence",
+    "名詞 remit(英)=任務・権限の範囲:outside our remit(私たちの担当外)",
+    "活用は t を重ねる:remitted / remitting。名詞 remittance=送金(額)"
+  ],
+  "patterns": [
+    {
+      "form": "remit A to B",
+      "meaning": "A を B に送金する"
+    },
+    {
+      "form": "remit a debt / fine",
+      "meaning": "借金・罰金を免除する"
+    },
+    {
+      "form": "remit A to B (案件)",
+      "meaning": "A を B に差し戻す・付託する"
+    },
+    {
+      "form": "within / outside one's remit",
+      "meaning": "担当の範囲内・外"
+    },
+    {
+      "form": "remittance",
+      "meaning": "送金(額)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "送金",
+      "en": "He remits part of his salary to his parents every month.",
+      "ja": "彼は毎月給料の一部を両親に送金している。"
+    },
+    {
+      "source": "original",
+      "label": "remittance",
+      "en": "Remittances from workers abroad support many families.",
+      "ja": "海外で働く人からの送金が多くの家族を支えている。"
+    },
+    {
+      "source": "original",
+      "label": "免除",
+      "en": "The king agreed to remit the tax for one year.",
+      "ja": "王は1年間その税を免除することに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "刑",
+      "en": "Part of his sentence was remitted for good behavior.",
+      "ja": "品行がよかったので彼の刑の一部が軽減された。"
+    },
+    {
+      "source": "original",
+      "label": "差し戻す",
+      "en": "The case was remitted to the lower court.",
+      "ja": "その事件は下級裁判所に差し戻された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "That question is outside the committee's remit.",
+      "ja": "その問題は委員会の担当範囲外だ。"
+    }
+  ],
+  "check_points": [
+    "remit の「送金する」と「免除する」が同じ絵からどうつながるか言えるか",
+    "remit の過去形のつづりを書けるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "remit money to、remittance(送金)が長文に出る。mit=送る の語根で transmit / submit と並べて問われることもある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4901
+    }
+  ]
+}

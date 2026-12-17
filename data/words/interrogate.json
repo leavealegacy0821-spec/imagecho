@@ -1,0 +1,98 @@
+{
+  "word": "interrogate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈterəɡeɪt/",
+  "core_image": {
+    "text": "相手を前に、次々と問いをぶつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"90\" y1=\"100\" x2=\"150\" y2=\"100\"/><line x1=\"96\" y1=\"100\" x2=\"96\" y2=\"140\"/><line x1=\"144\" y1=\"100\" x2=\"144\" y2=\"140\"/><line x1=\"66\" y1=\"52\" x2=\"174\" y2=\"52\"/><polyline points=\"167,48.2 174,52 167,55.8\"/><line x1=\"66\" y1=\"66\" x2=\"174\" y2=\"66\"/><polyline points=\"167,62.2 174,66 167,69.8\"/><line x1=\"66\" y1=\"80\" x2=\"174\" y2=\"80\"/><polyline points=\"167,76.2 174,80 167,83.8\"/></g><text x=\"120\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次々と</text><text x=\"120\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">尋問</text></svg>"
+  },
+  "etymology": "ラテン語 interrogare ← inter-(あいだに)+ rogare(たずねる。arrogant・prerogative と同じ根)→ 相手とのあいだで問いをくり返す → 次々と問いをぶつける → 尋問する・取り調べる/(データ・考えを)徹底的に調べる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to ask someone a lot of questions for a long time, often in an aggressive way, to get information."
+    }
+  ],
+  "cautions": [
+    "interrogate A=(警察・軍などが)A を尋問する・取り調べる。長く強く問いつめるイメージ",
+    "question=質問する(一般。「取り調べる」の意味にもなる)。interrogate=容疑者などを強く問いつめる",
+    "名詞 interrogation=尋問。形容詞 interrogative=疑問の(an interrogative sentence=疑問文)",
+    "比喩で「(データ・考えを)徹底的に調べる」:interrogate the data"
+  ],
+  "patterns": [
+    {
+      "form": "interrogate A",
+      "meaning": "A を尋問する"
+    },
+    {
+      "form": "be interrogated by A",
+      "meaning": "A に取り調べを受ける"
+    },
+    {
+      "form": "interrogate A about B",
+      "meaning": "B について A を問いつめる"
+    },
+    {
+      "form": "interrogation",
+      "meaning": "尋問"
+    },
+    {
+      "form": "interrogative",
+      "meaning": "疑問の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "尋問",
+      "en": "The police interrogated the suspect for six hours.",
+      "ja": "警察は容疑者を6時間取り調べた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "He was interrogated by the secret police.",
+      "ja": "彼は秘密警察に尋問された。"
+    },
+    {
+      "source": "original",
+      "label": "about",
+      "en": "They interrogated her about her movements that night.",
+      "ja": "彼らはその夜の彼女の行動について問いつめた。"
+    },
+    {
+      "source": "original",
+      "label": "interrogation",
+      "en": "The interrogation lasted all night.",
+      "ja": "尋問は一晩じゅうつづいた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Good scientists interrogate their own assumptions.",
+      "ja": "よい科学者は自分の前提を徹底的に問い直す。"
+    },
+    {
+      "source": "original",
+      "label": "interrogative",
+      "en": "\"Where are you going?\" is an interrogative sentence.",
+      "ja": "「どこへ行くの」は疑問文だ。"
+    }
+  ],
+  "check_points": [
+    "question とのちがいを言えるか",
+    "interrogative sentence は何か"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "interrogate=question closely の言いかえ、interrogative(疑問の)が文法用語として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 4906
+    }
+  ]
+}
