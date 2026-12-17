@@ -4356,14 +4356,15 @@
     },
     {
       "title": "使い分け:選挙",
-      "note": "vote=票を入れて意思を示す(行為) ／ elect=投票で代表を選び出す(結果) ／ nominate=名前を挙げて候補に推す ／ ballot=秘密の用紙を箱に入れる無記名の投票(secret ballot) ／ poll=人の頭数を数えて意見の割合をつかむ世論調査(opinion poll) ／ referendum=1つの問いを国民全員に差し戻して決める国民投票",
+      "note": "vote=票を入れて意思を示す(行為) ／ elect=投票で代表を選び出す(結果) ／ nominate=名前を挙げて候補に推す ／ ballot=秘密の用紙を箱に入れる無記名の投票(secret ballot) ／ poll=人の頭数を数えて意見の割合をつかむ世論調査(opinion poll) ／ referendum=1つの問いを国民全員に差し戻して決める国民投票 ／ incumbent=いまその席に就いている現職(⇔ challenger 挑戦者、former 前の)",
       "words": [
         "vote",
         "elect",
         "nominate",
         "ballot",
         "poll",
-        "referendum"
+        "referendum",
+        "incumbent"
       ]
     },
     {
@@ -5302,6 +5303,21 @@
         "sovereignty",
         "diplomat",
         "embassy"
+      ]
+    },
+    {
+      "title": "使い分け:同盟・体制・反乱(政治の長文の用語)",
+      "note": "alliance=同じ目的で国や人が手を結ぶ同盟(長く続くことも) ／ coalition=ちがう党・団体が一時的に寄り合った連合(coalition government=連立政権) ／ diplomacy=武器でなく話し合いで国どうしの問題を解く外交(人づきあいの如才なさも) ／ autonomy=大きなまとまりの中で自分のことを自分で決める自治・自主性(independence は完全に切りはなれる独立) ／ regime=国を上から押さえて動かす体制(government より批判的な響き) ／ bureaucracy=書類が窓口から窓口へ回る官僚制・お役所仕事 ／ hierarchy=上から下へ段になった序列のしくみ(rank は一人ひとりの位) ／ propaganda=都合のいい考えを一方的に広めて信じこませる宣伝(不可算、advertising は中立の広告) ／ rebellion=上の力にはむかって立ち上がる反乱・反抗(revolution は体制をひっくり返す革命)",
+      "words": [
+        "alliance",
+        "coalition",
+        "diplomacy",
+        "autonomy",
+        "regime",
+        "bureaucracy",
+        "hierarchy",
+        "propaganda",
+        "rebellion"
       ]
     },
     {
