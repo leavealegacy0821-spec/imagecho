@@ -1,0 +1,89 @@
+{
+  "word": "congenital",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/kənˈdʒenɪtl/",
+  "core_image": {
+    "text": "生まれたその時から、体についている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M70 120 Q70 90 100 90 L150 90 Q170 90 170 110 L170 120 Z\"/><circle cx=\"104\" cy=\"104\" r=\"9\"/><line x1=\"113\" y1=\"106\" x2=\"150\" y2=\"106\"/><circle cx=\"104\" cy=\"104\" r=\"17\"/><line x1=\"200\" y1=\"60\" x2=\"124\" y2=\"98\"/><polyline points=\"132,98.3 124,98 128.6,91.4\"/></g><text x=\"196\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">生まれつき</text><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">誕生の時から</text></svg>"
+  },
+  "etymology": "con(いっしょに) + genitus(生まれた) → 生まれるのといっしょにある → 先天性の(病気・障害) → (悪いくせが)根っからの",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of a disease or condition) existing from birth; (of a person) having a bad habit as a fixed part of their character."
+    }
+  ],
+  "cautions": [
+    "主に病気・障害に使う「先天性の」(congenital heart disease)。遺伝とは限らず、胎内で起きたものも含む",
+    "能力・才能には innate / inborn を使うのがふつう(congenital talent とはあまり言わない)",
+    "congenital liar=根っからのうそつき(悪い性質に)"
+  ],
+  "patterns": [
+    {
+      "form": "a congenital disease / defect",
+      "meaning": "先天性の病気・障害"
+    },
+    {
+      "form": "congenital heart disease",
+      "meaning": "先天性心疾患"
+    },
+    {
+      "form": "a congenital liar",
+      "meaning": "根っからのうそつき"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "先天性の病気",
+      "en": "The baby was born with a congenital heart defect.",
+      "ja": "その赤ちゃんは先天性の心臓の障害をもって生まれた。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Some congenital conditions are caused by infections during pregnancy.",
+      "ja": "先天性の症状の中には妊娠中の感染が原因のものもある。"
+    },
+    {
+      "source": "original",
+      "label": "遺伝とのちがい",
+      "en": "A congenital disorder is not necessarily inherited.",
+      "ja": "先天性の障害が必ずしも遺伝性とは限らない。"
+    },
+    {
+      "source": "original",
+      "label": "根っからの",
+      "en": "He is a congenital liar; never believe a word he says.",
+      "ja": "彼は根っからのうそつきだ。一言も信じてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "The condition is congenital, but it was discovered only later.",
+      "ja": "その症状は先天性だが、あとになって初めて見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "手術",
+      "en": "Doctors can now repair many congenital defects soon after birth.",
+      "ja": "今では医師は多くの先天性の障害を生後すぐに治せる。"
+    }
+  ],
+  "check_points": [
+    "congenital は遺伝と同じか",
+    "innate とのちがい(病気か才能か)"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医学系の長文で「先天性の」。hereditary(遺伝性)との区別が内容一致で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5119
+    }
+  ]
+}

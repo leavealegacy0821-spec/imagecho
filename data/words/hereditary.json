@@ -1,0 +1,93 @@
+{
+  "word": "hereditary",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/həˈredɪteri/",
+  "core_image": {
+    "text": "親から子へ、受けつぐ品のように手渡される",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"170\" cy=\"92\" r=\"9\"/><line x1=\"170\" y1=\"101\" x2=\"170\" y2=\"124\"/><line x1=\"170\" y1=\"124\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"124\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"108\" x2=\"158\" y2=\"116\"/><line x1=\"170\" y1=\"108\" x2=\"182\" y2=\"116\"/><rect x=\"104\" y=\"72\" width=\"20\" height=\"16\"/><line x1=\"92\" y1=\"80\" x2=\"150\" y2=\"104\"/><polyline points=\"145,97.8 150,104 142,104.9\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">親から子へ</text><text x=\"210\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">子</text></svg>"
+  },
+  "etymology": "ラテン語 heres(相続人。heir と同じ) → 相続人に受けつがれる → (病気・性質が)遺伝する/(地位・財産が)世襲の",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "passed from parent to child, either through the body (genes) or as a right such as a title."
+    }
+  ],
+  "cautions": [
+    "病気・性質が「遺伝性の」(a hereditary disease)と、地位・称号が「世襲の」(a hereditary monarch)の2つの意味",
+    "congenital=生まれたときにある(遺伝とは限らない)/hereditary=親から受けつぐ、というちがい",
+    "heredity=遺伝(名詞)、heritage=受けついだ文化遺産、heir=相続人。同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "a hereditary disease / condition",
+      "meaning": "遺伝性の病気"
+    },
+    {
+      "form": "be hereditary",
+      "meaning": "遺伝する"
+    },
+    {
+      "form": "a hereditary title / monarchy",
+      "meaning": "世襲の称号・君主制"
+    },
+    {
+      "form": "hereditary factors",
+      "meaning": "遺伝的要因"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "遺伝の病気",
+      "en": "Some forms of heart disease are hereditary.",
+      "ja": "心臓病のなかには遺伝性のものもある。"
+    },
+    {
+      "source": "original",
+      "label": "性質",
+      "en": "Baldness is often thought to be hereditary.",
+      "ja": "はげは遺伝するとよく考えられている。"
+    },
+    {
+      "source": "original",
+      "label": "要因",
+      "en": "Both hereditary and environmental factors affect intelligence.",
+      "ja": "遺伝と環境の両方の要因が知能に影響する。"
+    },
+    {
+      "source": "original",
+      "label": "世襲",
+      "en": "The country still has a hereditary monarchy.",
+      "ja": "その国は今も世襲の君主制をとっている。"
+    },
+    {
+      "source": "original",
+      "label": "称号",
+      "en": "He inherited a hereditary title from his father.",
+      "ja": "彼は父から世襲の爵位を受けついだ。"
+    },
+    {
+      "source": "original",
+      "label": "congenital とのちがい",
+      "en": "The defect was congenital, but it was not hereditary.",
+      "ja": "その障害は先天性だったが、遺伝性ではなかった。"
+    }
+  ],
+  "check_points": [
+    "hereditary の2つの意味(遺伝・世襲)",
+    "congenital とのちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "生物・医学の長文で「遺伝性の」。nature vs nurture の文脈で environmental と対で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5118
+    }
+  ]
+}
