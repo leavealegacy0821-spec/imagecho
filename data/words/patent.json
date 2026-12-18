@@ -1,0 +1,108 @@
+{
+  "word": "patent",
+  "pos": [
+    "名詞",
+    "動詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈpætnt/",
+  "core_image": {
+    "text": "広げて見せて、その権利を守る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"44\" width=\"110\" height=\"80\"/><line x1=\"52\" y1=\"64\" x2=\"138\" y2=\"64\"/><line x1=\"52\" y1=\"80\" x2=\"138\" y2=\"80\"/><line x1=\"52\" y1=\"96\" x2=\"112\" y2=\"96\"/><circle cx=\"132\" cy=\"108\" r=\"8\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"74\" x2=\"160\" y2=\"84\"/><line x1=\"200\" y1=\"74\" x2=\"214\" y2=\"100\"/></g><text x=\"95\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">広げて見せる</text><text x=\"200\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">権利を守る</text></svg>"
+  },
+  "etymology": "ラテン語 patere(開いている)→ letters patent(だれでも読めるよう開いたままの公文書)→ 発明を公開する代わりに与える権利 → 特許(権)・特許をとる → 開いて見えている → 明白な",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official right to be the only person or company allowed to make or sell a new invention for a certain period."
+    },
+    {
+      "pos": "動詞",
+      "text": "to get a patent for an invention."
+    },
+    {
+      "pos": "形容詞",
+      "text": "(formal) very clear and easy to see."
+    }
+  ],
+  "cautions": [
+    "特許は「発明を世に公開する代わりに守ってもらう権利」。take out / apply for a patent(特許をとる/申請する)",
+    "前置詞は on:a patent on the new engine",
+    "形容詞「明白な」も入試に出る:a patent lie(見えすいたうそ)。patently obvious(まったく明らか)",
+    "copyright は作品(文章・音楽)、trademark は商標、patent は発明を守る"
+  ],
+  "patterns": [
+    {
+      "form": "apply for a patent",
+      "meaning": "特許を申請する"
+    },
+    {
+      "form": "take out a patent on ~",
+      "meaning": "〜の特許をとる"
+    },
+    {
+      "form": "hold a patent",
+      "meaning": "特許を持っている"
+    },
+    {
+      "form": "patent an invention",
+      "meaning": "発明の特許をとる"
+    },
+    {
+      "form": "a patent lie",
+      "meaning": "見えすいたうそ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "特許",
+      "en": "The company holds a patent on this battery technology.",
+      "ja": "その会社はこの電池技術の特許を持っている。"
+    },
+    {
+      "source": "original",
+      "label": "申請",
+      "en": "She applied for a patent as soon as she finished the design.",
+      "ja": "彼女は設計を終えるとすぐに特許を申請した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Edison patented more than a thousand inventions.",
+      "ja": "エジソンは千を超える発明の特許をとった。"
+    },
+    {
+      "source": "original",
+      "label": "期限",
+      "en": "When the patent expires, other firms can make cheaper versions of the drug.",
+      "ja": "特許が切れると、ほかの会社がその薬の安い製品を作れる。"
+    },
+    {
+      "source": "original",
+      "label": "明白な",
+      "en": "His story was a patent lie, and nobody believed him.",
+      "ja": "彼の話は見えすいたうそで、だれも信じなかった。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The claim is patently false.",
+      "ja": "その主張は明らかにまちがっている。"
+    }
+  ],
+  "check_points": [
+    "a patent lie の意味",
+    "copyright とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "技術・経済の長文で出る。形容詞「明白な」は上位校の語彙問題で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5019
+    }
+  ]
+}

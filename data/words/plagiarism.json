@@ -1,0 +1,94 @@
+{
+  "word": "plagiarism",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpleɪdʒərɪzəm/",
+  "core_image": {
+    "text": "人の言葉をさらって、自分の物にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"50\" width=\"60\" height=\"70\"/><line x1=\"40\" y1=\"66\" x2=\"80\" y2=\"66\"/><line x1=\"40\" y1=\"82\" x2=\"80\" y2=\"82\"/><line x1=\"40\" y1=\"98\" x2=\"80\" y2=\"98\"/><line x1=\"96\" y1=\"86\" x2=\"150\" y2=\"86\"/><polyline points=\"143,82.2 150,86 143,89.8\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"166\" y2=\"86\"/><line x1=\"190\" y1=\"74\" x2=\"206\" y2=\"96\"/></g><text x=\"60\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">人の文章</text><text x=\"190\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自分の物に</text></svg>"
+  },
+  "etymology": "ラテン語 plagiarius(人さらい)→ 他人の言葉や考えをさらっていく人 → 盗用・剽窃(ひょうせつ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of copying another person’s words or ideas and pretending they are your own."
+    }
+  ],
+  "cautions": [
+    "不可算名詞。commit plagiarism(盗用する)、be accused of plagiarism(盗用で責められる)",
+    "動詞 plagiarize(盗用する)、人 plagiarist",
+    "引用すること(quote / cite)は出典を示すので plagiarism ではない。出典を隠して自分の物にするのが plagiarism",
+    "copyright の侵害は法律の問題、plagiarism は研究・学問上の不正という点がちがう"
+  ],
+  "patterns": [
+    {
+      "form": "commit plagiarism",
+      "meaning": "盗用する"
+    },
+    {
+      "form": "be accused of plagiarism",
+      "meaning": "盗用で責められる"
+    },
+    {
+      "form": "plagiarize ~",
+      "meaning": "〜を盗用する"
+    },
+    {
+      "form": "check for plagiarism",
+      "meaning": "盗用がないか調べる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "盗用",
+      "en": "Copying sentences from a website without citing it is plagiarism.",
+      "ja": "出典を示さずにウェブサイトの文をそのまま写すのは盗用だ。"
+    },
+    {
+      "source": "original",
+      "label": "責める",
+      "en": "The professor was accused of plagiarism after his book was published.",
+      "ja": "その教授は本が出版されたあと、盗用で責められた。"
+    },
+    {
+      "source": "original",
+      "label": "調べる",
+      "en": "Teachers use software to check essays for plagiarism.",
+      "ja": "先生たちはソフトを使って作文に盗用がないか調べる。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The student plagiarized large parts of his report.",
+      "ja": "その学生はレポートの大部分を盗用した。"
+    },
+    {
+      "source": "original",
+      "label": "処分",
+      "en": "Plagiarism can lead to failing the course.",
+      "ja": "盗用をすると、その授業を落とすことにもなりうる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Quoting an expert is fine, as long as you say where the words came from.",
+      "ja": "専門家を引用するのはかまわない。言葉の出どころを示しさえすれば。"
+    }
+  ],
+  "check_points": [
+    "quote / cite とのちがい",
+    "動詞の形"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "大学・研究・AIの長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5023
+    }
+  ]
+}

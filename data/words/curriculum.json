@@ -1,0 +1,94 @@
+{
+  "word": "curriculum",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kəˈrɪkjələm/",
+  "core_image": {
+    "text": "学びが順に走っていく、コース全体",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"26\" y2=\"96\"/><line x1=\"40\" y1=\"74\" x2=\"56\" y2=\"94\"/><line x1=\"70\" y1=\"70\" x2=\"224\" y2=\"70\"/><polyline points=\"217,66.2 224,70 217,73.8\"/><line x1=\"110\" y1=\"90\" x2=\"110\" y2=\"140\"/><polygon points=\"110,90 126,96 110,102\"/><line x1=\"160\" y1=\"90\" x2=\"160\" y2=\"140\"/><polygon points=\"160,90 176,96 160,102\"/><line x1=\"210\" y1=\"90\" x2=\"210\" y2=\"140\"/><polygon points=\"210,90 226,96 210,102\"/></g><text x=\"146\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">学びのコース</text></svg>"
+  },
+  "etymology": "ラテン語 currere(走る)→ curriculum(走るコース・競走路)→ 学習が順に進んでいく道すじ → 教育課程・カリキュラム",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "all the subjects that are taught in a school, college, etc. and what is studied in each subject."
+    }
+  ],
+  "cautions": [
+    "複数形は curricula(curriculums も)",
+    "syllabus は1つの科目の授業計画、curriculum は学校全体の教育課程",
+    "「教育課程に入っている」は in the curriculum / on the curriculum",
+    "curriculum vitae(CV)は「人生の走路」=履歴書。current・course と同じ「走る」の仲間"
+  ],
+  "patterns": [
+    {
+      "form": "the school curriculum",
+      "meaning": "学校の教育課程"
+    },
+    {
+      "form": "in / on the curriculum",
+      "meaning": "教育課程に入って"
+    },
+    {
+      "form": "a national curriculum",
+      "meaning": "全国共通の教育課程"
+    },
+    {
+      "form": "curriculum vitae (CV)",
+      "meaning": "履歴書"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "課程",
+      "en": "Programming is now part of the elementary school curriculum.",
+      "ja": "プログラミングは今では小学校の教育課程の一部だ。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "Japanese history is on the curriculum for all first-year students.",
+      "ja": "日本史は1年生全員の教育課程に入っている。"
+    },
+    {
+      "source": "original",
+      "label": "改訂",
+      "en": "The government plans to revise the national curriculum next year.",
+      "ja": "政府は来年、全国の教育課程を改訂する予定だ。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "Universities are changing their curricula to include more data science.",
+      "ja": "大学はデータサイエンスを増やすためにカリキュラムを変えつつある。"
+    },
+    {
+      "source": "original",
+      "label": "syllabus との差",
+      "en": "The curriculum lists the subjects, and each syllabus shows the plan for one class.",
+      "ja": "カリキュラムは科目を並べ、それぞれのシラバスは1つの授業の計画を示す。"
+    },
+    {
+      "source": "original",
+      "label": "CV",
+      "en": "Please send your curriculum vitae by email.",
+      "ja": "履歴書をメールで送ってください。"
+    }
+  ],
+  "check_points": [
+    "複数形",
+    "syllabus とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "教育の長文で出る。複数形 curricula も読めるように。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5024
+    }
+  ]
+}

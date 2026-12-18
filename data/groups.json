@@ -2171,14 +2171,15 @@
     },
     {
       "title": "使い分け:雇う・辞めさせる",
-      "note": "employ=雇う(正式) ／ hire=(短期でも)雇う・お金を払って借りる ／ engage=契約して雇う ／ recruit=新しく募集する ／ fire=くびにする ／ dismiss=解雇する",
+      "note": "employ=雇う(正式) ／ hire=(短期でも)雇う・お金を払って借りる ／ engage=契約して雇う ／ recruit=新しく募集する ／ fire=くびにする ／ dismiss=解雇する ／ layoff=会社の都合で仕事からわきへ置く人員整理(fire は本人の落ち度)",
       "words": [
         "employ",
         "hire",
         "engage",
         "recruit",
         "fire",
-        "dismiss"
+        "dismiss",
+        "layoff"
       ]
     },
     {
@@ -2267,9 +2268,10 @@
         "subsidize",
         "sponsor",
         "underwrite",
-        "shoulder"
+        "shoulder",
+        "philanthropy"
       ],
-      "note": "defray=かかる費用を代わりに引き受けて払う ／ subsidize=国などが下から支え、費用の一部を補う ／ sponsor=責任を引き受け、見返りに名前を出してお金で支える ／ underwrite=証書の下に名を書き、損が出たら払うと保証する ／ shoulder=重い荷を肩にかつぐように、費用だけでなく責任・重荷まで自分で背負う"
+      "note": "defray=かかる費用を代わりに引き受けて払う ／ subsidize=国などが下から支え、費用の一部を補う ／ sponsor=責任を引き受け、見返りに名前を出してお金で支える ／ underwrite=証書の下に名を書き、損が出たら払うと保証する ／ shoulder=重い荷を肩にかつぐように、費用だけでなく責任・重荷まで自分で背負う ／ philanthropy=人類を愛して社会のために大きく分け与える慈善(charity は困った人への施し)"
     },
     {
       "title": "使い分け:打ち消す・つり合わせる",
@@ -5296,7 +5298,7 @@
     },
     {
       "title": "使い分け:経済のしくみ(長文の用語)",
-      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿 ／ boom=ドーンと一気にふくらむ好景気(⇔ bust) ／ depression=押し下げられて深く沈んだ不況(recession より深く長い。うつ病・くぼみも) ／ turnover=くるりと回って入れかわる(売上高・離職率) ／ installment=全体を分けた1回分(pay in installments)",
+      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿 ／ boom=ドーンと一気にふくらむ好景気(⇔ bust) ／ depression=押し下げられて深く沈んだ不況(recession より深く長い。うつ病・くぼみも) ／ turnover=くるりと回って入れかわる(売上高・離職率) ／ installment=全体を分けた1回分(pay in installments) ／ merger=2つの会社が溶け合って1つになる合併(acquisition は一方が買い取る) ／ patent=発明を公開する代わりに守ってもらう特許 ／ copyright=作品を写して出す権利=著作権(発明は patent) ／ royalty=王の取り分→作品・特許を使わせてもらう使用料・印税 ／ franchise=特別に与えられた営業権・選挙権",
       "words": [
         "inflation",
         "recession",
@@ -5323,7 +5325,12 @@
         "boom",
         "depression",
         "turnover",
-        "installment"
+        "installment",
+        "merger",
+        "patent",
+        "copyright",
+        "royalty",
+        "franchise"
       ]
     },
     {
@@ -5368,7 +5375,7 @@
     },
     {
       "title": "使い分け:学校・授業・試験",
-      "note": "education=中の力を外へ引き出して育てる教育 ／ school=学ぶ場所(go to school=無冠詞) ／ class=呼び集められたひとまとまり・授業 ／ lesson=読んで身につけるけいこ・教訓 ／ lecture=大勢の前での講義・お説教 ／ grade=階段の一段のような成績・学年 ／ exam=力をはかる正式な試験 ／ test=ためしてみるテスト・検査 ／ quiz=さっと答える小テスト・クイズ ／ scholarship=学ぶ人を助ける奨学金",
+      "note": "education=中の力を外へ引き出して育てる教育 ／ school=学ぶ場所(go to school=無冠詞) ／ class=呼び集められたひとまとまり・授業 ／ lesson=読んで身につけるけいこ・教訓 ／ lecture=大勢の前での講義・お説教 ／ grade=階段の一段のような成績・学年 ／ exam=力をはかる正式な試験 ／ test=ためしてみるテスト・検査 ／ quiz=さっと答える小テスト・クイズ ／ scholarship=学ぶ人を助ける奨学金 ／ curriculum=学びが順に走るコース全体=教育課程 ／ tuition=見守って教えること→その授業料 ／ plagiarism=人の言葉をさらって自分の物にする盗用",
       "words": [
         "education",
         "school",
@@ -5379,7 +5386,10 @@
         "exam",
         "test",
         "quiz",
-        "scholarship"
+        "scholarship",
+        "curriculum",
+        "tuition",
+        "plagiarism"
       ]
     },
     {

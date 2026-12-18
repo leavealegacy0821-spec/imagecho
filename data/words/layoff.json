@@ -1,0 +1,94 @@
+{
+  "word": "layoff",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈleɪɔːf/",
+  "core_image": {
+    "text": "会社の都合で、仕事からわきへ置く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"40\" width=\"80\" height=\"100\"/><rect x=\"44\" y=\"56\" width=\"18\" height=\"18\"/><rect x=\"78\" y=\"56\" width=\"18\" height=\"18\"/><rect x=\"44\" y=\"90\" width=\"18\" height=\"18\"/><rect x=\"78\" y=\"90\" width=\"18\" height=\"18\"/><line x1=\"116\" y1=\"120\" x2=\"158\" y2=\"120\"/><polyline points=\"151,116.2 158,120 151,123.8\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"176\" y2=\"98\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"98\"/></g><text x=\"70\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">会社の都合</text><text x=\"190\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わきへ置く</text></svg>"
+  },
+  "etymology": "lay(置く)+ off(離れて)→ 仕事から離して置く → (不況などによる)一時解雇・人員削減",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of ending a worker’s job, usually because there is not enough work or money."
+    }
+  ],
+  "cautions": [
+    "動詞は句動詞 lay off(lay-laid-laid):be laid off(解雇される)の受け身が多い",
+    "fire は本人の落ち度でくびにする。layoff は会社の業績・不況による人員整理",
+    "可算名詞:mass layoffs(大量解雇)、announce layoffs(人員削減を発表する)",
+    "dismiss は「解雇する」の堅い一般語"
+  ],
+  "patterns": [
+    {
+      "form": "mass layoffs",
+      "meaning": "大量解雇"
+    },
+    {
+      "form": "announce layoffs",
+      "meaning": "人員削減を発表する"
+    },
+    {
+      "form": "be laid off",
+      "meaning": "(会社の都合で)解雇される"
+    },
+    {
+      "form": "lay off workers",
+      "meaning": "従業員を解雇する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "人員削減",
+      "en": "The factory announced 500 layoffs because of falling sales.",
+      "ja": "その工場は売り上げの落ちこみで500人の人員削減を発表した。"
+    },
+    {
+      "source": "original",
+      "label": "大量",
+      "en": "The recession led to mass layoffs in the car industry.",
+      "ja": "不況は自動車業界で大量解雇を引き起こした。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "My father was laid off when the company closed its branch.",
+      "ja": "会社が支店を閉めたとき、父は解雇された。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The firm had to lay off a third of its staff.",
+      "ja": "その会社は従業員の3分の1を解雇せざるをえなかった。"
+    },
+    {
+      "source": "original",
+      "label": "不安",
+      "en": "Workers worry about further layoffs next year.",
+      "ja": "従業員たちは来年さらに人員削減があるのではと心配している。"
+    },
+    {
+      "source": "original",
+      "label": "fire との差",
+      "en": "He wasn’t fired for doing a bad job; he was laid off because of budget cuts.",
+      "ja": "彼は仕事ぶりが悪くてくびになったのではなく、予算削減のために解雇されたのだ。"
+    }
+  ],
+  "check_points": [
+    "be laid off の意味",
+    "fire とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・雇用の長文で出る。be laid off の形で覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5022
+    }
+  ]
+}

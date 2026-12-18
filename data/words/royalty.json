@@ -1,0 +1,97 @@
+{
+  "word": "royalty",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈrɔɪəlti/",
+  "core_image": {
+    "text": "王さまの取り分 → 使わせてもらうお礼のお金",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"30,80 40,50 55,68 70,44 85,68 100,50 110,80\"/><line x1=\"120\" y1=\"92\" x2=\"160\" y2=\"106\"/><polyline points=\"154.6,100.1 160,106 152.1,107.3\"/><ellipse cx=\"190\" cy=\"124\" rx=\"20\" ry=\"6\"/><ellipse cx=\"190\" cy=\"112\" rx=\"20\" ry=\"6\"/><ellipse cx=\"190\" cy=\"100\" rx=\"20\" ry=\"6\"/></g><text x=\"70\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">王の取り分</text><text x=\"190\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">使用料</text></svg>"
+  },
+  "etymology": "royal(王の)+ -ty(状態)→ 王であること・王族 → 王の特権(土地や鉱山を使わせて取り分を取る権利)→ (作品・特許・土地の)使用料・印税",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "members of a royal family."
+    },
+    {
+      "pos": "名詞",
+      "text": "a payment made to a writer, inventor, etc. each time their work is sold or used."
+    }
+  ],
+  "cautions": [
+    "意味が2つ:「王族」(不可算・集合的)と「印税・使用料」(ふつう複数 royalties)。文脈で見分ける",
+    "印税は royalties on / from ~(〜からの印税)の形が多い",
+    "fee はサービスへの料金、royalty は作品・特許・土地を使わせてもらう分の支払い"
+  ],
+  "patterns": [
+    {
+      "form": "royalties on ~",
+      "meaning": "〜の印税"
+    },
+    {
+      "form": "receive royalties",
+      "meaning": "印税を受け取る"
+    },
+    {
+      "form": "pay royalties to ~",
+      "meaning": "〜に使用料を払う"
+    },
+    {
+      "form": "a member of royalty",
+      "meaning": "王族の一員"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "印税",
+      "en": "The writer receives royalties on every copy of her book that is sold.",
+      "ja": "その作家は本が1冊売れるたびに印税を受け取る。"
+    },
+    {
+      "source": "original",
+      "label": "使用料",
+      "en": "The company pays royalties to use the patented technology.",
+      "ja": "その会社は特許のある技術を使うために使用料を払っている。"
+    },
+    {
+      "source": "original",
+      "label": "音楽",
+      "en": "Musicians earn very little in royalties from streaming services.",
+      "ja": "音楽家が配信サービスから得る印税はごくわずかだ。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "The landowner was paid royalties for the oil taken from his land.",
+      "ja": "地主は自分の土地から取れた石油の使用料を受け取った。"
+    },
+    {
+      "source": "original",
+      "label": "王族",
+      "en": "The ceremony was attended by royalty from several countries.",
+      "ja": "式典には数か国の王族が出席した。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The guests were treated like royalty at the hotel.",
+      "ja": "客たちはそのホテルで王族のようにもてなされた。"
+    }
+  ],
+  "check_points": [
+    "2つの意味",
+    "fee とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "著作権・特許の長文で royalties として出る。「王族」の意味も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5021
+    }
+  ]
+}
