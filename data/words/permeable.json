@@ -1,0 +1,88 @@
+{
+  "word": "permeable",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈpɜːrmiəbəl/",
+  "core_image": {
+    "text": "膜のすき間を、通り抜けられる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"42\"/><line x1=\"120\" y1=\"58\" x2=\"120\" y2=\"77\"/><line x1=\"120\" y1=\"93\" x2=\"120\" y2=\"112\"/><line x1=\"120\" y1=\"128\" x2=\"120\" y2=\"145\"/><line x1=\"60\" y1=\"50\" x2=\"180\" y2=\"50\"/><polyline points=\"173,46.2 180,50 173,53.8\"/><line x1=\"60\" y1=\"85\" x2=\"180\" y2=\"85\"/><polyline points=\"173,81.2 180,85 173,88.8\"/></g><text x=\"134\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">膜</text><text x=\"180\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通り抜ける</text></svg>"
+  },
+  "etymology": "per(通って)+ meare(進む)+ -able(〜できる)→ 通り抜けられる → (水・気体が)しみ通る・透過性の → 比喩で(境界が)行き来できる。動詞 permeate(しみ渡る)の仲間",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "allowing liquids or gases to pass through."
+    }
+  ],
+  "cautions": [
+    "反対は impermeable(通さない):impermeable rock(水を通さない岩)",
+    "be permeable to A(Aを通す)の形",
+    "semi-permeable membrane(半透膜)は生物・化学の長文で",
+    "porous=小さな穴だらけで通す/permeable=(穴が見えなくても)通り抜けられる性質"
+  ],
+  "patterns": [
+    {
+      "form": "be permeable to A",
+      "meaning": "Aを通す"
+    },
+    {
+      "form": "a permeable membrane",
+      "meaning": "透過性の膜"
+    },
+    {
+      "form": "impermeable",
+      "meaning": "形 (水などを)通さない"
+    },
+    {
+      "form": "semi-permeable",
+      "meaning": "形 半透性の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "膜",
+      "en": "The cell membrane is permeable to water.",
+      "ja": "細胞膜は水を通す。"
+    },
+    {
+      "source": "original",
+      "label": "土",
+      "en": "Sandy soil is more permeable than clay.",
+      "ja": "砂の多い土は粘土より水を通しやすい。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "The tank is lined with an impermeable material.",
+      "ja": "そのタンクは水を通さない素材で内張りされている。"
+    },
+    {
+      "source": "original",
+      "label": "半透膜",
+      "en": "A semi-permeable membrane lets some molecules through but not others.",
+      "ja": "半透膜は一部の分子は通すが、ほかは通さない。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The border between science and art is more permeable than people think.",
+      "ja": "科学と芸術の境界は、人が思うより行き来しやすい。"
+    }
+  ],
+  "check_points": [
+    "be permeable to A",
+    "反対の語"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理科系の長文で。impermeable / permeate とのつながりで推測させる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5045
+    }
+  ]
+}

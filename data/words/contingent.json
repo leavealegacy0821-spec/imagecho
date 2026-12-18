@@ -1,0 +1,99 @@
+{
+  "word": "contingent",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/kənˈtɪndʒənt/",
+  "core_image": {
+    "text": "何かに触れて、それしだいで決まる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"25\" y=\"90\" width=\"60\" height=\"40\"/><rect x=\"155\" y=\"90\" width=\"60\" height=\"40\"/><line x1=\"90\" y1=\"110\" x2=\"150\" y2=\"110\"/><polyline points=\"143,106.2 150,110 143,113.8\"/></g><text x=\"55\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">条件</text><text x=\"185\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結果</text><text x=\"120\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜しだい</text></svg>"
+  },
+  "etymology": "con(共に)+ tingere(=tangere 触れる)→ contingere(触れる・たまたま起こる)→ 何かに触れていて、それに左右される → 〜しだいの(contingent on)/たまたまの → 名詞:全体の一部として送られる一団(派遣団)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "depending on something else that may or may not happen (contingent on/upon)."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of people representing a country or organization at an event, or forming part of a larger group."
+    }
+  ],
+  "cautions": [
+    "be contingent on/upon A(Aしだいである)の形で出る。depend on の硬い言いかえ",
+    "名詞 contingency(不測の事態):a contingency plan(緊急時の計画)",
+    "名詞 contingent=派遣団・一団:the Japanese contingent(日本選手団)",
+    "hinge on=1点を軸に決まる/contingent on=条件が満たされるかどうかに左右される"
+  ],
+  "patterns": [
+    {
+      "form": "be contingent on/upon A",
+      "meaning": "Aしだいである"
+    },
+    {
+      "form": "a contingent of ~",
+      "meaning": "〜の一団・派遣団"
+    },
+    {
+      "form": "contingency",
+      "meaning": "名 不測の事態"
+    },
+    {
+      "form": "a contingency plan",
+      "meaning": "緊急時の対応計画"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "条件",
+      "en": "The job offer is contingent on your passing a medical check.",
+      "ja": "採用の申し出は、健康診断に合格することが条件だ。"
+    },
+    {
+      "source": "original",
+      "label": "upon",
+      "en": "Our trip is contingent upon the weather.",
+      "ja": "私たちの旅行は天気しだいだ。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Success is contingent on hard work. = Success depends on hard work.",
+      "ja": "成功は努力しだいだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞 一団",
+      "en": "A large contingent of fans traveled to the final.",
+      "ja": "大勢のファンの一団が決勝戦に駆けつけた。"
+    },
+    {
+      "source": "original",
+      "label": "派遣団",
+      "en": "The Japanese contingent marched into the stadium.",
+      "ja": "日本選手団がスタジアムに入場した。"
+    },
+    {
+      "source": "original",
+      "label": "contingency",
+      "en": "We need a contingency plan in case the power fails.",
+      "ja": "停電した場合に備えて緊急時の計画が必要だ。"
+    }
+  ],
+  "check_points": [
+    "contingent on の意味",
+    "contingency plan"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be contingent on = depend on の言いかえ問題で。名詞「一団」の意味も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5043
+    }
+  ]
+}

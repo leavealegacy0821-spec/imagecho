@@ -1309,7 +1309,7 @@
     },
     {
       "title": "使い分け:頼る",
-      "note": "depend on=ぶら下がるように頼る ／ rely on=信頼して頼る ／ count on=当てにする ／ resort to=(最後の手段に)訴える ／ turn to=助けを求めて頼る ／ hinge on=ちょうつがいの一点を軸に全体が回る=その一点しだいで決まる",
+      "note": "depend on=ぶら下がるように頼る ／ rely on=信頼して頼る ／ count on=当てにする ／ resort to=(最後の手段に)訴える ／ turn to=助けを求めて頼る ／ hinge on=ちょうつがいの一点を軸に全体が回る=その一点しだいで決まる ／ contingent=be contingent on=条件が満たされるかに左右される(depend on の硬い形)",
       "words": [
         "depend",
         "rely",
@@ -1317,7 +1317,8 @@
         "resort",
         "turn",
         "trust",
-        "hinge"
+        "hinge",
+        "contingent"
       ]
     },
     {
@@ -1914,6 +1915,15 @@
         "defraud",
         "hoodwink",
         "fleece"
+      ]
+    },
+    {
+      "title": "使い分け:不誠実な・裏切りの",
+      "note": "deceitful=うそを笑顔の裏に隠しもつ(わざとだます) ／ duplicitous=2つの顔で相手ごとにちがうことを言う(二枚舌) ／ treacherous=信じた相手の足もとをすくう(道・天候が見かけより危険にも)",
+      "words": [
+        "deceitful",
+        "duplicitous",
+        "treacherous"
       ]
     },
     {
@@ -6844,11 +6854,13 @@
     },
     {
       "title": "使い分け:しみ通る・行きわたる",
-      "note": "penetrate=かたいものを一点から奥まで突き抜ける ／ permeate=すき間を通ってじわじわすみずみまでしみ渡る ／ pervade=空気のように全体にすでに満ちている(pervasive)",
+      "note": "penetrate=かたいものを一点から奥まで突き抜ける ／ permeate=すき間を通ってじわじわすみずみまでしみ渡る ／ pervade=空気のように全体にすでに満ちている(pervasive) ／ permeable=(形)膜のすき間を通り抜けられる性質(be permeable to A) ／ porous=(形)小さな穴だらけで水・空気が入りこむ(a porous border)",
       "words": [
         "penetrate",
         "permeate",
-        "pervade"
+        "pervade",
+        "permeable",
+        "porous"
       ]
     },
     {
@@ -6954,13 +6966,14 @@
     },
     {
       "title": "使い分け:実現できる・現実的な",
-      "note": "possible=可能性がある(いちばん広い) ／ feasible=時間・お金・技術から見て実際にやれる(計画が主語) ／ viable=始めた後も生きのびて成り立つ(事業・代案) ／ practical=理屈より実際にやって役に立つ(practically=ほとんど) ／ realistic=夢でなく地に足のついた見通し・目標 ／ conceivable=頭の中に宿せる(考えうる)",
+      "note": "possible=可能性がある(いちばん広い) ／ feasible=時間・お金・技術から見て実際にやれる(計画が主語) ／ viable=始めた後も生きのびて成り立つ(事業・代案) ／ practical=理屈より実際にやって役に立つ(practically=ほとんど) ／ realistic=夢でなく地に足のついた見通し・目標 ／ conceivable=頭の中に宿せる(考えうる) ／ pragmatic=主義や理想より、実際にうまくいく方を選ぶ(⇔ idealistic)",
       "words": [
         "feasible",
         "viable",
         "practical",
         "realistic",
-        "conceivable"
+        "conceivable",
+        "pragmatic"
       ]
     },
     {
@@ -7029,12 +7042,13 @@
     },
     {
       "title": "使い分け:話し方・筋道",
-      "note": "fluent=つかえずに水のように流れ出る ／ eloquent=ことばの力で聞く人の心を動かす ／ articulate=考えを一つずつ区切ってはっきり形にする ／ coherent=部分どうしがくっつき合い筋が通る",
+      "note": "fluent=つかえずに水のように流れ出る ／ eloquent=ことばの力で聞く人の心を動かす ／ articulate=考えを一つずつ区切ってはっきり形にする ／ coherent=部分どうしがくっつき合い筋が通る ／ cohesive=部分・メンバーどうしがくっつき合いまとまる(集団の結束 cohesion)",
       "words": [
         "fluent",
         "eloquent",
         "articulate",
-        "coherent"
+        "coherent",
+        "cohesive"
       ]
     },
     {
