@@ -1,0 +1,94 @@
+{
+  "word": "opponent",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈpoʊnənt/",
+  "core_image": {
+    "text": "自分の正面に立ちはだかる相手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"76\" x2=\"90\" y2=\"70\"/><line x1=\"180\" y1=\"76\" x2=\"150\" y2=\"70\"/><line x1=\"98\" y1=\"60\" x2=\"112\" y2=\"60\"/><polyline points=\"105,56.2 112,60 105,63.8\"/><line x1=\"142\" y1=\"60\" x2=\"128\" y2=\"60\"/><polyline points=\"135,63.8 128,60 135,56.2\"/></g><text x=\"120\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">向かい合う</text><text x=\"120\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">対戦相手</text></svg>"
+  },
+  "etymology": "op(ob=〜に向かって) + pon(置く。position と同じ) + ent(人) → 向かい側に置かれた人 → 対戦相手・反対者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person you compete against, or a person who disagrees with an idea or plan."
+    }
+  ],
+  "cautions": [
+    "試合・選挙の「対戦相手」と、計画・考えに「反対する人」(an opponent of A)の2つ",
+    "rival=同じものをねらって長く競い合う好敵手/opponent=その場で正面に向かい合う相手/enemy=憎み合う敵",
+    "動詞 oppose(反対する)、形容詞 opposite(反対側の)と同じ仲間",
+    "proponent=賛成者・支持者 が反対語"
+  ],
+  "patterns": [
+    {
+      "form": "an opponent of A",
+      "meaning": "Aに反対する人"
+    },
+    {
+      "form": "beat / defeat an opponent",
+      "meaning": "相手を負かす"
+    },
+    {
+      "form": "a political opponent",
+      "meaning": "政敵"
+    },
+    {
+      "form": "proponent",
+      "meaning": "支持者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "試合の相手",
+      "en": "She shook hands with her opponent before the match.",
+      "ja": "彼女は試合前に相手と握手した。"
+    },
+    {
+      "source": "original",
+      "label": "負かす",
+      "en": "He defeated his opponent in the final round.",
+      "ja": "彼は最終ラウンドで相手を打ち負かした。"
+    },
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "The two opponents debated on TV.",
+      "ja": "二人の対立候補はテレビで討論した。"
+    },
+    {
+      "source": "original",
+      "label": "反対者",
+      "en": "He is a strong opponent of nuclear power.",
+      "ja": "彼は原子力発電の強い反対者だ。"
+    },
+    {
+      "source": "original",
+      "label": "rival とのちがい",
+      "en": "They were lifelong rivals, and today they are opponents in the final.",
+      "ja": "二人は生涯の好敵手で、今日は決勝で対戦相手になる。"
+    },
+    {
+      "source": "original",
+      "label": "proponent との対比",
+      "en": "Both proponents and opponents of the plan spoke at the meeting.",
+      "ja": "その計画の賛成派も反対派も会議で発言した。"
+    }
+  ],
+  "check_points": [
+    "an opponent of A の意味",
+    "rival / opponent / enemy のちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "「反対者」の意味(opponents of the law)が長文で狙われる。oppose との関係も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5110
+    }
+  ]
+}

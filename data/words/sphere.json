@@ -1,0 +1,94 @@
+{
+  "word": "sphere",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/sfɪr/",
+  "core_image": {
+    "text": "まるい球、その球が包みこむ範囲",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"80\" r=\"34\"/><ellipse cx=\"120\" cy=\"80\" rx=\"34\" ry=\"10\"/><circle cx=\"120\" cy=\"80\" r=\"56\" stroke-dasharray=\"4 4\"/></g><text x=\"120\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">球</text><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">影響の範囲</text></svg>"
+  },
+  "etymology": "ギリシャ語 sphaira(ボール・球) → 球 → 球のように包みこむ範囲 → 活動・影響の範囲・分野。atmosphere(大気=蒸気の球)、hemisphere(半球)も同じ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a round solid shape like a ball, or an area of activity, interest or influence."
+    }
+  ],
+  "cautions": [
+    "「球(体)」と「(活動・影響の)範囲・領域」の2つ",
+    "sphere of influence=勢力範囲(歴史・国際関係で頻出)",
+    "in the political / public sphere=政治・公の世界で",
+    "field=分野/sphere=影響・活動がまるく広がって包む範囲/realm=別世界のような領域"
+  ],
+  "patterns": [
+    {
+      "form": "a sphere",
+      "meaning": "球"
+    },
+    {
+      "form": "sphere of influence",
+      "meaning": "勢力範囲"
+    },
+    {
+      "form": "the public / private sphere",
+      "meaning": "公の・私的な領域"
+    },
+    {
+      "form": "hemisphere / atmosphere",
+      "meaning": "半球・大気"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "球",
+      "en": "The earth is not a perfect sphere.",
+      "ja": "地球は完全な球ではない。"
+    },
+    {
+      "source": "original",
+      "label": "勢力範囲",
+      "en": "The region was within the Russian sphere of influence.",
+      "ja": "その地域はロシアの勢力範囲内にあった。"
+    },
+    {
+      "source": "original",
+      "label": "公の世界",
+      "en": "Women have become more active in the public sphere.",
+      "ja": "女性は公の場でより活躍するようになった。"
+    },
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "She is an expert in the sphere of education.",
+      "ja": "彼女は教育の分野の専門家だ。"
+    },
+    {
+      "source": "original",
+      "label": "私生活",
+      "en": "He keeps his work and private spheres separate.",
+      "ja": "彼は仕事と私生活をはっきり分けている。"
+    },
+    {
+      "source": "original",
+      "label": "hemisphere",
+      "en": "Australia is in the Southern Hemisphere.",
+      "ja": "オーストラリアは南半球にある。"
+    }
+  ],
+  "check_points": [
+    "sphere of influence の意味",
+    "atmosphere・hemisphere とのつながり"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "sphere of influence、the public sphere が歴史・社会の長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5114
+    }
+  ]
+}

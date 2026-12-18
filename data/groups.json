@@ -2409,7 +2409,7 @@
     },
     {
       "title": "使い分け:習慣・慣例",
-      "note": "habit=個人の無意識のくせ ／ custom=社会の習慣 ／ convention=社会のしきたり・大会 ／ practice=実際の慣行 ／ manner=(人の)作法 ／ fashion=流行 ／ culture=人々が耕し育てた暮らし方(文化) ／ tradition=昔から受けつがれたやり方(伝統)",
+      "note": "habit=個人の無意識のくせ ／ custom=社会の習慣 ／ convention=社会のしきたり・大会 ／ practice=実際の慣行 ／ manner=(人の)作法 ／ fashion=流行 ／ culture=人々が耕し育てた暮らし方(文化) ／ tradition=昔から受けつがれたやり方(伝統) ／ routine=いつも同じ道をたどる決まった手順・日課(意識してこなす) ／ ritual=決まった形を意味をこめてなぞる儀式・お決まりの習慣",
       "words": [
         "habit",
         "custom",
@@ -2418,7 +2418,9 @@
         "manner",
         "fashion",
         "culture",
-        "tradition"
+        "tradition",
+        "ritual",
+        "routine"
       ]
     },
     {
@@ -2512,7 +2514,7 @@
     },
     {
       "title": "使い分け:範囲・程度",
-      "note": "range=幅・範囲 ／ scope=見渡せる範囲 ／ extent=広がりの度合い ／ span=端から端までの長さ ／ field=分野 ／ margin=余白・差 ／ degree=程度 ／ scale=規模",
+      "note": "range=幅・範囲 ／ scope=見渡せる範囲 ／ extent=広がりの度合い ／ span=端から端までの長さ ／ field=分野 ／ margin=余白・差 ／ degree=程度 ／ scale=規模 ／ realm=王国のように区切られた別世界のような領域 ／ domain=主人の力・責任がおよぶ受けもち範囲 ／ sphere=球のようにまるく包む活動・影響の範囲",
       "words": [
         "range",
         "scope",
@@ -2521,7 +2523,10 @@
         "field",
         "margin",
         "degree",
-        "scale"
+        "scale",
+        "realm",
+        "domain",
+        "sphere"
       ]
     },
     {
@@ -5445,7 +5450,7 @@
     },
     {
       "title": "使い分け:人間関係",
-      "note": "relationship=人と人をむすぶつながりのあり方 ／ friendship=友だちどうしの友情 ／ friend=友だち ／ acquaintance=少しだけ知っている顔見知り ／ colleague=同じ職場の同僚 ／ partner=いっしょにする相手・パートナー ／ companion=パンを分け合うようにそばにいる連れ ／ spouse=結婚を約束した相手=配偶者 ／ sibling=同じ親から生まれたきょうだい ／ ancestor=前を歩いていった先祖(⇔descendant) ／ enemy=友でない敵",
+      "note": "relationship=人と人をむすぶつながりのあり方 ／ friendship=友だちどうしの友情 ／ friend=友だち ／ acquaintance=少しだけ知っている顔見知り ／ colleague=同じ職場の同僚 ／ partner=いっしょにする相手・パートナー ／ companion=パンを分け合うようにそばにいる連れ ／ spouse=結婚を約束した相手=配偶者 ／ sibling=同じ親から生まれたきょうだい ／ ancestor=前を歩いていった先祖(⇔descendant) ／ enemy=友でない敵 ／ counterpart=別の国・組織で鏡のように同じ立場にいる相手",
       "words": [
         "relationship",
         "friendship",
@@ -5456,7 +5461,8 @@
         "spouse",
         "sibling",
         "ancestor",
-        "enemy"
+        "enemy",
+        "counterpart"
       ]
     },
     {
@@ -5592,7 +5598,7 @@
     },
     {
       "title": "使い分け:勝ち負け・競争",
-      "note": "win=勝つ ／ victory=相手に打ち勝つ勝利 ／ triumph=喜びにわきかえる大勝利・大成功 ／ success=うまくいく成功(successful ／ successive) ／ champion=勝ちぬいた優勝者 ／ defeat=打ちくずして負かす・敗北 ／ beat=負かす ／ loss=もっていたものをなくすこと・損失・負け ／ failure=ねらいからはずれる失敗 ／ competition=同じものを求めてきそい合う競争・大会 ／ contest=どちらが上かを争うコンテスト ／ rival=同じ川をはさんできそう好敵手 ／ vanquish=完全に打ち負かして足もとにひれ伏させる(defeat より強い) ／ overpower=力の差で上からぐっと押さえこむ(取り押さえる・においに参る) ／ subjugate=征服した後、くびきの下に押さえつけて従わせつづける ／ debacle=せき止めていた氷が一気に崩れるような総崩れ・大敗 ／ fiasco=期待されていたのにぶざまに終わる笑いものの大失敗",
+      "note": "win=勝つ ／ victory=相手に打ち勝つ勝利 ／ triumph=喜びにわきかえる大勝利・大成功 ／ success=うまくいく成功(successful ／ successive) ／ champion=勝ちぬいた優勝者 ／ defeat=打ちくずして負かす・敗北 ／ beat=負かす ／ loss=もっていたものをなくすこと・損失・負け ／ failure=ねらいからはずれる失敗 ／ competition=同じものを求めてきそい合う競争・大会 ／ contest=どちらが上かを争うコンテスト ／ rival=同じ川をはさんできそう好敵手 ／ vanquish=完全に打ち負かして足もとにひれ伏させる(defeat より強い) ／ overpower=力の差で上からぐっと押さえこむ(取り押さえる・においに参る) ／ subjugate=征服した後、くびきの下に押さえつけて従わせつづける ／ debacle=せき止めていた氷が一気に崩れるような総崩れ・大敗 ／ fiasco=期待されていたのにぶざまに終わる笑いものの大失敗 ／ opponent=その場で正面に向かい合う対戦相手・反対者",
       "words": [
         "victory",
         "triumph",
@@ -5608,7 +5614,8 @@
         "overpower",
         "subjugate",
         "debacle",
-        "fiasco"
+        "fiasco",
+        "opponent"
       ]
     },
     {
@@ -7741,6 +7748,16 @@
         "callow",
         "juvenile",
         "puerile"
+      ]
+    },
+    {
+      "title": "使い分け:設備・装置・しくみ",
+      "note": "equipment=目的のためにそろえる道具ひとそろい(不可算) ／ facility=ことを楽にしてくれる建物・場所の設備(ふつう facilities) ／ device=目的のために工夫した1つの機器(可算) ／ mechanism=中で部品がかみ合って動くしくみ",
+      "words": [
+        "equipment",
+        "facility",
+        "device",
+        "mechanism"
       ]
     },
     {

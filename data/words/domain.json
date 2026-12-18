@@ -1,0 +1,94 @@
+{
+  "word": "domain",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/doʊˈmeɪn/",
+  "core_image": {
+    "text": "主人の力がおよぶ、自分の受けもち範囲",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"40\" width=\"160\" height=\"100\" stroke-dasharray=\"5 4\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"76\" x2=\"92\" y2=\"66\"/><line x1=\"120\" y1=\"76\" x2=\"148\" y2=\"66\"/></g><text x=\"70\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自分の領分</text><text x=\"168\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここまで</text></svg>"
+  },
+  "etymology": "ラテン語 dominus(主人。dominate・dominant と同じ) → 主人がもつ土地 → 力・権限がおよぶ範囲 → 分野・(ネットの)ドメイン",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area of knowledge or activity, an area controlled by a person or government, or a part of an internet address."
+    }
+  ],
+  "cautions": [
+    "もとは「主人の土地・領地」。今は「(知識・活動・責任の)領域・分野」",
+    "in the public domain=(著作権が切れて・公開されて)だれでも使える(定番)",
+    "field=学問・仕事の分野/realm=別世界のような領域/domain=だれかの責任や支配が及ぶ受けもち範囲(Cooking is his domain.)",
+    "dominate(支配する)と同じ仲間"
+  ],
+  "patterns": [
+    {
+      "form": "the domain of A",
+      "meaning": "Aの領域"
+    },
+    {
+      "form": "in the public domain",
+      "meaning": "公開されて・著作権切れで"
+    },
+    {
+      "form": "A's domain",
+      "meaning": "Aの受けもち・得意分野"
+    },
+    {
+      "form": "domain name",
+      "meaning": "ドメイン名"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "This question is outside the domain of economics.",
+      "ja": "この問題は経済学の領域外だ。"
+    },
+    {
+      "source": "original",
+      "label": "受けもち",
+      "en": "The kitchen is my father's domain.",
+      "ja": "台所は父の受けもちだ。"
+    },
+    {
+      "source": "original",
+      "label": "public domain",
+      "en": "This old novel is now in the public domain.",
+      "ja": "この古い小説は今では著作権が切れて自由に使える。"
+    },
+    {
+      "source": "original",
+      "label": "領地",
+      "en": "The lord's domain stretched to the river.",
+      "ja": "領主の領地は川まで広がっていた。"
+    },
+    {
+      "source": "original",
+      "label": "かつての独占",
+      "en": "Science was once the domain of men.",
+      "ja": "科学はかつて男性だけの領域だった。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "The company bought a new domain name.",
+      "ja": "その会社は新しいドメイン名を買った。"
+    }
+  ],
+  "check_points": [
+    "in the public domain の意味",
+    "dominate とのつながり"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "the domain of A(〜の領域)、public domain が長文・語彙問題に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5113
+    }
+  ]
+}
