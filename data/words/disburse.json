@@ -1,0 +1,89 @@
+{
+  "word": "disburse",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪsˈbɜːrs/",
+  "core_image": {
+    "text": "金庫(財布)からお金を外へ払い出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"60\" height=\"70\"/><circle cx=\"70\" cy=\"100\" r=\"8\"/><line x1=\"104\" y1=\"90\" x2=\"150\" y2=\"90\"/><polyline points=\"143,86.2 150,90 143,93.8\"/><circle cx=\"170\" cy=\"90\" r=\"8\"/><circle cx=\"192\" cy=\"96\" r=\"8\"/><circle cx=\"214\" cy=\"88\" r=\"8\"/></g><text x=\"70\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">基金</text><text x=\"192\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">支払う</text></svg>"
+  },
+  "etymology": "dis(外へ)+ bourse(財布。purse と同じ根)→ 財布から外へ出す → (基金・組織が)お金を支払う・支出する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to pay out money from a fund that has been collected for a purpose."
+    }
+  ],
+  "cautions": [
+    "個人の買い物には使わない。政府・基金・銀行などが「集めたお金を払い出す」",
+    "disperse(散らす)とつづりが似ているので注意",
+    "reimburse=立て替えたお金を払い戻す/disburse=基金から払い出す/remit=送金する"
+  ],
+  "patterns": [
+    {
+      "form": "disburse funds / money",
+      "meaning": "資金を支出する"
+    },
+    {
+      "form": "disburse A to B",
+      "meaning": "AをBに支払う"
+    },
+    {
+      "form": "disbursement",
+      "meaning": "名 支出・支払い"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The government will disburse emergency funds to the flood victims.",
+      "ja": "政府は洪水の被災者に緊急資金を支出する予定だ。"
+    },
+    {
+      "source": "original",
+      "label": "奨学金",
+      "en": "Scholarships are disbursed at the start of each term.",
+      "ja": "奨学金は各学期の始めに支払われる。"
+    },
+    {
+      "source": "original",
+      "label": "援助",
+      "en": "The charity disbursed more than one million dollars last year.",
+      "ja": "その慈善団体は昨年100万ドル以上を支出した。"
+    },
+    {
+      "source": "original",
+      "label": "銀行",
+      "en": "The loan will be disbursed in three payments.",
+      "ja": "融資は3回に分けて支払われる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The disbursement of aid was delayed by the war.",
+      "ja": "援助金の支払いは戦争で遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He was reimbursed for travel costs, but no other money was disbursed.",
+      "ja": "彼は旅費を払い戻されたが、それ以外のお金は支出されなかった。"
+    }
+  ],
+  "check_points": [
+    "disperse とのちがい",
+    "reimburse とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・援助の長文で disburse funds の形。reimburse / disperse との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5055
+    }
+  ]
+}
