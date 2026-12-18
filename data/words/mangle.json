@@ -1,0 +1,97 @@
+{
+  "word": "mangle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈmæŋɡl/",
+  "core_image": {
+    "text": "形がわからなくなるほど、ぐしゃぐしゃにつぶす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><polyline points=\"140,135 150,105 160,125 172,95 182,128 195,100 205,135\"/><line x1=\"135\" y1=\"138\" x2=\"210\" y2=\"138\"/><line x1=\"70\" y1=\"70\" x2=\"135\" y2=\"105\"/><polyline points=\"130.6,98.3 135,105 127,105\"/></g><text x=\"175\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぐしゃぐしゃ</text></svg>"
+  },
+  "etymology": "古フランス語 mahaignier(傷つける)系 → ひどく傷つけて形をくずす → 物を「めちゃめちゃにつぶす」/言葉・曲を「台なしにする・めちゃくちゃに言う」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to badly damage something by crushing or twisting it so that it loses its shape."
+    },
+    {
+      "pos": "動詞",
+      "text": "to spoil something such as a text, a name, or a piece of music by saying or doing it badly."
+    }
+  ],
+  "cautions": [
+    "物理的に「つぶれてねじれて形がわからない」状態。事故で車・体がめちゃめちゃになる場面でよく使う(be mangled)",
+    "比喩で「言葉・名前・翻訳・曲をめちゃくちゃにする」(mangle a translation / mangle someone's name)",
+    "damage=損なう(一般)/maim=手足を失わせる/mangle=つぶし・ねじって形をくずす、というちがい"
+  ],
+  "patterns": [
+    {
+      "form": "be badly mangled",
+      "meaning": "ひどくつぶれる"
+    },
+    {
+      "form": "a mangled car / body",
+      "meaning": "めちゃめちゃになった車・体"
+    },
+    {
+      "form": "mangle a translation",
+      "meaning": "翻訳をめちゃくちゃにする"
+    },
+    {
+      "form": "mangle one's name",
+      "meaning": "名前を言いまちがえる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事故",
+      "en": "The car was badly mangled in the accident.",
+      "ja": "その車は事故でめちゃめちゃにつぶれた。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "His hand was nearly mangled in the machine.",
+      "ja": "彼の手はもう少しで機械に巻きこまれてつぶれるところだった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Rescue workers pulled the driver from the mangled wreck.",
+      "ja": "救助隊はめちゃめちゃになった残骸から運転手を助け出した。"
+    },
+    {
+      "source": "original",
+      "label": "翻訳",
+      "en": "The machine translation completely mangled the meaning of the poem.",
+      "ja": "機械翻訳はその詩の意味を完全に台なしにした。"
+    },
+    {
+      "source": "original",
+      "label": "名前",
+      "en": "The announcer mangled the names of the foreign players.",
+      "ja": "アナウンサーは外国人選手の名前をめちゃくちゃに発音した。"
+    },
+    {
+      "source": "original",
+      "label": "曲",
+      "en": "The band mangled my favorite song.",
+      "ja": "そのバンドは私の好きな曲を台なしにした。"
+    }
+  ],
+  "check_points": [
+    "事故の be mangled の意味",
+    "比喩の mangle(翻訳・名前)"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の事故・災害の場面や、言葉を台なしにする比喩で出る。damage, maim との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5081
+    }
+  ]
+}

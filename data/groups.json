@@ -117,7 +117,7 @@
     },
     {
       "title": "使い分け:説明する",
-      "note": "explain=わかるように筋道を示す ／ describe=様子を言葉で描く ／ illustrate=例・図で示す ／ clarify=もやを晴らしてはっきりさせる ／ define=境界を決めて意味を定める ／ interpret=自分なりに読み解く ／ account for=理由を説明する ／ elucidate=こみ入ったところに光を当てて解き明かす(硬い) ／ expound=考えを外に並べて順々に長く説く(expound on A) ／ illuminate=光を当てて照らし出す・明らかにする",
+      "note": "explain=わかるように筋道を示す ／ describe=様子を言葉で描く ／ illustrate=例・図で示す ／ clarify=もやを晴らしてはっきりさせる ／ define=境界を決めて意味を定める ／ interpret=自分なりに読み解く ／ account for=理由を説明する ／ elucidate=こみ入ったところに光を当てて解き明かす(硬い) ／ expound=考えを外に並べて順々に長く説く(expound on A) ／ illuminate=光を当てて照らし出す・明らかにする ／ explicate=たたまれた意味を1つずつ広げて解説する(学術的) ／ demystify=なぞの霧を取りはらって身近にする",
       "words": [
         "explain",
         "describe",
@@ -128,12 +128,14 @@
         "account",
         "elucidate",
         "expound",
-        "illuminate"
+        "illuminate",
+        "explicate",
+        "demystify"
       ]
     },
     {
       "title": "使い分け:縮める・要約する",
-      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす",
+      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす ／ encapsulate=本質を小さなカプセルにぎゅっと詰めこむ(1語・1場面に凝縮)",
       "words": [
         "summarize",
         "condense",
@@ -141,7 +143,8 @@
         "abbreviate",
         "shrink",
         "abridge",
-        "truncate"
+        "truncate",
+        "encapsulate"
       ]
     },
     {
@@ -2027,7 +2030,7 @@
     },
     {
       "title": "使い分け:傷つける・損なう",
-      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす) ／ scuff=こすれて表面に浅いすれ跡をつける(scratch はひっかく線) ／ chip=かたい物のふちが小さく欠けとれる(chip in=出し合う) ／ fray=端がこすれて糸がほつれる/神経がすり減る(tempers fray) ／ maim=手足など体の一部を一生使えないほど傷つける ／ mutilate=切り取り刻んで元の形を損なう(作品・文章にも) ／ debase=混ぜ物・安っぽさで本来の価値・品位を落とす ／ detract=(detract from A)価値・魅力の一部を引きはがして減らす(distract=気をそらす と区別) ／ cripple=手足をきかなくして、中心のはたらきをまひさせる(cripple the economy) ／ founder=水が入って沈むように、進む途中でだめになる(founder on A。創設者の founder と区別)",
+      "note": "hurt=痛める(体・心) ／ injure=事故でけがさせる ／ harm=害を与える ／ damage=物に損害を与える ／ impair=はたらきを弱める ／ spoil=台無しにする ／ ruin=めちゃくちゃにする ／ undermine=下から掘ってじわじわ弱める ／ wound=刃物・武器で切られた傷(be wounded) ／ mar=きれいなものに傷を一つ付けて全体を台無しにする ／ deface=表面に落書きや傷をつけて見た目をこわす ／ blemish=きれいな表面にぽつんとある小さなしみ・汚点 ／ vandalize=他人や公共の物をわざと壊す・荒らす ／ sabotage=中に入りこみ、わざと壊して失敗させる ／ bruise=ぶつけて皮ふの下にできる青あざ(切れていない) ／ sprain=関節をひねってすじを痛める(sprain one's ankle) ／ scar=治ったあとも残る消えない傷あと ／ dent=かたい表面をベコッとへこませる(make a dent in A=Aを少し減らす) ／ scuff=こすれて表面に浅いすれ跡をつける(scratch はひっかく線) ／ chip=かたい物のふちが小さく欠けとれる(chip in=出し合う) ／ fray=端がこすれて糸がほつれる/神経がすり減る(tempers fray) ／ maim=手足など体の一部を一生使えないほど傷つける ／ mutilate=切り取り刻んで元の形を損なう(作品・文章にも) ／ debase=混ぜ物・安っぽさで本来の価値・品位を落とす ／ detract=(detract from A)価値・魅力の一部を引きはがして減らす(distract=気をそらす と区別) ／ cripple=手足をきかなくして、中心のはたらきをまひさせる(cripple the economy) ／ founder=水が入って沈むように、進む途中でだめになる(founder on A。創設者の founder と区別) ／ mangle=つぶし・ねじって形がわからなくなる ／ lacerate=ぎざぎざに皮ふを裂く(裂傷) ／ maul=猛獣が爪と牙で襲って引き裂く",
       "words": [
         "hurt",
         "injure",
@@ -2055,7 +2058,10 @@
         "debase",
         "detract",
         "cripple",
-        "founder"
+        "founder",
+        "mangle",
+        "lacerate",
+        "maul"
       ]
     },
     {
@@ -4524,7 +4530,7 @@
     },
     {
       "title": "使い分け:触れる・たたく",
-      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉) ／ caress=愛しいものを手でやさしくゆっくりなでる(stroke より愛情がこもる) ／ pound=重い力でどんどんと何度も打ちつける(心臓がどきどき も) ／ batter=何度も打ちつけてぼろぼろに傷めつける(battered=ぼろぼろの) ／ thump=こぶしや重い物でどすんと鈍い音で打つ ／ smack=手のひらでぴしゃっと鋭い音で打つ(smack of A=〜の気味がある) ／ pummel=こぶしで何発もなぐり続ける(punch は1発) ／ lash=むちのようにびしっと打つ(lash out at A=激しく非難する) ／ knead=手のひらで押しては折り返してこねる・もむ",
+      "note": "touch=触れる(広い) ／ stroke=手でさっとなでる ／ rub=押しつけてこする ／ scratch=つめでひっかく ／ pat=手のひらでぽんぽん ／ tap=指先でとんとん ／ poke=指や棒の先でつんとつつく ／ pinch=親指と人さし指できゅっとつまむ ／ knock=こぶしでこつんと打つ ／ kick=足でぽんとける(kick off=始める) ／ punch=にぎりこぶしでばしっとなぐる ／ slap=手のひらでぴしゃりとたたく ／ clap=両手を打ち合わせてぱちぱち ／ smash=強くたたきつけてこなごなに ／ bump=うっかりごつんとぶつかる(bump into=ばったり会う) ／ nudge=ひじでそっとつついてうながす ／ tickle=こちょこちょくすぐる ／ scrape=固い面をガリガリこすり取る・すりむく ／ graze=表面すれすれを軽くかすめる(家畜が草を食べる も) ／ prod=棒や指でつついて動かす・せっついて〜させる(prod A into doing) ／ jab=とがった先やひじですばやくぐさっと突く(a jab at A=皮肉) ／ caress=愛しいものを手でやさしくゆっくりなでる(stroke より愛情がこもる) ／ pound=重い力でどんどんと何度も打ちつける(心臓がどきどき も) ／ batter=何度も打ちつけてぼろぼろに傷めつける(battered=ぼろぼろの) ／ thump=こぶしや重い物でどすんと鈍い音で打つ ／ smack=手のひらでぴしゃっと鋭い音で打つ(smack of A=〜の気味がある) ／ pummel=こぶしで何発もなぐり続ける(punch は1発) ／ lash=むちのようにびしっと打つ(lash out at A=激しく非難する) ／ knead=手のひらで押しては折り返してこねる・もむ ／ thrash=激しく何度も打つ・ばたつく・大勝する ／ swat=虫などを平たいものでパシッとはたく ／ clout=がつんと一撃→物事を動かす影響力",
       "words": [
         "touch",
         "stroke",
@@ -4554,7 +4560,10 @@
         "smack",
         "pummel",
         "lash",
-        "knead"
+        "knead",
+        "thrash",
+        "swat",
+        "clout"
       ]
     },
     {
@@ -4874,7 +4883,7 @@
     },
     {
       "title": "使い分け:つなぐ・まぜる・分ける",
-      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植) ／ meld=境目が消えるまで自然にとけ合う(味・文化) ／ whisk=泡立て器で空気を入れるようにさっと混ぜる ／ churn=中身全体をぐるぐる激しくかき回す(churn out=次々に量産)",
+      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植) ／ meld=境目が消えるまで自然にとけ合う(味・文化) ／ whisk=泡立て器で空気を入れるようにさっと混ぜる ／ churn=中身全体をぐるぐる激しくかき回す(churn out=次々に量産) ／ cement=固まる接着剤のように関係・地位をがっちり固める",
       "words": [
         "connect",
         "link",
@@ -4905,7 +4914,8 @@
         "graft",
         "meld",
         "whisk",
-        "churn"
+        "churn",
+        "cement"
       ]
     },
     {

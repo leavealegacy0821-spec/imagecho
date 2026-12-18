@@ -1,0 +1,93 @@
+{
+  "word": "explicate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈeksplɪkeɪt/",
+  "core_image": {
+    "text": "折りたたまれた考えを、1つずつ広げて見せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><polyline points=\"120,100 140,80 160,100 180,80 200,100\"/><rect x=\"120\" y=\"115\" width=\"80\" height=\"20\"/><line x1=\"70\" y1=\"70\" x2=\"115\" y2=\"90\"/><polyline points=\"110.1,83.6 115,90 107,90.7\"/></g><text x=\"160\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">広げる</text><text x=\"92\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">細かく</text></svg>"
+  },
+  "etymology": "ex(外へ)+ plicare(ラテン語 折りたたむ)→ たたまれたものを外へ広げる → 難しい文章・理論を細部まで「解説する・詳しく説明する」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to explain an idea or a piece of writing in detail, especially a difficult one."
+    }
+  ],
+  "cautions": [
+    "explain より硬く、学術的な文章・理論・詩などを「細部まで分析して解説する」ときに使う",
+    "同じ語根 plic(折る)をもつ語:complicated(いっしょに折りこまれた=複雑な)、implicit(中に折りこまれた=暗黙の)、explicit(外に広げた=明白な)",
+    "explain=わかるように言う(一般)/elucidate=暗いところに光を当ててはっきりさせる/expound=考えを順に詳しく述べる/explicate=たたまれた意味を1つずつ広げて解説する"
+  ],
+  "patterns": [
+    {
+      "form": "explicate a text / a poem",
+      "meaning": "文章・詩を解説する"
+    },
+    {
+      "form": "explicate a theory",
+      "meaning": "理論を詳しく説明する"
+    },
+    {
+      "form": "explicate the meaning of ~",
+      "meaning": "〜の意味を解き明かす"
+    },
+    {
+      "form": "explication",
+      "meaning": "名 解説・詳しい説明"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "詩",
+      "en": "The teacher explicated the poem line by line.",
+      "ja": "先生はその詩を1行ずつ解説した。"
+    },
+    {
+      "source": "original",
+      "label": "理論",
+      "en": "The book explicates Darwin's theory in simple terms.",
+      "ja": "その本はダーウィンの理論をやさしい言葉で詳しく説明している。"
+    },
+    {
+      "source": "original",
+      "label": "意味",
+      "en": "Scholars have tried to explicate the meaning of this passage for centuries.",
+      "ja": "学者たちは何世紀にもわたってこの一節の意味を解き明かそうとしてきた。"
+    },
+    {
+      "source": "original",
+      "label": "論文",
+      "en": "In this paper, I will explicate the reasons behind the policy change.",
+      "ja": "この論文では、政策転換の背後にある理由を詳しく説明する。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "His explication of the novel helped me understand its hidden themes.",
+      "ja": "彼の解説のおかげで、その小説に隠れたテーマが理解できた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "It is one thing to state a rule and another to explicate it.",
+      "ja": "規則を述べることと、それを詳しく説明することは別のことだ。"
+    }
+  ],
+  "check_points": [
+    "explicit とのつながり(plic=折る)",
+    "explain とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文・評論で「解説する」の言いかえに出る。語根 plic(折る)から意味を推測させる問題に使われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5078
+    }
+  ]
+}
