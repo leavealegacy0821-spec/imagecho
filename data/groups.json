@@ -528,7 +528,7 @@
     },
     {
       "title": "使い分け:説得する",
-      "note": "persuade=説いて行動させる ／ convince=説いて信じさせる ／ induce=誘い込んでさせる ／ dissuade=説いてやめさせる ／ prompt=きっかけを与える ／ tempt=誘惑する ／ coax=やさしく根気よくなだめてその気にさせる ／ lure=えさをちらつかせておびき寄せる ／ entice=魅力で気を引いてその気にさせる ／ cajole=おだてと甘いことばで言いくるめる(cajole A into doing) ／ wheedle=甘えた口調でねだって引き出す(wheedle B out of A) ／ seduce=魅力で正しい道からわきへ誘いこむ(seduce A into doing) ／ bribe=お金をこっそり渡して不正に動かす(bribe A to do)",
+      "note": "persuade=説いて行動させる ／ convince=説いて信じさせる ／ induce=誘い込んでさせる ／ dissuade=説いてやめさせる ／ prompt=きっかけを与える ／ tempt=誘惑する ／ coax=やさしく根気よくなだめてその気にさせる ／ lure=えさをちらつかせておびき寄せる ／ entice=魅力で気を引いてその気にさせる ／ cajole=おだてと甘いことばで言いくるめる(cajole A into doing) ／ wheedle=甘えた口調でねだって引き出す(wheedle B out of A) ／ seduce=魅力で正しい道からわきへ誘いこむ(seduce A into doing) ／ bribe=お金をこっそり渡して不正に動かす(bribe A to do) ／ inveigle=目をくらます手口でずるく引きこむ(inveigle 人 into doing)",
       "words": [
         "persuade",
         "convince",
@@ -542,7 +542,8 @@
         "cajole",
         "wheedle",
         "seduce",
-        "bribe"
+        "bribe",
+        "inveigle"
       ]
     },
     {
@@ -888,7 +889,7 @@
     },
     {
       "title": "使い分け:満足させる",
-      "note": "satisfy=望みを満たす ／ content=(それで)満足している ／ fulfill=約束・条件を最後まで満たす ／ entertain=楽しませる ／ gratify=望みを満たしてありがたくうれしくさせる ／ satiate=もう入らないほどいっぱいに満たす(飽きることも) ／ whet=刃をとぐように、食欲・興味をかき立てる(まだ満たさない)",
+      "note": "satisfy=望みを満たす ／ content=(それで)満足している ／ fulfill=約束・条件を最後まで満たす ／ entertain=楽しませる ／ gratify=望みを満たしてありがたくうれしくさせる ／ satiate=もう入らないほどいっぱいに満たす(飽きることも) ／ whet=刃をとぐように、食欲・興味をかき立てる(まだ満たさない) ／ slake=かわき・欲をゆるめてしずめる(slake one's thirst) ／ sate=欲を限界まで満たしきる(be sated=満ち足りる・飽きる) ／ cloy=甘さ・よさが過ぎて胸やけさせる(cloying=甘ったるい)",
       "words": [
         "satisfy",
         "content",
@@ -896,7 +897,10 @@
         "entertain",
         "gratify",
         "satiate",
-        "whet"
+        "whet",
+        "slake",
+        "sate",
+        "cloy"
       ]
     },
     {
@@ -1210,7 +1214,7 @@
     },
     {
       "title": "使い分け:反対する・争う",
-      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね ／ counter=向かってきたものに逆向きにはね返す(反論・対抗)",
+      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね ／ counter=向かってきたものに逆向きにはね返す(反論・対抗) ／ demur=すぐ従わず、ちょっと待ったと渋る(弱い反対・without demur)",
       "words": [
         "oppose",
         "object",
@@ -1230,7 +1234,8 @@
         "dissent",
         "rant",
         "gripe",
-        "counter"
+        "counter",
+        "demur"
       ]
     },
     {
@@ -4606,7 +4611,7 @@
     },
     {
       "title": "使い分け:食べる・飲む",
-      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも)",
+      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも) ／ imbibe=体や心の中へ吸いこむ(酒を飲む・考えを吸収する、硬い語) ／ swig=びんから口へぐいっとあおる ／ chomp=大口で音を立ててむしゃむしゃかむ ／ masticate=消化のために歯ですりつぶす(chew の学術語)",
       "words": [
         "eat",
         "bite",
@@ -4628,7 +4633,11 @@
         "voracious",
         "glutton",
         "binge",
-        "ingest"
+        "ingest",
+        "imbibe",
+        "swig",
+        "chomp",
+        "masticate"
       ]
     },
     {
@@ -6882,13 +6891,14 @@
     },
     {
       "title": "使い分け:しみ通る・行きわたる",
-      "note": "penetrate=かたいものを一点から奥まで突き抜ける ／ permeate=すき間を通ってじわじわすみずみまでしみ渡る ／ pervade=空気のように全体にすでに満ちている(pervasive) ／ permeable=(形)膜のすき間を通り抜けられる性質(be permeable to A) ／ porous=(形)小さな穴だらけで水・空気が入りこむ(a porous border)",
+      "note": "penetrate=かたいものを一点から奥まで突き抜ける ／ permeate=すき間を通ってじわじわすみずみまでしみ渡る ／ pervade=空気のように全体にすでに満ちている(pervasive) ／ permeable=(形)膜のすき間を通り抜けられる性質(be permeable to A) ／ porous=(形)小さな穴だらけで水・空気が入りこむ(a porous border) ／ suffuse=光・色・感情がふわっと広がって包む(be suffused with)",
       "words": [
         "penetrate",
         "permeate",
         "pervade",
         "permeable",
-        "porous"
+        "porous",
+        "suffuse"
       ]
     },
     {

@@ -1,0 +1,89 @@
+{
+  "word": "inveigle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈveɪɡl/",
+  "core_image": {
+    "text": "うまいことばで、ずるくわなに引きこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"80\" y2=\"90\"/><path d=\"M80 90 Q120 70 150 85\"/><line x1=\"170\" y1=\"80\" x2=\"150\" y2=\"85\"/><line x1=\"160\" y1=\"115\" x2=\"110\" y2=\"115\"/><polyline points=\"117,118.8 110,115 117,111.2\"/></g><text x=\"110\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甘いことば</text><text x=\"110\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引きこむ</text></svg>"
+  },
+  "etymology": "古フランス語 aveugler(目をくらます)→ 相手の目をくらませる → だまし・おだてで「たくみに誘いこむ」(inveigle 人 into doing)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to persuade someone to do something by being clever, dishonest, or flattering."
+    }
+  ],
+  "cautions": [
+    "型は inveigle 人 into doing(人をうまく言いくるめて〜させる)。persuade の into 版で、ずるさがある",
+    "inveigle oneself into ~(うまく取り入って〜に入りこむ)という言い方もある",
+    "coax=やさしく根気よくなだめる/cajole=おだててその気にさせる/inveigle=目をくらませる手口でずるく引きこむ、というちがい"
+  ],
+  "patterns": [
+    {
+      "form": "inveigle 人 into doing",
+      "meaning": "人をうまく言いくるめて〜させる"
+    },
+    {
+      "form": "inveigle 人 into ~",
+      "meaning": "人を〜に誘いこむ"
+    },
+    {
+      "form": "inveigle oneself into ~",
+      "meaning": "うまく取り入って〜に入りこむ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "into doing",
+      "en": "The salesman inveigled the old woman into signing the contract.",
+      "ja": "そのセールスマンは老婦人をたくみに言いくるめて契約書にサインさせた。"
+    },
+    {
+      "source": "original",
+      "label": "into 名詞",
+      "en": "She was inveigled into a dishonest scheme.",
+      "ja": "彼女は不正なたくらみにうまく引きこまれた。"
+    },
+    {
+      "source": "original",
+      "label": "oneself",
+      "en": "He inveigled himself into the boss's favor.",
+      "ja": "彼はうまく取り入って上司に気に入られた。"
+    },
+    {
+      "source": "original",
+      "label": "詐欺",
+      "en": "The scammers inveigle people into revealing their passwords.",
+      "ja": "詐欺師たちは人々を言いくるめてパスワードを明かさせる。"
+    },
+    {
+      "source": "original",
+      "label": "子ども",
+      "en": "The boy tried to inveigle his sister into doing his homework.",
+      "ja": "少年は妹をうまく丸めこんで宿題をやらせようとした。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He did not persuade us honestly; he inveigled us with false promises.",
+      "ja": "彼は正直に説得したのではなく、うその約束で私たちを丸めこんだ。"
+    }
+  ],
+  "check_points": [
+    "inveigle 人 into doing",
+    "coax / cajole とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で出る。persuade 人 into doing と同じ型で、だましのニュアンスを問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5095
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "word": "demur",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/dɪˈmɜːr/",
+  "core_image": {
+    "text": "すぐには従わず、ちょっと待ったと渋る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"80\" y2=\"70\"/><line x1=\"170\" y1=\"80\" x2=\"145\" y2=\"72\"/><line x1=\"145\" y1=\"62\" x2=\"145\" y2=\"82\"/><line x1=\"170\" y1=\"80\" x2=\"190\" y2=\"100\"/></g><text x=\"110\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちょっと待って</text><text x=\"110\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">渋る</text></svg>"
+  },
+  "etymology": "de(すっかり)+ morari(ラテン語 ぐずぐずする・遅れる)→ 足を止めてためらう → 「異議を唱える・難色を示す」/名詞 without demur(異議なく)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to express doubt or disagreement about doing something, often politely."
+    },
+    {
+      "pos": "名詞",
+      "text": "an objection or hesitation (often in \"without demur\")."
+    }
+  ],
+  "cautions": [
+    "激しく反対するのではなく、ためらい・控えめな異議。demur at / demur to ~(〜に難色を示す)",
+    "名詞は without demur(異議なく・二つ返事で)の形でほぼ決まっている",
+    "object=はっきり異議を唱える/protest=強く抗議する/demur=ためらって渋る(弱い反対)、というちがい。demure(しとやかな)と混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "demur at / to ~",
+      "meaning": "〜に難色を示す"
+    },
+    {
+      "form": "without demur",
+      "meaning": "異議なく"
+    },
+    {
+      "form": "demur that ~",
+      "meaning": "〜だと異を唱える"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "at",
+      "en": "She demurred at the idea of working on weekends.",
+      "ja": "彼女は週末に働くという考えに難色を示した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He accepted the offer without demur.",
+      "ja": "彼は異議なくその申し出を受け入れた。"
+    },
+    {
+      "source": "original",
+      "label": "控えめ",
+      "en": "When asked to give a speech, he politely demurred.",
+      "ja": "スピーチを頼まれたとき、彼は丁重に辞退した。"
+    },
+    {
+      "source": "original",
+      "label": "that",
+      "en": "Some experts demurred that the plan was too costly.",
+      "ja": "費用がかかりすぎると異を唱える専門家もいた。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "The committee agreed, though one member demurred.",
+      "ja": "委員会は同意したが、1人の委員は渋った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She didn't refuse outright; she merely demurred.",
+      "ja": "彼女はきっぱり断ったわけではなく、ただ渋っただけだった。"
+    }
+  ],
+  "check_points": [
+    "without demur",
+    "object とのちがい(強さ)",
+    "demure との区別"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文・語彙問題で出る。without demur の意味、object との強さのちがいが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5096
+    }
+  ]
+}

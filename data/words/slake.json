@@ -1,0 +1,93 @@
+{
+  "word": "slake",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/sleɪk/",
+  "core_image": {
+    "text": "かわきを、水でしずめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"78\" y2=\"62\"/><path d=\"M75 55 L95 55 L92 75 L78 75 Z\"/><path d=\"M150 110 Q170 70 190 110 Q170 130 150 110\"/></g><text x=\"170\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かわき</text><text x=\"115\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しずめる</text></svg>"
+  },
+  "etymology": "古い英語 slacian(ゆるめる・弱める)→ 激しいかわきをゆるめる → のどのかわき・欲求を「いやす・満たす」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to drink enough to stop being thirsty."
+    },
+    {
+      "pos": "動詞",
+      "text": "to satisfy a desire (literary)."
+    }
+  ],
+  "cautions": [
+    "目的語はほぼ thirst(かわき)。slake one's thirst=quench one's thirst",
+    "比喩で欲望・好奇心を満たす(slake one's curiosity)にも使う、文語的な語",
+    "quench=水をかけて火・かわきを一気に消す/slake=かわき・欲をゆるめておさめる/satiate=もう入らないほど満たす、というちがい"
+  ],
+  "patterns": [
+    {
+      "form": "slake one's thirst",
+      "meaning": "かわきをいやす"
+    },
+    {
+      "form": "slake one's curiosity",
+      "meaning": "好奇心を満たす"
+    },
+    {
+      "form": "slake one's desire for ~",
+      "meaning": "〜への欲求を満たす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "かわき",
+      "en": "The hikers slaked their thirst at a mountain stream.",
+      "ja": "ハイカーたちは山の小川でかわきをいやした。"
+    },
+    {
+      "source": "original",
+      "label": "飲み物",
+      "en": "Nothing slakes thirst on a hot day like cold water.",
+      "ja": "暑い日には冷たい水ほどかわきをいやすものはない。"
+    },
+    {
+      "source": "original",
+      "label": "好奇心",
+      "en": "The museum visit slaked the children's curiosity about dinosaurs.",
+      "ja": "博物館見学で子どもたちの恐竜への好奇心は満たされた。"
+    },
+    {
+      "source": "original",
+      "label": "欲",
+      "en": "No amount of money could slake his desire for power.",
+      "ja": "どれほどのお金も彼の権力欲を満たすことはできなかった。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "The small cup of water did little to slake her thirst.",
+      "ja": "その小さなカップの水では、彼女のかわきはほとんどいやされなかった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Readers' thirst for news was slaked by hourly updates.",
+      "ja": "読者のニュースへのかわきは1時間ごとの更新で満たされた。"
+    }
+  ],
+  "check_points": [
+    "slake one's thirst=quench one's thirst",
+    "比喩の slake"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "quench の言いかえとして出る。目的語 thirst との結びつきで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5092
+    }
+  ]
+}

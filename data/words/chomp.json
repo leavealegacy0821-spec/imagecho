@@ -1,0 +1,89 @@
+{
+  "word": "chomp",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/tʃɒmp/",
+  "core_image": {
+    "text": "大きな口で、音を立ててむしゃむしゃかむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"72\" y2=\"60\"/><circle cx=\"80\" cy=\"55\" r=\"8\"/><path d=\"M150 70 L190 70 L180 85 L170 72 L160 85 Z\"/><path d=\"M150 100 L190 100 L180 88 L170 98 L160 88 Z\"/></g><text x=\"170\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">むしゃむしゃ</text><text x=\"170\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">音を立てて</text></svg>"
+  },
+  "etymology": "chump/champ(音をまねた語)→ あごを大きく動かしてかむ音 → 「むしゃむしゃ・がぶりとかむ」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to bite and chew food noisily and with big movements of the jaw."
+    }
+  ],
+  "cautions": [
+    "くだけた語で、音と大きなあごの動きが中心。chomp on / chomp at の型が多い",
+    "chew=何度もかみくだく(音は問わない)/munch=もぐもぐ音を立てて食べる(固いもの)/chomp=大口でがぶり・むしゃむしゃ、というちがい",
+    "chomp at the bit(はやる気持ちを抑えられない)という言い方もある(champ at the bit とも)"
+  ],
+  "patterns": [
+    {
+      "form": "chomp on ~",
+      "meaning": "〜をむしゃむしゃかむ"
+    },
+    {
+      "form": "chomp (away) at ~",
+      "meaning": "〜をむしゃむしゃ食べ続ける"
+    },
+    {
+      "form": "chomp at the bit",
+      "meaning": "早くやりたくてうずうずする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "かむ",
+      "en": "The horse chomped on the fresh grass.",
+      "ja": "馬は新しい草をむしゃむしゃ食べた。"
+    },
+    {
+      "source": "original",
+      "label": "音",
+      "en": "He chomped loudly on an apple during the movie.",
+      "ja": "彼は映画の間、大きな音を立ててりんごをかじった。"
+    },
+    {
+      "source": "original",
+      "label": "続ける",
+      "en": "The kids were chomping away at their popcorn.",
+      "ja": "子どもたちはポップコーンをむしゃむしゃ食べ続けていた。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "The crocodile chomped down on the fish.",
+      "ja": "ワニは魚にがぶりとかみついた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The team was chomping at the bit to start the game.",
+      "ja": "チームは早く試合を始めたくてうずうずしていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Please don't chomp your food; chew quietly.",
+      "ja": "がつがつ音を立てないで、静かにかんで食べなさい。"
+    }
+  ],
+  "check_points": [
+    "chew / munch とのちがい",
+    "chomp at the bit"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "小説の描写で出る。chomp at the bit(うずうずする)の熟語の意味が問われることがある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5090
+    }
+  ]
+}
