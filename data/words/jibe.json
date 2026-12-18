@@ -1,0 +1,98 @@
+{
+  "word": "jibe",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/dʒaɪb/",
+  "core_image": {
+    "text": "人に向けて投げる、ちくりとしたひと言",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"75\" y1=\"60\" x2=\"160\" y2=\"60\"/><polyline points=\"153,56.2 160,60 153,63.8\"/><path d=\"M110 45 L118 35 L122 47 L132 38\"/></g><text x=\"115\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちくり</text><text x=\"120\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あてこすり</text></svg>"
+  },
+  "etymology": "(gibe とも書く。由来ははっきりしない)→ 相手に向けた皮肉・からかいの言葉 → 名詞「いやみ・あてこすり」/動詞「あざける」/(米)jibe with=〜と一致する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an insulting or mocking remark intended to hurt or annoy someone."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make insulting or mocking remarks."
+    },
+    {
+      "pos": "動詞",
+      "text": "(American, jibe with) to agree or be consistent with something."
+    }
+  ],
+  "cautions": [
+    "名詞で使うことが多い:make / take a jibe at ~(〜にいやみを言う)。at で「向ける相手」を示す",
+    "アメリカ英語の jibe with ~ は「〜と一致する」(=agree with / be consistent with)で、全く別の意味。長文で注意",
+    "taunt=相手を怒らせようとしつこくあおる/jeer=大勢でやじる/jibe=ちくりと刺す短い皮肉、というちがい"
+  ],
+  "patterns": [
+    {
+      "form": "a jibe at ~",
+      "meaning": "〜へのいやみ"
+    },
+    {
+      "form": "make / take a jibe at ~",
+      "meaning": "〜にいやみを言う"
+    },
+    {
+      "form": "jibe with ~",
+      "meaning": "(米)〜と一致する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He made a cheap jibe at his rival's age.",
+      "ja": "彼はライバルの年齢について安っぽいいやみを言った。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The speech included several jibes at the opposition party.",
+      "ja": "その演説には野党へのあてこすりがいくつか含まれていた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "\"Nice of you to finally show up,\" she jibed.",
+      "ja": "「やっと来てくれてどうも」と彼女は皮肉を言った。"
+    },
+    {
+      "source": "original",
+      "label": "受け流す",
+      "en": "He laughed off the jibes about his clothes.",
+      "ja": "彼は服装へのからかいを笑って受け流した。"
+    },
+    {
+      "source": "original",
+      "label": "一致",
+      "en": "His story doesn't jibe with the facts.",
+      "ja": "彼の話は事実と合わない。"
+    },
+    {
+      "source": "original",
+      "label": "一致2",
+      "en": "The results jibe with earlier research.",
+      "ja": "その結果は以前の研究と一致している。"
+    }
+  ],
+  "check_points": [
+    "a jibe at ~",
+    "jibe with ~(一致する)"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "新聞・評論の長文で「いやみ・あてこすり」として出る。米語の jibe with(=agree with)も注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5100
+    }
+  ]
+}

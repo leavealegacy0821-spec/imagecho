@@ -1,0 +1,95 @@
+{
+  "word": "brook",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/brʊk/",
+  "core_image": {
+    "text": "(否定で)少しも受けつけない・許さない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"80\" x2=\"95\" y2=\"70\"/><line x1=\"95\" y1=\"62\" x2=\"95\" y2=\"78\"/><rect x=\"150\" y=\"70\" width=\"40\" height=\"30\"/><line x1=\"200\" y1=\"85\" x2=\"175\" y2=\"85\"/><polyline points=\"182,88.8 175,85 182,81.2\"/><line x1=\"140\" y1=\"60\" x2=\"200\" y2=\"110\"/><line x1=\"200\" y1=\"60\" x2=\"140\" y2=\"110\"/></g><text x=\"170\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">許さない</text><text x=\"200\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">反論も</text></svg>"
+  },
+  "etymology": "古い英語 brucan(使う・がまんする)→ 受け入れてがまんする → (ほぼ否定・疑問で)「〜を許す・がまんする」/(別語)名詞「小川」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to allow or accept something, used in negative sentences (formal)."
+    },
+    {
+      "pos": "名詞",
+      "text": "a small stream."
+    }
+  ],
+  "cautions": [
+    "動詞はほぼ否定の形で使う:brook no ~ / will not brook ~(〜を許さない)。肯定文ではまず使わない",
+    "目的語は opposition / argument / delay / interference / criticism など「逆らうもの・遅れ」が多い",
+    "tolerate=嫌でも受け入れる/endure=長い苦しみにじっと耐える/brook=(否定で)反対・遅れなどを一切受けつけない(厳しい態度)、というちがい",
+    "名詞の brook(小川)は別の語。stream より小さい流れ"
+  ],
+  "patterns": [
+    {
+      "form": "brook no ~",
+      "meaning": "〜を一切許さない"
+    },
+    {
+      "form": "will not brook ~",
+      "meaning": "〜をがまんしない"
+    },
+    {
+      "form": "brook no argument / delay",
+      "meaning": "反論・遅れを許さない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "反論",
+      "en": "The coach brooked no argument from his players.",
+      "ja": "コーチは選手からの反論を一切許さなかった。"
+    },
+    {
+      "source": "original",
+      "label": "遅れ",
+      "en": "The matter is urgent and brooks no delay.",
+      "ja": "その件は急を要し、一刻の猶予も許さない。"
+    },
+    {
+      "source": "original",
+      "label": "干渉",
+      "en": "She would not brook any interference in her work.",
+      "ja": "彼女は自分の仕事への口出しを一切がまんしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "独裁",
+      "en": "The dictator brooked no opposition.",
+      "ja": "その独裁者はどんな反対も許さなかった。"
+    },
+    {
+      "source": "original",
+      "label": "批判",
+      "en": "He is a proud man who brooks no criticism.",
+      "ja": "彼はどんな批判も受けつけない誇り高い人だ。"
+    },
+    {
+      "source": "original",
+      "label": "小川",
+      "en": "A small brook ran behind the farmhouse.",
+      "ja": "農家の裏には小さな小川が流れていた。"
+    }
+  ],
+  "check_points": [
+    "brook no ~ の意味",
+    "tolerate とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文・語彙問題で brook no ~ =「〜を許さない」が問われる。小川の意味との区別も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5098
+    }
+  ]
+}

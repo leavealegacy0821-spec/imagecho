@@ -1,0 +1,89 @@
+{
+  "word": "besmirch",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/bɪˈsmɜːtʃ/",
+  "core_image": {
+    "text": "きれいな名前に、泥をぬりつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"50\"/><line x1=\"145\" y1=\"62\" x2=\"195\" y2=\"62\"/><line x1=\"145\" y1=\"78\" x2=\"185\" y2=\"78\"/><line x1=\"70\" y1=\"75\" x2=\"125\" y2=\"75\"/><polyline points=\"118,71.2 125,75 118,78.8\"/><path d=\"M170 85 Q180 70 195 88 Q185 95 170 85\"/></g><text x=\"170\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">名声</text><text x=\"170\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">泥をぬる</text></svg>"
+  },
+  "etymology": "be(すっかり)+ smirch(よごす)→ すっかりよごす → (主に比喩で)名声・評判を「汚す」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to damage the reputation or good name of someone (formal)."
+    }
+  ],
+  "cautions": [
+    "目的語はほぼ reputation / name / honor / memory などの「評判・名誉」。物理的によごす意味では今はあまり使わない",
+    "tarnish=輝きをくもらせる(評判にも)/sully=清らかなものをけがす/smear=うそでぬりつけて中傷する/besmirch=名声に泥をぬる、というちがい",
+    "受け身 be besmirched by ~(〜で名誉が汚される)も多い"
+  ],
+  "patterns": [
+    {
+      "form": "besmirch one's reputation",
+      "meaning": "評判を汚す"
+    },
+    {
+      "form": "besmirch one's name / honor",
+      "meaning": "名・名誉を汚す"
+    },
+    {
+      "form": "be besmirched by ~",
+      "meaning": "〜によって汚される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "評判",
+      "en": "The scandal besmirched the company's reputation.",
+      "ja": "そのスキャンダルは会社の評判を汚した。"
+    },
+    {
+      "source": "original",
+      "label": "名誉",
+      "en": "He refused to besmirch his family's honor by lying.",
+      "ja": "彼はうそをついて家の名誉を汚すことを拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Her good name was besmirched by false rumors.",
+      "ja": "うそのうわさで彼女の名声は汚された。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "The book was accused of besmirching the memory of a national hero.",
+      "ja": "その本は国民的英雄の思い出を汚すと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The candidate tried to besmirch his rival with old stories.",
+      "ja": "その候補者は昔の話でライバルをおとしめようとした。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "One mistake should not besmirch a lifetime of good work.",
+      "ja": "1つの失敗で一生の立派な仕事が汚されるべきではない。"
+    }
+  ],
+  "check_points": [
+    "目的語(reputation など)",
+    "tarnish / sully とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・ニュースで「評判を汚す」として出る。tarnish / sully と同じ意味として言いかえ問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5103
+    }
+  ]
+}
