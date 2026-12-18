@@ -1,0 +1,95 @@
+{
+  "word": "outlaw",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈaʊtlɔː/",
+  "core_image": {
+    "text": "法律の囲いの外へ、追い出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"110\" height=\"90\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"120\" y1=\"96\" x2=\"176\" y2=\"96\"/><polyline points=\"169,92.2 176,96 169,99.8\"/></g><text x=\"85\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法の内側</text><text x=\"190\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外へ</text></svg>"
+  },
+  "etymology": "out(外) + law(法) → 法の保護の外に置かれた者(無法者) → 法律で禁止する(法の外へ追い出す)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something illegal."
+    },
+    {
+      "pos": "名詞",
+      "text": "(in the past) a criminal who is hiding from the law."
+    }
+  ],
+  "cautions": [
+    "動詞=法律で禁止する。目的語は「行為・物」(outlaw smoking)。人を目的語にしない",
+    "ban=公式に禁止する(広い)/prohibit=規則で禁じる(かたい)/outlaw=法律によって違法にする",
+    "名詞の outlaw は西部劇などの「無法者・お尋ね者」",
+    "legalize(合法化する)の反対"
+  ],
+  "patterns": [
+    {
+      "form": "outlaw A",
+      "meaning": "A を法律で禁止する"
+    },
+    {
+      "form": "be outlawed",
+      "meaning": "違法とされる"
+    },
+    {
+      "form": "outlaw the use of A",
+      "meaning": "A の使用を禁止する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "禁止",
+      "en": "Many countries have outlawed the death penalty.",
+      "ja": "多くの国が死刑を法律で廃止している。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Slavery was outlawed in the 19th century.",
+      "ja": "奴隷制は19世紀に違法とされた。"
+    },
+    {
+      "source": "original",
+      "label": "使用",
+      "en": "The city outlawed the use of plastic bags.",
+      "ja": "その市はレジ袋の使用を禁止した。"
+    },
+    {
+      "source": "original",
+      "label": "反対語",
+      "en": "Some want to legalize the drug, while others want to outlaw it completely.",
+      "ja": "その薬物を合法化したい人もいれば、完全に禁止したい人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "無法者",
+      "en": "The movie is about an outlaw in the Wild West.",
+      "ja": "その映画は西部の無法者の話だ。"
+    },
+    {
+      "source": "original",
+      "label": "ban とのちがい",
+      "en": "The school banned phones, but the government has not outlawed them.",
+      "ja": "学校は電話を禁止したが、政府が法律で禁じたわけではない。"
+    }
+  ],
+  "check_points": [
+    "outlaw の目的語",
+    "ban・prohibit とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・社会の長文で be outlawed(違法とされた)。ban / prohibit の言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5135
+    }
+  ]
+}

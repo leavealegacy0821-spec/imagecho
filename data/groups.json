@@ -590,7 +590,7 @@
     },
     {
       "title": "使い分け:許す・可能にする",
-      "note": "allow=止めずにさせておく ／ permit=(公式に)許可する ／ let=望みどおりにさせる(let A do) ／ enable=できるようにする ／ entitle=権利・資格を与える ／ authorize=権限のある人が正式に許可し、権限を与える(authorize A to do) ／ warrant=状況そのものが「そうするだけの理由がある」と保証する(=正当化する・〜に値する)",
+      "note": "allow=止めずにさせておく ／ permit=(公式に)許可する ／ let=望みどおりにさせる(let A do) ／ enable=できるようにする ／ entitle=権利・資格を与える ／ authorize=権限のある人が正式に許可し、権限を与える(authorize A to do) ／ warrant=状況そのものが「そうするだけの理由がある」と保証する(=正当化する・〜に値する) ／ empower=人の中に力を入れ、自分で動ける権限・自信を与える(empower A to do) ／ license=ふつうはだめなことを「してよい」とする公的な免許・許可の証",
       "words": [
         "allow",
         "permit",
@@ -598,7 +598,9 @@
         "enable",
         "entitle",
         "authorize",
-        "warrant"
+        "warrant",
+        "empower",
+        "license"
       ]
     },
     {
@@ -637,13 +639,26 @@
     },
     {
       "title": "使い分け:禁止する",
-      "note": "forbid=(個人が)してはいけないと言う ／ prohibit=(法・規則で)禁じる ／ ban=(公に)全面禁止する ／ bar=横木でさえぎって締め出す ／ veto=決まりかけた案に権限で1人「ノー」を突きつける",
+      "note": "forbid=(個人が)してはいけないと言う ／ prohibit=(法・規則で)禁じる ／ ban=(公に)全面禁止する ／ bar=横木でさえぎって締め出す ／ veto=決まりかけた案に権限で1人「ノー」を突きつける ／ outlaw=法律の囲いの外へ追い出す=法律で違法にする(目的語は行為・物)",
       "words": [
         "forbid",
         "prohibit",
         "ban",
         "bar",
-        "veto"
+        "veto",
+        "outlaw"
+      ]
+    },
+    {
+      "title": "使い分け:名づける・レッテルを貼る",
+      "note": "label=中身を見ずに貼り紙を貼って「〜だ」と決めつける(label A (as) B) ／ tag=見分けるための小さな札を付ける ／ brand=焼き印のように消えない悪い評判を押しつける(be branded (as) a traitor) ／ stamp=上からドンと押して跡を残す(stamp out=撲滅する) ／ dub=周りが通称・あだ名をぽんと与える(be dubbed C) ／ christen=式をして最初の名を授ける・使い初めをする",
+      "words": [
+        "label",
+        "tag",
+        "brand",
+        "stamp",
+        "dub",
+        "christen"
       ]
     },
     {
@@ -2306,11 +2321,12 @@
     },
     {
       "title": "使い分け:打ち消す・つり合わせる",
-      "note": "offset=プラスとマイナスで差し引きゼロにする(数量・費用) ／ neutralize=反対の働きをぶつけて効き目そのものを消す(酸・毒・脅威) ／ counterbalance=反対側に同じ重さを置いてつり合わせる(両方の力は残る)",
+      "note": "offset=プラスとマイナスで差し引きゼロにする(数量・費用) ／ neutralize=反対の働きをぶつけて効き目そのものを消す(酸・毒・脅威) ／ counterbalance=反対側に同じ重さを置いてつり合わせる(両方の力は残る) ／ counteract=逆向きにはたらいて、効果・影響を弱める・消す(counteract the effects of A)",
       "words": [
         "offset",
         "neutralize",
-        "counterbalance"
+        "counterbalance",
+        "counteract"
       ]
     },
     {

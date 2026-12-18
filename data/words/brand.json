@@ -1,0 +1,103 @@
+{
+  "word": "brand",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/brænd/",
+  "core_image": {
+    "text": "焼き印を押して、消えない印を付ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"80\" width=\"110\" height=\"40\" rx=\"8\"/><line x1=\"150\" y1=\"40\" x2=\"190\" y2=\"20\"/><rect x=\"128\" y=\"40\" width=\"26\" height=\"34\"/><path d=\"M134 36 Q138 26 134 18\"/><path d=\"M146 36 Q150 26 146 18\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">焼き印</text><text x=\"94\" y=\"106\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">消えない印</text></svg>"
+  },
+  "etymology": "古英語 brand(燃えさし・たいまつ。burn と同じ根) → 家畜に押す焼き印 → 消えない印を押す → (人に)汚名を着せる/(商品の)銘柄",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a type of product made by a particular company; a mark burned on an animal to show who owns it."
+    },
+    {
+      "pos": "動詞",
+      "text": "to describe someone as bad in a way that is hard to change; to mark an animal with a hot iron."
+    }
+  ],
+  "cautions": [
+    "動詞 brand A (as) B=A に B の汚名を着せる。label より強く、「一生消えない」悪い評判",
+    "名詞の「銘柄・ブランド」も、元は持ち主を示す焼き印から",
+    "brand-new=(焼き印を押したばかりのように)真新しい",
+    "brand loyalty=同じ銘柄を買い続けること(経済の長文)"
+  ],
+  "patterns": [
+    {
+      "form": "brand A (as) B",
+      "meaning": "A に B の汚名を着せる"
+    },
+    {
+      "form": "be branded (as) a ...",
+      "meaning": "〜の烙印を押される"
+    },
+    {
+      "form": "a brand name",
+      "meaning": "商標・ブランド名"
+    },
+    {
+      "form": "brand-new",
+      "meaning": "真新しい"
+    },
+    {
+      "form": "brand loyalty / image",
+      "meaning": "ブランドへの忠誠・イメージ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "汚名",
+      "en": "He was branded a traitor by his own people.",
+      "ja": "彼は自国の人々から裏切り者の烙印を押された。"
+    },
+    {
+      "source": "original",
+      "label": "as つき",
+      "en": "The media branded the decision as a failure.",
+      "ja": "マスコミはその決定を失敗だと決めつけた。"
+    },
+    {
+      "source": "original",
+      "label": "銘柄",
+      "en": "Which brand of coffee do you usually buy?",
+      "ja": "ふだんどの銘柄のコーヒーを買いますか。"
+    },
+    {
+      "source": "original",
+      "label": "真新しい",
+      "en": "She arrived in a brand-new car.",
+      "ja": "彼女は真新しい車で現れた。"
+    },
+    {
+      "source": "original",
+      "label": "忠誠",
+      "en": "Advertising aims to build brand loyalty among young people.",
+      "ja": "広告は若者のあいだにブランドへの忠誠心を育てることをねらう。"
+    },
+    {
+      "source": "original",
+      "label": "焼き印",
+      "en": "Cowboys used to brand their cattle.",
+      "ja": "カウボーイは昔、牛に焼き印を押していた。"
+    }
+  ],
+  "check_points": [
+    "brand A (as) B と label のちがい(強さ)",
+    "brand-new の意味"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文で brand image / loyalty、社会の長文で be branded (as) ...(汚名)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5130
+    }
+  ]
+}

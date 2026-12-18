@@ -1,0 +1,99 @@
+{
+  "word": "tag",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/tæɡ/",
+  "core_image": {
+    "text": "小さな札を付けて、見分けられるようにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"80\" height=\"50\" rx=\"6\"/><line x1=\"120\" y1=\"84\" x2=\"150\" y2=\"76\"/><polygon points=\"150,64 186,64 196,76 186,88 150,88\"/><circle cx=\"160\" cy=\"76\" r=\"3\"/></g><text x=\"176\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小さな札</text><text x=\"80\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">品物</text></svg>"
+  },
+  "etymology": "中英語 tagge(ぶら下がる小さな布切れ) → 物に付ける小さな札 → 札を付ける・目印を付ける → (あとから)付け足す",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small piece of paper, cloth or plastic attached to something to give information about it."
+    },
+    {
+      "pos": "動詞",
+      "text": "to attach a tag to something; to add a word or label to a picture or post; to add something at the end."
+    }
+  ],
+  "cautions": [
+    "a price tag=値札、a name tag=名札。「札」が基本の絵",
+    "tag along=くっついて行く、tag on=付け足す。どちらも「ぶら下がってついていく」イメージ",
+    "SNS で「(写真に)名前を付ける」の tag もこの延長",
+    "label=決めつけの含みが強い/tag=見分けるための目印、という使い分け"
+  ],
+  "patterns": [
+    {
+      "form": "a price / name tag",
+      "meaning": "値札・名札"
+    },
+    {
+      "form": "tag A as B",
+      "meaning": "A に B の印を付ける"
+    },
+    {
+      "form": "tag along (with A)",
+      "meaning": "(A に)くっついて行く"
+    },
+    {
+      "form": "tag A on (to B)",
+      "meaning": "A を(B に)付け足す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "値札",
+      "en": "I took the price tag off before giving her the present.",
+      "ja": "プレゼントを渡す前に値札を外した。"
+    },
+    {
+      "source": "original",
+      "label": "名札",
+      "en": "Everyone at the meeting wore a name tag.",
+      "ja": "会議の全員が名札を付けていた。"
+    },
+    {
+      "source": "original",
+      "label": "目印",
+      "en": "Scientists tagged the birds to track their movements.",
+      "ja": "科学者たちは鳥の動きを追うために鳥に標識を付けた。"
+    },
+    {
+      "source": "original",
+      "label": "SNS",
+      "en": "My friend tagged me in a photo from the party.",
+      "ja": "友人がパーティーの写真に私の名前をタグ付けした。"
+    },
+    {
+      "source": "original",
+      "label": "くっついて行く",
+      "en": "Can my little brother tag along with us?",
+      "ja": "弟も私たちについて来ていい?"
+    },
+    {
+      "source": "original",
+      "label": "付け足す",
+      "en": "A short apology was tagged on at the end of the letter.",
+      "ja": "手紙の最後に短いおわびが付け足されていた。"
+    }
+  ],
+  "check_points": [
+    "tag along の意味",
+    "label とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "price tag / tag along が会話文・長文で出る。動物に標識を付ける tag は生物の長文に多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5129
+    }
+  ]
+}

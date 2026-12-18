@@ -1,0 +1,99 @@
+{
+  "word": "stamp",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/stæmp/",
+  "core_image": {
+    "text": "上からドンと押しつけて、跡を残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"56\"/><rect x=\"70\" y=\"56\" width=\"40\" height=\"22\"/><rect x=\"40\" y=\"110\" width=\"150\" height=\"30\"/><circle cx=\"90\" cy=\"125\" r=\"9\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"96\"/><polyline points=\"133.8,89 130,96 126.2,89\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ドンと押す</text><text x=\"172\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">跡が残る</text></svg>"
+  },
+  "etymology": "ゲルマン語 stampon(踏みつける・つき砕く) → 足をドンと踏む → 判をドンと押す → 印を残す・強く印象づける/踏みつぶす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put a mark on something by pressing; to put your foot down hard; to have a strong effect on something."
+    },
+    {
+      "pos": "名詞",
+      "text": "a small piece of paper stuck on a letter; a tool or mark made by pressing."
+    }
+  ],
+  "cautions": [
+    "「切手」だけで覚えると、stamp one's feet(足を踏み鳴らす)、stamp out(撲滅する)が取れない",
+    "stamp out=踏みつぶして消す → (犯罪・病気を)撲滅する(=eradicate, wipe out)",
+    "be stamped on one's memory=記憶に焼きつく。「押した跡が残る」イメージ",
+    "imprint=押しつけて跡を残す(かたい語)/stamp=日常的で音のする「ドン」"
+  ],
+  "patterns": [
+    {
+      "form": "stamp A on B",
+      "meaning": "A を B に押す"
+    },
+    {
+      "form": "stamp one's feet",
+      "meaning": "足を踏み鳴らす"
+    },
+    {
+      "form": "stamp out A",
+      "meaning": "A を撲滅する・踏み消す"
+    },
+    {
+      "form": "bear the stamp of A",
+      "meaning": "A の特徴(刻印)がある"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "判を押す",
+      "en": "The officer stamped my passport at the border.",
+      "ja": "国境で係官が私のパスポートに判を押した。"
+    },
+    {
+      "source": "original",
+      "label": "足",
+      "en": "The child stamped her feet in anger.",
+      "ja": "その子は怒って足を踏み鳴らした。"
+    },
+    {
+      "source": "original",
+      "label": "撲滅",
+      "en": "The government is trying to stamp out corruption.",
+      "ja": "政府は汚職を撲滅しようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "踏み消す",
+      "en": "He stamped out the fire before it spread.",
+      "ja": "彼は火が広がる前に踏み消した。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "That scene is stamped on my memory forever.",
+      "ja": "あの光景は私の記憶に永遠に焼きついている。"
+    },
+    {
+      "source": "original",
+      "label": "刻印",
+      "en": "The building bears the stamp of its famous architect.",
+      "ja": "その建物には有名な建築家の特徴がはっきり表れている。"
+    }
+  ],
+  "check_points": [
+    "stamp out の意味と言いかえ",
+    "「切手」以外の意味"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "stamp out=eradicate の言いかえ問題が定番。stamp one's feet は物語文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5131
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "label",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈleɪbl/",
+  "core_image": {
+    "text": "中身を見ずに、貼り紙を貼って決めつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"98\" y2=\"92\"/><rect x=\"140\" y=\"80\" width=\"56\" height=\"60\"/><rect x=\"150\" y=\"98\" width=\"36\" height=\"18\"/><line x1=\"104\" y1=\"94\" x2=\"146\" y2=\"104\"/><polyline points=\"140.1,98.6 146,104 138.3,106.1\"/></g><text x=\"168\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">貼り紙</text><text x=\"110\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜と決めつける</text></svg>"
+  },
+  "etymology": "古フランス語 label(細い布切れ・ふだ) → 物に付けるふだ → ふだを貼る → (人・物に)「〜だ」とレッテルを貼る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to attach a piece of paper with information to something; to describe someone or something as a particular type, often unfairly."
+    },
+    {
+      "pos": "名詞",
+      "text": "a piece of paper on a product giving information; a word used to describe someone unfairly."
+    }
+  ],
+  "cautions": [
+    "label A (as) B=A に B というレッテルを貼る。as は省略されることも多い(be labeled a liar)",
+    "「レッテルを貼る=中身をよく見ずに決めつける」という否定的な含みが多い",
+    "tag=小さな札を付けて区別する/brand=焼き印のように消えない悪い評判を押しつける、という強さのちがい",
+    "名詞 label は「商品ラベル」「ブランド名(a fashion label)」「レコード会社」の意味も"
+  ],
+  "patterns": [
+    {
+      "form": "label A (as) B",
+      "meaning": "A に B のレッテルを貼る"
+    },
+    {
+      "form": "be labeled (as) ...",
+      "meaning": "〜のレッテルを貼られる"
+    },
+    {
+      "form": "a warning label",
+      "meaning": "注意書きのラベル"
+    },
+    {
+      "form": "read the label",
+      "meaning": "ラベル(成分表示)を読む"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "決めつけ",
+      "en": "The boy was labeled a troublemaker after one fight.",
+      "ja": "その少年は1回けんかをしただけで問題児のレッテルを貼られた。"
+    },
+    {
+      "source": "original",
+      "label": "as つき",
+      "en": "Critics labeled the plan as unrealistic.",
+      "ja": "批評家たちはその計画を非現実的だと決めつけた。"
+    },
+    {
+      "source": "original",
+      "label": "ラベル貼り",
+      "en": "Please label each box with its contents.",
+      "ja": "それぞれの箱に中身を書いたラベルを貼ってください。"
+    },
+    {
+      "source": "original",
+      "label": "成分表示",
+      "en": "Always read the label before you buy food.",
+      "ja": "食品を買う前には必ずラベルを読みなさい。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "We should be careful not to label people by their appearance.",
+      "ja": "見た目で人を決めつけないよう気をつけるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "She started her own fashion label in Paris.",
+      "ja": "彼女はパリで自分のファッションブランドを立ち上げた。"
+    }
+  ],
+  "check_points": [
+    "label A (as) B の型",
+    "tag・brand とのちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "社会・心理の長文で「レッテルを貼る(偏見)」。be labeled (as) の受け身が内容一致や和訳で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5128
+    }
+  ]
+}

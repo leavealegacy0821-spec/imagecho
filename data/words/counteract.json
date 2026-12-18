@@ -1,0 +1,89 @@
+{
+  "word": "counteract",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌkaʊntərˈækt/",
+  "core_image": {
+    "text": "逆向きの力をぶつけて、はたらきを消す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"80\" x2=\"110\" y2=\"80\"/><polyline points=\"103,76.2 110,80 103,83.8\"/><line x1=\"220\" y1=\"80\" x2=\"130\" y2=\"80\"/><polyline points=\"137,83.8 130,80 137,76.2\"/><line x1=\"120\" y1=\"60\" x2=\"120\" y2=\"100\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はたらき</text><text x=\"180\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">逆の力</text></svg>"
+  },
+  "etymology": "counter(反対に) + act(はたらく) → 反対向きにはたらく → (作用・影響を)打ち消す・中和する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to reduce or remove the effect of something by doing something that has the opposite effect."
+    }
+  ],
+  "cautions": [
+    "目的語は「効果・影響・作用」(counteract the effects of ...)。人を目的語にしない",
+    "offset=プラスとマイナスでつり合わせる(数量)/neutralize=中和してゼロにする/counteract=逆にはたらいて弱める・消す",
+    "counter(反撃する・反論する)より「作用を打ち消す」に重点"
+  ],
+  "patterns": [
+    {
+      "form": "counteract the effect(s) of A",
+      "meaning": "A の効果を打ち消す"
+    },
+    {
+      "form": "counteract A by doing",
+      "meaning": "〜することで A を打ち消す"
+    },
+    {
+      "form": "help (to) counteract A",
+      "meaning": "A を打ち消すのに役立つ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "This medicine counteracts the effects of the poison.",
+      "ja": "この薬は毒の作用を打ち消す。"
+    },
+    {
+      "source": "original",
+      "label": "運動",
+      "en": "Regular exercise can counteract the effects of stress.",
+      "ja": "定期的な運動はストレスの影響を和らげることができる。"
+    },
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "The government cut taxes to counteract the economic slowdown.",
+      "ja": "政府は景気の減速を打ち消すために減税した。"
+    },
+    {
+      "source": "original",
+      "label": "手段",
+      "en": "We can counteract the heat by planting trees.",
+      "ja": "木を植えることで暑さを和らげることができる。"
+    },
+    {
+      "source": "original",
+      "label": "副作用",
+      "en": "Doctors gave her another drug to counteract the side effects.",
+      "ja": "医師は副作用を抑えるために別の薬を出した。"
+    },
+    {
+      "source": "original",
+      "label": "offset とのちがい",
+      "en": "Higher prices offset the profits, and nothing could counteract the loss of trust.",
+      "ja": "値上がりで利益は相殺され、信頼の喪失を打ち消すものは何もなかった。"
+    }
+  ],
+  "check_points": [
+    "counteract の目的語",
+    "offset・neutralize とのちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "医療・環境の長文で counteract the effects of ...。offset / neutralize との言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5136
+    }
+  ]
+}

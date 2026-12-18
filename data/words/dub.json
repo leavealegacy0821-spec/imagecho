@@ -1,0 +1,94 @@
+{
+  "word": "dub",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dʌb/",
+  "core_image": {
+    "text": "あだ名を(肩をたたくように)ぽんと与える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"110\" y2=\"60\"/><line x1=\"110\" y1=\"60\" x2=\"160\" y2=\"66\"/></g><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜と呼ぶ</text><text x=\"110\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぽんと</text></svg>"
+  },
+  "etymology": "古英語 dubbian(剣で肩をたたいて騎士にする) → 新しい呼び名を与える → あだ名を付ける/(映画の音声を)吹き替える(double の略から)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give someone or something a name, often a humorous or critical one; to replace the original speech in a film with another language."
+    }
+  ],
+  "cautions": [
+    "dub O C=O を C と呼ぶ(あだ名・通称)。受け身 be dubbed C の形が長文に多い",
+    "name=正式に名づける/dub=マスコミや周りが通称を付ける/christen=洗礼の時に名づける・初めて名を付ける",
+    "映画の「吹き替える」も dub(字幕は subtitle)",
+    "dubbed / dubbing と b を重ねる"
+  ],
+  "patterns": [
+    {
+      "form": "dub O C",
+      "meaning": "O を C と呼ぶ・あだ名を付ける"
+    },
+    {
+      "form": "be dubbed C",
+      "meaning": "C と呼ばれる"
+    },
+    {
+      "form": "dub A into B",
+      "meaning": "A を B 語に吹き替える"
+    },
+    {
+      "form": "a dubbed film",
+      "meaning": "吹き替え版の映画"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "通称",
+      "en": "The press dubbed him \"the King of Pop.\"",
+      "ja": "マスコミは彼を「キング・オブ・ポップ」と呼んだ。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The new area was quickly dubbed \"Silicon Valley.\"",
+      "ja": "その新しい地域はすぐに「シリコンバレー」と呼ばれるようになった。"
+    },
+    {
+      "source": "original",
+      "label": "あだ名",
+      "en": "Her classmates dubbed her \"the walking dictionary.\"",
+      "ja": "同級生たちは彼女に「歩く辞書」というあだ名を付けた。"
+    },
+    {
+      "source": "original",
+      "label": "吹き替え",
+      "en": "The cartoon was dubbed into Japanese.",
+      "ja": "そのアニメは日本語に吹き替えられた。"
+    },
+    {
+      "source": "original",
+      "label": "字幕と対",
+      "en": "Do you prefer dubbed films or films with subtitles?",
+      "ja": "吹き替え版と字幕版、どちらの映画が好きですか。"
+    },
+    {
+      "source": "original",
+      "label": "騎士",
+      "en": "The queen dubbed him a knight.",
+      "ja": "女王は彼をナイトに叙した。"
+    }
+  ],
+  "check_points": [
+    "dub O C の型",
+    "name・christen とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で be dubbed \"…\"(〜と呼ばれる)が頻繁に出る。call O C の言いかえとして問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5132
+    }
+  ]
+}
