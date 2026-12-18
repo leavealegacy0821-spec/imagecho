@@ -1,0 +1,98 @@
+{
+  "word": "overestimate",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌoʊvərˈestɪmeɪt/",
+  "core_image": {
+    "text": "実際の大きさより、目盛りを高く見積もる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><rect x=\"150\" y=\"110\" width=\"40\" height=\"30\"/><line x1=\"140\" y1=\"55\" x2=\"200\" y2=\"55\"/><line x1=\"70\" y1=\"55\" x2=\"136\" y2=\"55\"/><polyline points=\"129,51.2 136,55 129,58.8\"/></g><text x=\"170\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">実際</text><text x=\"105\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">高く見る</text></svg>"
+  },
+  "etymology": "over(上に・超えて)+ estimate(見積もる)→ 本当より上に見積もる → 量を「多く見積もる」/力・効果・重要性を「買いかぶる」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to think that something is larger, more important, or better than it really is."
+    },
+    {
+      "pos": "名詞",
+      "text": "an estimate that is too high."
+    }
+  ],
+  "cautions": [
+    "「量を多く見積もる」と「能力・効果を買いかぶる」の2つ。overrate は質(評価)の買いかぶりに使う",
+    "You cannot overestimate the importance of ~ =「〜の重要性はいくら評価してもしすぎることはない=非常に重要」。否定+over でかえって強い肯定になる(cannot ~ too much と同じ型)",
+    "overestimate oneself=自分の力を過信する"
+  ],
+  "patterns": [
+    {
+      "form": "overestimate the number / cost",
+      "meaning": "数・費用を多く見積もる"
+    },
+    {
+      "form": "overestimate one's ability",
+      "meaning": "自分の能力を過信する"
+    },
+    {
+      "form": "cannot overestimate ~",
+      "meaning": "〜はいくら重く見ても重く見すぎることはない"
+    },
+    {
+      "form": "It is impossible to overestimate ~",
+      "meaning": "〜はきわめて重要だ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "数",
+      "en": "The organizers overestimated the number of visitors, so many seats were empty.",
+      "ja": "主催者は来場者の数を多く見積もりすぎたので、多くの席が空いていた。"
+    },
+    {
+      "source": "original",
+      "label": "能力",
+      "en": "Young drivers tend to overestimate their driving skills.",
+      "ja": "若い運転者は自分の運転技術を過信しがちだ。"
+    },
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "We should not overestimate the effect of this new medicine.",
+      "ja": "この新薬の効果を買いかぶってはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "cannot",
+      "en": "You cannot overestimate the importance of sleep for students.",
+      "ja": "生徒にとって睡眠の重要性はいくら強調してもしすぎることはない。"
+    },
+    {
+      "source": "original",
+      "label": "自分",
+      "en": "He overestimated himself and took on too much work.",
+      "ja": "彼は自分を過信して、仕事を引き受けすぎた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The forecast turned out to be an overestimate.",
+      "ja": "その予測は多すぎる見積もりだったとわかった。"
+    }
+  ],
+  "check_points": [
+    "You cannot overestimate ~ の意味",
+    "overrate とのちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "cannot overestimate の構文(否定+比較的な意味で強い肯定)が和訳・内容一致で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5069
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "word": "underestimate",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌʌndərˈestɪmeɪt/",
+  "core_image": {
+    "text": "実際の大きさより、目盛りを低く見積もる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><rect x=\"150\" y=\"40\" width=\"40\" height=\"100\"/><line x1=\"140\" y1=\"115\" x2=\"200\" y2=\"115\"/><line x1=\"70\" y1=\"60\" x2=\"138\" y2=\"112\"/><polyline points=\"134.8,104.7 138,112 130.1,110.8\"/></g><text x=\"170\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">実際の大きさ</text><text x=\"112\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">低く見る</text></svg>"
+  },
+  "etymology": "under(下に)+ estimate(ラテン語 aestimare 値を見積もる)→ 本当の数量・力より下に見積もる → 量・費用を「少なく見積もる」/人・危険を「見くびる・甘く見る」",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to think that something is smaller, less important, or easier than it really is."
+    },
+    {
+      "pos": "名詞",
+      "text": "an estimate that is too low."
+    }
+  ],
+  "cautions": [
+    "「量・費用・時間を少なく見積もる」と「人・危険・難しさを甘く見る」の2つ。後者は underrate とほぼ同じ",
+    "never underestimate ~(〜を決して甘く見るな)/It is hard to underestimate ~ は文脈で「いくら軽く見ても足りない=取るに足らない」、cannot overestimate は「いくら重く見ても足りない=非常に重要」。否定+比較の読み取りが狙われる",
+    "underrate=人・作品の価値や実力を低く評価する(質の評価)/underestimate=数量・程度を低く見積もる(量の見積もり)が中心"
+  ],
+  "patterns": [
+    {
+      "form": "underestimate the cost / time",
+      "meaning": "費用・時間を少なく見積もる"
+    },
+    {
+      "form": "underestimate the importance of ~",
+      "meaning": "〜の重要性を軽く見る"
+    },
+    {
+      "form": "never underestimate ~",
+      "meaning": "〜を甘く見るな"
+    },
+    {
+      "form": "be underestimated",
+      "meaning": "過小評価される"
+    },
+    {
+      "form": "an underestimate",
+      "meaning": "名 低すぎる見積もり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "費用",
+      "en": "We underestimated the cost of the trip and ran out of money.",
+      "ja": "旅行の費用を少なく見積もっていたので、お金が足りなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "Most students underestimate how long the essay will take.",
+      "ja": "たいていの生徒は、レポートにどれだけ時間がかかるかを甘く見ている。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Never underestimate your opponent, even if he looks weak.",
+      "ja": "相手が弱そうに見えても、決して見くびってはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "People often underestimate the danger of heat stroke.",
+      "ja": "人は熱中症の危険を軽く見がちだ。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Her talent was underestimated for many years.",
+      "ja": "彼女の才能は長年、過小評価されていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The figure of 1,000 victims is probably an underestimate.",
+      "ja": "犠牲者1000人という数字は、おそらく少なすぎる見積もりだ。"
+    }
+  ],
+  "check_points": [
+    "underrate とのちがい",
+    "Never underestimate ~ の意味"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文の内容一致・言いかえで頻出。overestimate との対比、cannot overestimate(いくら強調してもしすぎない)の読み取り。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5068
+    }
+  ]
+}

@@ -359,7 +359,7 @@
     },
     {
       "title": "使い分け:評価する",
-      "note": "assess=状況・価値を判定する ／ evaluate=価値(よしあし)を決める ／ estimate=数量をざっと見積もる ／ judge=判断を下す ／ rate=等級をつける ／ weigh=はかりにかけて比べる ／ appraise=専門家の目で値打ちに値段をつける(査定)",
+      "note": "assess=状況・価値を判定する ／ evaluate=価値(よしあし)を決める ／ estimate=数量をざっと見積もる ／ judge=判断を下す ／ rate=等級をつける ／ weigh=はかりにかけて比べる ／ appraise=専門家の目で値打ちに値段をつける(査定) ／ underestimate=数量・危険・難しさを実際より低く見積もる(甘く見る) ／ overestimate=数量・力を実際より高く見積もる(過信。cannot overestimate=非常に重要) ／ underrate=人・作品の実力や価値に実際より低い等級をつける(underrated=隠れた名作) ／ overrate=人・作品の実力や価値に実際より高い等級をつける(overrated=評判倒れ)",
       "words": [
         "assess",
         "evaluate",
@@ -369,7 +369,11 @@
         "rank",
         "weigh",
         "measure",
-        "appraise"
+        "appraise",
+        "underestimate",
+        "overestimate",
+        "underrate",
+        "overrate"
       ]
     },
     {
@@ -5186,7 +5190,7 @@
     },
     {
       "title": "使い分け:上回る・しのぐ",
-      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる ／ outdo=相手のやったことのさらに上を行く(not to be outdone=負けじと) ／ outnumber=数の多さで上回る(主語が多い側) ／ outgrow=大きくなってそれまでの枠からはみ出す(服・習慣を卒業する) ／ outlive=相手の一生より先まで生きる ／ overtake=後ろから追いついて前に出る(順位が入れかわる) ／ outrun=走って引きはなし、逃げきる(需要が供給を上回る にも) ／ transcend=わく・次元そのものを上へ越える(transcend borders / time) ／ outshine=同じ場に並んで、輝き(才能・魅力)で相手をかすませる(outshone) ／ outstrip=競り合う相手をスピードで引きはなす(demand outstrips supply) ／ outwit=力ではなく知恵・機転で相手の裏をかく ／ outlast=相手が先に倒れても最後まで持ちこたえる(人の長生きは outlive) ／ dwarf=すぐ横の巨大さでほかを小人のように小さく見せる(be dwarfed by) ／ tower=まわりより高く上から見下ろすようにそびえる(tower over)",
+      "note": "surpass=相手の上を越えていく(能力・記録で上回る) ／ exceed=決められた線・限度をはみ出して越える(exceed the speed limit) ／ excel=ほかより一段高く抜け出る(excel in / at) ／ outweigh=くらべるとこちらの方が重い(利点が欠点を上回る) ／ overshadow=大きな影をかぶせてほかを目立たなくする(be overshadowed by) ／ eclipse=前に重なって相手の光をすっぽり隠す=完全にかすませる ／ outdo=相手のやったことのさらに上を行く(not to be outdone=負けじと) ／ outnumber=数の多さで上回る(主語が多い側) ／ outgrow=大きくなってそれまでの枠からはみ出す(服・習慣を卒業する) ／ outlive=相手の一生より先まで生きる ／ overtake=後ろから追いついて前に出る(順位が入れかわる) ／ outrun=走って引きはなし、逃げきる(需要が供給を上回る にも) ／ transcend=わく・次元そのものを上へ越える(transcend borders / time) ／ outshine=同じ場に並んで、輝き(才能・魅力)で相手をかすませる(outshone) ／ outstrip=競り合う相手をスピードで引きはなす(demand outstrips supply) ／ outwit=力ではなく知恵・機転で相手の裏をかく ／ outlast=相手が先に倒れても最後まで持ちこたえる(人の長生きは outlive) ／ dwarf=すぐ横の巨大さでほかを小人のように小さく見せる(be dwarfed by) ／ tower=まわりより高く上から見下ろすようにそびえる(tower over) ／ outperform=同じ条件でやって成績・性能の数字で上に出る ／ outsmart=力でなく頭の回転・ずる賢さで相手の一歩先を行く(outwitより日常的) ／ outpace=進み方・増え方のペースで相手を上回る(demand outpaces supply)",
       "words": [
         "surpass",
         "exceed",
@@ -5206,7 +5210,10 @@
         "outwit",
         "outlast",
         "dwarf",
-        "tower"
+        "tower",
+        "outperform",
+        "outsmart",
+        "outpace"
       ]
     },
     {
@@ -6195,7 +6202,7 @@
     },
     {
       "title": "使い分け:強調する・誇張する",
-      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる ／ hyperbole=的を越えてわざと大げさに投げる表現技法(本気でないと互いにわかっている誇張) ／ downplay=わざと音量を下げて、重要性・危険を実際より小さく見せる ／ minimize=できるかぎり最小まで押し下げる(危険・費用を最小限に/軽く見る) ／ trivialize=重いことをささいなことに格下げして軽んじる(不当・失礼) ／ overplay=役を大げさにやりすぎて重要性をふくらませる(downplayの反対) ／ sugarcoat=中身はそのまま、苦い事実を砂糖でくるんで言い方を甘くする ／ whitewash=汚れ(悪事)の上から白く塗りつぶして見えなくする(もみ消し) ／ embroider=糸で飾りを縫いこむように、話に細かい作り話を足す",
+      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる ／ hyperbole=的を越えてわざと大げさに投げる表現技法(本気でないと互いにわかっている誇張) ／ downplay=わざと音量を下げて、重要性・危険を実際より小さく見せる ／ minimize=できるかぎり最小まで押し下げる(危険・費用を最小限に/軽く見る) ／ trivialize=重いことをささいなことに格下げして軽んじる(不当・失礼) ／ overplay=役を大げさにやりすぎて重要性をふくらませる(downplayの反対) ／ sugarcoat=中身はそのまま、苦い事実を砂糖でくるんで言い方を甘くする ／ whitewash=汚れ(悪事)の上から白く塗りつぶして見えなくする(もみ消し) ／ embroider=糸で飾りを縫いこむように、話に細かい作り話を足す ／ oversimplify=からまった実態を1本の線にまで単純にしすぎて、事実をゆがめる ／ overreact=小さな刺激に感情・行動で必要以上に大きく反応する ／ overdo=ちょうどよい線を越えてやりすぎる・演技や味つけを大げさにしすぎる",
       "words": [
         "emphasize",
         "stress",
@@ -6213,7 +6220,10 @@
         "overplay",
         "sugarcoat",
         "whitewash",
-        "embroider"
+        "embroider",
+        "oversimplify",
+        "overreact",
+        "overdo"
       ]
     },
     {
