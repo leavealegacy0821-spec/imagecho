@@ -1,0 +1,99 @@
+{
+  "word": "partisan",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈpɑːrtɪzən/",
+  "core_image": {
+    "text": "一方の側(part)について、そこだけを応援する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"34\" x2=\"120\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"92\" y2=\"56\"/><line x1=\"92\" y1=\"56\" x2=\"92\" y2=\"20\"/><polygon points=\"92,20 112,26 92,32\"/><line x1=\"70\" y1=\"74\" x2=\"52\" y2=\"92\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"168\" y2=\"98\"/><line x1=\"180\" y1=\"74\" x2=\"192\" y2=\"98\"/></g><text x=\"42\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こちら側だけ</text><text x=\"180\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あちら側</text></svg>"
+  },
+  "etymology": "part(部分・側)+ -isan(〜につく人)→ 一方の側につく人 → (党派の)熱心な支持者・党派心の強い → 戦争で占領軍と戦う自分の側の兵 → ゲリラ兵",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "strongly supporting one political party or group and not considering other views fairly."
+    },
+    {
+      "pos": "名詞",
+      "text": "a strong supporter of a party or group; a member of an armed group fighting against an enemy army in its country."
+    }
+  ],
+  "cautions": [
+    "impartial(どちらの側にもつかない=公平な)は im-(否定)+ partial。partisan はその反対で「一方の側に立った」",
+    "政治の話でよく出る:partisan politics(党利党略の政治)・bipartisan(2つの党が協力する=超党派の)",
+    "名詞は「(熱心な)支持者」と「ゲリラ兵・パルチザン」の2つ",
+    "biased は考え方が傾いていること、partisan は党派・グループの側について行動すること"
+  ],
+  "patterns": [
+    {
+      "form": "partisan politics",
+      "meaning": "党派政治・党利党略"
+    },
+    {
+      "form": "a partisan view",
+      "meaning": "党派的な見方"
+    },
+    {
+      "form": "bipartisan support",
+      "meaning": "超党派の支持"
+    },
+    {
+      "form": "partisans of ~",
+      "meaning": "〜の熱心な支持者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "Voters are tired of partisan politics that blocks every reform.",
+      "ja": "有権者は、あらゆる改革をはばむ党利党略の政治にうんざりしている。"
+    },
+    {
+      "source": "original",
+      "label": "見方",
+      "en": "The newspaper gave a very partisan account of the election.",
+      "ja": "その新聞は選挙について非常に党派的な報道をした。"
+    },
+    {
+      "source": "original",
+      "label": "超党派",
+      "en": "The bill passed with bipartisan support.",
+      "ja": "その法案は超党派の支持を得て可決された。"
+    },
+    {
+      "source": "original",
+      "label": "支持者",
+      "en": "The candidate’s partisans cheered loudly at every speech.",
+      "ja": "その候補者の熱心な支持者たちは、演説のたびに大声で声援を送った。"
+    },
+    {
+      "source": "original",
+      "label": "ゲリラ",
+      "en": "During the war, partisans hid in the forests and attacked enemy supply lines.",
+      "ja": "戦時中、ゲリラ兵は森にひそみ、敵の補給線を攻撃した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A judge must be impartial, not partisan.",
+      "ja": "裁判官は一方の側に立つのではなく、公平でなければならない。"
+    }
+  ],
+  "check_points": [
+    "impartial とのちがい",
+    "bipartisan の意味"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・社会の長文で出る。impartial / bipartisan との対比が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5029
+    }
+  ]
+}

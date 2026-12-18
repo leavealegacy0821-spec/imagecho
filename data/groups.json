@@ -867,13 +867,14 @@
     },
     {
       "title": "使い分け:うらやむ・ねたむ",
-      "note": "envy=人の持っているものを横目で見てほしがる ／ jealous=自分のものを取られまいと胸を燃やす・ねたむ ／ resent=された事をかみしめて腹を立てる ／ covet=人のものをのどから手が出るほど欲しがる ／ begrudge=人が得たもの・自分が出すものを心の中で惜しむ(not begrudge A B=A の B を当然と思う)",
+      "note": "envy=人の持っているものを横目で見てほしがる ／ jealous=自分のものを取られまいと胸を燃やす・ねたむ ／ resent=された事をかみしめて腹を立てる ／ covet=人のものをのどから手が出るほど欲しがる ／ begrudge=人が得たもの・自分が出すものを心の中で惜しむ(not begrudge A B=A の B を当然と思う) ／ envious=人の持つものを横目で見てほしがる(be envious of。うらやむ側。enviable=うらやまれる側)",
       "words": [
         "envy",
         "jealous",
         "resent",
         "covet",
-        "begrudge"
+        "begrudge",
+        "envious"
       ]
     },
     {
@@ -4014,12 +4015,17 @@
     },
     {
       "title": "使い分け:公平な・偏った・主観的な",
-      "note": "impartial=どちらの側(part)にもつかずまん中から判断する(公平な) ／ neutral=どちらの側にも立たない位置にいる(中立の・中性の) ／ biased=最初から一方へ斜めに傾いている(be biased against A=Aに偏見をもつ) ／ subjective=見ている自分(主体)の目を通した見方(⇔ objective=物の側から見た客観的な)",
+      "note": "impartial=どちらの側(part)にもつかずまん中から判断する(公平な) ／ neutral=どちらの側にも立たない位置にいる(中立の・中性の) ／ biased=最初から一方へ斜めに傾いている(be biased against A=Aに偏見をもつ) ／ subjective=見ている自分(主体)の目を通した見方(⇔ objective=物の側から見た客観的な) ／ bigoted=自分とちがう人を締め出して耳を貸さない(biased より強い非難) ／ partisan=一方の側(part)について、そこだけを応援する(⇔ impartial) ／ dogmatic=自分の信じる教えを絶対と押しつける ／ parochial=自分の小さな教区(地元)の外が見えない(⇔ cosmopolitan) ／ fanatic=神がかりのように1つのことに熱中しすぎる人(狂信者)",
       "words": [
         "impartial",
         "neutral",
         "biased",
-        "subjective"
+        "subjective",
+        "bigoted",
+        "partisan",
+        "dogmatic",
+        "parochial",
+        "fanatic"
       ]
     },
     {
@@ -7090,7 +7096,7 @@
     },
     {
       "title": "使い分け:自分本位・人のため",
-      "note": "selfish=まわりは目に入らず自分の得だけをかかえこむ ／ greedy=もう持っているのにもっともっとと手を伸ばす(量) ／ covet=人のものをのどから手が出るほど欲しがる ／ generous=惜しまずたっぷり分け与える ／ altruistic=自分を後回しにして他人のためを先に考える(動機・行動) ／ benevolent=上に立つ者が下の者に温かく手を差しのべる ／ humanitarian=国や立場を問わず苦しむ人の命と暮らしを守ろうとする(支援・危機)",
+      "note": "selfish=まわりは目に入らず自分の得だけをかかえこむ ／ greedy=もう持っているのにもっともっとと手を伸ばす(量) ／ covet=人のものをのどから手が出るほど欲しがる ／ generous=惜しまずたっぷり分け与える ／ altruistic=自分を後回しにして他人のためを先に考える(動機・行動) ／ benevolent=上に立つ者が下の者に温かく手を差しのべる ／ humanitarian=国や立場を問わず苦しむ人の命と暮らしを守ろうとする(支援・危機) ／ avaricious=お金をかかえこみ、もっともっとと離さない(金銭欲。greedy より狭くかたい) ／ materialistic=心より目に見える物とお金に価値を置く(⇔ spiritual)",
       "words": [
         "selfish",
         "greedy",
@@ -7098,7 +7104,9 @@
         "generous",
         "altruistic",
         "benevolent",
-        "humanitarian"
+        "humanitarian",
+        "avaricious",
+        "materialistic"
       ]
     },
     {
@@ -7255,9 +7263,11 @@
         "spite",
         "rancor",
         "enmity",
-        "antagonism"
+        "antagonism",
+        "resentful",
+        "vindictive"
       ],
-      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A) ／ spite=相手を困らせたくて放つ小さな意地悪(out of spite／in spite of=にもかかわらず) ／ rancor=時間がたって腐ったように胸の中ですえた、深く苦い恨み(without rancor) ／ enmity=友好(amity)の反対:互いを敵とする長い反目の関係(enmity between A and B) ／ antagonism=向かい合って押し合う、意見・利害の対立(antagonize=敵に回す)"
+      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A) ／ spite=相手を困らせたくて放つ小さな意地悪(out of spite／in spite of=にもかかわらず) ／ rancor=時間がたって腐ったように胸の中ですえた、深く苦い恨み(without rancor) ／ enmity=友好(amity)の反対:互いを敵とする長い反目の関係(enmity between A and B) ／ antagonism=向かい合って押し合う、意見・利害の対立(antagonize=敵に回す) ／ resentful=された事をかみしめて腹を立てている(恨みを抱えた状態) ／ vindictive=やられた分を必ずやり返そうとする(恨みが仕返しへ向かう)"
     },
     {
       "title": "使い分け:同情・思いやり",
