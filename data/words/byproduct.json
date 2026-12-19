@@ -1,0 +1,90 @@
+{
+  "word": "byproduct",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbaɪprɒdʌkt/",
+  "core_image": {
+    "text": "本来の物を作るついでに、できてしまう物",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"80\" width=\"80\" height=\"60\"/><rect x=\"72\" y=\"50\" width=\"16\" height=\"30\"/><line x1=\"140\" y1=\"115\" x2=\"186\" y2=\"115\"/><polyline points=\"179,111.2 186,115 179,118.8\"/><rect x=\"190\" y=\"104\" width=\"34\" height=\"24\"/><line x1=\"140\" y1=\"88\" x2=\"176\" y2=\"64\"/><polyline points=\"168,64.7 176,64 172.3,71.1\"/><circle cx=\"184\" cy=\"58\" r=\"6\"/></g><text x=\"207\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ねらいの品</text><text x=\"202\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ついでの物</text></svg>"
+  },
+  "etymology": "by(わきの・副の) + product(製品) → 主な製品を作るわきでできる物(副産物) → ある行動の思わぬ結果・副作用(by-product とも書く)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something produced while making something else; an unexpected result of an action or situation."
+    }
+  ],
+  "cautions": [
+    "by-product とハイフンでも書く",
+    "a byproduct of A=A の副産物・副次的な結果。良い意味にも悪い意味にも",
+    "side effect=(薬などの)副作用/byproduct=ねらいではないが一緒に生まれた物・結果",
+    "offshoot=元から枝分かれして独立した新しいもの"
+  ],
+  "patterns": [
+    {
+      "form": "a byproduct of A",
+      "meaning": "A の副産物・副次的結果"
+    },
+    {
+      "form": "an unexpected / unwanted byproduct",
+      "meaning": "思わぬ・望まない副産物"
+    },
+    {
+      "form": "as a byproduct",
+      "meaning": "副産物として・ついでに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "副産物",
+      "en": "Carbon dioxide is a byproduct of burning fuel.",
+      "ja": "二酸化炭素は燃料を燃やすときの副産物だ。"
+    },
+    {
+      "source": "original",
+      "label": "思わぬ結果",
+      "en": "Better health was a happy byproduct of his new job.",
+      "ja": "健康がよくなったのは新しい仕事の思わぬうれしい副産物だった。"
+    },
+    {
+      "source": "original",
+      "label": "工場",
+      "en": "The factory sells its byproducts to farmers as fertilizer.",
+      "ja": "その工場は副産物を肥料として農家に売っている。"
+    },
+    {
+      "source": "original",
+      "label": "ついでに",
+      "en": "As a byproduct, the training improved team spirit.",
+      "ja": "そのついでに、練習はチームの団結も強めた。"
+    },
+    {
+      "source": "original",
+      "label": "望まない",
+      "en": "Pollution is an unwanted byproduct of economic growth.",
+      "ja": "汚染は経済成長の望まない副産物だ。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "Many inventions were byproducts of other research.",
+      "ja": "多くの発明は別の研究の副産物だった。"
+    }
+  ],
+  "check_points": [
+    "a byproduct of A の型",
+    "side effect とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・環境の長文で a by-product of ...。「意図しない結果」の言いかえとして出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5146
+    }
+  ]
+}

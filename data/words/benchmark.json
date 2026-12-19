@@ -1,0 +1,98 @@
+{
+  "word": "benchmark",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈbentʃmɑːrk/",
+  "core_image": {
+    "text": "ほかを比べるための、目印の高さ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"50\" width=\"30\" height=\"90\"/><line x1=\"70\" y1=\"50\" x2=\"205\" y2=\"50\"/><rect x=\"100\" y=\"80\" width=\"22\" height=\"60\"/><rect x=\"140\" y=\"64\" width=\"22\" height=\"76\"/><rect x=\"180\" y=\"50\" width=\"22\" height=\"90\"/></g><text x=\"55\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">目印</text><text x=\"150\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">これと比べる</text></svg>"
+  },
+  "etymology": "bench(台) + mark(しるし) → 測量で高さの基準として刻んだしるし → ほかを比べるための基準点・手本 → (動詞)基準と比べて評価する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a standard or point of reference against which things can be compared or measured."
+    },
+    {
+      "pos": "動詞",
+      "text": "to compare something with a standard in order to measure its quality."
+    }
+  ],
+  "cautions": [
+    "「比べるための基準点・手本」。criterion=合否を分ける判断の線/benchmark=これと比べて上か下かを見る目印",
+    "set a benchmark=基準(手本)を作る、serve as a benchmark=基準になる",
+    "動詞 benchmark A against B=A を B と比べて評価する"
+  ],
+  "patterns": [
+    {
+      "form": "set a benchmark (for A)",
+      "meaning": "(A の)基準を作る"
+    },
+    {
+      "form": "serve as a benchmark",
+      "meaning": "基準(手本)になる"
+    },
+    {
+      "form": "a benchmark for A",
+      "meaning": "A の基準・指標"
+    },
+    {
+      "form": "benchmark A against B",
+      "meaning": "A を B と比べて評価する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手本",
+      "en": "The company's service has become a benchmark for the industry.",
+      "ja": "その会社のサービスは業界の基準となった。"
+    },
+    {
+      "source": "original",
+      "label": "作る",
+      "en": "Her performance set a new benchmark for young players.",
+      "ja": "彼女のプレーは若い選手たちの新しい手本となった。"
+    },
+    {
+      "source": "original",
+      "label": "基準になる",
+      "en": "This test serves as a benchmark to measure progress.",
+      "ja": "このテストは進歩を測る基準になる。"
+    },
+    {
+      "source": "original",
+      "label": "数値",
+      "en": "The government uses inflation as a benchmark for policy.",
+      "ja": "政府は物価上昇率を政策の目安にしている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "We benchmarked our prices against those of our rivals.",
+      "ja": "我々は自社の価格を競合他社の価格と比べて評価した。"
+    },
+    {
+      "source": "original",
+      "label": "越える",
+      "en": "Sales passed the benchmark of one million units.",
+      "ja": "売り上げは100万台という目安を超えた。"
+    }
+  ],
+  "check_points": [
+    "criterion とのちがい",
+    "benchmark A against B の型"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・教育の長文で「基準・指標」。set a benchmark の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5139
+    }
+  ]
+}

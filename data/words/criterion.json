@@ -1,0 +1,94 @@
+{
+  "word": "criterion",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kraɪˈtɪəriən/",
+  "core_image": {
+    "text": "合格・不合格を分ける、判断の線",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"30\" y1=\"70\" x2=\"210\" y2=\"70\"/><rect x=\"50\" y=\"50\" width=\"24\" height=\"90\"/><rect x=\"100\" y=\"92\" width=\"24\" height=\"48\"/><rect x=\"150\" y=\"40\" width=\"24\" height=\"100\"/></g><text x=\"96\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここで分ける</text><text x=\"202\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">判断の線</text></svg>"
+  },
+  "etymology": "ギリシャ語 kritērion(判断する手段。critic・crisis と同じ「分ける」の根) → 良し悪しを分ける線 → 判断・評価の基準",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a standard or principle by which something is judged or a decision is made."
+    }
+  ],
+  "cautions": [
+    "複数形は criteria(ギリシャ語型)。criteria を単数扱いする誤りに注意:These criteria are …",
+    "「判断・選考の基準」。standard=みんなが目指す水準/criterion=これを満たすか否かで分ける判断の物差し",
+    "meet / satisfy the criteria=基準を満たす。動詞との組み合わせが狙われる",
+    "critic(批評家)・crisis(分かれ目)と同じ「分ける」の根"
+  ],
+  "patterns": [
+    {
+      "form": "meet / satisfy the criteria",
+      "meaning": "基準を満たす"
+    },
+    {
+      "form": "the criteria for A",
+      "meaning": "A の(選考)基準"
+    },
+    {
+      "form": "a criterion of success",
+      "meaning": "成功かどうかを判断する基準"
+    },
+    {
+      "form": "by this criterion",
+      "meaning": "この基準で見ると"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "選考",
+      "en": "The main criterion for the scholarship is academic ability.",
+      "ja": "その奨学金の主な選考基準は学力である。"
+    },
+    {
+      "source": "original",
+      "label": "満たす",
+      "en": "Only three applicants met all the criteria.",
+      "ja": "すべての基準を満たした応募者は3人だけだった。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "The criteria for judging the contest were unclear.",
+      "ja": "そのコンテストの審査基準ははっきりしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "成功",
+      "en": "Money should not be the only criterion of success.",
+      "ja": "お金が成功の唯一の基準であるべきではない。"
+    },
+    {
+      "source": "original",
+      "label": "この基準で",
+      "en": "By this criterion, the project was a failure.",
+      "ja": "この基準で見れば、その計画は失敗だった。"
+    },
+    {
+      "source": "original",
+      "label": "決める",
+      "en": "Price is an important criterion when choosing a phone.",
+      "ja": "携帯電話を選ぶとき、価格は重要な判断基準だ。"
+    }
+  ],
+  "check_points": [
+    "複数形 criteria",
+    "standard とのちがい"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・設問文に criteria(複数形)で出る。単複の一致や meet the criteria の形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5138
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "indicator",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɪndɪkeɪtər/",
+  "core_image": {
+    "text": "針や数字が指さして、今の状態を示す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"90\" y2=\"62\"/><rect x=\"130\" y=\"40\" width=\"30\" height=\"100\"/><rect x=\"130\" y=\"80\" width=\"30\" height=\"60\"/><line x1=\"90\" y1=\"62\" x2=\"124\" y2=\"78\"/><polyline points=\"119.3,71.5 124,78 116,78.5\"/></g><text x=\"145\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">今の水準</text><text x=\"205\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しるし</text></svg>"
+  },
+  "etymology": "in(〜に向けて) + dic(示す・言う) + -ator(〜するもの) → 指さして示すもの → 状態や変化を示す指標・目安/車のウインカー",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something that shows what a situation is like or how it is changing; a light on a car that shows which way it will turn."
+    }
+  ],
+  "cautions": [
+    "an indicator of A=A を示す指標(of を伴うことが多い)",
+    "sign=しるし(広い)/indicator=数字やデータなど、測って示せる目安(an economic indicator)",
+    "動詞 indicate=指し示す・示唆する。indicate that ...(〜ということを示す)の形で頻出",
+    "イギリス英語では車の方向指示器(アメリカは turn signal)"
+  ],
+  "patterns": [
+    {
+      "form": "an indicator of A",
+      "meaning": "A を示す指標"
+    },
+    {
+      "form": "an economic indicator",
+      "meaning": "経済指標"
+    },
+    {
+      "form": "a key / reliable indicator",
+      "meaning": "重要な・当てになる目安"
+    },
+    {
+      "form": "serve as an indicator",
+      "meaning": "指標になる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "指標",
+      "en": "Unemployment is an important indicator of economic health.",
+      "ja": "失業率は経済の健全さを示す重要な指標だ。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The latest economic indicators suggest slow growth.",
+      "ja": "最新の経済指標はゆるやかな成長を示している。"
+    },
+    {
+      "source": "original",
+      "label": "目安",
+      "en": "Body temperature is a simple indicator of illness.",
+      "ja": "体温は病気の簡単な目安だ。"
+    },
+    {
+      "source": "original",
+      "label": "当てになる",
+      "en": "Grades are not always a reliable indicator of ability.",
+      "ja": "成績が能力の当てになる目安だとはかぎらない。"
+    },
+    {
+      "source": "original",
+      "label": "なる",
+      "en": "The number of visitors serves as an indicator of the town's popularity.",
+      "ja": "訪問者数はその町の人気を示す指標となる。"
+    },
+    {
+      "source": "original",
+      "label": "ウインカー",
+      "en": "The driver forgot to use his indicator before turning.",
+      "ja": "その運転手は曲がる前にウインカーを出し忘れた。"
+    }
+  ],
+  "check_points": [
+    "an indicator of A の型",
+    "indicate that ... の形"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "グラフ・資料問題や経済の長文で an indicator of ...。動詞 indicate とセットで狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5142
+    }
+  ]
+}

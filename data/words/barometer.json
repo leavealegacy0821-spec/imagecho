@@ -1,0 +1,89 @@
+{
+  "word": "barometer",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/bəˈrɒmɪtər/",
+  "core_image": {
+    "text": "針の動きで、全体の空模様を映し出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"85\" r=\"45\"/><circle cx=\"120\" cy=\"85\" r=\"4\"/><line x1=\"120\" y1=\"85\" x2=\"150\" y2=\"55\"/><line x1=\"82\" y1=\"85\" x2=\"90\" y2=\"85\"/><line x1=\"150\" y1=\"85\" x2=\"158\" y2=\"85\"/><line x1=\"120\" y1=\"47\" x2=\"120\" y2=\"55\"/><line x1=\"120\" y1=\"115\" x2=\"120\" y2=\"123\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全体の様子を映す</text><text x=\"200\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">気圧計</text></svg>"
+  },
+  "etymology": "ギリシャ語 baros(重さ) + meter(はかるもの) → 空気の重さ(気圧)をはかる器械 → 天気を予報する → (社会・世論の)動きを映す指標",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an instrument for measuring air pressure; something that shows changes in a situation, opinion, etc."
+    }
+  ],
+  "cautions": [
+    "比喩で「(世論・景気の)バロメーター・指標」。a barometer of A の形",
+    "indicator=何かを指し示すしるし(広い)/barometer=全体の空気・情勢を映し、先行きを読ませる",
+    "アクセントは -rom- (バロミター)。日本語の「バロメーター」とちがう"
+  ],
+  "patterns": [
+    {
+      "form": "a barometer of A",
+      "meaning": "A のバロメーター・指標"
+    },
+    {
+      "form": "a good / reliable barometer",
+      "meaning": "よい・当てになる指標"
+    },
+    {
+      "form": "act as a barometer",
+      "meaning": "指標の役割を果たす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "世論",
+      "en": "Local elections are often seen as a barometer of public opinion.",
+      "ja": "地方選挙はしばしば世論のバロメーターと見なされる。"
+    },
+    {
+      "source": "original",
+      "label": "景気",
+      "en": "Car sales are a good barometer of the economy.",
+      "ja": "車の売り上げは景気のよい指標だ。"
+    },
+    {
+      "source": "original",
+      "label": "役割",
+      "en": "Teenagers' fashion acts as a barometer of social change.",
+      "ja": "十代のファッションは社会の変化を映す指標の役割を果たす。"
+    },
+    {
+      "source": "original",
+      "label": "当てになる",
+      "en": "Your mood is not always a reliable barometer of your health.",
+      "ja": "気分はいつも健康の当てになる指標とはかぎらない。"
+    },
+    {
+      "source": "original",
+      "label": "器械",
+      "en": "The barometer is falling, so it may rain soon.",
+      "ja": "気圧計が下がっているので、もうすぐ雨が降るかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "心",
+      "en": "Her smile was a barometer of how the meeting had gone.",
+      "ja": "彼女の笑顔で会議がどう進んだかがわかった。"
+    }
+  ],
+  "check_points": [
+    "a barometer of A の比喩",
+    "アクセントの位置"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・経済の長文で a barometer of public opinion / the economy。アクセント問題にも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5141
+    }
+  ]
+}
