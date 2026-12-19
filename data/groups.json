@@ -4063,7 +4063,7 @@
     },
     {
       "title": "使い分け:やさしい・むごい",
-      "note": "kind=親切な(行い) ／ gentle=力を入れすぎずそっとやさしい ／ generous=惜しまずたっぷり分け与える ／ cruel=相手の痛みを平気で与える ／ malicious=わざと人を傷つけようとする悪意(重い・犯罪にも) ／ spiteful=根にもってちくりと意地悪を返す(個人的) ／ callous=心の皮がかたくなり人の痛みを感じない(無神経。わざと苦しめる cruel とちがう)",
+      "note": "kind=親切な(行い) ／ gentle=力を入れすぎずそっとやさしい ／ generous=惜しまずたっぷり分け与える ／ cruel=相手の痛みを平気で与える ／ malicious=わざと人を傷つけようとする悪意(重い・犯罪にも) ／ spiteful=根にもってちくりと意地悪を返す(個人的) ／ callous=心の皮がかたくなり人の痛みを感じない(無神経。わざと苦しめる cruel とちがう) ／ inconsiderate=まわりの人の都合を考えに入れない身勝手さ(It is inconsiderate of A to do) ／ tactless=気配りの感覚がなく相手の痛いところにずけずけ触れる(悪気はない。blunt より悪い) ／ insensitive=相手の気持ちを感じとるアンテナがない鈍さ(be insensitive to A。callous より弱い)",
       "words": [
         "kind",
         "gentle",
@@ -4071,7 +4071,10 @@
         "cruel",
         "malicious",
         "spiteful",
-        "callous"
+        "callous",
+        "inconsiderate",
+        "tactless",
+        "insensitive"
       ]
     },
     {
@@ -4190,7 +4193,7 @@
     },
     {
       "title": "使い分け:人当たり・敵意",
-      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも)",
+      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い)",
       "words": [
         "amiable",
         "cordial",
@@ -4204,7 +4207,9 @@
         "aggressive",
         "genial",
         "congenial",
-        "gruff"
+        "gruff",
+        "hospitable",
+        "convivial"
       ]
     },
     {
@@ -4292,7 +4297,7 @@
     },
     {
       "title": "使い分け:熱心な・無関心な",
-      "note": "enthusiastic=わくわくがあふれて乗り気(about) ／ eager=これからのことを待ちきれない(to do) ／ keen=刃のように鋭く、〜したがる ／ avid=好きなものをむさぼるように求め続ける(avid reader) ／ zealous=信じる目的に熱すぎるほどつき進む ／ ardent=支持・愛情が胸で燃える(ardent supporter) ／ fervent=願い・信念が内からわき立つ(fervent hope) ／ apathetic=何事にも心が動かない ／ indifferent=その物事に関心がない(to) ／ lukewarm=熱くも冷たくもない、気のない温度(反対はしないが熱意がうすい) ／ apathy=何に対しても心が動かず熱がない全体的な無気力(名詞。voter apathy)",
+      "note": "enthusiastic=わくわくがあふれて乗り気(about) ／ eager=これからのことを待ちきれない(to do) ／ keen=刃のように鋭く、〜したがる ／ avid=好きなものをむさぼるように求め続ける(avid reader) ／ zealous=信じる目的に熱すぎるほどつき進む ／ ardent=支持・愛情が胸で燃える(ardent supporter) ／ fervent=願い・信念が内からわき立つ(fervent hope) ／ apathetic=何事にも心が動かない ／ indifferent=その物事に関心がない(to) ／ lukewarm=熱くも冷たくもない、気のない温度(反対はしないが熱意がうすい) ／ apathy=何に対しても心が動かず熱がない全体的な無気力(名詞。voter apathy) ／ vehement=反対・主張の気持ちが激しくほとばしる(vehement opposition。ardent はよい向き)",
       "words": [
         "enthusiastic",
         "eager",
@@ -4304,7 +4309,8 @@
         "apathetic",
         "indifferent",
         "lukewarm",
-        "apathy"
+        "apathy",
+        "vehement"
       ]
     },
     {
@@ -7112,7 +7118,7 @@
     },
     {
       "title": "使い分け:元気な・だるい",
-      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性) ／ lively=生き生き動きまわってにぎやか(人・場所・議論) ／ animated=命が吹きこまれたように表情・身ぶりが動く(会話) ／ spirited=中に気力が満ち、逆風にも負けずに向かう ／ vivacious=命がはじけて人を引きつける快活さ(人だけ) ／ sprightly=妖精のようにぴょんと軽やかで気持ちも弾む(-ly だが形容詞) ／ spry=年をとっても足腰が達者できびきび動く(お年寄り専用) ／ languid=力が抜けてだらりとけだるい(けだるく心地よい午後にも) ／ torpid=冬眠のようにしびれてほとんど動かない(停滞した経済にも)",
+      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性) ／ lively=生き生き動きまわってにぎやか(人・場所・議論) ／ animated=命が吹きこまれたように表情・身ぶりが動く(会話) ／ spirited=中に気力が満ち、逆風にも負けずに向かう ／ vivacious=命がはじけて人を引きつける快活さ(人だけ) ／ sprightly=妖精のようにぴょんと軽やかで気持ちも弾む(-ly だが形容詞) ／ spry=年をとっても足腰が達者できびきび動く(お年寄り専用) ／ languid=力が抜けてだらりとけだるい(けだるく心地よい午後にも) ／ torpid=冬眠のようにしびれてほとんど動かない(停滞した経済にも) ／ vibrant=エネルギーが震えるようにあふれる(町・文化・経済・鮮やかな色)",
       "words": [
         "vigorous",
         "energetic",
@@ -7129,7 +7135,8 @@
         "sprightly",
         "spry",
         "languid",
-        "torpid"
+        "torpid",
+        "vibrant"
       ]
     },
     {
@@ -7204,7 +7211,7 @@
     },
     {
       "title": "使い分け:自分本位・人のため",
-      "note": "selfish=まわりは目に入らず自分の得だけをかかえこむ ／ greedy=もう持っているのにもっともっとと手を伸ばす(量) ／ covet=人のものをのどから手が出るほど欲しがる ／ generous=惜しまずたっぷり分け与える ／ altruistic=自分を後回しにして他人のためを先に考える(動機・行動) ／ benevolent=上に立つ者が下の者に温かく手を差しのべる ／ humanitarian=国や立場を問わず苦しむ人の命と暮らしを守ろうとする(支援・危機) ／ avaricious=お金をかかえこみ、もっともっとと離さない(金銭欲。greedy より狭くかたい) ／ materialistic=心より目に見える物とお金に価値を置く(⇔ spiritual)",
+      "note": "selfish=まわりは目に入らず自分の得だけをかかえこむ ／ greedy=もう持っているのにもっともっとと手を伸ばす(量) ／ covet=人のものをのどから手が出るほど欲しがる ／ generous=惜しまずたっぷり分け与える ／ altruistic=自分を後回しにして他人のためを先に考える(動機・行動) ／ benevolent=上に立つ者が下の者に温かく手を差しのべる ／ humanitarian=国や立場を問わず苦しむ人の命と暮らしを守ろうとする(支援・危機) ／ avaricious=お金をかかえこみ、もっともっとと離さない(金銭欲。greedy より狭くかたい) ／ materialistic=心より目に見える物とお金に価値を置く(⇔ spiritual) ／ philanthropic=人々を愛し大金を出して社会を支える(慈善財団・寄付) ／ magnanimous=大きな心で負かした相手も恨まず許す(be magnanimous in victory) ／ charitable=困っている人に施す/人を悪く見ない寛大な見方(To be charitable, …)",
       "words": [
         "selfish",
         "greedy",
@@ -7214,7 +7221,10 @@
         "benevolent",
         "humanitarian",
         "avaricious",
-        "materialistic"
+        "materialistic",
+        "philanthropic",
+        "magnanimous",
+        "charitable"
       ]
     },
     {
