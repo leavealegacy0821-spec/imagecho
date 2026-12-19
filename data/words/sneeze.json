@@ -1,0 +1,92 @@
+{
+  "word": "sneeze",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/sniːz/",
+  "core_image": {
+    "text": "鼻の奥がむずむずして、「ハクション」と息が飛び出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"84\" y1=\"50\" x2=\"130\" y2=\"40\"/><line x1=\"84\" y1=\"54\" x2=\"134\" y2=\"54\"/><line x1=\"84\" y1=\"58\" x2=\"130\" y2=\"68\"/><circle cx=\"146\" cy=\"44\" r=\"2\"/><circle cx=\"152\" cy=\"56\" r=\"2\"/><circle cx=\"146\" cy=\"66\" r=\"2\"/></g><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ハクション</text></svg>"
+  },
+  "etymology": "古英語 fnēosan(鼻から息を吹き出す)にさかのぼる、音をまねた語 → 急に鼻と口から息を吹き出す → くしゃみ(をする)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to suddenly force air out through your nose and mouth because of an irritation in your nose."
+    },
+    {
+      "pos": "名詞",
+      "text": "an act of sneezing, or the sound it makes."
+    }
+  ],
+  "cautions": [
+    "自動詞:sneeze into a tissue / your elbow(ティッシュ・ひじに向けてくしゃみをする)の into に注意",
+    "not to be sneezed at(ばかにできない・軽く見られない)という慣用表現がある",
+    "cough=のどから空気を出す「せき」/sneeze=鼻のむずむずで出る「くしゃみ」/sniff=鼻をすする"
+  ],
+  "patterns": [
+    {
+      "form": "sneeze into A",
+      "meaning": "Aに向けてくしゃみをする"
+    },
+    {
+      "form": "let out a sneeze",
+      "meaning": "くしゃみをする"
+    },
+    {
+      "form": "cough and sneeze",
+      "meaning": "せきやくしゃみをする"
+    },
+    {
+      "form": "not to be sneezed at",
+      "meaning": "ばかにできない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "into",
+      "en": "Please sneeze into your elbow, not your hands.",
+      "ja": "くしゃみは手ではなく、ひじの内側にしてください。"
+    },
+    {
+      "source": "original",
+      "label": "花粉",
+      "en": "Pollen makes me sneeze every spring.",
+      "ja": "毎年春になると、花粉でくしゃみが出る。"
+    },
+    {
+      "source": "original",
+      "label": "cough",
+      "en": "Germs spread when infected people cough and sneeze.",
+      "ja": "感染した人がせきやくしゃみをすると病原菌が広がる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "She let out a loud sneeze in the middle of the exam.",
+      "ja": "彼女は試験の最中に大きなくしゃみをした。"
+    },
+    {
+      "source": "original",
+      "label": "慣用",
+      "en": "A prize of ten thousand yen is not to be sneezed at.",
+      "ja": "1万円の賞金はばかにできない。"
+    }
+  ],
+  "check_points": [
+    "cough とのちがいが言えるか",
+    "not to be sneezed at の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "感染症の長文(cough and sneeze)や会話文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5244
+    }
+  ]
+}

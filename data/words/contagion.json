@@ -1,0 +1,94 @@
+{
+  "word": "contagion",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kənˈteɪdʒən/",
+  "core_image": {
+    "text": "人と人が触れあって、病気や気分がうつっていくこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"120\" y2=\"72\"/><line x1=\"120\" y1=\"72\" x2=\"190\" y2=\"72\"/><line x1=\"62\" y1=\"30\" x2=\"108\" y2=\"30\"/><polyline points=\"101,26.2 108,30 101,33.8\"/><line x1=\"132\" y1=\"30\" x2=\"178\" y2=\"30\"/><polyline points=\"171,26.2 178,30 171,33.8\"/></g><text x=\"120\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">触れてうつる</text></svg>"
+  },
+  "etymology": "con(ともに)+ tag(= tang 触れる。tangible と同じ)+ -ion(こと)→ たがいに触れること → 触れてうつること → 接触感染・(感情などの)伝染",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the spreading of a disease from one person to another by touch; the spreading of a feeling or an idea among people."
+    }
+  ],
+  "cautions": [
+    "病気だけでなく、恐怖・パニック・考えなどが人から人へ広がることにも使う(emotional contagion=感情の伝染)",
+    "形容詞 contagious(うつる・伝染性の)が長文でよく出る:a contagious disease / Laughter is contagious.(笑いはうつる)",
+    "contagion=触れあってうつる(人から人へ)/infection=病原体が体に入りこむこと全般(水・空気・傷口も含む)"
+  ],
+  "patterns": [
+    {
+      "form": "the risk of contagion",
+      "meaning": "うつる危険"
+    },
+    {
+      "form": "emotional contagion",
+      "meaning": "感情の伝染"
+    },
+    {
+      "form": "the contagion of fear / panic",
+      "meaning": "恐怖・パニックの伝染"
+    },
+    {
+      "form": "spread by contagion",
+      "meaning": "接触でうつる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "risk",
+      "en": "Patients with the disease were kept apart to reduce the risk of contagion.",
+      "ja": "その病気の患者は、うつる危険を減らすために隔離された。"
+    },
+    {
+      "source": "original",
+      "label": "spread",
+      "en": "In the past, people did not understand how the disease spread by contagion.",
+      "ja": "昔は、その病気が人から人へどううつるのか理解されていなかった。"
+    },
+    {
+      "source": "original",
+      "label": "emotional",
+      "en": "Psychologists call this \"emotional contagion\": we catch the moods of people around us.",
+      "ja": "心理学者はこれを「感情の伝染」と呼ぶ。私たちは周りの人の気分がうつるのだ。"
+    },
+    {
+      "source": "original",
+      "label": "panic",
+      "en": "A contagion of panic swept through the stock market.",
+      "ja": "パニックが株式市場に次々と伝わっていった。"
+    },
+    {
+      "source": "original",
+      "label": "contagious",
+      "en": "Her smile was contagious, and soon everyone was laughing.",
+      "ja": "彼女の笑顔はうつりやすく、すぐにみんなが笑い出した。"
+    },
+    {
+      "source": "original",
+      "label": "fear",
+      "en": "Leaders must stop the contagion of fear before it spreads further.",
+      "ja": "指導者はさらに広がる前に、恐怖の連鎖を止めなければならない。"
+    }
+  ],
+  "check_points": [
+    "「ともに触れる」から意味が出せるか",
+    "infection とのちがいが言えるか",
+    "感情の伝染にも使えることを知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で contagious とともに出る。心理学の「感情の伝染」の文脈でも狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5239
+    }
+  ]
+}

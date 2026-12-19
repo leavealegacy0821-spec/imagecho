@@ -1,0 +1,86 @@
+{
+  "word": "lender",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlendər/",
+  "core_image": {
+    "text": "お金や物を「あとで返してね」と手わたす側",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"90\" y2=\"76\"/><rect x=\"92\" y=\"68\" width=\"24\" height=\"16\"/><line x1=\"120\" y1=\"76\" x2=\"170\" y2=\"76\"/><polyline points=\"163,72.2 170,76 163,79.8\"/><line x1=\"170\" y1=\"110\" x2=\"70\" y2=\"110\"/><polyline points=\"77,113.8 70,110 77,106.2\"/></g><text x=\"120\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">貸す</text><text x=\"120\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あとで返す</text></svg>"
+  },
+  "etymology": "lend(貸す)+ -er(〜する人・もの)→ 貸す人 → 貸し手・(銀行などの)貸付機関",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or organization that lends money, especially a bank."
+    }
+  ],
+  "cautions": [
+    "個人だけでなく、銀行やローン会社など「お金を貸す機関」を指すことが多い:mortgage lenders(住宅ローンの貸し手)",
+    "lender ↔ borrower(借り手)がペア。creditor は「お金を返してもらう権利がある債権者」で、貸したあとの立場に重点",
+    "lend の過去・過去分詞は lent(lend-lent-lent)"
+  ],
+  "patterns": [
+    {
+      "form": "a mortgage lender",
+      "meaning": "住宅ローンの貸し手"
+    },
+    {
+      "form": "lenders and borrowers",
+      "meaning": "貸し手と借り手"
+    },
+    {
+      "form": "a money lender",
+      "meaning": "金貸し"
+    },
+    {
+      "form": "the lender of last resort",
+      "meaning": "最後の貸し手(中央銀行)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "bank",
+      "en": "Banks are the most common lenders for people who want to buy a house.",
+      "ja": "家を買いたい人にとって、銀行はいちばんよくある貸し手だ。"
+    },
+    {
+      "source": "original",
+      "label": "borrowers",
+      "en": "Interest rates affect both lenders and borrowers.",
+      "ja": "金利は貸し手と借り手の両方に影響する。"
+    },
+    {
+      "source": "original",
+      "label": "money",
+      "en": "In the story, the poor farmer was cheated by a greedy money lender.",
+      "ja": "その物語では、貧しい農夫が欲深い金貸しにだまされた。"
+    },
+    {
+      "source": "original",
+      "label": "審査",
+      "en": "Lenders check your income before they approve a loan.",
+      "ja": "貸し手はローンを承認する前に収入を確認する。"
+    },
+    {
+      "source": "original",
+      "label": "ことわざ",
+      "en": "\"Neither a borrower nor a lender be,\" says a character in Hamlet.",
+      "ja": "「金は借りるな、貸すな」と『ハムレット』の登場人物は言う。"
+    }
+  ],
+  "check_points": [
+    "borrower・creditor とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で borrower とペアで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5246
+    }
+  ]
+}

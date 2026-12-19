@@ -1,0 +1,89 @@
+{
+  "word": "vaccinate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈvæksɪneɪt/",
+  "core_image": {
+    "text": "弱めた病原体を先に入れて、体に「守り」を覚えさせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"140\" y2=\"78\"/><rect x=\"70\" y=\"72\" width=\"50\" height=\"12\"/><line x1=\"120\" y1=\"78\" x2=\"138\" y2=\"78\"/><line x1=\"56\" y1=\"78\" x2=\"70\" y2=\"78\"/><line x1=\"56\" y1=\"70\" x2=\"56\" y2=\"86\"/></g><text x=\"80\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ワクチン</text><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">守りを覚える</text></svg>"
+  },
+  "etymology": "vaccine(ワクチン。ラテン語 vacca=雌牛。牛痘で天然痘を防いだことから)+ -ate(〜する)→ ワクチンを打つ → 予防接種をする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give a person or animal a vaccine to protect them against a disease."
+    }
+  ],
+  "cautions": [
+    "vaccinate A against B(AにBの予防接種をする)。前置詞は against",
+    "受け身 be vaccinated(予防接種を受ける)の形が多い。get vaccinated とも言う",
+    "vaccinate=ワクチンを打つこと/immunize=(ワクチンなどで)免疫をつけさせる、と結果に重点/inoculate=病原体を少し植えつける(やや専門的)"
+  ],
+  "patterns": [
+    {
+      "form": "vaccinate A against B",
+      "meaning": "AにBの予防接種をする"
+    },
+    {
+      "form": "be / get vaccinated (against B)",
+      "meaning": "(Bの)予防接種を受ける"
+    },
+    {
+      "form": "vaccination",
+      "meaning": "予防接種(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "against",
+      "en": "Doctors vaccinate children against measles at an early age.",
+      "ja": "医師は幼いうちに子どもに麻疹の予防接種をする。"
+    },
+    {
+      "source": "original",
+      "label": "get",
+      "en": "You should get vaccinated before traveling to that region.",
+      "ja": "その地域に旅行する前に予防接種を受けるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "be",
+      "en": "Most of the students have been vaccinated against the flu.",
+      "ja": "生徒のほとんどがインフルエンザの予防接種を受けている。"
+    },
+    {
+      "source": "original",
+      "label": "animal",
+      "en": "Pet owners are required to vaccinate their dogs every year.",
+      "ja": "飼い主は毎年、犬に予防接種を受けさせることが義務づけられている。"
+    },
+    {
+      "source": "original",
+      "label": "vaccination",
+      "en": "Vaccination has saved millions of lives around the world.",
+      "ja": "予防接種は世界中で何百万もの命を救ってきた。"
+    },
+    {
+      "source": "original",
+      "label": "herd",
+      "en": "When enough people are vaccinated, even those who are not are protected.",
+      "ja": "十分な数の人が予防接種を受けると、受けていない人も守られる。"
+    }
+  ],
+  "check_points": [
+    "vaccinate A against B の against が言えるか",
+    "immunize とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "医療・感染症の長文で頻出。be vaccinated against と名詞 vaccination が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5241
+    }
+  ]
+}

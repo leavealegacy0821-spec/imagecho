@@ -1,0 +1,97 @@
+{
+  "word": "infection",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪnˈfekʃən/",
+  "core_image": {
+    "text": "病原体が体の中へ入りこんで、住みつくこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><circle cx=\"150\" cy=\"95\" r=\"16\"/><circle cx=\"146\" cy=\"92\" r=\"2\"/><circle cx=\"154\" cy=\"99\" r=\"2\"/><circle cx=\"40\" cy=\"60\" r=\"4\"/><circle cx=\"56\" cy=\"74\" r=\"4\"/><circle cx=\"36\" cy=\"86\" r=\"4\"/><line x1=\"64\" y1=\"78\" x2=\"128\" y2=\"92\"/><polyline points=\"122,86.8 128,92 120.3,94.2\"/></g><text x=\"30\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">病原体</text><text x=\"196\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中で増える</text></svg>"
+  },
+  "etymology": "in(中へ)+ fect(= fac 作る・入れる)+ -ion(こと)→ 中へ入りこませること → 病原体が入りこむ → 感染・感染症",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a disease or condition caused by bacteria or a virus entering the body; the process of this happening."
+    }
+  ],
+  "cautions": [
+    "「感染(すること)」は不可算、「(個々の)感染症」は可算:a throat infection(のどの感染症)、the risk of infection(感染の危険)",
+    "動詞は infect(感染させる)。be infected with A(Aに感染している)の with に注意",
+    "infection=病原体が体に入りこむこと(空気・傷口・水など、うつり方は問わない)/contagion=人から人へ触れてうつること"
+  ],
+  "patterns": [
+    {
+      "form": "an infection",
+      "meaning": "(個々の)感染症"
+    },
+    {
+      "form": "the risk / spread of infection",
+      "meaning": "感染の危険・広がり"
+    },
+    {
+      "form": "prevent infection",
+      "meaning": "感染を防ぐ"
+    },
+    {
+      "form": "a viral / bacterial infection",
+      "meaning": "ウイルス性・細菌性の感染症"
+    },
+    {
+      "form": "an ear / eye infection",
+      "meaning": "耳・目の感染症"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "risk",
+      "en": "Washing your hands often reduces the risk of infection.",
+      "ja": "こまめに手を洗うと感染の危険が減る。"
+    },
+    {
+      "source": "original",
+      "label": "an",
+      "en": "She was absent from school because of an ear infection.",
+      "ja": "彼女は耳の感染症で学校を休んだ。"
+    },
+    {
+      "source": "original",
+      "label": "prevent",
+      "en": "The nurse cleaned the wound carefully to prevent infection.",
+      "ja": "看護師は感染を防ぐために傷口を丁寧に消毒した。"
+    },
+    {
+      "source": "original",
+      "label": "viral",
+      "en": "Antibiotics do not work against viral infections.",
+      "ja": "抗生物質はウイルス性の感染症には効かない。"
+    },
+    {
+      "source": "original",
+      "label": "spread",
+      "en": "Masks can slow the spread of infection in crowded places.",
+      "ja": "マスクは人ごみでの感染の広がりを遅らせることができる。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Fear spread through the crowd like an infection.",
+      "ja": "恐怖が感染症のように群衆に広がった。"
+    }
+  ],
+  "check_points": [
+    "「中へ入りこむ」から意味が出せるか",
+    "可算(感染症)と不可算(感染)の使い分けができるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "医療・環境の長文で頻出。infect / infectious / be infected with とセットで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5238
+    }
+  ]
+}

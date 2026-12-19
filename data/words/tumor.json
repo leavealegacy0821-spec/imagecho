@@ -1,0 +1,88 @@
+{
+  "word": "tumor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtuːmər/",
+  "core_image": {
+    "text": "体の中で細胞が勝手に増えて、ふくらんだかたまり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30 120 Q120 60 210 120\"/><path d=\"M100 96 Q120 60 140 96\"/><circle cx=\"112\" cy=\"88\" r=\"3\"/><circle cx=\"122\" cy=\"80\" r=\"3\"/><circle cx=\"130\" cy=\"90\" r=\"3\"/><circle cx=\"118\" cy=\"94\" r=\"3\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふくらむ</text><text x=\"50\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">体の組織</text></svg>"
+  },
+  "etymology": "ラテン語 tumor(はれ・ふくらみ)← tumere(ふくれる)→ 体の一部がふくれたもの → はれもの・腫瘍(しゅよう)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a mass of cells in the body that grow in an abnormal way."
+    }
+  ],
+  "cautions": [
+    "イギリス英語では tumour とつづる",
+    "腫瘍には benign(良性の)と malignant(悪性の=がん)がある。a benign tumor / a malignant tumor の組み合わせが定番",
+    "tumor=細胞のかたまり(良性も悪性もある)/cancer=悪性で広がっていく病気そのもの"
+  ],
+  "patterns": [
+    {
+      "form": "a brain / lung tumor",
+      "meaning": "脳・肺の腫瘍"
+    },
+    {
+      "form": "a benign / malignant tumor",
+      "meaning": "良性・悪性の腫瘍"
+    },
+    {
+      "form": "remove a tumor",
+      "meaning": "腫瘍を取り除く"
+    },
+    {
+      "form": "a tumor grows / shrinks",
+      "meaning": "腫瘍が大きくなる・小さくなる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "remove",
+      "en": "The surgeon successfully removed the tumor from her brain.",
+      "ja": "外科医は彼女の脳から腫瘍をうまく取り除いた。"
+    },
+    {
+      "source": "original",
+      "label": "benign",
+      "en": "Fortunately, the doctor said the tumor was benign.",
+      "ja": "幸い、医師はその腫瘍は良性だと言った。"
+    },
+    {
+      "source": "original",
+      "label": "malignant",
+      "en": "A malignant tumor can spread to other parts of the body.",
+      "ja": "悪性の腫瘍は体のほかの部分に広がることがある。"
+    },
+    {
+      "source": "original",
+      "label": "shrink",
+      "en": "The new drug made the tumors shrink in most patients.",
+      "ja": "その新薬で、ほとんどの患者の腫瘍が小さくなった。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "Early detection of a tumor greatly improves the chance of recovery.",
+      "ja": "腫瘍を早く見つけると、回復の見込みが大きく高まる。"
+    }
+  ],
+  "check_points": [
+    "「ふくれる」から意味が出せるか",
+    "benign / malignant とセットで言えるか",
+    "cancer とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療の長文で benign / malignant とともに出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5243
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "word": "sanitation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌsænɪˈteɪʃən/",
+  "core_image": {
+    "text": "汚れた水やごみを流し去って、町を清潔に保つしくみ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"60\" width=\"50\" height=\"80\"/><rect x=\"80\" y=\"80\" width=\"40\" height=\"60\"/><line x1=\"70\" y1=\"150\" x2=\"220\" y2=\"150\"/><line x1=\"70\" y1=\"158\" x2=\"220\" y2=\"158\"/><line x1=\"130\" y1=\"154\" x2=\"210\" y2=\"154\"/><polyline points=\"203,150.2 210,154 203,157.8\"/><path d=\"M45 140 L45 154 L70 154\"/></g><text x=\"180\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">下水で流す</text></svg>"
+  },
+  "etymology": "ラテン語 sanitas(健康)← sanus(健康な。sane と同じ)+ -ation(すること)→ 健康を守ること → 上下水道・ごみ処理などの公衆衛生(設備)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the systems that keep places clean and healthy, especially by removing human waste and supplying clean water."
+    }
+  ],
+  "cautions": [
+    "不可算名詞。「個人の清潔さ」ではなく、下水道・ごみ処理など町や国の「設備・しくみ」を指すことが多い",
+    "poor sanitation(衛生設備の不備)→ 感染症の広がり、という因果が長文の定番",
+    "sanitation=下水・ごみ処理などの公衆衛生の設備/hygiene=手洗いなど個人や場所を清潔に保つ習慣"
+  ],
+  "patterns": [
+    {
+      "form": "poor / inadequate sanitation",
+      "meaning": "不十分な衛生設備"
+    },
+    {
+      "form": "improve sanitation",
+      "meaning": "衛生設備を改善する"
+    },
+    {
+      "form": "access to sanitation",
+      "meaning": "衛生設備を使えること"
+    },
+    {
+      "form": "water and sanitation",
+      "meaning": "上下水道"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "poor",
+      "en": "Poor sanitation is a major cause of disease in many developing countries.",
+      "ja": "不十分な衛生設備は、多くの途上国で病気の大きな原因になっている。"
+    },
+    {
+      "source": "original",
+      "label": "improve",
+      "en": "Life expectancy rose sharply after cities improved their sanitation.",
+      "ja": "都市が衛生設備を改善したあと、平均寿命は急激にのびた。"
+    },
+    {
+      "source": "original",
+      "label": "access",
+      "en": "Millions of people still lack access to basic sanitation.",
+      "ja": "何百万もの人々が、いまだに基本的な衛生設備を使えない。"
+    },
+    {
+      "source": "original",
+      "label": "water",
+      "en": "The project aims to provide clean water and sanitation to rural villages.",
+      "ja": "その計画は、農村に清潔な水と下水設備を届けることを目指している。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "Good sanitation and personal hygiene together help prevent infection.",
+      "ja": "整った衛生設備と個人の清潔習慣が、ともに感染を防ぐのに役立つ。"
+    }
+  ],
+  "check_points": [
+    "「健康を守るしくみ」から意味が出せるか",
+    "hygiene とのちがい(設備か・個人の習慣か)が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "途上国・公衆衛生・感染症の長文で頻出。poor sanitation → disease の因果が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5240
+    }
+  ]
+}
