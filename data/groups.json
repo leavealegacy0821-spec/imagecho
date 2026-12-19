@@ -4127,7 +4127,7 @@
     },
     {
       "title": "使い分け:公平な・偏った・主観的な",
-      "note": "impartial=どちらの側(part)にもつかずまん中から判断する(公平な) ／ neutral=どちらの側にも立たない位置にいる(中立の・中性の) ／ biased=最初から一方へ斜めに傾いている(be biased against A=Aに偏見をもつ) ／ subjective=見ている自分(主体)の目を通した見方(⇔ objective=物の側から見た客観的な) ／ bigoted=自分とちがう人を締め出して耳を貸さない(biased より強い非難) ／ partisan=一方の側(part)について、そこだけを応援する(⇔ impartial) ／ dogmatic=自分の信じる教えを絶対と押しつける ／ parochial=自分の小さな教区(地元)の外が見えない(⇔ cosmopolitan) ／ fanatic=神がかりのように1つのことに熱中しすぎる人(狂信者)",
+      "note": "impartial=どちらの側(part)にもつかずまん中から判断する(公平な) ／ neutral=どちらの側にも立たない位置にいる(中立の・中性の) ／ biased=最初から一方へ斜めに傾いている(be biased against A=Aに偏見をもつ) ／ subjective=見ている自分(主体)の目を通した見方(⇔ objective=物の側から見た客観的な) ／ bigoted=自分とちがう人を締め出して耳を貸さない(biased より強い非難) ／ partisan=一方の側(part)について、そこだけを応援する(⇔ impartial) ／ dogmatic=自分の信じる教えを絶対と押しつける ／ parochial=自分の小さな教区(地元)の外が見えない(⇔ cosmopolitan) ／ fanatic=神がかりのように1つのことに熱中しすぎる人(狂信者) ／ prejudiced=相手を知る前に心の中で判決を下している(be prejudiced against A) ／ unbiased=てんびんがどちらにも傾かない(情報・データにも:an unbiased sample) ／ provincial=都から離れた地方の柵の中しか見ない(中立の「地方の」の意味もある) ／ cosmopolitan=世界じゅうがわが町で、多くの国の人・文化が混ざる(⇔ provincial / parochial / insular) ／ insular=海に囲まれた島のように外と交わらず閉じこもる(an insular community)",
       "words": [
         "impartial",
         "neutral",
@@ -4137,7 +4137,12 @@
         "partisan",
         "dogmatic",
         "parochial",
-        "fanatic"
+        "fanatic",
+        "prejudiced",
+        "unbiased",
+        "provincial",
+        "cosmopolitan",
+        "insular"
       ]
     },
     {
@@ -6009,7 +6014,7 @@
     },
     {
       "title": "使い分け:賢い・愚かな",
-      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A) ／ ingenious=今までにない仕掛け・方法を頭からひねり出す(名詞 ingenuity) ／ ingenuous=隠しごとがなく心が透けて見える無邪気さ(naive=世間知らずの甘さ)",
+      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A) ／ ingenious=今までにない仕掛け・方法を頭からひねり出す(名詞 ingenuity) ／ ingenuous=隠しごとがなく心が透けて見える無邪気さ(naive=世間知らずの甘さ) ／ discerning=たくさんの中から良いものを見分ける目がある(a discerning customer) ／ discriminating=細かく分けて違いを見る(目の肥えた/discriminate against A=差別する)",
       "words": [
         "clever",
         "smart",
@@ -6032,7 +6037,9 @@
         "perceptive",
         "insightful",
         "ingenious",
-        "ingenuous"
+        "ingenuous",
+        "discerning",
+        "discriminating"
       ]
     },
     {
@@ -7157,7 +7164,7 @@
     },
     {
       "title": "使い分け:混乱・大騒ぎ",
-      "note": "chaos=まとまりがまったくなく、すべてがばらばら ／ turmoil=心や世の中がうずを巻いて激しく揺れる(心にも使う) ／ commotion=みんながいっせいに動くその場の騒ぎ ／ upheaval=下から持ち上げてしくみごとひっくり返す大変動 ／ havoc=嵐のように荒らした結果の大損害(wreak havoc on A) ／ uproar=大勢がいっせいに声を上げてわーっと沸き立つ(怒りの抗議にも。cause an uproar) ／ unrest=不満が下でくすぶり、社会が落ち着かない(数えない) ／ anarchy=支配者がいなくなり、みんながばらばらに動く無法状態 ／ tumult=大勢がわき返り渦のように乱れる騒ぎ(tumultuous=激動の) ／ clamor=大勢が口々に叫んで「〜をくれ」と求める(clamor for A) ／ outcry=不正・決定に世間がいっせいに上げる抗議の叫び(a public outcry) ／ mayhem=暴れて人も物もめちゃくちゃになった大混乱(cause mayhem) ／ chaotic=まとまりがなくすべてがてんでばらばら(chaos の形容詞)",
+      "note": "chaos=まとまりがまったくなく、すべてがばらばら ／ turmoil=心や世の中がうずを巻いて激しく揺れる(心にも使う) ／ commotion=みんながいっせいに動くその場の騒ぎ ／ upheaval=下から持ち上げてしくみごとひっくり返す大変動 ／ havoc=嵐のように荒らした結果の大損害(wreak havoc on A) ／ uproar=大勢がいっせいに声を上げてわーっと沸き立つ(怒りの抗議にも。cause an uproar) ／ unrest=不満が下でくすぶり、社会が落ち着かない(数えない) ／ anarchy=支配者がいなくなり、みんながばらばらに動く無法状態 ／ tumult=大勢がわき返り渦のように乱れる騒ぎ(tumultuous=激動の) ／ clamor=大勢が口々に叫んで「〜をくれ」と求める(clamor for A) ／ outcry=不正・決定に世間がいっせいに上げる抗議の叫び(a public outcry) ／ mayhem=暴れて人も物もめちゃくちゃになった大混乱(cause mayhem) ／ chaotic=まとまりがなくすべてがてんでばらばら(chaos の形容詞) ／ turbulent=流れがうずを巻いて激しく乱れる(turbulent times=激動の時代。名詞 turbulence=乱気流) ／ tumultuous=大勢がわき返って騒ぎ立つ(tumultuous applause=割れんばかりの拍手) ／ frenzied=一人ひとりが我を忘れて手足をばたばた動かす(a buying frenzy=買いあさり)",
       "words": [
         "chaos",
         "turmoil",
@@ -7171,7 +7178,10 @@
         "clamor",
         "outcry",
         "mayhem",
-        "chaotic"
+        "chaotic",
+        "turbulent",
+        "tumultuous",
+        "frenzied"
       ]
     },
     {
