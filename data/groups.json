@@ -4921,6 +4921,15 @@
       ]
     },
     {
+      "title": "使い分け:夜明け・夕暮れ",
+      "note": "dawn=夜が明けて光がさしはじめるとき(比ゆで「始まり」:the dawn of a new era) ／ dusk=日が沈んであたりの色がくすんでいくとき(at dusk ／ from dawn to dusk) ／ twilight=昼と夜のあいだにただよう、うす明かり(比ゆで「晩年・衰退期」:the twilight of A)",
+      "words": [
+        "dawn",
+        "dusk",
+        "twilight"
+      ]
+    },
+    {
       "title": "使い分け:場所・地域",
       "note": "place=ものがそこにある一点・位置(広い) ／ location=地図の上で示せる位置 ／ site=何かがある・できる用地・現場 ／ space=何も入っていないひろがり・宇宙 ／ area=区切られたある広さの場所(広い) ／ neighborhood=家のまわりのご近所 ／ district=線を引いて分けた町の区 ／ zone=目的・特徴で帯状に区切った区域 ／ region=土地や文化でまとまった広い地方 ／ territory=自分のものとして支配する領土・なわばり",
       "words": [
@@ -5231,22 +5240,24 @@
     },
     {
       "title": "使い分け:暗い・寒々しい(雰囲気・見通し)",
-      "note": "gloomy=どんより暗く気分も重い ／ bleak=さえぎる物も温もりもなく寒々しい、見通しが暗い(a bleak future) ／ grim=にこりともしない険しさ、直視したくない厳しい事実(the grim reality) ／ dismal=雨雲の下のように陰気、出来がひどくお粗末(a dismal failure) ／ stark=飾りをはぎ取ってむき出し、差がくっきり(in stark contrast to) ／ somber=色も声も沈めた暗く厳かな空気(a somber mood)",
+      "note": "gloomy=どんより暗く気分も重い ／ bleak=さえぎる物も温もりもなく寒々しい、見通しが暗い(a bleak future) ／ grim=にこりともしない険しさ、直視したくない厳しい事実(the grim reality) ／ dismal=雨雲の下のように陰気、出来がひどくお粗末(a dismal failure) ／ stark=飾りをはぎ取ってむき出し、差がくっきり(in stark contrast to) ／ somber=色も声も沈めた暗く厳かな空気(a somber mood) ／ gloom=光も気分もどんより沈んだうす暗さ(名詞。形容詞が gloomy)",
       "words": [
         "gloomy",
         "bleak",
         "grim",
         "dismal",
         "stark",
-        "somber"
+        "somber",
+        "gloom"
       ]
     },
     {
       "title": "使い分け:影・日かげ",
-      "note": "shadow=光がさえぎられてできる形のある影 ／ shade=光の当たらない涼しい日かげ・色合い",
+      "note": "shadow=光がさえぎられてできる形のある影 ／ shade=光の当たらない涼しい日かげ・色合い ／ silhouette=うしろから光を受けて黒い形だけが浮かぶ姿(shadow は地面や壁に落ちる影)",
       "words": [
         "shadow",
-        "shade"
+        "shade",
+        "silhouette"
       ]
     },
     {
@@ -6115,7 +6126,7 @@
     },
     {
       "title": "使い分け:有名・評判",
-      "note": "famous=多くの人に名前を知られている(for 理由 ／ as 立場) ／ renowned=すぐれた業績で名が広く聞こえている ／ eminent=その分野でひときわぬきん出た(imminent=差し迫った) ／ distinguished=ほかと区別されるほどすぐれて立派 ／ prominent=ぐっと突き出て目立つ・重要な ／ notorious=悪いことで名が知れわたった ／ infamous=ひどい悪事で名が残る(有名でない、ではない) ／ fame=名前が広く知られること(名声) ／ reputation=まわりが下すよい悪いの評判 ／ anonymous=名前がそもそも伏せられている(匿名の) ／ preeminent=名高い人たちの中でもさらに頭ひとつ上に突き出る ／ renown=すぐれた業績で何度も呼ばれ広く響く名(よい意味だけ) ／ prestige=思わず見上げてしまう格の高さ(学校・職業・ブランドにも・prestigious) ／ notoriety=悪いことで知れわたってしまった名(notorious の名詞) ／ infamy=よい名を失って残る重い悪名(live in infamy) ／ celebrated=みんなに祝われ、たたえられるほど名高い(be celebrated for A) ／ acclaimed=声をあげて絶賛される(critically acclaimed=批評家に絶賛された) ／ illustrious=光を放つようにかがやかしい業績で名高い(an illustrious career)",
+      "note": "famous=多くの人に名前を知られている(for 理由 ／ as 立場) ／ renowned=すぐれた業績で名が広く聞こえている ／ eminent=その分野でひときわぬきん出た(imminent=差し迫った) ／ distinguished=ほかと区別されるほどすぐれて立派 ／ prominent=ぐっと突き出て目立つ・重要な ／ notorious=悪いことで名が知れわたった ／ infamous=ひどい悪事で名が残る(有名でない、ではない) ／ fame=名前が広く知られること(名声) ／ reputation=まわりが下すよい悪いの評判 ／ anonymous=名前がそもそも伏せられている(匿名の) ／ preeminent=名高い人たちの中でもさらに頭ひとつ上に突き出る ／ renown=すぐれた業績で何度も呼ばれ広く響く名(よい意味だけ) ／ prestige=思わず見上げてしまう格の高さ(学校・職業・ブランドにも・prestigious) ／ notoriety=悪いことで知れわたってしまった名(notorious の名詞) ／ infamy=よい名を失って残る重い悪名(live in infamy) ／ celebrated=みんなに祝われ、たたえられるほど名高い(be celebrated for A) ／ acclaimed=声をあげて絶賛される(critically acclaimed=批評家に絶賛された) ／ illustrious=光を放つようにかがやかしい業績で名高い(an illustrious career) ／ obscurity=暗い影におおわれて知られない無名の状態・わかりにくさ(anonymous は名前を伏せる)",
       "words": [
         "famous",
         "renowned",
@@ -6134,7 +6145,8 @@
         "infamy",
         "celebrated",
         "acclaimed",
-        "illustrious"
+        "illustrious",
+        "obscurity"
       ]
     },
     {
@@ -6386,22 +6398,27 @@
     },
     {
       "title": "使い分け:島・海辺",
-      "note": "coast=陸から見た海ぞいの地域(on the coast) ／ shore=水と陸が接する水ぎわの岸",
+      "note": "coast=陸から見た海ぞいの地域(on the coast) ／ shore=水と陸が接する水ぎわの岸 ／ peninsula=三方を海にかこまれた「ほとんど島」(半島) ／ archipelago=海の上に島がぽつぽつ連なった群れ(列島) ／ strait=陸と陸にはさまれた細い水の道(海峡・in dire straits=苦境) ／ reef=海面のすぐ下に横たわる岩やサンゴの帯(a coral reef)",
       "words": [
         "coast",
-        "shore"
+        "shore",
+        "peninsula",
+        "archipelago",
+        "strait",
+        "reef"
       ]
     },
     {
       "title": "使い分け:空・天体",
-      "note": "planet=恒星のまわりを回る惑星(the planet=地球) ／ earth=わたしたちが立つ大地・地球(on earth=いったい) ／ universe=すべてをまとめた宇宙全体 ／ galaxy=星がうずを巻いて集まった銀河 ／ orbit=まわりをぐるりと回る道すじ(軌道) ／ gravity=下へ引っぱる重力・事態の重大さ",
+      "note": "planet=恒星のまわりを回る惑星(the planet=地球) ／ earth=わたしたちが立つ大地・地球(on earth=いったい) ／ universe=すべてをまとめた宇宙全体 ／ galaxy=星がうずを巻いて集まった銀河 ／ orbit=まわりをぐるりと回る道すじ(軌道) ／ gravity=下へ引っぱる重力・事態の重大さ ／ horizon=空と地面がくっつく見える世界のふちの線(視野・on the horizon=近づいて)",
       "words": [
         "planet",
         "earth",
         "universe",
         "galaxy",
         "orbit",
-        "gravity"
+        "gravity",
+        "horizon"
       ]
     },
     {
