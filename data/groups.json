@@ -3660,11 +3660,17 @@
     },
     {
       "title": "使い分け:格言・決まり文句",
-      "note": "proverb=人々の口から口へ伝わった昔の知恵の一言(たとえが多い。the proverbial ~) ／ maxim=行いのいちばん大事な決まりを短く言った指針(処世訓・鉄則) ／ platitude=正しいけれど平べったい、言い古されて中身のない一言(けなす。cliché は言い回しが古い)",
+      "note": "proverb=人々の口から口へ伝わった昔の知恵の一言(たとえが多い。the proverbial ~) ／ maxim=行いのいちばん大事な決まりを短く言った指針(処世訓・鉄則) ／ platitude=正しいけれど平べったい、言い古されて中身のない一言(けなす。cliché は言い回しが古い) ／ adage=古くから言い伝えられてきた教え ／ aphorism=真理を短く切り取った気のきいた一言(作者あり) ／ cliche=何度も使われてすり切れた決まり文句 ／ truism=当たり前すぎる真理 ／ slogan=人々をまとめる外向きの合言葉 ／ motto=自分が守る内向きの指針の一言",
       "words": [
         "proverb",
         "maxim",
-        "platitude"
+        "platitude",
+        "adage",
+        "aphorism",
+        "cliche",
+        "truism",
+        "slogan",
+        "motto"
       ]
     },
     {
@@ -5146,7 +5152,7 @@
     },
     {
       "title": "使い分け:問題・なぞ・障害",
-      "note": "question=答えを求めてたずねること・論じるべき問題 ／ problem=前に投げ出された解決すべき困りごと ／ issue=議論の的になる問題 ／ difficulty=なかなか進めないむずかしさ(have difficulty doing) ／ dilemma=どちらを選んでも困る板ばさみ ／ puzzle=頭をひねらせるなぞ・パズル ／ mystery=理由がわからない包まれたなぞ ／ riddle=ことばで出すなぞなぞ ／ obstacle=行く手に立ちはだかるじゃまもの ／ barrier=行き来をさえぎる柵・壁 ／ setback=進んでいたのに押し戻されるつまずき ／ hurdle=越えれば先へ進める関門(overcome a hurdle) ／ impediment=足にからみつく足かせのようなさまたげ(an impediment to A。硬い語) ／ bottleneck=びんの首のように流れが一か所でつまる所 ／ snag=突き出たものに引っかかる予想外の難点(hit a snag) ／ hitch=ぐいっと引っかかって一瞬止まる程度の支障(without a hitch=滞りなく) ／ glitch=機械・システムが一瞬乱れる小さな不具合",
+      "note": "question=答えを求めてたずねること・論じるべき問題 ／ problem=前に投げ出された解決すべき困りごと ／ issue=議論の的になる問題 ／ difficulty=なかなか進めないむずかしさ(have difficulty doing) ／ dilemma=どちらを選んでも困る板ばさみ ／ puzzle=頭をひねらせるなぞ・パズル ／ mystery=理由がわからない包まれたなぞ ／ riddle=ことばで出すなぞなぞ ／ obstacle=行く手に立ちはだかるじゃまもの ／ barrier=行き来をさえぎる柵・壁 ／ setback=進んでいたのに押し戻されるつまずき ／ hurdle=越えれば先へ進める関門(overcome a hurdle) ／ impediment=足にからみつく足かせのようなさまたげ(an impediment to A。硬い語) ／ bottleneck=びんの首のように流れが一か所でつまる所 ／ snag=突き出たものに引っかかる予想外の難点(hit a snag) ／ hitch=ぐいっと引っかかって一瞬止まる程度の支障(without a hitch=滞りなく) ／ glitch=機械・システムが一瞬乱れる小さな不具合 ／ enigma=正体のつかめないなぞの人・もの ／ conundrum=解き方の見えない難題",
       "words": [
         "question",
         "problem",
@@ -5164,7 +5170,9 @@
         "bottleneck",
         "snag",
         "hitch",
-        "glitch"
+        "glitch",
+        "enigma",
+        "conundrum"
       ]
     },
     {
@@ -7764,7 +7772,7 @@
     },
     {
       "title": "使い分け:お話・たとえ(物語と言いかた)",
-      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない)",
+      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ",
       "words": [
         "anecdote",
         "fable",
@@ -7779,7 +7787,9 @@
         "folklore",
         "epic",
         "rumor",
-        "hearsay"
+        "hearsay",
+        "sarcasm",
+        "pun"
       ]
     },
     {

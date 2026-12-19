@@ -1,0 +1,89 @@
+{
+  "word": "truism",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtruːɪzəm/",
+  "core_image": {
+    "text": "言うまでもなく、当たり前すぎる「本当のこと」",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"42\" y2=\"62\"/><line x1=\"60\" y1=\"72\" x2=\"78\" y2=\"62\"/><circle cx=\"180\" cy=\"50\" r=\"14\"/><line x1=\"180\" y1=\"26\" x2=\"180\" y2=\"18\"/><line x1=\"180\" y1=\"74\" x2=\"180\" y2=\"82\"/><line x1=\"156\" y1=\"50\" x2=\"148\" y2=\"50\"/><line x1=\"204\" y1=\"50\" x2=\"212\" y2=\"50\"/><line x1=\"163\" y1=\"33\" x2=\"157\" y2=\"27\"/><line x1=\"197\" y1=\"33\" x2=\"203\" y2=\"27\"/><line x1=\"163\" y1=\"67\" x2=\"157\" y2=\"73\"/><line x1=\"197\" y1=\"67\" x2=\"203\" y2=\"73\"/></g><text x=\"170\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">当たり前</text></svg>"
+  },
+  "etymology": "true(本当の)+ -ism(〜なこと)→ 本当すぎること → だれもが知っている、言うまでもない真理・自明の理",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a statement that is so obviously true that it is almost not worth saying."
+    }
+  ],
+  "cautions": [
+    "「正しいが、言う価値がほとんどない」というやや否定的な響き",
+    "It is a truism that SV=SVなのは言うまでもない(わかりきったことだ)",
+    "truism=当たり前すぎる真理(正しさに重点)/cliche=使い古されて新鮮さのない言い回し(表現の古さに重点)/platitude=もっともらしいが中身のない陳腐な言葉"
+  ],
+  "patterns": [
+    {
+      "form": "It is a truism that SV",
+      "meaning": "SVなのはわかりきったことだ"
+    },
+    {
+      "form": "a mere truism",
+      "meaning": "ただの当たり前のこと"
+    },
+    {
+      "form": "become a truism",
+      "meaning": "言い古されたことになる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "It is a truism",
+      "en": "It is a truism that health is more important than wealth.",
+      "ja": "健康がお金より大事なのはわかりきったことだ。"
+    },
+    {
+      "source": "original",
+      "label": "mere",
+      "en": "To say that children need love is a mere truism.",
+      "ja": "子どもに愛情が必要だと言うのは、当たり前のことにすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "but",
+      "en": "It may sound like a truism, but practice really does improve your skills.",
+      "ja": "当たり前に聞こえるかもしれないが、練習は本当に技能を伸ばす。"
+    },
+    {
+      "source": "original",
+      "label": "become",
+      "en": "The idea that the internet changed society has become a truism.",
+      "ja": "インターネットが社会を変えたという考えは、言い古されたことになっている。"
+    },
+    {
+      "source": "original",
+      "label": "評論",
+      "en": "The essay offers nothing new; it is a collection of truisms.",
+      "ja": "その評論には新しいことが何もなく、わかりきったことの寄せ集めだ。"
+    },
+    {
+      "source": "original",
+      "label": "見直す",
+      "en": "Even truisms deserve to be tested with evidence.",
+      "ja": "わかりきったことでさえ、証拠で確かめる価値がある。"
+    }
+  ],
+  "check_points": [
+    "true + -ism から意味が出せるか",
+    "cliche とのちがい(真理か、表現の古さか)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文で It is a truism that 〜(〜は自明だ)の形で出て、筆者がそのあと反論する流れが多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5221
+    }
+  ]
+}
