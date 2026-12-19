@@ -2315,9 +2315,10 @@
         "sponsor",
         "underwrite",
         "shoulder",
-        "philanthropy"
+        "philanthropy",
+        "donation"
       ],
-      "note": "defray=かかる費用を代わりに引き受けて払う ／ subsidize=国などが下から支え、費用の一部を補う ／ sponsor=責任を引き受け、見返りに名前を出してお金で支える ／ underwrite=証書の下に名を書き、損が出たら払うと保証する ／ shoulder=重い荷を肩にかつぐように、費用だけでなく責任・重荷まで自分で背負う ／ philanthropy=人類を愛して社会のために大きく分け与える慈善(charity は困った人への施し)"
+      "note": "defray=かかる費用を代わりに引き受けて払う ／ subsidize=国などが下から支え、費用の一部を補う ／ sponsor=責任を引き受け、見返りに名前を出してお金で支える ／ underwrite=証書の下に名を書き、損が出たら払うと保証する ／ shoulder=重い荷を肩にかつぐように、費用だけでなく責任・重荷まで自分で背負う ／ philanthropy=人類を愛して社会のために大きく分け与える慈善(charity は困った人への施し) ／ donation=見返りを求めず自分から差し出す1回ごとの寄付(献血・臓器提供も。donate A to B)"
     },
     {
       "title": "使い分け:打ち消す・つり合わせる",
@@ -2758,7 +2759,7 @@
     },
     {
       "title": "使い分け:不足・余り(名詞)",
-      "note": "lack=そもそも欠けている(動詞にもなる) ／ shortage=欲しい人の数に物の数が追いつかない(a shortage of) ／ scarcity=もともと少なくてなかなか手に入らない(希少性) ／ deficiency=中にあるはずの成分がひとかけら欠けている(vitamin deficiency) ／ deficit=出る額が入る額を上回った差の分(赤字) ／ surplus=必要を満たしたうえにあふれた余り(黒字) ／ excess=決まった線を越えてはみ出した分(多すぎ) ／ superfluous=(形容詞)ふちを越えてあふれた、ないほうがよい余分(surplus は役立てられる余り) ／ dearth=あるはずの棚がからっぽ(a dearth of 情報・人材) ／ paucity=あるにはあるが数えられるほどしかない(さらに堅い) ／ glut=のどまで詰めこまれ、値が下がるほどだぶつく(商品の供給過剰) ／ surfeit=食べすぎてもううんざりの過剰 ／ plethora=必要以上に多すぎてあふれかえる(選びきれない)",
+      "note": "lack=そもそも欠けている(動詞にもなる) ／ shortage=欲しい人の数に物の数が追いつかない(a shortage of) ／ scarcity=もともと少なくてなかなか手に入らない(希少性) ／ deficiency=中にあるはずの成分がひとかけら欠けている(vitamin deficiency) ／ deficit=出る額が入る額を上回った差の分(赤字) ／ surplus=必要を満たしたうえにあふれた余り(黒字) ／ excess=決まった線を越えてはみ出した分(多すぎ) ／ superfluous=(形容詞)ふちを越えてあふれた、ないほうがよい余分(surplus は役立てられる余り) ／ dearth=あるはずの棚がからっぽ(a dearth of 情報・人材) ／ paucity=あるにはあるが数えられるほどしかない(さらに堅い) ／ glut=のどまで詰めこまれ、値が下がるほどだぶつく(商品の供給過剰) ／ surfeit=食べすぎてもううんざりの過剰 ／ plethora=必要以上に多すぎてあふれかえる(選びきれない) ／ abundance=波がふちからあふれるほどたっぷりある豊富さ(よい意味・an abundance of / in abundance。plethora は多すぎて困る) ／ shortfall=目標の線に届かず手前で落ちた差の分(不足額。fall short of から)",
       "words": [
         "shortage",
         "scarcity",
@@ -2771,7 +2772,9 @@
         "paucity",
         "glut",
         "surfeit",
-        "plethora"
+        "plethora",
+        "abundance",
+        "shortfall"
       ]
     },
     {
@@ -3855,7 +3858,7 @@
     },
     {
       "title": "使い分け:お金",
-      "note": "wealth=たっぷりためた富・財産 ／ income=中へ入ってくる収入(high ／ low) ／ salary=毎月の固定給 ／ wage=働いた時間ぶんの賃金 ／ profit=費用を引いたもうけ(⇔loss) ／ budget=使えるお金のわく・予算 ／ fund=目的のためにためた資金・基金 ／ tax=国に納める税金 ／ revenue=国・会社に戻って入ってくるお金全体(歳入・売上。費用を引く前) ／ expenditure=国・組織が外へ払い出すお金の総量(歳出・支出) ／ allowance=目的ごとに許されて割り当てられた分(手当・小遣い) ／ premium=ふつうより上乗せした分(保険料・割増)",
+      "note": "wealth=たっぷりためた富・財産 ／ income=中へ入ってくる収入(high ／ low) ／ salary=毎月の固定給 ／ wage=働いた時間ぶんの賃金 ／ profit=費用を引いたもうけ(⇔loss) ／ budget=使えるお金のわく・予算 ／ fund=目的のためにためた資金・基金 ／ tax=国に納める税金 ／ revenue=国・会社に戻って入ってくるお金全体(歳入・売上。費用を引く前) ／ expenditure=国・組織が外へ払い出すお金の総量(歳出・支出) ／ allowance=目的ごとに許されて割り当てられた分(手当・小遣い) ／ premium=ふつうより上乗せした分(保険料・割増) ／ earnings=働いた分・事業でかせいだ分(いつも複数。income は入るお金全体) ／ proceeds=ある販売・催しから前へ出てきた売上金(いつも複数・チャリティーでよく使う) ／ perk=給料とは別におまけでついてくる職場の特典(perk up=元気になる)",
       "words": [
         "wealth",
         "income",
@@ -3868,7 +3871,10 @@
         "revenue",
         "expenditure",
         "allowance",
-        "premium"
+        "premium",
+        "earnings",
+        "proceeds",
+        "perk"
       ]
     },
     {
@@ -5401,7 +5407,7 @@
     },
     {
       "title": "使い分け:経済のしくみ(長文の用語)",
-      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿 ／ boom=ドーンと一気にふくらむ好景気(⇔ bust) ／ depression=押し下げられて深く沈んだ不況(recession より深く長い。うつ病・くぼみも) ／ turnover=くるりと回って入れかわる(売上高・離職率) ／ installment=全体を分けた1回分(pay in installments) ／ merger=2つの会社が溶け合って1つになる合併(acquisition は一方が買い取る) ／ patent=発明を公開する代わりに守ってもらう特許 ／ copyright=作品を写して出す権利=著作権(発明は patent) ／ royalty=王の取り分→作品・特許を使わせてもらう使用料・印税 ／ franchise=特別に与えられた営業権・選挙権",
+      "note": "inflation=物価が風船のようにふくらみつづける ／ recession=景気が波のように後ろへ引く(物価ではなく景気) ／ subsidy=国が下から支えて出すお金 ／ tariff=国境の門で輸入品にかけるお金 ／ monopoly=市場を1人でまるごと抱えこむ ／ commodity=売り買いされる品そのもの・原料 ／ retail=切り分けて客一人ずつに売る(⇔ wholesale) ／ bankrupt=台がこわれて借金を払えない ／ boycott=人々が抗議でみんな背を向けて買わない ／ embargo=国が港に棒をわたして貿易を止める ／ finance=お金の決着をつけ資金をまかなう(財政・金融) ／ fiscal=国の金庫=税と歳出の(財政政策) ／ monetary=通貨そのものの量・価値の(金融政策) ／ levy=上から持ち上げるように税を取りたてる ／ liability=法やお金の責任にしばられる(負債 ⇔ assets) ／ lucrative=もうけがたっぷり流れこむ ／ dividend=もうけを分けて株主に配る分 ／ equity=同じ高さにそろえる公正・持ち分 ／ solvent=借りをとききって払える ／ insolvent=払いきれない(状態。bankrupt は法的な破産) ／ deflation=物価がしぼみ下がり続ける(inflation の逆) ／ ledger=置きっぱなしで書きこむ帳簿 ／ boom=ドーンと一気にふくらむ好景気(⇔ bust) ／ depression=押し下げられて深く沈んだ不況(recession より深く長い。うつ病・くぼみも) ／ turnover=くるりと回って入れかわる(売上高・離職率) ／ installment=全体を分けた1回分(pay in installments) ／ merger=2つの会社が溶け合って1つになる合併(acquisition は一方が買い取る) ／ patent=発明を公開する代わりに守ってもらう特許 ／ copyright=作品を写して出す権利=著作権(発明は patent) ／ royalty=王の取り分→作品・特許を使わせてもらう使用料・印税 ／ franchise=特別に与えられた営業権・選挙権 ／ insurance=みんなで出しあい、もしもの損害を確かにうめてもらう保険(数えられない。insure / ensure を区別)",
       "words": [
         "inflation",
         "recession",
@@ -5433,7 +5439,8 @@
         "patent",
         "copyright",
         "royalty",
-        "franchise"
+        "franchise",
+        "insurance"
       ]
     },
     {
@@ -6176,7 +6183,7 @@
     },
     {
       "title": "使い分け:からっぽ・いっぱい",
-      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない) ／ replete=ふちまでたっぷり満たされている(replete with A。よいもの・中立) ／ laden=重い荷をずっしり積んでいる(laden with A。物・重荷・借金) ／ fraught=危なっかしいものを積みこんでいる(fraught with danger。危険・問題)",
+      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない) ／ replete=ふちまでたっぷり満たされている(replete with A。よいもの・中立) ／ laden=重い荷をずっしり積んでいる(laden with A。物・重荷・借金) ／ fraught=危なっかしいものを積みこんでいる(fraught with danger。危険・問題) ／ teeming=生き物・人が動き回ってうじゃうじゃあふれている(be teeming with A)",
       "words": [
         "vacant",
         "blank",
@@ -6186,7 +6193,8 @@
         "void",
         "replete",
         "laden",
-        "fraught"
+        "fraught",
+        "teeming"
       ]
     },
     {
@@ -7364,9 +7372,11 @@
       "words": [
         "heritage",
         "legacy",
-        "inheritance"
+        "inheritance",
+        "bequest",
+        "endowment"
       ],
-      "note": "heritage=社会がみんなで昔から受けついできた文化の宝(cultural heritage) ／ legacy=去った人・時代・出来事があとに置いていったもの(良くも悪くも) ／ inheritance=親から子へ手わたされる個人の相続財産・遺伝"
+      "note": "heritage=社会がみんなで昔から受けついできた文化の宝(cultural heritage) ／ legacy=去った人・時代・出来事があとに置いていったもの(良くも悪くも) ／ inheritance=親から子へ手わたされる個人の相続財産・遺伝 ／ bequest=亡くなる人が遺言で「これを〜に」と言い残したもの(遺贈。学校・団体へも) ／ endowment=中へ持たせてあたえたもの=運営を長く支える基金・生まれつきの才能(be endowed with)"
     },
     {
       "title": "使い分け:あとをつぐ人・前の人",
