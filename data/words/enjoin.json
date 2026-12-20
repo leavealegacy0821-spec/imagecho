@@ -1,0 +1,94 @@
+{
+  "word": "enjoin",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈdʒɔɪn/",
+  "core_image": {
+    "text": "上に立つ者が「必ずこうせよ」と人に重く課す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"28\" y=\"100\" width=\"54\" height=\"40\"/><circle cx=\"55\" cy=\"12\" r=\"10\"/><line x1=\"55\" y1=\"22\" x2=\"55\" y2=\"66\"/><line x1=\"55\" y1=\"66\" x2=\"45\" y2=\"100\"/><line x1=\"55\" y1=\"66\" x2=\"65\" y2=\"100\"/><line x1=\"55\" y1=\"34\" x2=\"84\" y2=\"28\"/><line x1=\"55\" y1=\"38\" x2=\"42\" y2=\"60\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"96\" y1=\"62\" x2=\"162\" y2=\"62\"/><polyline points=\"155,58.2 162,62 155,65.8\"/></g><text x=\"130\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜せよ</text></svg>"
+  },
+  "etymology": "ラテン語 in(上に)+ jungere(結びつける、join と同じ根)→ 人に義務を結びつける → 命じる・課す/(法)差し止める",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to order or strongly urge someone to do something; (law) to legally forbid someone from doing something."
+    }
+  ],
+  "cautions": [
+    "enjoin A to do=Aに〜するよう命じる/enjoin A on B=AをBに課す(enjoin silence on the class)",
+    "法律では逆に「禁止する」:enjoin A from doing=Aが〜するのを差し止める(from に注意)",
+    "enjoin=権威をもって義務・行動を課す(かたい語)/order=命令する(ふつう)/instruct=手順を伝えて指示する",
+    "join と同じ根:人と義務を「結びつける」と覚える"
+  ],
+  "patterns": [
+    {
+      "form": "enjoin A to do",
+      "meaning": "Aに〜するよう命じる"
+    },
+    {
+      "form": "enjoin A on B",
+      "meaning": "AをBに課す"
+    },
+    {
+      "form": "enjoin A from doing",
+      "meaning": "(法)Aが〜するのを差し止める"
+    },
+    {
+      "form": "be enjoined to do",
+      "meaning": "〜するよう命じられる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "to do",
+      "en": "The teacher enjoined the students to remain silent during the test.",
+      "ja": "先生は試験中は静かにしているよう生徒に命じた。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "The rules enjoin strict honesty on all members.",
+      "ja": "その規則はすべての会員に厳格な誠実さを課している。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "The court enjoined the company from selling the product.",
+      "ja": "裁判所はその会社にその製品の販売を差し止めた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Soldiers are enjoined to obey their commanders.",
+      "ja": "兵士は指揮官に従うよう命じられている。"
+    },
+    {
+      "source": "original",
+      "label": "宗教",
+      "en": "Many religions enjoin their followers to help the poor.",
+      "ja": "多くの宗教が貧しい人を助けるよう信者に説いている。"
+    },
+    {
+      "source": "original",
+      "label": "親",
+      "en": "My grandmother enjoined me never to forget where I came from.",
+      "ja": "祖母は自分の生まれを決して忘れるなと私に言い聞かせた。"
+    }
+  ],
+  "check_points": [
+    "enjoin A to do と enjoin A from doing の意味の差がわかるか",
+    "order・instruct とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の評論・法律の文で出る。from doing の型で「禁止」になる点が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5376
+    }
+  ]
+}

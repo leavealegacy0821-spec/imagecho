@@ -114,7 +114,7 @@
     },
     {
       "title": "使い分け:反論する・くつがえす",
-      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす ／ overturn=上下ごとぐるりとひっくり返す(判決・定説をくつがえす) ／ overrule=上の立場から下の決定・異議を却下する(Objection overruled.) ／ discredit=人・説から信用をはがし落とす(証明しなくても「信じられない」と思わせる)",
+      "note": "refute=証拠をぶつけて相手の説がまちがいだと示す(論破) ／ rebut=相手の批判をはね返してすぐ言い返す(討論・裁判) ／ disprove=まちがいだと証明して説をたおす(prove の反対) ／ contradict=反対のことを言う・食い違う ／ deny=違うと言う(証明しなくてもよい) ／ debunk=広く信じられた俗説・神話の化けの皮をはがす ／ overturn=上下ごとぐるりとひっくり返す(判決・定説をくつがえす) ／ overrule=上の立場から下の決定・異議を却下する(Objection overruled.) ／ discredit=人・説から信用をはがし落とす(証明しなくても「信じられない」と思わせる) ／ gainsay=相手の言葉に「違う」と言い返す(ほぼ否定文:There is no gainsaying A=Aは否定できない) ／ riposte=突かれた瞬間すかさず鋭く切り返す(気のきいた返し。retort は怒って言い返す)",
       "words": [
         "refute",
         "rebut",
@@ -124,7 +124,9 @@
         "debunk",
         "overturn",
         "overrule",
-        "discredit"
+        "discredit",
+        "gainsay",
+        "riposte"
       ]
     },
     {
@@ -294,14 +296,16 @@
     },
     {
       "title": "使い分け:指示する・定める",
-      "note": "instruct=手順を伝えて指示する・教える(instruct A to do) ／ decree=権力者が上から決めて言いわたす ／ stipulate=契約・法の中に条件として書きこむ ／ specify=ぼんやりではなく1つに特定してはっきり示す ／ designate=しるしをつけてこの役・この場所と指定する ／ mandate=上から手にゆだねられた任務・権限/法で義務づける(mandatory=義務の)",
+      "note": "instruct=手順を伝えて指示する・教える(instruct A to do) ／ decree=権力者が上から決めて言いわたす ／ stipulate=契約・法の中に条件として書きこむ ／ specify=ぼんやりではなく1つに特定してはっきり示す ／ designate=しるしをつけてこの役・この場所と指定する ／ mandate=上から手にゆだねられた任務・権限/法で義務づける(mandatory=義務の) ／ enjoin=権威をもって「必ずこうせよ」と義務を課す(enjoin A to do。法で enjoin A from doing=差し止める) ／ ordain=天・法が上から秩序を定める/聖職者に任命する",
       "words": [
         "instruct",
         "decree",
         "stipulate",
         "specify",
         "designate",
-        "mandate"
+        "mandate",
+        "enjoin",
+        "ordain"
       ]
     },
     {
@@ -3428,7 +3432,7 @@
     },
     {
       "title": "使い分け:グラフの上がり下がり",
-      "note": "rise=上がる(ふつう) ／ climb=じわじわ上がる ／ soar=ぐんぐん高くまで急上昇 ／ surge=どっと押し寄せて急増 ／ peak=最高点に達する ／ fall・drop=下がる ／ plunge=勢いよく急落 ／ plummet=底まで一気に急落 ／ slump=がくんと落ちて低迷 ／ fluctuate=上下をくり返す ／ dip=ちょっとだけ下がってすぐ戻る(一時的) ／ downturn=上り調子が下向きに曲がる(景気の下降) ／ upturn=下がっていたものが上向きに曲がる(好転)",
+      "note": "rise=上がる(ふつう) ／ climb=じわじわ上がる ／ soar=ぐんぐん高くまで急上昇 ／ surge=どっと押し寄せて急増 ／ peak=最高点に達する ／ fall・drop=下がる ／ plunge=勢いよく急落 ／ plummet=底まで一気に急落 ／ slump=がくんと落ちて低迷 ／ fluctuate=上下をくり返す ／ dip=ちょっとだけ下がってすぐ戻る(一時的) ／ downturn=上り調子が下向きに曲がる(景気の下降) ／ upturn=下がっていたものが上向きに曲がる(好転) ／ skyrocket=のろしのように短い間に真上へ急騰(soar より勢いが強い) ／ nosedive=機首から真っ逆さまに急落(take a nosedive) ／ spike=平らな線からツンと突き出る一時的な急増(a spike in A。続くなら surge)",
       "words": [
         "rise",
         "climb",
@@ -3443,7 +3447,10 @@
         "fluctuate",
         "dip",
         "downturn",
-        "upturn"
+        "upturn",
+        "skyrocket",
+        "nosedive",
+        "spike"
       ]
     },
     {
@@ -6996,7 +7003,7 @@
     },
     {
       "title": "使い分け:取り消す・撤回する",
-      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A) ／ renege=一度した約束から後で手を引いて果たさない(renege on a promise。retract は言葉を引っこめる) ／ override=上の立場から他人の決定を押しのけて無効にする ／ backtrack=押されて来た道を引き返すように、約束・発言から後退する(backtrack on A)",
+      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A) ／ renege=一度した約束から後で手を引いて果たさない(renege on a promise。retract は言葉を引っこめる) ／ override=上の立場から他人の決定を押しのけて無効にする ／ backtrack=押されて来た道を引き返すように、約束・発言から後退する(backtrack on A) ／ disavow=「わたしとは無関係だ」と関係・責任をつき放す(deny は事実の否定) ／ abjure=誓いを立てて信仰・主義を公に捨てる ／ forswear=手を上げて「二度としない」と悪い習慣を断つと誓う",
       "words": [
         "revoke",
         "retract",
@@ -7010,7 +7017,10 @@
         "negate",
         "renege",
         "override",
-        "backtrack"
+        "backtrack",
+        "disavow",
+        "abjure",
+        "forswear"
       ]
     },
     {

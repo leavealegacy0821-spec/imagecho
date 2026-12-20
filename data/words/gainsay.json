@@ -1,0 +1,94 @@
+{
+  "word": "gainsay",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌɡeɪnˈseɪ/",
+  "core_image": {
+    "text": "相手の言葉に向かって「それは違う」と言い返す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"72\" y2=\"84\"/><line x1=\"190\" y1=\"74\" x2=\"170\" y2=\"60\"/><line x1=\"190\" y1=\"78\" x2=\"206\" y2=\"98\"/><line x1=\"82\" y1=\"74\" x2=\"158\" y2=\"74\"/><polyline points=\"151,70.2 158,74 151,77.8\"/><line x1=\"158\" y1=\"98\" x2=\"82\" y2=\"98\"/><polyline points=\"89,101.8 82,98 89,94.2\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">いや、違う</text></svg>"
+  },
+  "etymology": "古英語 gegn-(〜に逆らって・against)+ say(言う)→ 逆らって言う → 否定する・反論する(again, against と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to say that something is not true; to disagree with or deny something (usually in negative sentences)."
+    }
+  ],
+  "cautions": [
+    "ほぼ否定文・疑問文で使う:There is no gainsaying A=Aは否定できない(Aは明らかだ)",
+    "不規則変化:gainsay - gainsaid - gainsaid(say と同じ)",
+    "gainsay=言われたことに「違う」と言い返す(かたい語)/deny=事実でないと言う/contradict=反対のことを言う・食い違う",
+    "No one can gainsay that S V=〜ということは誰も否定できない"
+  ],
+  "patterns": [
+    {
+      "form": "There is no gainsaying A",
+      "meaning": "Aは否定できない"
+    },
+    {
+      "form": "No one can gainsay A",
+      "meaning": "誰もAを否定できない"
+    },
+    {
+      "form": "gainsay that S V",
+      "meaning": "〜ということを否定する"
+    },
+    {
+      "form": "not to be gainsaid",
+      "meaning": "否定しようのない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "no gainsaying",
+      "en": "There is no gainsaying the importance of sleep for students.",
+      "ja": "学生にとって睡眠が大切なことは否定できない。"
+    },
+    {
+      "source": "original",
+      "label": "誰も",
+      "en": "No one can gainsay that she is the best player on the team.",
+      "ja": "彼女がチームでいちばんの選手であることは誰も否定できない。"
+    },
+    {
+      "source": "original",
+      "label": "事実",
+      "en": "The facts of the case cannot be gainsaid.",
+      "ja": "その事件の事実は否定しようがない。"
+    },
+    {
+      "source": "original",
+      "label": "実力",
+      "en": "His talent is not to be gainsaid, but his attitude is a problem.",
+      "ja": "彼の才能は否定しようがないが、態度に問題がある。"
+    },
+    {
+      "source": "original",
+      "label": "反論",
+      "en": "Nobody dared to gainsay the old professor at the meeting.",
+      "ja": "会議でその老教授に言い返そうとする者はいなかった。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "The new data gainsaid what experts had believed for decades.",
+      "ja": "新しいデータは専門家が何十年も信じてきたことに反した。"
+    }
+  ],
+  "check_points": [
+    "There is no gainsaying A の意味がわかるか",
+    "gainsaid の活用が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論で There is no gainsaying A(=It is undeniable that…)の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5371
+    }
+  ]
+}

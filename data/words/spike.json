@@ -1,0 +1,99 @@
+{
+  "word": "spike",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/spaɪk/",
+  "core_image": {
+    "text": "平らなところから、とがったくぎがツンと突き出る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20,120 90,120 110,30 130,120 220,120\"/><line x1=\"20\" y1=\"140\" x2=\"220\" y2=\"140\"/></g><text x=\"176\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">急に跳ね上がる</text></svg>"
+  },
+  "etymology": "古英語 spīc / ラテン語 spica(とがった穂)→ 先のとがったくぎ・突起 → グラフがとがって突き出る → 一時的な急増/(飲み物に)こっそり薬や酒を混ぜる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a thin object with a sharp point; a sudden large increase that does not last long."
+    },
+    {
+      "pos": "動詞",
+      "text": "to increase suddenly; to secretly add alcohol or a drug to a drink."
+    }
+  ],
+  "cautions": [
+    "グラフの spike は「とがった形=急に上がってすぐ下がる一時的な急増」。ずっと高いままなら surge / soar",
+    "a spike in A=Aの急増(in に注意)",
+    "spike A with B=A(飲み物)にB(酒・薬)をこっそり混ぜる、という別の意味も出る",
+    "スポーツの「スパイク」(靴底のくぎ、バレーの打ちこみ)も同じ「とがったもの」から"
+  ],
+  "patterns": [
+    {
+      "form": "a spike in A",
+      "meaning": "Aの一時的な急増"
+    },
+    {
+      "form": "A spike(s)",
+      "meaning": "Aが急に跳ね上がる"
+    },
+    {
+      "form": "spike A with B",
+      "meaning": "A(飲み物)にBをこっそり混ぜる"
+    },
+    {
+      "form": "spiked hair",
+      "meaning": "ツンツンに立てた髪"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "in",
+      "en": "There was a sudden spike in demand for masks.",
+      "ja": "マスクの需要が突然はね上がった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Electricity use spikes on very hot afternoons.",
+      "ja": "とても暑い日の午後には電気の使用量が急に跳ね上がる。"
+    },
+    {
+      "source": "original",
+      "label": "一時的",
+      "en": "The spike in prices lasted only a few weeks.",
+      "ja": "その値段の急上昇は数週間しか続かなかった。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "Someone had spiked her drink with sleeping pills.",
+      "ja": "誰かが彼女の飲み物に睡眠薬をこっそり混ぜていた。"
+    },
+    {
+      "source": "original",
+      "label": "くぎ",
+      "en": "The top of the fence was lined with metal spikes.",
+      "ja": "塀の上には金属のとげがずらりと並んでいた。"
+    },
+    {
+      "source": "original",
+      "label": "医療",
+      "en": "Doctors noticed a spike in flu cases in January.",
+      "ja": "医師たちは1月にインフルエンザ患者の急増に気づいた。"
+    }
+  ],
+  "check_points": [
+    "グラフの spike が「一時的な急増」だとわかるか",
+    "a spike in A の前置詞がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "グラフ・統計の長文で a spike in A の形で出る。surge との差に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5375
+    }
+  ]
+}
