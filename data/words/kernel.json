@@ -1,0 +1,89 @@
+{
+  "word": "kernel",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkɜːrnl/",
+  "core_image": {
+    "text": "かたい殻の中に包まれた、小さな実の粒",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"110\" cy=\"85\" rx=\"65\" ry=\"42\"/><ellipse cx=\"110\" cy=\"85\" rx=\"22\" ry=\"14\"/><line x1=\"205\" y1=\"30\" x2=\"135\" y2=\"76\"/><polyline points=\"143,75.3 135,76 138.8,68.9\"/></g><text x=\"110\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">殻の中の実</text></svg>"
+  },
+  "etymology": "古英語 cyrnel(corn=穀物の粒 +「小さい」の語尾)→ 小さな粒・種 → 殻の中の実 → 物事の核心・中核(a kernel of truth)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the soft inner part of a nut or seed; the most important part of an idea or subject."
+    }
+  ],
+  "cautions": [
+    "a kernel of truth=(うそ・うわさの中にある)ひとかけらの真実。よく狙われる型",
+    "もとは「ナッツ・種の中身」「穀物の粒」(corn kernels=トウモロコシの粒)。殻(shell)と対で覚える",
+    "kernel=殻に包まれた中の小さな実(芯になる部分)/core=果物の芯のような中心/gist=話の大意/crux=決め手になる急所"
+  ],
+  "patterns": [
+    {
+      "form": "a kernel of truth",
+      "meaning": "わずかな真実"
+    },
+    {
+      "form": "the kernel of A",
+      "meaning": "Aの核心・中核"
+    },
+    {
+      "form": "a corn kernel",
+      "meaning": "トウモロコシの粒"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "真実",
+      "en": "There may be a kernel of truth in the rumor.",
+      "ja": "そのうわさにも、ひとかけらの真実があるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "核心",
+      "en": "The kernel of her idea was to let students choose their own topics.",
+      "ja": "彼女の考えの中核は、生徒に自分でテーマを選ばせることだった。"
+    },
+    {
+      "source": "original",
+      "label": "実",
+      "en": "Crack the shell carefully so you don't break the kernel inside.",
+      "ja": "中の実を割らないように、殻を注意して割りなさい。"
+    },
+    {
+      "source": "original",
+      "label": "粒",
+      "en": "Popcorn is made by heating corn kernels until they burst.",
+      "ja": "ポップコーンはトウモロコシの粒を、はじけるまで熱して作る。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "Every legend has a kernel of fact at its center.",
+      "ja": "どの伝説も、中心には事実の芯がある。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "The gist is the general meaning, while the kernel is the small, hard center that everything else grows around.",
+      "ja": "gist は大まかな意味だが、kernel はほかのすべてがそのまわりに育つ、小さくかたい中心だ。"
+    }
+  ],
+  "check_points": [
+    "「殻の中の実」から「核心」が出せるか",
+    "a kernel of truth の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文に出る。a kernel of truth=a small amount of truth の言いかえで問われることがある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5279
+    }
+  ]
+}

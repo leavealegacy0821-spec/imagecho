@@ -146,7 +146,7 @@
     },
     {
       "title": "使い分け:縮める・要約する",
-      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす ／ encapsulate=本質を小さなカプセルにぎゅっと詰めこむ(1語・1場面に凝縮)",
+      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす ／ encapsulate=本質を小さなカプセルにぎゅっと詰めこむ(1語・1場面に凝縮) ／ synopsis=話の全体を一目で見わたせる短いまとめ=あらすじ(名詞・複数 synopses) ／ recap=すでに話した要点をもう一度ふり返る(to recap=要点をくり返すと)",
       "words": [
         "summarize",
         "condense",
@@ -155,7 +155,9 @@
         "shrink",
         "abridge",
         "truncate",
-        "encapsulate"
+        "encapsulate",
+        "synopsis",
+        "recap"
       ]
     },
     {
@@ -2521,7 +2523,7 @@
     },
     {
       "title": "使い分け:結果",
-      "note": "result=結果(最も広い) ／ consequence=(良くない)なりゆき ／ effect=結果としての影響・効果 ／ end=結末 ／ outcome=いろいろあった末の最終的な決着 ／ aftermath=大きな悪い出来事のあとに残る混乱 ／ repercussion=あとから思わぬところまで響く悪い影響 ／ ensue=前の出来事の流れで続いて起こる(自動詞。the ensuing years=その後の数年) ／ backlash=強く押したぶん人々からはね返る反発(a backlash against A) ／ fallout=爆発のあとに降ってきて広がる悪い余波(the fallout from A) ／ ramifications=1つの決定から枝分かれして多方面に広がる影響 ／ byproduct=ねらいの物を作るついでにできる副産物・副次的結果 ／ offshoot=元の幹から分かれて独り立ちした派生物・分派",
+      "note": "result=結果(最も広い) ／ consequence=(良くない)なりゆき ／ effect=結果としての影響・効果 ／ end=結末 ／ outcome=いろいろあった末の最終的な決着 ／ aftermath=大きな悪い出来事のあとに残る混乱 ／ repercussion=あとから思わぬところまで響く悪い影響 ／ ensue=前の出来事の流れで続いて起こる(自動詞。the ensuing years=その後の数年) ／ backlash=強く押したぶん人々からはね返る反発(a backlash against A) ／ fallout=爆発のあとに降ってきて広がる悪い余波(the fallout from A) ／ ramifications=1つの決定から枝分かれして多方面に広がる影響 ／ byproduct=ねらいの物を作るついでにできる副産物・副次的結果 ／ offshoot=元の幹から分かれて独り立ちした派生物・分派 ／ upshot=あれこれあった末に「結局こうなった」結末(The upshot was that 〜)",
       "words": [
         "result",
         "consequence",
@@ -2535,7 +2537,8 @@
         "fallout",
         "ramification",
         "byproduct",
-        "offshoot"
+        "offshoot",
+        "upshot"
       ]
     },
     {
@@ -3662,13 +3665,16 @@
     },
     {
       "title": "使い分け:典型・手本・元型・複製(名詞)",
-      "note": "epitome=その性質をぎゅっと1つに詰めこんだ典型(良くも悪くも・the epitome of A) ／ paragon=だれもが基準にする完ぺきなお手本(良い意味だけ・a paragon of virtue) ／ archetype=あとのものがみな型をとった最初の元型(物語・人物など抽象的) ／ prototype=量産前に作ってみる実物の試作1号(製品) ／ replica=本物を見ながらそっくりに作り直した複製(だます目的ではない)",
+      "note": "epitome=その性質をぎゅっと1つに詰めこんだ典型(良くも悪くも・the epitome of A) ／ paragon=だれもが基準にする完ぺきなお手本(良い意味だけ・a paragon of virtue) ／ archetype=あとのものがみな型をとった最初の元型(物語・人物など抽象的) ／ prototype=量産前に作ってみる実物の試作1号(製品) ／ replica=本物を見ながらそっくりに作り直した複製(だます目的ではない) ／ exemplar=みんなが見てまねる手本・典型例(形容詞 exemplary=模範的な) ／ quintessence=煮つめて取り出したいちばん純粋な本質=真髄(quintessential=典型的な) ／ facsimile=文書・本・絵を原本どおりに写しとった複写(fax の元)",
       "words": [
         "epitome",
         "paragon",
         "archetype",
         "prototype",
-        "replica"
+        "replica",
+        "exemplar",
+        "quintessence",
+        "facsimile"
       ]
     },
     {
@@ -5649,9 +5655,13 @@
         "cornerstone",
         "foundation",
         "linchpin",
-        "mainstay"
+        "mainstay",
+        "gist",
+        "kernel",
+        "keystone",
+        "bedrock"
       ],
-      "note": "crux=十字に交わる一点、そこで決まる急所(the crux of the matter) ／ core=果物の芯のような中心 ／ hub=車輪の真ん中、つながり集まる拠点(a hub of A) ／ cornerstone=建物のすみの礎石、これがあるから立つ土台の一つ ／ foundation=いちばん下全体の土台 ／ linchpin=車輪を留める1本のピン、抜けると崩れる要 ／ mainstay=帆柱を支える太い綱、重さをいちばん支える主力・大黒柱"
+      "note": "crux=十字に交わる一点、そこで決まる急所(the crux of the matter) ／ core=果物の芯のような中心 ／ hub=車輪の真ん中、つながり集まる拠点(a hub of A) ／ cornerstone=建物のすみの礎石、これがあるから立つ土台の一つ ／ foundation=いちばん下全体の土台 ／ linchpin=車輪を留める1本のピン、抜けると崩れる要 ／ mainstay=帆柱を支える太い綱、重さをいちばん支える主力・大黒柱 ／ gist=細部を抜いた、話の要点が横たわる大意(get the gist) ／ kernel=かたい殻に包まれた中の小さな実=核心(a kernel of truth) ／ keystone=アーチのてっぺんで全部の石をとめる要の1個(keystone species) ／ bedrock=土の下に広がるゆるがない岩盤=いちばん根本の原理"
     },
     {
       "title": "使い分け:全体・部分",

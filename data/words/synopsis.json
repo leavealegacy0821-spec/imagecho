@@ -1,0 +1,89 @@
+{
+  "word": "synopsis",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/sɪˈnɑːpsɪs/",
+  "core_image": {
+    "text": "長い話の全体を、一目で見わたせる短い紙にまとめたもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"26\" y=\"34\" width=\"60\" height=\"96\"/><rect x=\"20\" y=\"40\" width=\"60\" height=\"96\"/><line x1=\"30\" y1=\"55\" x2=\"70\" y2=\"55\"/><line x1=\"30\" y1=\"70\" x2=\"70\" y2=\"70\"/><line x1=\"30\" y1=\"85\" x2=\"70\" y2=\"85\"/><line x1=\"30\" y1=\"100\" x2=\"70\" y2=\"100\"/><line x1=\"30\" y1=\"115\" x2=\"70\" y2=\"115\"/><line x1=\"95\" y1=\"88\" x2=\"138\" y2=\"88\"/><polyline points=\"131,84.2 138,88 131,91.8\"/><rect x=\"150\" y=\"68\" width=\"62\" height=\"40\"/><line x1=\"160\" y1=\"82\" x2=\"202\" y2=\"82\"/><line x1=\"160\" y1=\"95\" x2=\"195\" y2=\"95\"/></g><text x=\"181\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あらすじ</text></svg>"
+  },
+  "etymology": "ギリシャ語 syn-(いっしょに)+ opsis(見ること)→ 全体をまとめて一目で見ること → 概要・あらすじ(複数 synopses)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a short description of the main events or ideas of a book, film, play, etc."
+    }
+  ],
+  "cautions": [
+    "複数形は synopses(-is → -es。analysis→analyses と同じ)",
+    "本・映画・劇の「筋」を短くまとめたもの、が中心。a synopsis of the plot",
+    "synopsis=筋・全体を一目で見わたせる短いまとめ/summary=要点をまとめたもの(最も広い)/gist=細部を抜いた大意/abstract=論文の要旨"
+  ],
+  "patterns": [
+    {
+      "form": "a synopsis of A",
+      "meaning": "Aのあらすじ・概要"
+    },
+    {
+      "form": "give a brief synopsis",
+      "meaning": "短い概要を述べる"
+    },
+    {
+      "form": "synopses",
+      "meaning": "複数形"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "映画",
+      "en": "Read the synopsis before you choose a film to watch.",
+      "ja": "見る映画を選ぶ前に、あらすじを読みなさい。"
+    },
+    {
+      "source": "original",
+      "label": "of",
+      "en": "The back cover gives a short synopsis of the novel.",
+      "ja": "裏表紙には、その小説の短いあらすじが書いてある。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "Please write a one-page synopsis of your research plan.",
+      "ja": "研究計画の概要を1ページにまとめて書いてください。"
+    },
+    {
+      "source": "original",
+      "label": "give",
+      "en": "The teacher gave a brief synopsis of the play before the class read it.",
+      "ja": "授業で読む前に、先生はその劇の短い概要を述べた。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "The website offers synopses of all the episodes.",
+      "ja": "そのウェブサイトには全話のあらすじが載っている。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A synopsis tells the whole story in short, while the gist is just the main point.",
+      "ja": "synopsis は話の全体を短く伝えるが、gist は要点だけだ。"
+    }
+  ],
+  "check_points": [
+    "syn-(いっしょに)+ 見る から「全体を一目で」が出せるか",
+    "複数形 synopses が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・英作文の指示に出る。synopsis=summary / outline の言いかえ。複数形が問われることがある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5285
+    }
+  ]
+}

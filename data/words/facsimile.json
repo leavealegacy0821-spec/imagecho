@@ -1,0 +1,89 @@
+{
+  "word": "facsimile",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/fækˈsɪməli/",
+  "core_image": {
+    "text": "原本を見ながら、そっくり同じに写しとった1枚",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"25\" y=\"35\" width=\"70\" height=\"90\"/><line x1=\"35\" y1=\"55\" x2=\"85\" y2=\"55\"/><line x1=\"35\" y1=\"70\" x2=\"80\" y2=\"70\"/><line x1=\"35\" y1=\"85\" x2=\"85\" y2=\"85\"/><line x1=\"35\" y1=\"100\" x2=\"75\" y2=\"100\"/><line x1=\"102\" y1=\"80\" x2=\"138\" y2=\"80\"/><polyline points=\"131,76.2 138,80 131,83.8\"/><rect x=\"145\" y=\"35\" width=\"70\" height=\"90\"/><line x1=\"155\" y1=\"55\" x2=\"205\" y2=\"55\"/><line x1=\"155\" y1=\"70\" x2=\"200\" y2=\"70\"/><line x1=\"155\" y1=\"85\" x2=\"205\" y2=\"85\"/><line x1=\"155\" y1=\"100\" x2=\"195\" y2=\"100\"/></g><text x=\"60\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原本</text><text x=\"180\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">複写</text></svg>"
+  },
+  "etymology": "ラテン語 fac simile(似たものを作れ。fac=作れ + similis=似た)→ 原本とそっくりの写し・複製 → (短くして)ファックス(fax)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an exact copy of something, especially a document, picture or book."
+    }
+  ],
+  "cautions": [
+    "a facsimile of A=Aの複写・複製。古い文書・本・絵などを「原本どおりに」写したもの",
+    "fax(ファックス)はこの語を縮めた形。similar と同じ根",
+    "facsimile=文書・本・絵を原本どおりに写したもの/replica=立体物をそっくりに作り直した複製/duplicate=同じものをもう1つ作る/forgery=だますための偽物"
+  ],
+  "patterns": [
+    {
+      "form": "a facsimile of A",
+      "meaning": "Aの複写・複製"
+    },
+    {
+      "form": "in facsimile",
+      "meaning": "原本どおりの複製で"
+    },
+    {
+      "form": "a facsimile edition",
+      "meaning": "複製版"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "文書",
+      "en": "The museum shows a facsimile of the original letter.",
+      "ja": "その博物館は、もとの手紙の複写を展示している。"
+    },
+    {
+      "source": "original",
+      "label": "本",
+      "en": "A facsimile edition of the old map was published last year.",
+      "ja": "その古地図の複製版が昨年出版された。"
+    },
+    {
+      "source": "original",
+      "label": "in",
+      "en": "The diary has been reproduced in facsimile for researchers.",
+      "ja": "その日記は研究者のために原本どおりの複製で作られた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The new town was a poor facsimile of a European village.",
+      "ja": "その新しい町は、ヨーロッパの村のお粗末なまがいものだった。"
+    },
+    {
+      "source": "original",
+      "label": "通信",
+      "en": "In the past, documents were often sent by facsimile, or fax.",
+      "ja": "昔は、書類がよくファクシミリ、つまりファックスで送られた。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A replica copies a statue or a ship, but a facsimile usually copies a page or a picture.",
+      "ja": "replica は像や船を複製するが、facsimile はふつうページや絵を複写する。"
+    }
+  ],
+  "check_points": [
+    "fac simile(似たものを作れ)から「そっくりの写し」が出せるか",
+    "fax との関係が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文に出る。facsimile=exact copy の言いかえ。fax の元の語として話題になることもある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5284
+    }
+  ]
+}

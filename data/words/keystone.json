@@ -1,0 +1,89 @@
+{
+  "word": "keystone",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkiːstoʊn/",
+  "core_image": {
+    "text": "アーチのてっぺんで、全部の石をとめている1個の石",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 140 L40 90 Q120 10 200 90 L200 140\"/><path d=\"M70 140 L70 95 Q120 45 170 95 L170 140\"/><polygon points=\"108,49 132,49 128,71 112,71\"/><line x1=\"120\" y1=\"14\" x2=\"120\" y2=\"42\"/><polyline points=\"123.8,35 120,42 116.2,35\"/></g><text x=\"178\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">要の石</text></svg>"
+  },
+  "etymology": "key(かぎ・要)+ stone(石)→ アーチの頂上に最後に入れて全体を固定する石 → 全体を支える要・中心となる考え",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the central stone at the top of an arch that holds the other stones in place; the most important part of a plan or system, on which everything else depends."
+    }
+  ],
+  "cautions": [
+    "the keystone of A=Aの要・根幹。「抜くと全体が崩れる」という含み",
+    "生物の長文で keystone species=(いなくなると生態系全体が変わる)キーストーン種、がよく出る",
+    "keystone=てっぺんで全体をとめる要の1個/cornerstone=すみに置く礎石(土台の一つ)/linchpin=車輪を留めるピン(抜けると崩れる人・物)/bedrock=いちばん下の岩盤(根本原理)"
+  ],
+  "patterns": [
+    {
+      "form": "the keystone of A",
+      "meaning": "Aの要・根幹"
+    },
+    {
+      "form": "keystone species",
+      "meaning": "キーストーン種(生態系の要の種)"
+    },
+    {
+      "form": "serve as a keystone",
+      "meaning": "要の役割を果たす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "Free education is the keystone of the government's plan.",
+      "ja": "無償教育はその政府の計画の要だ。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "Sea otters are a keystone species in the kelp forest.",
+      "ja": "ラッコは海藻の森におけるキーストーン種だ。"
+    },
+    {
+      "source": "original",
+      "label": "建築",
+      "en": "If the keystone is removed, the whole arch will fall.",
+      "ja": "要の石を取り除けば、アーチ全体が崩れる。"
+    },
+    {
+      "source": "original",
+      "label": "チーム",
+      "en": "Trust is the keystone of any successful team.",
+      "ja": "信頼はうまくいくどんなチームにとっても要だ。"
+    },
+    {
+      "source": "original",
+      "label": "serve",
+      "en": "This treaty served as the keystone of peace in the region.",
+      "ja": "この条約はその地域の平和の要の役割を果たした。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A cornerstone is one of the stones at the base, but the keystone locks the top of the arch.",
+      "ja": "cornerstone は土台の石の一つだが、keystone はアーチのてっぺんを固定する石だ。"
+    }
+  ],
+  "check_points": [
+    "「アーチのてっぺんの石」から「全体の要」が出せるか",
+    "keystone species の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・環境の長文で keystone species が出る。the most important part の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5280
+    }
+  ]
+}
