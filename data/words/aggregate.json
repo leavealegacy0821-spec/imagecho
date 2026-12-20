@@ -1,0 +1,104 @@
+{
+  "word": "aggregate",
+  "pos": [
+    "名詞",
+    "形容詞",
+    "動詞"
+  ],
+  "ipa": "/ˈæɡrɪɡət/",
+  "core_image": {
+    "text": "ばらばらの小さなものを、ひとかたまりに寄せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"30\" cy=\"50\" r=\"5\"/><circle cx=\"44\" cy=\"110\" r=\"5\"/><circle cx=\"24\" cy=\"86\" r=\"5\"/><circle cx=\"56\" cy=\"34\" r=\"5\"/><circle cx=\"60\" cy=\"128\" r=\"5\"/><line x1=\"72\" y1=\"80\" x2=\"128\" y2=\"80\"/><polyline points=\"121,76.2 128,80 121,83.8\"/><circle cx=\"170\" cy=\"80\" r=\"30\"/><circle cx=\"160\" cy=\"70\" r=\"5\"/><circle cx=\"178\" cy=\"68\" r=\"5\"/><circle cx=\"168\" cy=\"88\" r=\"5\"/><circle cx=\"184\" cy=\"88\" r=\"5\"/><circle cx=\"154\" cy=\"88\" r=\"5\"/></g><text x=\"170\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">合計</text></svg>"
+  },
+  "etymology": "ad(〜へ)+ grex(群れ。gregarious=群れたがる、congregate=集まる、と同じ根)→ 群れへ寄せ集める → ひとまとめにした総計・集合体 → 合計の・総計する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a total formed by combining several separate amounts or things."
+    },
+    {
+      "pos": "形容詞",
+      "text": "formed by adding together several amounts."
+    },
+    {
+      "pos": "動詞",
+      "text": "to combine into a single group or total."
+    }
+  ],
+  "cautions": [
+    "in (the) aggregate=全体として・総計で",
+    "aggregate demand=総需要/aggregate score=合計点(経済・スポーツで)",
+    "名詞・形容詞は語末が /-gət/、動詞は /-geɪt/ と発音が変わる",
+    "aggregate=ばらばらの数・物を寄せ集めた総計(堅い)/gather=人や物を集める(ふつう)/compile=情報を集めて1冊にまとめる"
+  ],
+  "patterns": [
+    {
+      "form": "in (the) aggregate",
+      "meaning": "全体として・総計で"
+    },
+    {
+      "form": "aggregate demand",
+      "meaning": "総需要"
+    },
+    {
+      "form": "an aggregate of A",
+      "meaning": "Aの集まり・総計"
+    },
+    {
+      "form": "aggregate data",
+      "meaning": "データを集計する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "全体",
+      "en": "In the aggregate, the changes improved the city's economy.",
+      "ja": "全体として見れば、その変化は市の経済をよくした。"
+    },
+    {
+      "source": "original",
+      "label": "合計点",
+      "en": "Our team won on aggregate after two matches.",
+      "ja": "2試合の合計得点で私たちのチームが勝った。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "A fall in aggregate demand can lead to unemployment.",
+      "ja": "総需要の落ち込みは失業につながりうる。"
+    },
+    {
+      "source": "original",
+      "label": "集計",
+      "en": "The website aggregates news from many different sources.",
+      "ja": "そのサイトはさまざまな情報源からニュースを集めてまとめている。"
+    },
+    {
+      "source": "original",
+      "label": "集まり",
+      "en": "A society is more than an aggregate of individuals.",
+      "ja": "社会は個人の単なる寄せ集め以上のものだ。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "The data were aggregated to protect personal information.",
+      "ja": "個人情報を守るため、データはまとめて集計された。"
+    }
+  ],
+  "check_points": [
+    "「群れへ寄せる」から「総計」が出せるか",
+    "品詞による発音のちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・経済の長文で aggregate demand / in the aggregate。言いかえ=total / combined。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5346
+    }
+  ]
+}

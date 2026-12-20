@@ -1,0 +1,94 @@
+{
+  "word": "err",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɜːr/",
+  "core_image": {
+    "text": "正しい道から、ふらっとそれてしまう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"120\" x2=\"220\" y2=\"120\"/><line x1=\"20\" y1=\"100\" x2=\"220\" y2=\"100\"/><path d=\"M40 110 Q100 110 140 96 Q170 84 196 60\" stroke-dasharray=\"6 5\"/><polygon points=\"196,60 184,64 192,72\"/></g><text x=\"80\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">それる</text></svg>"
+  },
+  "etymology": "ラテン語 errare(さまよう・道に迷う)→ 正しい道からそれる → 誤る・まちがえる(error=まちがい、erratic=ふらふらした、と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a mistake; to do something wrong."
+    }
+  ],
+  "cautions": [
+    "To err is human(, to forgive divine).=あやまちは人の常(許すは神の業)、ということわざで出る",
+    "err on the side of A=(迷ったら)A気味にしておく:err on the side of caution=大事をとって慎重にする、が最頻出",
+    "堅い語で、ふつうの会話は make a mistake。名詞は error、形容詞 erroneous(誤った)",
+    "err=正しい道からふっとそれる(動詞、堅い)/mistake=取りちがえる/misstep=踏みまちがえた一歩(行動の失敗)"
+  ],
+  "patterns": [
+    {
+      "form": "err on the side of caution",
+      "meaning": "大事をとる・慎重すぎるほうを選ぶ"
+    },
+    {
+      "form": "err on the side of A",
+      "meaning": "A気味にしておく"
+    },
+    {
+      "form": "To err is human.",
+      "meaning": "あやまちは人の常"
+    },
+    {
+      "form": "err in doing",
+      "meaning": "〜するのを誤る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "慎重",
+      "en": "I wasn't sure if it would rain, so I erred on the side of caution and took an umbrella.",
+      "ja": "雨が降るかわからなかったので、大事をとって傘を持っていった。"
+    },
+    {
+      "source": "original",
+      "label": "ことわざ",
+      "en": "To err is human; nobody is perfect.",
+      "ja": "あやまちは人の常で、完璧な人はいない。"
+    },
+    {
+      "source": "original",
+      "label": "判断",
+      "en": "The court erred in rejecting the new evidence.",
+      "ja": "裁判所が新しい証拠を退けたのは誤りだった。"
+    },
+    {
+      "source": "original",
+      "label": "多め",
+      "en": "When you cook for guests, it is better to err on the side of too much food.",
+      "ja": "客に料理を出すときは、多すぎるくらいにしておくほうがよい。"
+    },
+    {
+      "source": "original",
+      "label": "誤る",
+      "en": "The referee clearly erred in his decision.",
+      "ja": "審判は明らかに判定を誤った。"
+    },
+    {
+      "source": "original",
+      "label": "人は",
+      "en": "Even experts sometimes err.",
+      "ja": "専門家でさえ時にはまちがえる。"
+    }
+  ],
+  "check_points": [
+    "err on the side of caution の意味が言えるか",
+    "error / erratic と同じ「さまよう」の根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "err on the side of caution と To err is human の形で、和訳・言いかえに出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5341
+    }
+  ]
+}

@@ -56,7 +56,7 @@
     },
     {
       "title": "使い分け:言う・話す",
-      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける ／ blurt=考えるより先に言葉がぽろっと飛び出す(blurt out) ／ reiterate=大事な点を念押しでもう一度くり返し言う ／ drawl=母音をだらりと長く引きのばして話す",
+      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける ／ blurt=考えるより先に言葉がぽろっと飛び出す(blurt out) ／ reiterate=大事な点を念押しでもう一度くり返し言う ／ drawl=母音をだらりと長く引きのばして話す ／ broach=言いにくい話題に穴をあけるようにそっと切り出す",
       "words": [
         "say",
         "tell",
@@ -69,7 +69,8 @@
         "babble",
         "blurt",
         "reiterate",
-        "drawl"
+        "drawl",
+        "broach"
       ]
     },
     {
@@ -1385,7 +1386,7 @@
     },
     {
       "title": "使い分け:集める・ためる",
-      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する) ／ reap=実ったものをざっくり刈り取る=努力の成果を得る(reap the benefits) ／ glean=落ち穂を拾うように情報のかけらを少しずつ集める(glean A from B) ／ congregate=群れ(greg)のように人・動物が自然と寄り集まる(自動詞)",
+      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する) ／ reap=実ったものをざっくり刈り取る=努力の成果を得る(reap the benefits) ／ glean=落ち穂を拾うように情報のかけらを少しずつ集める(glean A from B) ／ congregate=群れ(greg)のように人・動物が自然と寄り集まる(自動詞) ／ aggregate=ばらばらの数・物を寄せ集めた総計(in the aggregate) ／ disband=集めた組織をほどいて解散する(集めるの逆)",
       "words": [
         "gather",
         "assemble",
@@ -1403,7 +1404,9 @@
         "mobilize",
         "reap",
         "glean",
-        "congregate"
+        "congregate",
+        "aggregate",
+        "disband"
       ]
     },
     {
@@ -3199,7 +3202,7 @@
     },
     {
       "title": "使い分け:欠点・誤り",
-      "note": "fault=責任のある欠点 ／ mistake=判断の誤り ／ blame=責任 ／ error=正しい道からさまよい出た誤り(計算・機械) ／ flaw=全体の中の小さなひび・欠点 ／ defect=あるべき部分が欠けた欠陥(製品・体) ／ weakness=力が足りずくずれやすい弱点(have a weakness for A=Aに目がない) ／ shortcoming=あるべき線に届かない不十分な点(ふつう複数形) ／ blunder=前を見ずに進んで穴に落ちるような、不注意な大失敗 ／ gaffe=人前でぽろっと口がすべる気まずい失言",
+      "note": "fault=責任のある欠点 ／ mistake=判断の誤り ／ blame=責任 ／ error=正しい道からさまよい出た誤り(計算・機械) ／ flaw=全体の中の小さなひび・欠点 ／ defect=あるべき部分が欠けた欠陥(製品・体) ／ weakness=力が足りずくずれやすい弱点(have a weakness for A=Aに目がない) ／ shortcoming=あるべき線に届かない不十分な点(ふつう複数形) ／ blunder=前を見ずに進んで穴に落ちるような、不注意な大失敗 ／ gaffe=人前でぽろっと口がすべる気まずい失言 ／ err=正しい道からふっとそれて誤る(動詞・堅い:err on the side of caution) ／ misstep=踏みはずした一歩のような、行動・判断のつまずき",
       "words": [
         "fault",
         "mistake",
@@ -3210,7 +3213,9 @@
         "weakness",
         "shortcoming",
         "blunder",
-        "gaffe"
+        "gaffe",
+        "err",
+        "misstep"
       ]
     },
     {
@@ -3584,7 +3589,7 @@
     },
     {
       "title": "使い分け:まちがった・うその",
-      "note": "wrong=まっすぐからねじれてずれた(広い) ／ false=見かけだけで事実でない・にせの ／ mistaken=(人の)判断・思いこみが的からずれている(be mistaken) ／ inaccurate=おおむね合っていても細部がずれている(数字・情報) ／ erroneous=正しい道からさまよい出た(mistaken・wrong の堅い言い方) ／ fallacy=多くの人が信じているが理屈のまちがった考え(名詞) ／ fictitious=頭の中でこしらえた・実在しない(偽名・作り話) ／ spurious=本物のふりをした根拠のないにせ(a spurious correlation) ／ fallacious=推論の途中に穴がある(fallacyの形容詞)",
+      "note": "wrong=まっすぐからねじれてずれた(広い) ／ false=見かけだけで事実でない・にせの ／ mistaken=(人の)判断・思いこみが的からずれている(be mistaken) ／ inaccurate=おおむね合っていても細部がずれている(数字・情報) ／ erroneous=正しい道からさまよい出た(mistaken・wrong の堅い言い方) ／ fallacy=多くの人が信じているが理屈のまちがった考え(名詞) ／ fictitious=頭の中でこしらえた・実在しない(偽名・作り話) ／ spurious=本物のふりをした根拠のないにせ(a spurious correlation) ／ fallacious=推論の途中に穴がある(fallacyの形容詞) ／ misconception=頭の中でまちがった形にとらえた思い込み(a common misconception)",
       "words": [
         "wrong",
         "false",
@@ -3594,7 +3599,8 @@
         "fallacy",
         "fictitious",
         "spurious",
-        "fallacious"
+        "fallacious",
+        "misconception"
       ]
     },
     {
@@ -6346,7 +6352,7 @@
     },
     {
       "title": "使い分け:書く・描く・読む・歌う",
-      "note": "scribble=急いでなぐり書き・落書き ／ jot=忘れないようさっと短くメモ(jot down) ／ sketch=細かくせずざっとえがく下絵 ／ recite=覚えたものを声に出してすらすら(暗唱) ／ depict=絵筆で目に見えるように描き出す(場面・物) ／ portray=人の姿・性格を写し取って描く・役を演じる ／ narrate=起きたことを順を追って語って聞かせる ／ scrawl=大きく乱れた字で書きなぐる ／ doodle=ぼんやりしながらいたずら書きする ／ recount=起きたことを一つずつ数え上げるように語る(体験を語る) ／ transcribe=声や記号を文字の形へそっくり書き写す(文字に起こす) ／ chant=短い言葉を声をそろえてリズムよくくり返し唱える",
+      "note": "scribble=急いでなぐり書き・落書き ／ jot=忘れないようさっと短くメモ(jot down) ／ sketch=細かくせずざっとえがく下絵 ／ recite=覚えたものを声に出してすらすら(暗唱) ／ depict=絵筆で目に見えるように描き出す(場面・物) ／ portray=人の姿・性格を写し取って描く・役を演じる ／ narrate=起きたことを順を追って語って聞かせる ／ scrawl=大きく乱れた字で書きなぐる ／ doodle=ぼんやりしながらいたずら書きする ／ recount=起きたことを一つずつ数え上げるように語る(体験を語る) ／ transcribe=声や記号を文字の形へそっくり書き写す(文字に起こす) ／ chant=短い言葉を声をそろえてリズムよくくり返し唱える ／ delineate=線で輪郭をなぞるように境界・内容をはっきり示す",
       "words": [
         "scribble",
         "jot",
@@ -6359,7 +6365,8 @@
         "doodle",
         "recount",
         "transcribe",
-        "chant"
+        "chant",
+        "delineate"
       ]
     },
     {
@@ -6444,7 +6451,7 @@
     },
     {
       "title": "使い分け:強調する・誇張する",
-      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる ／ hyperbole=的を越えてわざと大げさに投げる表現技法(本気でないと互いにわかっている誇張) ／ downplay=わざと音量を下げて、重要性・危険を実際より小さく見せる ／ minimize=できるかぎり最小まで押し下げる(危険・費用を最小限に/軽く見る) ／ trivialize=重いことをささいなことに格下げして軽んじる(不当・失礼) ／ overplay=役を大げさにやりすぎて重要性をふくらませる(downplayの反対) ／ sugarcoat=中身はそのまま、苦い事実を砂糖でくるんで言い方を甘くする ／ whitewash=汚れ(悪事)の上から白く塗りつぶして見えなくする(もみ消し) ／ embroider=糸で飾りを縫いこむように、話に細かい作り話を足す ／ oversimplify=からまった実態を1本の線にまで単純にしすぎて、事実をゆがめる ／ overreact=小さな刺激に感情・行動で必要以上に大きく反応する ／ overdo=ちょうどよい線を越えてやりすぎる・演技や味つけを大げさにしすぎる",
+      "note": "emphasize=言葉で重みを置く ／ stress=力をこめて言う ／ highlight=大事な所だけに光を当てて目立たせる ／ underline=下に線を引くように大事さをはっきり示す ／ exaggerate=大げさに言う ／ overstate=本当より大きく言いすぎる ／ understate=本当より小さく控えめに言う ／ tout=声を張り上げて「すごい」と売りこむ(tout A as B) ／ hype=宣伝で中身より大きく風船のようにふくらませる ／ hyperbole=的を越えてわざと大げさに投げる表現技法(本気でないと互いにわかっている誇張) ／ downplay=わざと音量を下げて、重要性・危険を実際より小さく見せる ／ minimize=できるかぎり最小まで押し下げる(危険・費用を最小限に/軽く見る) ／ trivialize=重いことをささいなことに格下げして軽んじる(不当・失礼) ／ overplay=役を大げさにやりすぎて重要性をふくらませる(downplayの反対) ／ sugarcoat=中身はそのまま、苦い事実を砂糖でくるんで言い方を甘くする ／ whitewash=汚れ(悪事)の上から白く塗りつぶして見えなくする(もみ消し) ／ embroider=糸で飾りを縫いこむように、話に細かい作り話を足す ／ oversimplify=からまった実態を1本の線にまで単純にしすぎて、事実をゆがめる ／ overreact=小さな刺激に感情・行動で必要以上に大きく反応する ／ overdo=ちょうどよい線を越えてやりすぎる・演技や味つけを大げさにしすぎる ／ underscore=下線を引くように1点を浮き彫りにする(主語に物も) ／ accentuate=もとからある特徴にアクセントをつけてくっきりさせる ／ spotlight=舞台の1人に光を当てるように注目を集める(in the spotlight)",
       "words": [
         "emphasize",
         "stress",
@@ -6465,7 +6472,10 @@
         "embroider",
         "oversimplify",
         "overreact",
-        "overdo"
+        "overdo",
+        "underscore",
+        "accentuate",
+        "spotlight"
       ]
     },
     {
