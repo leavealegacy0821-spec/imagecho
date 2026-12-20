@@ -1,0 +1,89 @@
+{
+  "word": "remainder",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/rɪˈmeɪndər/",
+  "core_image": {
+    "text": "取り去ったあとに残った、全体のうちの残りの部分",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"60\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"100\" y=\"100\" width=\"40\" height=\"40\"/><line x1=\"108\" y1=\"90\" x2=\"200\" y2=\"60\"/><polyline points=\"192.1,58.5 200,60 194.5,65.8\"/><rect x=\"160\" y=\"20\" width=\"30\" height=\"30\"/><rect x=\"194\" y=\"20\" width=\"30\" height=\"30\"/></g><text x=\"60\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">残り</text></svg>"
+  },
+  "etymology": "remain(残る。re-=あとに+manere=とどまる)+ -der → あとにとどまったもの → 残り・余り(割り算の余り)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the part of something that is left after the other parts have been taken away, used or dealt with."
+    }
+  ],
+  "cautions": [
+    "the remainder of A=Aの残り(the remainder of the year)。ふつう the を付ける。主語のとき動詞は A に合わせる(The remainder of the students were…)",
+    "算数で「割り算の余り」の意味もある",
+    "remainder=全体のうち残りの部分(中立)/remnant=わずかに残った切れはし/residue=処理のあとに残るかす/rest=残り(ふつうの言い方)"
+  ],
+  "patterns": [
+    {
+      "form": "the remainder of A",
+      "meaning": "Aの残り"
+    },
+    {
+      "form": "for the remainder of A",
+      "meaning": "Aの残りの間ずっと"
+    },
+    {
+      "form": "the remainder",
+      "meaning": "残りの人・もの"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "year",
+      "en": "He spent the remainder of the year studying abroad.",
+      "ja": "彼はその年の残りを留学して過ごした。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "She stayed silent for the remainder of the meeting.",
+      "ja": "彼女は会議の残りの間ずっと黙っていた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Ten students passed, and the remainder have to take the test again.",
+      "ja": "10人が合格し、残りの人は再試験を受けなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "Pay half now and the remainder next month.",
+      "ja": "今半分払って、残りは来月払ってください。"
+    },
+    {
+      "source": "original",
+      "label": "算数",
+      "en": "When you divide 10 by 3, the remainder is 1.",
+      "ja": "10を3で割ると、余りは1だ。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "Only a remnant of the castle wall survives, while the remainder has disappeared.",
+      "ja": "城壁はわずかな切れはしが残るだけで、残りの部分は消えてしまった。"
+    }
+  ],
+  "check_points": [
+    "the remainder of A の主語と動詞の一致がわかるか",
+    "remnant・residue とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文に出る。the remainder=the rest の言いかえ、主語と動詞の一致が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5263
+    }
+  ]
+}

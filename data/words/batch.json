@@ -1,0 +1,98 @@
+{
+  "word": "batch",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/bætʃ/",
+  "core_image": {
+    "text": "一度にまとめて作る・処理するひと組",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"96\" width=\"80\" height=\"10\"/><circle cx=\"34\" cy=\"88\" r=\"7\"/><circle cx=\"52\" cy=\"88\" r=\"7\"/><circle cx=\"70\" cy=\"88\" r=\"7\"/><circle cx=\"88\" cy=\"88\" r=\"7\"/><line x1=\"108\" y1=\"92\" x2=\"136\" y2=\"92\"/><polyline points=\"129,88.2 136,92 129,95.8\"/><rect x=\"144\" y=\"96\" width=\"80\" height=\"10\"/><circle cx=\"158\" cy=\"88\" r=\"7\"/><circle cx=\"176\" cy=\"88\" r=\"7\"/><circle cx=\"194\" cy=\"88\" r=\"7\"/><circle cx=\"212\" cy=\"88\" r=\"7\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひと焼き分</text><text x=\"184\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次のひと組</text></svg>"
+  },
+  "etymology": "古英語 bacan(焼く。bake と同じ根)→ 一度に焼く量 → 一度に作る・処理するひと組・ひとまとまり",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a number of things or people that are made, dealt with or arrive together."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put things together into groups in order to deal with them."
+    }
+  ],
+  "cautions": [
+    "a batch of A=一度にまとめて作った・届いたAのひと組。人にも使う(a new batch of students=新しく入った学生たち)",
+    "in batches=何回かに分けて・ひと組ずつ",
+    "batch=一度に作る・処理する単位/bundle=ひもで縛った束/bunch=房・ひとつかみ(花・ぶどう・かぎ)/lot=ひとまとめに扱う品物の組"
+  ],
+  "patterns": [
+    {
+      "form": "a batch of A",
+      "meaning": "ひと組のA・一度に作ったA"
+    },
+    {
+      "form": "in batches",
+      "meaning": "何回かに分けて"
+    },
+    {
+      "form": "the first / next batch",
+      "meaning": "最初の・次のひと組"
+    },
+    {
+      "form": "batch processing",
+      "meaning": "(コンピュータの)一括処理"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "cookies",
+      "en": "I baked a batch of cookies for the school festival.",
+      "ja": "学園祭のためにクッキーをひと焼き分焼いた。"
+    },
+    {
+      "source": "original",
+      "label": "in batches",
+      "en": "Fry the vegetables in small batches so they don't get soggy.",
+      "ja": "べちゃっとしないように、野菜は少しずつ分けて揚げなさい。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "A new batch of students joins the club every April.",
+      "ja": "毎年4月に、新しい学生たちがそのクラブに入ってくる。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "The teacher marked the first batch of tests last night.",
+      "ja": "先生は昨夜、テストの最初のひと組を採点した。"
+    },
+    {
+      "source": "original",
+      "label": "製品",
+      "en": "The company recalled a batch of faulty batteries.",
+      "ja": "その会社は欠陥のある電池のロットを回収した。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "She tied the letters in a bundle and sent them in two batches.",
+      "ja": "彼女は手紙をひと束に縛り、2回に分けて送った。"
+    }
+  ],
+  "check_points": [
+    "「一度に焼く量」から a batch of students の意味が出せるか",
+    "in batches の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・会話文に出る。a batch of A=a group of A の言いかえ、in batches が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5260
+    }
+  ]
+}

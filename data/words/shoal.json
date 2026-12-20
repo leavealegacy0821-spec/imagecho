@@ -1,0 +1,89 @@
+{
+  "word": "shoal",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ʃoʊl/",
+  "core_image": {
+    "text": "水の中をそろって泳ぐ魚の群れ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 24 Q30 16 50 24 T90 24 T130 24 T170 24 T210 24 T230 24\"/><ellipse cx=\"60\" cy=\"70\" rx=\"14\" ry=\"7\"/><polygon points=\"46,70 36,63 36,77\"/><ellipse cx=\"100\" cy=\"60\" rx=\"14\" ry=\"7\"/><polygon points=\"86,60 76,53 76,67\"/><ellipse cx=\"96\" cy=\"90\" rx=\"14\" ry=\"7\"/><polygon points=\"82,90 72,83 72,97\"/><ellipse cx=\"140\" cy=\"76\" rx=\"14\" ry=\"7\"/><polygon points=\"126,76 116,69 116,83\"/><ellipse cx=\"62\" cy=\"108\" rx=\"14\" ry=\"7\"/><polygon points=\"48,108 38,101 38,115\"/><ellipse cx=\"136\" cy=\"110\" rx=\"14\" ry=\"7\"/><polygon points=\"122,110 112,103 112,117\"/><line x1=\"168\" y1=\"90\" x2=\"220\" y2=\"90\"/><polyline points=\"213,86.2 220,90 213,93.8\"/><path d=\"M10 150 Q60 140 120 150 T230 150\"/></g><text x=\"194\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">そろって</text></svg>"
+  },
+  "etymology": "古英語 scolu(群れ・集団。school「魚の群れ」と同じ根)→ そろって泳ぐ魚の集まり → 魚の群れ。(別語の shoal=浅瀬もある)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large group of fish swimming together."
+    }
+  ],
+  "cautions": [
+    "a shoal of fish / a school of fish どちらも「魚の群れ」。school にも「魚の群れ」の意味がある",
+    "別の語として shoal=浅瀬・州 もある(船が座礁する場所)",
+    "動物ごとの「群れ」:a shoal / school of fish(魚)/a flock of sheep, birds(羊・鳥)/a herd of cattle(牛)/a swarm of bees(虫)/a pack of wolves(オオカミ)"
+  ],
+  "patterns": [
+    {
+      "form": "a shoal of fish",
+      "meaning": "魚の群れ"
+    },
+    {
+      "form": "in shoals",
+      "meaning": "群れをなして"
+    },
+    {
+      "form": "shoals of A",
+      "meaning": "たくさんのA"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "fish",
+      "en": "A shoal of small fish flashed silver in the sunlight.",
+      "ja": "小魚の群れが日の光を受けて銀色にきらめいた。"
+    },
+    {
+      "source": "original",
+      "label": "in shoals",
+      "en": "Sardines swim in shoals to protect themselves from predators.",
+      "ja": "イワシは捕食者から身を守るために群れをなして泳ぐ。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Shoals of letters arrived after the TV program.",
+      "ja": "そのテレビ番組のあと、手紙がどっさり届いた。"
+    },
+    {
+      "source": "original",
+      "label": "school",
+      "en": "A shoal, or school, of tuna moved quickly past the boat.",
+      "ja": "マグロの群れが船のそばをすばやく通り過ぎた。"
+    },
+    {
+      "source": "original",
+      "label": "浅瀬",
+      "en": "The ship ran aground on a hidden shoal.",
+      "ja": "船は隠れた浅瀬に乗り上げた。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A flock of birds flew over a shoal of fish near the surface.",
+      "ja": "鳥の群れが、水面近くの魚の群れの上を飛んでいった。"
+    }
+  ],
+  "check_points": [
+    "動物ごとの「群れ」の語(flock / herd / swarm / pack)と区別できるか",
+    "school にも「魚の群れ」の意味があると言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(海洋生物)に出る。群れを表す名詞の使い分け(a herd of cattle など)が語彙問題で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5259
+    }
+  ]
+}

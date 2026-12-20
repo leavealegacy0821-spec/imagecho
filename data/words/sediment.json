@@ -1,0 +1,89 @@
+{
+  "word": "sediment",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsedɪmənt/",
+  "core_image": {
+    "text": "水の中で、底に静かにしずんでたまったもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"70,30 70,140 170,140 170,30\"/><line x1=\"70\" y1=\"50\" x2=\"170\" y2=\"50\"/><circle cx=\"90\" cy=\"130\" r=\"3\"/><circle cx=\"104\" cy=\"132\" r=\"3\"/><circle cx=\"118\" cy=\"130\" r=\"3\"/><circle cx=\"132\" cy=\"132\" r=\"3\"/><circle cx=\"146\" cy=\"130\" r=\"3\"/><circle cx=\"158\" cy=\"132\" r=\"3\"/><circle cx=\"98\" cy=\"122\" r=\"3\"/><circle cx=\"126\" cy=\"122\" r=\"3\"/><circle cx=\"150\" cy=\"122\" r=\"3\"/><circle cx=\"114\" cy=\"80\" r=\"3\"/><line x1=\"120\" y1=\"68\" x2=\"120\" y2=\"110\"/><polyline points=\"123.8,103 120,110 116.2,103\"/></g><text x=\"205\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">底にたまる</text></svg>"
+  },
+  "etymology": "ラテン語 sedimentum ← sedere(すわる・しずむ)→ 下にすわりこんだもの → 沈殿物・堆積物",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "sand, stones, mud, etc. that sink to the bottom of a liquid or are carried by water and left in a layer."
+    }
+  ],
+  "cautions": [
+    "地学で「堆積物」の意味で長文に出る(river sediment=川の堆積物)",
+    "形容詞 sedimentary(堆積の):sedimentary rock=堆積岩",
+    "sediment=液体の底や川底にしずんでたまったもの/residue=処理のあとに残るかす/dregs=飲み物の底に残るかす(役に立たない)/deposit=自然に積もったもの・鉱床"
+  ],
+  "patterns": [
+    {
+      "form": "sediment",
+      "meaning": "沈殿物・堆積物(不可算でも可算でも)"
+    },
+    {
+      "form": "layers of sediment",
+      "meaning": "堆積物の層"
+    },
+    {
+      "form": "sedimentary rock",
+      "meaning": "堆積岩"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "river",
+      "en": "The river carries sediment down from the mountains to the sea.",
+      "ja": "川は山から海へ堆積物を運ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "layers",
+      "en": "Fossils are often found in layers of sediment.",
+      "ja": "化石は堆積物の層の中から見つかることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "bottle",
+      "en": "There was a little sediment at the bottom of the wine bottle.",
+      "ja": "ワインの瓶の底に少し沈殿物があった。"
+    },
+    {
+      "source": "original",
+      "label": "rock",
+      "en": "Sedimentary rock is formed from sediment pressed together over time.",
+      "ja": "堆積岩は長い時間をかけて押し固められた堆積物からできる。"
+    },
+    {
+      "source": "original",
+      "label": "dam",
+      "en": "Sediment builds up behind the dam year after year.",
+      "ja": "ダムの裏側には毎年堆積物がたまっていく。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "After boiling, a white residue remained, unlike the sand sediment in the river.",
+      "ja": "煮つめたあと、川の砂の堆積物とはちがう白いかすが残った。"
+    }
+  ],
+  "check_points": [
+    "ラテン語 sedere(すわる・しずむ)から意味が出せるか",
+    "sedimentary rock の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(地学・環境)に出る。sediment・sedimentary rock が理系テーマで意味がとれればよい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5264
+    }
+  ]
+}
