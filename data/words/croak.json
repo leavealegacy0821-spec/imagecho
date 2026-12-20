@@ -1,0 +1,99 @@
+{
+  "word": "croak",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/kroʊk/",
+  "core_image": {
+    "text": "のどがかれて、カエルのようにガラガラ声をしぼり出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><path d=\"M90 60 Q100 56 110 62\"/><path d=\"M90 68 Q102 66 114 72\"/><ellipse cx=\"180\" cy=\"128\" rx=\"24\" ry=\"12\"/><circle cx=\"170\" cy=\"112\" r=\"5\"/><circle cx=\"190\" cy=\"112\" r=\"5\"/></g><text x=\"160\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ガラガラ声</text></svg>"
+  },
+  "etymology": "カエル・カラスの鳴き声をまねた音から(擬音語)→ カエルがゲロゲロ鳴く → 人がしわがれた声で言う → (俗語)くたばる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a deep, rough sound like a frog; to speak with a rough, low voice because your throat is dry or sore."
+    },
+    {
+      "pos": "名詞",
+      "text": "a deep, rough sound made by a frog or a crow, or by a person with a sore throat."
+    }
+  ],
+  "cautions": [
+    "croak は「言う」の代わりに使える:\"Water,\" he croaked.(「水を」と彼はかすれ声で言った)。セリフを目的語にとる",
+    "かぜ・のどの渇き・恐怖で声がかれた感じ。rasp=こすれる耳ざわりな声/croak=低くつぶれたガラガラ声",
+    "カエル(frog)・カラス(crow)の鳴き声にも使う",
+    "くだけた言い方で「死ぬ・くたばる」の意味もある(会話・小説)"
+  ],
+  "patterns": [
+    {
+      "form": "croak (out) A",
+      "meaning": "Aをしわがれ声で言う"
+    },
+    {
+      "form": "\"...,\" S croaked",
+      "meaning": "「…」と〜はかすれ声で言った"
+    },
+    {
+      "form": "frogs croak",
+      "meaning": "カエルが鳴く"
+    },
+    {
+      "form": "in a croak",
+      "meaning": "しわがれ声で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "セリフ",
+      "en": "\"I need some water,\" the old man croaked.",
+      "ja": "「水がほしい」と老人はかすれ声で言った。"
+    },
+    {
+      "source": "original",
+      "label": "かぜ",
+      "en": "I had such a bad cold that I could only croak.",
+      "ja": "ひどいかぜで、ガラガラ声しか出なかった。"
+    },
+    {
+      "source": "original",
+      "label": "カエル",
+      "en": "We could hear frogs croaking in the rice fields all night.",
+      "ja": "一晩中、田んぼでカエルが鳴いているのが聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "out",
+      "en": "She managed to croak out a few words of thanks.",
+      "ja": "彼女はなんとか感謝の言葉をいくつかかすれ声でしぼり出した。"
+    },
+    {
+      "source": "original",
+      "label": "カラス",
+      "en": "A crow croaked from the top of the dead tree.",
+      "ja": "枯れ木のてっぺんでカラスがカアと鳴いた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "His voice came out as a weak croak.",
+      "ja": "彼の声は弱々しいしわがれ声になって出てきた。"
+    }
+  ],
+  "check_points": [
+    "セリフを目的語にとって「かすれ声で言う」になるのがわかるか",
+    "rasp とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "小説・物語文で「言った」の言いかえとして出る。カエルの鳴き声としても。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5358
+    }
+  ]
+}

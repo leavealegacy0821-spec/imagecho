@@ -1,0 +1,99 @@
+{
+  "word": "lope",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/loʊp/",
+  "core_image": {
+    "text": "長い足で大きく、ゆったり楽そうに走る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"110\" cy=\"52\" r=\"10\"/><line x1=\"108\" y1=\"62\" x2=\"104\" y2=\"104\"/><line x1=\"104\" y1=\"104\" x2=\"70\" y2=\"130\"/><line x1=\"104\" y1=\"104\" x2=\"146\" y2=\"124\"/><line x1=\"146\" y1=\"124\" x2=\"150\" y2=\"140\"/><line x1=\"106\" y1=\"76\" x2=\"84\" y2=\"92\"/><line x1=\"106\" y1=\"76\" x2=\"130\" y2=\"88\"/><line x1=\"170\" y1=\"70\" x2=\"220\" y2=\"70\"/><polyline points=\"213,66.2 220,70 213,73.8\"/></g><text x=\"195\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大またで</text></svg>"
+  },
+  "etymology": "古ノルド語 hlaupa(走る・跳ぶ)→ leap(跳ぶ)と同じ根 → 大きくはずむ足どりで走る → ゆったり大またで駆ける",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to run with long, relaxed steps, without seeming to make much effort."
+    },
+    {
+      "pos": "名詞",
+      "text": "a long, easy, relaxed running step."
+    }
+  ],
+  "cautions": [
+    "足の長い人・オオカミ・カンガルーなどが、疲れも見せずに楽に走る感じ",
+    "lope=大またでゆったり楽に走る/jog=ゆっくり一定の速さで走る(運動)/sprint=全力で短距離を走る/stride=大またで力強く歩く",
+    "方向を表す語といっしょに:lope off / away / across A",
+    "at a lope=大またの駆け足で(名詞)。elope(駆け落ちする)と混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "lope off / away",
+      "meaning": "大またで走り去る"
+    },
+    {
+      "form": "lope across / along A",
+      "meaning": "Aを大またで走っていく"
+    },
+    {
+      "form": "at an easy lope",
+      "meaning": "ゆったりした駆け足で"
+    },
+    {
+      "form": "a loping stride",
+      "meaning": "大きくゆったりした足どり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "走り去る",
+      "en": "The tall boy waved and loped off down the street.",
+      "ja": "背の高い少年は手をふると、通りを大またで走り去った。"
+    },
+    {
+      "source": "original",
+      "label": "across",
+      "en": "A wolf loped across the snowy field.",
+      "ja": "オオカミが雪の野原を軽やかに駆けていった。"
+    },
+    {
+      "source": "original",
+      "label": "at",
+      "en": "The runner moved at an easy lope, saving energy for the last lap.",
+      "ja": "その走者は最後の1周のために力をためて、ゆったりした大またで走った。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "He walked with a long, loping stride.",
+      "ja": "彼は大きくゆったりした足どりで歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Kangaroos lope across the plains in large groups.",
+      "ja": "カンガルーは大きな群れで平原を跳ねるように駆けていく。"
+    },
+    {
+      "source": "original",
+      "label": "犬",
+      "en": "The dog loped back to us with the ball in its mouth.",
+      "ja": "犬はボールをくわえて、ゆったりと駆け足で戻ってきた。"
+    }
+  ],
+  "check_points": [
+    "jog / sprint とのちがいが言えるか",
+    "leap と同じ根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の描写で lope off / loping stride の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5367
+    }
+  ]
+}

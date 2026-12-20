@@ -1,0 +1,99 @@
+{
+  "word": "yelp",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/jelp/",
+  "core_image": {
+    "text": "痛みや驚きで、キャンと短く高い声が飛び出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"90\" cy=\"112\" rx=\"30\" ry=\"14\"/><circle cx=\"128\" cy=\"98\" r=\"10\"/><line x1=\"70\" y1=\"124\" x2=\"68\" y2=\"140\"/><line x1=\"110\" y1=\"124\" x2=\"112\" y2=\"140\"/><line x1=\"60\" y1=\"108\" x2=\"48\" y2=\"96\"/><line x1=\"142\" y1=\"88\" x2=\"156\" y2=\"78\"/><line x1=\"144\" y1=\"98\" x2=\"162\" y2=\"96\"/><line x1=\"142\" y1=\"108\" x2=\"156\" y2=\"116\"/></g><text x=\"180\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">キャン!</text></svg>"
+  },
+  "etymology": "古英語 gielpan(大声を上げる・自慢する)→ 急に短く高い声を上げる → 犬がキャンと鳴く・人が痛くてキャッと叫ぶ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to give a sudden short, high cry, especially because of pain or surprise; used especially of dogs."
+    },
+    {
+      "pos": "名詞",
+      "text": "a short, high cry of pain or surprise."
+    }
+  ],
+  "cautions": [
+    "もとは犬の「キャン」。人にも使い、痛み・驚きで思わず出る短い声",
+    "yelp=短く高い一声(痛み・驚き)/shriek=キーッと鋭く甲高い/yell=感情で大声で叫ぶ(長さ・高さは問わない)",
+    "give a yelp / let out a yelp=キャッと叫ぶ(名詞の型)",
+    "yelp with pain=痛くて悲鳴を上げる(with で原因)"
+  ],
+  "patterns": [
+    {
+      "form": "yelp with pain / surprise",
+      "meaning": "痛くて・驚いてキャッと叫ぶ"
+    },
+    {
+      "form": "give / let out a yelp",
+      "meaning": "キャンと鳴く・キャッと声を上げる"
+    },
+    {
+      "form": "a dog yelps",
+      "meaning": "犬がキャンと鳴く"
+    },
+    {
+      "form": "a yelp of A",
+      "meaning": "Aの悲鳴"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "犬",
+      "en": "The puppy yelped when I accidentally stepped on its tail.",
+      "ja": "うっかりしっぽを踏むと子犬がキャンと鳴いた。"
+    },
+    {
+      "source": "original",
+      "label": "痛み",
+      "en": "She yelped with pain as the hot coffee spilled on her hand.",
+      "ja": "熱いコーヒーが手にこぼれて彼女はキャッと悲鳴を上げた。"
+    },
+    {
+      "source": "original",
+      "label": "驚き",
+      "en": "He let out a yelp of surprise when the ice touched his back.",
+      "ja": "氷が背中に触れて彼は驚いてヒャッと声を上げた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We heard a yelp from the yard and ran outside.",
+      "ja": "庭からキャンという声が聞こえて、私たちは外へ飛び出した。"
+    },
+    {
+      "source": "original",
+      "label": "子ども",
+      "en": "The kids yelped with delight as the roller coaster dropped.",
+      "ja": "ジェットコースターが落ちると子どもたちは大喜びでキャーと叫んだ。"
+    },
+    {
+      "source": "original",
+      "label": "give",
+      "en": "The dog gave a little yelp and hid under the table.",
+      "ja": "犬は小さくキャンと鳴いてテーブルの下に隠れた。"
+    }
+  ],
+  "check_points": [
+    "yell / shriek とのちがいが言えるか",
+    "yelp with pain の前置詞がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で犬や人の短い悲鳴として出る。yell との混同に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5360
+    }
+  ]
+}
