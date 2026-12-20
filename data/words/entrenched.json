@@ -1,0 +1,99 @@
+{
+  "word": "entrenched",
+  "pos": [
+    "形容詞",
+    "動詞(過去分詞)"
+  ],
+  "ipa": "/ɪnˈtrentʃt/",
+  "core_image": {
+    "text": "塹壕に深くこもって、てこでも動かない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"15,110 80,110 80,140 160,140 160,110 225,110\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/></g><text x=\"45\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">溝に</text><text x=\"195\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動かない</text></svg>"
+  },
+  "etymology": "en(中に)+ trench(塹壕・溝)→ 兵が塹壕にこもって守りを固める → 攻めても動かせない → (制度・考え・立場が)しっかり定着した",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of an attitude, habit, or system) so firmly established that it is very difficult to change."
+    },
+    {
+      "pos": "動詞(過去分詞)",
+      "text": "entrench: to establish something so firmly that change is difficult."
+    }
+  ],
+  "cautions": [
+    "become entrenched=定着してしまう/firmly [deeply] entrenched=強固に根づいた",
+    "主語は「制度・権力・考え方・不平等」など変えにくいもの。悪い意味(変えたくても変わらない)で使うことが多い",
+    "動詞 entrench oneself=立場を固める、名詞 entrenchment",
+    "entrenched=塹壕にこもったように守りが固く動かない(制度・権力)/ingrained=内側までしみこむ(習慣・考え)"
+  ],
+  "patterns": [
+    {
+      "form": "become entrenched",
+      "meaning": "定着する"
+    },
+    {
+      "form": "firmly entrenched",
+      "meaning": "強固に根づいた"
+    },
+    {
+      "form": "entrenched interests",
+      "meaning": "既得権益"
+    },
+    {
+      "form": "be entrenched in A",
+      "meaning": "Aに深く根を下ろしている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "定着",
+      "en": "Once a bad habit becomes entrenched, it is hard to break.",
+      "ja": "悪い習慣はいったん定着すると断ち切るのが難しい。"
+    },
+    {
+      "source": "original",
+      "label": "強固",
+      "en": "Gender roles are still firmly entrenched in some countries.",
+      "ja": "いくつかの国では性別による役割分担がいまだに強固に根づいている。"
+    },
+    {
+      "source": "original",
+      "label": "既得権益",
+      "en": "Reform was blocked by powerful entrenched interests.",
+      "ja": "改革は強力な既得権益によって阻まれた。"
+    },
+    {
+      "source": "original",
+      "label": "in A",
+      "en": "Corruption is entrenched in the local government.",
+      "ja": "汚職がその地方政府に深く根を下ろしている。"
+    },
+    {
+      "source": "original",
+      "label": "立場",
+      "en": "The two sides remained entrenched in their positions.",
+      "ja": "両者は自分たちの立場に固執したままだった。"
+    },
+    {
+      "source": "original",
+      "label": "戦争",
+      "en": "The soldiers were entrenched along the river for months.",
+      "ja": "兵士たちは何か月も川沿いの塹壕にこもっていた。"
+    }
+  ],
+  "check_points": [
+    "塹壕(trench)のイメージから「変えにくい」が出せるか",
+    "ingrained とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会問題の評論で entrenched inequality / interests の形。言いかえ=firmly established。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5354
+    }
+  ]
+}

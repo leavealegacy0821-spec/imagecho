@@ -1,0 +1,99 @@
+{
+  "word": "renegade",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈrenɪɡeɪd/",
+  "core_image": {
+    "text": "仲間の列をぬけて、ひとり反対側へ走り去る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"140\" y1=\"80\" x2=\"176\" y2=\"80\"/><polyline points=\"169,76.2 176,80 169,83.8\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仲間</text><text x=\"190\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぬける</text></svg>"
+  },
+  "etymology": "スペイン語 renegado < ラテン語 re(再び・反対に)+ negare(否定する)→ 信じていたものを否定する人 → 宗教・党・仲間を捨てた人 → 裏切り者・はぐれ者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who leaves a group, religion, or political party to join an opposing one, or who rebels against rules."
+    },
+    {
+      "pos": "形容詞",
+      "text": "having left a group and acting against it; rebellious."
+    }
+  ],
+  "cautions": [
+    "名詞の前に置いて形容詞的にも使う:a renegade soldier(脱走兵)/renegade states(ならず者国家)",
+    "「裏切り者」だけでなく「型破りな反逆児」というやや肯定的な意味にも:a renegade artist",
+    "renegade=仲間をぬけて反対側につく人(はぐれ者)/traitor=国や仲間を敵に売る人/rebel=権力に逆らって立ち上がる人",
+    "deny(否定する)と同じ negare から来ている"
+  ],
+  "patterns": [
+    {
+      "form": "a renegade from A",
+      "meaning": "Aから離反した者"
+    },
+    {
+      "form": "a renegade soldier",
+      "meaning": "脱走兵・反乱兵"
+    },
+    {
+      "form": "a renegade politician",
+      "meaning": "党の方針に背く政治家"
+    },
+    {
+      "form": "go renegade",
+      "meaning": "(組織から)離反する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "離反者",
+      "en": "He was branded a renegade after leaving the party.",
+      "ja": "彼は党を離れたあと裏切り者の烙印を押された。"
+    },
+    {
+      "source": "original",
+      "label": "兵士",
+      "en": "A group of renegade soldiers took over the radio station.",
+      "ja": "反乱兵の一団がラジオ局を占拠した。"
+    },
+    {
+      "source": "original",
+      "label": "from A",
+      "en": "She was seen as a renegade from her own family's traditions.",
+      "ja": "彼女は自分の家の伝統に背く者と見られた。"
+    },
+    {
+      "source": "original",
+      "label": "政治家",
+      "en": "The renegade senator voted against his own party.",
+      "ja": "その造反議員は自分の党の方針に反対票を投じた。"
+    },
+    {
+      "source": "original",
+      "label": "型破り",
+      "en": "The renegade chef ignored every rule of French cooking.",
+      "ja": "その型破りなシェフはフランス料理のルールをすべて無視した。"
+    },
+    {
+      "source": "original",
+      "label": "go",
+      "en": "One of the agents went renegade and started working alone.",
+      "ja": "工作員の1人が組織を離反し、単独で動き始めた。"
+    }
+  ],
+  "check_points": [
+    "形容詞的に名詞の前で使えるか",
+    "traitor / rebel とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「離反者・はぐれ者」の意味で出る。deny と同じ語根(negare)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5351
+    }
+  ]
+}

@@ -459,7 +459,7 @@
     },
     {
       "title": "使い分け:従順な・忠実な",
-      "note": "obedient=言われたことを聞いてそのとおりに動く(to) ／ docile=性質がおとなしく暴れずに扱われる ／ submissive=相手の下に身を置いて逆らわない(言いなり) ／ compliant=規則・要求の形に合わせて応じる(with) ／ loyal=決めた相手・組織のそばを離れない(to) ／ faithful=信じた約束・原本を最後まで守る(to・正確な) ／ meek=言い返さずに小さくなって言うままに従う(ほめ・批判両方) ／ amenable=提案・説得に聞く耳をもって応じる(be amenable to A)",
+      "note": "obedient=言われたことを聞いてそのとおりに動く(to) ／ docile=性質がおとなしく暴れずに扱われる ／ submissive=相手の下に身を置いて逆らわない(言いなり) ／ compliant=規則・要求の形に合わせて応じる(with) ／ loyal=決めた相手・組織のそばを離れない(to) ／ faithful=信じた約束・原本を最後まで守る(to・正確な) ／ meek=言い返さずに小さくなって言うままに従う(ほめ・批判両方) ／ amenable=提案・説得に聞く耳をもって応じる(be amenable to A) ／ allegiance=胸に手を当てて旗(国・主君・団体)についていくと誓う忠誠(名詞。pledge allegiance to A)",
       "words": [
         "obedient",
         "docile",
@@ -468,7 +468,8 @@
         "loyal",
         "faithful",
         "meek",
-        "amenable"
+        "amenable",
+        "allegiance"
       ]
     },
     {
@@ -1982,11 +1983,15 @@
     },
     {
       "title": "使い分け:不誠実な・裏切りの",
-      "note": "deceitful=うそを笑顔の裏に隠しもつ(わざとだます) ／ duplicitous=2つの顔で相手ごとにちがうことを言う(二枚舌) ／ treacherous=信じた相手の足もとをすくう(道・天候が見かけより危険にも)",
+      "note": "deceitful=うそを笑顔の裏に隠しもつ(わざとだます) ／ duplicitous=2つの顔で相手ごとにちがうことを言う(二枚舌) ／ treacherous=信じた相手の足もとをすくう(道・天候が見かけより危険にも) ／ disloyal=味方のはずの仲間・国にくるりと背を向ける(be disloyal to A) ／ insincere=本心でない笑顔のお面をかぶる(口先だけの謝罪・ほめ言葉) ／ treason=自分の国を敵の手に引き渡す(国家への反逆罪。人への裏切りは betrayal) ／ renegade=仲間の列をぬけて反対側へ走り去るはぐれ者(型破りな反逆児にも)",
       "words": [
         "deceitful",
         "duplicitous",
-        "treacherous"
+        "treacherous",
+        "disloyal",
+        "insincere",
+        "treason",
+        "renegade"
       ]
     },
     {
@@ -2261,11 +2266,12 @@
     },
     {
       "title": "使い分け:昇進・降格させる",
-      "note": "promote=前へ・上へ押し上げる(昇進させる・促進する) ／ demote=組織の階級を一段下へ引きずり下ろす ／ relegate=目立たない下の場所へ送りやって片づける(わき役・下位リーグへ)",
+      "note": "promote=前へ・上へ押し上げる(昇進させる・促進する) ／ demote=組織の階級を一段下へ引きずり下ろす ／ relegate=目立たない下の場所へ送りやって片づける(わき役・下位リーグへ) ／ downgrade=評価・等級の階段を一段下へおろす(格付け・警報・座席。人の降格は demote)",
       "words": [
         "promote",
         "demote",
-        "relegate"
+        "relegate",
+        "downgrade"
       ]
     },
     {
@@ -3562,6 +3568,16 @@
         "superficial",
         "shallow"
       ]
+    },
+    {
+      "title": "使い分け:根深い・染みついた",
+      "words": [
+        "ingrained",
+        "entrenched",
+        "embedded",
+        "inveterate"
+      ],
+      "note": "ingrained=木目の奥まで色がしみこんで落ちない(習慣・考え・偏見。deeply ingrained) ／ entrenched=塹壕にこもって、てこでも動かない(制度・権力・立場。悪い意味が多い) ／ embedded=まわりの土台にすっぽりはめこまれて一体になっている(化石・チップ・文化に組みこまれた価値観) ／ inveterate=長年かけてくせが体に固まった(an inveterate liar のように人の前)"
     },
     {
       "title": "使い分け:主な・基本の",

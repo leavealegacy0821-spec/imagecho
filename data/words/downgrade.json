@@ -1,0 +1,99 @@
+{
+  "word": "downgrade",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈdaʊnɡreɪd/",
+  "core_image": {
+    "text": "評価の階段を、一段下へおろす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"30,40 80,40 80,70 130,70 130,100 180,100 180,130 220,130\"/><line x1=\"40\" y1=\"14\" x2=\"190\" y2=\"84\"/><polyline points=\"185.3,77.6 190,84 182,84.5\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一段下へ</text></svg>"
+  },
+  "etymology": "down(下へ)+ grade(段階・等級)< ラテン語 gradus(一歩)→ 等級を下げる → 格下げする・(価値・評価を)引き下げる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move someone or something to a lower rank, level, or rating; to reduce the importance of something."
+    },
+    {
+      "pos": "名詞",
+      "text": "a reduction to a lower grade or rating."
+    }
+  ],
+  "cautions": [
+    "目的語は「評価・等級・格付け・予報・ホテルのランク」など:downgrade a storm(嵐の警報を引き下げる)",
+    "downgrade A to B=AをBに格下げする(to で行き先)",
+    "反意語 upgrade(格上げする・性能を上げる)",
+    "downgrade=物・評価の等級を下げる(格付け・警報)/demote=人の地位を下げる(降格)/relegate=目立たない下の場所へ追いやる"
+  ],
+  "patterns": [
+    {
+      "form": "downgrade A to B",
+      "meaning": "AをBに格下げする"
+    },
+    {
+      "form": "downgrade a forecast",
+      "meaning": "予測を下方修正する"
+    },
+    {
+      "form": "be downgraded",
+      "meaning": "格下げされる"
+    },
+    {
+      "form": "a downgrade in A",
+      "meaning": "Aの格下げ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "嵐",
+      "en": "The hurricane was downgraded to a tropical storm.",
+      "ja": "そのハリケーンは熱帯低気圧に格下げされた。"
+    },
+    {
+      "source": "original",
+      "label": "予測",
+      "en": "The bank downgraded its forecast for economic growth.",
+      "ja": "その銀行は経済成長の予測を下方修正した。"
+    },
+    {
+      "source": "original",
+      "label": "格付け",
+      "en": "The agency downgraded the country's credit rating.",
+      "ja": "その格付け会社はその国の信用格付けを引き下げた。"
+    },
+    {
+      "source": "original",
+      "label": "座席",
+      "en": "We were downgraded from business class to economy.",
+      "ja": "私たちはビジネスクラスからエコノミーに格下げされた。"
+    },
+    {
+      "source": "original",
+      "label": "重要性",
+      "en": "The government seems to have downgraded the issue of climate change.",
+      "ja": "政府は気候変動の問題を軽く扱うようになったようだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The downgrade caused share prices to fall sharply.",
+      "ja": "その格下げで株価が急落した。"
+    }
+  ],
+  "check_points": [
+    "demote(人)との使い分けがわかるか",
+    "downgrade A to B の形が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース系の長文で be downgraded to ... の形。反意語 upgrade。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5357
+    }
+  ]
+}

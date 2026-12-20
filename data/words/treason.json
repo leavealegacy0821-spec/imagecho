@@ -1,0 +1,94 @@
+{
+  "word": "treason",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtriːzn/",
+  "core_image": {
+    "text": "自分の国を、こっそり敵の手に引き渡す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"80\" width=\"60\" height=\"60\"/><polyline points=\"30,80 30,66 42,66 42,74 54,74 54,66 66,66 66,74 78,74 78,66 90,66 90,80\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"98\" y1=\"104\" x2=\"166\" y2=\"104\" stroke-dasharray=\"5 5\"/><polyline points=\"159,100.2 166,104 159,107.8\"/></g><text x=\"134\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">敵に渡す</text></svg>"
+  },
+  "etymology": "古フランス語 traison < ラテン語 tradere(引き渡す)→ 自分の国を敵に引き渡す → 国家への反逆(traitor=裏切り者、と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of helping your country's enemies or trying to overthrow your own government."
+    }
+  ],
+  "cautions": [
+    "国家・君主に対する裏切りだけに使う重い語。友人を裏切るのは betrayal",
+    "commit treason=反逆罪を犯す/be accused of [charged with] treason=反逆罪に問われる",
+    "数えない名詞(a treason としない)。high treason=大逆罪",
+    "treason=国を敵に売る(罪名)/betrayal=信頼を裏切ること全般/treachery=信じた相手をだまして陥れる性質・行為"
+  ],
+  "patterns": [
+    {
+      "form": "commit treason",
+      "meaning": "反逆罪を犯す"
+    },
+    {
+      "form": "be accused of treason",
+      "meaning": "反逆罪に問われる"
+    },
+    {
+      "form": "be executed for treason",
+      "meaning": "反逆罪で処刑される"
+    },
+    {
+      "form": "an act of treason",
+      "meaning": "反逆行為"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "犯す",
+      "en": "The general was found guilty of committing treason.",
+      "ja": "その将軍は反逆罪を犯したとして有罪になった。"
+    },
+    {
+      "source": "original",
+      "label": "問われる",
+      "en": "He was accused of treason for selling secrets to a foreign power.",
+      "ja": "彼は外国に機密を売ったとして反逆罪に問われた。"
+    },
+    {
+      "source": "original",
+      "label": "処刑",
+      "en": "In the past, people were often executed for treason.",
+      "ja": "昔は反逆罪で処刑されることが多かった。"
+    },
+    {
+      "source": "original",
+      "label": "行為",
+      "en": "Sharing military plans with the enemy is an act of treason.",
+      "ja": "軍の計画を敵に知らせるのは反逆行為だ。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The plot to kill the king was considered high treason.",
+      "ja": "王を殺そうとする陰謀は大逆罪と見なされた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Some fans called his move to the rival club treason.",
+      "ja": "ファンの中には彼のライバルクラブへの移籍を「裏切り」と呼ぶ者もいた。"
+    }
+  ],
+  "check_points": [
+    "betrayal とのちがい(国家への裏切り)が言えるか",
+    "traitor と同じ根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・政治の長文で出る。traitor(裏切り者)との品詞のちがいが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5350
+    }
+  ]
+}
