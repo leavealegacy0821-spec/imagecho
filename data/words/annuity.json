@@ -1,0 +1,89 @@
+{
+  "word": "annuity",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈnuːəti/",
+  "core_image": {
+    "text": "1年ごとに、決まって入ってくるお金",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"124\" x2=\"225\" y2=\"124\"/><polyline points=\"218,120.2 225,124 218,127.8\"/><line x1=\"45\" y1=\"114\" x2=\"45\" y2=\"134\"/><line x1=\"95\" y1=\"114\" x2=\"95\" y2=\"134\"/><line x1=\"145\" y1=\"114\" x2=\"145\" y2=\"134\"/><line x1=\"195\" y1=\"114\" x2=\"195\" y2=\"134\"/><circle cx=\"45\" cy=\"96\" r=\"9\"/><circle cx=\"95\" cy=\"96\" r=\"9\"/><circle cx=\"145\" cy=\"96\" r=\"9\"/><circle cx=\"195\" cy=\"96\" r=\"9\"/></g><text x=\"120\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">毎年の年金</text></svg>"
+  },
+  "etymology": "ラテン語 annuus(1年ごとの)< annus(年。annual, anniversary と同じ根)→ 毎年払われるお金 → 年金・(保険の)年金型の支払い",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a fixed sum of money paid to someone every year, usually for the rest of their life; an insurance product that provides such payments."
+    }
+  ],
+  "cautions": [
+    "「毎年」決まって払われるお金。生涯もらえる年金や、保険会社と契約する「個人年金」を指す",
+    "pension=国・会社から退職後にもらう年金(ふつうの「年金」)/annuity=毎年の定額の支払い(保険の年金・遺言で残す年金)",
+    "annual(毎年の)と同じ根 annus(年)と結びつけると覚えやすい"
+  ],
+  "patterns": [
+    {
+      "form": "receive / pay an annuity",
+      "meaning": "年金を受け取る/払う"
+    },
+    {
+      "form": "buy an annuity",
+      "meaning": "個人年金に入る"
+    },
+    {
+      "form": "a lifetime annuity",
+      "meaning": "終身年金"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "受け取る",
+      "en": "After she retired, she received an annuity of 10,000 dollars a year.",
+      "ja": "退職後、彼女は年に1万ドルの年金を受け取った。"
+    },
+    {
+      "source": "original",
+      "label": "遺言",
+      "en": "His uncle left him an annuity in his will.",
+      "ja": "おじは遺言で彼に年金を残した。"
+    },
+    {
+      "source": "original",
+      "label": "入る",
+      "en": "Many people buy an annuity to have a steady income in old age.",
+      "ja": "老後に安定した収入を得るため、個人年金に入る人は多い。"
+    },
+    {
+      "source": "original",
+      "label": "終身",
+      "en": "A lifetime annuity pays you every year for as long as you live.",
+      "ja": "終身年金は生きている限り毎年支払われる。"
+    },
+    {
+      "source": "original",
+      "label": "仕組み",
+      "en": "An annuity turns a large sum of money into regular yearly payments.",
+      "ja": "年金型の支払いは、大きな額のお金を毎年の定期の支払いに変える。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A pension comes from your employer or the state, while an annuity is often bought from an insurer.",
+      "ja": "pension は雇い主や国から出るが、annuity は保険会社から買うことが多い。"
+    }
+  ],
+  "check_points": [
+    "annus(年)から「毎年のお金」が出せるか",
+    "pension とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "高齢化・老後の暮らしの長文に出る。annual と同じ根で意味を推測させる問題も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5320
+    }
+  ]
+}

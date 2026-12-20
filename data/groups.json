@@ -2289,7 +2289,7 @@
     },
     {
       "title": "使い分け:費用・料金",
-      "note": "price=物の値段 ／ cost=かかる費用 ／ fee=専門職・入場の料金 ／ fare=乗り物の運賃 ／ charge=サービスの料金 ／ expense=出費・経費 ／ toll=通行料 ／ rent=家賃 ／ bill=請求書 ／ exorbitant=軌道をはずれて不当に高すぎる(exorbitant prices) ／ nominal=名前だけの、ほんのわずかな額(for a nominal fee)",
+      "note": "price=物の値段 ／ cost=かかる費用 ／ fee=専門職・入場の料金 ／ fare=乗り物の運賃 ／ charge=サービスの料金 ／ expense=出費・経費 ／ toll=通行料 ／ rent=家賃 ／ bill=請求書 ／ exorbitant=軌道をはずれて不当に高すぎる(exorbitant prices) ／ nominal=名前だけの、ほんのわずかな額(for a nominal fee) ／ surcharge=ふつうの料金の上にもう1つ積む追加料金 ／ rebate=払ったあとで一部が戻る払い戻し(discount は払う前に引く) ／ deduction=全体から一部を引き出す控除・天引き(推論の意味も)",
       "words": [
         "price",
         "cost",
@@ -2301,7 +2301,10 @@
         "rent",
         "bill",
         "exorbitant",
-        "nominal"
+        "nominal",
+        "surcharge",
+        "rebate",
+        "deduction"
       ]
     },
     {
@@ -3933,6 +3936,19 @@
         "proceeds",
         "perk"
       ]
+    },
+    {
+      "title": "使い分け:手当・謝礼・送金",
+      "words": [
+        "stipend",
+        "annuity",
+        "gratuity",
+        "honorarium",
+        "bounty",
+        "remittance",
+        "pittance"
+      ],
+      "note": "stipend=学ぶ・修業する人の暮らしのために決まって払う手当 ／ annuity=1年ごとに決まって入る年金(保険・遺言の年金。pension は国・会社の年金) ／ gratuity=ありがとうの気持ちで値段に上乗せする心づけ(チップ) ／ honorarium=料金ではなく敬意のしるしとして渡す講演などの謝礼(fee は決まった料金) ／ bounty=惜しみなく与えられるよいもの、ほうびの懸賞金(自然の恵みも) ／ remittance=遠くの家族へ送り返すお金・送金 ／ pittance=あわれみで分けたような、不当にわずかなお金"
     },
     {
       "title": "使い分け:病気・症状",

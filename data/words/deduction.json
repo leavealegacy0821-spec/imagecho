@@ -1,0 +1,95 @@
+{
+  "word": "deduction",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/dɪˈdʌkʃən/",
+  "core_image": {
+    "text": "全体から、一部を下へ引き出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"50\" width=\"180\" height=\"30\"/><line x1=\"160\" y1=\"50\" x2=\"160\" y2=\"80\"/><line x1=\"185\" y1=\"84\" x2=\"185\" y2=\"104\"/><polyline points=\"188.8,97 185,104 181.2,97\"/><rect x=\"162\" y=\"108\" width=\"46\" height=\"24\"/></g><text x=\"95\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全体</text><text x=\"100\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">差し引く</text></svg>"
+  },
+  "etymology": "de-(下へ・離して)+ ラテン語 ducere(導く・引く。produce, reduce と同じ根)→ 全体から引き下ろす → ①(deduct)差し引き・控除 ②(deduce)前提から結論を引き出す → 推論・演繹",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount that is taken away from a total, especially from income before tax; the process of reaching a conclusion from known facts or general principles."
+    }
+  ],
+  "cautions": [
+    "意味は2つ:deduct(差し引く)の名詞「控除・差し引き」と、deduce(推論する)の名詞「推論・演繹」。どちらも「引き出す」が根",
+    "tax deduction=税の控除/a deduction from one's salary=給料からの天引き",
+    "論理の意味:deduction=一般的な原理から個別の結論を引き出す(演繹)⇔ induction=個々の例から一般的な法則を導く(帰納)",
+    "「推論」の意味では inference(手がかりから推し量る)に近いが、deduction は論理的に必ずそうなる結論を出す"
+  ],
+  "patterns": [
+    {
+      "form": "a deduction from A",
+      "meaning": "Aからの差し引き"
+    },
+    {
+      "form": "a tax deduction",
+      "meaning": "税の控除"
+    },
+    {
+      "form": "make a deduction",
+      "meaning": "推論する/差し引く"
+    },
+    {
+      "form": "by deduction",
+      "meaning": "推論によって"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "給料",
+      "en": "After deductions for tax and insurance, my pay was much lower.",
+      "ja": "税金と保険を差し引くと、手取りはずっと少なかった。"
+    },
+    {
+      "source": "original",
+      "label": "控除",
+      "en": "You can claim a tax deduction for donations to charity.",
+      "ja": "慈善団体への寄付は税の控除を申請できる。"
+    },
+    {
+      "source": "original",
+      "label": "推論",
+      "en": "The detective solved the case by careful deduction.",
+      "ja": "探偵は注意深い推論によって事件を解決した。"
+    },
+    {
+      "source": "original",
+      "label": "推論する",
+      "en": "From the mud on his shoes, she made the deduction that he had walked through the park.",
+      "ja": "彼の靴の泥から、彼女は彼が公園を歩いてきたと推論した。"
+    },
+    {
+      "source": "original",
+      "label": "論理",
+      "en": "Mathematics depends heavily on deduction from basic rules.",
+      "ja": "数学は基本的な規則からの演繹に大きく頼っている。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "Deduction moves from general rules to a particular case; induction moves the other way.",
+      "ja": "演繹は一般の法則から個別の場合へ進み、帰納はその逆に進む。"
+    }
+  ],
+  "check_points": [
+    "「引き出す」から「控除」と「推論」の両方が出せるか",
+    "deduct / deduce のどちらの名詞かを文脈で見分けられるか",
+    "induction とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "「推論・演繹」の意味が評論文で狙われる。induction との対比、tax deduction も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5325
+    }
+  ]
+}

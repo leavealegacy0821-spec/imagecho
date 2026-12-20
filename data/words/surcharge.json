@@ -1,0 +1,98 @@
+{
+  "word": "surcharge",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈsɜːrtʃɑːrdʒ/",
+  "core_image": {
+    "text": "ふつうの料金の上に、もう1つ積みます",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"80\" y=\"100\" width=\"80\" height=\"30\"/><rect x=\"95\" y=\"70\" width=\"50\" height=\"24\"/><line x1=\"113\" y1=\"82\" x2=\"127\" y2=\"82\"/><line x1=\"120\" y1=\"75\" x2=\"120\" y2=\"89\"/><line x1=\"120\" y1=\"24\" x2=\"120\" y2=\"64\"/><polyline points=\"123.8,57 120,64 116.2,57\"/></g><text x=\"120\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">料金</text><text x=\"190\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上乗せ</text></svg>"
+  },
+  "etymology": "sur-(上に。surface, surplus と同じ)+ charge(荷を積む → 料金)→ 料金の上にさらに積む → 追加料金・割増料金 →(動詞)追加料金をとる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an extra amount of money that you have to pay in addition to the usual price."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make someone pay an extra amount of money."
+    }
+  ],
+  "cautions": [
+    "ふつうの値段に「上乗せされる」追加料金。燃料費・深夜・カード払いなどの理由がつくことが多い:a fuel surcharge",
+    "a surcharge on A=Aにかかる追加料金/surcharge A for B=AにBの追加料金をとる",
+    "surcharge=本来の料金に上乗せする分/charge=サービスの料金そのもの/fee=専門職・入場などの料金/tax=国に納める税金"
+  ],
+  "patterns": [
+    {
+      "form": "a surcharge on A",
+      "meaning": "Aにかかる追加料金"
+    },
+    {
+      "form": "a fuel / late-night surcharge",
+      "meaning": "燃料/深夜の割増料金"
+    },
+    {
+      "form": "pay / add a surcharge",
+      "meaning": "追加料金を払う/加える"
+    },
+    {
+      "form": "be surcharged",
+      "meaning": "追加料金をとられる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "燃料",
+      "en": "The airline added a fuel surcharge to every ticket.",
+      "ja": "その航空会社はすべての航空券に燃料の追加料金を加えた。"
+    },
+    {
+      "source": "original",
+      "label": "深夜",
+      "en": "Taxis charge a late-night surcharge after 10 p.m.",
+      "ja": "タクシーは午後10時以降、深夜の割増料金をとる。"
+    },
+    {
+      "source": "original",
+      "label": "カード",
+      "en": "There is a 3% surcharge on payments made by credit card.",
+      "ja": "クレジットカードでの支払いには3%の追加料金がかかる。"
+    },
+    {
+      "source": "original",
+      "label": "払う",
+      "en": "We had to pay a surcharge for our extra luggage.",
+      "ja": "私たちは追加の荷物のために追加料金を払わなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Customers were surcharged for changing their booking.",
+      "ja": "客は予約を変更すると追加料金をとられた。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "The charge is the normal price; the surcharge is the extra on top of it.",
+      "ja": "charge はふつうの値段で、surcharge はその上に乗る分だ。"
+    }
+  ],
+  "check_points": [
+    "sur-(上に)+ charge から「追加料金」が出せるか",
+    "charge / fee とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "旅行・買い物の会話文や広告・掲示の読み取り問題に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5321
+    }
+  ]
+}

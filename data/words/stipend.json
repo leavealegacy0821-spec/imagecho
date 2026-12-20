@@ -1,0 +1,89 @@
+{
+  "word": "stipend",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈstaɪpend/",
+  "core_image": {
+    "text": "暮らしのために、決まって払われる少しの手当",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"192\" cy=\"52\" r=\"10\"/><line x1=\"192\" y1=\"62\" x2=\"192\" y2=\"106\"/><line x1=\"192\" y1=\"106\" x2=\"182\" y2=\"140\"/><line x1=\"192\" y1=\"106\" x2=\"202\" y2=\"140\"/><line x1=\"192\" y1=\"72\" x2=\"176\" y2=\"84\"/><rect x=\"28\" y=\"60\" width=\"26\" height=\"14\"/><rect x=\"72\" y=\"60\" width=\"26\" height=\"14\"/><rect x=\"116\" y=\"60\" width=\"26\" height=\"14\"/><line x1=\"148\" y1=\"67\" x2=\"172\" y2=\"67\"/><polyline points=\"165,63.2 172,67 165,70.8\"/></g><text x=\"84\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">毎月の手当</text></svg>"
+  },
+  "etymology": "ラテン語 stipendium(兵士への給料)< stips(小銭)+ pendere(量る・払う。pension, expend と同じ根)→ 量って払う少しのお金 → 定期的に払われる手当・生活費",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a fixed, regular amount of money paid to a student, trainee, or member of the clergy to cover living costs."
+    }
+  ],
+  "cautions": [
+    "「給料」ではなく、学生・研修生・研究者などが暮らせるように払われる「手当・給付金」。働いた量に比べて少ないことが多い",
+    "a monthly stipend / receive a stipend の形が多い",
+    "stipend=学ぶ・修業する人への定期の手当/salary=仕事への固定給/scholarship=成績などで選ばれて受ける奨学金(stipend はその生活費部分を指すことも)"
+  ],
+  "patterns": [
+    {
+      "form": "a monthly / small stipend",
+      "meaning": "月々の/わずかな手当"
+    },
+    {
+      "form": "receive / pay a stipend",
+      "meaning": "手当を受け取る/払う"
+    },
+    {
+      "form": "live on a stipend",
+      "meaning": "手当で暮らす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "受け取る",
+      "en": "Graduate students in the program receive a monthly stipend.",
+      "ja": "そのプログラムの大学院生は月々の手当を受け取る。"
+    },
+    {
+      "source": "original",
+      "label": "暮らす",
+      "en": "She lived on a small stipend while she trained as an artist.",
+      "ja": "彼女は画家の修業をする間、わずかな手当で暮らした。"
+    },
+    {
+      "source": "original",
+      "label": "払う",
+      "en": "The museum pays interns a stipend to cover their travel costs.",
+      "ja": "その美術館はインターンに交通費をまかなう手当を払っている。"
+    },
+    {
+      "source": "original",
+      "label": "奨学金",
+      "en": "The scholarship includes free tuition and a living stipend.",
+      "ja": "その奨学金には授業料免除と生活費の手当がふくまれる。"
+    },
+    {
+      "source": "original",
+      "label": "少ない",
+      "en": "The stipend was barely enough to pay the rent.",
+      "ja": "その手当では家賃を払うのがやっとだった。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A salary is pay for a job; a stipend helps you live while you learn.",
+      "ja": "salary は仕事への給料で、stipend は学ぶ間の生活を助けるお金だ。"
+    }
+  ],
+  "check_points": [
+    "「量って払う少しのお金」から「手当」が出せるか",
+    "salary / scholarship とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "留学・大学院・インターンの話題の長文に出る。「給料」と取りちがえないこと。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5319
+    }
+  ]
+}

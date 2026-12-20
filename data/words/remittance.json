@@ -1,0 +1,90 @@
+{
+  "word": "remittance",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/rɪˈmɪtns/",
+  "core_image": {
+    "text": "遠くにいる人へ、お金を送り返す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"70\" x2=\"56\" y2=\"70\"/><line x1=\"62\" y1=\"70\" x2=\"175\" y2=\"70\"/><polyline points=\"168,66.2 175,70 168,73.8\"/><circle cx=\"118\" cy=\"56\" r=\"8\"/><polygon points=\"180,110 200,92 220,110\"/><rect x=\"184\" y=\"110\" width=\"32\" height=\"30\"/></g><text x=\"118\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">故郷へ送金</text></svg>"
+  },
+  "etymology": "re-(戻して)+ ラテン語 mittere(送る。mission, transmit と同じ根)→ 送り返す → remit(送金する)→ remittance(送られたお金・送金)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount of money that is sent to someone, especially by a person working abroad to their family; the act of sending money."
+    }
+  ],
+  "cautions": [
+    "特に「外国で働く人が家族に送るお金」の意味で、移民・途上国経済の長文に出る:remittances from overseas workers",
+    "数えられる名詞としても使い、複数形 remittances で「(全体の)送金額」を表すことが多い",
+    "動詞 remit には「送金する」のほかに「(罰・借金を)免除する」の意味もある",
+    "remittance=遠くへ送るお金/payment=支払い全般/transfer=口座から口座へお金を移すこと"
+  ],
+  "patterns": [
+    {
+      "form": "send a remittance",
+      "meaning": "送金する"
+    },
+    {
+      "form": "remittances from A",
+      "meaning": "Aからの送金"
+    },
+    {
+      "form": "depend on remittances",
+      "meaning": "送金に頼る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "家族",
+      "en": "He works in Dubai and sends a monthly remittance to his family in the Philippines.",
+      "ja": "彼はドバイで働き、フィリピンの家族に毎月送金している。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Remittances from workers abroad make up a large part of the country's income.",
+      "ja": "海外で働く人からの送金は、その国の収入の大きな部分をしめている。"
+    },
+    {
+      "source": "original",
+      "label": "頼る",
+      "en": "Many families in the village depend on remittances to survive.",
+      "ja": "その村の多くの家族は、生きていくのに送金に頼っている。"
+    },
+    {
+      "source": "original",
+      "label": "手数料",
+      "en": "The bank charges a fee for international remittances.",
+      "ja": "その銀行は国際送金に手数料をとる。"
+    },
+    {
+      "source": "original",
+      "label": "支払い",
+      "en": "Please send your remittance with the order form.",
+      "ja": "注文用紙と一緒に代金をお送りください。"
+    },
+    {
+      "source": "original",
+      "label": "増える",
+      "en": "The amount of remittances has grown as more people move abroad to work.",
+      "ja": "働くために外国へ移る人が増えるにつれて、送金額も増えてきた。"
+    }
+  ],
+  "check_points": [
+    "re-(戻して)+ mit(送る)から「送金」が出せるか",
+    "移民の長文で remittances の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "移民・グローバル経済の長文に出る。remit(送金する・免除する)とあわせて。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5326
+    }
+  ]
+}

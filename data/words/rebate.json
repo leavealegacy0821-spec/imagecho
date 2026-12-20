@@ -1,0 +1,93 @@
+{
+  "word": "rebate",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈriːbeɪt/",
+  "core_image": {
+    "text": "払ったあとで、一部がこちらへ戻ってくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"48\" cy=\"52\" r=\"10\"/><line x1=\"48\" y1=\"62\" x2=\"48\" y2=\"106\"/><line x1=\"48\" y1=\"106\" x2=\"38\" y2=\"140\"/><line x1=\"48\" y1=\"106\" x2=\"58\" y2=\"140\"/><line x1=\"48\" y1=\"72\" x2=\"64\" y2=\"80\"/><rect x=\"150\" y=\"70\" width=\"60\" height=\"44\"/><line x1=\"70\" y1=\"80\" x2=\"145\" y2=\"80\"/><polyline points=\"138,76.2 145,80 138,83.8\"/><line x1=\"145\" y1=\"110\" x2=\"70\" y2=\"110\"/><polyline points=\"77,113.8 70,110 77,106.2\"/><circle cx=\"108\" cy=\"124\" r=\"6\"/></g><text x=\"108\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">払う</text><text x=\"108\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一部戻る</text></svg>"
+  },
+  "etymology": "古フランス語 rabattre(打ち返す・差し引く)< re-(戻して)+ abattre(打ち倒す。abate と同じ根)→ 値をたたき下げる → 払った額の一部を戻す → 払い戻し・割り戻し",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an amount of money that is paid back to you because you have paid too much or as a reward for buying something."
+    }
+  ],
+  "cautions": [
+    "「払ったあとで」一部が戻るお金。税金の還付(a tax rebate)や、買ったあとに申し込んでもらえる割り戻しに使う",
+    "discount=払う前に値段から引く/rebate=払ったあとで一部が戻る/refund=返品などで払った額を(ふつう全額)返す",
+    "a rebate on A=Aの払い戻し:a rebate on energy-saving products"
+  ],
+  "patterns": [
+    {
+      "form": "a tax rebate",
+      "meaning": "税金の還付"
+    },
+    {
+      "form": "a rebate on A",
+      "meaning": "Aの払い戻し"
+    },
+    {
+      "form": "get / receive a rebate",
+      "meaning": "払い戻しを受ける"
+    },
+    {
+      "form": "offer a rebate",
+      "meaning": "払い戻しを行う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "税金",
+      "en": "I got a tax rebate because I had paid too much tax last year.",
+      "ja": "去年税金を払いすぎていたので、還付を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "買い物",
+      "en": "The government offered a rebate on electric cars.",
+      "ja": "政府は電気自動車の購入者に払い戻しを行った。"
+    },
+    {
+      "source": "original",
+      "label": "申し込む",
+      "en": "Send in this form to receive a 50-dollar rebate.",
+      "ja": "この用紙を送れば50ドルの払い戻しが受けられる。"
+    },
+    {
+      "source": "original",
+      "label": "省エネ",
+      "en": "Families who install solar panels can get a rebate from the city.",
+      "ja": "太陽光パネルをつけた家庭は市から払い戻しを受けられる。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company gives rebates to customers who buy in large amounts.",
+      "ja": "その会社は大量に買う客に割り戻しを出している。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "A discount lowers the price before you pay; a rebate gives money back after you pay.",
+      "ja": "discount は払う前に値段を下げ、rebate は払ったあとにお金を戻す。"
+    }
+  ],
+  "check_points": [
+    "「払ったあとで戻る」というイメージが言えるか",
+    "discount / refund とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・省エネ政策や買い物の長文・広告問題に出る。discount との区別がポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5322
+    }
+  ]
+}
