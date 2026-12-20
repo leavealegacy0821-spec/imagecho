@@ -1,0 +1,93 @@
+{
+  "word": "anomaly",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈnɑːməli/",
+  "core_image": {
+    "text": "きれいな並びの中で、ひとつだけ規則に合わないもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"95\" r=\"14\"/><circle cx=\"80\" cy=\"95\" r=\"14\"/><rect x=\"106\" y=\"81\" width=\"28\" height=\"28\"/><circle cx=\"160\" cy=\"95\" r=\"14\"/><circle cx=\"200\" cy=\"95\" r=\"14\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"72\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,65 120,72 116.2,65\"/></g><text x=\"120\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひとつだけ規則外</text></svg>"
+  },
+  "etymology": "ギリシャ語 an-(〜でない)+ homalos(平らな・そろった)→ そろっていないもの → 規則・予想に合わない例外・異常",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something that is different from what is usual or expected, especially in a way that is hard to explain."
+    }
+  ],
+  "cautions": [
+    "数えられる名詞(an anomaly / anomalies)。データ・統計・科学の文脈で「説明のつかない例外的な値・現象」によく使う",
+    "形容詞 anomalous=変則的な・異常な",
+    "anomaly=規則や予想に合わず説明しにくい例外/aberration=ふだんの姿から一時的にそれた異常/deviation=基準からのずれ(の大きさ)/oddity=風変わりな人・物"
+  ],
+  "patterns": [
+    {
+      "form": "an anomaly in A",
+      "meaning": "Aの中の例外・異常"
+    },
+    {
+      "form": "a statistical anomaly",
+      "meaning": "統計上の例外的な値"
+    },
+    {
+      "form": "seem an anomaly",
+      "meaning": "例外のように思える"
+    },
+    {
+      "form": "anomalous",
+      "meaning": "変則的な(形容詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Scientists noticed an anomaly in the temperature data.",
+      "ja": "科学者たちは気温のデータの中に異常な値があるのに気づいた。"
+    },
+    {
+      "source": "original",
+      "label": "統計",
+      "en": "One high score may be just a statistical anomaly.",
+      "ja": "高い点数が1つあっても、単に統計上の例外かもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "A woman in the role was an anomaly at that time.",
+      "ja": "当時、その役職に女性がつくのは異例のことだった。"
+    },
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "The law contains several anomalies that need to be corrected.",
+      "ja": "その法律には、直す必要のある矛盾点がいくつかある。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The results were anomalous, so the experiment was repeated.",
+      "ja": "結果が変則的だったので、実験はやり直された。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "It was not a deviation of a few degrees but a true anomaly that no one could explain.",
+      "ja": "それは数度のずれではなく、だれにも説明できない本当の異常だった。"
+    }
+  ],
+  "check_points": [
+    "「そろっていない」から「説明のつかない例外」の意味が出せるか",
+    "deviation(ずれの大きさ)とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(科学・統計)に出る。an anomaly=an exception / something unusual の言いかえ、形容詞 anomalous が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5268
+    }
+  ]
+}

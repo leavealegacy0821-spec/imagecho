@@ -1,0 +1,94 @@
+{
+  "word": "analogy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈnælədʒi/",
+  "core_image": {
+    "text": "見た目はちがっても、仕組みが同じだと重ねて説明すること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"55\" cy=\"90\" r=\"20\"/><circle cx=\"95\" cy=\"62\" r=\"6\"/><path d=\"M86 56 Q60 40 40 66\"/><rect x=\"150\" y=\"72\" width=\"36\" height=\"36\"/><rect x=\"198\" y=\"56\" width=\"12\" height=\"12\"/><path d=\"M200 54 Q172 38 150 64\"/><line x1=\"108\" y1=\"92\" x2=\"140\" y2=\"92\" stroke-dasharray=\"5 5\"/><polyline points=\"133,88.2 140,92 133,95.8\"/></g><text x=\"120\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕組みが同じ</text><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たとえ</text></svg>"
+  },
+  "etymology": "ギリシャ語 ana-(〜に沿って)+ logos(比・ことわり)→ 比が等しいこと → AとBの関係が同じだと重ねる類推・たとえ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a comparison between two things that have similar features, often used to help explain a principle or idea."
+    }
+  ],
+  "cautions": [
+    "draw / make an analogy between A and B=AとBをたとえて比べる。by analogy=類推によって",
+    "見た目が似ていることではなく、「関係・仕組みが同じ」ことを使って説明するのが中心(the heart and a pump)",
+    "形容詞 analogous to A=Aに類似した(仕組みが)",
+    "analogy=仕組みが同じだと重ねて説明するたとえ/metaphor=「〜は…だ」と言いきる隠喩/resemblance=見た目・性質が似ていること/similarity=似ている点"
+  ],
+  "patterns": [
+    {
+      "form": "draw / make an analogy between A and B",
+      "meaning": "AとBをたとえて比べる"
+    },
+    {
+      "form": "an analogy with A",
+      "meaning": "Aとのたとえ"
+    },
+    {
+      "form": "by analogy",
+      "meaning": "類推によって"
+    },
+    {
+      "form": "a false analogy",
+      "meaning": "誤ったたとえ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "draw",
+      "en": "The teacher drew an analogy between the heart and a pump.",
+      "ja": "先生は心臓をポンプにたとえて説明した。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "He explained the internet by analogy with a road system.",
+      "ja": "彼はインターネットを道路網になぞらえて説明した。"
+    },
+    {
+      "source": "original",
+      "label": "by analogy",
+      "en": "By analogy, we can predict how the other planets formed.",
+      "ja": "類推によって、ほかの惑星がどうできたかを予測できる。"
+    },
+    {
+      "source": "original",
+      "label": "false",
+      "en": "Comparing a country to a family is a false analogy.",
+      "ja": "国を家族にたとえるのは誤ったたとえだ。"
+    },
+    {
+      "source": "original",
+      "label": "useful",
+      "en": "A good analogy can make a difficult idea easy to understand.",
+      "ja": "よいたとえは、難しい考えをわかりやすくしてくれる。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "The two machines bear no resemblance, but there is an analogy in how they work.",
+      "ja": "その2つの機械は見た目は全く似ていないが、動く仕組みには類似がある。"
+    }
+  ],
+  "check_points": [
+    "draw an analogy between A and B の形が言えるか",
+    "resemblance とのちがい(見た目でなく仕組み)が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "評論文に多い(筆者がたとえで説明する箇所)。draw an analogy、by analogy、analogous to A が問われ、内容一致で「何を何にたとえたか」が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5275
+    }
+  ]
+}

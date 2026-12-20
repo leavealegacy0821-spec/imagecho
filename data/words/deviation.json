@@ -1,0 +1,93 @@
+{
+  "word": "deviation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌdiːviˈeɪʃən/",
+  "core_image": {
+    "text": "決められた道筋から、どれだけ横にそれたか",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"110\" x2=\"220\" y2=\"110\"/><line x1=\"20\" y1=\"110\" x2=\"200\" y2=\"50\"/><polyline points=\"192.1,48.6 200,50 194.6,55.9\"/><line x1=\"215\" y1=\"106\" x2=\"215\" y2=\"56\" stroke-dasharray=\"5 5\"/><polyline points=\"211.2,63 215,56 218.8,63\"/></g><text x=\"110\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">基準</text><text x=\"90\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ずれ</text></svg>"
+  },
+  "etymology": "ラテン語 de-(離れて)+ via(道)→ 道から外れること(動詞 deviate)→ 基準・規則・予定からのずれ・逸脱",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a difference from what is expected or acceptable; the amount by which something is different from a standard."
+    }
+  ],
+  "cautions": [
+    "動詞は deviate from A(Aからそれる)。deviation from A の from を落とさない",
+    "「ずれの大きさ」を量として言える(a small deviation / standard deviation=標準偏差)",
+    "deviation=基準からどれだけずれたか(量)/aberration=ふだんから一時的にそれた異常/anomaly=規則に合わない例外そのもの/departure=今までのやり方から離れること"
+  ],
+  "patterns": [
+    {
+      "form": "deviation from A",
+      "meaning": "Aからのずれ・逸脱"
+    },
+    {
+      "form": "deviate from A",
+      "meaning": "Aからそれる(動詞)"
+    },
+    {
+      "form": "without deviation",
+      "meaning": "少しもそれずに"
+    },
+    {
+      "form": "standard deviation",
+      "meaning": "標準偏差"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "from",
+      "en": "Any deviation from the plan must be reported to the manager.",
+      "ja": "計画から外れることがあれば、どんなことでも責任者に報告しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The pilot had to deviate from the usual route because of the storm.",
+      "ja": "嵐のため、パイロットはいつもの航路からそれなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "量",
+      "en": "The machine works with a deviation of less than one millimeter.",
+      "ja": "その機械は1ミリ未満の誤差で動く。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "In that society, any deviation from tradition was criticized.",
+      "ja": "その社会では、伝統から少しでも外れると批判された。"
+    },
+    {
+      "source": "original",
+      "label": "without",
+      "en": "She followed the recipe without deviation.",
+      "ja": "彼女は少しも変えずにレシピどおりに作った。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "The standard deviation shows how widely the scores are spread.",
+      "ja": "標準偏差は、点数がどれくらい散らばっているかを示す。"
+    }
+  ],
+  "check_points": [
+    "de-+via(道)から「道筋からのずれ」が出せるか",
+    "deviate from A の from を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文(社会・科学)に出る。deviate from A=depart from A の言いかえ、standard deviation(グラフ問題)が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5270
+    }
+  ]
+}
