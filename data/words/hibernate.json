@@ -1,0 +1,89 @@
+{
+  "word": "hibernate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈhaɪbərneɪt/",
+  "core_image": {
+    "text": "寒い冬のあいだ、こもってずっと眠る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30 140 Q120 10 210 140\"/><ellipse cx=\"124\" cy=\"126\" rx=\"30\" ry=\"13\"/><circle cx=\"92\" cy=\"122\" r=\"8\"/><line x1=\"20\" y1=\"30\" x2=\"30\" y2=\"30\"/><line x1=\"25\" y1=\"25\" x2=\"25\" y2=\"35\"/><line x1=\"210\" y1=\"30\" x2=\"220\" y2=\"30\"/><line x1=\"215\" y1=\"25\" x2=\"215\" y2=\"35\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">冬のあいだ眠る</text></svg>"
+  },
+  "etymology": "ラテン語 hibernare(冬を過ごす)< hibernus(冬の)→ 冬を越す → 動物が冬眠する →(人・活動が)冬ごもりする・休止する・(パソコンが)休止状態になる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of an animal) to spend the winter in a state like deep sleep; (of a person or activity) to stay inactive for a period."
+    }
+  ],
+  "cautions": [
+    "クマ・カエルなど動物が「冬眠する」が中心。名詞 hibernation(冬眠:go into hibernation=冬眠に入る)",
+    "比喩で「(人が)家にこもる・活動を休む」、パソコンの「休止状態」にも",
+    "hibernate=冬のあいだ眠る/dormant=(火山・種などが)今は眠って活動していない状態(形容詞)/sleep=眠る(広い)"
+  ],
+  "patterns": [
+    {
+      "form": "hibernate for the winter",
+      "meaning": "冬のあいだ冬眠する"
+    },
+    {
+      "form": "go into hibernation",
+      "meaning": "冬眠に入る"
+    },
+    {
+      "form": "come out of hibernation",
+      "meaning": "冬眠から覚める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "冬眠",
+      "en": "Bears hibernate in caves during the winter.",
+      "ja": "クマは冬のあいだほら穴で冬眠する。"
+    },
+    {
+      "source": "original",
+      "label": "仕組み",
+      "en": "Animals that hibernate slow their heartbeat to save energy.",
+      "ja": "冬眠する動物はエネルギーを節約するために心拍を遅くする。"
+    },
+    {
+      "source": "original",
+      "label": "冬眠に入る",
+      "en": "Frogs go into hibernation when the temperature drops.",
+      "ja": "気温が下がるとカエルは冬眠に入る。"
+    },
+    {
+      "source": "original",
+      "label": "覚める",
+      "en": "In spring, the squirrels come out of hibernation.",
+      "ja": "春になると、リスは冬眠から覚める。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "I tend to hibernate at home when it snows.",
+      "ja": "雪が降ると、私は家にこもりがちだ。"
+    },
+    {
+      "source": "original",
+      "label": "パソコン",
+      "en": "Close the lid, and the computer will hibernate.",
+      "ja": "ふたを閉じると、パソコンは休止状態になる。"
+    }
+  ],
+  "check_points": [
+    "hibernus(冬の)から「冬眠する」が出せるか",
+    "dormant とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "動物・生物の長文で hibernate / hibernation が出る。言いかえ(=sleep through the winter)にも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5335
+    }
+  ]
+}
