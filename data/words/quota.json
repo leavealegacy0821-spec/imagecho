@@ -1,0 +1,94 @@
+{
+  "word": "quota",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkwoʊtə/",
+  "core_image": {
+    "text": "全体から「あなたの分はここまで」と切り分けた決まった量",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"50\" width=\"180\" height=\"60\"/><line x1=\"90\" y1=\"50\" x2=\"90\" y2=\"110\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"110\"/><line x1=\"60\" y1=\"120\" x2=\"60\" y2=\"146\"/><polyline points=\"63.8,139 60,146 56.2,139\"/></g><text x=\"60\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あなたの分</text><text x=\"150\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全体</text></svg>"
+  },
+  "etymology": "ラテン語 quota pars(どれだけの部分か。quote・quantity と同じ根)→ 割り当てられた分 → 割当量・ノルマ・定員・(輸入などの)制限枠",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a fixed amount or number that is officially allowed or expected, such as goods, people or work."
+    }
+  ],
+  "cautions": [
+    "quota=上から決められた「割当量・ノルマ・定員・枠」",
+    "a quota on A=Aの制限枠(import quotas=輸入割当)/meet / fill a quota=ノルマを果たす",
+    "share=分け合った取り分(自然な分け前)/quota=上から数で決められた枠",
+    "日本語の「ノルマ」にあたるのは quota(norm ではない)"
+  ],
+  "patterns": [
+    {
+      "form": "a quota on A",
+      "meaning": "Aに対する割当・制限枠"
+    },
+    {
+      "form": "meet / fill a quota",
+      "meaning": "ノルマを果たす"
+    },
+    {
+      "form": "import quotas",
+      "meaning": "輸入割当"
+    },
+    {
+      "form": "a quota system",
+      "meaning": "割当制"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ノルマ",
+      "en": "Each salesperson has a monthly sales quota.",
+      "ja": "販売員はそれぞれ月ごとの売上ノルマがある。"
+    },
+    {
+      "source": "original",
+      "label": "果たす",
+      "en": "He worked overtime to meet his quota.",
+      "ja": "彼はノルマを果たすために残業した。"
+    },
+    {
+      "source": "original",
+      "label": "輸入",
+      "en": "The government set a quota on rice imports.",
+      "ja": "政府は米の輸入に割当枠を設けた。"
+    },
+    {
+      "source": "original",
+      "label": "漁業",
+      "en": "Fishing quotas help protect fish stocks.",
+      "ja": "漁獲割当は魚の資源を守るのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "定員",
+      "en": "Some countries use quotas to increase the number of women in parliament.",
+      "ja": "議会の女性の数を増やすために割当制を使う国もある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Everyone got a fair share of the profit, but the quota was set by the boss.",
+      "ja": "誰もが利益の公平な分け前を得たが、ノルマは上司が決めた。"
+    }
+  ],
+  "check_points": [
+    "meet a quota の意味が言えるか",
+    "share とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・社会の長文で import quotas、quota system。「ノルマ」の英語として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5497
+    }
+  ]
+}

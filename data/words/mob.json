@@ -1,0 +1,99 @@
+{
+  "word": "mob",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/mɑb/",
+  "core_image": {
+    "text": "興奮してわっと押し寄せる、まとまりのない群衆",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"80\" r=\"8\"/><circle cx=\"62\" cy=\"72\" r=\"8\"/><circle cx=\"84\" cy=\"82\" r=\"8\"/><circle cx=\"54\" cy=\"98\" r=\"8\"/><circle cx=\"76\" cy=\"102\" r=\"8\"/><circle cx=\"98\" cy=\"96\" r=\"8\"/><path d=\"M30 140 L36 112 L110 110 L114 140\"/><line x1=\"120\" y1=\"100\" x2=\"170\" y2=\"100\"/><polyline points=\"163,96.2 170,100 163,103.8\"/><line x1=\"120\" y1=\"120\" x2=\"170\" y2=\"120\"/><polyline points=\"163,116.2 170,120 163,123.8\"/><rect x=\"186\" y=\"70\" width=\"30\" height=\"70\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わっと押し寄せる</text><text x=\"200\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ドア</text></svg>"
+  },
+  "etymology": "ラテン語 mobile vulgus(動きやすい群衆)の短縮 → すぐに動く・あおられる群衆 → 暴徒・群衆 → 動詞 mob=わっと取り囲む",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large, noisy crowd, especially one that is angry or violent; (the Mob) organized crime."
+    },
+    {
+      "pos": "動詞",
+      "text": "to crowd around someone in an excited or angry way."
+    }
+  ],
+  "cautions": [
+    "mob=怒って暴れる・興奮している群衆(悪いイメージ)。ふつうの群衆は crowd",
+    "be mobbed=(有名人などが)わっと取り囲まれる(受け身で出る)",
+    "gang=ふだんからの固定メンバー/mob=その場で集まって興奮した群れ",
+    "mobile(動ける)と同じ根:すぐに動き出す群衆"
+  ],
+  "patterns": [
+    {
+      "form": "an angry mob",
+      "meaning": "怒った群衆"
+    },
+    {
+      "form": "mob violence",
+      "meaning": "群衆の暴力"
+    },
+    {
+      "form": "be mobbed by A",
+      "meaning": "Aにわっと取り囲まれる"
+    },
+    {
+      "form": "mob mentality",
+      "meaning": "群集心理"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "暴徒",
+      "en": "An angry mob gathered outside the city hall.",
+      "ja": "怒った群衆が市役所の外に集まった。"
+    },
+    {
+      "source": "original",
+      "label": "暴力",
+      "en": "The police tried to control the mob.",
+      "ja": "警察は暴徒を抑えようとした。"
+    },
+    {
+      "source": "original",
+      "label": "取り囲む",
+      "en": "The singer was mobbed by fans at the airport.",
+      "ja": "その歌手は空港でファンにわっと取り囲まれた。"
+    },
+    {
+      "source": "original",
+      "label": "群集心理",
+      "en": "Mob mentality can make ordinary people act violently.",
+      "ja": "群集心理はふつうの人を暴力的にさせることがある。"
+    },
+    {
+      "source": "original",
+      "label": "殺到",
+      "en": "Shoppers mobbed the store on the first day of the sale.",
+      "ja": "セール初日、買い物客が店に殺到した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A crowd watched the parade, but it turned into a mob after the game.",
+      "ja": "群衆はパレードを見ていたが、試合のあと暴徒と化した。"
+    }
+  ],
+  "check_points": [
+    "crowd とのちがいが言えるか",
+    "be mobbed の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・歴史の長文で an angry mob、mob mentality。受け身 be mobbed by も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5489
+    }
+  ]
+}

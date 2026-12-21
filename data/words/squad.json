@@ -1,0 +1,94 @@
+{
+  "word": "squad",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/skwɑd/",
+  "core_image": {
+    "text": "1つの任務のために選ばれた、少人数の実働部隊",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><circle cx=\"140\" cy=\"52\" r=\"10\"/><line x1=\"140\" y1=\"62\" x2=\"140\" y2=\"106\"/><line x1=\"140\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"140\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"80\" x2=\"210\" y2=\"80\"/><polyline points=\"203,76.2 210,80 203,83.8\"/><line x1=\"60\" y1=\"80\" x2=\"140\" y2=\"80\"/></g><text x=\"100\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">選ばれた少人数</text><text x=\"190\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">任務へ</text></svg>"
+  },
+  "etymology": "ラテン語 quadra(四角)→ 四角い隊形を組む小隊 → 軍・警察の少人数の部隊 → (スポーツの)選手団・代表チーム",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small group of soldiers or police officers with a particular task; a group of players from which a team is chosen."
+    }
+  ],
+  "cautions": [
+    "squad=特定の任務を持つ少人数の部隊(a bomb squad=爆発物処理班、a rescue squad=救助隊)",
+    "スポーツでは試合に出る候補全員の「選手団・代表メンバー」(team より広い)",
+    "crew=乗り物や現場を動かす技術チーム/squad=任務のために選ばれた部隊",
+    "square(四角)と同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "a bomb squad",
+      "meaning": "爆発物処理班"
+    },
+    {
+      "form": "a rescue squad",
+      "meaning": "救助隊"
+    },
+    {
+      "form": "the national squad",
+      "meaning": "代表チーム(選手団)"
+    },
+    {
+      "form": "a squad of A",
+      "meaning": "Aの一隊"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "警察",
+      "en": "The bomb squad was called to the station.",
+      "ja": "爆発物処理班が駅に呼ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "救助",
+      "en": "A rescue squad searched the mountain all night.",
+      "ja": "救助隊が一晩中山を捜索した。"
+    },
+    {
+      "source": "original",
+      "label": "軍",
+      "en": "A squad of soldiers guarded the bridge.",
+      "ja": "兵士の一隊が橋を守った。"
+    },
+    {
+      "source": "original",
+      "label": "選手団",
+      "en": "He was named in the national squad for the World Cup.",
+      "ja": "彼はワールドカップの代表メンバーに選ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "チーム",
+      "en": "The coach picked eleven players from the squad.",
+      "ja": "監督は選手団から11人を選んだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The film crew stayed outside while the police squad went in.",
+      "ja": "撮影班は外に残り、警察の部隊が中に入った。"
+    }
+  ],
+  "check_points": [
+    "a bomb squad の意味が言えるか",
+    "team とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・スポーツの長文で出る。rescue squad、national squad の形で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5492
+    }
+  ]
+}

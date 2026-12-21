@@ -1,0 +1,99 @@
+{
+  "word": "crew",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/kruː/",
+  "core_image": {
+    "text": "1つの船や仕事に乗りこみ、持ち場を分けて動かすチーム",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30 110 L210 110 L190 136 L50 136 Z\"/><line x1=\"120\" y1=\"110\" x2=\"120\" y2=\"30\"/><polygon points=\"124,34 124,90 176,90\"/><circle cx=\"70\" cy=\"90\" r=\"8\"/><line x1=\"70\" y1=\"98\" x2=\"70\" y2=\"110\"/><circle cx=\"190\" cy=\"90\" r=\"8\"/><line x1=\"190\" y1=\"98\" x2=\"190\" y2=\"110\"/></g><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乗組員</text><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">持ち場</text></svg>"
+  },
+  "etymology": "もとは「増えた兵・援軍」(recruit と同じ根)→ 加わった人たち → 船・飛行機の乗組員 → (撮影・作業の)チーム",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "all the people working on a ship, plane, etc.; a group of people with special skills working together."
+    },
+    {
+      "pos": "動詞",
+      "text": "to work as a member of a crew."
+    }
+  ],
+  "cautions": [
+    "crew=乗組員全体(集合名詞)。1人なら a crew member",
+    "the crew は「全員」を指すので複数扱いも多い(The crew were ...)",
+    "passengers=乗客/crew=乗務員・乗組員(対比でよく出る)",
+    "team=競技・仕事の一般的なチーム/crew=乗り物や現場を動かす技術を持ったチーム"
+  ],
+  "patterns": [
+    {
+      "form": "the crew of A",
+      "meaning": "Aの乗組員"
+    },
+    {
+      "form": "a crew member",
+      "meaning": "乗組員1人"
+    },
+    {
+      "form": "cabin crew",
+      "meaning": "客室乗務員"
+    },
+    {
+      "form": "a film crew",
+      "meaning": "撮影班"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "乗組員",
+      "en": "The plane had 120 passengers and eight crew members.",
+      "ja": "その飛行機には乗客120人と乗員8人が乗っていた。"
+    },
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The captain and crew were rescued from the sinking ship.",
+      "ja": "船長と乗組員は沈む船から救助された。"
+    },
+    {
+      "source": "original",
+      "label": "客室乗務員",
+      "en": "The cabin crew served drinks after takeoff.",
+      "ja": "客室乗務員は離陸後に飲み物を出した。"
+    },
+    {
+      "source": "original",
+      "label": "撮影班",
+      "en": "A film crew came to our town to shoot a drama.",
+      "ja": "撮影班がドラマを撮りに町へ来た。"
+    },
+    {
+      "source": "original",
+      "label": "作業班",
+      "en": "A road crew was fixing the traffic lights.",
+      "ja": "道路作業班が信号機を直していた。"
+    },
+    {
+      "source": "original",
+      "label": "複数扱い",
+      "en": "The crew were all very friendly.",
+      "ja": "乗組員はみなとても親切だった。"
+    }
+  ],
+  "check_points": [
+    "passengers とのちがいが言えるか",
+    "1人を言うとき crew member と言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "旅行・事故の長文で passengers and crew の形。集合名詞の扱いも問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5491
+    }
+  ]
+}

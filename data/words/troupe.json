@@ -1,0 +1,94 @@
+{
+  "word": "troupe",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/truːp/",
+  "core_image": {
+    "text": "各地を回って芸を見せる、芸人の一座",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"110\" width=\"160\" height=\"30\"/><circle cx=\"90\" cy=\"22\" r=\"10\"/><line x1=\"90\" y1=\"32\" x2=\"90\" y2=\"76\"/><line x1=\"90\" y1=\"76\" x2=\"80\" y2=\"110\"/><line x1=\"90\" y1=\"76\" x2=\"100\" y2=\"110\"/><circle cx=\"150\" cy=\"22\" r=\"10\"/><line x1=\"150\" y1=\"32\" x2=\"150\" y2=\"76\"/><line x1=\"150\" y1=\"76\" x2=\"140\" y2=\"110\"/><line x1=\"150\" y1=\"76\" x2=\"160\" y2=\"110\"/><line x1=\"90\" y1=\"40\" x2=\"76\" y2=\"24\"/><line x1=\"150\" y1=\"40\" x2=\"164\" y2=\"24\"/></g><text x=\"40\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一座</text><text x=\"205\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">芸を見せる</text></svg>"
+  },
+  "etymology": "troop(兵の一隊)と同じ根のフランス語 → 一団 → 役者・踊り手・曲芸師などの一座",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of actors, singers, dancers or circus performers who work and travel together."
+    }
+  ],
+  "cautions": [
+    "troupe=芸を見せる人たちの一座・劇団(a theater troupe、a dance troupe)",
+    "troop(兵の部隊、troops=軍隊)と発音が同じでつづりが違う(つづり問題に注意)",
+    "band=音楽をする楽団/troupe=劇・踊り・曲芸などを見せる一座",
+    "一座の1人は trouper(a real trouper=へこたれない人)"
+  ],
+  "patterns": [
+    {
+      "form": "a theater troupe",
+      "meaning": "劇団"
+    },
+    {
+      "form": "a dance troupe",
+      "meaning": "舞踊団"
+    },
+    {
+      "form": "a circus troupe",
+      "meaning": "サーカス団"
+    },
+    {
+      "form": "a touring troupe",
+      "meaning": "巡業する一座"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "劇団",
+      "en": "She joined a small theater troupe after college.",
+      "ja": "彼女は大学のあと小さな劇団に入った。"
+    },
+    {
+      "source": "original",
+      "label": "舞踊団",
+      "en": "A dance troupe from Bali performed at the festival.",
+      "ja": "バリの舞踊団が祭りで踊りを披露した。"
+    },
+    {
+      "source": "original",
+      "label": "巡業",
+      "en": "The troupe traveled from village to village.",
+      "ja": "その一座は村から村へと回った。"
+    },
+    {
+      "source": "original",
+      "label": "サーカス",
+      "en": "The circus troupe included acrobats and clowns.",
+      "ja": "そのサーカス団には曲芸師やピエロがいた。"
+    },
+    {
+      "source": "original",
+      "label": "つづり",
+      "en": "The troupe performed for the troops overseas.",
+      "ja": "その一座は海外の部隊の兵士のために公演した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The band played music while the troupe danced.",
+      "ja": "楽団が音楽を演奏し、一座が踊った。"
+    }
+  ],
+  "check_points": [
+    "troop とのつづりのちがいが言えるか",
+    "band とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文化・芸術の長文で theater troupe。troop との混同に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5493
+    }
+  ]
+}
