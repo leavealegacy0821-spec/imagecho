@@ -1,0 +1,89 @@
+{
+  "word": "logjam",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlɔːɡdʒæm/",
+  "core_image": {
+    "text": "川を流れる丸太がつかえて、流れがせき止められる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 70 Q60 60 120 70 Q180 80 230 70\"/><path d=\"M10 130 Q60 120 120 130 Q180 140 230 130\"/><rect x=\"110\" y=\"80\" width=\"40\" height=\"10\"/><rect x=\"120\" y=\"94\" width=\"40\" height=\"10\"/><rect x=\"104\" y=\"108\" width=\"40\" height=\"10\"/><rect x=\"118\" y=\"114\" width=\"36\" height=\"10\"/><line x1=\"20\" y1=\"100\" x2=\"90\" y2=\"100\"/><polyline points=\"83,96.2 90,100 83,103.8\"/></g><text x=\"52\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">流れ</text><text x=\"196\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">つかえる</text></svg>"
+  },
+  "etymology": "log(丸太)+ jam(ぎゅうぎゅうに詰まる)→ 川を流して運ぶ丸太がつかえて流れが止まる → 仕事・交渉などがたまって進まない状態",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a situation in which progress is blocked, often because too many things are waiting to be dealt with."
+    }
+  ],
+  "cautions": [
+    "logjam=つかえて「後ろにどんどんたまる」イメージ。仕事・訴訟・法案などがたまって処理できない状態",
+    "break the logjam=停滞を打開する・つかえを取る(よく使う形)",
+    "bottleneck=一か所が細くて流れが遅くなる部分/logjam=つかえて流れが止まり、たまっている状態"
+  ],
+  "patterns": [
+    {
+      "form": "break the logjam",
+      "meaning": "停滞を打開する"
+    },
+    {
+      "form": "a logjam of cases / orders",
+      "meaning": "たまった事件・注文の山"
+    },
+    {
+      "form": "clear the logjam",
+      "meaning": "たまったものを片づける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The new agreement could break the logjam in the talks.",
+      "ja": "新しい合意が交渉の停滞を打開するかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "たまる",
+      "en": "There is a logjam of cases waiting to be heard in court.",
+      "ja": "法廷では審理を待つ事件がたまっている。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "We hired more staff to clear the logjam of orders.",
+      "ja": "たまった注文を片づけるために、職員を増やした。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "A logjam in parliament delayed dozens of bills.",
+      "ja": "議会の停滞で数十の法案が遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "もとの意味",
+      "en": "Workers used poles to free the logjam on the river.",
+      "ja": "作業員たちは棒を使って、川につかえた丸太をほどいた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "It was not a small bottleneck but a complete logjam.",
+      "ja": "それは小さな流れの悪い所ではなく、完全なつかえだった。"
+    }
+  ],
+  "check_points": [
+    "break the logjam が読めるか",
+    "bottleneck とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で break the logjam(打開する)の形が出る。丸太の絵で覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5463
+    }
+  ]
+}

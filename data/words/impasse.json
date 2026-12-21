@@ -1,0 +1,93 @@
+{
+  "word": "impasse",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɪmpæs/",
+  "core_image": {
+    "text": "行き止まりの道で、もう先へ通れない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><rect x=\"160\" y=\"60\" width=\"24\" height=\"80\"/><line x1=\"160\" y1=\"80\" x2=\"184\" y2=\"80\"/><line x1=\"160\" y1=\"100\" x2=\"184\" y2=\"100\"/><line x1=\"160\" y1=\"120\" x2=\"184\" y2=\"120\"/><line x1=\"104\" y1=\"90\" x2=\"150\" y2=\"90\"/><polyline points=\"143,86.2 150,90 143,93.8\"/></g><text x=\"40\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通れない</text><text x=\"212\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">壁</text></svg>"
+  },
+  "etymology": "im(〜でない)+ passe(通れる。pass と同じ)→ 通り抜けられない道 → 行き止まり → (交渉・議論が)先へ進めない状態=行き詰まり",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a situation in which no progress is possible, especially because the people involved cannot agree."
+    }
+  ],
+  "cautions": [
+    "impasse=話し合いが「先へ進む道がない」状態。数えられる名詞で a / an をつける:reach an impasse",
+    "動詞は reach / come to / be at:reach an impasse=行き詰まる/break the impasse=打開する",
+    "deadlock=双方がゆずらずがっちり動かない/impasse=道がふさがって先がない(原因は意見の不一致が多いが、方法が見つからない場合も)"
+  ],
+  "patterns": [
+    {
+      "form": "reach an impasse",
+      "meaning": "行き詰まる"
+    },
+    {
+      "form": "be at an impasse",
+      "meaning": "行き詰まっている"
+    },
+    {
+      "form": "break / resolve the impasse",
+      "meaning": "行き詰まりを打開する"
+    },
+    {
+      "form": "a political impasse",
+      "meaning": "政治的な行き詰まり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The peace talks have reached an impasse.",
+      "ja": "和平交渉は行き詰まった。"
+    },
+    {
+      "source": "original",
+      "label": "be at",
+      "en": "The two sides are at an impasse over the budget.",
+      "ja": "両者は予算をめぐって行き詰まっている。"
+    },
+    {
+      "source": "original",
+      "label": "打開",
+      "en": "A new proposal finally broke the impasse.",
+      "ja": "新しい提案がついに行き詰まりを打開した。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The country has been in a political impasse for months.",
+      "ja": "その国は何か月も政治的な行き詰まりにある。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The research came to an impasse because of a lack of data.",
+      "ja": "データが足りなかったため、研究は行き詰まった。"
+    },
+    {
+      "source": "original",
+      "label": "抜け出す",
+      "en": "Both leaders searched for a way out of the impasse.",
+      "ja": "両首脳は行き詰まりから抜け出す方法を探した。"
+    }
+  ],
+  "check_points": [
+    "reach an impasse(行き詰まる)が読めるか",
+    "pass(通る)とのつながりがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で交渉・議論の「行き詰まり」として出る。deadlock / stalemate との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5458
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "deadlock",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈdedlɑːk/",
+  "core_image": {
+    "text": "両側ががっちり組み合って、どちらも動けない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"118\" y2=\"70\"/><line x1=\"170\" y1=\"74\" x2=\"122\" y2=\"70\"/><line x1=\"30\" y1=\"40\" x2=\"60\" y2=\"40\"/><polyline points=\"53,36.2 60,40 53,43.8\"/><line x1=\"210\" y1=\"40\" x2=\"180\" y2=\"40\"/><polyline points=\"187,43.8 180,40 187,36.2\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ゆずらない</text></svg>"
+  },
+  "etymology": "dead(死んだ=動かない)+ lock(錠・がっちりかみ合う)→ かみ合ったまま動かなくなる → 双方がゆずらず、まったく進まない状態=こう着",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a situation in which two people or groups cannot agree and neither side is willing to change."
+    },
+    {
+      "pos": "動詞",
+      "text": "(usually passive) to be unable to agree or make progress."
+    }
+  ],
+  "cautions": [
+    "deadlock=「2つの側」がおたがいにゆずらないのがポイント(交渉・選挙・裁判の陪審など)",
+    "break the deadlock=こう着を破る/end in deadlock=物別れに終わる(数えない使い方も多い)",
+    "動詞は受け身が中心:be deadlocked=こう着状態にある",
+    "stalemate=どちらも勝てない引き分け/deadlock=ゆずらず動かない/impasse=道がなくて進めない"
+  ],
+  "patterns": [
+    {
+      "form": "break the deadlock",
+      "meaning": "こう着を破る"
+    },
+    {
+      "form": "end in deadlock",
+      "meaning": "物別れに終わる"
+    },
+    {
+      "form": "be deadlocked (over A)",
+      "meaning": "(Aをめぐって)こう着している"
+    },
+    {
+      "form": "a deadlock between A and B",
+      "meaning": "AとBのこう着"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The negotiations ended in deadlock.",
+      "ja": "交渉は物別れに終わった。"
+    },
+    {
+      "source": "original",
+      "label": "破る",
+      "en": "A compromise was needed to break the deadlock.",
+      "ja": "こう着を破るには妥協が必要だった。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The jury was deadlocked and could not reach a verdict.",
+      "ja": "陪審員の意見は割れたままで、評決に達しなかった。"
+    },
+    {
+      "source": "original",
+      "label": "over",
+      "en": "The committee is deadlocked over the new rules.",
+      "ja": "委員会は新しい規則をめぐってこう着している。"
+    },
+    {
+      "source": "original",
+      "label": "between",
+      "en": "There is a deadlock between management and the union.",
+      "ja": "経営側と労働組合の間でこう着状態が続いている。"
+    },
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "The vote was a deadlock, with each side winning 50 seats.",
+      "ja": "票は双方が50議席ずつで、こう着した。"
+    }
+  ],
+  "check_points": [
+    "break the deadlock が読めるか",
+    "be deadlocked(受け身)が使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文の交渉・政治の話で出る。impasse / stalemate との言いかえが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5459
+    }
+  ]
+}

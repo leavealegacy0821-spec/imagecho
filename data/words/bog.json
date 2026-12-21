@@ -1,0 +1,98 @@
+{
+  "word": "bog",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/bɑːɡ/",
+  "core_image": {
+    "text": "足が沈んで、前へ進めなくなる湿地",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><path d=\"M110 140 L110 124 Q140 118 165 124 Q192 130 220 124 L220 140\"/><line x1=\"130\" y1=\"124\" x2=\"126\" y2=\"104\"/><line x1=\"150\" y1=\"124\" x2=\"152\" y2=\"100\"/><line x1=\"190\" y1=\"124\" x2=\"194\" y2=\"104\"/><line x1=\"86\" y1=\"96\" x2=\"116\" y2=\"96\"/><polyline points=\"109,92.2 116,96 109,99.8\"/><line x1=\"96\" y1=\"86\" x2=\"108\" y2=\"106\"/></g><text x=\"160\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">湿地</text><text x=\"30\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">進めない</text></svg>"
+  },
+  "etymology": "アイルランド・スコットランドの語 bogach(湿地)から → 足が沈む湿地 → 動詞 bog down:湿地にはまって進めない → (仕事・話し合いが)行き詰まる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area of wet, soft ground that is difficult to walk on."
+    },
+    {
+      "pos": "動詞",
+      "text": "(bog down, often passive) to make something slow down so that no progress is made."
+    }
+  ],
+  "cautions": [
+    "入試では句動詞 bog down が中心:be / get bogged down in A=Aにとらわれて進まなくなる(g を重ねる)",
+    "get bogged down in details=細かいことにとらわれて先へ進まない(よく出る)",
+    "mire=はまって抜け出せない(悪い状況)/bog down=遅くなって前へ進まない(ペースが落ちることに重心)"
+  ],
+  "patterns": [
+    {
+      "form": "be / get bogged down in A",
+      "meaning": "Aにとらわれて進まない"
+    },
+    {
+      "form": "bog A down",
+      "meaning": "Aを停滞させる"
+    },
+    {
+      "form": "get bogged down in details",
+      "meaning": "細かいことにとらわれる"
+    },
+    {
+      "form": "a peat bog",
+      "meaning": "泥炭の湿原"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "Don't get bogged down in the details.",
+      "ja": "細かいことにとらわれて先へ進めなくならないように。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "The project got bogged down in paperwork.",
+      "ja": "その計画は書類仕事にとらわれて進まなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The talks became bogged down over a minor point.",
+      "ja": "話し合いはささいな点で行き詰まった。"
+    },
+    {
+      "source": "original",
+      "label": "bog A down",
+      "en": "Too many rules can bog a company down.",
+      "ja": "規則が多すぎると会社の動きが鈍る。"
+    },
+    {
+      "source": "original",
+      "label": "もとの意味",
+      "en": "The truck was bogged down in the mud.",
+      "ja": "トラックは泥にはまって動けなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Rare plants grow in the peat bogs of Ireland.",
+      "ja": "アイルランドの泥炭の湿原には珍しい植物が育つ。"
+    }
+  ],
+  "check_points": [
+    "get bogged down in details が読めるか",
+    "bogged(g を重ねる)のつづりがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be / get bogged down in 〜(〜で行き詰まる)が長文・言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5467
+    }
+  ]
+}
