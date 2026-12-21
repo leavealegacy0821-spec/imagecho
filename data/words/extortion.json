@@ -1,0 +1,90 @@
+{
+  "word": "extortion",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪkˈstɔːrʃən/",
+  "core_image": {
+    "text": "おどして、相手からお金をねじり取ること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"52\" y2=\"54\"/><line x1=\"70\" y1=\"72\" x2=\"88\" y2=\"54\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"120\" y2=\"66\"/><line x1=\"170\" y1=\"72\" x2=\"190\" y2=\"96\"/><path d=\"M100 104 C110 94 124 114 136 104\"/><line x1=\"104\" y1=\"120\" x2=\"150\" y2=\"120\"/><polyline points=\"143,116.2 150,120 143,123.8\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">おどされる</text><text x=\"194\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しぼり取る</text></svg>"
+  },
+  "etymology": "ex-(外へ)+ ラテン語 torquere(ねじる)→ ねじって外へしぼり出す → 力やおどしでお金を無理に取り立てること → ゆすり・恐喝(torture=拷問、distort=ゆがめる と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of getting money or something else from someone by using force or threats."
+    }
+  ],
+  "cautions": [
+    "extortion=おどしてお金を出させる恐喝(暴力・権力をちらつかせる)",
+    "robbery=その場で力ずくで奪う/extortion=おどして相手に「払わせる」",
+    "blackmail=秘密をばらすとおどす恐喝(extortion の一種)",
+    "動詞 extort A from B=BからAをゆすり取る。形容詞 extortionate=(値段が)法外な"
+  ],
+  "patterns": [
+    {
+      "form": "extort A from B",
+      "meaning": "BからAをゆすり取る"
+    },
+    {
+      "form": "be charged with extortion",
+      "meaning": "恐喝罪で起訴される"
+    },
+    {
+      "form": "extortionate prices",
+      "meaning": "法外な値段"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "恐喝",
+      "en": "The gang made money through extortion.",
+      "ja": "その一味は恐喝で金を稼いでいた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "They tried to extort money from local shop owners.",
+      "ja": "彼らは地元の店主から金をゆすり取ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "起訴",
+      "en": "Two officials were charged with extortion.",
+      "ja": "役人2人が恐喝罪で起訴された。"
+    },
+    {
+      "source": "original",
+      "label": "自白",
+      "en": "He extorted a confession from the suspect.",
+      "ja": "彼は容疑者から無理やり自白を引き出した。"
+    },
+    {
+      "source": "original",
+      "label": "法外",
+      "en": "The hotel charged extortionate prices during the festival.",
+      "ja": "祭りの期間、そのホテルは法外な料金を取った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Robbery takes money on the spot; extortion makes the victim pay out of fear.",
+      "ja": "強盗はその場で金を奪い、恐喝は被害者に恐怖から金を払わせる。"
+    }
+  ],
+  "check_points": [
+    "robbery とのちがいが言えるか",
+    "extort A from B、extortionate が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "extort A from B の型、extortionate(法外な)が語彙問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5509
+    }
+  ]
+}

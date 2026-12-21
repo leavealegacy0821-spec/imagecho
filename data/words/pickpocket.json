@@ -1,0 +1,95 @@
+{
+  "word": "pickpocket",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈpɪkˌpɑːkɪt/",
+  "core_image": {
+    "text": "人のポケットから、気づかれずに抜き取る(人)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"72\" x2=\"62\" y2=\"94\"/><line x1=\"80\" y1=\"72\" x2=\"96\" y2=\"92\"/><rect x=\"86\" y=\"96\" width=\"16\" height=\"16\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"108\" y2=\"104\"/><line x1=\"170\" y1=\"72\" x2=\"188\" y2=\"94\"/><line x1=\"58\" y1=\"38\" x2=\"58\" y2=\"28\"/><line x1=\"66\" y1=\"36\" x2=\"72\" y2=\"28\"/></g><text x=\"40\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">気づかない</text><text x=\"196\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すり</text></svg>"
+  },
+  "etymology": "pick(つまみ取る)+ pocket(ポケット)→ 人のポケットから物をつまみ取る人 → すり(動詞で「すりをはたらく」)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who steals things from people's pockets or bags, especially in crowded places."
+    },
+    {
+      "pos": "動詞",
+      "text": "to steal something from someone's pocket or bag."
+    }
+  ],
+  "cautions": [
+    "pickpocket=ふつうは「すり(人)」。「すりの行為」は pickpocketing",
+    "have one's wallet stolen=財布をすられる(have O p.p. の被害の型が狙われる)",
+    "mugging=堂々と襲う/pickpocket=気づかれずに抜き取る",
+    "pick=指先でつまむ(pick one's pocket=〜のポケットからする)"
+  ],
+  "patterns": [
+    {
+      "form": "beware of pickpockets",
+      "meaning": "すりに注意"
+    },
+    {
+      "form": "pick A's pocket",
+      "meaning": "Aのポケットからする"
+    },
+    {
+      "form": "have one's wallet stolen",
+      "meaning": "財布を盗まれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "注意",
+      "en": "Beware of pickpockets on crowded trains.",
+      "ja": "混んだ電車ではすりに注意しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "被害",
+      "en": "A pickpocket took my wallet in the market.",
+      "ja": "市場ですりに財布を取られた。"
+    },
+    {
+      "source": "original",
+      "label": "pick pocket",
+      "en": "Someone picked my pocket while I was looking at the map.",
+      "ja": "地図を見ている間に誰かにポケットからすられた。"
+    },
+    {
+      "source": "original",
+      "label": "have p.p.",
+      "en": "I had my wallet stolen on the bus.",
+      "ja": "私はバスで財布を盗まれた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He was caught pickpocketing tourists.",
+      "ja": "彼は観光客からすりをしているところを捕まった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A mugger uses force; a pickpocket relies on not being noticed.",
+      "ja": "路上強盗は力を使うが、すりは気づかれないことに頼る。"
+    }
+  ],
+  "check_points": [
+    "have one's wallet stolen の型が言えるか",
+    "mugging とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "旅行の会話文・注意書きで Beware of pickpockets。have O stolen の語法と組みで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5513
+    }
+  ]
+}

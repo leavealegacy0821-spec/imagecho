@@ -1,0 +1,90 @@
+{
+  "word": "embezzlement",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪmˈbezlmənt/",
+  "core_image": {
+    "text": "預かったお金を、こっそり自分のものにすること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"90\" width=\"60\" height=\"50\"/><line x1=\"30\" y1=\"106\" x2=\"90\" y2=\"106\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"160\" y1=\"72\" x2=\"128\" y2=\"88\"/><line x1=\"160\" y1=\"72\" x2=\"182\" y2=\"92\"/><rect x=\"176\" y=\"88\" width=\"16\" height=\"14\"/><line x1=\"96\" y1=\"96\" x2=\"124\" y2=\"88\"/><polyline points=\"116.2,86.2 124,88 118.3,93.6\"/></g><text x=\"60\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">会社のお金</text><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自分のものに</text></svg>"
+  },
+  "etymology": "embezzle(預かった財産を使いこむ)+ -ment → 任されて手元にあるお金を、持ち主にだまって自分のものにすること → 横領・着服(外から盗むのではなく、内側の人がやる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of secretly taking money that you are responsible for, especially money that belongs to your employer."
+    }
+  ],
+  "cautions": [
+    "embezzlement=任されて預かっているお金の使いこみ(横領)。会社の経理担当・公務員など「内側の人」がやる",
+    "theft=手段を問わない盗み/embezzlement=信頼して預けられたお金を自分のものにする",
+    "動詞は embezzle(embezzle A from B=BからAを横領する)",
+    "fraud=うそでだまし取る詐欺/embezzlement=だまさなくても預かり物を着服する"
+  ],
+  "patterns": [
+    {
+      "form": "be accused of embezzlement",
+      "meaning": "横領の罪に問われる"
+    },
+    {
+      "form": "embezzle A from B",
+      "meaning": "BからAを横領する"
+    },
+    {
+      "form": "embezzlement of public funds",
+      "meaning": "公金の横領"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "横領",
+      "en": "The accountant was arrested for embezzlement.",
+      "ja": "その会計係は横領で逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He embezzled over a million dollars from the company.",
+      "ja": "彼は会社から100万ドル以上を横領した。"
+    },
+    {
+      "source": "original",
+      "label": "公金",
+      "en": "The mayor was accused of embezzlement of public funds.",
+      "ja": "市長は公金横領の罪に問われた。"
+    },
+    {
+      "source": "original",
+      "label": "発覚",
+      "en": "The embezzlement went unnoticed for years.",
+      "ja": "その横領は何年も気づかれなかった。"
+    },
+    {
+      "source": "original",
+      "label": "信頼",
+      "en": "Embezzlement is a betrayal of the trust placed in an employee.",
+      "ja": "横領は従業員に寄せられた信頼への裏切りだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "It was not fraud but embezzlement — she simply kept the money she was trusted with.",
+      "ja": "それは詐欺ではなく横領だった。彼女は預かったお金をそのまま自分のものにしたのだ。"
+    }
+  ],
+  "check_points": [
+    "theft・fraud とのちがい(預かった物かどうか)が言えるか",
+    "embezzle A from B の型が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・社会の長文で企業不祥事として出る。fraud との区別が語彙問題で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5508
+    }
+  ]
+}

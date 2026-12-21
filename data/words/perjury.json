@@ -1,0 +1,90 @@
+{
+  "word": "perjury",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpɝːdʒəri/",
+  "core_image": {
+    "text": "本当のことを話すと誓ったのに、うそを言うこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"90\" width=\"60\" height=\"50\"/><line x1=\"20\" y1=\"90\" x2=\"80\" y2=\"90\"/><circle cx=\"140\" cy=\"52\" r=\"10\"/><line x1=\"140\" y1=\"62\" x2=\"140\" y2=\"106\"/><line x1=\"140\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"140\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"140\" y1=\"72\" x2=\"116\" y2=\"50\"/><line x1=\"140\" y1=\"72\" x2=\"162\" y2=\"92\"/><path d=\"M160 54 L196 54 L196 74 L172 74 L164 82 L166 74 L160 74 Z\"/><line x1=\"174\" y1=\"60\" x2=\"186\" y2=\"68\"/><line x1=\"186\" y1=\"60\" x2=\"174\" y2=\"68\"/></g><text x=\"50\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法廷</text><text x=\"110\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">誓う</text></svg>"
+  },
+  "etymology": "per-(そむいて・越えて)+ ラテン語 jurare(誓う)→ 誓いにそむくこと → 法廷で宣誓したうえでうその証言をする罪 → 偽証(jury=陪審、justice と同じ「法・誓い」の根)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of telling a lie in a court of law after promising to tell the truth."
+    }
+  ],
+  "cautions": [
+    "perjury=宣誓したうえでのうその証言(偽証罪)。ふつうのうそ lie とはちがい「誓いを破る」点が核",
+    "commit perjury=偽証する(動詞的に使う型)",
+    "under oath=宣誓して(perjury とセットで出る)",
+    "fraud=うそで財産をだまし取る/perjury=法廷でうその証言をする"
+  ],
+  "patterns": [
+    {
+      "form": "commit perjury",
+      "meaning": "偽証する"
+    },
+    {
+      "form": "be charged with perjury",
+      "meaning": "偽証罪で起訴される"
+    },
+    {
+      "form": "under oath",
+      "meaning": "宣誓して"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "偽証",
+      "en": "The witness was accused of committing perjury.",
+      "ja": "その証人は偽証したと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "宣誓",
+      "en": "He lied under oath, which is perjury.",
+      "ja": "彼は宣誓したうえでうそをついた。それは偽証だ。"
+    },
+    {
+      "source": "original",
+      "label": "起訴",
+      "en": "The politician was charged with perjury.",
+      "ja": "その政治家は偽証罪で起訴された。"
+    },
+    {
+      "source": "original",
+      "label": "刑罰",
+      "en": "Perjury can lead to a prison sentence.",
+      "ja": "偽証は懲役刑になることがある。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "Perjury undermines the whole justice system.",
+      "ja": "偽証は司法制度全体を揺るがす。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A lie at home is not a crime, but a lie under oath is perjury.",
+      "ja": "家でのうそは罪ではないが、宣誓してのうそは偽証だ。"
+    }
+  ],
+  "check_points": [
+    "lie とのちがい(誓いを破る)が言えるか",
+    "under oath とセットで言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "裁判・政治の長文で commit perjury / under oath。語源 jur-(誓う・法)で推測させる問題もある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5517
+    }
+  ]
+}

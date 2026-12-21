@@ -1,0 +1,95 @@
+{
+  "word": "blackmail",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈblækmeɪl/",
+  "core_image": {
+    "text": "秘密をばらすぞとおどして、言いなりにさせること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"94\"/><line x1=\"60\" y1=\"72\" x2=\"76\" y2=\"94\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"130\" y2=\"60\"/><line x1=\"170\" y1=\"72\" x2=\"188\" y2=\"96\"/><rect x=\"104\" y=\"48\" width=\"24\" height=\"18\"/><polyline points=\"104,48 116,58 128,48\"/></g><text x=\"116\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">秘密</text><text x=\"60\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">言いなり</text></svg>"
+  },
+  "etymology": "black(不正な)+ mail(古いスコットランド語で「年貢・支払い」。郵便の mail とは別の語)→ 国境の盗賊に払わされた「不正な年貢」→ おどして金や言いなりを求めること → ゆすり・脅迫",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of demanding money or help from someone by threatening to tell secrets about them."
+    },
+    {
+      "pos": "動詞",
+      "text": "to get money or help from someone by threatening to tell secrets about them."
+    }
+  ],
+  "cautions": [
+    "blackmail=「秘密をばらすぞ」とおどすゆすり。extortion(恐喝全般)のうち、秘密・弱みを使うもの",
+    "blackmail A into doing=Aをおどして〜させる(into doing の型が狙われる)",
+    "emotional blackmail=情に訴えて相手を思いどおりにすること(「〜しないなら泣く」など)",
+    "mail は郵便ではない。「黒い郵便」と考えない"
+  ],
+  "patterns": [
+    {
+      "form": "blackmail A into doing",
+      "meaning": "Aをおどして〜させる"
+    },
+    {
+      "form": "emotional blackmail",
+      "meaning": "感情的な脅し"
+    },
+    {
+      "form": "be a victim of blackmail",
+      "meaning": "ゆすりの被害にあう"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ゆすり",
+      "en": "He was arrested for blackmail.",
+      "ja": "彼はゆすりで逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "into doing",
+      "en": "She blackmailed him into giving her money.",
+      "ja": "彼女は彼をおどして金を出させた。"
+    },
+    {
+      "source": "original",
+      "label": "秘密",
+      "en": "The man threatened to reveal her past unless she paid — it was blackmail.",
+      "ja": "その男は金を払わなければ彼女の過去をばらすとおどした。ゆすりだった。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "Saying \"If you loved me, you would do it\" is emotional blackmail.",
+      "ja": "「愛しているならやるはずだ」と言うのは感情的な脅しだ。"
+    },
+    {
+      "source": "original",
+      "label": "拒否",
+      "en": "The company refused to give in to blackmail.",
+      "ja": "会社は脅迫に屈することを拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Extortion can use violence; blackmail uses a secret.",
+      "ja": "恐喝は暴力を使うこともあるが、ゆすりは秘密を使う。"
+    }
+  ],
+  "check_points": [
+    "blackmail A into doing の型が言えるか",
+    "extortion とのちがい(秘密を使う)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞 blackmail A into doing は persuade / force A into doing と並ぶ型。emotional blackmail も長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5510
+    }
+  ]
+}

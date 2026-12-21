@@ -1,0 +1,90 @@
+{
+  "word": "forgery",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈfɔːrdʒəri/",
+  "core_image": {
+    "text": "本物そっくりの偽物を、作り上げること(文書・署名・絵)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"40\" width=\"50\" height=\"66\"/><path d=\"M40 90 C48 80 56 96 66 84\"/><rect x=\"150\" y=\"40\" width=\"50\" height=\"66\"/><path d=\"M160 90 C168 80 176 96 186 84\"/><line x1=\"88\" y1=\"70\" x2=\"142\" y2=\"70\"/><polyline points=\"135,66.2 142,70 135,73.8\"/></g><text x=\"55\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本物</text><text x=\"175\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">偽物</text></svg>"
+  },
+  "etymology": "forge(鍛冶場で金属を打って形を作る → 形をまねて作り出す)+ -ery → 本物そっくりに作ること → 偽造・偽造品(文書・署名・絵画・お金など)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of copying documents, signatures, money, or works of art in order to deceive people; a copy made in this way."
+    }
+  ],
+  "cautions": [
+    "forgery=偽造(すること/された物)。可算で「偽造品」の意味にもなる",
+    "counterfeit=お金・ブランド品の偽物(大量生産のイメージ)/forgery=署名・文書・絵の偽造",
+    "動詞 forge には「(関係を)築く」「(前へ)進む」の意味もある(forge a friendship / forge ahead)",
+    "fake=偽物(いちばん広い・くだけた言い方)"
+  ],
+  "patterns": [
+    {
+      "form": "a forgery of A",
+      "meaning": "Aの偽造品"
+    },
+    {
+      "form": "commit forgery",
+      "meaning": "偽造をはたらく"
+    },
+    {
+      "form": "forge a signature",
+      "meaning": "署名を偽造する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "絵",
+      "en": "The painting turned out to be a forgery.",
+      "ja": "その絵は偽物だとわかった。"
+    },
+    {
+      "source": "original",
+      "label": "罪",
+      "en": "He was found guilty of forgery.",
+      "ja": "彼は偽造の罪で有罪となった。"
+    },
+    {
+      "source": "original",
+      "label": "署名",
+      "en": "She forged her father's signature on the form.",
+      "ja": "彼女は書類に父親の署名を偽造した。"
+    },
+    {
+      "source": "original",
+      "label": "見抜く",
+      "en": "Experts can detect forgery by examining the paper.",
+      "ja": "専門家は紙を調べて偽造を見抜くことができる。"
+    },
+    {
+      "source": "original",
+      "label": "築く",
+      "en": "The two countries forged a close relationship.",
+      "ja": "両国は緊密な関係を築いた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Counterfeit money is mass-produced; a forgery of a painting copies one work.",
+      "ja": "偽札は大量に作られるが、絵の偽造は一つの作品をまねる。"
+    }
+  ],
+  "check_points": [
+    "counterfeit・fake とのちがいが言えるか",
+    "forge の「築く」の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "美術・歴史の長文で forgery。動詞 forge の多義(偽造する/築く)が語彙問題で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5514
+    }
+  ]
+}
