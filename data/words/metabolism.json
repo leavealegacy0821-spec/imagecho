@@ -1,0 +1,94 @@
+{
+  "word": "metabolism",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/məˈtæbəlɪzəm/",
+  "core_image": {
+    "text": "体の中で、取りこんだ物をたえず作りかえて燃やすしくみ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"120\" cy=\"88\" r=\"12\"/><line x1=\"40\" y1=\"70\" x2=\"100\" y2=\"84\"/><polyline points=\"94,78.7 100,84 92.3,86.1\"/><line x1=\"136\" y1=\"94\" x2=\"196\" y2=\"110\"/><polyline points=\"190.2,104.5 196,110 188.2,111.9\"/></g><text x=\"50\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取りこむ</text><text x=\"196\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">エネルギー</text></svg>"
+  },
+  "etymology": "meta(変わって)+ bol(投げる)+ -ism → 投げこんで別のものに変える → (体内の)物質の作りかえ → 代謝 → 形容詞 metabolic",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "all the chemical processes in a living thing by which food is changed into energy and new cells."
+    }
+  ],
+  "cautions": [
+    "metabolism=新陳代謝・代謝(体が食べ物をエネルギーに変えるしくみ全体)",
+    "a high / fast metabolism=代謝がよい(太りにくい)/a slow metabolism=代謝が悪い",
+    "形容詞 metabolic(metabolic rate=代謝率)、動詞 metabolize=代謝する・分解する",
+    "digestion=胃腸で食べ物をくだくこと/metabolism=吸収したあと体中で作りかえること"
+  ],
+  "patterns": [
+    {
+      "form": "a fast / high metabolism",
+      "meaning": "代謝がよいこと"
+    },
+    {
+      "form": "a slow metabolism",
+      "meaning": "代謝が悪いこと"
+    },
+    {
+      "form": "metabolic rate",
+      "meaning": "代謝率"
+    },
+    {
+      "form": "metabolize A",
+      "meaning": "Aを代謝する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "Exercise helps to speed up your metabolism.",
+      "ja": "運動は代謝を高めるのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "体質",
+      "en": "He has a fast metabolism, so he never gains weight.",
+      "ja": "彼は代謝がよいので、決して太らない。"
+    },
+    {
+      "source": "original",
+      "label": "年齢",
+      "en": "Our metabolism slows down as we get older.",
+      "ja": "年をとるにつれて代謝は落ちる。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Small animals have a higher metabolic rate.",
+      "ja": "小さな動物ほど代謝率が高い。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The liver metabolizes alcohol.",
+      "ja": "肝臓はアルコールを分解する。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Digestion comes first, and then metabolism turns food into energy.",
+      "ja": "まず消化があり、そのあと代謝が食べ物をエネルギーに変える。"
+    }
+  ],
+  "check_points": [
+    "metabolism が「代謝」と読めるか",
+    "digestion とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "健康・生物の長文で出る。metabolic rate、slow down one's metabolism の形で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5480
+    }
+  ]
+}

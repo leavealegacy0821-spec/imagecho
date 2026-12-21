@@ -1,0 +1,99 @@
+{
+  "word": "hatch",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/hætʃ/",
+  "core_image": {
+    "text": "殻を内から割って、隠れていたものがぱかっと出てくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M80 140 Q70 100 90 80 L100 90 L110 76 L120 90 L130 76 L140 90 L150 80 Q170 100 160 140 Z\"/><circle cx=\"120\" cy=\"60\" r=\"14\"/><circle cx=\"115\" cy=\"57\" r=\"2\"/><polygon points=\"126,62 136,64 126,66\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"18\"/><polyline points=\"116.2,25 120,18 123.8,25\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぱかっ</text></svg>"
+  },
+  "etymology": "もとは「卵がかえる」→ 殻の中で温めていたものが出てくる → (計画などを)ひそかにたくらむ → 名詞 hatch=(船・飛行機の)出入り口のふた",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a young bird, fish, etc.) to come out of an egg; to make an egg break open; to make a secret plan."
+    },
+    {
+      "pos": "名詞",
+      "text": "a small door or opening in a ship, aircraft or wall."
+    }
+  ],
+  "cautions": [
+    "hatch は自動詞(ひなが・卵がかえる)にも他動詞(卵をかえす)にもなる",
+    "hatch a plan / plot=計画をたくらむ(ひそかに温めてから出す感じ。悪い計画が多い)",
+    "名詞 hatch=船・飛行機などの出入り口(ハッチ)",
+    "ことわざ Don't count your chickens before they hatch.=取らぬたぬきの皮算用"
+  ],
+  "patterns": [
+    {
+      "form": "eggs hatch",
+      "meaning": "卵がかえる"
+    },
+    {
+      "form": "hatch from an egg",
+      "meaning": "卵からかえる"
+    },
+    {
+      "form": "hatch a plan / plot",
+      "meaning": "計画をたくらむ"
+    },
+    {
+      "form": "an escape hatch",
+      "meaning": "脱出口"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "かえる",
+      "en": "The chicks hatched after three weeks.",
+      "ja": "ひなは3週間後にかえった。"
+    },
+    {
+      "source": "original",
+      "label": "卵が",
+      "en": "Sea turtle eggs hatch on the beach at night.",
+      "ja": "ウミガメの卵は夜に浜辺でかえる。"
+    },
+    {
+      "source": "original",
+      "label": "たくらむ",
+      "en": "The prisoners hatched a plan to escape.",
+      "ja": "囚人たちは脱走の計画をたくらんだ。"
+    },
+    {
+      "source": "original",
+      "label": "生み出す",
+      "en": "They hatched the idea over coffee.",
+      "ja": "彼らはコーヒーを飲みながらその考えを思いついた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The pilot climbed out through the hatch.",
+      "ja": "パイロットはハッチから外へはい出た。"
+    },
+    {
+      "source": "original",
+      "label": "ことわざ",
+      "en": "Don't count your chickens before they hatch.",
+      "ja": "取らぬたぬきの皮算用をするな。"
+    }
+  ],
+  "check_points": [
+    "hatch a plan の意味が言えるか",
+    "自動詞・他動詞の両方で使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "hatch a plot(たくらむ)、ことわざ count one's chickens が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5482
+    }
+  ]
+}

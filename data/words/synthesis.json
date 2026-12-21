@@ -1,0 +1,98 @@
+{
+  "word": "synthesis",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsɪnθəsɪs/",
+  "core_image": {
+    "text": "ばらばらの部品を寄せ集めて、1つの新しいものに組み上げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"50\" r=\"10\"/><rect x=\"30\" y=\"80\" width=\"20\" height=\"20\"/><polygon points=\"40,114 52,136 28,136\"/><line x1=\"64\" y1=\"92\" x2=\"126\" y2=\"92\"/><polyline points=\"119,88.2 126,92 119,95.8\"/><rect x=\"140\" y=\"56\" width=\"70\" height=\"72\"/><circle cx=\"160\" cy=\"76\" r=\"8\"/><rect x=\"180\" y=\"96\" width=\"16\" height=\"16\"/></g><text x=\"95\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">寄せ集める</text><text x=\"175\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">新しい1つ</text></svg>"
+  },
+  "etymology": "syn(いっしょに)+ thesis(置くこと)→ いっしょに置く → 統合・総合 → (化学)合成 → 動詞 synthesize",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of combining separate ideas, parts or substances into a new whole; the chemical production of a substance."
+    }
+  ],
+  "cautions": [
+    "synthesis=ばらばらのものを1つにまとめる「統合・総合」と、化学の「合成」の2つ",
+    "反対は analysis(分析=ばらばらにほどく)。セットで覚える",
+    "動詞 synthesize=合成する・統合する。形容詞 synthetic=合成の・人工の(synthetic fiber=合成繊維)",
+    "photosynthesis=光合成(photo=光)"
+  ],
+  "patterns": [
+    {
+      "form": "a synthesis of A and B",
+      "meaning": "AとBを統合したもの"
+    },
+    {
+      "form": "the synthesis of A",
+      "meaning": "Aの合成"
+    },
+    {
+      "form": "synthesize",
+      "meaning": "合成する・統合する"
+    },
+    {
+      "form": "synthetic",
+      "meaning": "合成の・人工の"
+    },
+    {
+      "form": "photosynthesis",
+      "meaning": "光合成"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "統合",
+      "en": "His theory is a synthesis of Eastern and Western ideas.",
+      "ja": "彼の理論は東洋と西洋の考えを統合したものだ。"
+    },
+    {
+      "source": "original",
+      "label": "化学",
+      "en": "The synthesis of new medicines takes many years.",
+      "ja": "新しい薬の合成には何年もかかる。"
+    },
+    {
+      "source": "original",
+      "label": "光合成",
+      "en": "Plants make their own food through photosynthesis.",
+      "ja": "植物は光合成によって自分で養分を作る。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The body cannot synthesize vitamin C.",
+      "ja": "体はビタミンCを合成できない。"
+    },
+    {
+      "source": "original",
+      "label": "合成の",
+      "en": "This jacket is made of synthetic materials.",
+      "ja": "この上着は合成素材でできている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Analysis breaks things down; synthesis puts them together.",
+      "ja": "分析はものを分解し、統合はそれを組み合わせる。"
+    }
+  ],
+  "check_points": [
+    "analysis との対比が言えるか",
+    "synthetic の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "理系の長文で「合成」、評論で「統合」。synthetic、photosynthesis もよく出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5479
+    }
+  ]
+}

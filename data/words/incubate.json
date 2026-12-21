@@ -1,0 +1,94 @@
+{
+  "word": "incubate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɪŋkjubeɪt/",
+  "core_image": {
+    "text": "卵の上にじっと座って温め、中で育つのを待つ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"120\" cy=\"128\" rx=\"60\" ry=\"12\"/><ellipse cx=\"120\" cy=\"100\" rx=\"44\" ry=\"24\"/><circle cx=\"164\" cy=\"74\" r=\"12\"/><polygon points=\"176,72 188,76 176,80\"/><path d=\"M60 120 Q50 100 60 90\"/><path d=\"M180 120 Q190 100 180 90\"/></g><text x=\"40\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">じっと温める</text></svg>"
+  },
+  "etymology": "in(上に)+ cub(横になる・座る)+ -ate → 卵の上に座る → 温めてかえす → (細菌などを)培養する/(病気が)潜伏する/(計画を)温める → 名詞 incubation、incubator",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to keep eggs warm until they hatch; to keep cells or bacteria at the right temperature so they grow; (of a disease) to develop without signs; to develop an idea slowly."
+    }
+  ],
+  "cautions": [
+    "incubate=卵を温める だけでなく、細菌を培養する・病気が潜伏する・計画を温める(ゆっくり育てる)",
+    "the incubation period=潜伏期間(よく出る)",
+    "incubator=ふ卵器・保育器/新しい会社を育てる施設",
+    "hatch=卵が「かえる」(結果)/incubate=かえるまで「温めつづける」(過程)"
+  ],
+  "patterns": [
+    {
+      "form": "incubate eggs",
+      "meaning": "卵を温める"
+    },
+    {
+      "form": "incubate bacteria",
+      "meaning": "細菌を培養する"
+    },
+    {
+      "form": "the incubation period",
+      "meaning": "潜伏期間"
+    },
+    {
+      "form": "incubator",
+      "meaning": "ふ卵器・保育器"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "卵",
+      "en": "The female bird incubates the eggs for about two weeks.",
+      "ja": "雌の鳥は約2週間卵を温める。"
+    },
+    {
+      "source": "original",
+      "label": "培養",
+      "en": "The samples were incubated at 37°C.",
+      "ja": "試料は37度で培養された。"
+    },
+    {
+      "source": "original",
+      "label": "潜伏期間",
+      "en": "The virus has an incubation period of five days.",
+      "ja": "そのウイルスの潜伏期間は5日だ。"
+    },
+    {
+      "source": "original",
+      "label": "保育器",
+      "en": "The baby was born early and spent a week in an incubator.",
+      "ja": "その赤ちゃんは早く生まれ、保育器で1週間過ごした。"
+    },
+    {
+      "source": "original",
+      "label": "考えを温める",
+      "en": "He incubated the idea for years before starting the company.",
+      "ja": "彼は何年もその考えを温めてから会社を始めた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The hen incubated the eggs until they hatched.",
+      "ja": "めんどりは卵がかえるまで温めつづけた。"
+    }
+  ],
+  "check_points": [
+    "the incubation period が読めるか",
+    "hatch とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "感染症・生物の長文で incubation period として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5481
+    }
+  ]
+}
