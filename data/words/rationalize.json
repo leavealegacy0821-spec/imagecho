@@ -1,0 +1,94 @@
+{
+  "word": "rationalize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈræʃənəlaɪz/",
+  "core_image": {
+    "text": "すでにしたことに、あとから理屈の衣を着せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"110\" y2=\"64\"/><rect x=\"140\" y=\"80\" width=\"40\" height=\"60\"/><path d=\"M130 76 L190 76 L196 120 L124 120 Z\"/><line x1=\"114\" y1=\"60\" x2=\"136\" y2=\"72\"/><polyline points=\"131.7,65.3 136,72 128,72\"/></g><text x=\"168\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">理屈の衣</text><text x=\"30\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あとから</text></svg>"
+  },
+  "etymology": "rational(理性の・筋の通った。ratio〔計算・理由〕から)+ -ize(〜にする)→ 筋の通ったものにする → ①(自分の行動に)もっともらしい理由をつける・正当化する ②(会社・仕組みを)むだを省いて合理化する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to find reasons to explain behavior that may be wrong or unreasonable; to make a business or system more efficient, often by cutting jobs."
+    }
+  ],
+  "cautions": [
+    "意味は2つ:①あとから言い訳の理屈をつける(心理学の「合理化」)②組織のむだを省く(=人員削減のことも多い)",
+    "rationalize=本当の理由を隠してもっともらしい理由をつける/justify=正当な理由を示す(本当に正しいかもしれない)/excuse=言い訳をして許してもらう",
+    "rationalize A as B=AをBだとして正当化する/名詞 rationalization",
+    "イギリス英語では rationalise とつづる"
+  ],
+  "patterns": [
+    {
+      "form": "rationalize one's behavior",
+      "meaning": "自分の行動を正当化する"
+    },
+    {
+      "form": "rationalize A as B",
+      "meaning": "AをBだと言って正当化する"
+    },
+    {
+      "form": "rationalize the company",
+      "meaning": "会社を合理化する"
+    },
+    {
+      "form": "rationalization",
+      "meaning": "正当化・合理化"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "He tried to rationalize his laziness by saying he was tired.",
+      "ja": "彼は疲れていたと言って自分の怠けを正当化しようとした。"
+    },
+    {
+      "source": "original",
+      "label": "心理",
+      "en": "People often rationalize decisions they have already made.",
+      "ja": "人はすでに下した決定に、あとから理屈をつけることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "言い訳",
+      "en": "She rationalized buying the expensive bag as an investment.",
+      "ja": "彼女は高いバッグを買ったことを投資だと言って正当化した。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The firm rationalized its production by closing two factories.",
+      "ja": "その会社は2つの工場を閉鎖して生産を合理化した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "You can rationalize cheating, but you cannot justify it.",
+      "ja": "カンニングにもっともらしい理由はつけられても、正当化はできない。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "His explanation was just a rationalization, not the real reason.",
+      "ja": "彼の説明は単なるこじつけで、本当の理由ではなかった。"
+    }
+  ],
+  "check_points": [
+    "2つの意味(正当化・合理化)が言えるか",
+    "justify とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "心理学系の長文で「あとからの正当化」として出る。経済の長文では「合理化」。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5446
+    }
+  ]
+}

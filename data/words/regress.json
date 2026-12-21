@@ -1,0 +1,94 @@
+{
+  "word": "regress",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈɡres/",
+  "core_image": {
+    "text": "進んできた道を、うしろ向きに下がっていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"20,140 70,140 70,120 120,120 120,100 170,100 170,80 220,80\"/><circle cx=\"196\" cy=\"64\" r=\"6\"/><line x1=\"180\" y1=\"60\" x2=\"110\" y2=\"96\"/><polyline points=\"118,96.2 110,96 114.5,89.4\"/></g><text x=\"70\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うしろへ下がる</text><text x=\"60\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">前の段階</text></svg>"
+  },
+  "etymology": "re(うしろへ)+ gress(歩く・進む。progress・aggress と同じ)→ うしろへ歩く → 前の(より悪い・幼い)段階へ後退する。反対は progress",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to return to an earlier and usually worse or less developed state."
+    }
+  ],
+  "cautions": [
+    "regress=進歩の反対方向へ後退する(悪くなるイメージ)。反対は progress",
+    "regress to A=Aの段階に後退する(regress to childhood=子どもがえりする)",
+    "名詞 regression=後退・退行/形容詞 regressive=後退する・逆進的な(regressive tax=逆進税)",
+    "revert=元の状態に戻る(悪いとは限らない)/regress=進んだ段階から後ろに下がる"
+  ],
+  "patterns": [
+    {
+      "form": "regress to A",
+      "meaning": "Aの段階に後退する"
+    },
+    {
+      "form": "regress to childhood",
+      "meaning": "子どもがえりする"
+    },
+    {
+      "form": "regression",
+      "meaning": "後退・退行"
+    },
+    {
+      "form": "regressive tax",
+      "meaning": "逆進税"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "Without practice, your English skills may regress.",
+      "ja": "練習しないと、英語の力は後退してしまうかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "子ども",
+      "en": "The boy regressed to baby talk after his sister was born.",
+      "ja": "妹が生まれたあと、その男の子は赤ちゃん言葉に戻ってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "The patient's condition regressed during the winter.",
+      "ja": "冬の間に患者の容体は後退した。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "Some fear that society is regressing rather than progressing.",
+      "ja": "社会は進歩するどころか後退していると心配する人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The study found a regression in reading ability over the summer.",
+      "ja": "その研究で、夏の間に読解力が後退することがわかった。"
+    },
+    {
+      "source": "original",
+      "label": "税",
+      "en": "A sales tax is often called regressive because it hits the poor harder.",
+      "ja": "消費税は貧しい人に重くかかるので、しばしば逆進的だと言われる。"
+    }
+  ],
+  "check_points": [
+    "progress の反対だとわかるか",
+    "regressive(逆進的な)が読めるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "progress との対比で長文に出る。regression / regressive の派生語も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5439
+    }
+  ]
+}

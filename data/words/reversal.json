@@ -1,0 +1,98 @@
+{
+  "word": "reversal",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/rɪˈvɜːrsl/",
+  "core_image": {
+    "text": "流れや決定の向きが、くるっと逆になること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"30\" y1=\"60\" x2=\"110\" y2=\"60\"/><polyline points=\"103,56.2 110,60 103,63.8\"/><path d=\"M110 60 Q140 60 140 80 Q140 100 110 100\"/><line x1=\"110\" y1=\"100\" x2=\"30\" y2=\"100\"/><polyline points=\"37,103.8 30,100 37,96.2\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">向きが</text><text x=\"70\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">逆になる</text></svg>"
+  },
+  "etymology": "reverse(re〔うしろへ〕+ vert〔向ける〕=逆にする)+ -al → 逆にすること → (方針・判決の)逆転・転換/(運の)暗転・つまずき/(役割の)入れかわり",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a change to the opposite direction, position, or decision; a sudden piece of bad luck or failure."
+    }
+  ],
+  "cautions": [
+    "a reversal of A=Aの逆転・転換(a reversal of policy=方針転換)",
+    "role reversal=役割の入れかわり(親子の立場が逆になるなど)",
+    "(複数形で)reversals=不運・失敗(suffer reversals)。「逆転」だけで覚えると読みちがえる",
+    "reversal=向き・決定が逆になること/overturn=判決などをくつがえすこと(動詞)/turnaround=悪い状況からの好転"
+  ],
+  "patterns": [
+    {
+      "form": "a reversal of A",
+      "meaning": "Aの逆転・転換"
+    },
+    {
+      "form": "a policy reversal",
+      "meaning": "方針転換"
+    },
+    {
+      "form": "role reversal",
+      "meaning": "役割の入れかわり"
+    },
+    {
+      "form": "suffer a reversal",
+      "meaning": "つまずく・不運にあう"
+    },
+    {
+      "form": "a reversal of fortune",
+      "meaning": "運命の逆転"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The government's sudden reversal of policy surprised everyone.",
+      "ja": "政府の突然の方針転換はみんなを驚かせた。"
+    },
+    {
+      "source": "original",
+      "label": "判決",
+      "en": "The higher court's reversal of the decision freed the man.",
+      "ja": "上級裁判所が判決をくつがえしたことで、その男は釈放された。"
+    },
+    {
+      "source": "original",
+      "label": "役割",
+      "en": "Caring for her elderly father felt like a role reversal.",
+      "ja": "年老いた父の世話をしていると、役割が入れかわったように感じた。"
+    },
+    {
+      "source": "original",
+      "label": "不運",
+      "en": "The company suffered a series of financial reversals.",
+      "ja": "その会社は財政上のつまずきを次々と経験した。"
+    },
+    {
+      "source": "original",
+      "label": "運命",
+      "en": "The story is about a dramatic reversal of fortune.",
+      "ja": "その物語は劇的な運命の逆転を描いている。"
+    },
+    {
+      "source": "original",
+      "label": "流れ",
+      "en": "Scientists observed a reversal in the direction of the current.",
+      "ja": "科学者たちは海流の向きが逆になるのを観察した。"
+    }
+  ],
+  "check_points": [
+    "role reversal の意味が言えるか",
+    "reversals(不運・つまずき)が読めるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で policy reversal / role reversal の形で出る。動詞 reverse との書きかえも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5443
+    }
+  ]
+}

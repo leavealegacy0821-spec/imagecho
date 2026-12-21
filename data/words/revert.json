@@ -1,0 +1,98 @@
+{
+  "word": "revert",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈvɜːrt/",
+  "core_image": {
+    "text": "いったん離れたのに、元の状態へくるりと戻る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"170\" y=\"100\" width=\"40\" height=\"40\"/><line x1=\"76\" y1=\"96\" x2=\"164\" y2=\"96\"/><polyline points=\"157,92.2 164,96 157,99.8\"/><path d=\"M190 94 Q190 40 120 40 Q56 40 52 90\"/><polyline points=\"44,82 52,94 60,82\"/></g><text x=\"52\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">元</text><text x=\"120\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くるりと戻る</text></svg>"
+  },
+  "etymology": "re(元へ)+ vert(向く・回す。convert・divert と同じ)→ 向きを元へ回す → 元の状態・習慣・話題に戻る → (財産などが)元の持ち主に戻る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to go back to a previous state, habit, or topic; (of property) to return to a former owner."
+    }
+  ],
+  "cautions": [
+    "revert to A=Aに戻る(自動詞。to が必要。× revert A)",
+    "A はふつう「前の状態・やり方・習慣」(revert to old habits=昔のくせに戻る)。「(場所に)帰る」には使わない(× revert home → return home)",
+    "revert=いったん変わったのに元の状態へ戻る/regress=前より悪い・幼い段階へ後退する/return=場所・人に戻る(広く使う)",
+    "名詞 reversion。reverse(逆にする)とつづりが似ているので混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "revert to A",
+      "meaning": "Aに戻る"
+    },
+    {
+      "form": "revert to old habits",
+      "meaning": "昔のくせに戻る"
+    },
+    {
+      "form": "revert to normal",
+      "meaning": "通常に戻る"
+    },
+    {
+      "form": "revert to the topic",
+      "meaning": "その話題に戻る"
+    },
+    {
+      "form": "revert to A (財産)",
+      "meaning": "(財産が)Aのものに戻る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "After the holiday, the town reverted to its usual quiet life.",
+      "ja": "休暇が終わると、町はいつもの静かな暮らしに戻った。"
+    },
+    {
+      "source": "original",
+      "label": "習慣",
+      "en": "Under stress, he reverted to his old habit of biting his nails.",
+      "ja": "ストレスがかかると、彼は爪をかむ昔のくせに戻ってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "話題",
+      "en": "Let's revert to the question we were discussing earlier.",
+      "ja": "先ほど話し合っていた問題に戻りましょう。"
+    },
+    {
+      "source": "original",
+      "label": "名前",
+      "en": "After the divorce, she reverted to her maiden name.",
+      "ja": "離婚後、彼女は旧姓に戻った。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "When the lease ends, the land will revert to the city.",
+      "ja": "賃貸契約が終わると、その土地は市のものに戻る。"
+    },
+    {
+      "source": "original",
+      "label": "自然",
+      "en": "The abandoned farm slowly reverted to forest.",
+      "ja": "見捨てられた農場はゆっくりと森に戻っていった。"
+    }
+  ],
+  "check_points": [
+    "revert to A の to を落とさないか",
+    "return・regress とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で revert to old habits / revert to normal の形で出る。to の語法も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5438
+    }
+  ]
+}

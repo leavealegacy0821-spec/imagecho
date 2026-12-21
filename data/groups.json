@@ -1597,7 +1597,7 @@
     },
     {
       "title": "使い分け:悪化させる・和らげる",
-      "note": "worsen=今よりさらに悪い方へ(ふつうの語・自他両方) ／ deteriorate=質や状態が時間とともに少しずつ落ちる(主に自動詞) ／ aggravate=すでに悪いものに重みをのせてもっと悪くする ／ exacerbate=火に油をそそいで激しくする(いちばん堅い) ／ alleviate=のしかかる重荷を持ち上げて軽くする(痛み・貧困) ／ mitigate=衝撃をクッションで受け止めて被害の程度を小さくする ／ ease=きついものをゆるめて楽にする(日常的) ／ relieve=重荷を取りのぞいてほっとさせる ／ soothe=なでるようにしずめる ／ lessen=度合いを小さくする ／ cushion=やわらかいものを間に置いて衝撃を受け止める(cushion the blow) ／ buffer=ぶつかり合うものの間に立って衝突をやわらげる(a buffer between A and B) ／ fester=手当てされず内側からじわじわ悪化する",
+      "note": "worsen=今よりさらに悪い方へ(ふつうの語・自他両方) ／ deteriorate=質や状態が時間とともに少しずつ落ちる(主に自動詞) ／ aggravate=すでに悪いものに重みをのせてもっと悪くする ／ exacerbate=火に油をそそいで激しくする(いちばん堅い) ／ alleviate=のしかかる重荷を持ち上げて軽くする(痛み・貧困) ／ mitigate=衝撃をクッションで受け止めて被害の程度を小さくする ／ ease=きついものをゆるめて楽にする(日常的) ／ relieve=重荷を取りのぞいてほっとさせる ／ soothe=なでるようにしずめる ／ lessen=度合いを小さくする ／ cushion=やわらかいものを間に置いて衝撃を受け止める(cushion the blow) ／ buffer=ぶつかり合うものの間に立って衝突をやわらげる(a buffer between A and B) ／ fester=手当てされず内側からじわじわ悪化する ／ degenerate=質がずるずる落ちて悪い形にくずれる(degenerate into A=Aに成り下がる)",
       "words": [
         "worsen",
         "deteriorate",
@@ -1611,7 +1611,8 @@
         "lessen",
         "cushion",
         "buffer",
-        "fester"
+        "fester",
+        "degenerate"
       ]
     },
     {
@@ -1730,6 +1731,18 @@
         "invigorate",
         "reinvigorate",
         "enliven"
+      ]
+    },
+    {
+      "title": "使い分け:逆戻り・ぶり返し・再燃",
+      "note": "revert=いったん離れたのに元の状態へくるりと戻る(revert to A) ／ regress=進んできた段階からうしろへ下がる(progress の反対) ／ recur=一度去ったものがまた起こる(自動詞・recurring) ／ resurface=沈んで隠れていたものがまた表に顔を出す ／ resurgence=しずまっていた勢いが再び盛り上がる(名詞) ／ irreversible=一度進んだらもう元に戻せない",
+      "words": [
+        "revert",
+        "regress",
+        "recur",
+        "resurface",
+        "resurgence",
+        "irreversible"
       ]
     },
     {
@@ -3707,7 +3720,7 @@
     },
     {
       "title": "使い分け:頻度",
-      "note": "frequent=間をあけず何度も ／ regular=決まった間かくで定期的に ／ occasional=ときどきぽつりぽつり ／ rare=まばらでめったにない ／ seldom=めったに〜ない(否定語) ／ chronic=悪いものが長く居すわって去らない(慢性の) ／ sporadic=種をまいたように不規則にぽつりぽつり ／ intermittent=止まってはまたつく、とぎれとぎれ ／ incessant=一度もやまずうんざりするほど続く",
+      "note": "frequent=間をあけず何度も ／ regular=決まった間かくで定期的に ／ occasional=ときどきぽつりぽつり ／ rare=まばらでめったにない ／ seldom=めったに〜ない(否定語) ／ chronic=悪いものが長く居すわって去らない(慢性の) ／ sporadic=種をまいたように不規則にぽつりぽつり ／ intermittent=止まってはまたつく、とぎれとぎれ ／ incessant=一度もやまずうんざりするほど続く ／ periodic=一定の間隔をあけてくり返しやってくる(定期的・周期的)",
       "words": [
         "frequent",
         "regular",
@@ -3717,7 +3730,8 @@
         "chronic",
         "sporadic",
         "intermittent",
-        "incessant"
+        "incessant",
+        "periodic"
       ]
     },
     {
@@ -7179,9 +7193,10 @@
         "overturn",
         "flip",
         "invert",
-        "upend"
+        "upend",
+        "reversal"
       ],
-      "note": "reverse=向き・流れ・決定を逆に戻す ／ overturn=倒して上下を返す・判決をくつがえす ／ flip=指先でぱっとはじいてくるっと裏返す ／ invert=上下・順序をそっくり入れかえる(inversion=倒置) ／ upend=寝ていたものの端を上げて逆さにする・秩序を根底からくつがえす"
+      "note": "reverse=向き・流れ・決定を逆に戻す ／ overturn=倒して上下を返す・判決をくつがえす ／ flip=指先でぱっとはじいてくるっと裏返す ／ invert=上下・順序をそっくり入れかえる(inversion=倒置) ／ upend=寝ていたものの端を上げて逆さにする・秩序を根底からくつがえす ／ reversal=向き・決定が逆になること(名詞。policy reversal=方針転換・role reversal=役割の入れかわり)"
     },
     {
       "title": "使い分け:反乱・暴動",
