@@ -1,0 +1,94 @@
+{
+  "word": "ambit",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæmbɪt/",
+  "core_image": {
+    "text": "ぐるりと線で囲んだ、力や話が及ぶ範囲",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"104\" y2=\"94\"/><line x1=\"120\" y1=\"74\" x2=\"136\" y2=\"94\"/><ellipse cx=\"120\" cy=\"88\" rx=\"86\" ry=\"52\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぐるりと囲む範囲</text></svg>"
+  },
+  "etymology": "ラテン語 ambitus(ぐるりと回ること。amb=周り + it=行く。ambition=票を求めて回ること と同じ)→ ぐるりと回って囲んだ区域 → 法律・影響・話題などが及ぶ範囲",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the range or extent of something such as a law, an influence, or a subject."
+    }
+  ],
+  "cautions": [
+    "within the ambit of A=Aの範囲内に(堅い・書き言葉)",
+    "ambit=外側をぐるりと囲んだ範囲(内側に入るかどうか)/purview=権限・職務の及ぶ範囲/scope=扱う範囲",
+    "ambition(野心)と同じ「ぐるりと回る」がもと",
+    "言いかえは scope / range / extent"
+  ],
+  "patterns": [
+    {
+      "form": "within the ambit of A",
+      "meaning": "Aの範囲内に"
+    },
+    {
+      "form": "outside the ambit of A",
+      "meaning": "Aの範囲外に"
+    },
+    {
+      "form": "bring A within the ambit of B",
+      "meaning": "AをBの範囲に入れる"
+    },
+    {
+      "form": "fall within the ambit of A",
+      "meaning": "Aの範囲に入る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "Small shops do not fall within the ambit of the new law.",
+      "ja": "小さな店はその新しい法律の範囲に入らない。"
+    },
+    {
+      "source": "original",
+      "label": "広げる",
+      "en": "The government wants to bring online games within the ambit of the rules.",
+      "ja": "政府はオンラインゲームを規則の範囲に入れたいと考えている。"
+    },
+    {
+      "source": "original",
+      "label": "影響",
+      "en": "The island has long been within the ambit of its powerful neighbor.",
+      "ja": "その島は長い間、強大な隣国の影響圏の内側にある。"
+    },
+    {
+      "source": "original",
+      "label": "話題",
+      "en": "That question is outside the ambit of today's discussion.",
+      "ja": "その問題は今日の議論の範囲外だ。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The study's ambit was limited to children under ten.",
+      "ja": "その研究の範囲は10歳未満の子どもに限られていた。"
+    },
+    {
+      "source": "original",
+      "label": "広い",
+      "en": "The book has a wide ambit, covering history, art and science.",
+      "ja": "その本は範囲が広く、歴史・芸術・科学を扱っている。"
+    }
+  ],
+  "check_points": [
+    "within the ambit of A の意味が言えるか",
+    "ambition と共通する部分(amb=周り)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "法律・政治の評論で within the ambit of の形で出る。scope / range との言いかえに。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5412
+    }
+  ]
+}
