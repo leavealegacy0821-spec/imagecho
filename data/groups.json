@@ -626,23 +626,25 @@
     },
     {
       "title": "使い分け:許す・大目に見る",
-      "note": "forgive=罪を許して恨みを捨てる ／ excuse=小さな失礼を大目に見る ／ tolerate=嫌でもがまんして認める ／ pardon=権限のある者が罰を取り消す(恩赦)・Pardon?=もう一度 ／ condone=悪事と知りながら見のがす(ふつう否定文)",
+      "note": "forgive=罪を許して恨みを捨てる ／ excuse=小さな失礼を大目に見る ／ tolerate=嫌でもがまんして認める ／ pardon=権限のある者が罰を取り消す(恩赦)・Pardon?=もう一度 ／ condone=悪事と知りながら見のがす(ふつう否定文) ／ countenance=その顔で「よし」と受けとめる(will not countenance A=決して認めない)",
       "words": [
         "forgive",
         "excuse",
         "tolerate",
         "pardon",
-        "condone"
+        "condone",
+        "countenance"
       ]
     },
     {
       "title": "使い分け:無罪にする・潔白を示す",
-      "note": "acquit=裁判の判決で「無罪」と言いわたす(acquit A of B) ／ exonerate=のしかかった疑いの重荷を下ろして潔白にする(新証拠・調査で) ／ vindicate=疑われていた人・考えが「正しかった」と証明する ／ absolve=罪・責任・義務のしばりをほどいて解き放つ(absolve A of B)",
+      "note": "acquit=裁判の判決で「無罪」と言いわたす(acquit A of B) ／ exonerate=のしかかった疑いの重荷を下ろして潔白にする(新証拠・調査で) ／ vindicate=疑われていた人・考えが「正しかった」と証明する ／ absolve=罪・責任・義務のしばりをほどいて解き放つ(absolve A of B) ／ exculpate=罪(culp)の外へ出してやる(証拠が主語になりやすい堅い語)",
       "words": [
         "acquit",
         "exonerate",
         "vindicate",
-        "absolve"
+        "absolve",
+        "exculpate"
       ]
     },
     {
@@ -2789,6 +2791,17 @@
         "equivocal",
         "blurry"
       ]
+    },
+    {
+      "title": "使い分け:はぐらかす・ごまかす",
+      "words": [
+        "equivocate",
+        "prevaricate",
+        "obfuscate",
+        "dissemble",
+        "stonewall"
+      ],
+      "note": "equivocate=どちらにも取れる言葉で答えを避ける ／ prevaricate=言葉をふらつかせて言いのがれる ／ obfuscate=わざと曇らせて中身を見えにくくする ／ dissemble=本心にふたをして平気な顔をよそおう ／ stonewall=石の壁のように何も答えず通さない"
     },
     {
       "title": "使い分け:理解をこえた",
@@ -7065,7 +7078,7 @@
     },
     {
       "title": "使い分け:取り消す・撤回する",
-      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A) ／ renege=一度した約束から後で手を引いて果たさない(renege on a promise。retract は言葉を引っこめる) ／ override=上の立場から他人の決定を押しのけて無効にする ／ backtrack=押されて来た道を引き返すように、約束・発言から後退する(backtrack on A) ／ disavow=「わたしとは無関係だ」と関係・責任をつき放す(deny は事実の否定) ／ abjure=誓いを立てて信仰・主義を公に捨てる ／ forswear=手を上げて「二度としない」と悪い習慣を断つと誓う",
+      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A) ／ renege=一度した約束から後で手を引いて果たさない(renege on a promise。retract は言葉を引っこめる) ／ override=上の立場から他人の決定を押しのけて無効にする ／ backtrack=押されて来た道を引き返すように、約束・発言から後退する(backtrack on A) ／ disavow=「わたしとは無関係だ」と関係・責任をつき放す(deny は事実の否定) ／ abjure=誓いを立てて信仰・主義を公に捨てる ／ forswear=手を上げて「二度としない」と悪い習慣を断つと誓う ／ abrogate=条約・法・権利を公の力で取り去る(一方的な破棄にも)",
       "words": [
         "revoke",
         "retract",
@@ -7082,7 +7095,8 @@
         "backtrack",
         "disavow",
         "abjure",
-        "forswear"
+        "forswear",
+        "abrogate"
       ]
     },
     {
@@ -7525,7 +7539,7 @@
     },
     {
       "title": "使い分け:自分本位・人のため",
-      "note": "selfish=まわりは目に入らず自分の得だけをかかえこむ ／ greedy=もう持っているのにもっともっとと手を伸ばす(量) ／ covet=人のものをのどから手が出るほど欲しがる ／ generous=惜しまずたっぷり分け与える ／ altruistic=自分を後回しにして他人のためを先に考える(動機・行動) ／ benevolent=上に立つ者が下の者に温かく手を差しのべる ／ humanitarian=国や立場を問わず苦しむ人の命と暮らしを守ろうとする(支援・危機) ／ avaricious=お金をかかえこみ、もっともっとと離さない(金銭欲。greedy より狭くかたい) ／ materialistic=心より目に見える物とお金に価値を置く(⇔ spiritual) ／ philanthropic=人々を愛し大金を出して社会を支える(慈善財団・寄付) ／ magnanimous=大きな心で負かした相手も恨まず許す(be magnanimous in victory) ／ charitable=困っている人に施す/人を悪く見ない寛大な見方(To be charitable, …) ／ selfless=自分の得を勘定に入れず人のために手を出す無私(⇔selfish)",
+      "note": "selfish=まわりは目に入らず自分の得だけをかかえこむ ／ greedy=もう持っているのにもっともっとと手を伸ばす(量) ／ covet=人のものをのどから手が出るほど欲しがる ／ generous=惜しまずたっぷり分け与える ／ altruistic=自分を後回しにして他人のためを先に考える(動機・行動) ／ benevolent=上に立つ者が下の者に温かく手を差しのべる ／ humanitarian=国や立場を問わず苦しむ人の命と暮らしを守ろうとする(支援・危機) ／ avaricious=お金をかかえこみ、もっともっとと離さない(金銭欲。greedy より狭くかたい) ／ materialistic=心より目に見える物とお金に価値を置く(⇔ spiritual) ／ philanthropic=人々を愛し大金を出して社会を支える(慈善財団・寄付) ／ magnanimous=大きな心で負かした相手も恨まず許す(be magnanimous in victory) ／ charitable=困っている人に施す/人を悪く見ない寛大な見方(To be charitable, …) ／ selfless=自分の得を勘定に入れず人のために手を出す無私(⇔selfish) ／ munificent=大きな贈り物をどんと差し出す(額がけた外れ) ／ largesse=上の者が下へ大盤ぶるまいする施し(ばらまきの皮肉にも)",
       "words": [
         "selfish",
         "greedy",
@@ -7539,7 +7553,9 @@
         "philanthropic",
         "magnanimous",
         "charitable",
-        "selfless"
+        "selfless",
+        "munificent",
+        "largesse"
       ]
     },
     {
