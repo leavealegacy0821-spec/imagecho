@@ -1,0 +1,90 @@
+{
+  "word": "minion",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmɪnjən/",
+  "core_image": {
+    "text": "親分の言いなりにちょこちょこ動く小者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"84\" y2=\"82\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"96\"/><line x1=\"88\" y1=\"90\" x2=\"116\" y2=\"100\"/><polyline points=\"110.7,94 116,100 108.1,101.3\"/><circle cx=\"132\" cy=\"106\" r=\"6\"/><line x1=\"132\" y1=\"112\" x2=\"132\" y2=\"128\"/><polyline points=\"126,140 132,128 138,140\"/><polyline points=\"124,110 132,118 140,110\"/><circle cx=\"166\" cy=\"106\" r=\"6\"/><line x1=\"166\" y1=\"112\" x2=\"166\" y2=\"128\"/><polyline points=\"160,140 166,128 172,140\"/><polyline points=\"158,110 166,118 174,110\"/><circle cx=\"200\" cy=\"106\" r=\"6\"/><line x1=\"200\" y1=\"112\" x2=\"200\" y2=\"128\"/><polyline points=\"194,140 200,128 206,140\"/><polyline points=\"192,110 200,118 208,110\"/></g><text x=\"60\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">親分</text><text x=\"166\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">言いなりの小者</text></svg>"
+  },
+  "etymology": "フランス語 mignon(かわいい・お気に入り)→ 王や権力者のお気に入りの家来 → 権力者に気に入られようと、言われるまま動く取るに足りない手下",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is not important and who has to do what a more powerful person tells them to do."
+    }
+  ],
+  "cautions": [
+    "ふつう複数形 minions で「(親分の)手下ども」",
+    "minion=取るに足りない小者が言いなりに動く(数が多いイメージ)/henchman=荒っぽい手下/lackey=召使いのようにこき使われる者",
+    "もとは「お気に入り」。今は見下した言い方",
+    "冗談で自分の部下や手伝いの人を my minions と呼ぶこともある"
+  ],
+  "patterns": [
+    {
+      "form": "A's minions",
+      "meaning": "Aの手下ども"
+    },
+    {
+      "form": "minions of A",
+      "meaning": "Aの言いなりの者たち"
+    },
+    {
+      "form": "a minion of the law",
+      "meaning": "(けなして)法の手先=警官"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The villain ordered his minions to search the city.",
+      "ja": "悪役は手下どもに町じゅうを探すよう命じた。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The CEO and his minions made the decision without asking the workers.",
+      "ja": "社長とその取り巻きの小者たちが、従業員に聞かずに決定した。"
+    },
+    {
+      "source": "original",
+      "label": "言いなり",
+      "en": "He had no power of his own; he was just one of the king's minions.",
+      "ja": "彼には自分の力はなく、王の言いなりの手下の一人にすぎなかった。"
+    },
+    {
+      "source": "original",
+      "label": "冗談",
+      "en": "I'll send one of my minions to pick up the documents.",
+      "ja": "手下の一人に書類を取りに行かせるよ(冗談めかして)。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The witch's minions guarded the castle gate.",
+      "ja": "魔女の手下どもが城の門を守っていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She refused to act like a minion and spoke her own mind.",
+      "ja": "彼女は言いなりの小者のようにふるまうことを拒み、自分の考えを言った。"
+    }
+  ],
+  "check_points": [
+    "henchman とのちがい(取るに足りない小者)が言えるか",
+    "もとの意味「お気に入り」と結びつけられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語・評論の長文で出る。follower / subordinate の見下した言い方として推測させる問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5400
+    }
+  ]
+}

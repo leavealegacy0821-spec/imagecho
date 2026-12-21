@@ -1,0 +1,99 @@
+{
+  "word": "mastermind",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈmæstərmaɪnd/",
+  "core_image": {
+    "text": "計画全体を裏で組み立てる頭脳",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"64\" y2=\"62\"/><line x1=\"50\" y1=\"74\" x2=\"38\" y2=\"96\"/><circle cx=\"66\" cy=\"40\" r=\"3\"/><circle cx=\"76\" cy=\"32\" r=\"4\"/><ellipse cx=\"150\" cy=\"48\" rx=\"68\" ry=\"34\"/><rect x=\"100\" y=\"34\" width=\"20\" height=\"14\"/><rect x=\"170\" y=\"34\" width=\"20\" height=\"14\"/><rect x=\"135\" y=\"58\" width=\"20\" height=\"14\"/><line x1=\"120\" y1=\"41\" x2=\"168\" y2=\"41\"/><polyline points=\"161,37.2 168,41 161,44.8\"/><line x1=\"178\" y1=\"50\" x2=\"154\" y2=\"60\"/><polyline points=\"162,60.8 154,60 159,53.8\"/></g><text x=\"150\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全体を考える頭脳</text></svg>"
+  },
+  "etymology": "master(支配する者・達人)+ mind(頭脳)→ 全体を支配するすぐれた頭脳 → (名詞)計画の首謀者・黒幕/(動詞)裏で計画を立てて指揮する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a very clever person who plans and controls a complicated activity, often a crime."
+    },
+    {
+      "pos": "動詞",
+      "text": "to plan and control a complicated activity or project."
+    }
+  ],
+  "cautions": [
+    "名詞:the mastermind behind A=Aの黒幕・首謀者(behind が多い)",
+    "動詞:mastermind A=Aを裏で計画・指揮する(犯罪だけでなく成功した作戦・計画にも使う)",
+    "mastermind=裏で計画を組み立てる頭脳/ringleader=現場でグループを引っぱる首謀者/accomplice=手を貸す共犯者",
+    "活用は規則変化:masterminded"
+  ],
+  "patterns": [
+    {
+      "form": "the mastermind behind A",
+      "meaning": "Aの黒幕・首謀者"
+    },
+    {
+      "form": "mastermind A",
+      "meaning": "Aを裏で計画・指揮する"
+    },
+    {
+      "form": "be masterminded by A",
+      "meaning": "Aによって計画される"
+    },
+    {
+      "form": "a criminal mastermind",
+      "meaning": "犯罪の黒幕"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Police finally caught the mastermind behind the bank robbery.",
+      "ja": "警察はついに銀行強盗の黒幕を捕まえた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He masterminded the escape from prison.",
+      "ja": "彼が脱獄を裏で計画した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The attack was masterminded by a small group abroad.",
+      "ja": "その攻撃は海外の小さな集団によって計画された。"
+    },
+    {
+      "source": "original",
+      "label": "よい意味",
+      "en": "She masterminded the company's successful recovery.",
+      "ja": "彼女が会社の見事な立て直しを指揮した。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The detective realized that the quiet butler was the real mastermind.",
+      "ja": "探偵は、物静かな執事こそ本当の黒幕だと気づいた。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "The coach masterminded a surprising victory over the champions.",
+      "ja": "監督は王者に対する驚きの勝利を演出した。"
+    }
+  ],
+  "check_points": [
+    "the mastermind behind A の形が使えるか",
+    "ringleader とのちがい(裏で計画する頭脳)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "事件・ビジネスの長文で名詞・動詞とも出る。plan / organize の言いかえとして問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5407
+    }
+  ]
+}
