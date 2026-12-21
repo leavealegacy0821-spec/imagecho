@@ -1,0 +1,94 @@
+{
+  "word": "resettle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌriːˈsetl/",
+  "core_image": {
+    "text": "追われた人を、新しい土地にもう一度住みつかせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"92\" x2=\"44\" y2=\"116\"/><line x1=\"44\" y1=\"92\" x2=\"20\" y2=\"116\"/><line x1=\"54\" y1=\"122\" x2=\"100\" y2=\"122\" stroke-dasharray=\"5 5\"/><polyline points=\"93,118.2 100,122 93,125.8\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><rect x=\"168\" y=\"90\" width=\"50\" height=\"50\"/><polygon points=\"164,90 193,66 222,90\"/><rect x=\"186\" y=\"112\" width=\"14\" height=\"28\"/></g><text x=\"193\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">新天地に定住</text></svg>"
+  },
+  "etymology": "re(もう一度)+ settle(住みついて落ち着く)→ 住む所を失った人がもう一度住みつく → (難民・住民を)新しい土地に定住させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to help people go to live in a new country or area, especially after they have had to leave their home."
+    }
+  ],
+  "cautions": [
+    "主語は「受け入れる国・政府」、目的語は「難民・住民」が多い:resettle refugees",
+    "resettle=家を失った人を別の土地に住みつかせる(その後の生活まで)/relocate=拠点ごと場所を移す(移すことが中心)/repatriate=祖国へ帰す",
+    "be resettled in A=Aに定住させられる",
+    "名詞は resettlement(再定住)"
+  ],
+  "patterns": [
+    {
+      "form": "resettle refugees",
+      "meaning": "難民を定住させる"
+    },
+    {
+      "form": "be resettled in A",
+      "meaning": "Aに定住させられる"
+    },
+    {
+      "form": "resettle in A",
+      "meaning": "Aに住みつく"
+    },
+    {
+      "form": "a resettlement program",
+      "meaning": "再定住の計画"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "難民",
+      "en": "Canada agreed to resettle thousands of refugees.",
+      "ja": "カナダは何千人もの難民を受け入れて定住させることに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The villagers were resettled in a safer area after the eruption.",
+      "ja": "噴火のあと、村人たちはより安全な地域に移って住むことになった。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "After the war, many families resettled in the city.",
+      "ja": "戦争のあと、多くの家族がその市に住みついた。"
+    },
+    {
+      "source": "original",
+      "label": "ダム",
+      "en": "About 5,000 people had to be resettled when the dam was built.",
+      "ja": "ダムが造られたとき、約5000人が別の土地へ移り住まなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "支援",
+      "en": "The group helps refugees resettle and find jobs.",
+      "ja": "その団体は難民が新しい土地で暮らし、仕事を見つける手助けをしている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The resettlement of the islanders took many years.",
+      "ja": "島民の再定住には何年もかかった。"
+    }
+  ],
+  "check_points": [
+    "relocate・repatriate とのちがいが言えるか",
+    "resettle refugees の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難民・災害・開発の長文で出る。relocate との言いかえや、repatriate との区別に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5379
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "extradite",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈekstrədaɪt/",
+  "core_image": {
+    "text": "国境の外へ、容疑者を相手の国の手に渡す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"140\" stroke-dasharray=\"4 4\"/><circle cx=\"64\" cy=\"52\" r=\"10\"/><line x1=\"64\" y1=\"62\" x2=\"64\" y2=\"106\"/><line x1=\"64\" y1=\"106\" x2=\"54\" y2=\"140\"/><line x1=\"64\" y1=\"106\" x2=\"74\" y2=\"140\"/><line x1=\"64\" y1=\"74\" x2=\"74\" y2=\"90\"/><line x1=\"64\" y1=\"74\" x2=\"54\" y2=\"90\"/><circle cx=\"64\" cy=\"92\" r=\"5\"/><line x1=\"86\" y1=\"100\" x2=\"150\" y2=\"100\"/><polyline points=\"143,96.2 150,100 143,103.8\"/><rect x=\"166\" y=\"70\" width=\"48\" height=\"70\"/><line x1=\"178\" y1=\"70\" x2=\"178\" y2=\"140\"/><line x1=\"190\" y1=\"70\" x2=\"190\" y2=\"140\"/><line x1=\"202\" y1=\"70\" x2=\"202\" y2=\"140\"/></g><text x=\"190\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">引き渡す</text></svg>"
+  },
+  "etymology": "ex(外へ)+ tradit(引き渡す。tradere=渡す。tradition も同じ語)→ 国の外へ引き渡す → (容疑者・犯罪人を)相手国に引き渡す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to officially send someone who has been accused of a crime back to the country where the crime was committed, so that they can be tried there."
+    }
+  ],
+  "cautions": [
+    "extradite A to B (from C)=AをCからBへ引き渡す。主語は「引き渡す側の国」",
+    "extradite=犯罪の容疑者を、裁判のため相手国に引き渡す/deport=好ましくない外国人を国外に追い出す(行き先は問わない)",
+    "国どうしの条約(an extradition treaty)が前提。長文では「引き渡しを求める」request extradition もよく出る",
+    "名詞は extradition(犯罪人引き渡し)"
+  ],
+  "patterns": [
+    {
+      "form": "extradite A to B",
+      "meaning": "AをBに引き渡す"
+    },
+    {
+      "form": "be extradited from A",
+      "meaning": "Aから引き渡される"
+    },
+    {
+      "form": "request (A's) extradition",
+      "meaning": "(Aの)引き渡しを求める"
+    },
+    {
+      "form": "an extradition treaty",
+      "meaning": "犯罪人引き渡し条約"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The suspect was extradited to the United States to face trial.",
+      "ja": "容疑者は裁判を受けるためアメリカへ引き渡された。"
+    },
+    {
+      "source": "original",
+      "label": "拒否",
+      "en": "The country refused to extradite the former president.",
+      "ja": "その国は前大統領の引き渡しを拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "He was extradited from Spain after a long legal battle.",
+      "ja": "長い法廷闘争のあと、彼はスペインから引き渡された。"
+    },
+    {
+      "source": "original",
+      "label": "要求",
+      "en": "Japan formally requested his extradition.",
+      "ja": "日本は彼の身柄の引き渡しを正式に求めた。"
+    },
+    {
+      "source": "original",
+      "label": "条約",
+      "en": "There is no extradition treaty between the two countries.",
+      "ja": "両国の間には犯罪人引き渡し条約がない。"
+    },
+    {
+      "source": "original",
+      "label": "逃亡",
+      "en": "He fled abroad to avoid being extradited.",
+      "ja": "彼は引き渡されるのを避けるために国外へ逃げた。"
+    }
+  ],
+  "check_points": [
+    "deport とのちがい(相手国の裁判のため、か)が言えるか",
+    "extradite A to B の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "国際ニュース・法の長文で出る。deport・repatriate との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5381
+    }
+  ]
+}

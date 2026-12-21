@@ -1,0 +1,98 @@
+{
+  "word": "relocate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌriːləʊˈkeɪt/",
+  "core_image": {
+    "text": "拠点ごと、別の場所へ置き直す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"14\" y=\"84\" width=\"44\" height=\"56\"/><polyline points=\"10,84 36,64 62,84\"/><rect x=\"182\" y=\"84\" width=\"44\" height=\"56\"/><polyline points=\"178,84 204,64 230,84\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"136\" y2=\"84\"/><line x1=\"120\" y1=\"78\" x2=\"136\" y2=\"92\"/><rect x=\"136\" y=\"78\" width=\"20\" height=\"18\"/><line x1=\"66\" y1=\"34\" x2=\"174\" y2=\"34\"/><polyline points=\"167,30.2 174,34 167,37.8\"/></g><text x=\"120\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">拠点を移す</text></svg>"
+  },
+  "etymology": "re(再び)+ locate(場所に置く。ラテン語 locus=場所)→ 場所を置き直す → (会社・工場・住まいを)移転する/(人を)移住させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to move, or to move a business, factory or people, to a new place to live or work."
+    }
+  ],
+  "cautions": [
+    "自動詞(引っ越す)にも他動詞(移転させる)にもなる:relocate to A/relocate A to B",
+    "relocate=会社・工場・家族などが「拠点ごと」移る(仕事の都合が多い)/move=引っ越す一般/migrate=群れで遠くへ移り住む",
+    "be relocated=(住民などが)移住させられる、の受け身が長文で多い",
+    "名詞は relocation(移転)"
+  ],
+  "patterns": [
+    {
+      "form": "relocate to A",
+      "meaning": "Aへ移転する"
+    },
+    {
+      "form": "relocate A to B",
+      "meaning": "AをBへ移す"
+    },
+    {
+      "form": "be relocated",
+      "meaning": "移住させられる"
+    },
+    {
+      "form": "relocate the headquarters",
+      "meaning": "本社を移す"
+    },
+    {
+      "form": "relocation costs",
+      "meaning": "移転費用"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company relocated its headquarters from Tokyo to Osaka.",
+      "ja": "その会社は本社を東京から大阪へ移した。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "Many young families are relocating to the countryside.",
+      "ja": "多くの若い家族が地方へ移り住んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "工場",
+      "en": "The factory was relocated overseas to cut costs.",
+      "ja": "費用を減らすため、工場は海外へ移された。"
+    },
+    {
+      "source": "original",
+      "label": "住民",
+      "en": "Thousands of residents had to be relocated after the flood.",
+      "ja": "洪水のあと、何千人もの住民が移住しなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "He agreed to relocate to London for his new job.",
+      "ja": "彼は新しい仕事のためにロンドンへ移ることに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The relocation of the zoo took almost two years.",
+      "ja": "動物園の移転にはほぼ2年かかった。"
+    }
+  ],
+  "check_points": [
+    "move とのちがい(拠点ごと移る)が言えるか",
+    "relocate A to B と be relocated の形が使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・都市・災害の長文で「移転する・移住させる」の意味で出る。move の言いかえとして問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5378
+    }
+  ]
+}

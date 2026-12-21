@@ -1,0 +1,94 @@
+{
+  "word": "disassemble",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌdɪsəˈsembl/",
+  "core_image": {
+    "text": "組み立てたものを、元の部品へ一つずつばらす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"82\" width=\"50\" height=\"58\"/><circle cx=\"45\" cy=\"111\" r=\"12\"/><line x1=\"80\" y1=\"110\" x2=\"122\" y2=\"110\"/><polyline points=\"115,106.2 122,110 115,113.8\"/><rect x=\"140\" y=\"120\" width=\"20\" height=\"20\"/><circle cx=\"176\" cy=\"100\" r=\"10\"/><rect x=\"196\" y=\"88\" width=\"20\" height=\"14\"/><line x1=\"196\" y1=\"132\" x2=\"222\" y2=\"124\"/><polyline points=\"140,96 150,84 160,96\"/></g><text x=\"180\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">部品にばらす</text></svg>"
+  },
+  "etymology": "dis(逆に)+ assemble(組み立てる・集める)→ 組み立ての逆 → (機械・家具などを)分解する/(集まった人が)解散する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to take apart a machine or structure so that it is in separate pieces."
+    }
+  ],
+  "cautions": [
+    "こわすのではなく、元に戻せるように部品へ分ける:disassemble a machine",
+    "disassemble=組み立ての逆で部品に分ける(また組み立てられる)/dismantle=建物・機械や制度を解体して取り払う/destroy=二度と使えないほど壊す",
+    "reassemble(組み立て直す)と対。disassemble and reassemble の形も",
+    "dissemble(本心を隠す)とつづりが似ているので注意"
+  ],
+  "patterns": [
+    {
+      "form": "disassemble A",
+      "meaning": "Aを分解する"
+    },
+    {
+      "form": "disassemble A into parts",
+      "meaning": "Aを部品に分ける"
+    },
+    {
+      "form": "disassemble and reassemble A",
+      "meaning": "Aを分解して組み立て直す"
+    },
+    {
+      "form": "be easily disassembled",
+      "meaning": "簡単に分解できる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "He disassembled the old radio to see how it worked.",
+      "ja": "彼は仕組みを知るために古いラジオを分解した。"
+    },
+    {
+      "source": "original",
+      "label": "家具",
+      "en": "The bed can be easily disassembled for moving.",
+      "ja": "そのベッドは引っ越しのために簡単に分解できる。"
+    },
+    {
+      "source": "original",
+      "label": "対",
+      "en": "Students learn to disassemble and reassemble a car engine.",
+      "ja": "生徒たちは車のエンジンを分解して組み立て直すことを学ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "部品",
+      "en": "The robot was disassembled into hundreds of parts.",
+      "ja": "そのロボットは何百もの部品に分解された。"
+    },
+    {
+      "source": "original",
+      "label": "テント",
+      "en": "We disassembled the tent and packed it into the car.",
+      "ja": "私たちはテントをたたんで車に積んだ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Unlike dismantling the whole factory, disassembling one machine takes only an hour.",
+      "ja": "工場全体を解体するのとちがい、機械1台を分解するのは1時間で済む。"
+    }
+  ],
+  "check_points": [
+    "dismantle・destroy とのちがいが言えるか",
+    "反対語 assemble/reassemble が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "技術・環境(リサイクル)の長文で出る。dismantle との言いかえ、dissemble との混同に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5383
+    }
+  ]
+}

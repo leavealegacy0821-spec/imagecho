@@ -1,0 +1,94 @@
+{
+  "word": "frisk",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/frɪsk/",
+  "core_image": {
+    "text": "服の上から手でぽんぽん叩いて、隠し物をさがす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"74\" x2=\"134\" y2=\"46\"/><line x1=\"150\" y1=\"74\" x2=\"166\" y2=\"46\"/><circle cx=\"84\" cy=\"52\" r=\"10\"/><line x1=\"84\" y1=\"62\" x2=\"84\" y2=\"106\"/><line x1=\"84\" y1=\"106\" x2=\"74\" y2=\"140\"/><line x1=\"84\" y1=\"106\" x2=\"94\" y2=\"140\"/><line x1=\"84\" y1=\"74\" x2=\"142\" y2=\"88\"/><line x1=\"84\" y1=\"78\" x2=\"140\" y2=\"104\"/></g><text x=\"200\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">身体検査</text></svg>"
+  },
+  "etymology": "frisky(はね回る・元気な)と同じ語 → すばやく手を動かす → 服の上からぱっぱっと叩いて調べる → 身体検査をする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to pass your hands over somebody's body to search for hidden weapons, drugs, etc."
+    }
+  ],
+  "cautions": [
+    "目的語は「人」。frisk A for B=Bを持っていないかAの体を調べる",
+    "frisk=服の上から手で触って体を調べる(警察・空港)/search=広くさがす(部屋・人・持ち物)/inspect=細かく点検する",
+    "be frisked(身体検査をされる)の受け身が多い",
+    "形容詞 frisky は「(子犬などが)元気にはね回る」で、別の意味として覚える"
+  ],
+  "patterns": [
+    {
+      "form": "frisk A",
+      "meaning": "Aの身体検査をする"
+    },
+    {
+      "form": "frisk A for B",
+      "meaning": "Bを持っていないかAを調べる"
+    },
+    {
+      "form": "be frisked",
+      "meaning": "身体検査をされる"
+    },
+    {
+      "form": "frisk A at the gate",
+      "meaning": "入口でAを検査する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "警察",
+      "en": "The police officer frisked the man for weapons.",
+      "ja": "警察官は武器を持っていないかその男の体を調べた。"
+    },
+    {
+      "source": "original",
+      "label": "空港",
+      "en": "All passengers were frisked before boarding the plane.",
+      "ja": "乗客は全員、飛行機に乗る前に身体検査を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "入口",
+      "en": "Security guards frisked fans at the stadium gate.",
+      "ja": "警備員がスタジアムの入口でファンの身体検査をした。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "When they frisked him, they found a knife in his pocket.",
+      "ja": "彼の体を調べると、ポケットからナイフが見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The officer not only searched the car but also frisked the driver.",
+      "ja": "警官は車を捜索しただけでなく、運転手の身体検査もした。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The frisky puppy ran around the garden.",
+      "ja": "元気な子犬が庭を走り回った。"
+    }
+  ],
+  "check_points": [
+    "search とのちがい(人の体を手で調べる)が言えるか",
+    "frisk A for B の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・物語文で出る。search との使い分けが問われることがある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5387
+    }
+  ]
+}

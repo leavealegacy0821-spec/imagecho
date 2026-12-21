@@ -1,0 +1,94 @@
+{
+  "word": "dethrone",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/diːˈθrəʊn/",
+  "core_image": {
+    "text": "王座から引きずり下ろし、一番の座を奪う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"74\" x2=\"64\" y2=\"70\"/><line x1=\"40\" y1=\"78\" x2=\"60\" y2=\"92\"/><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"140\"/><line x1=\"170\" y1=\"104\" x2=\"214\" y2=\"104\"/><line x1=\"214\" y1=\"104\" x2=\"214\" y2=\"140\"/><polygon points=\"92,140 96,124 106,132 114,120 122,132 132,124 136,140\"/><line x1=\"166\" y1=\"88\" x2=\"132\" y2=\"114\"/><polyline points=\"139.9,112.8 132,114 135.2,106.7\"/></g><text x=\"194\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">座から下ろす</text></svg>"
+  },
+  "etymology": "de(下へ・離れて)+ throne(王座)→ 王座から下ろす → (王を)退位させる/(チャンピオン・一番の人やものを)その座から落とす",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove a king or queen from power; to take the most important position away from someone or something."
+    }
+  ],
+  "cautions": [
+    "王だけでなく、スポーツの王者や「1位だった商品・考え」にもよく使う:dethrone the champion",
+    "dethrone=一番の座から下ろす(スポーツ・ランキングにも)/depose=指導者を権力の座から下ろす(政治的)/overthrow=政府を力でひっくり返す",
+    "受け身 be dethroned(王座を奪われる)が多い",
+    "enthrone(王座につける)と対で覚える"
+  ],
+  "patterns": [
+    {
+      "form": "dethrone A",
+      "meaning": "Aを王座から下ろす"
+    },
+    {
+      "form": "dethrone the champion",
+      "meaning": "王者を破る"
+    },
+    {
+      "form": "be dethroned",
+      "meaning": "王座を奪われる"
+    },
+    {
+      "form": "dethrone A as B",
+      "meaning": "AからBの座を奪う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "王",
+      "en": "The king was dethroned by a military revolt.",
+      "ja": "王は軍の反乱によって王座を追われた。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "The young boxer dethroned the world champion.",
+      "ja": "その若いボクサーは世界王者を破って王座を奪った。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The team was dethroned after three years at the top.",
+      "ja": "そのチームは3年間首位にいたあと、その座から落とされた。"
+    },
+    {
+      "source": "original",
+      "label": "商品",
+      "en": "Smartphones dethroned digital cameras as the most popular way to take photos.",
+      "ja": "スマートフォンは、写真を撮るいちばん人気の手段という座をデジカメから奪った。"
+    },
+    {
+      "source": "original",
+      "label": "考え",
+      "en": "The new theory dethroned the old belief that the earth was the center of the universe.",
+      "ja": "新しい理論は、地球が宇宙の中心だという古い考えをその座から追いやった。"
+    },
+    {
+      "source": "original",
+      "label": "対",
+      "en": "He was enthroned at eighteen and dethroned at thirty.",
+      "ja": "彼は18歳で王位につき、30歳で王座を追われた。"
+    }
+  ],
+  "check_points": [
+    "depose・overthrow とのちがいが言えるか",
+    "王以外(王者・1位のもの)にも使えると知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・スポーツ・技術の長文で出る。「一番の座を奪う」の比喩用法に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5382
+    }
+  ]
+}
