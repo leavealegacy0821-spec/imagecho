@@ -1,0 +1,90 @@
+{
+  "word": "edict",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈiːdɪkt/",
+  "core_image": {
+    "text": "王や権力者が、上から一方的に言いわたす命令",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"110\" width=\"70\" height=\"30\"/><circle cx=\"65\" cy=\"22\" r=\"10\"/><line x1=\"65\" y1=\"32\" x2=\"65\" y2=\"76\"/><line x1=\"65\" y1=\"76\" x2=\"55\" y2=\"110\"/><line x1=\"65\" y1=\"76\" x2=\"75\" y2=\"110\"/><polygon points=\"57,12 59,4 64,10 69,4 73,12\"/><line x1=\"65\" y1=\"44\" x2=\"96\" y2=\"36\"/><line x1=\"65\" y1=\"44\" x2=\"52\" y2=\"64\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"104\" y1=\"46\" x2=\"142\" y2=\"52\"/><polyline points=\"135.7,47.1 142,52 134.5,54.7\"/></g><text x=\"124\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">命令だ!</text><text x=\"182\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">従う</text></svg>"
+  },
+  "etymology": "ラテン語 e-(外へ)+ dicere(言う)→ 外へ向けて言い出されたもの → 王・政府などが公に出す命令・布告(dictate=命じる、verdict=評決 と同じ dict)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official order given by a ruler or person in authority."
+    }
+  ],
+  "cautions": [
+    "edict=王・皇帝・権力者が出す公の命令(勅令・布告)。上から一方的なニュアンス",
+    "decree=権力者が決めて言いわたす法令(edict とほぼ同じだが、裁判所の判決にも使う)",
+    "比ゆで「有無を言わせない指図」(the boss's edict)",
+    "issue an edict=命令を出す"
+  ],
+  "patterns": [
+    {
+      "form": "issue an edict",
+      "meaning": "布告を出す"
+    },
+    {
+      "form": "an edict banning A",
+      "meaning": "Aを禁じる命令"
+    },
+    {
+      "form": "by royal edict",
+      "meaning": "王の命令によって"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "布告",
+      "en": "The emperor issued an edict banning foreign trade.",
+      "ja": "皇帝は外国との貿易を禁じる布告を出した。"
+    },
+    {
+      "source": "original",
+      "label": "王",
+      "en": "The tax was introduced by royal edict.",
+      "ja": "その税は王の命令によって導入された。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The Edict of Nantes granted religious freedom to Protestants.",
+      "ja": "ナントの勅令はプロテスタントに信仰の自由を認めた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The manager's latest edict is that no one may leave before six.",
+      "ja": "部長の最新のお達しは、6時前には誰も帰ってはいけないというものだ。"
+    },
+    {
+      "source": "original",
+      "label": "反発",
+      "en": "The people resisted the edict.",
+      "ja": "人々はその命令に抵抗した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A statute is debated and passed by lawmakers; an edict simply comes down from the ruler.",
+      "ja": "法律は議員が議論して可決するが、勅令は支配者から一方的に下される。"
+    }
+  ],
+  "check_points": [
+    "decree とのちがい(ほぼ同じ・上から)が言えるか",
+    "dict(言う)の語源とつなげられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "世界史がからむ長文で出る。issue an edict の型。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5527
+    }
+  ]
+}

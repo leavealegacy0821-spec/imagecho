@@ -1,0 +1,89 @@
+{
+  "word": "obituary",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/oʊˈbɪtʃueri/",
+  "core_image": {
+    "text": "亡くなった人の一生を短くまとめた、新聞の記事",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"40\" width=\"80\" height=\"100\"/><rect x=\"70\" y=\"52\" width=\"24\" height=\"28\"/><line x1=\"100\" y1=\"56\" x2=\"130\" y2=\"56\"/><line x1=\"100\" y1=\"66\" x2=\"130\" y2=\"66\"/><line x1=\"100\" y1=\"76\" x2=\"130\" y2=\"76\"/><line x1=\"70\" y1=\"92\" x2=\"130\" y2=\"92\"/><line x1=\"70\" y1=\"102\" x2=\"130\" y2=\"102\"/><line x1=\"70\" y1=\"112\" x2=\"130\" y2=\"112\"/><line x1=\"70\" y1=\"122\" x2=\"130\" y2=\"122\"/></g><text x=\"190\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">訃報</text><text x=\"190\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一生のまとめ</text></svg>"
+  },
+  "etymology": "ラテン語 obitus(死・去っていくこと:ob-(向かって)+ ire(行く))+ -ary → 死についての記事 → 新聞などの死亡記事・訃報(故人の経歴を紹介する)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an article in a newspaper about the life of someone who has recently died."
+    }
+  ],
+  "cautions": [
+    "obituary=新聞・雑誌に載る死亡記事(故人の経歴・業績を紹介する)。くだけて obit",
+    "eulogy=葬儀で読むスピーチ/obituary=新聞に書かれる記事",
+    "write / publish an obituary=訃報を書く・載せる",
+    "死亡を知らせるだけの短い広告は death notice"
+  ],
+  "patterns": [
+    {
+      "form": "write an obituary",
+      "meaning": "訃報記事を書く"
+    },
+    {
+      "form": "the obituary column",
+      "meaning": "訃報欄"
+    },
+    {
+      "form": "A's obituary",
+      "meaning": "Aの死亡記事"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "記事",
+      "en": "The newspaper published a long obituary of the scientist.",
+      "ja": "新聞はその科学者の長い死亡記事を載せた。"
+    },
+    {
+      "source": "original",
+      "label": "欄",
+      "en": "My grandfather reads the obituary column every morning.",
+      "ja": "祖父は毎朝訃報欄を読む。"
+    },
+    {
+      "source": "original",
+      "label": "書く",
+      "en": "Some reporters specialize in writing obituaries.",
+      "ja": "死亡記事を書くことを専門にする記者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "経歴",
+      "en": "Her obituary described her as a pioneer in women's education.",
+      "ja": "彼女の訃報は彼女を女性教育の先駆者と紹介した。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Critics wrote the band's obituary too early; they made a comeback.",
+      "ja": "批評家たちはそのバンドが終わったと早まって書いたが、彼らは復活した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The eulogy is spoken at the funeral; the obituary is printed in the paper.",
+      "ja": "弔辞は葬儀で語られ、死亡記事は新聞に印刷される。"
+    }
+  ],
+  "check_points": [
+    "eulogy とのちがい(話す/新聞の記事)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "伝記的な長文の導入や語彙問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5521
+    }
+  ]
+}

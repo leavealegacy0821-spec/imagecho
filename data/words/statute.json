@@ -1,0 +1,90 @@
+{
+  "word": "statute",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈstætʃuːt/",
+  "core_image": {
+    "text": "議会が文書にして、しっかり立てた法律",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"50\" width=\"70\" height=\"90\"/><line x1=\"72\" y1=\"66\" x2=\"118\" y2=\"66\"/><line x1=\"72\" y1=\"80\" x2=\"118\" y2=\"80\"/><line x1=\"72\" y1=\"94\" x2=\"118\" y2=\"94\"/><line x1=\"72\" y1=\"108\" x2=\"118\" y2=\"108\"/><polygon points=\"160,140 180,90 200,140\"/><line x1=\"180\" y1=\"90\" x2=\"180\" y2=\"60\"/></g><text x=\"95\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">成文法</text><text x=\"196\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">議会が定める</text></svg>"
+  },
+  "etymology": "ラテン語 statuere(立てる・定める:stare=立つ)→ 定めて立てられたもの → 議会で正式に制定され文書になった法律・法令(statue=立像、constitute=構成する と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a law that has been formally written down and passed by a parliament or other law-making body."
+    }
+  ],
+  "cautions": [
+    "statute=議会が制定した成文法(1本1本の法律)。law より固い",
+    "statue(像)・stature(背丈・名声)とつづりが似ているので注意",
+    "statute of limitations=時効(訴えられる期間を決めた法)",
+    "形容詞 statutory=法で定められた(statutory holiday=法定休日)"
+  ],
+  "patterns": [
+    {
+      "form": "by statute",
+      "meaning": "法律によって"
+    },
+    {
+      "form": "the statute of limitations",
+      "meaning": "時効"
+    },
+    {
+      "form": "statutory rights",
+      "meaning": "法定の権利"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "The statute prohibits the sale of alcohol to minors.",
+      "ja": "その法律は未成年者への酒類の販売を禁じている。"
+    },
+    {
+      "source": "original",
+      "label": "定める",
+      "en": "The minimum wage is set by statute.",
+      "ja": "最低賃金は法律で定められている。"
+    },
+    {
+      "source": "original",
+      "label": "時効",
+      "en": "The statute of limitations for the crime has expired.",
+      "ja": "その犯罪の時効は過ぎている。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Workers have a statutory right to paid holidays.",
+      "ja": "労働者には有給休暇を取る法定の権利がある。"
+    },
+    {
+      "source": "original",
+      "label": "書物",
+      "en": "The new statute came into force in April.",
+      "ja": "新しい法律は4月に施行された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A statute is passed by parliament, while an ordinance is made by a city.",
+      "ja": "法律は議会が制定し、条例は市が定める。"
+    }
+  ],
+  "check_points": [
+    "statue・stature と区別できるか",
+    "statute of limitations=時効 が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "法・政治の長文で出る。statue / stature / statute のつづりの区別が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5525
+    }
+  ]
+}

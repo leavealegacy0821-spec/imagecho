@@ -1,0 +1,89 @@
+{
+  "word": "ordinance",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɔːrdənəns/",
+  "core_image": {
+    "text": "市や町が、地域の中だけに出す決まり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"80\" width=\"40\" height=\"60\"/><polygon points=\"40,80 60,62 80,80\"/><rect x=\"90\" y=\"96\" width=\"30\" height=\"44\"/><rect x=\"130\" y=\"70\" width=\"34\" height=\"70\"/><polyline points=\"30,140 30,50 180,50 180,140\"/><rect x=\"190\" y=\"70\" width=\"30\" height=\"40\"/><line x1=\"196\" y1=\"82\" x2=\"214\" y2=\"82\"/><line x1=\"196\" y1=\"94\" x2=\"214\" y2=\"94\"/></g><text x=\"105\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この市の中だけ</text><text x=\"205\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">条例</text></svg>"
+  },
+  "etymology": "ラテン語 ordinare(順序よく並べる・定める:ordo=列・秩序)→ 秩序のために定めたもの → (主に米)市・町などの地方自治体が出す条例(order・ordinary と同じ根)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a law or rule made by a city or town government."
+    }
+  ],
+  "cautions": [
+    "ordinance=市・町など地方自治体が定める条例(その地域だけに効く)",
+    "statute=議会(国・州)の法律/ordinance=自治体の条例/regulation=役所の細かい規則",
+    "ordnance(大砲・兵器)とつづりが1字ちがい",
+    "a city ordinance against A=Aを禁じる市の条例"
+  ],
+  "patterns": [
+    {
+      "form": "a city ordinance",
+      "meaning": "市の条例"
+    },
+    {
+      "form": "pass an ordinance",
+      "meaning": "条例を可決する"
+    },
+    {
+      "form": "an ordinance banning A",
+      "meaning": "Aを禁止する条例"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "条例",
+      "en": "A city ordinance bans smoking in public parks.",
+      "ja": "市の条例で公園での喫煙は禁止されている。"
+    },
+    {
+      "source": "original",
+      "label": "可決",
+      "en": "The council passed an ordinance limiting noise at night.",
+      "ja": "市議会は夜間の騒音を制限する条例を可決した。"
+    },
+    {
+      "source": "original",
+      "label": "違反",
+      "en": "He was fined for violating a local ordinance.",
+      "ja": "彼は地元の条例に違反して罰金を科された。"
+    },
+    {
+      "source": "original",
+      "label": "ごみ",
+      "en": "A new ordinance requires residents to separate their garbage.",
+      "ja": "新しい条例は住民にごみの分別を義務づけている。"
+    },
+    {
+      "source": "original",
+      "label": "対象",
+      "en": "The ordinance applies only within the town limits.",
+      "ja": "その条例は町の区域内でのみ適用される。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A national statute applies everywhere, but an ordinance applies only in one city.",
+      "ja": "国の法律はどこでも適用されるが、条例は1つの市でしか適用されない。"
+    }
+  ],
+  "check_points": [
+    "statute・regulation とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・環境の長文(喫煙・騒音の規制など)で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5526
+    }
+  ]
+}
