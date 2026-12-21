@@ -1,0 +1,99 @@
+{
+  "word": "foregoing",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈfɔːrɡoʊɪŋ/",
+  "core_image": {
+    "text": "文章の中で、いま読んだところより前を歩いていった部分",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"30\" width=\"150\" height=\"104\"/><line x1=\"44\" y1=\"48\" x2=\"166\" y2=\"48\"/><line x1=\"44\" y1=\"62\" x2=\"166\" y2=\"62\"/><line x1=\"44\" y1=\"76\" x2=\"166\" y2=\"76\"/><line x1=\"44\" y1=\"104\" x2=\"166\" y2=\"104\"/><line x1=\"44\" y1=\"118\" x2=\"130\" y2=\"118\"/><polygon points=\"18,98 28,104 18,110\"/><line x1=\"198\" y1=\"104\" x2=\"198\" y2=\"48\"/><polyline points=\"194.2,55 198,48 201.8,55\"/></g><text x=\"105\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上に書いたこと</text><text x=\"212\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">今ここ</text></svg>"
+  },
+  "etymology": "fore(前に)+ go(行く)+ -ing → 前を行っている → (文書・話で)すでに述べた・上記の → the foregoing=前述のこと",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "just mentioned or stated before; preceding."
+    },
+    {
+      "pos": "名詞",
+      "text": "the foregoing: what has just been mentioned."
+    }
+  ],
+  "cautions": [
+    "foregoing=文章・話の中で「すでに述べた」(かたい書き言葉)。名詞の前に置く:the foregoing discussion",
+    "the foregoing=前述のこと(単数・複数どちらの扱いも)",
+    "forgo(〜なしで済ませる・あきらめる)と別の語。forego は forgo のつづりちがいとしても使われるので、foregoing の形でも文脈で判断",
+    "preceding=列ですぐ前の(時間・場所にも)/foregoing=文書の中ですでに書いたこと全体"
+  ],
+  "patterns": [
+    {
+      "form": "the foregoing discussion / analysis",
+      "meaning": "前述の議論・分析"
+    },
+    {
+      "form": "the foregoing",
+      "meaning": "前述のこと"
+    },
+    {
+      "form": "in the foregoing chapters",
+      "meaning": "前の章で"
+    },
+    {
+      "form": "in light of the foregoing",
+      "meaning": "以上のことをふまえて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The foregoing discussion shows that the plan has several weaknesses.",
+      "ja": "前述の議論から、その計画にいくつかの弱点があることがわかる。"
+    },
+    {
+      "source": "original",
+      "label": "章",
+      "en": "As explained in the foregoing chapters, climate affects culture.",
+      "ja": "前の章で説明したとおり、気候は文化に影響を与える。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The foregoing is only a summary of the main points.",
+      "ja": "以上は要点をまとめたものにすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "ふまえて",
+      "en": "In light of the foregoing, we recommend changing the rules.",
+      "ja": "以上のことをふまえて、規則の変更を勧める。"
+    },
+    {
+      "source": "original",
+      "label": "論文",
+      "en": "None of the foregoing arguments is entirely convincing.",
+      "ja": "前述の主張のどれも、完全に説得力があるわけではない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The foregoing examples were simple; the following ones are harder.",
+      "ja": "前の例は簡単だったが、次の例はもっと難しい。"
+    }
+  ],
+  "check_points": [
+    "the foregoing=前述のこと が読めるか",
+    "forgo(あきらめる)と混同しないか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・論文調の長文で the foregoing の形で出る。fore(前)+go(行く)で推測できるように。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5468
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "aforementioned",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/əˈfɔːrmenʃənd/",
+  "core_image": {
+    "text": "少し前にもう名前を出した、あの(人・物)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"100\" y2=\"58\"/><line x1=\"70\" y1=\"72\" x2=\"52\" y2=\"94\"/><rect x=\"150\" y=\"80\" width=\"50\" height=\"60\"/><line x1=\"104\" y1=\"54\" x2=\"168\" y2=\"74\" stroke-dasharray=\"5 5\"/><polyline points=\"162.4,68.2 168,74 160.2,75.6\"/></g><text x=\"150\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さっき言った</text><text x=\"175\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あれ</text></svg>"
+  },
+  "etymology": "a-(〜に)+ fore(前に)+ mention(言及する)+ -ed → 前に言及された → 前述の・先ほど述べた",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "mentioned earlier in the same piece of writing or speech."
+    }
+  ],
+  "cautions": [
+    "aforementioned=(文書・話で)先ほど名前を出した。the aforementioned A の形が多い(かたい・法律文書にも)",
+    "the aforementioned=前述の人・物(名詞のように使う)",
+    "foregoing=前に書いたこと(内容)全体/aforementioned=前に名前を出した特定の人・物",
+    "above-mentioned=上記の(ほぼ同じ意味)"
+  ],
+  "patterns": [
+    {
+      "form": "the aforementioned A",
+      "meaning": "前述のA"
+    },
+    {
+      "form": "the aforementioned",
+      "meaning": "前述の人・物"
+    },
+    {
+      "form": "above-mentioned",
+      "meaning": "上記の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The aforementioned study was carried out in 2020.",
+      "ja": "前述の研究は2020年に行われた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The aforementioned Mr. Sato will speak next.",
+      "ja": "先ほどお名前を出した佐藤さんが次に話します。"
+    },
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "The aforementioned parties agree to the following terms.",
+      "ja": "前記の当事者は以下の条件に同意する。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "Despite the aforementioned problems, the project succeeded.",
+      "ja": "前述の問題があったにもかかわらず、その計画は成功した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The aforementioned was not available for comment.",
+      "ja": "前述の人物はコメントを出せなかった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Please refer to the above-mentioned document.",
+      "ja": "上記の文書を参照してください。"
+    }
+  ],
+  "check_points": [
+    "the aforementioned A=前述のA と読めるか",
+    "foregoing とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論文・説明文・法律関係の英文で出る。fore(前)+mention(言及)で分解できれば意味がわかる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5469
+    }
+  ]
+}

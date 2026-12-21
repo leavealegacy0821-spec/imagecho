@@ -1,0 +1,100 @@
+{
+  "word": "antecedent",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˌæntɪˈsiːdnt/",
+  "core_image": {
+    "text": "あとのものより先に立って、前を歩いていたもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"94\"/><line x1=\"60\" y1=\"72\" x2=\"76\" y2=\"94\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"154\" y2=\"94\"/><line x1=\"170\" y1=\"72\" x2=\"186\" y2=\"94\"/><line x1=\"150\" y1=\"40\" x2=\"84\" y2=\"40\" stroke-dasharray=\"5 5\"/><polyline points=\"91,43.8 84,40 91,36.2\"/></g><text x=\"60\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">先に立つもの</text><text x=\"170\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あと</text></svg>"
+  },
+  "etymology": "ante(前に。anticipate・ancestor と同じ)+ cede(行く。precede と同じ)→ 前を行くもの → 先行するもの・前身・(文法の)先行詞 → antecedents=祖先・経歴",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a thing or event that existed or happened before another and may have influenced it; (grammar) the word that a pronoun refers to; antecedents: ancestors or past history."
+    },
+    {
+      "pos": "形容詞",
+      "text": "existing or happening before something else."
+    }
+  ],
+  "cautions": [
+    "antecedent=あとのものより前にあり、それにつながるもの(前身・先行するもの)。文法では「先行詞」(関係代名詞が指す名詞)",
+    "antecedents(複数)=祖先・経歴・生い立ち",
+    "antecedent to A=Aに先立つ(形容詞・かたい)",
+    "precursor=あとに来るものを予告する先がけ/predecessor=前任者/antecedent=前にあって、あとのものの元になったもの"
+  ],
+  "patterns": [
+    {
+      "form": "the antecedent of A",
+      "meaning": "Aの前身・Aに先立つもの"
+    },
+    {
+      "form": "the antecedent (of a relative pronoun)",
+      "meaning": "(関係代名詞の)先行詞"
+    },
+    {
+      "form": "one's antecedents",
+      "meaning": "祖先・経歴"
+    },
+    {
+      "form": "antecedent to A",
+      "meaning": "Aに先立つ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "The abacus is an antecedent of the modern calculator.",
+      "ja": "そろばんは現代の電卓の前身である。"
+    },
+    {
+      "source": "original",
+      "label": "文法",
+      "en": "In \"the book which I read,\" \"the book\" is the antecedent of \"which.\"",
+      "ja": "\"the book which I read\" では、\"the book\" が which の先行詞だ。"
+    },
+    {
+      "source": "original",
+      "label": "祖先",
+      "en": "Little is known about his antecedents.",
+      "ja": "彼の祖先・生い立ちについてはほとんど知られていない。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The war had its antecedents in long-standing border disputes.",
+      "ja": "その戦争の前段には、長年の国境紛争があった。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "These events were antecedent to the revolution.",
+      "ja": "これらの出来事は革命に先立って起きた。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Researchers studied the antecedents of violent behavior.",
+      "ja": "研究者たちは暴力的な行動に先立つ要因を調べた。"
+    }
+  ],
+  "check_points": [
+    "先行詞=antecedent と言えるか",
+    "antecedents=祖先・経歴 が読めるか",
+    "precursor・predecessor とのちがい"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文法用語(先行詞)として、また評論で「前身・先行要因」の意味で出る。ante(前)+cede(行く)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5471
+    }
+  ]
+}
