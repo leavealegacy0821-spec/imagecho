@@ -1,0 +1,100 @@
+{
+  "word": "bail",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/beɪl/",
+  "core_image": {
+    "text": "お金を預けて、捕まった人をいったん外へ出すこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"80\" height=\"90\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"140\"/><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"140\"/><line x1=\"90\" y1=\"50\" x2=\"90\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"160\" y2=\"92\"/><line x1=\"180\" y1=\"72\" x2=\"200\" y2=\"92\"/><line x1=\"116\" y1=\"80\" x2=\"160\" y2=\"80\"/><polyline points=\"153,76.2 160,80 153,83.8\"/><circle cx=\"138\" cy=\"112\" r=\"10\"/></g><text x=\"70\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">留置場</text><text x=\"138\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">保釈金</text></svg>"
+  },
+  "etymology": "古フランス語 baillier(預ける・引き渡す)→ 身柄を預かってもらうお金 → 保釈(金)→ bail A out=Aを保釈させる → 困っている人・会社を救い出す",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "money paid to a court so that an accused person can be free until the trial."
+    },
+    {
+      "pos": "動詞",
+      "text": "bail A out: to pay money so that someone can leave prison; to help someone out of a difficult situation, especially with money."
+    }
+  ],
+  "cautions": [
+    "be released on bail=保釈される(on bail の前置詞)",
+    "bail A out=A(人・会社)を保釈させる/(お金で)窮地から救う。名詞 bailout=救済(措置)",
+    "裁判(trial)の前に一時的に出るだけで、無罪になったわけではない。parole=刑期の途中で出る仮釈放",
+    "くだけて bail (on A)=(約束を)すっぽかす・途中で抜ける"
+  ],
+  "patterns": [
+    {
+      "form": "be released on bail",
+      "meaning": "保釈される"
+    },
+    {
+      "form": "be granted / refused bail",
+      "meaning": "保釈が認められる/されない"
+    },
+    {
+      "form": "bail A out",
+      "meaning": "Aを保釈させる・窮地から救う"
+    },
+    {
+      "form": "a bailout",
+      "meaning": "(政府の)救済措置"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "保釈",
+      "en": "He was released on bail until the trial.",
+      "ja": "彼は裁判まで保釈された。"
+    },
+    {
+      "source": "original",
+      "label": "保釈金",
+      "en": "Bail was set at ten thousand dollars.",
+      "ja": "保釈金は1万ドルに決められた。"
+    },
+    {
+      "source": "original",
+      "label": "却下",
+      "en": "The judge refused bail because he might run away.",
+      "ja": "逃げるおそれがあるため、裁判官は保釈を認めなかった。"
+    },
+    {
+      "source": "original",
+      "label": "保釈させる",
+      "en": "His father paid to bail him out.",
+      "ja": "父親がお金を払って彼を保釈させた。"
+    },
+    {
+      "source": "original",
+      "label": "救済",
+      "en": "The government bailed out the failing bank.",
+      "ja": "政府は破綻しかけた銀行を救済した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Bail lets you out before the trial; parole lets you out before your sentence ends.",
+      "ja": "bail は裁判前に出ること、parole は刑期が終わる前に出ることだ。"
+    }
+  ],
+  "check_points": [
+    "on bail の前置詞が言えるか",
+    "bail out の2つの意味が言えるか",
+    "parole とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "事件・経済の長文で released on bail、government bailout。bail out は句動詞で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5507
+    }
+  ]
+}

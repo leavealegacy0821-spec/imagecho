@@ -1,0 +1,94 @@
+{
+  "word": "burglary",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbɝːɡləri/",
+  "core_image": {
+    "text": "留守の家などに忍びこんで、物を盗むこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"30,80 90,40 150,80\"/><rect x=\"40\" y=\"80\" width=\"100\" height=\"60\"/><rect x=\"60\" y=\"94\" width=\"26\" height=\"22\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"72\" x2=\"160\" y2=\"80\"/><line x1=\"190\" y1=\"72\" x2=\"170\" y2=\"92\"/><line x1=\"172\" y1=\"60\" x2=\"98\" y2=\"100\"/><polyline points=\"106,100 98,100 102.4,93.3\"/></g><text x=\"90\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">留守の家</text><text x=\"214\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">忍びこむ</text></svg>"
+  },
+  "etymology": "burglar(押し入りどろぼう)+ -y → 建物に押し入る・忍びこむ盗み → 空き巣・住居侵入窃盗(人と顔を合わせないのがふつう)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of entering a building illegally in order to steal things."
+    }
+  ],
+  "cautions": [
+    "burglary=建物に忍びこむ盗み(空き巣・夜盗)。人への暴力はふつう伴わない",
+    "robbery=人をおどして奪う(人が相手)/burglary=建物が相手",
+    "動詞は burgle(英)/burglarize(米)。人は burglar",
+    "house was burgled / broken into(受け身でよく出る)"
+  ],
+  "patterns": [
+    {
+      "form": "a burglary at A",
+      "meaning": "Aでの空き巣"
+    },
+    {
+      "form": "commit (a) burglary",
+      "meaning": "住居侵入窃盗をはたらく"
+    },
+    {
+      "form": "a burglar alarm",
+      "meaning": "防犯ベル"
+    },
+    {
+      "form": "be burgled / broken into",
+      "meaning": "空き巣に入られる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "空き巣",
+      "en": "There was a burglary at the house next door last night.",
+      "ja": "昨夜、隣の家に空き巣が入った。"
+    },
+    {
+      "source": "original",
+      "label": "留守",
+      "en": "Most burglaries happen when people are away on holiday.",
+      "ja": "空き巣の多くは住人が休暇で留守のときに起こる。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Our house was burgled while we were out.",
+      "ja": "私たちが出かけている間に家に空き巣が入った。"
+    },
+    {
+      "source": "original",
+      "label": "防犯",
+      "en": "They installed a burglar alarm after the break-in.",
+      "ja": "押し入られたあと、彼らは防犯ベルを取りつけた。"
+    },
+    {
+      "source": "original",
+      "label": "罪",
+      "en": "The man was charged with burglary.",
+      "ja": "その男は住居侵入窃盗の罪で起訴された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "It was a burglary, not a robbery — nobody was home.",
+      "ja": "それは強盗ではなく空き巣だった。誰も家にいなかった。"
+    }
+  ],
+  "check_points": [
+    "robbery とのちがい(人か建物か)が言えるか",
+    "burglar / burgle が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "防犯・地域の長文で出る。robbery との区別、受け身 be burgled が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5499
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "word": "robbery",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈrɑːbəri/",
+  "core_image": {
+    "text": "人に向かっておどし・力で、物を奪い取ること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"50\" y2=\"50\"/><line x1=\"70\" y1=\"72\" x2=\"90\" y2=\"50\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"120\" y2=\"72\"/><line x1=\"170\" y1=\"72\" x2=\"186\" y2=\"96\"/><line x1=\"92\" y1=\"118\" x2=\"146\" y2=\"118\"/><polyline points=\"139,114.2 146,118 139,121.8\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">おどされる人</text><text x=\"200\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">奪う</text></svg>"
+  },
+  "etymology": "rob(奪う)+ -ery → 人(や銀行・店)から力ずくで奪い取ること → 強盗(必ず「人」が相手で、暴力やおどしを伴う)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of stealing money or goods from a person or place, especially using force or threats."
+    }
+  ],
+  "cautions": [
+    "robbery=人をおどして・力ずくで奪う強盗(armed robbery=武装強盗)",
+    "rob の型:rob B of A=BからAを奪う(rob A from B は×)。steal A from B と目的語が逆",
+    "burglary=建物に忍びこむ/theft=盗みの総称/robbery=人が相手",
+    "人は robber。a bank robbery=銀行強盗(場所を相手にしても中の人をおどす)"
+  ],
+  "patterns": [
+    {
+      "form": "armed robbery",
+      "meaning": "武装強盗"
+    },
+    {
+      "form": "a bank robbery",
+      "meaning": "銀行強盗"
+    },
+    {
+      "form": "rob B of A",
+      "meaning": "BからAを奪う"
+    },
+    {
+      "form": "commit (a) robbery",
+      "meaning": "強盗をはたらく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "銀行",
+      "en": "Three men were arrested for the bank robbery.",
+      "ja": "3人の男が銀行強盗で逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "武装",
+      "en": "He was sent to prison for armed robbery.",
+      "ja": "彼は武装強盗で刑務所に送られた。"
+    },
+    {
+      "source": "original",
+      "label": "rob of",
+      "en": "Two men robbed her of her purse.",
+      "ja": "2人の男が彼女から財布を奪った。"
+    },
+    {
+      "source": "original",
+      "label": "steal from",
+      "en": "Someone stole her purse from her bag.",
+      "ja": "誰かが彼女のかばんから財布を盗んだ。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The injury robbed him of his chance to play.",
+      "ja": "けがで彼は試合に出る機会を奪われた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A robbery involves threats; a theft may not.",
+      "ja": "強盗にはおどしが伴うが、窃盗はそうとは限らない。"
+    }
+  ],
+  "check_points": [
+    "rob B of A の型が言えるか",
+    "steal A from B との目的語のちがいが言えるか",
+    "burglary とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "rob B of A は語法・整序の定番(steal との区別)。robbery / burglary / theft の区別も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5500
+    }
+  ]
+}

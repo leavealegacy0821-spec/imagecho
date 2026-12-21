@@ -1,0 +1,94 @@
+{
+  "word": "theft",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/θeft/",
+  "core_image": {
+    "text": "人の物を、こっそり持ち去ること(盗みの総称)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"100\" width=\"40\" height=\"40\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"72\" x2=\"128\" y2=\"96\"/><line x1=\"150\" y1=\"72\" x2=\"170\" y2=\"92\"/><rect x=\"112\" y=\"96\" width=\"20\" height=\"16\"/><line x1=\"176\" y1=\"120\" x2=\"214\" y2=\"120\"/><polyline points=\"207,116.2 214,120 207,123.8\"/></g><text x=\"60\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">人の物</text><text x=\"200\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">持ち去る</text></svg>"
+  },
+  "etymology": "thief(どろぼう)の名詞形 → こっそり取って持ち去ること → 盗み・窃盗の一般的な言い方(力ずくでも、忍びこみでもない「ただの盗み」も含む総称)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the crime of stealing something from a person or place."
+    }
+  ],
+  "cautions": [
+    "theft=盗みの総称(不可算が多い)。car theft=自動車盗、identity theft=なりすまし(個人情報の盗用)",
+    "robbery=人をおどして・力ずくで奪う/burglary=建物に忍びこんで盗む/theft=手段を問わない盗み",
+    "動詞は steal(steal A from B)。rob は「人・場所」を目的語にとる(rob B of A)",
+    "thief(どろぼう、複数 thieves)とつづりと発音をまちがえない"
+  ],
+  "patterns": [
+    {
+      "form": "car / bicycle theft",
+      "meaning": "自動車/自転車の盗難"
+    },
+    {
+      "form": "identity theft",
+      "meaning": "なりすまし・個人情報の盗用"
+    },
+    {
+      "form": "report a theft",
+      "meaning": "盗難を届け出る"
+    },
+    {
+      "form": "the theft of A",
+      "meaning": "Aの盗難"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "盗難",
+      "en": "He reported the theft of his bike to the police.",
+      "ja": "彼は自転車の盗難を警察に届け出た。"
+    },
+    {
+      "source": "original",
+      "label": "増加",
+      "en": "Car theft has fallen in recent years.",
+      "ja": "自動車の盗難は近年減っている。"
+    },
+    {
+      "source": "original",
+      "label": "なりすまし",
+      "en": "Identity theft is a growing problem online.",
+      "ja": "なりすましはネット上で深刻化している問題だ。"
+    },
+    {
+      "source": "original",
+      "label": "罪",
+      "en": "She was arrested for theft.",
+      "ja": "彼女は窃盗の罪で逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "予防",
+      "en": "Lock your bag to prevent theft.",
+      "ja": "盗難を防ぐためにかばんに鍵をかけなさい。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "It was not a robbery but a simple theft — no one was threatened.",
+      "ja": "それは強盗ではなくただの窃盗だった。誰もおどされていなかった。"
+    }
+  ],
+  "check_points": [
+    "robbery・burglary とのちがいが言えるか",
+    "動詞 steal と rob の目的語のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "社会の長文で identity theft、car theft。robbery / burglary との区別が語彙問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5498
+    }
+  ]
+}

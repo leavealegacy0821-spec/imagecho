@@ -5592,7 +5592,7 @@
     },
     {
       "title": "使い分け:法律・罪",
-      "note": "law=みんなが従うよう定めて置かれた法律・法則 ／ rule=団体の規則 ／ justice=てんびんが釣り合う正義・公正・司法 ／ court=囲まれた場で開く裁判所・コート ／ crime=法律に反する犯罪(commit a crime) ／ offense=規則違反・気分を害すること ／ sin=神や良心にそむく罪 ／ criminal=罪を犯した人 ／ suspect=容疑者 ／ victim=害を受けた被害者 ／ innocent=害を与えていない無罪の・無邪気な ／ guilty=罪を犯している・やましい",
+      "note": "law=みんなが従うよう定めて置かれた法律・法則 ／ rule=団体の規則 ／ justice=てんびんが釣り合う正義・公正・司法 ／ court=囲まれた場で開く裁判所・コート ／ crime=法律に反する犯罪(commit a crime) ／ offense=規則違反・気分を害すること ／ sin=神や良心にそむく罪 ／ criminal=罪を犯した人 ／ suspect=容疑者 ／ victim=害を受けた被害者 ／ innocent=害を与えていない無罪の・無邪気な ／ guilty=罪を犯している・やましい ／ violation=守るべき線をはっきり踏み越える違反・侵害(in violation of) ／ infringement=人の権利の領分にじわりと入りこむ侵害(copyright infringement) ／ misconduct=立場ある人のすべきでないふるまい(犯罪より広い)",
       "words": [
         "law",
         "justice",
@@ -5604,12 +5604,15 @@
         "suspect",
         "victim",
         "innocent",
-        "guilty"
+        "guilty",
+        "violation",
+        "infringement",
+        "misconduct"
       ]
     },
     {
       "title": "使い分け:裁判・法の手続き",
-      "note": "legislation=議会が運んできて置く法律(まとめて・不可算) ／ regulation=定規でそろえる役所の細かい規則・規制 ／ sue=相手のあとを追って訴える(個人・民事、sue A for B) ／ prosecute=国が罪を最後まで追いつめて起訴する(刑事) ／ lawsuit=法の場で相手を追う訴訟(名詞) ／ defendant=訴えられて身を守る被告 ／ testimony=証人がことばで差し出す証言 ／ jury=誓って判断するふつうの市民の一団 ／ verdict=真実はこれだと言い渡す評決 ／ penalty=決まりを破った痛みとして払う罰・罰金 ／ litigate=争いを法廷へ持ちこんで進める(人を目的語にしない。sue とちがう) ／ plaintiff=ひどい目にあったと訴え出た民事の原告(⇔defendant) ／ probation=刑務所に入れず社会で様子を見る保護観察(試用期間も) ／ parole=刑務所に入った人を、約束つきで刑期の途中に出す仮釈放 ／ prosecutor=国の側から罪を追いつめる検察官(責める側) ／ attorney=本人の代わりに法の手続きをする代理人・(米)弁護士 ／ counsel=相談を受けて助言する(人)・弁護人(council=議会とは別) ／ culprit=実際にやった張本人・問題の原因(suspect=まだ疑われているだけ) ／ alibi=事件のとき「別の場所にいた」証明",
+      "note": "legislation=議会が運んできて置く法律(まとめて・不可算) ／ regulation=定規でそろえる役所の細かい規則・規制 ／ sue=相手のあとを追って訴える(個人・民事、sue A for B) ／ prosecute=国が罪を最後まで追いつめて起訴する(刑事) ／ lawsuit=法の場で相手を追う訴訟(名詞) ／ defendant=訴えられて身を守る被告 ／ testimony=証人がことばで差し出す証言 ／ jury=誓って判断するふつうの市民の一団 ／ verdict=真実はこれだと言い渡す評決 ／ penalty=決まりを破った痛みとして払う罰・罰金 ／ litigate=争いを法廷へ持ちこんで進める(人を目的語にしない。sue とちがう) ／ plaintiff=ひどい目にあったと訴え出た民事の原告(⇔defendant) ／ probation=刑務所に入れず社会で様子を見る保護観察(試用期間も) ／ parole=刑務所に入った人を、約束つきで刑期の途中に出す仮釈放 ／ prosecutor=国の側から罪を追いつめる検察官(責める側) ／ attorney=本人の代わりに法の手続きをする代理人・(米)弁護士 ／ counsel=相談を受けて助言する(人)・弁護人(council=議会とは別) ／ culprit=実際にやった張本人・問題の原因(suspect=まだ疑われているだけ) ／ alibi=事件のとき「別の場所にいた」証明 ／ bail=お金を預けて裁判前にいったん外へ出る保釈(on bail、parole は刑期途中の仮釈放)",
       "words": [
         "legislation",
         "regulation",
@@ -5629,7 +5632,8 @@
         "attorney",
         "counsel",
         "culprit",
-        "alibi"
+        "alibi",
+        "bail"
       ]
     },
     {
@@ -8260,6 +8264,18 @@
         "morass",
         "mire",
         "bog"
+      ]
+    },
+    {
+      "title": "使い分け:犯罪の種類",
+      "note": "theft=手段を問わず人の物を持ち去る盗みの総称(steal A from B) ／ burglary=留守の建物に忍びこむ空き巣(相手は建物) ／ robbery=人をおどし力ずくで奪う強盗(rob B of A、相手は人) ／ shoplifting=客のふりをして店の商品をこっそり持ち出す万引き ／ arson=わざと火をつける放火 ／ vandalism=盗まずに公共物などをわざと壊す・汚す破壊行為",
+      "words": [
+        "theft",
+        "burglary",
+        "robbery",
+        "shoplifting",
+        "arson",
+        "vandalism"
       ]
     },
     {
