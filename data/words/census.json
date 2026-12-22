@@ -1,0 +1,90 @@
+{
+  "word": "census",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsensəs/",
+  "core_image": {
+    "text": "国じゅうの人を、ひとりずつ数えて記録すること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"38\" y2=\"96\"/><line x1=\"50\" y1=\"72\" x2=\"62\" y2=\"96\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"100\" y1=\"72\" x2=\"88\" y2=\"96\"/><line x1=\"100\" y1=\"72\" x2=\"112\" y2=\"96\"/><rect x=\"160\" y=\"66\" width=\"56\" height=\"70\"/><line x1=\"170\" y1=\"82\" x2=\"206\" y2=\"82\"/><line x1=\"170\" y1=\"96\" x2=\"206\" y2=\"96\"/><line x1=\"170\" y1=\"110\" x2=\"206\" y2=\"110\"/><line x1=\"170\" y1=\"124\" x2=\"206\" y2=\"124\"/></g><text x=\"75\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひとりずつ</text><text x=\"188\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">記録</text></svg>"
+  },
+  "etymology": "ラテン語 censere(評価する・査定する)→ 古代ローマで市民を数えて財産を査定したこと → 国勢調査・人口調査/(動植物の)全数調査(censor=検閲官 も同語源)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official count of all the people in a country, with information about their age, job, etc."
+    }
+  ],
+  "cautions": [
+    "census=国が全員を数える公式調査(国勢調査)。carry out / take a census",
+    "survey=一部を選んで聞く調査/census=全員(全数)を数える調査",
+    "動物の数を調べる全数調査にも使う(a bird census)",
+    "censor(検閲する)・censure(非難する)とつづりを混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "take / carry out a census",
+      "meaning": "国勢調査を行う"
+    },
+    {
+      "form": "census data / figures",
+      "meaning": "国勢調査のデータ"
+    },
+    {
+      "form": "according to the census",
+      "meaning": "国勢調査によると"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "実施",
+      "en": "Japan takes a census every five years.",
+      "ja": "日本は5年ごとに国勢調査を行う。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Census data show that the population is aging.",
+      "ja": "国勢調査のデータは人口が高齢化していることを示している。"
+    },
+    {
+      "source": "original",
+      "label": "によると",
+      "en": "According to the latest census, the city has 300,000 people.",
+      "ja": "最新の国勢調査によると、その市の人口は30万人だ。"
+    },
+    {
+      "source": "original",
+      "label": "回答",
+      "en": "Every household must fill out the census form.",
+      "ja": "すべての世帯が国勢調査の用紙に記入しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Volunteers joined the annual bird census.",
+      "ja": "ボランティアが毎年の野鳥全数調査に参加した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A survey asks some people, but a census counts everyone.",
+      "ja": "調査は一部の人に聞くが、国勢調査は全員を数える。"
+    }
+  ],
+  "check_points": [
+    "survey とのちがい(全数)が言えるか",
+    "take a census の型が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "人口・社会問題の長文やグラフ問題で出る。census data の形で読めればよい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5532
+    }
+  ]
+}

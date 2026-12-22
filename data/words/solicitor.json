@@ -1,0 +1,90 @@
+{
+  "word": "solicitor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/səˈlɪsɪtər/",
+  "core_image": {
+    "text": "依頼人の相談にのり、書類や手続きを引き受ける弁護士",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"90\" width=\"60\" height=\"10\"/><line x1=\"96\" y1=\"100\" x2=\"96\" y2=\"140\"/><line x1=\"144\" y1=\"100\" x2=\"144\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"92\" y2=\"84\"/><line x1=\"60\" y1=\"72\" x2=\"46\" y2=\"96\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"148\" y2=\"84\"/><line x1=\"180\" y1=\"72\" x2=\"194\" y2=\"96\"/><rect x=\"110\" y=\"80\" width=\"20\" height=\"10\"/></g><text x=\"60\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">依頼人</text><text x=\"180\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">書類・相談</text></svg>"
+  },
+  "etymology": "solicit(熱心に求める・頼む:ラテン語 sollicitare=かき立てる)+ -or → 依頼人のために動き回り手続きを求める人 → (英)事務弁護士(相談・契約・遺言など)/(米)市・州の法務官",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "(in Britain) a lawyer who gives legal advice, prepares documents, and sometimes speaks in lower courts."
+    }
+  ],
+  "cautions": [
+    "solicitor=(英)相談・書類・手続きを引き受ける事務弁護士。barrister=法廷弁論の専門",
+    "solicit=熱心に求める(solicit advice / donations)。solicitation=勧誘",
+    "米国の the Solicitor General=訴訟長官(政府の法務官)",
+    "米国では弁護士は lawyer / attorney がふつう"
+  ],
+  "patterns": [
+    {
+      "form": "consult a solicitor",
+      "meaning": "事務弁護士に相談する"
+    },
+    {
+      "form": "a firm of solicitors",
+      "meaning": "法律事務所"
+    },
+    {
+      "form": "solicit A (from B)",
+      "meaning": "(Bに)Aを熱心に求める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "相談",
+      "en": "You should consult a solicitor before signing the contract.",
+      "ja": "契約に署名する前に事務弁護士に相談すべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "遺言",
+      "en": "Her solicitor helped her write a will.",
+      "ja": "事務弁護士が彼女の遺言書作成を手伝った。"
+    },
+    {
+      "source": "original",
+      "label": "事務所",
+      "en": "He works for a firm of solicitors in London.",
+      "ja": "彼はロンドンの法律事務所で働いている。"
+    },
+    {
+      "source": "original",
+      "label": "手続き",
+      "en": "The solicitor handled the sale of the house.",
+      "ja": "事務弁護士が家の売却手続きを担当した。"
+    },
+    {
+      "source": "original",
+      "label": "solicit",
+      "en": "The charity solicited donations from local businesses.",
+      "ja": "その慈善団体は地元企業に寄付を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "You visit a solicitor's office, but you see a barrister in court.",
+      "ja": "事務弁護士には事務所で会い、法廷弁護士には法廷で会う。"
+    }
+  ],
+  "check_points": [
+    "barrister とのちがいが言えるか",
+    "solicit=熱心に求める が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "英国の法制度の長文で barrister と対で出る。動詞 solicit も語彙問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5537
+    }
+  ]
+}

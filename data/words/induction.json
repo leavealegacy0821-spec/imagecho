@@ -1,0 +1,94 @@
+{
+  "word": "induction",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪnˈdʌkʃən/",
+  "core_image": {
+    "text": "中へ導き入れること(人を組織へ、事例から法則へ)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"60\" r=\"8\"/><circle cx=\"40\" cy=\"90\" r=\"8\"/><circle cx=\"40\" cy=\"120\" r=\"8\"/><line x1=\"52\" y1=\"60\" x2=\"120\" y2=\"86\"/><polyline points=\"114.8,79.9 120,86 112.1,87.1\"/><line x1=\"52\" y1=\"90\" x2=\"120\" y2=\"90\"/><polyline points=\"113,86.2 120,90 113,93.8\"/><line x1=\"52\" y1=\"120\" x2=\"120\" y2=\"94\"/><polyline points=\"112.1,92.9 120,94 114.8,100.1\"/><rect x=\"130\" y=\"70\" width=\"90\" height=\"40\"/></g><text x=\"40\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">事例</text><text x=\"175\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法則へ</text></svg>"
+  },
+  "etymology": "in-(中へ)+ ducere(導く)→ 中へ導き入れる → ①新人を組織に迎え入れること(就任・入会・研修) ②個々の事例から一般法則を導く帰納法 ③(電気・磁気の)誘導/出産の誘発(動詞 induce=引き起こす、説得して〜させる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the process of introducing someone to a new job or organization; also, a way of reasoning from particular facts to a general rule."
+    }
+  ],
+  "cautions": [
+    "induction=中へ導き入れる。①入会・就任・新人研修 ②帰納法 の両方が出る",
+    "deduction=一般法則から個別へ(演繹)/induction=個別の事例から一般法則へ(帰納)",
+    "induce A to do=Aに〜する気にさせる/induce=(症状などを)引き起こす",
+    "an induction course / program=新人研修"
+  ],
+  "patterns": [
+    {
+      "form": "an induction course / program",
+      "meaning": "新人研修"
+    },
+    {
+      "form": "induction into A",
+      "meaning": "Aへの入会・就任"
+    },
+    {
+      "form": "by induction",
+      "meaning": "帰納的に"
+    },
+    {
+      "form": "induce A to do",
+      "meaning": "Aを説いて〜させる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "研修",
+      "en": "New employees attend a two-day induction course.",
+      "ja": "新入社員は2日間の新人研修に出る。"
+    },
+    {
+      "source": "original",
+      "label": "入会",
+      "en": "His induction into the Hall of Fame was a proud moment.",
+      "ja": "殿堂入りは彼にとって誇らしい瞬間だった。"
+    },
+    {
+      "source": "original",
+      "label": "帰納法",
+      "en": "Induction moves from many examples to a general rule.",
+      "ja": "帰納法は多くの例から一般的な規則へと進む。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Deduction starts from a rule; induction ends with one.",
+      "ja": "演繹は規則から出発し、帰納は規則にたどり着く。"
+    },
+    {
+      "source": "original",
+      "label": "誘発",
+      "en": "The doctor decided on the induction of labor.",
+      "ja": "医師は分娩誘発を行うことにした。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Nothing could induce me to change my mind.",
+      "ja": "何があっても私の考えは変わらない。"
+    }
+  ],
+  "check_points": [
+    "deduction(演繹)とのちがいが言えるか",
+    "induce A to do の型が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論理を扱う評論文で deduction と対で出る。induce A to do は語法問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5531
+    }
+  ]
+}

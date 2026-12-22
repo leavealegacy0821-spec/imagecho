@@ -1,0 +1,90 @@
+{
+  "word": "barrister",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbærɪstər/",
+  "core_image": {
+    "text": "法廷の仕切り(柵)の前に立って弁じる弁護士",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"110\" x2=\"120\" y2=\"110\"/><line x1=\"30\" y1=\"110\" x2=\"30\" y2=\"140\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"140\"/><line x1=\"90\" y1=\"110\" x2=\"90\" y2=\"140\"/><line x1=\"120\" y1=\"110\" x2=\"120\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"210\" y2=\"56\"/><line x1=\"170\" y1=\"72\" x2=\"156\" y2=\"96\"/></g><text x=\"70\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法廷の柵</text><text x=\"90\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法廷で弁じる</text></svg>"
+  },
+  "etymology": "bar(法廷の仕切り・柵)+ -ister(人)→ 法廷の柵の前に立つことを許された人 → (英国の)法廷弁護士(the bar=法曹界、be called to the bar=法廷弁護士になる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "(in Britain) a lawyer who has the right to speak and argue in higher courts of law."
+    }
+  ],
+  "cautions": [
+    "barrister=(英)法廷で弁論する弁護士。solicitor=(英)依頼人の相談・書類を担当する事務弁護士",
+    "米国では両方まとめて lawyer / attorney",
+    "the bar=法曹界、弁護士の職(bar は「法廷の仕切り」から)",
+    "counsel=法廷で依頼人を代表する弁護人(役割の名前)"
+  ],
+  "patterns": [
+    {
+      "form": "a defense barrister",
+      "meaning": "被告側の法廷弁護士"
+    },
+    {
+      "form": "be called to the bar",
+      "meaning": "法廷弁護士の資格を得る"
+    },
+    {
+      "form": "instruct a barrister",
+      "meaning": "法廷弁護士に依頼する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "法廷",
+      "en": "The barrister argued the case in front of the jury.",
+      "ja": "法廷弁護士は陪審の前で弁論した。"
+    },
+    {
+      "source": "original",
+      "label": "資格",
+      "en": "She was called to the bar at the age of twenty-five.",
+      "ja": "彼女は25歳で法廷弁護士の資格を得た。"
+    },
+    {
+      "source": "original",
+      "label": "依頼",
+      "en": "His solicitor instructed a barrister to represent him in court.",
+      "ja": "彼の事務弁護士が、法廷で彼の代理をする法廷弁護士に依頼した。"
+    },
+    {
+      "source": "original",
+      "label": "弁護",
+      "en": "A skilled barrister can change the outcome of a trial.",
+      "ja": "腕のいい法廷弁護士は裁判の結果を変えうる。"
+    },
+    {
+      "source": "original",
+      "label": "かつら",
+      "en": "In Britain, barristers traditionally wear wigs in court.",
+      "ja": "英国では法廷弁護士は伝統的に法廷でかつらをつける。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A solicitor prepares the case, and a barrister presents it in court.",
+      "ja": "事務弁護士が事件の準備をし、法廷弁護士が法廷でそれを弁じる。"
+    }
+  ],
+  "check_points": [
+    "solicitor とのちがいが言えるか",
+    "the bar=法曹界 が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "英国の法制度の長文で solicitor と対で出る。bar の語源が鍵。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5536
+    }
+  ]
+}

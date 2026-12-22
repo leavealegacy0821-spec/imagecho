@@ -1,0 +1,94 @@
+{
+  "word": "inference",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɪnfərəns/",
+  "core_image": {
+    "text": "わかっている事実から、中へ運びこんで結論を引き出すこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"60\" width=\"30\" height=\"24\"/><rect x=\"30\" y=\"96\" width=\"30\" height=\"24\"/><line x1=\"64\" y1=\"72\" x2=\"120\" y2=\"88\"/><polyline points=\"114.3,82.4 120,88 112.2,89.8\"/><line x1=\"64\" y1=\"108\" x2=\"120\" y2=\"92\"/><polyline points=\"112.2,90.2 120,92 114.3,97.6\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"72\" x2=\"136\" y2=\"96\"/><line x1=\"150\" y1=\"72\" x2=\"164\" y2=\"96\"/><circle cx=\"190\" cy=\"40\" r=\"10\"/></g><text x=\"45\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">事実</text><text x=\"200\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結論</text></svg>"
+  },
+  "etymology": "in-(中へ)+ ferre(運ぶ)→ 事実から考えを中へ運びこむ → 手がかりから結論を導くこと・推論/導いた結論(動詞 infer=推論する。refer・transfer と同じ fer=運ぶ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something that you decide is true based on the information you have; the process of reaching such a decision."
+    }
+  ],
+  "cautions": [
+    "inference=手がかり・事実から結論を「引き出す」推論。make / draw an inference from A",
+    "infer=(聞き手が)推論する/imply=(話し手が)ほのめかす。主語の向きが逆なので要注意",
+    "guess=根拠がうすくてもよい当て推量/inference=はっきりした手がかりにもとづく推論",
+    "by inference=推論によって、言外に"
+  ],
+  "patterns": [
+    {
+      "form": "make / draw an inference (from A)",
+      "meaning": "(Aから)推論する"
+    },
+    {
+      "form": "infer A from B",
+      "meaning": "BからAを推論する"
+    },
+    {
+      "form": "infer that S V",
+      "meaning": "〜と推論する"
+    },
+    {
+      "form": "by inference",
+      "meaning": "推論によって"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "推論",
+      "en": "We can draw an inference from the data.",
+      "ja": "そのデータから推論することができる。"
+    },
+    {
+      "source": "original",
+      "label": "infer",
+      "en": "From his tone, I inferred that he was angry.",
+      "ja": "口調から、彼が怒っていると私は推し量った。"
+    },
+    {
+      "source": "original",
+      "label": "imply",
+      "en": "She implied that I was wrong, and I inferred that she was upset.",
+      "ja": "彼女は私が間違っていると言外ににおわせ、私は彼女が気を悪くしていると察した。"
+    },
+    {
+      "source": "original",
+      "label": "結論",
+      "en": "The inference is that the plan will cost more than expected.",
+      "ja": "そこから導かれる結論は、計画は予想以上に費用がかかるということだ。"
+    },
+    {
+      "source": "original",
+      "label": "読解",
+      "en": "Reading tests often ask you to make inferences about the writer's feelings.",
+      "ja": "読解問題では、筆者の気持ちを推論させることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "言外に",
+      "en": "He criticized the manager and, by inference, the whole company.",
+      "ja": "彼は部長を批判し、言外に会社全体を批判した。"
+    }
+  ],
+  "check_points": [
+    "infer と imply の向きのちがいが言えるか",
+    "draw an inference from A の型が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "infer / imply の区別が語法問題で頻出。読解の設問文でも inference が使われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5530
+    }
+  ]
+}

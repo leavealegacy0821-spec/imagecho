@@ -1,0 +1,90 @@
+{
+  "word": "calibrate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈkæləbreɪt/",
+  "core_image": {
+    "text": "目もりを正しい値にぴたりと合わせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"80\" r=\"40\"/><line x1=\"80\" y1=\"80\" x2=\"104\" y2=\"56\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"48\"/><line x1=\"40\" y1=\"80\" x2=\"48\" y2=\"80\"/><line x1=\"120\" y1=\"80\" x2=\"112\" y2=\"80\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"128\" y2=\"70\"/><line x1=\"180\" y1=\"72\" x2=\"194\" y2=\"96\"/></g><text x=\"80\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">目もり</text><text x=\"216\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">合わせる</text></svg>"
+  },
+  "etymology": "caliber(銃の口径・寸法)+ -ate → 寸法をきっちり測る → 計器の目もりを基準に合わせて調整する(校正する)→ 比ゆ的に、相手や状況に合わせて量・やり方を細かく調整する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to adjust a measuring instrument so that it gives accurate results; to adjust something carefully to suit a situation."
+    }
+  ],
+  "cautions": [
+    "calibrate=計器の目もりを正しく合わせる(校正する)。名詞 calibration",
+    "比ゆ的に「状況に合わせて細かく調整する」(calibrate one's response)",
+    "adjust=広く調整する/calibrate=基準に合わせて精密に目もりを合わせる",
+    "caliber=口径・(人の)力量 と同じ語から"
+  ],
+  "patterns": [
+    {
+      "form": "calibrate A",
+      "meaning": "Aを校正する"
+    },
+    {
+      "form": "calibrate A to B",
+      "meaning": "AをBに合わせて調整する"
+    },
+    {
+      "form": "be carefully calibrated",
+      "meaning": "慎重に調整されている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "計器",
+      "en": "The scales must be calibrated regularly.",
+      "ja": "はかりは定期的に校正しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "合わせる",
+      "en": "Engineers calibrated the sensor to the new standard.",
+      "ja": "技術者たちはセンサーを新しい基準に合わせて調整した。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "Good teachers calibrate their explanations to each student.",
+      "ja": "よい教師は生徒ひとりひとりに合わせて説明を調整する。"
+    },
+    {
+      "source": "original",
+      "label": "慎重に",
+      "en": "The government's response was carefully calibrated.",
+      "ja": "政府の対応は慎重に調整されたものだった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Calibration errors can ruin an experiment.",
+      "ja": "校正の誤りは実験を台なしにしかねない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "You can adjust a chair, but you calibrate a precise instrument.",
+      "ja": "いすは調整するが、精密な計器は校正する。"
+    }
+  ],
+  "check_points": [
+    "adjust とのちがい(基準に精密に合わせる)が言えるか",
+    "calibrate A to B の型が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・技術の長文で出る。比ゆ的な「状況に合わせて調整する」も読めるようにする。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5533
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "word": "magistrate",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmædʒɪstreɪt/",
+  "core_image": {
+    "text": "地域の小さな事件を、最初に裁く役人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"88\" width=\"80\" height=\"52\"/><circle cx=\"80\" cy=\"48\" r=\"10\"/><line x1=\"80\" y1=\"58\" x2=\"80\" y2=\"102\"/><line x1=\"80\" y1=\"102\" x2=\"70\" y2=\"136\"/><line x1=\"80\" y1=\"102\" x2=\"90\" y2=\"136\"/><line x1=\"80\" y1=\"68\" x2=\"110\" y2=\"76\"/><line x1=\"110\" y1=\"76\" x2=\"114\" y2=\"64\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"72\" x2=\"176\" y2=\"96\"/><line x1=\"190\" y1=\"72\" x2=\"204\" y2=\"96\"/></g><text x=\"80\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">治安判事</text><text x=\"190\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小さな事件</text></svg>"
+  },
+  "etymology": "ラテン語 magister(長・先生:magnus=大きい)→ 上に立って治める役人 → 軽い犯罪や事件を最初に裁く治安判事・下級判事(master・magnitude と同じ mag-=大きい)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official who acts as a judge in a court that deals with less serious crimes."
+    }
+  ],
+  "cautions": [
+    "magistrate=軽い犯罪を扱う下級の裁判官(治安判事)。英国の magistrates' court",
+    "judge=裁判官全般/magistrate=軽い事件を扱う地域の判事",
+    "mag-=大きい:magnify・magnitude・majesty と同じ根",
+    "重大事件は magistrate から上の裁判所に送られる"
+  ],
+  "patterns": [
+    {
+      "form": "a magistrates' court",
+      "meaning": "治安判事裁判所"
+    },
+    {
+      "form": "appear before a magistrate",
+      "meaning": "治安判事の前に出る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "出頭",
+      "en": "The driver appeared before a magistrate the next morning.",
+      "ja": "運転手は翌朝、治安判事の前に出頭した。"
+    },
+    {
+      "source": "original",
+      "label": "裁判所",
+      "en": "Minor offenses are dealt with in magistrates' courts.",
+      "ja": "軽い犯罪は治安判事裁判所で扱われる。"
+    },
+    {
+      "source": "original",
+      "label": "判決",
+      "en": "The magistrate fined him for speeding.",
+      "ja": "治安判事は彼にスピード違反の罰金を科した。"
+    },
+    {
+      "source": "original",
+      "label": "送る",
+      "en": "The magistrate sent the case to a higher court.",
+      "ja": "治安判事はその事件を上級裁判所に送った。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "Many magistrates in Britain are unpaid volunteers.",
+      "ja": "英国の治安判事の多くは無給のボランティアだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Every magistrate is a kind of judge, but not every judge is a magistrate.",
+      "ja": "治安判事はみな裁判官の一種だが、裁判官がみな治安判事というわけではない。"
+    }
+  ],
+  "check_points": [
+    "judge とのちがい(軽い事件を扱う)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "英国の社会・法律を扱う長文で出る。judge より限られた役と読めればよい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5535
+    }
+  ]
+}
