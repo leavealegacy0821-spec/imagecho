@@ -1,0 +1,94 @@
+{
+  "word": "vendor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈvendər/",
+  "core_image": {
+    "text": "屋台や機械から、小さな品を手渡しで売る人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"86\" y2=\"88\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"98\"/><rect x=\"86\" y=\"104\" width=\"52\" height=\"26\"/><circle cx=\"96\" cy=\"134\" r=\"5\"/><circle cx=\"128\" cy=\"134\" r=\"5\"/><line x1=\"146\" y1=\"82\" x2=\"172\" y2=\"82\"/><polyline points=\"165,78.2 172,82 165,85.8\"/><circle cx=\"196\" cy=\"52\" r=\"10\"/><line x1=\"196\" y1=\"62\" x2=\"196\" y2=\"106\"/><line x1=\"196\" y1=\"106\" x2=\"186\" y2=\"140\"/><line x1=\"196\" y1=\"106\" x2=\"206\" y2=\"140\"/><line x1=\"196\" y1=\"74\" x2=\"176\" y2=\"84\"/><line x1=\"196\" y1=\"74\" x2=\"208\" y2=\"98\"/></g><text x=\"112\" y=\"94\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">屋台</text><text x=\"196\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">客</text></svg>"
+  },
+  "etymology": "vend(売る:ラテン語 vendere=売りに出す)+ -or(人)→ 売る人 → ①露天商・物売り(street vendor) ②(ビジネスで)売り手・納入業者(⇔buyer / purchaser) 関 vending machine=自動販売機",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who sells things, especially from a small stall in the street; a company that sells a product or service to another company."
+    }
+  ],
+  "cautions": [
+    "日常では street vendor / hot-dog vendor など「屋台・路上の物売り」",
+    "ビジネス英語では「売り手・ベンダー(納入業者)」の意味も多い(a software vendor)",
+    "vendor=屋台・機械から小さく売る人/peddler=品をかついで歩き回る行商人/merchant=大口の商人",
+    "vend=売る(vending machine)は動詞。-or がついて「人」"
+  ],
+  "patterns": [
+    {
+      "form": "a street vendor",
+      "meaning": "露天商"
+    },
+    {
+      "form": "a food / hot-dog vendor",
+      "meaning": "食べ物の屋台の人"
+    },
+    {
+      "form": "a software vendor",
+      "meaning": "ソフトウェアの販売会社"
+    },
+    {
+      "form": "a vending machine",
+      "meaning": "自動販売機(関連語)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "屋台",
+      "en": "A street vendor was selling roasted sweet potatoes.",
+      "ja": "露天商が焼きいもを売っていた。"
+    },
+    {
+      "source": "original",
+      "label": "観光地",
+      "en": "Vendors crowded around the tourists, offering souvenirs.",
+      "ja": "物売りたちが観光客のまわりに群がり、みやげ物を差し出した。"
+    },
+    {
+      "source": "original",
+      "label": "許可",
+      "en": "Street vendors need a license to sell food in this city.",
+      "ja": "この市では露天商が食べ物を売るのに許可がいる。"
+    },
+    {
+      "source": "original",
+      "label": "ビジネス",
+      "en": "The company changed its software vendor last year.",
+      "ja": "その会社は昨年、ソフトウェアの納入業者を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "自販機",
+      "en": "I bought a bottle of water from a vending machine.",
+      "ja": "自動販売機で水を1本買った。"
+    },
+    {
+      "source": "original",
+      "label": "buyer との対",
+      "en": "The contract protects both the vendor and the buyer.",
+      "ja": "その契約は売り手と買い手の両方を守る。"
+    }
+  ],
+  "check_points": [
+    "street vendor の意味が言えるか",
+    "vend(売る)と vending machine がつながるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・会話の場面描写に出る。seller との言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5599
+    }
+  ]
+}

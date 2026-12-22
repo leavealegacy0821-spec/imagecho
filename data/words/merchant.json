@@ -1,0 +1,99 @@
+{
+  "word": "merchant",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈmɜːrtʃənt/",
+  "core_image": {
+    "text": "品物を仕入れて遠くへ運び、まとめて売りさばく商人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"44\" cy=\"80\" rx=\"13\" ry=\"18\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"48\" y2=\"64\"/><line x1=\"60\" y1=\"74\" x2=\"74\" y2=\"96\"/><line x1=\"92\" y1=\"112\" x2=\"140\" y2=\"112\"/><polyline points=\"133,108.2 140,112 133,115.8\"/><rect x=\"150\" y=\"100\" width=\"64\" height=\"40\"/><polyline points=\"144,100 182,78 220,100\"/></g><text x=\"60\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">商人</text><text x=\"118\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">遠くへ</text></svg>"
+  },
+  "etymology": "ラテン語 mercari(取引する。merx=商品:market・commerce・mercenary と同じ根)→ 品物を取引する人 → ①(大口・外国との取引をする)商人・貿易商 ②形 商業用の(merchant ship=商船)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who buys and sells goods in large quantities, especially one who trades with other countries."
+    },
+    {
+      "pos": "形容詞",
+      "text": "used for trade, not for war (a merchant ship)."
+    }
+  ],
+  "cautions": [
+    "店先の「店員」ではなく、品を大量に仕入れて売る商人・貿易商。歴史の文章(the merchants of Venice)によく出る",
+    "形容詞的に merchant ship / merchant navy=商船・商船隊(⇔warship 軍艦)",
+    "merchant=大口・遠方の取引をする商人/vendor=屋台・機械で小さく売る人/dealer=特定の品(車・美術品)を扱う業者/trader=売り買いをくり返してもうける人",
+    "アクセントは頭:MER-chant。commerce(商業)・mercenary(金で雇われた兵)と同じ「商品」の根"
+  ],
+  "patterns": [
+    {
+      "form": "a wealthy merchant",
+      "meaning": "裕福な商人"
+    },
+    {
+      "form": "a wine / silk merchant",
+      "meaning": "ワイン商・絹商人"
+    },
+    {
+      "form": "a merchant ship",
+      "meaning": "商船"
+    },
+    {
+      "form": "merchandise",
+      "meaning": "商品(関連語)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "In the Middle Ages, Italian merchants traded with cities in Asia.",
+      "ja": "中世には、イタリアの商人たちがアジアの都市と交易した。"
+    },
+    {
+      "source": "original",
+      "label": "裕福な",
+      "en": "He was born into a family of wealthy merchants.",
+      "ja": "彼は裕福な商人の家に生まれた。"
+    },
+    {
+      "source": "original",
+      "label": "品名+merchant",
+      "en": "My grandfather was a tea merchant in Shizuoka.",
+      "ja": "祖父は静岡の茶商だった。"
+    },
+    {
+      "source": "original",
+      "label": "商船",
+      "en": "Many merchant ships were sunk during the war.",
+      "ja": "戦争中に多くの商船が沈められた。"
+    },
+    {
+      "source": "original",
+      "label": "商品",
+      "en": "The store sells merchandise from all over the world.",
+      "ja": "その店は世界中の商品を売っている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The merchant bought silk in bulk and sold it to small shops.",
+      "ja": "その商人は絹を大量に買い、小さな店に売った。"
+    }
+  ],
+  "check_points": [
+    "vendor・dealer・trader とのちがいが言えるか",
+    "merchant ship の意味(商船)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・経済の長文に出る。commerce, merchandise と同じ根だと気づけると語彙がつながる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5598
+    }
+  ]
+}

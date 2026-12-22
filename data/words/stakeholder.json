@@ -1,0 +1,94 @@
+{
+  "word": "stakeholder",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsteɪkhoʊldər/",
+  "core_image": {
+    "text": "その事業に何かを賭けていて、結果しだいで得も損もする人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"70\" r=\"24\"/><circle cx=\"40\" cy=\"30\" r=\"7\"/><line x1=\"40\" y1=\"37\" x2=\"40\" y2=\"56\"/><circle cx=\"200\" cy=\"30\" r=\"7\"/><line x1=\"200\" y1=\"37\" x2=\"200\" y2=\"56\"/><circle cx=\"40\" cy=\"104\" r=\"7\"/><line x1=\"40\" y1=\"111\" x2=\"40\" y2=\"130\"/><circle cx=\"200\" cy=\"104\" r=\"7\"/><line x1=\"200\" y1=\"111\" x2=\"200\" y2=\"130\"/><line x1=\"48\" y1=\"44\" x2=\"98\" y2=\"62\"/><line x1=\"192\" y1=\"44\" x2=\"142\" y2=\"62\"/><line x1=\"48\" y1=\"114\" x2=\"100\" y2=\"84\"/><line x1=\"192\" y1=\"114\" x2=\"140\" y2=\"84\"/></g><text x=\"120\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">事業</text><text x=\"120\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">利害関係者</text></svg>"
+  },
+  "etymology": "stake(地面に打つ杭 → 賭け金・利害)+ holder(持つ人)→ (もとは)賭け金を預かる人 → その事業に利害を持つ人 → 利害関係者(株主・社員・客・地域住民などを広く指す)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or group that has an interest in a business or project and is affected by its success or failure."
+    }
+  ],
+  "cautions": [
+    "株主だけでなく、社員・客・取引先・地域住民など「結果に影響を受ける人」すべて。shareholder(株主)より広い",
+    "have a stake in A=Aに利害関係がある(stake=賭け金)。at stake=危機にひんして・賭けられて",
+    "shareholder=株を持つ株主/stakeholder=利害関係者(もっと広い)/investor=お金を出す投資家",
+    "社会・環境の長文で「すべての stakeholders と話し合う」の形でよく出る"
+  ],
+  "patterns": [
+    {
+      "form": "all stakeholders",
+      "meaning": "すべての利害関係者"
+    },
+    {
+      "form": "key / major stakeholders",
+      "meaning": "おもな利害関係者"
+    },
+    {
+      "form": "have a stake in A",
+      "meaning": "Aに利害関係がある"
+    },
+    {
+      "form": "be at stake",
+      "meaning": "危機にひんしている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "話し合い",
+      "en": "The city held a meeting with all the stakeholders before building the dam.",
+      "ja": "市はダムを建てる前に、すべての利害関係者と会合を開いた。"
+    },
+    {
+      "source": "original",
+      "label": "広い",
+      "en": "Employees, customers and local residents are all stakeholders.",
+      "ja": "社員も客も地域住民もみな利害関係者だ。"
+    },
+    {
+      "source": "original",
+      "label": "shareholder との対比",
+      "en": "The company should think about its stakeholders, not only its shareholders.",
+      "ja": "その会社は株主だけでなく利害関係者全体のことを考えるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "have a stake in",
+      "en": "Everyone has a stake in protecting the environment.",
+      "ja": "環境を守ることには誰もが利害関係がある。"
+    },
+    {
+      "source": "original",
+      "label": "at stake",
+      "en": "Thousands of jobs are at stake.",
+      "ja": "何千もの仕事が危機にひんしている。"
+    },
+    {
+      "source": "original",
+      "label": "おもな",
+      "en": "Farmers are key stakeholders in the new trade agreement.",
+      "ja": "農家は新しい貿易協定のおもな利害関係者だ。"
+    }
+  ],
+  "check_points": [
+    "shareholder より広いとわかるか",
+    "stake(賭け金)から have a stake in / at stake が出せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・環境・まちづくりの長文に出る。have a stake in, at stake(最頻出)とあわせて。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5607
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "trader",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtreɪdər/",
+  "core_image": {
+    "text": "市場で売り買いをくり返し、その差でもうける人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"72\" y2=\"82\"/><line x1=\"50\" y1=\"74\" x2=\"38\" y2=\"98\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"168\" y2=\"98\"/><line x1=\"190\" y1=\"74\" x2=\"202\" y2=\"98\"/><line x1=\"82\" y1=\"80\" x2=\"160\" y2=\"80\"/><polyline points=\"153,76.2 160,80 153,83.8\"/><line x1=\"160\" y1=\"104\" x2=\"82\" y2=\"104\"/><polyline points=\"89,107.8 82,104 89,100.2\"/></g><text x=\"120\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">売る</text><text x=\"120\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">買う</text></svg>"
+  },
+  "etymology": "trade(取引する。もとは中英語で「通り道・行き来」)+ -er(人)→ 品やお金が行き来する道に立つ人 → ①商人・貿易業者 ②(株・為替を売り買いする)トレーダー ③(歴史の)交易者 fur trader",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who buys and sells goods, or who buys and sells shares or currencies on a market."
+    }
+  ],
+  "cautions": [
+    "「売り買いをくり返す・行き来させる」のが核。fur trader(毛皮商人)、stock trader(株のトレーダー)",
+    "trade A for B=AをBと交換する(trader の行き来のイメージ)",
+    "merchant=品を大量に仕入れて売る商人(古風・歴史的)/trader=市場で売り買いする人(現代の金融でも)/dealer=特定の品を扱う業者",
+    "名詞 trade は「貿易・商売・職業」:a trade surplus=貿易黒字"
+  ],
+  "patterns": [
+    {
+      "form": "a fur / spice trader",
+      "meaning": "毛皮・香辛料の商人"
+    },
+    {
+      "form": "a stock / currency trader",
+      "meaning": "株・為替のトレーダー"
+    },
+    {
+      "form": "a market trader",
+      "meaning": "市場の商人"
+    },
+    {
+      "form": "trade A for B",
+      "meaning": "AをBと交換する(関連)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "European traders came to Japan in the 16th century.",
+      "ja": "16世紀にヨーロッパの商人たちが日本にやって来た。"
+    },
+    {
+      "source": "original",
+      "label": "交易",
+      "en": "Arab traders carried spices from India to Europe.",
+      "ja": "アラブの商人が香辛料をインドからヨーロッパへ運んだ。"
+    },
+    {
+      "source": "original",
+      "label": "金融",
+      "en": "Stock traders watched the screens nervously.",
+      "ja": "株のトレーダーたちは不安げに画面を見つめた。"
+    },
+    {
+      "source": "original",
+      "label": "市場",
+      "en": "Market traders set up their stalls early in the morning.",
+      "ja": "市場の商人たちは早朝に店を広げる。"
+    },
+    {
+      "source": "original",
+      "label": "交換",
+      "en": "The traders exchanged salt for gold.",
+      "ja": "商人たちは塩を金と交換した。"
+    },
+    {
+      "source": "original",
+      "label": "merchant との対比",
+      "en": "A trader buys and sells quickly to profit from price changes.",
+      "ja": "トレーダーは値動きで利益を得るために素早く売り買いする。"
+    }
+  ],
+  "check_points": [
+    "「売り買いをくり返す」が核だとわかるか",
+    "merchant とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史(交易)・経済(株・為替)の長文に出る。merchant・dealer との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5604
+    }
+  ]
+}

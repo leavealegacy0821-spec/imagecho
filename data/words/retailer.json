@@ -1,0 +1,94 @@
+{
+  "word": "retailer",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈriːteɪlər/",
+  "core_image": {
+    "text": "仕入れた品を小分けにして、客1人ずつに売る店",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"28\" y=\"96\" width=\"52\" height=\"44\"/><line x1=\"28\" y1=\"118\" x2=\"80\" y2=\"118\"/><line x1=\"54\" y1=\"96\" x2=\"54\" y2=\"140\"/><line x1=\"88\" y1=\"118\" x2=\"130\" y2=\"118\"/><polyline points=\"123,114.2 130,118 123,121.8\"/><rect x=\"140\" y=\"124\" width=\"14\" height=\"16\"/><rect x=\"164\" y=\"124\" width=\"14\" height=\"16\"/><rect x=\"188\" y=\"124\" width=\"14\" height=\"16\"/></g><text x=\"54\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕入れ</text><text x=\"172\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小分けに</text></svg>"
+  },
+  "etymology": "re(再び)+ 古フランス語 tailler(切る:tailor・detail と同じ根)→ retail=もう一度切り分けて少しずつ売る → 小売り(する) → retailer=小売業者・小売店(⇔wholesaler 卸売業者)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or business that sells goods to the public in small quantities, usually in a shop."
+    }
+  ],
+  "cautions": [
+    "「客に直接・少しずつ売る」のが核。生産者 → wholesaler(卸)→ retailer(小売)→ consumer(消費者)の流れで覚える",
+    "retail は名詞・動詞・形容詞:retail price=小売価格、retail at $10=小売で10ドルで売られる(自動詞)",
+    "retailer=小売店/wholesaler=店にまとめて売る卸売業者/vendor=屋台・機械の物売り",
+    "tailor(仕立て屋=布を切る人)・detail(細かく切ったもの=細部)と同じ「切る」"
+  ],
+  "patterns": [
+    {
+      "form": "a major / online retailer",
+      "meaning": "大手・ネットの小売業者"
+    },
+    {
+      "form": "retail price",
+      "meaning": "小売価格"
+    },
+    {
+      "form": "retail at A",
+      "meaning": "小売でAの値段で売られる"
+    },
+    {
+      "form": "the retail industry",
+      "meaning": "小売業"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大手",
+      "en": "The company is one of the largest retailers in Japan.",
+      "ja": "その会社は日本最大級の小売業者の1つだ。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "Online retailers have changed the way people shop.",
+      "ja": "ネットの小売業者が人々の買い物の仕方を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "流れ",
+      "en": "Farmers sell to wholesalers, who then sell to retailers.",
+      "ja": "農家は卸売業者に売り、卸売業者が小売店に売る。"
+    },
+    {
+      "source": "original",
+      "label": "小売価格",
+      "en": "The retail price of this camera is 50,000 yen.",
+      "ja": "このカメラの小売価格は5万円だ。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "These shoes retail at about 80 dollars.",
+      "ja": "この靴は小売で約80ドルで売られている。"
+    },
+    {
+      "source": "original",
+      "label": "業界",
+      "en": "She has worked in the retail industry for ten years.",
+      "ja": "彼女は10年間小売業界で働いてきた。"
+    }
+  ],
+  "check_points": [
+    "wholesaler → retailer → consumer の流れが言えるか",
+    "retail at A(自動詞)の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文・グラフ問題に出る。wholesale との対比、retail price が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5601
+    }
+  ]
+}

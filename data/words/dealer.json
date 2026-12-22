@@ -1,0 +1,94 @@
+{
+  "word": "dealer",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈdiːlər/",
+  "core_image": {
+    "text": "あいだに立って特定の品を回し、取引でもうける業者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"18\" y=\"108\" width=\"36\" height=\"32\"/><line x1=\"60\" y1=\"116\" x2=\"102\" y2=\"98\"/><polyline points=\"94,97.2 102,98 97.1,104.3\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"104\" y2=\"92\"/><line x1=\"120\" y1=\"74\" x2=\"136\" y2=\"92\"/><line x1=\"140\" y1=\"98\" x2=\"178\" y2=\"116\"/><polyline points=\"173.3,109.5 178,116 170,116.5\"/><circle cx=\"204\" cy=\"52\" r=\"10\"/><line x1=\"204\" y1=\"62\" x2=\"204\" y2=\"106\"/><line x1=\"204\" y1=\"106\" x2=\"194\" y2=\"140\"/><line x1=\"204\" y1=\"106\" x2=\"214\" y2=\"140\"/><line x1=\"204\" y1=\"74\" x2=\"190\" y2=\"96\"/><line x1=\"204\" y1=\"74\" x2=\"216\" y2=\"96\"/></g><text x=\"36\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">メーカー</text><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">業者</text></svg>"
+  },
+  "etymology": "deal(分ける・配る:古英語 dælan=分ける)+ -er(人)→ 分けて配る人 → ①(車・美術品など特定の品を扱う)販売業者・ディーラー ②(悪い)密売人 drug dealer ③(トランプの)配り手",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or business that buys and sells a particular product; a person who sells illegal drugs; the person who gives out cards in a card game."
+    }
+  ],
+  "cautions": [
+    "「特定の品」を扱う業者:car dealer, art dealer, antique dealer(骨董商)のように品名+dealer の形が多い",
+    "drug dealer=麻薬の密売人(peddler より組織的な売人のイメージ)",
+    "deal with A=Aを扱う・処理する、と同じ「配る・扱う」の deal",
+    "merchant=大口・遠方の商人/dealer=特定の品の販売業者/trader=売り買いをくり返す人"
+  ],
+  "patterns": [
+    {
+      "form": "a car / art dealer",
+      "meaning": "自動車販売業者・画商"
+    },
+    {
+      "form": "an antique dealer",
+      "meaning": "骨董商"
+    },
+    {
+      "form": "a drug dealer",
+      "meaning": "麻薬の密売人"
+    },
+    {
+      "form": "a licensed dealer",
+      "meaning": "認可を受けた業者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "車",
+      "en": "We bought our new car from a local dealer.",
+      "ja": "新車を地元のディーラーから買った。"
+    },
+    {
+      "source": "original",
+      "label": "画商",
+      "en": "The painting was sold to an art dealer in Paris.",
+      "ja": "その絵はパリの画商に売られた。"
+    },
+    {
+      "source": "original",
+      "label": "骨董",
+      "en": "An antique dealer said the vase was 200 years old.",
+      "ja": "骨董商はそのつぼが200年前のものだと言った。"
+    },
+    {
+      "source": "original",
+      "label": "密売人",
+      "en": "The drug dealer was sentenced to ten years in prison.",
+      "ja": "その麻薬の密売人は懲役10年の判決を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "トランプ",
+      "en": "The dealer gave each player five cards.",
+      "ja": "配り手は各プレーヤーに5枚ずつカードを配った。"
+    },
+    {
+      "source": "original",
+      "label": "deal with",
+      "en": "A good dealer knows how to deal with difficult customers.",
+      "ja": "よい業者は扱いにくい客への対応の仕方を知っている。"
+    }
+  ],
+  "check_points": [
+    "品名+dealer(car dealer, art dealer)が言えるか",
+    "deal(分ける・配る)とのつながりがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・会話に出る。car dealer, drug dealer が定番。merchant・trader との区別も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5603
+    }
+  ]
+}
