@@ -1,0 +1,94 @@
+{
+  "word": "glacier",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɡleɪʃər/",
+  "core_image": {
+    "text": "山の谷を、何年もかけてゆっくり流れ下る氷の川",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"20,140 60,40 90,90\"/><polyline points=\"150,90 180,40 220,140\"/><path d=\"M90 90 Q120 110 150 90\"/><path d=\"M84 100 Q120 124 156 100\"/><path d=\"M76 116 Q120 140 164 116\"/><line x1=\"120\" y1=\"98\" x2=\"120\" y2=\"126\"/><polyline points=\"123.8,119 120,126 116.2,119\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">氷の川</text><text x=\"210\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ゆっくり</text></svg>"
+  },
+  "etymology": "ラテン語 glacies(氷)→ フランス語 glace(氷)→ glacier=氷河 → 形 glacial=氷河の・氷のように冷たい・(比喩)ひどくのろい(at a glacial pace)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a very large mass of ice that moves very slowly down a mountain valley or across land."
+    }
+  ],
+  "cautions": [
+    "「動かない氷」ではなく、ゆっくり「流れる」氷の川。長文では温暖化で glaciers are melting / retreating(後退している)",
+    "iceberg=氷河から海に割れ落ちて浮かぶ氷の山/glacier=陸の上の氷の川",
+    "形容詞 glacial:at a glacial pace=氷河のようにのろのろと(比喩)、a glacial stare=冷たい視線",
+    "Ice Age(氷河時代)の glacial period も理科の文章で出る"
+  ],
+  "patterns": [
+    {
+      "form": "a melting / retreating glacier",
+      "meaning": "とけている・後退している氷河"
+    },
+    {
+      "form": "glacial",
+      "meaning": "氷河の・ひどくのろい(形容詞)"
+    },
+    {
+      "form": "at a glacial pace",
+      "meaning": "ひどくのろのろと"
+    },
+    {
+      "form": "glacier ice",
+      "meaning": "氷河の氷"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "温暖化",
+      "en": "Many glaciers in the Alps are melting because of global warming.",
+      "ja": "温暖化のせいでアルプスの多くの氷河がとけている。"
+    },
+    {
+      "source": "original",
+      "label": "後退",
+      "en": "The glacier has retreated more than a kilometer in fifty years.",
+      "ja": "その氷河は50年で1キロ以上後退した。"
+    },
+    {
+      "source": "original",
+      "label": "地形",
+      "en": "The valley was carved out by a glacier long ago.",
+      "ja": "その谷はずっと昔、氷河によって削られてできた。"
+    },
+    {
+      "source": "original",
+      "label": "流れ",
+      "en": "A glacier moves only a few meters a year.",
+      "ja": "氷河は1年に数メートルしか動かない。"
+    },
+    {
+      "source": "original",
+      "label": "のろい",
+      "en": "The negotiations moved at a glacial pace.",
+      "ja": "交渉はのろのろとしか進まなかった。"
+    },
+    {
+      "source": "original",
+      "label": "水",
+      "en": "Melting glaciers provide water for millions of people.",
+      "ja": "とける氷河が何百万人もの人々に水を供給している。"
+    }
+  ],
+  "check_points": [
+    "iceberg とのちがいが言えるか",
+    "at a glacial pace の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "温暖化の長文の定番。melt / retreat と組んで出る。glacial の比喩も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5616
+    }
+  ]
+}

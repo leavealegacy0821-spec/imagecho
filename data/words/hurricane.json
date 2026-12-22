@@ -1,0 +1,94 @@
+{
+  "word": "hurricane",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈhɜːrəkeɪn/",
+  "core_image": {
+    "text": "大西洋で生まれて、アメリカの海岸に吹きつける大嵐",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"150\" y=\"100\" width=\"44\" height=\"40\"/><polyline points=\"144,100 172,80 200,100\"/><line x1=\"30\" y1=\"70\" x2=\"90\" y2=\"70\"/><polyline points=\"83,66.2 90,70 83,73.8\"/><line x1=\"20\" y1=\"92\" x2=\"84\" y2=\"92\"/><polyline points=\"77,88.2 84,92 77,95.8\"/><line x1=\"34\" y1=\"114\" x2=\"96\" y2=\"114\"/><polyline points=\"89,110.2 96,114 89,117.8\"/><line x1=\"122\" y1=\"140\" x2=\"122\" y2=\"96\"/><path d=\"M122 96 Q132 86 138 78\"/><path d=\"M122 104 Q134 98 140 92\"/></g><text x=\"56\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">暴風</text><text x=\"172\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">沿岸の家</text></svg>"
+  },
+  "etymology": "カリブ海の先住民の言葉(嵐の神の名)がスペイン語 huracán を経て → 大西洋の熱帯の大嵐(ハリケーン) → (比喩)a hurricane of=嵐のような勢い",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a violent storm with very strong winds, especially in the western Atlantic Ocean and the Caribbean."
+    }
+  ],
+  "cautions": [
+    "typhoon(太平洋北西)/hurricane(大西洋・カリブ海・北東太平洋)/cyclone(インド洋)。同じ種類の嵐の呼び分け",
+    "アメリカの長文に出るのはふつう hurricane(Hurricane Katrina のように人名がつく)",
+    "hurricane-force winds=ハリケーン並みの暴風。被害の描写の型で出る",
+    "storm(嵐 全般)より強く、熱帯で生まれるものに限る"
+  ],
+  "patterns": [
+    {
+      "form": "be hit by a hurricane",
+      "meaning": "ハリケーンに襲われる"
+    },
+    {
+      "form": "the eye of a hurricane",
+      "meaning": "ハリケーンの目"
+    },
+    {
+      "form": "hurricane-force winds",
+      "meaning": "ハリケーン並みの暴風"
+    },
+    {
+      "form": "hurricane season",
+      "meaning": "ハリケーンの季節"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "被害",
+      "en": "The hurricane destroyed hundreds of homes in Florida.",
+      "ja": "ハリケーンはフロリダで何百軒もの家を壊した。"
+    },
+    {
+      "source": "original",
+      "label": "名前",
+      "en": "Hurricane Katrina caused terrible damage in New Orleans in 2005.",
+      "ja": "ハリケーン・カトリーナは2005年にニューオーリンズにひどい被害をもたらした。"
+    },
+    {
+      "source": "original",
+      "label": "季節",
+      "en": "Hurricane season in the Atlantic lasts from June to November.",
+      "ja": "大西洋のハリケーンの季節は6月から11月まで続く。"
+    },
+    {
+      "source": "original",
+      "label": "暴風",
+      "en": "Hurricane-force winds knocked down power lines.",
+      "ja": "ハリケーン並みの暴風が電線をなぎ倒した。"
+    },
+    {
+      "source": "original",
+      "label": "目",
+      "en": "In the eye of the hurricane, the sky was strangely calm.",
+      "ja": "ハリケーンの目の中では、空が不思議なほど静かだった。"
+    },
+    {
+      "source": "original",
+      "label": "備え",
+      "en": "People boarded up their windows before the hurricane.",
+      "ja": "人々はハリケーンの前に窓に板を打ちつけた。"
+    }
+  ],
+  "check_points": [
+    "typhoon・cyclone との呼び分けが言えるか",
+    "hurricane-force winds の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・気候の長文に出る。アメリカの話題では typhoon でなく hurricane になる点に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5609
+    }
+  ]
+}

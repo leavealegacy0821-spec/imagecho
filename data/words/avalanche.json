@@ -1,0 +1,94 @@
+{
+  "word": "avalanche",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈævəlæntʃ/",
+  "core_image": {
+    "text": "山の斜面を、雪が一気になだれ落ちる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"20,140 70,40 200,140\"/><polyline points=\"62,56 78,52\"/><circle cx=\"96\" cy=\"70\" r=\"5\"/><circle cx=\"112\" cy=\"86\" r=\"7\"/><circle cx=\"130\" cy=\"102\" r=\"8\"/><circle cx=\"150\" cy=\"120\" r=\"9\"/><line x1=\"104\" y1=\"60\" x2=\"150\" y2=\"96\"/><polyline points=\"146.8,88.7 150,96 142.1,94.7\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">どっと</text><text x=\"30\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">雪山</text></svg>"
+  },
+  "etymology": "フランス語 avalanche(avaler=下へ降りる:à val=谷へ)→ 谷へ向かって一気に落ちるもの → ①雪崩 ②(比喩)an avalanche of=どっと押し寄せる大量の(手紙・苦情・質問)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large amount of snow and ice that falls suddenly down a mountain; a very large number of things that arrive at the same time."
+    }
+  ],
+  "cautions": [
+    "比喩が大事:an avalanche of letters / complaints=手紙・苦情の殺到(a flood of / a deluge of と言いかえ可)",
+    "landslide=土砂・岩の崩れ/avalanche=雪(と氷)の崩れ。何が落ちるかで使い分ける",
+    "「上から下へ・一度に・止めようがない」が核",
+    "動詞 trigger / set off an avalanche=雪崩を引き起こす"
+  ],
+  "patterns": [
+    {
+      "form": "an avalanche of A",
+      "meaning": "どっと押し寄せるA"
+    },
+    {
+      "form": "trigger / set off an avalanche",
+      "meaning": "雪崩を引き起こす"
+    },
+    {
+      "form": "be buried in an avalanche",
+      "meaning": "雪崩に埋まる"
+    },
+    {
+      "form": "avalanche warning",
+      "meaning": "雪崩警報"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "雪崩",
+      "en": "Three skiers were buried in an avalanche.",
+      "ja": "スキーヤー3人が雪崩に埋まった。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "A loud noise can sometimes trigger an avalanche.",
+      "ja": "大きな音が雪崩を引き起こすことがある。"
+    },
+    {
+      "source": "original",
+      "label": "殺到",
+      "en": "The TV station received an avalanche of complaints.",
+      "ja": "テレビ局には苦情が殺到した。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "After the speech, she faced an avalanche of questions.",
+      "ja": "演説のあと、彼女は質問攻めにあった。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "We are exposed to an avalanche of information every day.",
+      "ja": "私たちは毎日、大量の情報にさらされている。"
+    },
+    {
+      "source": "original",
+      "label": "救助",
+      "en": "Rescue dogs helped find people under the avalanche.",
+      "ja": "救助犬が雪崩の下の人々を見つけるのを手伝った。"
+    }
+  ],
+  "check_points": [
+    "an avalanche of A の意味が言えるか",
+    "landslide とのちがい(雪か土か)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "比喩の an avalanche of が長文で出る。a flood of / a deluge of と同じ意味の言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5612
+    }
+  ]
+}

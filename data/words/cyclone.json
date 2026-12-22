@@ -1,0 +1,94 @@
+{
+  "word": "cyclone",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsaɪkloʊn/",
+  "core_image": {
+    "text": "インド洋で生まれて、輪のように渦を巻く大嵐",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"70\" r=\"10\"/><path d=\"M120 40 A30 30 0 0 1 150 70\"/><path d=\"M150 70 A30 30 0 0 1 120 100\"/><path d=\"M120 100 A30 30 0 0 1 90 70\"/><path d=\"M90 70 A30 30 0 0 1 120 40\"/><line x1=\"152\" y1=\"66\" x2=\"150\" y2=\"76\"/><polyline points=\"155.1,69.9 150,76 147.6,68.4\"/><line x1=\"88\" y1=\"74\" x2=\"90\" y2=\"64\"/><polyline points=\"84.9,70.1 90,64 92.4,71.6\"/><path d=\"M40 140 Q60 128 80 140 Q100 128 120 140 Q140 128 160 140 Q180 128 200 140\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">渦巻き</text><text x=\"40\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">インド洋</text></svg>"
+  },
+  "etymology": "ギリシャ語 kyklos(輪:cycle・bicycle・encyclopedia と同じ根)→ 輪のようにぐるぐる回るもの → ①(インド洋・南太平洋の)サイクロン ②(気象用語で)低気圧の渦 ⇔ anticyclone=高気圧",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a violent tropical storm with very strong winds that move in a circle, especially in the Indian Ocean."
+    }
+  ],
+  "cautions": [
+    "中身は typhoon・hurricane と同じ「熱帯の大嵐」。生まれる海で名前が変わる:太平洋の北西=typhoon/大西洋・北東太平洋=hurricane/インド洋・南太平洋=cyclone",
+    "cycle(輪・周期)と同じ根。「輪になって回る」が核",
+    "tornado(陸の上の細い竜巻)とはちがい、何百kmもある大きな渦",
+    "気象学では低気圧(cyclone)⇔高気圧(anticyclone)。長文の理科の話で出る"
+  ],
+  "patterns": [
+    {
+      "form": "a tropical cyclone",
+      "meaning": "熱帯低気圧(の大嵐)"
+    },
+    {
+      "form": "be hit by a cyclone",
+      "meaning": "サイクロンに襲われる"
+    },
+    {
+      "form": "a cyclone warning",
+      "meaning": "サイクロン警報"
+    },
+    {
+      "form": "anticyclone",
+      "meaning": "高気圧(関連語)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "被害",
+      "en": "A powerful cyclone hit the coast of Bangladesh.",
+      "ja": "強いサイクロンがバングラデシュの沿岸を襲った。"
+    },
+    {
+      "source": "original",
+      "label": "避難",
+      "en": "Thousands of people were evacuated before the cyclone arrived.",
+      "ja": "サイクロンが来る前に何千人もの人が避難した。"
+    },
+    {
+      "source": "original",
+      "label": "呼び名",
+      "en": "A typhoon and a cyclone are the same kind of storm with different names.",
+      "ja": "台風とサイクロンは名前がちがうだけで同じ種類の嵐だ。"
+    },
+    {
+      "source": "original",
+      "label": "警報",
+      "en": "A cyclone warning was issued for the whole region.",
+      "ja": "地域全体にサイクロン警報が出された。"
+    },
+    {
+      "source": "original",
+      "label": "温暖化",
+      "en": "Warmer seas may make tropical cyclones stronger.",
+      "ja": "海水温の上昇で熱帯の大嵐がより強くなるかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "渦",
+      "en": "Winds in a cyclone spin around a calm center called the eye.",
+      "ja": "サイクロンの風は「目」と呼ばれる静かな中心のまわりを回る。"
+    }
+  ],
+  "check_points": [
+    "typhoon・hurricane とのちがい(生まれる海)が言えるか",
+    "cycle と同じ「輪」の根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・気候の長文に出る。typhoon / hurricane との呼び分けが内容一致で問われることがある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5608
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "eruption",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪˈrʌpʃən/",
+  "core_image": {
+    "text": "中にたまったものが、いきなり外へどっとふき出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 100,70 140,70 200,140\"/><line x1=\"112\" y1=\"64\" x2=\"104\" y2=\"36\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"28\"/><line x1=\"128\" y1=\"64\" x2=\"136\" y2=\"36\"/><circle cx=\"96\" cy=\"26\" r=\"5\"/><circle cx=\"146\" cy=\"24\" r=\"6\"/><path d=\"M104 76 Q110 100 100 120\"/></g><text x=\"40\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">噴火</text><text x=\"196\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">どっと</text></svg>"
+  },
+  "etymology": "e(外へ)+ rupt(破る:interrupt・bankrupt・abrupt と同じ根)→ 破って外へ出ること(erupt の名詞) → ①噴火 ②(暴力・感情・病気の)突然の爆発・発生 ③(皮膚の)発疹",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the sudden explosion of a volcano; the sudden start of something such as violence, anger or a disease."
+    }
+  ],
+  "cautions": [
+    "火山だけでなく、an eruption of violence / anger=暴力・怒りの突然の爆発、にも使う",
+    "動詞は erupt(erupt into laughter=どっと笑い出す)。名詞形の綴り -tion に注意",
+    "burst=ふくらんだものがパンッと破れる/erupt・eruption=中からどっとふき出して広がる",
+    "rupt=破る:interrupt(間を破る=さえぎる)・bankrupt(破産)"
+  ],
+  "patterns": [
+    {
+      "form": "a volcanic eruption",
+      "meaning": "火山の噴火"
+    },
+    {
+      "form": "an eruption of A",
+      "meaning": "Aの突然の爆発・発生"
+    },
+    {
+      "form": "erupt into A",
+      "meaning": "突然Aになる"
+    },
+    {
+      "form": "the eruption of Mount A",
+      "meaning": "A山の噴火"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "噴火",
+      "en": "The eruption of Mount Vesuvius buried the city of Pompeii.",
+      "ja": "ベスビオ山の噴火がポンペイの町を埋めた。"
+    },
+    {
+      "source": "original",
+      "label": "火山灰",
+      "en": "Ash from the eruption covered the nearby towns.",
+      "ja": "噴火による灰が近くの町々をおおった。"
+    },
+    {
+      "source": "original",
+      "label": "暴力",
+      "en": "There was a sudden eruption of violence after the game.",
+      "ja": "試合のあと突然暴力ざたが起きた。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "His remark caused an eruption of anger in the room.",
+      "ja": "彼の発言で部屋中に怒りが爆発した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The audience erupted into laughter.",
+      "ja": "聴衆はどっと笑い出した。"
+    },
+    {
+      "source": "original",
+      "label": "予知",
+      "en": "Scientists are trying to predict volcanic eruptions.",
+      "ja": "科学者たちは火山の噴火を予測しようとしている。"
+    }
+  ],
+  "check_points": [
+    "an eruption of violence / anger の意味が言えるか",
+    "rupt(破る)の仲間がいくつか言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "火山・災害の長文の定番。比喩の「突然の爆発」と erupt into の型も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5615
+    }
+  ]
+}

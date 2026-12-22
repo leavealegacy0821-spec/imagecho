@@ -1,0 +1,94 @@
+{
+  "word": "landslide",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlændslaɪd/",
+  "core_image": {
+    "text": "雨でゆるんだ山の土が、すべり落ちる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"20,140 60,50 140,140\"/><path d=\"M64 60 Q80 80 76 96\"/><polygon points=\"80,96 92,92 96,104 84,108\"/><polygon points=\"98,112 110,106 114,120 100,122\"/><circle cx=\"122\" cy=\"132\" r=\"6\"/><line x1=\"74\" y1=\"70\" x2=\"108\" y2=\"112\"/><polyline points=\"106.6,104.1 108,112 100.6,109\"/><line x1=\"176\" y1=\"40\" x2=\"172\" y2=\"56\"/><line x1=\"192\" y1=\"40\" x2=\"188\" y2=\"56\"/><line x1=\"208\" y1=\"40\" x2=\"204\" y2=\"56\"/></g><text x=\"192\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大雨</text><text x=\"30\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">土砂</text></svg>"
+  },
+  "etymology": "land(土地)+ slide(すべる)→ 土地がすべり落ちる → ①地すべり・土砂崩れ ②(比喩)選挙での地すべり的な大勝利(a landslide victory / win by a landslide)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a mass of earth and rocks that falls down the side of a mountain or hill; a victory in an election by a very large number of votes."
+    }
+  ],
+  "cautions": [
+    "比喩が大事:win by a landslide / a landslide victory=(選挙で)圧勝",
+    "avalanche=雪の崩れ/landslide=土砂・岩の崩れ。原因は大雨・地震が多い",
+    "mudslide=どろ水の流れ(土石流に近い)。landslide はもっと広く土砂崩れ全般",
+    "選挙の話では「票が一方へ地すべりのように流れこむ」絵"
+  ],
+  "patterns": [
+    {
+      "form": "cause / trigger a landslide",
+      "meaning": "地すべりを起こす"
+    },
+    {
+      "form": "a landslide victory",
+      "meaning": "圧勝"
+    },
+    {
+      "form": "win by a landslide",
+      "meaning": "圧勝する"
+    },
+    {
+      "form": "be buried by a landslide",
+      "meaning": "土砂に埋まる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大雨",
+      "en": "Heavy rain caused landslides in the mountain villages.",
+      "ja": "大雨で山あいの村々に土砂崩れが起きた。"
+    },
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "The road was blocked by a landslide.",
+      "ja": "道路は土砂崩れでふさがれた。"
+    },
+    {
+      "source": "original",
+      "label": "地震",
+      "en": "The earthquake triggered several landslides.",
+      "ja": "その地震でいくつかの地すべりが起きた。"
+    },
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "The party won the election by a landslide.",
+      "ja": "その党は選挙で圧勝した。"
+    },
+    {
+      "source": "original",
+      "label": "勝利",
+      "en": "It was a landslide victory for the young candidate.",
+      "ja": "それは若い候補者の圧勝だった。"
+    },
+    {
+      "source": "original",
+      "label": "防ぐ",
+      "en": "Planting trees on the slopes helps prevent landslides.",
+      "ja": "斜面に木を植えると地すべりを防ぐのに役立つ。"
+    }
+  ],
+  "check_points": [
+    "win by a landslide の意味が言えるか",
+    "avalanche とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "災害の長文にも、選挙の話の「圧勝」にも出る。比喩の意味が問われやすい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5613
+    }
+  ]
+}

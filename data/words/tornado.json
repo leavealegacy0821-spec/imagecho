@@ -1,0 +1,94 @@
+{
+  "word": "tornado",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/tɔːrˈneɪdoʊ/",
+  "core_image": {
+    "text": "陸の上で、空から細いじょうごのように垂れ下がる竜巻",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M70 30 Q120 18 170 30\"/><path d=\"M76 40 L164 40\"/><path d=\"M90 52 L150 52\"/><path d=\"M102 66 L138 66\"/><path d=\"M110 82 L130 82\"/><path d=\"M114 98 L126 98\"/><path d=\"M117 114 L123 114\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"140\"/><path d=\"M164 40 Q140 90 123 114\"/><path d=\"M76 40 Q100 90 117 114\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">じょうご形</text><text x=\"40\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">陸の上</text></svg>"
+  },
+  "etymology": "スペイン語 tronada(雷雨)と tornar(回る:turn と同じ根)がまじって → 回る嵐 → 陸の上の竜巻(北米に多い) 略 twister",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a violent storm with very strong winds that spin in a narrow funnel shape, moving across land."
+    }
+  ],
+  "cautions": [
+    "typhoon・hurricane は海で生まれる何百kmの渦。tornado は陸の上の、幅が数百mほどの細い竜巻",
+    "アメリカ中部(Tornado Alley)に多い。長文では「進路にあるものを根こそぎにする」描写",
+    "whirlwind=小さなつむじ風・(比喩)めまぐるしい出来事/tornado=破壊的な竜巻",
+    "複数形は tornadoes(tornados も可)"
+  ],
+  "patterns": [
+    {
+      "form": "a tornado touches down",
+      "meaning": "竜巻が地上に降りる"
+    },
+    {
+      "form": "in the path of a tornado",
+      "meaning": "竜巻の進路に"
+    },
+    {
+      "form": "a tornado warning",
+      "meaning": "竜巻警報"
+    },
+    {
+      "form": "Tornado Alley",
+      "meaning": "竜巻街道(米中部)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "被害",
+      "en": "A tornado tore through the small town last night.",
+      "ja": "昨夜、竜巻が小さな町を突き抜けた。"
+    },
+    {
+      "source": "original",
+      "label": "着地",
+      "en": "The tornado touched down near the highway.",
+      "ja": "竜巻は幹線道路の近くで地上に降りた。"
+    },
+    {
+      "source": "original",
+      "label": "進路",
+      "en": "Everything in the path of the tornado was destroyed.",
+      "ja": "竜巻の進路にあったものはすべて壊された。"
+    },
+    {
+      "source": "original",
+      "label": "避難",
+      "en": "When the tornado warning sounded, we went down to the basement.",
+      "ja": "竜巻警報が鳴ると、私たちは地下室に降りた。"
+    },
+    {
+      "source": "original",
+      "label": "形",
+      "en": "The tornado looked like a dark funnel hanging from the clouds.",
+      "ja": "竜巻は雲から垂れ下がる黒いじょうごのように見えた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Unlike a hurricane, a tornado forms over land and lasts only minutes.",
+      "ja": "ハリケーンとちがい、竜巻は陸の上でできて数分しか続かない。"
+    }
+  ],
+  "check_points": [
+    "hurricane・typhoon との大きさ・場所のちがいが言えるか",
+    "touch down の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・自然現象の長文に出る。hurricane との対比が内容一致で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5610
+    }
+  ]
+}
