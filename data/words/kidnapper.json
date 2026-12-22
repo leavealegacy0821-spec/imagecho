@@ -1,0 +1,90 @@
+{
+  "word": "kidnapper",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkɪdnæpər/",
+  "core_image": {
+    "text": "人をさらって閉じこめ、身代金と引きかえにする者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"112\" y2=\"84\"/><line x1=\"70\" y1=\"72\" x2=\"54\" y2=\"94\"/><circle cx=\"124\" cy=\"52\" r=\"10\"/><line x1=\"124\" y1=\"62\" x2=\"124\" y2=\"106\"/><line x1=\"124\" y1=\"106\" x2=\"114\" y2=\"140\"/><line x1=\"124\" y1=\"106\" x2=\"134\" y2=\"140\"/><line x1=\"124\" y1=\"72\" x2=\"112\" y2=\"84\"/><line x1=\"124\" y1=\"72\" x2=\"140\" y2=\"94\"/><rect x=\"164\" y=\"80\" width=\"56\" height=\"60\"/><line x1=\"182\" y1=\"80\" x2=\"182\" y2=\"140\"/><line x1=\"202\" y1=\"80\" x2=\"202\" y2=\"140\"/></g><text x=\"30\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さらう</text><text x=\"192\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">閉じこめる</text></svg>"
+  },
+  "etymology": "kid(子ども)+ nap(古い俗語 nab=ひっつかむ)+ -er → 子どもをひっつかんで連れ去る者 → 誘拐犯(大人もさらう) 名 kidnapping 動 kidnap",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who takes someone away illegally and keeps them as a prisoner, usually to get money."
+    }
+  ],
+  "cautions": [
+    "人(大人も子どもも)を連れ去り閉じこめる者。目的は ransom(身代金)が多い",
+    "hijacker=乗り物を乗っ取る/kidnapper=人そのものをさらう",
+    "動詞 kidnap の過去形は kidnapped(英米とも普通は p を重ねる)",
+    "abduct(連れ去る)はより硬い同義語。hostage(人質)とセットで出る"
+  ],
+  "patterns": [
+    {
+      "form": "kidnappers demand a ransom",
+      "meaning": "誘拐犯が身代金を要求する"
+    },
+    {
+      "form": "be kidnapped",
+      "meaning": "誘拐される"
+    },
+    {
+      "form": "release the hostage",
+      "meaning": "人質を解放する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "身代金",
+      "en": "The kidnappers demanded a huge ransom for the boy.",
+      "ja": "誘拐犯は少年の身代金として大金を要求した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The businessman was kidnapped on his way to work.",
+      "ja": "その実業家は出勤途中に誘拐された。"
+    },
+    {
+      "source": "original",
+      "label": "解放",
+      "en": "The kidnappers finally released the child unharmed.",
+      "ja": "誘拐犯はついに子どもを無傷で解放した。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "Police negotiated with the kidnappers for three days.",
+      "ja": "警察は3日間誘拐犯と交渉した。"
+    },
+    {
+      "source": "original",
+      "label": "逮捕",
+      "en": "The kidnapper was arrested when he came to collect the money.",
+      "ja": "誘拐犯は金を受け取りに来たところを逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A kidnapper seizes a person, while a hijacker seizes a vehicle.",
+      "ja": "誘拐犯は人を奪い、ハイジャック犯は乗り物を奪う。"
+    }
+  ],
+  "check_points": [
+    "ransom・hostage と組で意味がわかるか",
+    "hijacker とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース系の長文で kidnap / ransom / hostage がまとまって出る。abduct との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5632
+    }
+  ]
+}

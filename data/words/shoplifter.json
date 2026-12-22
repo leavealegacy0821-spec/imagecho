@@ -1,0 +1,90 @@
+{
+  "word": "shoplifter",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈʃɑːplɪftər/",
+  "core_image": {
+    "text": "客のふりをして、店の商品をこっそり持ち出す者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"60\" width=\"80\" height=\"80\"/><line x1=\"140\" y1=\"90\" x2=\"220\" y2=\"90\"/><line x1=\"140\" y1=\"115\" x2=\"220\" y2=\"115\"/><rect x=\"150\" y=\"76\" width=\"12\" height=\"14\"/><rect x=\"172\" y=\"76\" width=\"12\" height=\"14\"/><rect x=\"194\" y=\"101\" width=\"12\" height=\"14\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"90\" y1=\"72\" x2=\"120\" y2=\"84\"/><line x1=\"90\" y1=\"72\" x2=\"96\" y2=\"98\"/><rect x=\"92\" y=\"90\" width=\"12\" height=\"12\"/></g><text x=\"180\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">店の棚</text><text x=\"36\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">客のふり</text></svg>"
+  },
+  "etymology": "shop(店)+ lift(持ち上げる → 古い俗語で「盗む」)+ -er → 店で品物をひょいと持ち去る者 → 万引き犯 名 shoplifting 動 shoplift",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who steals goods from a shop while pretending to be a customer."
+    }
+  ],
+  "cautions": [
+    "店の中で客のふりをして盗む人に限る。店に夜押し入るのは burglar、店員をおどすのは robber",
+    "lift に「盗む」の意味がある(plagiarize の口語でも lift を使う)",
+    "名詞 shoplifting(万引き)が罪名として長文・ニュースに出る",
+    "動詞 shoplift は目的語なしでも使える:He was caught shoplifting."
+  ],
+  "patterns": [
+    {
+      "form": "be caught shoplifting",
+      "meaning": "万引きでつかまる"
+    },
+    {
+      "form": "shoplifters will be prosecuted",
+      "meaning": "万引きは警察に通報します(店の掲示)"
+    },
+    {
+      "form": "prevent shoplifting",
+      "meaning": "万引きを防ぐ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "現行犯",
+      "en": "The shoplifter was caught by a store guard at the exit.",
+      "ja": "万引き犯は出口で警備員につかまった。"
+    },
+    {
+      "source": "original",
+      "label": "掲示",
+      "en": "The sign says, \"Shoplifters will be prosecuted.\"",
+      "ja": "掲示には「万引きは警察に通報します」と書いてある。"
+    },
+    {
+      "source": "original",
+      "label": "対策",
+      "en": "Stores use cameras to deter shoplifters.",
+      "ja": "店は万引き犯を防ぐためにカメラを使っている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The boy was caught shoplifting candy.",
+      "ja": "その少年はお菓子を万引きしてつかまった。"
+    },
+    {
+      "source": "original",
+      "label": "損失",
+      "en": "Shoplifting costs retailers billions every year.",
+      "ja": "万引きは小売店に毎年何十億もの損失を与えている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A shoplifter pretends to be a customer; a burglar breaks in after closing time.",
+      "ja": "万引き犯は客のふりをし、空き巣は閉店後に押し入る。"
+    }
+  ],
+  "check_points": [
+    "burglar・robber とのちがい(店の中で客のふり)が言えるか",
+    "be caught shoplifting の形が使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会問題の長文に shoplifting として出る。thief の種類の言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5630
+    }
+  ]
+}

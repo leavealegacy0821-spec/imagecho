@@ -1,0 +1,98 @@
+{
+  "word": "thief",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/θiːf/",
+  "core_image": {
+    "text": "人に気づかれないように、こっそり物を持ち去る者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"72\" x2=\"112\" y2=\"92\"/><line x1=\"80\" y1=\"72\" x2=\"60\" y2=\"94\"/><rect x=\"112\" y=\"84\" width=\"22\" height=\"18\"/><line x1=\"184\" y1=\"92\" x2=\"140\" y2=\"92\" stroke-dasharray=\"5 5\"/><polyline points=\"147,95.8 140,92 147,88.2\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"72\" x2=\"186\" y2=\"96\"/><line x1=\"200\" y1=\"72\" x2=\"214\" y2=\"96\"/></g><text x=\"30\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり</text><text x=\"200\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">気づかない</text></svg>"
+  },
+  "etymology": "古英語 þēof(盗む者)→ 力ではなく「こっそり」盗む者 → 泥棒(盗みをする人の総称) 名 theft(窃盗) 複数形 thieves 動 thieve(盗む:まれ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who steals something from another person or place, usually secretly."
+    }
+  ],
+  "cautions": [
+    "泥棒の総称。こっそり盗む人。建物に忍びこむ=burglar/人をおどす=robber/店で=shoplifter/ポケットから=pickpocket",
+    "複数形は thieves(-f → -ves)",
+    "名詞 theft(盗み)とつづりを混同しない:thief=人/theft=行為",
+    "動詞は steal A from B(物を目的語に)。rob は B of A(人・場所を目的語に)"
+  ],
+  "patterns": [
+    {
+      "form": "a car / bike thief",
+      "meaning": "車泥棒・自転車泥棒"
+    },
+    {
+      "form": "catch a thief",
+      "meaning": "泥棒をつかまえる"
+    },
+    {
+      "form": "thieves steal A from B",
+      "meaning": "泥棒がBからAを盗む"
+    },
+    {
+      "form": "identity thief",
+      "meaning": "なりすまし犯(個人情報泥棒)"
+    },
+    {
+      "form": "Set a thief to catch a thief.",
+      "meaning": "蛇の道はへび(ことわざ)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "総称",
+      "en": "A thief stole my wallet on the crowded train.",
+      "ja": "混んだ電車で泥棒に財布を盗まれた。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "The thieves escaped through the back door.",
+      "ja": "泥棒たちは裏口から逃げた。"
+    },
+    {
+      "source": "original",
+      "label": "自転車",
+      "en": "Bike thieves are active around the station.",
+      "ja": "駅の周りでは自転車泥棒が多い。"
+    },
+    {
+      "source": "original",
+      "label": "逮捕",
+      "en": "The police finally caught the thief who had been stealing cars.",
+      "ja": "警察はついに車を盗みつづけていた泥棒をつかまえた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "Identity thieves use stolen personal data to borrow money.",
+      "ja": "なりすまし犯は盗んだ個人情報を使って金を借りる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A thief takes things secretly, while a robber uses threats or force.",
+      "ja": "thief はこっそり盗み、robber はおどしや力を使う。"
+    }
+  ],
+  "check_points": [
+    "robber・burglar とのちがいが言えるか",
+    "複数形 thieves と theft の区別ができるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "thief / robber / burglar の使い分け、steal と rob の語法とセットで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5628
+    }
+  ]
+}
