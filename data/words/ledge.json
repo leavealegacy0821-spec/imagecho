@@ -1,0 +1,94 @@
+{
+  "word": "ledge",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ledʒ/",
+  "core_image": {
+    "text": "壁や崖から横に張り出した、細く平らな棚",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"140\"/><rect x=\"60\" y=\"70\" width=\"70\" height=\"8\"/><rect x=\"88\" y=\"54\" width=\"16\" height=\"16\"/><path d=\"M92 54 Q96 42 100 54\"/></g><text x=\"180\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">張り出した棚</text><text x=\"30\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">壁</text></svg>"
+  },
+  "etymology": "壁や崖の面から横に細く張り出した平らな部分 → 窓の下の出っぱり(window ledge / windowsill)・岩棚(登山)・海中の岩棚",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a narrow flat shelf that sticks out from a wall, a window or the side of a cliff."
+    }
+  ],
+  "cautions": [
+    "shelf=家具の「棚」。ledge=壁・崖そのものから張り出した細い出っぱり",
+    "window ledge=窓の下の出っぱり(windowsill とほぼ同じ)",
+    "on a ledge(棚の上に)。登山で「岩棚に取り残される」be stranded on a ledge",
+    "崖そのもの=cliff、崖っぷち=precipice、そこから出た細い足場=ledge"
+  ],
+  "patterns": [
+    {
+      "form": "a window ledge",
+      "meaning": "窓の下の出っぱり"
+    },
+    {
+      "form": "a narrow ledge",
+      "meaning": "せまい岩棚"
+    },
+    {
+      "form": "on a ledge",
+      "meaning": "棚の上に"
+    },
+    {
+      "form": "be stranded on a ledge",
+      "meaning": "岩棚に取り残される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "窓",
+      "en": "She put a pot of flowers on the window ledge.",
+      "ja": "彼女は窓の出っぱりに花の鉢を置いた。"
+    },
+    {
+      "source": "original",
+      "label": "岩棚",
+      "en": "The climbers rested on a narrow ledge halfway up the cliff.",
+      "ja": "登山者たちは崖の中ほどのせまい岩棚で休んだ。"
+    },
+    {
+      "source": "original",
+      "label": "救助",
+      "en": "A cat was stuck on a ledge outside the fifth floor.",
+      "ja": "5階の外の出っぱりに猫が取り残されていた。"
+    },
+    {
+      "source": "original",
+      "label": "鳥",
+      "en": "Seabirds nest on the rocky ledges of the cliff.",
+      "ja": "海鳥は崖の岩棚に巣をつくる。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "He talked his friend down from the ledge.",
+      "ja": "彼は(思いつめた)友人を説得して思いとどまらせた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A shelf is a piece of furniture, but a ledge sticks out from the wall itself.",
+      "ja": "shelf は家具だが、ledge は壁そのものから張り出している。"
+    }
+  ],
+  "check_points": [
+    "shelf とのちがいが言えるか",
+    "window ledge が何かわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の情景描写・救助の記事に出る。cliff・precipice とセットで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5640
+    }
+  ]
+}

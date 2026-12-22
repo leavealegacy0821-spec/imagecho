@@ -6795,7 +6795,7 @@
     },
     {
       "title": "使い分け:山・谷・森",
-      "note": "valley=山と山の間の低くくぼんだ谷 ／ cave=山や地面に口をあけたほら穴(cave in=屈服) ／ wood=切った木の材料(数えない)・(the woods)人里近くの林 ／ ravine=激しい水が削った細く深い谷(valley よりせまく急) ／ chasm=底の見えない大きな割れ目・人と人の埋めがたい溝 ／ crevice=岩や壁の指一本ほどのすき間 ／ ridge=背骨のように線で長く続く山の背(peak は点) ／ plateau=高い所に広がる平らな台・伸びが止まった停滞期 ／ meadow=刈りとるための草と野の花が茂る野原 ／ pasture=家畜が草を食べる放牧地(greener pastures) ／ marsh=草やアシの生える浅いじめじめした湿地(swamp は木が生え深い) ／ reservoir=とっておくための大きな水の入れ物・蓄え(a reservoir of A) ／ glacier=山の谷を何年もかけて流れ下る氷の川 ／ iceberg=海に浮かぶ氷の山(見えているのは一角:the tip of the iceberg)",
+      "note": "valley=山と山の間の低くくぼんだ谷 ／ cave=山や地面に口をあけたほら穴(cave in=屈服) ／ wood=切った木の材料(数えない)・(the woods)人里近くの林 ／ ravine=激しい水が削った細く深い谷(valley よりせまく急) ／ chasm=底の見えない大きな割れ目・人と人の埋めがたい溝 ／ crevice=岩や壁の指一本ほどのすき間 ／ ridge=背骨のように線で長く続く山の背(peak は点) ／ plateau=高い所に広がる平らな台・伸びが止まった停滞期 ／ meadow=刈りとるための草と野の花が茂る野原 ／ pasture=家畜が草を食べる放牧地(greener pastures) ／ marsh=草やアシの生える浅いじめじめした湿地(swamp は木が生え深い) ／ reservoir=とっておくための大きな水の入れ物・蓄え(a reservoir of A) ／ glacier=山の谷を何年もかけて流れ下る氷の川 ／ iceberg=海に浮かぶ氷の山(見えているのは一角:the tip of the iceberg) ／ cliff=海や谷に向かって垂直に切り立った岩の壁(cliffhanger=接戦) ／ precipice=一歩先は真っ逆さまの崖っぷち(比ゆで破滅の瀬戸際) ／ ledge=壁や崖から横に張り出した細い棚(window ledge) ／ canyon=川が何百万年もかけて刻んだ巨大な峡谷(ravine・gorge より大きい) ／ abyss=底が見えないどこまでも深い穴・絶望の淵(chasm は割れ目/abysmal=最悪の) ／ crevasse=氷河に口をあけた人が落ちるほど深い割れ目(crevice は岩の小さなすき間) ／ basin=まわりより低く水が集まる浅いお皿(洗面器・盆地・流域)",
       "words": [
         "valley",
         "cave",
@@ -6810,19 +6810,29 @@
         "marsh",
         "reservoir",
         "glacier",
-        "iceberg"
+        "iceberg",
+        "cliff",
+        "precipice",
+        "ledge",
+        "canyon",
+        "abyss",
+        "crevasse",
+        "basin"
       ]
     },
     {
       "title": "使い分け:島・海辺",
-      "note": "coast=陸から見た海ぞいの地域(on the coast) ／ shore=水と陸が接する水ぎわの岸 ／ peninsula=三方を海にかこまれた「ほとんど島」(半島) ／ archipelago=海の上に島がぽつぽつ連なった群れ(列島) ／ strait=陸と陸にはさまれた細い水の道(海峡・in dire straits=苦境) ／ reef=海面のすぐ下に横たわる岩やサンゴの帯(a coral reef)",
+      "note": "coast=陸から見た海ぞいの地域(on the coast) ／ shore=水と陸が接する水ぎわの岸 ／ peninsula=三方を海にかこまれた「ほとんど島」(半島) ／ archipelago=海の上に島がぽつぽつ連なった群れ(列島) ／ strait=陸と陸にはさまれた細い水の道(海峡・in dire straits=苦境) ／ reef=海面のすぐ下に横たわる岩やサンゴの帯(a coral reef) ／ delta=河口で川が枝分かれして広がる三角形の「陸地」(三角州) ／ estuary=川の水と海の潮がまじる広い河口の「水」 ／ lagoon=砂州やサンゴ礁で海から仕切られた浅い入り江(bay は海に大きく開く)",
       "words": [
         "coast",
         "shore",
         "peninsula",
         "archipelago",
         "strait",
-        "reef"
+        "reef",
+        "delta",
+        "estuary",
+        "lagoon"
       ]
     },
     {

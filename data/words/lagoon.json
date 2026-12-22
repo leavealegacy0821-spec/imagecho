@@ -1,0 +1,93 @@
+{
+  "word": "lagoon",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ləˈɡuːn/",
+  "core_image": {
+    "text": "砂州やサンゴ礁で海から仕切られた浅い入り江",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"20\" x2=\"30\" y2=\"140\"/><path d=\"M30 30 Q190 80 30 130\"/><path d=\"M165 60 q10 -6 20 0 q10 6 20 0\"/><path d=\"M165 100 q10 -6 20 0 q10 6 20 0\"/></g><text x=\"66\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">浅い入り江</text><text x=\"195\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">海</text></svg>"
+  },
+  "etymology": "イタリア語 laguna(ヴェネツィアの浅い入り江)< ラテン語 lacuna(くぼみ・池:lake と同じ仲間)→ 砂州やサンゴ礁で海から仕切られた浅い水域 → 潟(かた)・礁湖",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area of shallow sea water separated from the sea by a line of sand or a coral reef."
+    }
+  ],
+  "cautions": [
+    "bay=海が陸に大きく入りこんだ湾(外海とつながる)。lagoon=砂州やサンゴ礁で海からほぼ仕切られた浅い水",
+    "reef(サンゴ礁)と組んで、a lagoon surrounded by a coral reef のように出る",
+    "lake=陸にかこまれた淡水の湖。lagoon はふつう海水で浅い",
+    "発音 /ləˈɡuːn/(ラグーン)。アクセントは後ろ"
+  ],
+  "patterns": [
+    {
+      "form": "a coral lagoon",
+      "meaning": "サンゴ礁の礁湖"
+    },
+    {
+      "form": "a shallow lagoon",
+      "meaning": "浅い潟"
+    },
+    {
+      "form": "the Venetian Lagoon",
+      "meaning": "ヴェネツィアの潟"
+    },
+    {
+      "form": "be separated from the sea by A",
+      "meaning": "Aで海から仕切られる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕切り",
+      "en": "The lagoon is separated from the ocean by a coral reef.",
+      "ja": "その礁湖はサンゴ礁で外海から仕切られている。"
+    },
+    {
+      "source": "original",
+      "label": "浅い",
+      "en": "Children swam safely in the calm, shallow lagoon.",
+      "ja": "子どもたちは穏やかで浅い入り江で安全に泳いだ。"
+    },
+    {
+      "source": "original",
+      "label": "ヴェネツィア",
+      "en": "Venice was built on islands in a lagoon.",
+      "ja": "ヴェネツィアは潟の中の島々の上に建てられた。"
+    },
+    {
+      "source": "original",
+      "label": "生き物",
+      "en": "The lagoon is home to many kinds of tropical fish.",
+      "ja": "その礁湖には多くの種類の熱帯魚がすんでいる。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Pollution from nearby farms is damaging the lagoon.",
+      "ja": "近くの農場からの汚染がその潟を傷めている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A bay opens wide to the sea, while a lagoon is almost cut off from it.",
+      "ja": "bay は海に大きく開いているが、lagoon は海からほとんど切り離されている。"
+    }
+  ],
+  "check_points": [
+    "bay・lake とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "自然・観光・環境の長文に出る。reef(サンゴ礁)とセットで覚えるとよい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5647
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "delta",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈdeltə/",
+  "core_image": {
+    "text": "河口で川が枝分かれして広がる三角形の土地",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"60\"/><polygon points=\"120,60 50,140 190,140\" stroke-dasharray=\"5 5\"/><polyline points=\"120,60 80,140\"/><polyline points=\"120,60 108,140\"/><polyline points=\"120,60 134,140\"/><polyline points=\"120,60 162,140\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">三角の土地</text><text x=\"120\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">海</text></svg>"
+  },
+  "etymology": "ギリシャ文字 Δ(デルタ)→ 古代ギリシャ人がナイル川の河口を「Δの形」と呼んだ → 川が運んだ土砂が河口に積もってできる、三角形に広がった土地(三角州)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area of low, flat land shaped like a triangle, where a river splits into smaller rivers before entering the sea."
+    }
+  ],
+  "cautions": [
+    "三角州。川が運んだ土(sediment / silt)が河口に積もり、川が何本にも分かれて海に入る",
+    "estuary=川と海の潮がまじる「水の」河口。delta=土砂が積もってできた「陸地」",
+    "the Nile Delta / the Mekong Delta のように固有名詞に the がつく",
+    "肥えた土で農業がさかん(fertile)・低地で洪水や海面上昇に弱い、が長文の定番の流れ"
+  ],
+  "patterns": [
+    {
+      "form": "the Nile Delta",
+      "meaning": "ナイル川の三角州"
+    },
+    {
+      "form": "a river delta",
+      "meaning": "三角州"
+    },
+    {
+      "form": "fertile delta",
+      "meaning": "肥えた三角州"
+    },
+    {
+      "form": "delta region",
+      "meaning": "三角州地帯"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "代表",
+      "en": "The Nile Delta has been farmed for thousands of years.",
+      "ja": "ナイル川の三角州は何千年も耕されてきた。"
+    },
+    {
+      "source": "original",
+      "label": "でき方",
+      "en": "A delta forms where a river deposits mud and sand as it meets the sea.",
+      "ja": "川が海に出会うところで泥と砂を積もらせると三角州ができる。"
+    },
+    {
+      "source": "original",
+      "label": "肥沃",
+      "en": "The soil in the delta is extremely fertile.",
+      "ja": "三角州の土はたいへん肥えている。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "Low-lying deltas are threatened by rising sea levels.",
+      "ja": "低い三角州は海面上昇におびやかされている。"
+    },
+    {
+      "source": "original",
+      "label": "分かれる",
+      "en": "In the delta, the river divides into many channels.",
+      "ja": "三角州では川がたくさんの水路に分かれる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "An estuary is where river water mixes with the sea, while a delta is land built by the river.",
+      "ja": "estuary は川の水が海とまじる所、delta は川がつくった陸地。"
+    }
+  ],
+  "check_points": [
+    "estuary とのちがいが言えるか",
+    "三角州がどうできるか英語で説明できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "地理・環境の長文(海面上昇・農業)に出る。fertile, sediment とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5645
+    }
+  ]
+}

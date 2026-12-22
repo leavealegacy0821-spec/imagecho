@@ -1,0 +1,98 @@
+{
+  "word": "basin",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbeɪsn/",
+  "core_image": {
+    "text": "まわりより低く、水が集まる浅いお皿",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 50 Q120 190 220 50\"/><line x1=\"70\" y1=\"100\" x2=\"170\" y2=\"100\"/><line x1=\"30\" y1=\"30\" x2=\"60\" y2=\"70\"/><polyline points=\"58.9,62.1 60,70 52.7,66.7\"/><line x1=\"210\" y1=\"30\" x2=\"180\" y2=\"70\"/><polyline points=\"187.3,66.7 180,70 181.1,62.1\"/></g><text x=\"120\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水が集まる</text></svg>"
+  },
+  "etymology": "古フランス語 bacin(水を入れる鉢)→ 水をためる浅い入れ物(洗面器・たらい)→ まわりより低い土地(盆地)→ 川に水が集まってくる範囲全体(流域)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large bowl for liquids; a large area of land that is lower than the land around it; the area from which water flows into a river."
+    }
+  ],
+  "cautions": [
+    "意味は3つでも絵は1つ:「水がまわりから集まる浅いお皿」。洗面器 → 盆地 → 流域",
+    "the Amazon basin=アマゾン川流域(川に水が流れこむ土地全体)。「盆地」とだけ訳すと誤る",
+    "イギリス英語では洗面台を wash basin / basin と言う(アメリカは sink)",
+    "valley=細長い谷。basin=まわりを高い土地にかこまれた丸いくぼ地"
+  ],
+  "patterns": [
+    {
+      "form": "a wash basin",
+      "meaning": "洗面器・洗面台"
+    },
+    {
+      "form": "the Amazon basin",
+      "meaning": "アマゾン川流域"
+    },
+    {
+      "form": "a river basin",
+      "meaning": "(川の)流域"
+    },
+    {
+      "form": "the Kofu Basin",
+      "meaning": "甲府盆地"
+    },
+    {
+      "form": "an ocean basin",
+      "meaning": "海盆"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "洗面器",
+      "en": "She filled a basin with warm water to wash her face.",
+      "ja": "彼女は顔を洗うために洗面器にお湯をはった。"
+    },
+    {
+      "source": "original",
+      "label": "盆地",
+      "en": "Kyoto lies in a basin, so it is hot in summer and cold in winter.",
+      "ja": "京都は盆地にあるので夏は暑く冬は寒い。"
+    },
+    {
+      "source": "original",
+      "label": "流域",
+      "en": "The Amazon basin is home to countless species.",
+      "ja": "アマゾン川流域には数えきれない種がすんでいる。"
+    },
+    {
+      "source": "original",
+      "label": "川",
+      "en": "Heavy rain across the river basin caused flooding downstream.",
+      "ja": "流域全体に降った大雨が下流で洪水を起こした。"
+    },
+    {
+      "source": "original",
+      "label": "地形",
+      "en": "The city is surrounded by mountains, forming a natural basin.",
+      "ja": "その都市は山にかこまれ、自然の盆地をなしている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A valley is long and narrow, while a basin is a low, bowl-shaped area.",
+      "ja": "valley は細長く、basin は低いお皿の形の土地だ。"
+    }
+  ],
+  "check_points": [
+    "洗面器・盆地・流域が1つの絵でつながるか",
+    "river basin を「流域」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "地理・環境の長文で river basin(流域)として出る。盆地とだけ覚えていると誤読する。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5644
+    }
+  ]
+}
