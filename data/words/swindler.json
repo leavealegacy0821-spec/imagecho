@@ -1,0 +1,90 @@
+{
+  "word": "swindler",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈswɪndlər/",
+  "core_image": {
+    "text": "うまい話で相手をその気にさせ、金を巻き上げる者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><path d=\"M88 42 Q110 30 130 42\"/><path d=\"M92 50 Q110 40 128 50\"/><line x1=\"150\" y1=\"100\" x2=\"92\" y2=\"100\"/><polyline points=\"99,103.8 92,100 99,96.2\"/><circle cx=\"120\" cy=\"118\" r=\"8\"/></g><text x=\"40\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うまい話</text><text x=\"200\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">だまされる</text></svg>"
+  },
+  "etymology": "ドイツ語 Schwindler(めまいを起こさせる者・夢想家:schwindeln=目が回る)→ 相手をくらくらさせる者 → 口車で金をだまし取る者(詐欺師) 動 swindle(だまし取る)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who gets money from people by cheating or deceiving them."
+    }
+  ],
+  "cautions": [
+    "動詞 swindle A out of B=AからBをだまし取る(out of の型が大事)",
+    "swindler=人を口車に乗せる詐欺師/fraudster=制度・書類をつかう詐欺犯/impostor=なりすまし",
+    "もとは「めまいを起こさせる者」。相手を夢見心地にさせてだます",
+    "con man(信用させてだます男)とほぼ同じ意味のくだけた言いかえ"
+  ],
+  "patterns": [
+    {
+      "form": "a swindler who cheated A out of B",
+      "meaning": "AからBをだまし取った詐欺師"
+    },
+    {
+      "form": "swindle A out of B",
+      "meaning": "AからBをだまし取る(動詞)"
+    },
+    {
+      "form": "fall victim to a swindler",
+      "meaning": "詐欺師の被害にあう"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "巻き上げる",
+      "en": "The swindler cheated the old woman out of her savings.",
+      "ja": "詐欺師はその老婦人から貯金をだまし取った。"
+    },
+    {
+      "source": "original",
+      "label": "うまい話",
+      "en": "The swindler promised huge profits from a fake business.",
+      "ja": "詐欺師は偽の商売で大もうけできると約束した。"
+    },
+    {
+      "source": "original",
+      "label": "被害",
+      "en": "Many investors fell victim to the swindler.",
+      "ja": "多くの投資家がその詐欺師の被害にあった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "They were swindled out of thousands of dollars.",
+      "ja": "彼らは何千ドルもだまし取られた。"
+    },
+    {
+      "source": "original",
+      "label": "見抜く",
+      "en": "She soon realized that her new friend was a swindler.",
+      "ja": "彼女はすぐに新しい友人が詐欺師だと気づいた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "An impostor pretends to be someone; a swindler just wants your money.",
+      "ja": "なりすましはだれかのふりをし、詐欺師はただ金を狙う。"
+    }
+  ],
+  "check_points": [
+    "swindle A out of B の型が言えるか",
+    "fraudster・impostor とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "swindle A out of B の型が語法で狙われる。cheat A out of B と同じ形。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5622
+    }
+  ]
+}

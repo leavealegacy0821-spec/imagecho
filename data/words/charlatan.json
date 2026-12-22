@@ -1,0 +1,90 @@
+{
+  "word": "charlatan",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈʃɑːrlətən/",
+  "core_image": {
+    "text": "知識や腕があるふりをして、口先でまくしたてる者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><rect x=\"104\" y=\"80\" width=\"36\" height=\"20\"/><polygon points=\"114,80 118,68 126,68 130,80\"/><path d=\"M96 40 Q110 30 104 20\"/><path d=\"M100 50 Q118 44 120 34\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"176\" y1=\"30\" x2=\"182\" y2=\"34\"/></g><text x=\"30\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">口先</text><text x=\"200\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">信じこむ</text></svg>"
+  },
+  "etymology": "イタリア語 ciarlare(ぺちゃくちゃしゃべる)→ 市場で口上を並べて薬を売る者 → 知識・技能があるふりをする者(ペテン師・山師)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who pretends to have special knowledge or skill that they do not really have."
+    }
+  ],
+  "cautions": [
+    "核は「専門知識・腕があるふりをする」。医者のふりなら特に quack",
+    "impostor=他人になりすます/charlatan=能力・知識を偽る/swindler=金をだまし取る",
+    "もとは「しゃべりまくる」。口先だけの専門家を批判する文脈で出る",
+    "形容詞的に charlatan doctor / healer のようにも使う"
+  ],
+  "patterns": [
+    {
+      "form": "a charlatan who claims to A",
+      "meaning": "Aできると言い張るペテン師"
+    },
+    {
+      "form": "be dismissed as a charlatan",
+      "meaning": "山師だと片づけられる"
+    },
+    {
+      "form": "expose A as a charlatan",
+      "meaning": "Aがペテン師だとあばく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "偽の専門家",
+      "en": "The so-called expert turned out to be a charlatan.",
+      "ja": "いわゆる専門家はペテン師だとわかった。"
+    },
+    {
+      "source": "original",
+      "label": "主張",
+      "en": "He was a charlatan who claimed he could predict earthquakes.",
+      "ja": "彼は地震を予知できると言い張る山師だった。"
+    },
+    {
+      "source": "original",
+      "label": "評価",
+      "en": "Some scientists dismissed the inventor as a charlatan.",
+      "ja": "科学者の中にはその発明家を山師だと片づける者もいた。"
+    },
+    {
+      "source": "original",
+      "label": "暴く",
+      "en": "The reporter exposed the fortune-teller as a charlatan.",
+      "ja": "記者はその占い師がペテン師だとあばいた。"
+    },
+    {
+      "source": "original",
+      "label": "口先",
+      "en": "Charlatans often use difficult words to sound impressive.",
+      "ja": "ペテン師はもっともらしく聞こえるよう難しい言葉を使うことが多い。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A charlatan fakes knowledge, while an impostor fakes identity.",
+      "ja": "ペテン師は知識を偽り、なりすましは身元を偽る。"
+    }
+  ],
+  "check_points": [
+    "impostor・quack とのちがいが言えるか",
+    "「知識・腕を偽る」が核だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論で「えせ専門家」を批判する文脈に出る。言いかえ(fraud, quack)で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5619
+    }
+  ]
+}

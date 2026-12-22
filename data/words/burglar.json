@@ -1,0 +1,94 @@
+{
+  "word": "burglar",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbɜːrɡlər/",
+  "core_image": {
+    "text": "留守の家に忍びこんで物を盗む者",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"120\" y=\"70\" width=\"90\" height=\"70\"/><polyline points=\"112,70 165,34 218,70\"/><rect x=\"140\" y=\"88\" width=\"22\" height=\"20\"/><line x1=\"140\" y1=\"88\" x2=\"130\" y2=\"96\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><rect x=\"82\" y=\"96\" width=\"16\" height=\"14\"/><line x1=\"90\" y1=\"80\" x2=\"128\" y2=\"96\"/><polyline points=\"123,89.7 128,96 120,96.8\"/></g><text x=\"180\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">留守の家</text><text x=\"30\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空き巣</text></svg>"
+  },
+  "etymology": "中世ラテン語 burgulator(家に押し入る者:語源ははっきりしない)→ 建物に押し入って盗む者=夜盗・空き巣 名 burglary(住居侵入・窃盗) 動 burgle / burglarize",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who enters a building illegally in order to steal things."
+    }
+  ],
+  "cautions": [
+    "thief=泥棒(全般)/burglar=建物に押し入る泥棒/robber=人を脅して奪う強盗/pickpocket=すり/shoplifter=万引き犯",
+    "動詞は burgle(英)/ burglarize(米)。受け身 Our house was burgled.",
+    "名詞 burglary=住居侵入窃盗(罪名)",
+    "rob は「人・場所」を目的語にとり steal は「物」をとる、という違いとセットで出る"
+  ],
+  "patterns": [
+    {
+      "form": "a burglar alarm",
+      "meaning": "防犯ベル"
+    },
+    {
+      "form": "a burglar breaks into A",
+      "meaning": "泥棒がAに押し入る"
+    },
+    {
+      "form": "be burgled / burglarized",
+      "meaning": "空き巣に入られる"
+    },
+    {
+      "form": "burglary",
+      "meaning": "住居侵入窃盗(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "押し入る",
+      "en": "A burglar broke into our house while we were on vacation.",
+      "ja": "休暇中に泥棒が家に押し入った。"
+    },
+    {
+      "source": "original",
+      "label": "防犯",
+      "en": "The burglar alarm went off in the middle of the night.",
+      "ja": "真夜中に防犯ベルが鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Our neighbor's house was burgled last week.",
+      "ja": "先週、隣の家に空き巣が入った。"
+    },
+    {
+      "source": "original",
+      "label": "窓",
+      "en": "The burglar got in through an open window.",
+      "ja": "泥棒は開いていた窓から入った。"
+    },
+    {
+      "source": "original",
+      "label": "罪",
+      "en": "He was arrested for burglary.",
+      "ja": "彼は住居侵入窃盗で逮捕された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A robber uses force against people, while a burglar sneaks into empty buildings.",
+      "ja": "強盗は人に力をふるい、burglar は空の建物に忍びこむ。"
+    }
+  ],
+  "check_points": [
+    "thief・robber とのちがいが言えるか",
+    "burgle / burglary の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "thief / robber / burglar の使い分けが語彙問題の定番。break into と組で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5627
+    }
+  ]
+}
