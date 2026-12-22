@@ -5834,7 +5834,7 @@
     },
     {
       "title": "使い分け:信じる・疑う",
-      "note": "belief=本当だと心にもつ考え・信念 ／ faith=証拠がなくても信じきる信頼・信仰 ／ confidence=信じきって胸を張る自信・信頼 ／ certainty=少しも疑いのない確かさ ／ trust=信頼する ／ reliable=寄りかかってもだいじょうぶ=当てにできる ／ trustworthy=うらぎらず信用に値する ／ doubt=〜ではないと疑う ／ doubtful=はたしてどうかと首をかしげる ／ suspicion=あやしいと下から見上げる疑い ／ suspicious=あやしい・疑っている ／ skeptical=確かめるまですぐには信じない ／ cynical=どうせ下心があると決めつけ冷ややかに見る(skeptical=証拠まで保留) ／ credulous=聞いた話を確かめずに飲みこむ(=gullible。credible は話が信じられる) ／ incredulous=「まさか」と目を見ひらいて受けつけない(incredible は物事がすごい)",
+      "note": "belief=本当だと心にもつ考え・信念 ／ faith=証拠がなくても信じきる信頼・信仰 ／ confidence=信じきって胸を張る自信・信頼 ／ certainty=少しも疑いのない確かさ ／ trust=信頼する ／ reliable=寄りかかってもだいじょうぶ=当てにできる ／ trustworthy=うらぎらず信用に値する ／ doubt=〜ではないと疑う ／ doubtful=はたしてどうかと首をかしげる ／ suspicion=あやしいと下から見上げる疑い ／ suspicious=あやしい・疑っている ／ skeptical=確かめるまですぐには信じない ／ cynical=どうせ下心があると決めつけ冷ややかに見る(skeptical=証拠まで保留) ／ credulous=聞いた話を確かめずに飲みこむ(=gullible。credible は話が信じられる) ／ incredulous=「まさか」と目を見ひらいて受けつけない(incredible は物事がすごい) ／ skeptic=うなずく前に「証拠は?」とじっと見る人(慎重) ／ cynic=人の善意の裏にいつも損得を見る人(人間不信)",
       "words": [
         "belief",
         "faith",
@@ -5848,7 +5848,9 @@
         "skeptical",
         "cynical",
         "credulous",
-        "incredulous"
+        "incredulous",
+        "skeptic",
+        "cynic"
       ]
     },
     {
@@ -7891,6 +7893,19 @@
       "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A) ／ spite=相手を困らせたくて放つ小さな意地悪(out of spite／in spite of=にもかかわらず) ／ rancor=時間がたって腐ったように胸の中ですえた、深く苦い恨み(without rancor) ／ enmity=友好(amity)の反対:互いを敵とする長い反目の関係(enmity between A and B) ／ antagonism=向かい合って押し合う、意見・利害の対立(antagonize=敵に回す) ／ resentful=された事をかみしめて腹を立てている(恨みを抱えた状態) ／ vindictive=やられた分を必ずやり返そうとする(恨みが仕返しへ向かう)"
     },
     {
+      "title": "使い分け:敵・相手",
+      "note": "enemy=憎しみ合うふつうの敵 ／ opponent=試合・選挙・議論でたまたま反対側に立つ相手(いちばん中立) ／ rival=同じ目標をきそう好敵手(勝ったり負けたり) ／ adversary=こちらに向き直って立ちはだかる相手(争い・交渉で。かたい語) ／ antagonist=主人公の前に立ちはだかる敵役(⇔protagonist) ／ foe=昔話や詩で剣を向け合う敵(古風・見出し語) ／ nemesis=何度戦っても勝てない運命の宿敵(苦手な物にも)",
+      "words": [
+        "enemy",
+        "opponent",
+        "rival",
+        "adversary",
+        "antagonist",
+        "foe",
+        "nemesis"
+      ]
+    },
+    {
       "title": "使い分け:同情・思いやり",
       "words": [
         "pity",
@@ -7926,6 +7941,18 @@
         "pessimistic",
         "buoyant",
         "sanguine"
+      ]
+    },
+    {
+      "title": "使い分け:生き方・人生観の人",
+      "note": "hedonist=気持ちいいことを人生のいちばん上に置く(快楽主義) ／ ascetic=楽しみを自分から断ち、きびしく身をきたえる(禁欲・修行) ／ stoic=痛みや悲しみが来ても顔に出さずじっと耐える ／ cynic=人の善意の裏にいつも損得を見る(人間不信) ／ skeptic=うなずく前に「証拠は?」とじっと見る(懐疑・慎重) ／ misanthrope=人間そのものがいやで人の輪から離れる(⇔philanthropist)",
+      "words": [
+        "hedonist",
+        "ascetic",
+        "stoic",
+        "cynic",
+        "skeptic",
+        "misanthrope"
       ]
     },
     {

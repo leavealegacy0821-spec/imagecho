@@ -1,0 +1,94 @@
+{
+  "word": "antagonist",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ænˈtæɡənɪst/",
+  "core_image": {
+    "text": "主人公の前に立ちはだかり、ぶつかってくる相手役",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"92\" y2=\"84\"/><line x1=\"70\" y1=\"74\" x2=\"56\" y2=\"98\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"148\" y2=\"84\"/><line x1=\"170\" y1=\"74\" x2=\"184\" y2=\"98\"/><polyline points=\"112,62 120,74 114,82 124,94\"/><polyline points=\"128,62 120,74 126,82 116,94\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">主人公</text><text x=\"170\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">敵役</text></svg>"
+  },
+  "etymology": "ギリシャ語 anti(反対して)+ agonizesthai(戦う・競う:agony と同じ根)→ 向かい合って戦う者 → ①(物語の)敵役・悪役(⇔protagonist 主人公) ②敵対者 ③(筋肉・薬の)拮抗するもの",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who actively opposes someone; the main bad character in a story, play or film."
+    }
+  ],
+  "cautions": [
+    "protagonist=主人公/antagonist=主人公とぶつかる敵役(物語文の読解で対で出る)",
+    "動詞 antagonize=(人を)怒らせる・敵に回す(× 敵対する相手と戦う、ではない)",
+    "名詞 antagonism=敵意・対立、形容詞 antagonistic=敵対的な",
+    "adversary=争いで向き合う相手(一般)/antagonist=積極的に反対してくる相手・物語の敵役"
+  ],
+  "patterns": [
+    {
+      "form": "protagonist and antagonist",
+      "meaning": "主人公と敵役"
+    },
+    {
+      "form": "the main antagonist",
+      "meaning": "おもな敵役・最大の敵"
+    },
+    {
+      "form": "antagonize A",
+      "meaning": "Aを怒らせる・敵に回す"
+    },
+    {
+      "form": "antagonism between A and B",
+      "meaning": "AとBの対立"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "敵役",
+      "en": "In the novel, the antagonist is the hero's own brother.",
+      "ja": "その小説では、敵役は主人公自身の兄だ。"
+    },
+    {
+      "source": "original",
+      "label": "対",
+      "en": "Every good story needs a strong protagonist and a strong antagonist.",
+      "ja": "よい物語には強い主人公と強い敵役が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "敵対者",
+      "en": "He was the main antagonist of the reform movement.",
+      "ja": "彼はその改革運動の最大の反対者だった。"
+    },
+    {
+      "source": "original",
+      "label": "怒らせる",
+      "en": "Be careful not to antagonize your neighbors.",
+      "ja": "近所の人を怒らせないように気をつけなさい。"
+    },
+    {
+      "source": "original",
+      "label": "対立",
+      "en": "There has long been antagonism between the two groups.",
+      "ja": "その2つの集団の間には長く対立がある。"
+    },
+    {
+      "source": "original",
+      "label": "敵対的",
+      "en": "His antagonistic attitude made the meeting difficult.",
+      "ja": "彼の敵対的な態度のせいで会議は難しくなった。"
+    }
+  ],
+  "check_points": [
+    "protagonist との対がわかるか",
+    "antagonize の意味(怒らせる)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語・文学論の長文で protagonist と対で出る。antagonize(怒らせる)、antagonism(対立)も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5589
+    }
+  ]
+}

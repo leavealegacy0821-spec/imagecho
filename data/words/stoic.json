@@ -1,0 +1,99 @@
+{
+  "word": "stoic",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈstoʊɪk/",
+  "core_image": {
+    "text": "痛みや悲しみが来ても、顔に出さずじっと耐える人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"104\" y2=\"98\"/><line x1=\"120\" y1=\"74\" x2=\"136\" y2=\"98\"/><line x1=\"116\" y1=\"57\" x2=\"124\" y2=\"57\"/><line x1=\"60\" y1=\"20\" x2=\"100\" y2=\"40\"/><line x1=\"56\" y1=\"40\" x2=\"98\" y2=\"50\"/><line x1=\"180\" y1=\"20\" x2=\"140\" y2=\"40\"/><line x1=\"184\" y1=\"40\" x2=\"142\" y2=\"50\"/></g><text x=\"40\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">耐える</text><text x=\"196\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">顔に出さない</text></svg>"
+  },
+  "etymology": "ギリシャ語 stoa(柱廊:哲学者ゼノンがアテネの柱廊で教えた)→ ストア派(感情に動かされず運命を受け入れよと説いた)→ ①(形容詞)苦痛・不運に動じない・ぐっとこらえる ②(名詞)ストア派の人・禁欲的に耐える人",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "accepting pain or difficulties without complaining or showing your feelings."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who can endure pain or hardship without showing feelings or complaining."
+    }
+  ],
+  "cautions": [
+    "形容詞 stoical も同じ意味。副詞 stoically=じっと耐えて、名詞 stoicism=冷静な忍耐",
+    "ascetic=楽しみを断つ/stoic=来た苦しみを顔に出さずに耐える(「禁欲的」と訳されても中身がちがう)",
+    "patient=待つことに耐える/stoic=痛み・悲しみ・不運を表情に出さずに受け止める",
+    "大文字 Stoic=ストア派の哲学者"
+  ],
+  "patterns": [
+    {
+      "form": "remain stoic",
+      "meaning": "動じずに耐えている"
+    },
+    {
+      "form": "a stoic expression / silence",
+      "meaning": "感情を見せない表情・沈黙"
+    },
+    {
+      "form": "stoically",
+      "meaning": "じっと耐えて(副詞)"
+    },
+    {
+      "form": "stoicism",
+      "meaning": "冷静な忍耐(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "耐える",
+      "en": "She remained stoic throughout the long and painful treatment.",
+      "ja": "長く痛い治療の間ずっと、彼女は弱音をはかずに耐えた。"
+    },
+    {
+      "source": "original",
+      "label": "表情",
+      "en": "He listened to the bad news with a stoic expression.",
+      "ja": "彼は悪い知らせを、表情を変えずに聞いた。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The villagers stoically accepted the loss of their crops.",
+      "ja": "村人たちは作物を失ったことを黙って受け入れた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞形",
+      "en": "His stoicism in the face of illness impressed everyone.",
+      "ja": "病気に対する彼の冷静な忍耐は皆を感動させた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "My grandfather was a stoic who never complained about anything.",
+      "ja": "祖父は何ごとにも決して不平を言わない、じっと耐える人だった。"
+    },
+    {
+      "source": "original",
+      "label": "哲学",
+      "en": "The Stoics taught that we should accept what we cannot change.",
+      "ja": "ストア派の哲学者たちは、変えられないものは受け入れるべきだと説いた。"
+    }
+  ],
+  "check_points": [
+    "ascetic とのちがいが言えるか",
+    "stoically・stoicism の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・小説文で人物の態度として出る。stoic(al), stoically, stoicism。ascetic との区別がねらわれる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5594
+    }
+  ]
+}

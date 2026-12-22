@@ -1,0 +1,98 @@
+{
+  "word": "adversary",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈædvərseri/",
+  "core_image": {
+    "text": "こちらに向き直って立ちはだかる相手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"84\" y2=\"66\"/><line x1=\"60\" y1=\"74\" x2=\"46\" y2=\"98\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"156\" y2=\"66\"/><line x1=\"180\" y1=\"74\" x2=\"194\" y2=\"98\"/><line x1=\"90\" y1=\"110\" x2=\"114\" y2=\"110\"/><polyline points=\"107,106.2 114,110 107,113.8\"/><line x1=\"150\" y1=\"110\" x2=\"126\" y2=\"110\"/><polyline points=\"133,113.8 126,110 133,106.2\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">向き合う</text><text x=\"120\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">対戦相手</text></svg>"
+  },
+  "etymology": "ラテン語 ad(〜の方へ)+ vertere(向ける:convert・reverse と同じ根)→ adversus(こちらに向き直った・反対側の)→ ①(争い・試合・議論の)敵・対戦相手 ②(形容詞 adverse)不利な・逆の",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person, group or country that one is opposed to in a competition, fight or argument."
+    }
+  ],
+  "cautions": [
+    "enemy=憎しみ合う敵(感情が強い)/adversary=争い・試合・交渉で向き合う相手(かたい語、憎しみは必ずしもない)",
+    "形容詞 adverse=不利な・有害な(adverse effects 副作用)。adversity=逆境(in adversity)",
+    "opponent=試合・選挙・議論でたまたま反対側に立つ相手(いちばん中立的)",
+    "アクセントは頭:AD-ver-sa-ry"
+  ],
+  "patterns": [
+    {
+      "form": "a political adversary",
+      "meaning": "政敵"
+    },
+    {
+      "form": "a worthy adversary",
+      "meaning": "手ごわい好敵手"
+    },
+    {
+      "form": "face an adversary",
+      "meaning": "相手と対決する"
+    },
+    {
+      "form": "adversity",
+      "meaning": "逆境(関連語)"
+    },
+    {
+      "form": "adverse effects",
+      "meaning": "悪影響・副作用(関連語)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政敵",
+      "en": "The president met his political adversaries to discuss the budget.",
+      "ja": "大統領は予算を話し合うために政敵たちと会った。"
+    },
+    {
+      "source": "original",
+      "label": "好敵手",
+      "en": "She proved to be a worthy adversary in the final.",
+      "ja": "決勝で彼女は手ごわい相手であることを示した。"
+    },
+    {
+      "source": "original",
+      "label": "法廷",
+      "en": "The two companies were adversaries in a long legal battle.",
+      "ja": "その2社は長い法廷闘争で争う相手どうしだった。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "The two countries, once adversaries, are now close allies.",
+      "ja": "かつて敵対していたその2国は、今では親しい同盟国だ。"
+    },
+    {
+      "source": "original",
+      "label": "逆境",
+      "en": "He showed great courage in the face of adversity.",
+      "ja": "彼は逆境に直面して大きな勇気を示した。"
+    },
+    {
+      "source": "original",
+      "label": "不利な",
+      "en": "The drug has few adverse effects.",
+      "ja": "その薬には副作用がほとんどない。"
+    }
+  ],
+  "check_points": [
+    "enemy / opponent とのちがいが言えるか",
+    "adverse・adversity と同じ根だとわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・言いかえ問題で opponent, rival と結びつく。関連語 adversity(逆境)、adverse effects(悪影響)は最頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5588
+    }
+  ]
+}
