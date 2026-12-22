@@ -1,0 +1,94 @@
+{
+  "word": "pact",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/pækt/",
+  "core_image": {
+    "text": "当事者どうしがぎゅっと結んだ約束",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"104\" y2=\"84\"/><line x1=\"70\" y1=\"72\" x2=\"56\" y2=\"96\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"72\" x2=\"136\" y2=\"84\"/><line x1=\"170\" y1=\"72\" x2=\"184\" y2=\"96\"/><circle cx=\"120\" cy=\"84\" r=\"10\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結ぶ</text><text x=\"205\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">約束</text></svg>"
+  },
+  "etymology": "ラテン語 pactum(取り決め)← pacisci(合意する:peace と同じ根)→ 当事者がしっかり結んだ約束 → ①(国家間の)協定・条約 ②(個人どうしの)約束・申し合わせ(make a pact to do)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a formal agreement between two or more people, groups or countries to do something or help each other."
+    }
+  ],
+  "cautions": [
+    "pact=当事者が「ぎゅっと結んだ」約束。国どうしにも個人どうしにも使える",
+    "treaty=国家が署名・批准する正式な条約/pact=規模を問わない協定・約束(non-aggression pact=不可侵条約)",
+    "make / sign a pact with A=Aと協定を結ぶ、make a pact to do=〜する約束をする",
+    "a suicide pact(心中の約束)など、ひそかな約束にも使う"
+  ],
+  "patterns": [
+    {
+      "form": "make / sign a pact with A",
+      "meaning": "Aと協定を結ぶ"
+    },
+    {
+      "form": "make a pact to do",
+      "meaning": "〜する約束をする"
+    },
+    {
+      "form": "a non-aggression pact",
+      "meaning": "不可侵条約"
+    },
+    {
+      "form": "a trade / defense pact",
+      "meaning": "貿易・防衛協定"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "協定",
+      "en": "The two countries signed a defense pact.",
+      "ja": "両国は防衛協定に署名した。"
+    },
+    {
+      "source": "original",
+      "label": "不可侵",
+      "en": "They agreed on a non-aggression pact.",
+      "ja": "彼らは不可侵条約で合意した。"
+    },
+    {
+      "source": "original",
+      "label": "約束",
+      "en": "My sister and I made a pact to save money for a trip.",
+      "ja": "姉と私は旅行のためにお金を貯める約束をした。"
+    },
+    {
+      "source": "original",
+      "label": "結ぶ",
+      "en": "The parties made a pact with each other before the election.",
+      "ja": "各党は選挙前に互いに協定を結んだ。"
+    },
+    {
+      "source": "original",
+      "label": "破る",
+      "en": "He broke the pact by telling the secret to others.",
+      "ja": "彼は秘密を他人に話して約束を破った。"
+    },
+    {
+      "source": "original",
+      "label": "貿易",
+      "en": "The regional trade pact lowered taxes on imports.",
+      "ja": "その地域貿易協定は輸入品の税を下げた。"
+    }
+  ],
+  "check_points": [
+    "make a pact to do が言えるか",
+    "treaty とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の国際関係・歴史で出る。treaty / agreement との言いかえ、make a pact to do の形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5548
+    }
+  ]
+}

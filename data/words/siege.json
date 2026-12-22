@@ -1,0 +1,94 @@
+{
+  "word": "siege",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/siːdʒ/",
+  "core_image": {
+    "text": "まわりをぐるりと囲んで、すわりこんで動かない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"96\" y=\"76\" width=\"48\" height=\"64\"/><polyline points=\"96,76 96,66 104,66 104,76 112,76 112,66 120,66 120,76 128,76 128,66 136,66 136,76 144,76 144,66\"/><circle cx=\"48\" cy=\"104\" r=\"6\"/><circle cx=\"192\" cy=\"104\" r=\"6\"/><circle cx=\"76\" cy=\"64\" r=\"6\"/><circle cx=\"164\" cy=\"64\" r=\"6\"/><circle cx=\"120\" cy=\"48\" r=\"6\"/><ellipse cx=\"120\" cy=\"92\" rx=\"100\" ry=\"48\"/></g><text x=\"26\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">包囲</text></svg>"
+  },
+  "etymology": "古フランス語 sege(座ること)← ラテン語 sedere(すわる:sit・sedentary と同じ根)→ 城の前にすわりこむ → ①(町・城の)包囲(攻撃) ②(警察の)立てこもり事件の包囲 ③(比ゆ)押し寄せる攻勢(under siege=非難を浴びて)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a military operation in which an army surrounds a town or building to force the people inside to surrender."
+    }
+  ],
+  "cautions": [
+    "siege=敵の前に「すわりこんで」ぐるりと囲み、相手が出てくるまで待つこと",
+    "raid=ふいに押し入ってさっと去る/siege=長く囲んで動かない",
+    "under siege=包囲されて/比ゆで「非難・批判を浴びて」(The minister is under siege.)",
+    "lay siege to A=Aを包囲する、つづり ie(sei- ではない)に注意"
+  ],
+  "patterns": [
+    {
+      "form": "lay siege to A",
+      "meaning": "Aを包囲する"
+    },
+    {
+      "form": "be under siege",
+      "meaning": "包囲されている・批判を浴びている"
+    },
+    {
+      "form": "raise / lift a siege",
+      "meaning": "包囲を解く"
+    },
+    {
+      "form": "a siege mentality",
+      "meaning": "(周りが敵だらけと思う)被包囲意識"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "包囲",
+      "en": "The army laid siege to the castle for six months.",
+      "ja": "軍は6か月間その城を包囲した。"
+    },
+    {
+      "source": "original",
+      "label": "包囲中",
+      "en": "The city was under siege and running out of food.",
+      "ja": "その都市は包囲されて食料が尽きかけていた。"
+    },
+    {
+      "source": "original",
+      "label": "解く",
+      "en": "The siege was finally lifted in the spring.",
+      "ja": "包囲は春になってようやく解かれた。"
+    },
+    {
+      "source": "original",
+      "label": "立てこもり",
+      "en": "Police ended the siege at the bank without any injuries.",
+      "ja": "警察はけが人を出さずに銀行の立てこもりを終わらせた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "After the scandal, the company was under siege from the media.",
+      "ja": "不祥事の後、その会社はマスコミの攻勢を浴びた。"
+    },
+    {
+      "source": "original",
+      "label": "意識",
+      "en": "The team developed a siege mentality after losing many games.",
+      "ja": "そのチームは何試合も負けてから、まわりは敵だらけという意識をもった。"
+    }
+  ],
+  "check_points": [
+    "lay siege to A / under siege が言えるか",
+    "raid とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史の長文で頻出。比ゆの under siege(批判を浴びて)が読解で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5554
+    }
+  ]
+}

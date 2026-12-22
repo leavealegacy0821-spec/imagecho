@@ -1,0 +1,94 @@
+{
+  "word": "ceasefire",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsiːsfaɪər/",
+  "core_image": {
+    "text": "撃つ(fire)のをやめる(cease)合図",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"100\" width=\"50\" height=\"22\"/><line x1=\"80\" y1=\"108\" x2=\"120\" y2=\"100\"/><circle cx=\"44\" cy=\"128\" r=\"6\"/><circle cx=\"66\" cy=\"128\" r=\"6\"/><line x1=\"130\" y1=\"90\" x2=\"150\" y2=\"110\"/><line x1=\"150\" y1=\"90\" x2=\"130\" y2=\"110\"/><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"140\"/></g><text x=\"140\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">撃つのをやめる</text><text x=\"214\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">停戦</text></svg>"
+  },
+  "etymology": "cease(やめる)+ fire(撃つこと)→ 発砲をやめること → ①停戦(の合意・命令) ②「撃ち方やめ!」の号令",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an agreement to stop fighting, especially for a time so that peace talks can take place."
+    }
+  ],
+  "cautions": [
+    "ceasefire=語の通り「撃つのをやめる」。停戦の合意・命令そのもの",
+    "truce=信頼にもとづく一時的な休戦(期間の意識)/ceasefire=とにかく撃ち合いを止める(実際の動作)/armistice=戦争終結に向けた正式な休戦協定",
+    "declare / call / agree to a ceasefire、a ceasefire comes into effect=停戦が発効する",
+    "cease fire と2語、cease-fire とハイフンで書くこともある"
+  ],
+  "patterns": [
+    {
+      "form": "declare / call a ceasefire",
+      "meaning": "停戦を宣言する"
+    },
+    {
+      "form": "agree to a ceasefire",
+      "meaning": "停戦に合意する"
+    },
+    {
+      "form": "a ceasefire comes into effect",
+      "meaning": "停戦が発効する"
+    },
+    {
+      "form": "break / violate a ceasefire",
+      "meaning": "停戦を破る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "合意",
+      "en": "Both sides agreed to an immediate ceasefire.",
+      "ja": "双方が即時停戦に合意した。"
+    },
+    {
+      "source": "original",
+      "label": "発効",
+      "en": "The ceasefire came into effect at midnight.",
+      "ja": "停戦は真夜中に発効した。"
+    },
+    {
+      "source": "original",
+      "label": "違反",
+      "en": "Each side accused the other of violating the ceasefire.",
+      "ja": "双方が相手の停戦違反を非難した。"
+    },
+    {
+      "source": "original",
+      "label": "要求",
+      "en": "The UN called for a ceasefire in the region.",
+      "ja": "国連はその地域での停戦を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "保つ",
+      "en": "The ceasefire has held for two weeks.",
+      "ja": "停戦は2週間保たれている。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "A ceasefire is the first step toward peace talks.",
+      "ja": "停戦は和平交渉への第一歩だ。"
+    }
+  ],
+  "check_points": [
+    "cease+fire の成り立ちが言えるか",
+    "truce とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "時事・国際関係の英文で頻繁に出る。cease の意味(やめる)から推測させる。come into effect の語法とセット。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5552
+    }
+  ]
+}

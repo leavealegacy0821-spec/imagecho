@@ -1,0 +1,98 @@
+{
+  "word": "clause",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/klɔːz/",
+  "core_image": {
+    "text": "ひと続きの文章を区切った、ひとまとまりの項目",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"24\" width=\"100\" height=\"108\"/><line x1=\"84\" y1=\"44\" x2=\"156\" y2=\"44\"/><line x1=\"84\" y1=\"56\" x2=\"140\" y2=\"56\"/><rect x=\"78\" y=\"68\" width=\"84\" height=\"26\"/><line x1=\"86\" y1=\"78\" x2=\"154\" y2=\"78\"/><line x1=\"86\" y1=\"86\" x2=\"140\" y2=\"86\"/><line x1=\"84\" y1=\"108\" x2=\"156\" y2=\"108\"/><line x1=\"84\" y1=\"120\" x2=\"132\" y2=\"120\"/></g><text x=\"210\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">条項</text><text x=\"210\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">契約書</text></svg>"
+  },
+  "etymology": "ラテン語 claudere(閉じる:close と同じ)→ 区切って閉じたひとまとまり → ①(条約・契約・法律の)条項・箇条 ②(文法の)節(主語と動詞をもつまとまり)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "one section of a legal document, contract or agreement."
+    },
+    {
+      "pos": "名詞",
+      "text": "(grammar) a group of words that contains a subject and a verb."
+    }
+  ],
+  "cautions": [
+    "clause=全体を「区切って閉じた」ひとまとまり。契約なら「条項」、文法なら「節」",
+    "文法:clause は主語+動詞を含む(if 節=if clause)/phrase は主語+動詞を含まない「句」",
+    "claws(爪)と発音が同じ/cause・close とつづりを混同しない",
+    "a clause in A / under the clause=その条項によれば"
+  ],
+  "patterns": [
+    {
+      "form": "a clause in a contract / treaty",
+      "meaning": "契約書・条約の条項"
+    },
+    {
+      "form": "under clause 5",
+      "meaning": "第5条によって"
+    },
+    {
+      "form": "a main / subordinate clause",
+      "meaning": "主節・従属節"
+    },
+    {
+      "form": "an escape clause",
+      "meaning": "免責条項・逃げ道"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "条項",
+      "en": "There is a clause in the contract about overtime pay.",
+      "ja": "契約書には残業代についての条項がある。"
+    },
+    {
+      "source": "original",
+      "label": "条約",
+      "en": "A new clause was added to the treaty.",
+      "ja": "その条約に新しい条項が加えられた。"
+    },
+    {
+      "source": "original",
+      "label": "によれば",
+      "en": "Under the clause, the company must pay compensation.",
+      "ja": "その条項によって、会社は補償金を払わなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "文法",
+      "en": "\"If it rains\" is a subordinate clause.",
+      "ja": "If it rains は従属節だ。"
+    },
+    {
+      "source": "original",
+      "label": "主節",
+      "en": "In this sentence, the main clause comes second.",
+      "ja": "この文では、主節が後に来る。"
+    },
+    {
+      "source": "original",
+      "label": "逃げ道",
+      "en": "The deal had an escape clause in case of war.",
+      "ja": "その取引には戦争の場合の免責条項があった。"
+    }
+  ],
+  "check_points": [
+    "条項と(文法の)節の2つの意味が言えるか",
+    "phrase とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "文法用語(関係詞節・名詞節)として英文で必ず目にする。契約・条約の「条項」も長文で出る。phrase との区別が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5550
+    }
+  ]
+}
