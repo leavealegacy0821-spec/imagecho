@@ -1,0 +1,95 @@
+{
+  "word": "auxiliary",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ɔːɡˈzɪliəri/",
+  "core_image": {
+    "text": "足りないときに力を足す、予備の助っ人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"80\" height=\"50\"/><rect x=\"150\" y=\"90\" width=\"40\" height=\"30\"/><line x1=\"150\" y1=\"104\" x2=\"124\" y2=\"96\"/><polyline points=\"129.6,101.7 124,96 131.8,94.4\"/><circle cx=\"60\" cy=\"128\" r=\"8\"/><circle cx=\"100\" cy=\"128\" r=\"8\"/></g><text x=\"80\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本体</text><text x=\"175\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">予備</text></svg>"
+  },
+  "etymology": "ラテン語 auxilium(助け)← augere(増やす:augment と同じ)→ 力を足して助ける → ①補助の・予備の(auxiliary power=予備電源) ②助動詞(auxiliary verb) ③補助員(名詞)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "giving extra help or support; kept ready to be used if needed."
+    },
+    {
+      "pos": "名詞",
+      "text": "a worker who gives help to the main staff."
+    }
+  ],
+  "cautions": [
+    "auxiliary=本体の力が足りないときに「力を足す」補助・予備。auxiliary engine=補助エンジン",
+    "文法の auxiliary verb=助動詞(can, will, do など)",
+    "ancillary=主な業務を裏で支える/auxiliary=本体に力を足す予備",
+    "つづりに注意:auxi-li-ary(l は1つ)"
+  ],
+  "patterns": [
+    {
+      "form": "an auxiliary verb",
+      "meaning": "助動詞"
+    },
+    {
+      "form": "auxiliary power / engine",
+      "meaning": "予備電源・補助エンジン"
+    },
+    {
+      "form": "a nursing auxiliary",
+      "meaning": "看護助手"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "助動詞",
+      "en": "\"Can\" and \"will\" are auxiliary verbs.",
+      "ja": "can や will は助動詞だ。"
+    },
+    {
+      "source": "original",
+      "label": "予備電源",
+      "en": "The hospital switched to auxiliary power during the blackout.",
+      "ja": "停電中、病院は予備電源に切りかえた。"
+    },
+    {
+      "source": "original",
+      "label": "補助エンジン",
+      "en": "The sailboat has a small auxiliary engine.",
+      "ja": "その帆船には小さな補助エンジンがある。"
+    },
+    {
+      "source": "original",
+      "label": "補助員",
+      "en": "Nursing auxiliaries help the nurses care for patients.",
+      "ja": "看護助手は看護師が患者を世話するのを手伝う。"
+    },
+    {
+      "source": "original",
+      "label": "補助",
+      "en": "Volunteers served as an auxiliary police force.",
+      "ja": "ボランティアが補助警察隊として働いた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The main engine failed, so the auxiliary one took over.",
+      "ja": "主エンジンが故障したので、補助エンジンが代わりに動いた。"
+    }
+  ],
+  "check_points": [
+    "auxiliary verb=助動詞 が言えるか",
+    "「力を足す予備」のイメージで ancillary と区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "auxiliary verb は文法用語として頻出。語源 augere(増やす)と augment のつながりも押さえる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5541
+    }
+  ]
+}

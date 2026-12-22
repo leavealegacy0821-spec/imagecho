@@ -3036,7 +3036,7 @@
     },
     {
       "title": "使い分け:厳しい",
-      "note": "strict=規則に厳格な ／ severe=(被害・罰が)ひどく厳しい ／ tough=手ごわい・頑丈な ／ rough=粗い・荒い ／ steep=急な・(値段が)法外な ／ bitter=苦い・つらく痛烈な ／ crude=手を加えていない粗い・下品な ／ harsh=ざらざら当たって痛めつけるほどきつい ／ stern=表情・態度がこわばって甘さを見せない ／ rigorous=少しもゆるめず徹底して厳密 ／ stringent=規則・基準がぎゅっと縛りつけてすき間を許さない(人には使わない)",
+      "note": "strict=規則に厳格な ／ severe=(被害・罰が)ひどく厳しい ／ tough=手ごわい・頑丈な ／ rough=粗い・荒い ／ steep=急な・(値段が)法外な ／ bitter=苦い・つらく痛烈な ／ crude=手を加えていない粗い・下品な ／ harsh=ざらざら当たって痛めつけるほどきつい ／ stern=表情・態度がこわばって甘さを見せない ／ rigorous=少しもゆるめず徹底して厳密 ／ stringent=規則・基準がぎゅっと縛りつけてすき間を許さない(人には使わない) ／ drastic=根こそぎ一気に効かせる思い切った手(drastic measures) ／ dire=目の前に迫ってぞっとするほど深刻(in dire need of A)",
       "words": [
         "strict",
         "severe",
@@ -3048,7 +3048,9 @@
         "harsh",
         "stern",
         "rigorous",
-        "stringent"
+        "stringent",
+        "drastic",
+        "dire"
       ]
     },
     {
@@ -3702,6 +3704,19 @@
       ]
     },
     {
+      "title": "使い分け:付随的・従属的",
+      "note": "secondary=一番手のあとに来る二番手(be secondary to A) ／ subordinate=順番の下の段に置かれた・部下(be subordinate to A) ／ subsidiary=本体の下に控える・子会社 ／ auxiliary=足りない力を足す予備・助動詞 ／ ancillary=主役のそばに仕える裏方の支援(ancillary staff) ／ incidental=本筋のついでに降りかかる(incidental expenses=雑費) ／ peripheral=中心から離れたふちにあるだけ(枝葉の)",
+      "words": [
+        "secondary",
+        "subordinate",
+        "subsidiary",
+        "auxiliary",
+        "ancillary",
+        "incidental",
+        "peripheral"
+      ]
+    },
+    {
       "title": "使い分け:正しい・正確な",
       "note": "correct=まっすぐ直した=誤りがない ／ right=正しい(口語・善悪にも) ／ accurate=手間をかけて事実にぴたり合う ／ precise=余分を切って細部まできっちり ／ exact=少しのずれもなく一致 ／ proper=その場にふさわしい本来の形",
       "words": [
@@ -3796,13 +3811,14 @@
     },
     {
       "title": "使い分け:ふつうの・典型的な",
-      "note": "usual=いつも使うおなじみの ／ normal=基準どおり正常な(⇔abnormal) ／ ordinary=ありふれた・並の ／ typical=その仲間の型をそっくり表す ／ regular=決まった・ふつうサイズの",
+      "note": "usual=いつも使うおなじみの ／ normal=基準どおり正常な(⇔abnormal) ／ ordinary=ありふれた・並の ／ typical=その仲間の型をそっくり表す ／ regular=決まった・ふつうサイズの ／ mediocre=山の中ほどで止まった、ぱっとしない並(けなし言葉。average は中立)",
       "words": [
         "usual",
         "normal",
         "ordinary",
         "typical",
-        "regular"
+        "regular",
+        "mediocre"
       ]
     },
     {

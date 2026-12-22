@@ -1,0 +1,104 @@
+{
+  "word": "subordinate",
+  "pos": [
+    "形容詞",
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/səˈbɔːdənət/",
+  "core_image": {
+    "text": "順番の列で、下の段に置かれている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"108\" width=\"70\" height=\"32\"/><circle cx=\"75\" cy=\"20\" r=\"10\"/><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"74\"/><line x1=\"75\" y1=\"74\" x2=\"65\" y2=\"108\"/><line x1=\"75\" y1=\"74\" x2=\"85\" y2=\"108\"/><line x1=\"75\" y1=\"40\" x2=\"62\" y2=\"62\"/><line x1=\"75\" y1=\"40\" x2=\"88\" y2=\"62\"/><line x1=\"116\" y1=\"70\" x2=\"150\" y2=\"90\" stroke-dasharray=\"5 5\"/><polyline points=\"145.9,83.1 150,90 142,89.7\"/><circle cx=\"175\" cy=\"52\" r=\"10\"/><line x1=\"175\" y1=\"62\" x2=\"175\" y2=\"106\"/><line x1=\"175\" y1=\"106\" x2=\"165\" y2=\"140\"/><line x1=\"175\" y1=\"106\" x2=\"185\" y2=\"140\"/><line x1=\"175\" y1=\"72\" x2=\"162\" y2=\"96\"/><line x1=\"175\" y1=\"72\" x2=\"188\" y2=\"96\"/></g><text x=\"130\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上の段</text><text x=\"215\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">下の段</text></svg>"
+  },
+  "etymology": "sub-(下に)+ ordinare(順番に並べる:order と同じ)→ 順番の下の段に置かれた → ①(地位が)下の・部下(名詞) ②二次的な・従属する(subordinate to A) ③(動詞 /səˈbɔːdɪneɪt/)A を B より下に置く・後回しにする ④文法の従属節(subordinate clause)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "having a lower position or less importance than someone or something else."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who has a lower position than someone else at work."
+    },
+    {
+      "pos": "動詞",
+      "text": "to treat something as less important than something else."
+    }
+  ],
+  "cautions": [
+    "subordinate=順番(order)の下の段。名詞は「部下」(⇔superior=上司)",
+    "be subordinate to A=Aより下位の・Aに従属する(than ではなく to)",
+    "動詞 subordinate A to B=AをBより後回しにする(発音 -neɪt)",
+    "文法 subordinate clause=従属節(when, because などが導く節)"
+  ],
+  "patterns": [
+    {
+      "form": "be subordinate to A",
+      "meaning": "Aより下位だ・Aに従属する"
+    },
+    {
+      "form": "a subordinate clause",
+      "meaning": "従属節"
+    },
+    {
+      "form": "subordinate A to B",
+      "meaning": "AをBより後回しにする"
+    },
+    {
+      "form": "his / her subordinates",
+      "meaning": "その人の部下たち"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "部下",
+      "en": "A good boss listens to her subordinates.",
+      "ja": "よい上司は部下の話に耳をかたむける。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "In the army, a captain is subordinate to a major.",
+      "ja": "軍隊では大尉は少佐より下位だ。"
+    },
+    {
+      "source": "original",
+      "label": "従属",
+      "en": "Personal interests should be subordinate to public safety.",
+      "ja": "個人の利益は公共の安全より下に置かれるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He subordinated his own wishes to the needs of his family.",
+      "ja": "彼は自分の望みを家族の必要より後回しにした。"
+    },
+    {
+      "source": "original",
+      "label": "従属節",
+      "en": "\"Because it rained\" is a subordinate clause.",
+      "ja": "「雨が降ったので」は従属節だ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She treats her subordinates as equals, not as servants.",
+      "ja": "彼女は部下を召使いではなく対等な者として扱う。"
+    }
+  ],
+  "check_points": [
+    "be subordinate to A の前置詞 to が言えるか",
+    "部下⇔superior が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "superior / inferior と同じく to をとる語法、名詞「部下」、文法用語 subordinate clause が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5543
+    }
+  ]
+}

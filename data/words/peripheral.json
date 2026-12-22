@@ -1,0 +1,99 @@
+{
+  "word": "peripheral",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/pəˈrɪfərəl/",
+  "core_image": {
+    "text": "中心から離れた、まわりのふちにあるだけ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"78\" r=\"16\"/><circle cx=\"120\" cy=\"78\" r=\"50\"/><circle cx=\"168\" cy=\"64\" r=\"5\"/><circle cx=\"76\" cy=\"104\" r=\"5\"/><circle cx=\"120\" cy=\"28\" r=\"5\"/></g><text x=\"120\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中心</text><text x=\"205\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふち</text></svg>"
+  },
+  "etymology": "peri-(まわり)+ pherein(運ぶ)→ まわりをぐるりと回る線(periphery=周辺)→ ①周辺の・中心から外れた ②重要でない・二次的な ③(パソコンの)周辺機器(名詞)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "on the outer edge of something; not as important as the main part."
+    },
+    {
+      "pos": "名詞",
+      "text": "a piece of equipment such as a printer that is connected to a computer."
+    }
+  ],
+  "cautions": [
+    "peripheral=「場所が中心から外れている」→「重要度も中心でない」。peripheral issues=枝葉の問題",
+    "marginal=ふち・余白にあって小さい(差・効果がわずか)/peripheral=中心の外まわりにある(関心の外側)",
+    "peripheral vision=視野の端で見ること(周辺視野)",
+    "名詞 periphery=周辺部(on the periphery of A)"
+  ],
+  "patterns": [
+    {
+      "form": "a peripheral issue / role",
+      "meaning": "枝葉の問題・脇役"
+    },
+    {
+      "form": "peripheral vision",
+      "meaning": "周辺視野"
+    },
+    {
+      "form": "be peripheral to A",
+      "meaning": "Aにとって本筋でない"
+    },
+    {
+      "form": "on the periphery of A",
+      "meaning": "Aの周辺部に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "枝葉",
+      "en": "Let's not waste time on peripheral issues.",
+      "ja": "枝葉の問題に時間をむだにするのはやめよう。"
+    },
+    {
+      "source": "original",
+      "label": "本筋でない",
+      "en": "The cost is peripheral to the main question of safety.",
+      "ja": "費用は安全という主要な問題にとっては本筋でない。"
+    },
+    {
+      "source": "original",
+      "label": "周辺視野",
+      "en": "I saw something move in my peripheral vision.",
+      "ja": "視野の端で何かが動くのが見えた。"
+    },
+    {
+      "source": "original",
+      "label": "場所",
+      "en": "New houses are being built in the peripheral areas of the city.",
+      "ja": "市の周辺地域で新しい家が建てられている。"
+    },
+    {
+      "source": "original",
+      "label": "周辺機器",
+      "en": "Printers and scanners are computer peripherals.",
+      "ja": "プリンターやスキャナーはコンピュータの周辺機器だ。"
+    },
+    {
+      "source": "original",
+      "label": "脇役",
+      "en": "The small party played only a peripheral role in politics; it stayed on the periphery.",
+      "ja": "その小政党は政治で脇役にすぎず、周縁にとどまった。"
+    }
+  ],
+  "check_points": [
+    "場所の「周辺」→ 重要度の「枝葉」とつながるか",
+    "peripheral vision が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「本筋でない」の意味で出る。central / core との対比、periphery の派生が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5538
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "word": "subsidiary",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/səbˈsɪdieri/",
+  "core_image": {
+    "text": "本体の下にすわって控える、子分の",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"30\" width=\"60\" height=\"30\"/><line x1=\"120\" y1=\"60\" x2=\"120\" y2=\"80\"/><line x1=\"60\" y1=\"80\" x2=\"180\" y2=\"80\"/><line x1=\"60\" y1=\"80\" x2=\"60\" y2=\"100\"/><line x1=\"180\" y1=\"80\" x2=\"180\" y2=\"100\"/><rect x=\"40\" y=\"100\" width=\"40\" height=\"24\"/><rect x=\"160\" y=\"100\" width=\"40\" height=\"24\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">親会社</text><text x=\"120\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">子会社</text></svg>"
+  },
+  "etymology": "sub-(下に)+ sedere(すわる)→ 下にすわって控えている(予備の兵)→ ①従属的な・補助的な ②子会社(名詞:a subsidiary of A)(subsidy=補助金 も同じ語源)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "connected with something but less important than it."
+    },
+    {
+      "pos": "名詞",
+      "text": "a company that is owned or controlled by another larger company."
+    }
+  ],
+  "cautions": [
+    "subsidiary=本体の「下に控える」。名詞で「子会社」が最頻出(a wholly owned subsidiary=完全子会社)",
+    "subsidiary to A=Aに従属する・Aより二次的な",
+    "subsidy=補助金(同じ語源)と混同しない",
+    "subordinate=地位・順位が下(部下)/subsidiary=組織として下に属する・二次的"
+  ],
+  "patterns": [
+    {
+      "form": "a subsidiary of A",
+      "meaning": "Aの子会社"
+    },
+    {
+      "form": "be subsidiary to A",
+      "meaning": "Aに従属する・Aの二次的なもの"
+    },
+    {
+      "form": "a subsidiary role / issue",
+      "meaning": "補助的な役割・副次的な問題"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "子会社",
+      "en": "The company set up a subsidiary in Vietnam.",
+      "ja": "その会社はベトナムに子会社を設立した。"
+    },
+    {
+      "source": "original",
+      "label": "of",
+      "en": "It is a subsidiary of a large Japanese bank.",
+      "ja": "それは大手日本銀行の子会社だ。"
+    },
+    {
+      "source": "original",
+      "label": "従属",
+      "en": "These questions are subsidiary to the main issue.",
+      "ja": "これらの問題は主要な問題に比べると副次的なものだ。"
+    },
+    {
+      "source": "original",
+      "label": "補助的",
+      "en": "She played a subsidiary role in the project.",
+      "ja": "彼女はその計画で補助的な役割を果たした。"
+    },
+    {
+      "source": "original",
+      "label": "親会社",
+      "en": "The parent company controls all its subsidiaries.",
+      "ja": "親会社がすべての子会社を支配している。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Profit is the main goal; publicity is a subsidiary aim.",
+      "ja": "利益が主な目的で、宣伝は副次的な目的だ。"
+    }
+  ],
+  "check_points": [
+    "名詞「子会社」が言えるか",
+    "subsidy=補助金 と区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で「子会社」の意味が頻出。parent company との対で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5542
+    }
+  ]
+}
