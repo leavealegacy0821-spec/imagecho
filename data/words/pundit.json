@@ -1,0 +1,90 @@
+{
+  "word": "pundit",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈpʌndɪt/",
+  "core_image": {
+    "text": "テレビや新聞で意見を言う、その道の物知り",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"20\" width=\"110\" height=\"90\"/><circle cx=\"95\" cy=\"56\" r=\"12\"/><path d=\"M71,100 Q95,70 119,100\"/><line x1=\"80\" y1=\"110\" x2=\"70\" y2=\"140\"/><line x1=\"110\" y1=\"110\" x2=\"120\" y2=\"140\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"192\" cy=\"40\" rx=\"30\" ry=\"16\"/><polyline points=\"168,48 152,58 172,52\"/></g><text x=\"192\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">解説</text><text x=\"192\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">評論家</text></svg>"
+  },
+  "etymology": "ヒンディー語 pandit(学者:サンスクリット paṇḍita 学識のある)→ 学者・賢者 → (メディアで意見を述べる)専門家・評論家・解説者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who knows a lot about a subject and is often asked to give opinions about it in public, especially on TV."
+    }
+  ],
+  "cautions": [
+    "特に「メディアで意見を述べる人」(political pundit=政治評論家)",
+    "皮肉をこめて使うことも多い:「えらそうに予想ばかりする人」",
+    "expert=知識と技能のある専門家/pundit=人前でコメントする評論家",
+    "critic=作品などを批評する人/pundit=時事やスポーツについて予想・解説する人"
+  ],
+  "patterns": [
+    {
+      "form": "a political / sports pundit",
+      "meaning": "政治・スポーツ評論家"
+    },
+    {
+      "form": "TV pundits",
+      "meaning": "テレビのコメンテーター"
+    },
+    {
+      "form": "pundits predict that 〜",
+      "meaning": "評論家は〜と予想する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "Political pundits predicted that the party would lose.",
+      "ja": "政治評論家はその党が負けると予想していた。"
+    },
+    {
+      "source": "original",
+      "label": "テレビ",
+      "en": "TV pundits spent hours discussing the election results.",
+      "ja": "テレビのコメンテーターは選挙結果について何時間も議論した。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "Most pundits picked Brazil to win the World Cup.",
+      "ja": "ほとんどの解説者がブラジルをワールドカップの優勝候補に挙げた。"
+    },
+    {
+      "source": "original",
+      "label": "外れる",
+      "en": "The pundits were wrong again.",
+      "ja": "評論家たちの予想はまた外れた。"
+    },
+    {
+      "source": "original",
+      "label": "皮肉",
+      "en": "Everyone is a pundit on social media these days.",
+      "ja": "近ごろはSNSでだれもが評論家気取りだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Pundits talk a lot, but experts actually do the research.",
+      "ja": "評論家はよくしゃべるが、実際に研究をするのは専門家だ。"
+    }
+  ],
+  "check_points": [
+    "メディアで意見を言う人だとわかるか",
+    "expert / critic とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "上級語。英字新聞・時事の長文(選挙・スポーツ予想)で出る。commentator, analyst との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5586
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "layman",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈleɪmən/",
+  "core_image": {
+    "text": "専門の囲いの外にいる、ふつうの人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"120\" y=\"20\" width=\"100\" height=\"120\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"154\" y2=\"98\"/><line x1=\"170\" y1=\"74\" x2=\"186\" y2=\"98\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"46\" y2=\"98\"/><line x1=\"60\" y1=\"74\" x2=\"74\" y2=\"98\"/></g><text x=\"60\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふつうの人</text><text x=\"170\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">専門家</text></svg>"
+  },
+  "etymology": "lay(聖職者でない・一般信徒の:ギリシャ語 laos 民衆)+ man → 教会の内側でない一般の人 → ①(専門家に対する)素人・門外漢 ②(聖職者でない)平信徒",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who does not have expert knowledge of a particular subject; a person who is not a member of the clergy."
+    }
+  ],
+  "cautions": [
+    "in layman's terms=専門用語を使わずにわかりやすく(定番の形)",
+    "amateur=趣味でやる人(⇔professional)/layman=その分野の知識をもたない人(⇔expert)",
+    "性別を問わない言い方:layperson、複数 laypeople。形容詞 lay=素人の(a lay audience)",
+    "この lay は「横たえる」の lay とは別の語"
+  ],
+  "patterns": [
+    {
+      "form": "in layman's terms",
+      "meaning": "わかりやすい言葉で"
+    },
+    {
+      "form": "to the layman",
+      "meaning": "素人には"
+    },
+    {
+      "form": "layperson / laypeople",
+      "meaning": "素人(性別を問わない言い方)"
+    },
+    {
+      "form": "a lay audience",
+      "meaning": "素人の聴衆"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "わかりやすく",
+      "en": "Could you explain it in layman's terms?",
+      "ja": "それを専門用語を使わずに説明していただけますか。"
+    },
+    {
+      "source": "original",
+      "label": "素人には",
+      "en": "To the layman, the two paintings look exactly the same.",
+      "ja": "素人には、その2枚の絵はまったく同じに見える。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The book was written for the layman, not for the expert.",
+      "ja": "その本は専門家ではなく一般の人向けに書かれた。"
+    },
+    {
+      "source": "original",
+      "label": "知識",
+      "en": "As a layman, I can't judge whether the theory is correct.",
+      "ja": "素人の私には、その理論が正しいかどうか判断できない。"
+    },
+    {
+      "source": "original",
+      "label": "layperson",
+      "en": "The doctor used simple words so that a layperson could understand.",
+      "ja": "医師は素人にもわかるよう簡単な言葉を使った。"
+    },
+    {
+      "source": "original",
+      "label": "平信徒",
+      "en": "The meeting was attended by both priests and laymen.",
+      "ja": "その会合には聖職者と平信徒の両方が出席した。"
+    }
+  ],
+  "check_points": [
+    "in layman's terms の意味が言えるか",
+    "amateur とのちがい(反対語が expert)がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "in layman's terms が会話文・長文で出る。expert との対比、amateur との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5579
+    }
+  ]
+}
