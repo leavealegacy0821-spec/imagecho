@@ -1,0 +1,93 @@
+{
+  "word": "fin",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/fɪn/",
+  "core_image": {
+    "text": "水を押して進むための、魚の薄いひれ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"110\" cy=\"90\" rx=\"55\" ry=\"25\"/><polygon points=\"165,90 200,70 200,110\"/><path d=\"M95 66 L112 40 L130 66\"/><circle cx=\"75\" cy=\"85\" r=\"3\"/><path d=\"M110 108 L120 128 L130 110\"/><line x1=\"172\" y1=\"40\" x2=\"122\" y2=\"50\"/><polyline points=\"129.6,52.4 122,50 128.1,44.9\"/></g><text x=\"195\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">背びれ</text></svg>"
+  },
+  "etymology": "古英語 finn(ひれ)→ 水を押して進み、向きを保つ薄い板 → 魚・クジラのひれ → 飛行機・ロケットの尾翼",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a thin flat part on the body of a fish, used for swimming and balance."
+    },
+    {
+      "pos": "名詞",
+      "text": "a flat part that sticks out from an aircraft or rocket to help it fly steadily."
+    }
+  ],
+  "cautions": [
+    "fin=魚・サメ・クジラのひれ/flipper=アザラシ・ペンギンの平たいひれ足(ダイバーの足ひれも)",
+    "背びれ=dorsal fin、尾びれ=tail fin",
+    "飛行機・ロケットの尾翼(安定板)も fin"
+  ],
+  "patterns": [
+    {
+      "form": "a shark's fin",
+      "meaning": "サメのひれ"
+    },
+    {
+      "form": "the dorsal fin",
+      "meaning": "背びれ"
+    },
+    {
+      "form": "a tail fin",
+      "meaning": "尾びれ/尾翼"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ひれ",
+      "en": "Fish use their fins to swim and keep their balance.",
+      "ja": "魚はひれを使って泳ぎ、体のバランスを保つ。"
+    },
+    {
+      "source": "original",
+      "label": "背びれ",
+      "en": "We saw a shark's fin cutting through the water.",
+      "ja": "サメの背びれが水を切って進むのが見えた。"
+    },
+    {
+      "source": "original",
+      "label": "クジラ",
+      "en": "The whale slapped the water with its tail fin.",
+      "ja": "クジラは尾びれで水面をたたいた。"
+    },
+    {
+      "source": "original",
+      "label": "保護",
+      "en": "Sharks are often caught just for their fins.",
+      "ja": "サメはひれだけを目当てにとられることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "尾翼",
+      "en": "The tail fin of the plane was painted red.",
+      "ja": "その飛行機の尾翼は赤く塗られていた。"
+    },
+    {
+      "source": "original",
+      "label": "進化",
+      "en": "The front fins of early fish slowly developed into legs.",
+      "ja": "初期の魚の前びれはしだいに脚へと進化した。"
+    }
+  ],
+  "check_points": [
+    "flipper とのちがいがわかるか",
+    "尾翼の意味も知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "海洋生物・進化の長文で出る。サメのひれ漁(shark finning)の話題にも注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5766
+    }
+  ]
+}

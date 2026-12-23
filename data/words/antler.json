@@ -1,0 +1,88 @@
+{
+  "word": "antler",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæntlər/",
+  "core_image": {
+    "text": "枝分かれして伸び、毎年生えかわるシカの角",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"105\" rx=\"18\" ry=\"26\"/><polyline points=\"110,82 92,40 85,22\"/><line x1=\"100\" y1=\"60\" x2=\"74\" y2=\"54\"/><line x1=\"94\" y1=\"45\" x2=\"78\" y2=\"32\"/><polyline points=\"130,82 148,40 155,22\"/><line x1=\"140\" y1=\"60\" x2=\"166\" y2=\"54\"/><line x1=\"146\" y1=\"45\" x2=\"162\" y2=\"32\"/><line x1=\"195\" y1=\"105\" x2=\"164\" y2=\"60\"/><polyline points=\"164.8,68 164,60 171.1,63.6\"/></g><text x=\"200\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">枝分かれの角</text></svg>"
+  },
+  "etymology": "(語源ははっきりしない)→ シカの頭から枝分かれして伸びる骨の角 → 毎年落ちて生えかわる角",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "one of the two branched horns on the head of a male deer."
+    }
+  ],
+  "cautions": [
+    "horn=牛・ヤギ・サイの、枝分かれせず一生生えかわらない角/antler=シカの、枝分かれして毎年生えかわる角",
+    "ふつう一対で antlers と複数形",
+    "horn には「楽器のホルン・車の警笛」の意味もあるが antler には無い"
+  ],
+  "patterns": [
+    {
+      "form": "a pair of antlers",
+      "meaning": "一対の角"
+    },
+    {
+      "form": "shed its antlers",
+      "meaning": "角を落とす"
+    },
+    {
+      "form": "branched antlers",
+      "meaning": "枝分かれした角"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "角",
+      "en": "The male deer has large antlers.",
+      "ja": "雄ジカは大きな角を持っている。"
+    },
+    {
+      "source": "original",
+      "label": "生えかわる",
+      "en": "Deer shed their antlers every winter and grow new ones in spring.",
+      "ja": "シカは毎年冬に角を落とし、春に新しい角を生やす。"
+    },
+    {
+      "source": "original",
+      "label": "争い",
+      "en": "Two stags were fighting with their antlers locked together.",
+      "ja": "2頭の雄ジカが角をからめ合って争っていた。"
+    },
+    {
+      "source": "original",
+      "label": "枝分かれ",
+      "en": "You can roughly tell a deer's age by the number of points on its antlers.",
+      "ja": "シカの角の枝の数で、おおよその年齢がわかる。"
+    },
+    {
+      "source": "original",
+      "label": "ヘラジカ",
+      "en": "A moose's antlers can be wider than a car.",
+      "ja": "ヘラジカの角は車の幅より広くなることがある。"
+    },
+    {
+      "source": "original",
+      "label": "飾り",
+      "en": "A pair of antlers hung on the wall of the old hunting lodge.",
+      "ja": "古い狩猟小屋の壁には一対の角が飾られていた。"
+    }
+  ],
+  "check_points": [
+    "horn とのちがい(枝分かれ・生えかわり)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動物の生態の長文で出る。horn との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5764
+    }
+  ]
+}
