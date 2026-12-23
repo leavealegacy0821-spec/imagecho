@@ -1,0 +1,94 @@
+{
+  "word": "placebo",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/pləˈsiːboʊ/",
+  "core_image": {
+    "text": "効く成分はないのに「効くはず」と思って効く薬",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><ellipse cx=\"60\" cy=\"90\" rx=\"22\" ry=\"10\"/><line x1=\"60\" y1=\"80\" x2=\"60\" y2=\"100\"/><line x1=\"88\" y1=\"86\" x2=\"150\" y2=\"60\" stroke-dasharray=\"5 5\"/><polyline points=\"142,59.2 150,60 145,66.3\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">成分なし</text><text x=\"60\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">思いこみ</text></svg>"
+  },
+  "etymology": "ラテン語 placebo(私は喜ばせるだろう)< placere(喜ばせる)→ 患者を安心させるだけの薬 → 偽薬 → placebo effect(偽薬効果=思いこみで本当に症状がよくなること) ※please・pleasant と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a substance that has no medical effect, given to a patient who believes it is real medicine; used especially to test new drugs."
+    }
+  ],
+  "cautions": [
+    "placebo effect=偽薬効果:効く成分がなくても「効く」と信じることで実際に改善すること(長文の定番)",
+    "新薬の臨床試験で、本物の薬の群と placebo の群を比べる(control group=対照群)",
+    "複数形 placebos",
+    "反対の「思いこみで悪くなる」は nocebo effect"
+  ],
+  "patterns": [
+    {
+      "form": "the placebo effect",
+      "meaning": "偽薬効果・プラセボ効果"
+    },
+    {
+      "form": "be given a placebo",
+      "meaning": "偽薬を与えられる"
+    },
+    {
+      "form": "a placebo group",
+      "meaning": "偽薬を与える群"
+    },
+    {
+      "form": "compared with a placebo",
+      "meaning": "偽薬と比べて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "偽薬",
+      "en": "Half of the patients were given the real drug, and the other half a placebo.",
+      "ja": "患者の半分は本物の薬を、残り半分は偽薬を与えられた。"
+    },
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "The placebo effect shows how powerful our beliefs can be.",
+      "ja": "偽薬効果は信じる気持ちがどれほど強い力をもつかを示している。"
+    },
+    {
+      "source": "original",
+      "label": "試験",
+      "en": "The new medicine worked no better than a placebo.",
+      "ja": "その新薬は偽薬と比べて少しも効果がなかった。"
+    },
+    {
+      "source": "original",
+      "label": "思いこみ",
+      "en": "Some patients felt better simply because they believed the placebo was medicine.",
+      "ja": "偽薬を薬だと信じたというだけで具合がよくなった患者もいた。"
+    },
+    {
+      "source": "original",
+      "label": "群",
+      "en": "People in the placebo group reported fewer side effects.",
+      "ja": "偽薬群の人たちは副作用の報告が少なかった。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The new policy was just a placebo to calm public anger.",
+      "ja": "その新政策は国民の怒りをしずめるための気休めにすぎなかった。"
+    }
+  ],
+  "check_points": [
+    "placebo effect を説明できるか",
+    "臨床試験での使われ方がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "心理学・医学の長文で placebo effect が定番テーマ。内容一致や要約問題で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5657
+    }
+  ]
+}

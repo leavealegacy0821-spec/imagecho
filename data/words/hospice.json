@@ -1,0 +1,94 @@
+{
+  "word": "hospice",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈhɑːspɪs/",
+  "core_image": {
+    "text": "治すより、最期を穏やかに過ごしてもらう場所",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,80 120,45 200,80\"/><rect x=\"55\" y=\"80\" width=\"130\" height=\"60\"/><rect x=\"75\" y=\"110\" width=\"90\" height=\"10\"/><circle cx=\"90\" cy=\"102\" r=\"8\"/><line x1=\"98\" y1=\"104\" x2=\"155\" y2=\"104\"/><line x1=\"85\" y1=\"120\" x2=\"85\" y2=\"140\"/><line x1=\"155\" y1=\"120\" x2=\"155\" y2=\"140\"/></g><text x=\"120\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">穏やかな最期</text></svg>"
+  },
+  "etymology": "ラテン語 hospes(客・もてなす人)→ hospitium(客を泊める家)→ 旅人や病人を受け入れる家 → (現代)末期の患者の苦痛をやわらげ看取る施設 ※hospital・hospitality・host と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a place that provides care for people who are dying, aiming to reduce their pain rather than to cure them."
+    }
+  ],
+  "cautions": [
+    "hospital=治すための病院。hospice=治療より苦痛をやわらげ、最期を穏やかに過ごすための施設",
+    "hospice care=ホスピスケア・終末期ケア(施設でも在宅でも)",
+    "palliative care=緩和ケア(痛みをやわらげる医療)とセットで出る",
+    "hospitality(もてなし)と同じ語根:客を受け入れる → 人を温かく迎える場所"
+  ],
+  "patterns": [
+    {
+      "form": "hospice care",
+      "meaning": "ホスピスケア・終末期ケア"
+    },
+    {
+      "form": "a terminally ill patient",
+      "meaning": "末期の患者"
+    },
+    {
+      "form": "palliative care",
+      "meaning": "緩和ケア"
+    },
+    {
+      "form": "spend one's last days in a hospice",
+      "meaning": "ホスピスで最期の日々を過ごす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "施設",
+      "en": "My grandmother spent her last weeks in a hospice.",
+      "ja": "祖母は最後の数週間をホスピスで過ごした。"
+    },
+    {
+      "source": "original",
+      "label": "ケア",
+      "en": "Hospice care focuses on comfort rather than cure.",
+      "ja": "ホスピスケアは治すことより安らぎに重点を置く。"
+    },
+    {
+      "source": "original",
+      "label": "末期",
+      "en": "The hospice looks after terminally ill patients and their families.",
+      "ja": "そのホスピスは末期の患者とその家族の世話をしている。"
+    },
+    {
+      "source": "original",
+      "label": "自宅",
+      "en": "Some patients receive hospice care at home.",
+      "ja": "自宅でホスピスケアを受ける患者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "ボランティア",
+      "en": "She volunteers at a local hospice on weekends.",
+      "ja": "彼女は週末に地元のホスピスでボランティアをしている。"
+    },
+    {
+      "source": "original",
+      "label": "尊厳",
+      "en": "The hospice movement aims to let people die with dignity.",
+      "ja": "ホスピス運動は人が尊厳をもって死を迎えられるようにすることを目指している。"
+    }
+  ],
+  "check_points": [
+    "hospital とのちがいが言えるか",
+    "palliative care と結びつけられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "終末期医療・生命倫理の長文で出る。hospital との目的のちがいがポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5656
+    }
+  ]
+}

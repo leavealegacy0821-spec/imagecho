@@ -1,0 +1,94 @@
+{
+  "word": "physician",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/fɪˈzɪʃən/",
+  "core_image": {
+    "text": "体を診て、薬で治す「内科のお医者さん」",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"55\" cy=\"52\" r=\"10\"/><line x1=\"55\" y1=\"62\" x2=\"55\" y2=\"106\"/><line x1=\"55\" y1=\"106\" x2=\"45\" y2=\"140\"/><line x1=\"55\" y1=\"106\" x2=\"65\" y2=\"140\"/><line x1=\"55\" y1=\"72\" x2=\"120\" y2=\"96\"/><rect x=\"110\" y=\"104\" width=\"110\" height=\"10\"/><line x1=\"120\" y1=\"114\" x2=\"120\" y2=\"140\"/><line x1=\"210\" y1=\"114\" x2=\"210\" y2=\"140\"/><circle cx=\"130\" cy=\"96\" r=\"8\"/><line x1=\"138\" y1=\"98\" x2=\"205\" y2=\"98\"/></g><text x=\"170\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">診察</text></svg>"
+  },
+  "etymology": "ギリシャ語 physis(自然・体)→ physic(自然の学問・医術)→ physic + -ian(〜する人)→ 体のしくみを知り、薬で治す人 → 内科医・(広く)医師 ※physicist(物理学者)と別の語",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a doctor, especially one who treats illnesses with medicine rather than with operations."
+    }
+  ],
+  "cautions": [
+    "physicist(物理学者)と混同しない。physician=医師、physicist=物理学者、physics=物理学",
+    "doctor よりかたい語。米国では「医師」一般、英国では「内科医」の意味が強い",
+    "surgeon=手術で治す外科医。physician=薬や診察で治す医師(とくに内科医)",
+    "a family physician=かかりつけ医(=a general practitioner, GP)"
+  ],
+  "patterns": [
+    {
+      "form": "consult a physician",
+      "meaning": "医者にかかる・相談する"
+    },
+    {
+      "form": "a family physician",
+      "meaning": "かかりつけ医"
+    },
+    {
+      "form": "a physician and a surgeon",
+      "meaning": "内科医と外科医"
+    },
+    {
+      "form": "a licensed physician",
+      "meaning": "免許をもつ医師"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "医師",
+      "en": "You should consult a physician before starting a new diet.",
+      "ja": "新しい食事制限を始める前に医師に相談したほうがよい。"
+    },
+    {
+      "source": "original",
+      "label": "かかりつけ",
+      "en": "Our family physician has known me since I was a baby.",
+      "ja": "うちのかかりつけ医は私を赤ちゃんのころから知っている。"
+    },
+    {
+      "source": "original",
+      "label": "内科医",
+      "en": "The physician prescribed medicine instead of recommending surgery.",
+      "ja": "その内科医は手術をすすめる代わりに薬を処方した。"
+    },
+    {
+      "source": "original",
+      "label": "不足",
+      "en": "Many rural areas suffer from a shortage of physicians.",
+      "ja": "多くの地方が医師不足に苦しんでいる。"
+    },
+    {
+      "source": "original",
+      "label": "区別",
+      "en": "She is a physician, not a physicist, though people often confuse the two.",
+      "ja": "彼女は物理学者ではなく医師だが、よくまちがえられる。"
+    },
+    {
+      "source": "original",
+      "label": "説明",
+      "en": "The physician explained the risks of the treatment to the patient.",
+      "ja": "医師は患者にその治療の危険性を説明した。"
+    }
+  ],
+  "check_points": [
+    "physicist とのちがいが言えるか",
+    "surgeon とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文の医療の話題で doctor の言いかえとして出る。physicist との混同をねらう語彙問題も多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5648
+    }
+  ]
+}

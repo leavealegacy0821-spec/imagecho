@@ -1,0 +1,94 @@
+{
+  "word": "surgeon",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsɜːrdʒən/",
+  "core_image": {
+    "text": "手で体を切り開いて治す外科医",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"55\" cy=\"52\" r=\"10\"/><line x1=\"55\" y1=\"62\" x2=\"55\" y2=\"106\"/><line x1=\"55\" y1=\"106\" x2=\"45\" y2=\"140\"/><line x1=\"55\" y1=\"106\" x2=\"65\" y2=\"140\"/><line x1=\"55\" y1=\"72\" x2=\"100\" y2=\"88\"/><line x1=\"100\" y1=\"88\" x2=\"112\" y2=\"96\"/><line x1=\"55\" y1=\"72\" x2=\"90\" y2=\"100\"/><rect x=\"95\" y=\"106\" width=\"125\" height=\"10\"/><line x1=\"105\" y1=\"116\" x2=\"105\" y2=\"140\"/><line x1=\"210\" y1=\"116\" x2=\"210\" y2=\"140\"/><circle cx=\"200\" cy=\"98\" r=\"8\"/><line x1=\"120\" y1=\"104\" x2=\"192\" y2=\"104\"/></g><text x=\"165\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切って治す</text></svg>"
+  },
+  "etymology": "ギリシャ語 kheirourgos(手で仕事をする人)< kheir(手)+ ergon(仕事)→ 手で体を直接なおす人 → 外科医 名 surgery(手術・外科)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a doctor who is trained to perform medical operations."
+    }
+  ],
+  "cautions": [
+    "surgery=手術(名詞)。surgeon=手術をする人(外科医)。語尾に注意",
+    "physician=薬・診察で治す医師。surgeon=手術で治す医師",
+    "undergo surgery=手術を受ける。perform surgery / operate on A=手術をする(surgeon が主語)",
+    "a brain / heart surgeon=脳/心臓外科医"
+  ],
+  "patterns": [
+    {
+      "form": "a heart / brain surgeon",
+      "meaning": "心臓/脳外科医"
+    },
+    {
+      "form": "a plastic surgeon",
+      "meaning": "形成外科医"
+    },
+    {
+      "form": "the surgeon operated on A",
+      "meaning": "外科医が A を手術した"
+    },
+    {
+      "form": "perform surgery",
+      "meaning": "手術をする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "外科医",
+      "en": "The surgeon operated on my father for five hours.",
+      "ja": "外科医は父に5時間手術をした。"
+    },
+    {
+      "source": "original",
+      "label": "専門",
+      "en": "She trained for years to become a heart surgeon.",
+      "ja": "彼女は心臓外科医になるために何年も訓練を積んだ。"
+    },
+    {
+      "source": "original",
+      "label": "手術",
+      "en": "The surgeon successfully removed the tumor.",
+      "ja": "外科医はその腫瘍の摘出に成功した。"
+    },
+    {
+      "source": "original",
+      "label": "形成",
+      "en": "A plastic surgeon repaired the damage to his face.",
+      "ja": "形成外科医が彼の顔の損傷を治した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The physician referred her to a surgeon when medicine did not work.",
+      "ja": "薬が効かなかったので、内科医は彼女を外科医に紹介した。"
+    },
+    {
+      "source": "original",
+      "label": "器用",
+      "en": "A surgeon needs steady hands and a calm mind.",
+      "ja": "外科医にはぶれない手と落ちついた心が必要だ。"
+    }
+  ],
+  "check_points": [
+    "surgery との品詞・意味のちがいが言えるか",
+    "operate on A の型が使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "医療・科学技術の長文に頻出。surgery / surgeon の区別、operate on の前置詞がねらわれる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5649
+    }
+  ]
+}

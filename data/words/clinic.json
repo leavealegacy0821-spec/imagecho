@@ -1,0 +1,93 @@
+{
+  "word": "clinic",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈklɪnɪk/",
+  "core_image": {
+    "text": "泊まらずに診てもらう、小さめの診療の場",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"70\" width=\"120\" height=\"70\"/><rect x=\"108\" y=\"108\" width=\"24\" height=\"32\"/><line x1=\"120\" y1=\"78\" x2=\"120\" y2=\"100\"/><line x1=\"109\" y1=\"89\" x2=\"131\" y2=\"89\"/><circle cx=\"210\" cy=\"52\" r=\"10\"/><line x1=\"210\" y1=\"62\" x2=\"210\" y2=\"106\"/><line x1=\"210\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"210\" y1=\"106\" x2=\"220\" y2=\"140\"/><line x1=\"210\" y1=\"72\" x2=\"195\" y2=\"92\"/></g><text x=\"110\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通って診てもらう</text></svg>"
+  },
+  "etymology": "ギリシャ語 kline(寝台)→ klinike(病床のそばでの医術)→ 患者を直接診るところ → 診療所・(病院の)外来 形 clinical(臨床の・冷静な)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a building or part of a hospital where people go to receive medical treatment or advice, usually without staying overnight."
+    }
+  ],
+  "cautions": [
+    "hospital=入院もできる大きな病院。clinic=外来中心の診療所・専門外来",
+    "a dental clinic(歯科医院)・a fertility clinic のように「専門の診療所」にも使う",
+    "clinical=臨床の(clinical trial=臨床試験)、また「冷静な・感情をまじえない」の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "go to a clinic",
+      "meaning": "診療所に行く"
+    },
+    {
+      "form": "a dental / eye clinic",
+      "meaning": "歯科医院/眼科"
+    },
+    {
+      "form": "a clinical trial",
+      "meaning": "臨床試験"
+    },
+    {
+      "form": "an outpatient clinic",
+      "meaning": "外来診療所"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "診療所",
+      "en": "There is a small clinic near the station.",
+      "ja": "駅の近くに小さな診療所がある。"
+    },
+    {
+      "source": "original",
+      "label": "外来",
+      "en": "She goes to the clinic once a month for a checkup.",
+      "ja": "彼女は月に1度、健診のためにその診療所に通っている。"
+    },
+    {
+      "source": "original",
+      "label": "専門",
+      "en": "He visited a sleep clinic to deal with his insomnia.",
+      "ja": "彼は不眠症に対処するため睡眠外来を訪れた。"
+    },
+    {
+      "source": "original",
+      "label": "無料",
+      "en": "The volunteers opened a free clinic for poor families.",
+      "ja": "ボランティアは貧しい家庭のための無料診療所を開いた。"
+    },
+    {
+      "source": "original",
+      "label": "臨床",
+      "en": "The new drug is now in clinical trials.",
+      "ja": "その新薬はいま臨床試験の段階にある。"
+    },
+    {
+      "source": "original",
+      "label": "冷静",
+      "en": "She described the accident in a cold, clinical way.",
+      "ja": "彼女はその事故を冷たく、感情をまじえずに語った。"
+    }
+  ],
+  "check_points": [
+    "hospital とのちがいが言えるか",
+    "clinical の2つの意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "医療の長文で頻出。clinical trial(臨床試験)は科学系長文の定番。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5655
+    }
+  ]
+}

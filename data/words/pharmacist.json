@@ -1,0 +1,94 @@
+{
+  "word": "pharmacist",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈfɑːrməsɪst/",
+  "core_image": {
+    "text": "処方せんどおりに薬を調合して渡す人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"112\" y2=\"86\"/><rect x=\"105\" y=\"90\" width=\"115\" height=\"50\"/><rect x=\"120\" y=\"70\" width=\"10\" height=\"20\"/><rect x=\"140\" y=\"74\" width=\"10\" height=\"16\"/><ellipse cx=\"118\" cy=\"84\" rx=\"7\" ry=\"4\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">薬を渡す</text></svg>"
+  },
+  "etymology": "ギリシャ語 pharmakon(薬・毒)→ pharmacy(薬局・薬学)→ pharmacy + -ist(〜する人)→ 薬を扱う専門家 → 薬剤師 形 pharmaceutical(製薬の)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person whose job is to prepare and sell medicines."
+    }
+  ],
+  "cautions": [
+    "pharmacy=薬局・薬学(場所・学問)。pharmacist=薬剤師(人)",
+    "英国では chemist(薬剤師・薬局 at the chemist's)、米国では pharmacist / drugstore を使うことが多い",
+    "physician=診断して処方する人。pharmacist=その処方せんを受けて薬を出す人",
+    "pharmaceutical company=製薬会社(長文頻出)"
+  ],
+  "patterns": [
+    {
+      "form": "ask a pharmacist",
+      "meaning": "薬剤師に聞く"
+    },
+    {
+      "form": "fill a prescription",
+      "meaning": "処方せんの薬を出す"
+    },
+    {
+      "form": "a pharmacy / drugstore",
+      "meaning": "薬局"
+    },
+    {
+      "form": "a pharmaceutical company",
+      "meaning": "製薬会社"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "薬剤師",
+      "en": "The pharmacist explained how often I should take the pills.",
+      "ja": "薬剤師は錠剤をどのくらいの間隔で飲むか説明してくれた。"
+    },
+    {
+      "source": "original",
+      "label": "処方",
+      "en": "The pharmacist filled my prescription in ten minutes.",
+      "ja": "薬剤師は10分で処方せんの薬を出してくれた。"
+    },
+    {
+      "source": "original",
+      "label": "相談",
+      "en": "If you have questions about side effects, ask your pharmacist.",
+      "ja": "副作用について質問があれば薬剤師に聞きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "確認",
+      "en": "A careful pharmacist noticed that the two drugs should not be taken together.",
+      "ja": "注意深い薬剤師が、その2つの薬はいっしょに飲んではいけないと気づいた。"
+    },
+    {
+      "source": "original",
+      "label": "職業",
+      "en": "My sister studied chemistry and became a pharmacist.",
+      "ja": "姉は化学を学んで薬剤師になった。"
+    },
+    {
+      "source": "original",
+      "label": "製薬",
+      "en": "Before becoming a pharmacist, he worked for a large pharmaceutical company.",
+      "ja": "薬剤師になる前、彼は大手の製薬会社で働いていた。"
+    }
+  ],
+  "check_points": [
+    "pharmacy とのちがいが言えるか",
+    "fill a prescription の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・生活の長文や会話文に出る。pharmacy / pharmaceutical とセットで覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5650
+    }
+  ]
+}
