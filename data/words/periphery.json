@@ -1,0 +1,84 @@
+{
+  "word": "periphery",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/pəˈrɪfəri/",
+  "core_image": {
+    "text": "中心からいちばん遠い、まわりの縁",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"85\" r=\"60\"/><circle cx=\"120\" cy=\"85\" r=\"4\"/><circle cx=\"171\" cy=\"54\" r=\"5\"/><line x1=\"125\" y1=\"82\" x2=\"163\" y2=\"58\" stroke-dasharray=\"5 5\"/><polyline points=\"155,58.5 163,58 159.1,65\"/></g><text x=\"45\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中心から遠い縁</text></svg>"
+  },
+  "etymology": "ギリシャ語 peri(まわり)+ pherein(運ぶ)→ まわりをぐるりと運ぶ線 → 外周・周辺 → 中心から外れた立場",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the outer edge of an area; the less important part of a group or activity."
+    }
+  ],
+  "cautions": [
+    "場所の「周辺部」だけでなく、集団・活動の「主流から外れた立場」にも使う(on the periphery of politics)",
+    "形容詞 peripheral=周辺の・あまり重要でない(peripheral vision=周辺視野)",
+    "outskirts=町のはずれ(場所だけ)/periphery=中心に対する外側(場所にも立場にも)",
+    "前置詞は on the periphery of A"
+  ],
+  "patterns": [
+    {
+      "form": "on the periphery of A",
+      "meaning": "Aの周辺に・Aの主流から外れて"
+    },
+    {
+      "form": "peripheral",
+      "meaning": "形 周辺の・二次的な"
+    },
+    {
+      "form": "peripheral vision",
+      "meaning": "周辺視野"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "場所",
+      "en": "New factories were built on the periphery of the city.",
+      "ja": "新しい工場は市の周辺部に建てられた。"
+    },
+    {
+      "source": "original",
+      "label": "立場",
+      "en": "He remained on the periphery of the political world.",
+      "ja": "彼は政界の主流から外れたままだった。"
+    },
+    {
+      "source": "original",
+      "label": "視野",
+      "en": "I caught a movement at the periphery of my vision.",
+      "ja": "視界の端で何かが動くのが見えた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "These are peripheral issues; let's focus on the main problem.",
+      "ja": "これらは二次的な問題だ。本題に集中しよう。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Countries on the periphery of the global economy often suffer the most.",
+      "ja": "世界経済の周辺にある国々がしばしば最も苦しむ。"
+    }
+  ],
+  "check_points": [
+    "場所と立場の両方に使えるか",
+    "peripheral の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論で on the periphery / peripheral が出る。center ⇔ periphery の対比が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5733
+    }
+  ]
+}

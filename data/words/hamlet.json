@@ -1,0 +1,83 @@
+{
+  "word": "hamlet",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈhæmlət/",
+  "core_image": {
+    "text": "野原にぽつんと家が数軒だけの小さな村",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 40,115 55,100 70,115 70,140\"/><polyline points=\"85,140 85,120 97,108 109,120 109,140\"/><line x1=\"160\" y1=\"140\" x2=\"160\" y2=\"115\"/><circle cx=\"160\" cy=\"105\" r=\"12\"/><polyline points=\"190,140 190,122 201,111 212,122 212,140\"/></g><text x=\"125\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">家が数軒だけ</text></svg>"
+  },
+  "etymology": "古いフランス語 ham(村)+ -let(小さい)→ 小さな村 → village よりさらに小さい集落",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a very small village, with only a few houses."
+    }
+  ],
+  "cautions": [
+    "village(村)よりさらに小さい、家が数軒〜十数軒の集落",
+    "-let は「小さい」を表す(booklet 小冊子・piglet 子ブタ と同じ)",
+    "metropolis=巨大な中心都市/town=町/village=村/hamlet=小村、と大きさの順で覚える"
+  ],
+  "patterns": [
+    {
+      "form": "a small hamlet",
+      "meaning": "小さな集落"
+    },
+    {
+      "form": "a remote hamlet",
+      "meaning": "へんぴな小村"
+    },
+    {
+      "form": "a mountain hamlet",
+      "meaning": "山あいの小村"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "小村",
+      "en": "She grew up in a tiny hamlet in the mountains.",
+      "ja": "彼女は山の中の小さな集落で育った。"
+    },
+    {
+      "source": "original",
+      "label": "へんぴ",
+      "en": "The doctor visits the remote hamlet once a month.",
+      "ja": "医師は月に一度そのへんぴな小村を訪れる。"
+    },
+    {
+      "source": "original",
+      "label": "数軒",
+      "en": "The hamlet consists of only a dozen houses.",
+      "ja": "その集落はたった12軒ほどの家からなる。"
+    },
+    {
+      "source": "original",
+      "label": "過疎",
+      "en": "Many hamlets in the area have been abandoned as young people moved to cities.",
+      "ja": "若者が都市へ移り、その地域の多くの集落が見捨てられた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A hamlet is smaller than a village.",
+      "ja": "hamlet は village より小さい。"
+    }
+  ],
+  "check_points": [
+    "village より小さいことがわかるか",
+    "-let=小さい がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "過疎・地方の長文に出る。village / town / city との大きさの差を問われることがある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5729
+    }
+  ]
+}

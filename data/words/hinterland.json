@@ -1,0 +1,82 @@
+{
+  "word": "hinterland",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈhɪntərlænd/",
+  "core_image": {
+    "text": "港や海岸のうしろに広がる、奥の土地",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15,120 Q25,112 35,120 Q45,128 55,120\"/><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"90\"/><line x1=\"60\" y1=\"90\" x2=\"225\" y2=\"90\"/><polyline points=\"140,90 155,70 170,90\"/><polyline points=\"180,90 195,65 210,90\"/><line x1=\"75\" y1=\"115\" x2=\"200\" y2=\"115\"/><polyline points=\"193,111.2 200,115 193,118.8\"/></g><text x=\"30\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">海</text><text x=\"140\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">奥へ広がる土地</text></svg>"
+  },
+  "etymology": "ドイツ語 hinter(うしろの)+ Land(土地)→ 港・海岸・都市のうしろにある土地 → 奥地・後背地 → (人の)背景・知られざる面",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area of land behind a coast or a large river, or far from cities; the area around a city that depends on it."
+    }
+  ],
+  "cautions": [
+    "「奥地・未開地」だけでなく、港や都市に物や人を送る「後背地」の意味がある",
+    "periphery=中心のまわりの縁/hinterland=海岸・都市の「うしろ・奥」に広がる土地",
+    "比ゆ的に「(知識・人生の)奥行き・背景」(a rich cultural hinterland)"
+  ],
+  "patterns": [
+    {
+      "form": "the rural hinterland",
+      "meaning": "農村の後背地"
+    },
+    {
+      "form": "A's hinterland",
+      "meaning": "Aの後背地・奥地"
+    },
+    {
+      "form": "an industrial hinterland",
+      "meaning": "工業の後背地"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "奥地",
+      "en": "Few roads lead into the mountainous hinterland.",
+      "ja": "山がちな奥地へ通じる道はほとんどない。"
+    },
+    {
+      "source": "original",
+      "label": "後背地",
+      "en": "The port prospered by trading goods from its rich agricultural hinterland.",
+      "ja": "その港は豊かな農業の後背地から運ばれる品の取引で栄えた。"
+    },
+    {
+      "source": "original",
+      "label": "都市",
+      "en": "Workers commute to the city from its hinterland every day.",
+      "ja": "労働者は毎日、後背地から都市へ通勤する。"
+    },
+    {
+      "source": "original",
+      "label": "開発",
+      "en": "The government is trying to develop the poor hinterland.",
+      "ja": "政府は貧しい奥地の開発を進めようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The writer has a rich intellectual hinterland beyond politics.",
+      "ja": "その作家には政治を超えた豊かな知的背景がある。"
+    }
+  ],
+  "check_points": [
+    "港・海岸・都市の「うしろ」の土地、という核がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "地理・歴史・経済の長文で出る。hinter=うしろ を知っていれば推測できる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5734
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "word": "borough",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbɜːroʊ/",
+  "core_image": {
+    "text": "大きな都市の中で、区切られて自分で治める区",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"35\" width=\"180\" height=\"105\"/><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"140\"/><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"140\"/><line x1=\"90\" y1=\"88\" x2=\"150\" y2=\"88\"/><polyline points=\"100,78 120,58 140,78\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自治の区</text></svg>"
+  },
+  "etymology": "古い英語 burg(とりでで囲まれた町)→ 城壁で守られた町 → 自分たちで治める町 → 大都市の中の自治区(ロンドン・ニューヨークの区)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a town or a district of a large city that has its own local government."
+    }
+  ],
+  "cautions": [
+    "ただの地区(district)ではなく「自分の議会・役所をもつ」行政上の区",
+    "ニューヨークの5つの区(Manhattan, Brooklyn など)やロンドンの区に使う",
+    "発音は /ˈbɜːroʊ/(-ough は「オウ」)。burrow(巣穴)と混同しない",
+    "district=区切られた地域(行政に限らない)/borough=自治をもつ区"
+  ],
+  "patterns": [
+    {
+      "form": "the borough of A",
+      "meaning": "Aの区"
+    },
+    {
+      "form": "a London borough",
+      "meaning": "ロンドンの区"
+    },
+    {
+      "form": "borough council",
+      "meaning": "区議会"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "区",
+      "en": "Brooklyn is one of the five boroughs of New York City.",
+      "ja": "ブルックリンはニューヨーク市の5つの区の一つだ。"
+    },
+    {
+      "source": "original",
+      "label": "自治",
+      "en": "Each borough has its own council and budget.",
+      "ja": "それぞれの区が独自の議会と予算をもっている。"
+    },
+    {
+      "source": "original",
+      "label": "住む",
+      "en": "He lives in a quiet borough on the edge of London.",
+      "ja": "彼はロンドンのはずれの静かな区に住んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "行政",
+      "en": "The borough council decided to build a new library.",
+      "ja": "区議会は新しい図書館を建てることを決めた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The city is divided into several boroughs, each with its own mayor.",
+      "ja": "その市はいくつかの区に分かれ、それぞれに区長がいる。"
+    }
+  ],
+  "check_points": [
+    "district とのちがい(自治をもつ)がわかるか",
+    "burrow との発音・つづりの区別ができるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "英米の都市を扱う長文で出る。-burgh / -bury のつく地名(Edinburgh, Canterbury)も同じ語源。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5730
+    }
+  ]
+}

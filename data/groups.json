@@ -2272,14 +2272,16 @@
     },
     {
       "title": "使い分け:避難所・とりで",
-      "note": "refuge=追われて逃げこみ、ひと息つける所(take refuge in) ／ sanctuary=聖なる囲いの中はだれも手を出せない(保護区) ／ haven=嵐をよけて船が休む静かな港(safe haven) ／ asylum=国を逃れ、よその国に守ってもらう(法的な保護・亡命) ／ fortress=厚い壁で敵を寄せつけない大きな城(物) ／ stronghold=勢力をしっかり握っている拠点(〜の牙城・地盤)",
+      "note": "refuge=追われて逃げこみ、ひと息つける所(take refuge in) ／ sanctuary=聖なる囲いの中はだれも手を出せない(保護区) ／ haven=嵐をよけて船が休む静かな港(safe haven) ／ asylum=国を逃れ、よその国に守ってもらう(法的な保護・亡命) ／ fortress=厚い壁で敵を寄せつけない大きな城(物) ／ stronghold=勢力をしっかり握っている拠点(〜の牙城・地盤) ／ bulwark=押し寄せるものを前で食い止める防壁(a bulwark against A) ／ bastion=まわりが変わっても最後まで残るとりで(the last bastion of A)",
       "words": [
         "refuge",
         "sanctuary",
         "haven",
         "asylum",
         "fortress",
-        "stronghold"
+        "stronghold",
+        "bulwark",
+        "bastion"
       ]
     },
     {
@@ -6228,7 +6230,7 @@
     },
     {
       "title": "使い分け:境・ふち・はずれ",
-      "note": "border=国と国が接するへりの線(国境) ／ boundary=ここまでという境界線・限界 ／ frontier=その先は未知の最前線 ／ rim=まるい器のふち ／ fringe=中心からはずれたへり・少数派 ／ outskirts=町の中心からはずれた外まわり(on the) ／ suburb=都市のすぐ外の住宅地(in the) ／ brink=がけっぷち・破滅の寸前 ／ verge=今にも〜しそうなへり ／ threshold=またげば中に入る敷居・始まり",
+      "note": "border=国と国が接するへりの線(国境) ／ boundary=ここまでという境界線・限界 ／ frontier=その先は未知の最前線 ／ rim=まるい器のふち ／ fringe=中心からはずれたへり・少数派 ／ outskirts=町の中心からはずれた外まわり(on the) ／ suburb=都市のすぐ外の住宅地(in the) ／ brink=がけっぷち・破滅の寸前 ／ verge=今にも〜しそうなへり ／ threshold=またげば中に入る敷居・始まり ／ periphery=中心からいちばん遠い、まわりの縁(場所にも立場にも) ／ hinterland=港・海岸・都市のうしろに広がる奥の土地",
       "words": [
         "border",
         "boundary",
@@ -6239,7 +6241,9 @@
         "suburb",
         "brink",
         "verge",
-        "threshold"
+        "threshold",
+        "periphery",
+        "hinterland"
       ]
     },
     {
@@ -6720,7 +6724,7 @@
     },
     {
       "title": "使い分け:軍・武器・平和",
-      "note": "army=武器をもって集まった陸の大きな軍(an army of=大勢の) ／ weapon=戦い傷つけるための道具 ／ troop=ぞろぞろまとまって動く一団(troops=現地に送られる兵士たち) ／ invade=境目をこえて中へずかずか入りこむ(occupy は入って居すわる) ／ casualty=思いがけず倒れた死傷者(負傷者も含む) ／ ally=ひもで結びついた味方・同盟国 ／ treaty=国と国が話し合って署名した条約 ／ hostage=要求と引きかえにとらえておく人質 ／ refugee=危険から逃げて身を寄せる難民(immigrant は自分の意思で移り住む) ／ colony=よその土地を耕して住む植民地・生き物の群れ ／ revolution=ぐるっと回ってひっくり返す革命・大変革 ／ nuclear=いちばん中心の核の(原子力・核兵器・核家族) ／ siege=敵の前にすわりこんでぐるりと囲み続ける包囲(raid はふいに押し入ってさっと去る)",
+      "note": "army=武器をもって集まった陸の大きな軍(an army of=大勢の) ／ weapon=戦い傷つけるための道具 ／ troop=ぞろぞろまとまって動く一団(troops=現地に送られる兵士たち) ／ invade=境目をこえて中へずかずか入りこむ(occupy は入って居すわる) ／ casualty=思いがけず倒れた死傷者(負傷者も含む) ／ ally=ひもで結びついた味方・同盟国 ／ treaty=国と国が話し合って署名した条約 ／ hostage=要求と引きかえにとらえておく人質 ／ refugee=危険から逃げて身を寄せる難民(immigrant は自分の意思で移り住む) ／ colony=よその土地を耕して住む植民地・生き物の群れ ／ revolution=ぐるっと回ってひっくり返す革命・大変革 ／ nuclear=いちばん中心の核の(原子力・核兵器・核家族) ／ siege=敵の前にすわりこんでぐるりと囲み続ける包囲(raid はふいに押し入ってさっと去る) ／ garrison=町やとりでに腰をすえて置かれた守備隊",
       "words": [
         "army",
         "weapon",
@@ -6734,7 +6738,8 @@
         "colony",
         "revolution",
         "nuclear",
-        "siege"
+        "siege",
+        "garrison"
       ]
     },
     {
@@ -8587,6 +8592,18 @@
         "hallway",
         "lobby",
         "pantry"
+      ]
+    },
+    {
+      "title": "使い分け:町・都市・地域",
+      "note": "metropolis=まわりを従える国・地方の中心の大都市 ／ hamlet=野原に家が数軒だけの小さな村(village より小さい) ／ borough=大都市の中で区切られ、自分で治める区 ／ district=区切られた地域(行政に限らない) ／ slum=粗末な家がすき間なくひしめく貧しい地区 ／ enclave=まわりをすっぽり囲まれた、別のまとまりの土地・集団",
+      "words": [
+        "metropolis",
+        "hamlet",
+        "borough",
+        "district",
+        "slum",
+        "enclave"
       ]
     },
     {

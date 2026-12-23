@@ -1,0 +1,93 @@
+{
+  "word": "garrison",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈɡærɪsən/",
+  "core_image": {
+    "text": "町やとりでに、守るために腰をすえて置かれた兵",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 40,70 60,70 60,60 80,60 80,70 160,70 160,60 180,60 180,70 200,70 200,140\"/><circle cx=\"85\" cy=\"92\" r=\"6\"/><line x1=\"85\" y1=\"98\" x2=\"85\" y2=\"120\"/><line x1=\"85\" y1=\"120\" x2=\"78\" y2=\"135\"/><line x1=\"85\" y1=\"120\" x2=\"92\" y2=\"135\"/><circle cx=\"120\" cy=\"92\" r=\"6\"/><line x1=\"120\" y1=\"98\" x2=\"120\" y2=\"120\"/><line x1=\"120\" y1=\"120\" x2=\"113\" y2=\"135\"/><line x1=\"120\" y1=\"120\" x2=\"127\" y2=\"135\"/><circle cx=\"155\" cy=\"92\" r=\"6\"/><line x1=\"155\" y1=\"98\" x2=\"155\" y2=\"120\"/><line x1=\"155\" y1=\"120\" x2=\"148\" y2=\"135\"/><line x1=\"155\" y1=\"120\" x2=\"162\" y2=\"135\"/></g><text x=\"120\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とどまって守る兵</text></svg>"
+  },
+  "etymology": "古いフランス語 garir(守る・備える)→ 守りの備え → 町やとりでに置かれた守備隊 → 動詞「(兵を)駐屯させる」",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of soldiers living in a town or fort to defend it; the buildings they live in."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put soldiers in a place to defend it."
+    }
+  ],
+  "cautions": [
+    "集合名詞:a garrison of 500 soldiers(500人の守備隊)",
+    "動詞 garrison A=Aに守備隊を置く(be garrisoned in A=Aに駐屯している)",
+    "troop=部隊(動く兵の集団)/garrison=一か所にとどまって守る守備隊",
+    "a garrison town=駐屯地の町"
+  ],
+  "patterns": [
+    {
+      "form": "a garrison of A",
+      "meaning": "A(人数)の守備隊"
+    },
+    {
+      "form": "a garrison town",
+      "meaning": "駐屯地の町"
+    },
+    {
+      "form": "garrison A",
+      "meaning": "Aに守備隊を置く"
+    },
+    {
+      "form": "be garrisoned in A",
+      "meaning": "Aに駐屯している"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "守備隊",
+      "en": "A garrison of 300 soldiers defended the fortress.",
+      "ja": "300人の守備隊がそのとりでを守った。"
+    },
+    {
+      "source": "original",
+      "label": "降伏",
+      "en": "The garrison surrendered after a long siege.",
+      "ja": "長い包囲のあと守備隊は降伏した。"
+    },
+    {
+      "source": "original",
+      "label": "町",
+      "en": "Gibraltar has long been a British garrison town.",
+      "ja": "ジブラルタルは長くイギリスの駐屯地の町だった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The king garrisoned the border towns with loyal troops.",
+      "ja": "王は国境の町に忠実な兵を駐屯させた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Thousands of troops are garrisoned on the island.",
+      "ja": "何千もの兵がその島に駐屯している。"
+    }
+  ],
+  "check_points": [
+    "一か所にとどまって守る兵、という核がわかるか",
+    "動詞 garrison の使い方がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史の長文で守備隊・駐屯地として出る。troop / army とのちがいに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5737
+    }
+  ]
+}
