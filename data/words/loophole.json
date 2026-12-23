@@ -1,0 +1,88 @@
+{
+  "word": "loophole",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈluːphoʊl/",
+  "core_image": {
+    "text": "ルールの壁にあいた、すり抜けられる小さな穴",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"110\" y=\"30\" width=\"20\" height=\"110\"/><circle cx=\"120\" cy=\"95\" r=\"7\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"75\" y1=\"95\" x2=\"180\" y2=\"95\"/><polyline points=\"173,91.2 180,95 173,98.8\"/></g><text x=\"175\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すき間をすり抜け</text></svg>"
+  },
+  "etymology": "loop(城壁の細いすき間)+ hole(穴)→ 城壁に開けた小さな穴 → (法律・規則の)抜け穴 → そこを通ってルールを逃れる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small mistake or gap in a law or rule that allows people to avoid obeying it."
+    }
+  ],
+  "cautions": [
+    "ほぼ「法律・規則・税制の抜け穴」の意味で使う(a tax loophole)",
+    "exploit / find / close a loophole の組み合わせで出る",
+    "違法ではないが「ずるい」というニュアンス",
+    "pitfall=気づかずに落ちる落とし穴/loophole=わざと見つけてすり抜ける抜け穴"
+  ],
+  "patterns": [
+    {
+      "form": "a loophole in A",
+      "meaning": "Aの抜け穴"
+    },
+    {
+      "form": "exploit a loophole",
+      "meaning": "抜け穴を利用する"
+    },
+    {
+      "form": "close a loophole",
+      "meaning": "抜け穴をふさぐ"
+    },
+    {
+      "form": "a tax loophole",
+      "meaning": "税の抜け穴"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "抜け穴",
+      "en": "The company used a loophole in the law to avoid paying taxes.",
+      "ja": "その会社は法の抜け穴を使って税金を払わずにすませた。"
+    },
+    {
+      "source": "original",
+      "label": "ふさぐ",
+      "en": "The government promised to close the loophole.",
+      "ja": "政府はその抜け穴をふさぐと約束した。"
+    },
+    {
+      "source": "original",
+      "label": "見つける",
+      "en": "Lawyers are paid to find loopholes in contracts.",
+      "ja": "弁護士は契約の抜け穴を見つけるためにお金をもらう。"
+    },
+    {
+      "source": "original",
+      "label": "利用",
+      "en": "Some people exploit legal loopholes to stay in power.",
+      "ja": "法の抜け穴を利用して権力の座にいすわる人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "There is no loophole in this rule — everyone must follow it.",
+      "ja": "この規則に抜け穴はない、全員が従わなければならない。"
+    }
+  ],
+  "check_points": [
+    "close / exploit a loophole の意味がわかるか",
+    "pitfall とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・経済の長文で出る。「抜け穴」=ルールを逃れるすき間、の意味を取れれば十分。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5721
+    }
+  ]
+}

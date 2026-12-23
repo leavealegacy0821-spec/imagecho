@@ -2565,7 +2565,7 @@
     },
     {
       "title": "使い分け:価値・長所",
-      "note": "value=値打ち ／ worth=〜の価値がある(前置詞的) ／ merit=ほめるべき長所 ／ virtue=道徳的な美徳・長所 ／ advantage=有利な点 ／ benefit=恩恵 ／ disadvantage=ほかより不利な点(be at a disadvantage) ／ drawback=うしろへ引きもどす困った点(欠点) ／ strength=その人・物が持つぴんと張った強み(strengths and weaknesses) ／ asset=持っていると役に立つ「たから」(be an asset to A=Aにとって貴重な存在)",
+      "note": "value=値打ち ／ worth=〜の価値がある(前置詞的) ／ merit=ほめるべき長所 ／ virtue=道徳的な美徳・長所 ／ advantage=有利な点 ／ benefit=恩恵 ／ disadvantage=ほかより不利な点(be at a disadvantage) ／ drawback=うしろへ引きもどす困った点(欠点) ／ strength=その人・物が持つぴんと張った強み(strengths and weaknesses) ／ asset=持っていると役に立つ「たから」(be an asset to A=Aにとって貴重な存在) ／ downside=表と裏に見たときの、よくないほうの面(⇔ upside)",
       "words": [
         "value",
         "worth",
@@ -2577,7 +2577,8 @@
         "disadvantage",
         "drawback",
         "strength",
-        "asset"
+        "asset",
+        "downside"
       ]
     },
     {
@@ -2625,26 +2626,28 @@
     },
     {
       "title": "使い分け:動機・衝動",
-      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim)",
+      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim) ／ impetus=うしろから押して物事全体を前へ進める勢い(give impetus to A)",
       "words": [
         "motive",
         "incentive",
         "impulse",
         "stimulus",
         "inducement",
-        "whim"
+        "whim",
+        "impetus"
       ]
     },
     {
       "title": "使い分け:原因・理由",
-      "note": "cause=直接の原因 ／ reason=理由・筋道 ／ ground(s)=根拠 ／ account=理由の説明(on account of) ／ sake=〜のため(for the sake of) ／ catalyst=自分は変わらず、変化を一気に進める仲立ち(a catalyst for A=Aのきっかけ)",
+      "note": "cause=直接の原因 ／ reason=理由・筋道 ／ ground(s)=根拠 ／ account=理由の説明(on account of) ／ sake=〜のため(for the sake of) ／ catalyst=自分は変わらず、変化を一気に進める仲立ち(a catalyst for A=Aのきっかけ) ／ rationale=決定を下から支える、人に説明できる理屈(the rationale for A)",
       "words": [
         "cause",
         "reason",
         "ground",
         "account",
         "sake",
-        "catalyst"
+        "catalyst",
+        "rationale"
       ]
     },
     {
@@ -4073,7 +4076,7 @@
     },
     {
       "title": "使い分け:危険・危機",
-      "note": "danger=害を受けるかもしれないあぶない状態 ／ risk=自分から冒す危険性 ／ hazard=思わぬ害が起こりうる危険のもと ／ threat=押し迫っておびやかすもの(a threat to A) ／ crisis=よくなるか悪くなるかの分かれ目 ／ emergency=思いがけず起きてすぐ手当てが要る事態 ／ safety=危険のない安全な状態 ／ hazardous=(物質・仕事が)害のもとを抱えた ／ perilous=一歩まちがえば命を落とす命がけの ／ precarious=今にもくずれそうにぐらぐら不安定な",
+      "note": "danger=害を受けるかもしれないあぶない状態 ／ risk=自分から冒す危険性 ／ hazard=思わぬ害が起こりうる危険のもと ／ threat=押し迫っておびやかすもの(a threat to A) ／ crisis=よくなるか悪くなるかの分かれ目 ／ emergency=思いがけず起きてすぐ手当てが要る事態 ／ safety=危険のない安全な状態 ／ hazardous=(物質・仕事が)害のもとを抱えた ／ perilous=一歩まちがえば命を落とす命がけの ／ precarious=今にもくずれそうにぐらぐら不安定な ／ jeopardy=失うか守れるかの天秤にかけられた状態(in jeopardy) ／ peril=命まで落としかねない深刻で差し迫った危険(at one's peril) ／ menace=ぬっと突き出ておびやかす不気味な存在(a menace to A)",
       "words": [
         "danger",
         "risk",
@@ -4084,7 +4087,10 @@
         "safety",
         "hazardous",
         "perilous",
-        "precarious"
+        "precarious",
+        "jeopardy",
+        "peril",
+        "menace"
       ]
     },
     {
@@ -5484,7 +5490,7 @@
     },
     {
       "title": "使い分け:問題・なぞ・障害",
-      "note": "question=答えを求めてたずねること・論じるべき問題 ／ problem=前に投げ出された解決すべき困りごと ／ issue=議論の的になる問題 ／ difficulty=なかなか進めないむずかしさ(have difficulty doing) ／ dilemma=どちらを選んでも困る板ばさみ ／ puzzle=頭をひねらせるなぞ・パズル ／ mystery=理由がわからない包まれたなぞ ／ riddle=ことばで出すなぞなぞ ／ obstacle=行く手に立ちはだかるじゃまもの ／ barrier=行き来をさえぎる柵・壁 ／ setback=進んでいたのに押し戻されるつまずき ／ hurdle=越えれば先へ進める関門(overcome a hurdle) ／ impediment=足にからみつく足かせのようなさまたげ(an impediment to A。硬い語) ／ bottleneck=びんの首のように流れが一か所でつまる所 ／ snag=突き出たものに引っかかる予想外の難点(hit a snag) ／ hitch=ぐいっと引っかかって一瞬止まる程度の支障(without a hitch=滞りなく) ／ glitch=機械・システムが一瞬乱れる小さな不具合 ／ enigma=正体のつかめないなぞの人・もの ／ conundrum=解き方の見えない難題",
+      "note": "question=答えを求めてたずねること・論じるべき問題 ／ problem=前に投げ出された解決すべき困りごと ／ issue=議論の的になる問題 ／ difficulty=なかなか進めないむずかしさ(have difficulty doing) ／ dilemma=どちらを選んでも困る板ばさみ ／ puzzle=頭をひねらせるなぞ・パズル ／ mystery=理由がわからない包まれたなぞ ／ riddle=ことばで出すなぞなぞ ／ obstacle=行く手に立ちはだかるじゃまもの ／ barrier=行き来をさえぎる柵・壁 ／ setback=進んでいたのに押し戻されるつまずき ／ hurdle=越えれば先へ進める関門(overcome a hurdle) ／ impediment=足にからみつく足かせのようなさまたげ(an impediment to A。硬い語) ／ bottleneck=びんの首のように流れが一か所でつまる所 ／ snag=突き出たものに引っかかる予想外の難点(hit a snag) ／ hitch=ぐいっと引っかかって一瞬止まる程度の支障(without a hitch=滞りなく) ／ glitch=機械・システムが一瞬乱れる小さな不具合 ／ enigma=正体のつかめないなぞの人・もの ／ conundrum=解き方の見えない難題 ／ loophole=ルールの壁にあいた、わざとすり抜ける抜け穴 ／ pitfall=気づかずに足をとられる隠れた落とし穴(the pitfalls of A)",
       "words": [
         "question",
         "problem",
@@ -5504,7 +5510,9 @@
         "hitch",
         "glitch",
         "enigma",
-        "conundrum"
+        "conundrum",
+        "loophole",
+        "pitfall"
       ]
     },
     {
@@ -6037,7 +6045,7 @@
     },
     {
       "title": "使い分け:粒・小さなかけら",
-      "note": "particle=全体から分かれたごく小さな一粒・粒子 ／ speck=広い面にぽつんと見える小さな点・しみ ／ grain=穀物のひと粒のような小さくかたい粒(a grain of truth) ／ fragment=こわれて飛び散ったかけら ／ crumb=パン・菓子からこぼれ落ちた細かいくず(a crumb of=ほんのわずか) ／ sliver=細長く薄くそいだ切れはし(a sliver of hope) ／ morsel=ひと口でぱくっと食べられるひとかけ ／ fleck=表面にぱらぱら散った小さな色の点(flecked with gray) ／ shard=割れて飛び散った、とがった鋭いかけら ／ granule=人工的に作った小さなさらさらした粒(顆粒)",
+      "note": "particle=全体から分かれたごく小さな一粒・粒子 ／ speck=広い面にぽつんと見える小さな点・しみ ／ grain=穀物のひと粒のような小さくかたい粒(a grain of truth) ／ fragment=こわれて飛び散ったかけら ／ crumb=パン・菓子からこぼれ落ちた細かいくず(a crumb of=ほんのわずか) ／ sliver=細長く薄くそいだ切れはし(a sliver of hope) ／ morsel=ひと口でぱくっと食べられるひとかけ ／ fleck=表面にぱらぱら散った小さな色の点(flecked with gray) ／ shard=割れて飛び散った、とがった鋭いかけら ／ granule=人工的に作った小さなさらさらした粒(顆粒) ／ smattering=表面にぱらぱらまいた程度のうすい知識・量(a smattering of French) ／ modicum=少なくても最低ラインは満たすわずかな量(a modicum of common sense)",
       "words": [
         "particle",
         "speck",
@@ -6048,7 +6056,9 @@
         "morsel",
         "fleck",
         "shard",
-        "granule"
+        "granule",
+        "smattering",
+        "modicum"
       ]
     },
     {

@@ -1,0 +1,94 @@
+{
+  "word": "jeopardy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈdʒepərdi/",
+  "core_image": {
+    "text": "失うか守れるか、天秤にかけられた状態",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"140\"/><line x1=\"125\" y1=\"60\" x2=\"215\" y2=\"60\"/><polyline points=\"125,60 115,85 135,85 125,60\"/><polyline points=\"215,60 205,85 225,85 215,60\"/><circle cx=\"125\" cy=\"78\" r=\"5\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">天秤にかかる</text></svg>"
+  },
+  "etymology": "古いフランス語 jeu parti(勝負が五分五分の遊び)→ 勝つか負けるか分からない状態 → 大切なものが失われるかもしれない危険 → in jeopardy=危うくなって",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "danger of loss, harm or failure."
+    }
+  ],
+  "cautions": [
+    "ほぼ in jeopardy / put A in jeopardy の形で使う(a jeopardy とはふつう言わない)",
+    "危うくなるのは「仕事・命・計画・将来」など、持っている大切なもの",
+    "動詞 jeopardize=危険にさらす(=endanger)。名詞と動詞の区別が狙われる",
+    "danger=危険そのもの/jeopardy=大事なものが失われるかの瀬戸際にある「状態」"
+  ],
+  "patterns": [
+    {
+      "form": "in jeopardy",
+      "meaning": "危険にさらされて"
+    },
+    {
+      "form": "put A in jeopardy",
+      "meaning": "Aを危険にさらす"
+    },
+    {
+      "form": "place A in jeopardy",
+      "meaning": "Aを危うくする"
+    },
+    {
+      "form": "jeopardize A",
+      "meaning": "Aを危険にさらす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "Thousands of jobs are in jeopardy because of the factory closure.",
+      "ja": "工場の閉鎖で何千もの職が危うくなっている。"
+    },
+    {
+      "source": "original",
+      "label": "させる",
+      "en": "His careless remark put the whole deal in jeopardy.",
+      "ja": "彼の不用意な一言で取引全体が危うくなった。"
+    },
+    {
+      "source": "original",
+      "label": "命",
+      "en": "The patient's life was in jeopardy for several days.",
+      "ja": "患者の命は数日間危険な状態にあった。"
+    },
+    {
+      "source": "original",
+      "label": "将来",
+      "en": "Cheating on the exam could place your future in jeopardy.",
+      "ja": "試験で不正をすれば将来を危うくしかねない。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Smoking can jeopardize your health.",
+      "ja": "喫煙は健康をおびやかしかねない。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "Bad weather has left the launch in jeopardy.",
+      "ja": "悪天候で打ち上げが危ぶまれている。"
+    }
+  ],
+  "check_points": [
+    "in jeopardy の形で使えるか",
+    "動詞 jeopardize とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・言いかえ問題で in jeopardy=in danger が狙われる。動詞 jeopardize も頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5718
+    }
+  ]
+}
