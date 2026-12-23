@@ -1,0 +1,94 @@
+{
+  "word": "felony",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈfeləni/",
+  "core_image": {
+    "text": "重い罰が下る、悪質な重罪",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"80\" y=\"40\" width=\"80\" height=\"100\"/><line x1=\"100\" y1=\"40\" x2=\"100\" y2=\"140\"/><line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"130\" y1=\"138\" x2=\"188\" y2=\"130\"/><circle cx=\"200\" cy=\"128\" r=\"12\"/></g><text x=\"40\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">重い罪</text></svg>"
+  },
+  "etymology": "中世ラテン語 felonia(悪事・主君への裏切り)→ 古フランス語 felonie → 封建時代に土地を取り上げられるほどの重い罪 → 重罪 ※felon=重罪犯",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a serious crime such as murder or robbery, which can be punished by a long time in prison."
+    }
+  ],
+  "cautions": [
+    "felony=重罪(殺人・強盗・放火など)。misdemeanor=軽罪(万引き・軽い交通違反など)。主にアメリカの法の区分",
+    "crime=犯罪の総称。felony はその中の「重い」もの",
+    "commit a felony=重罪を犯す。felon=重罪犯(人)",
+    "a felony charge(重罪の容疑)のように形容詞的にも使う"
+  ],
+  "patterns": [
+    {
+      "form": "commit a felony",
+      "meaning": "重罪を犯す"
+    },
+    {
+      "form": "be charged with a felony",
+      "meaning": "重罪で起訴される"
+    },
+    {
+      "form": "a felony conviction",
+      "meaning": "重罪での有罪判決"
+    },
+    {
+      "form": "a convicted felon",
+      "meaning": "有罪となった重罪犯"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "重罪",
+      "en": "Armed robbery is a felony in every state.",
+      "ja": "武装強盗はどの州でも重罪だ。"
+    },
+    {
+      "source": "original",
+      "label": "犯す",
+      "en": "He committed a felony and was sentenced to ten years in prison.",
+      "ja": "彼は重罪を犯し、懲役10年の判決を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "起訴",
+      "en": "She was charged with a felony after the accident.",
+      "ja": "その事故のあと、彼女は重罪で起訴された。"
+    },
+    {
+      "source": "original",
+      "label": "影響",
+      "en": "A felony conviction can make it hard to find a job.",
+      "ja": "重罪の有罪判決を受けると、仕事を見つけるのが難しくなることがある。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "In some states, convicted felons lose the right to vote.",
+      "ja": "州によっては、有罪の重罪犯は投票権を失う。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Shoplifting is usually a misdemeanor, but stealing a car is a felony.",
+      "ja": "万引きはふつう軽罪だが、車を盗むのは重罪だ。"
+    }
+  ],
+  "check_points": [
+    "misdemeanor との区別が言えるか",
+    "felon の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "アメリカ社会を扱う長文(刑務所・投票権など)で出る。misdemeanor との対比が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5702
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "amnesty",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæmnəsti/",
+  "core_image": {
+    "text": "罪を「忘れたこと」にして一度に許す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"40\" width=\"120\" height=\"90\"/><line x1=\"75\" y1=\"60\" x2=\"165\" y2=\"60\"/><line x1=\"75\" y1=\"80\" x2=\"165\" y2=\"80\"/><line x1=\"75\" y1=\"100\" x2=\"165\" y2=\"100\"/><line x1=\"70\" y1=\"50\" x2=\"170\" y2=\"120\"/><line x1=\"170\" y1=\"50\" x2=\"70\" y2=\"120\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">罪を忘れる</text></svg>"
+  },
+  "etymology": "ギリシャ語 a(〜ない)+ mnēstis(記憶)→ 覚えていないこと・忘れること → 国が罪を忘れてやる → 恩赦・大赦 ※amnesia(記憶喪失)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official order by a government that allows people who have committed crimes to be free, often given to many people at once; also, a period when people can admit or hand in something illegal without being punished."
+    }
+  ],
+  "cautions": [
+    "amnesty=政府が多くの人の罪を一度に許す(政治犯・不法移民など)。pardon=1人1人に権限者が罰を取り消す",
+    "clemency=罰をやわらげる情け(軽くするだけのことも)。amnesty は罪そのものを不問にする",
+    "「罰しない回収期間」の意味もある(a gun amnesty=罰せずに銃を回収する期間)",
+    "grant amnesty to A=Aに恩赦を与える"
+  ],
+  "patterns": [
+    {
+      "form": "grant amnesty to A",
+      "meaning": "Aに恩赦を与える"
+    },
+    {
+      "form": "an amnesty for A",
+      "meaning": "Aへの恩赦"
+    },
+    {
+      "form": "under an amnesty",
+      "meaning": "恩赦によって"
+    },
+    {
+      "form": "declare an amnesty",
+      "meaning": "恩赦を宣言する"
+    },
+    {
+      "form": "a weapons amnesty",
+      "meaning": "武器の罰則なし回収期間"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "恩赦",
+      "en": "The new government granted amnesty to all political prisoners.",
+      "ja": "新政府はすべての政治犯に恩赦を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "移民",
+      "en": "The bill would offer amnesty to millions of illegal immigrants.",
+      "ja": "その法案は何百万人もの不法移民に滞在の許可を与えることになる。"
+    },
+    {
+      "source": "original",
+      "label": "釈放",
+      "en": "Hundreds of prisoners were released under an amnesty.",
+      "ja": "何百人もの囚人が恩赦によって釈放された。"
+    },
+    {
+      "source": "original",
+      "label": "回収",
+      "en": "During the knife amnesty, people could hand in weapons without being arrested.",
+      "ja": "ナイフ回収期間中は、逮捕されずに武器を差し出すことができた。"
+    },
+    {
+      "source": "original",
+      "label": "宣言",
+      "en": "The president declared an amnesty to celebrate the end of the war.",
+      "ja": "大統領は終戦を祝って恩赦を宣言した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A pardon is given to one person, while an amnesty usually covers a whole group.",
+      "ja": "pardon は1人に与えられるが、amnesty はふつう集団全体に及ぶ。"
+    }
+  ],
+  "check_points": [
+    "amnesia と同じ「忘れる」の根を説明できるか",
+    "pardon とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・移民問題の長文で出る。Amnesty International(国際人権団体)の名でも見かける。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5704
+    }
+  ]
+}

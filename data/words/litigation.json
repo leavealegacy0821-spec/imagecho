@@ -1,0 +1,98 @@
+{
+  "word": "litigation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌlɪtɪˈɡeɪʃən/",
+  "core_image": {
+    "text": "争いを法廷にもちこんで戦い続ける手続き",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><circle cx=\"195\" cy=\"52\" r=\"10\"/><line x1=\"195\" y1=\"62\" x2=\"195\" y2=\"106\"/><line x1=\"195\" y1=\"106\" x2=\"185\" y2=\"140\"/><line x1=\"195\" y1=\"106\" x2=\"205\" y2=\"140\"/><line x1=\"65\" y1=\"80\" x2=\"175\" y2=\"80\" stroke-dasharray=\"5 5\"/><polyline points=\"168,76.2 175,80 168,83.8\"/><rect x=\"95\" y=\"100\" width=\"50\" height=\"40\"/><line x1=\"105\" y1=\"100\" x2=\"105\" y2=\"140\"/><line x1=\"135\" y1=\"100\" x2=\"135\" y2=\"140\"/></g><text x=\"120\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">法廷で争う</text></svg>"
+  },
+  "etymology": "ラテン語 lis / lit-(争い)+ agere(進める)→ 争いを進める → litigate(訴訟を起こす・争う)→ -ion → 訴訟(手続き全体)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the process of taking a disagreement to a court of law."
+    }
+  ],
+  "cautions": [
+    "litigation=訴訟の手続き全体(ふつう不可算)。lawsuit=1件1件の訴え(可算、file a lawsuit)",
+    "sue=相手を訴えるという動作。litigation はそこから続く法廷での争い全体",
+    "litigious=訴訟好きな(a litigious society=すぐ訴える社会)",
+    "be in litigation=訴訟中である"
+  ],
+  "patterns": [
+    {
+      "form": "be in litigation",
+      "meaning": "訴訟中である"
+    },
+    {
+      "form": "avoid litigation",
+      "meaning": "訴訟を避ける"
+    },
+    {
+      "form": "the cost of litigation",
+      "meaning": "訴訟の費用"
+    },
+    {
+      "form": "litigation against A",
+      "meaning": "Aに対する訴訟"
+    },
+    {
+      "form": "litigate",
+      "meaning": "訴訟で争う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "訴訟中",
+      "en": "The two companies have been in litigation over the patent for years.",
+      "ja": "2社はその特許をめぐって何年も訴訟中だ。"
+    },
+    {
+      "source": "original",
+      "label": "避ける",
+      "en": "Most disputes are settled out of court to avoid costly litigation.",
+      "ja": "費用のかかる訴訟を避けるため、たいていの争いは示談で解決される。"
+    },
+    {
+      "source": "original",
+      "label": "費用",
+      "en": "The cost of litigation can ruin a small business.",
+      "ja": "訴訟の費用は小さな会社をつぶしかねない。"
+    },
+    {
+      "source": "original",
+      "label": "恐れ",
+      "en": "Fear of litigation makes some doctors overly cautious.",
+      "ja": "訴訟を恐れて、慎重になりすぎる医者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "America is often described as a litigious society with a lot of litigation.",
+      "ja": "アメリカは訴訟の多い、訴訟好きな社会だとよく言われる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She filed a lawsuit, but the litigation dragged on for five years.",
+      "ja": "彼女は訴えを起こしたが、訴訟は5年も長引いた。"
+    }
+  ],
+  "check_points": [
+    "lawsuit とのちがい(全体か1件か)が言えるか",
+    "litigious の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・ビジネスの長文で「訴訟」として出る。sue・lawsuit との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5699
+    }
+  ]
+}
