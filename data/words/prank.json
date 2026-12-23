@@ -1,0 +1,88 @@
+{
+  "word": "prank",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/præŋk/",
+  "core_image": {
+    "text": "笑わせようと仕かける、悪ふざけのいたずら",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"60\" width=\"40\" height=\"80\"/><rect x=\"47\" y=\"46\" width=\"22\" height=\"14\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"130\" y1=\"95\" x2=\"90\" y2=\"95\"/><polyline points=\"97,98.8 90,95 97,91.2\"/></g><text x=\"195\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">いたずら</text></svg>"
+  },
+  "etymology": "語源ははっきりしない(16世紀〜)→ 人をからかう悪ふざけ → いたずら・悪ふざけ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a trick played on someone to make them look silly or to make others laugh."
+    }
+  ],
+  "cautions": [
+    "play a prank on A=Aにいたずらをする(do ではなく play)",
+    "trick=だまして引っかける(だます目的もある)。prank=笑いのための悪ふざけ(害は小さいはず)",
+    "hoax=世の中を広くだますうそ・作り話(大がかり)。prank は身近な相手へのいたずら",
+    "prankster=いたずら好き"
+  ],
+  "patterns": [
+    {
+      "form": "play a prank on A",
+      "meaning": "Aにいたずらをする"
+    },
+    {
+      "form": "a practical joke / prank",
+      "meaning": "実際に仕かけるいたずら"
+    },
+    {
+      "form": "a harmless prank",
+      "meaning": "害のないいたずら"
+    },
+    {
+      "form": "a prank call",
+      "meaning": "いたずら電話"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕かける",
+      "en": "The students played a prank on their teacher on April Fool's Day.",
+      "ja": "生徒たちはエイプリルフールに先生にいたずらをした。"
+    },
+    {
+      "source": "original",
+      "label": "害",
+      "en": "What started as a harmless prank ended with someone getting hurt.",
+      "ja": "害のないいたずらのつもりが、けが人を出す結果になった。"
+    },
+    {
+      "source": "original",
+      "label": "電話",
+      "en": "The police received several prank calls that night.",
+      "ja": "警察はその夜、何本かのいたずら電話を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "動画",
+      "en": "Prank videos are popular online, but some go too far.",
+      "ja": "いたずら動画はネットで人気だが、度を越したものもある。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "It wasn't a hoax to fool the public; it was just a prank among friends.",
+      "ja": "世間をだますでっちあげではなく、友だち同士のいたずらだった。"
+    }
+  ],
+  "check_points": [
+    "play a prank on A の動詞がわかるか",
+    "hoax とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話文・社会(ネット動画)の長文に出る。play a prank on の形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5716
+    }
+  ]
+}

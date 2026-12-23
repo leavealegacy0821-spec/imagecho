@@ -2023,7 +2023,7 @@
     },
     {
       "title": "使い分け:だます",
-      "note": "deceive=うそで信じこませる ／ cheat=ずるをする ／ mislead=誤った方へ導く ／ trick=すきをついてひょいとひっかける ／ fool=ばかにしてかつぐ(だまされた側がばかを見る) ／ betray=信じてくれる人を裏切る・思わず表に出す ／ swindle=うまい話でお金をだまし取る(swindle A out of B) ／ delude=まちがった思いこみに閉じこめる(delude oneself into thinking) ／ dupe=信じやすい人をかついで利用する(dupe A into doing) ／ bluff=弱いのに強そうに見せかけてひるませる(call A's bluff) ／ hoax=大勢を本気にさせる作り話のいたずら(名詞が中心) ／ defraud=だまして金・権利をかすめ取る(defraud A of B) ／ hoodwink=フードで目をふさぎ、真実を見えなくしてだます(hoodwink A into doing) ／ fleece=羊の毛を刈るように法外な金をしぼり取る・ぼったくる(fleece A of B)",
+      "note": "deceive=うそで信じこませる ／ cheat=ずるをする ／ mislead=誤った方へ導く ／ trick=すきをついてひょいとひっかける ／ fool=ばかにしてかつぐ(だまされた側がばかを見る) ／ betray=信じてくれる人を裏切る・思わず表に出す ／ swindle=うまい話でお金をだまし取る(swindle A out of B) ／ delude=まちがった思いこみに閉じこめる(delude oneself into thinking) ／ dupe=信じやすい人をかついで利用する(dupe A into doing) ／ bluff=弱いのに強そうに見せかけてひるませる(call A's bluff) ／ hoax=大勢を本気にさせる作り話のいたずら(名詞が中心) ／ defraud=だまして金・権利をかすめ取る(defraud A of B) ／ hoodwink=フードで目をふさぎ、真実を見えなくしてだます(hoodwink A into doing) ／ fleece=羊の毛を刈るように法外な金をしぼり取る・ぼったくる(fleece A of B) ／ prank=笑わせようと仕かける悪ふざけ(play a prank on) ／ decoy=にせものを置いて目を引きつけるおとり",
       "words": [
         "deceive",
         "cheat",
@@ -2038,7 +2038,9 @@
         "hoax",
         "defraud",
         "hoodwink",
-        "fleece"
+        "fleece",
+        "prank",
+        "decoy"
       ]
     },
     {
@@ -6678,7 +6680,7 @@
     },
     {
       "title": "使い分け:戦う・攻める",
-      "note": "battle=ある場所でのひとつの戦い・激しい闘い ／ combat=問題や敵と正面から打ち合う(combat crime) ／ attack=こちらから攻めかかる(attack A ／ an attack on A) ／ assault=いきなり飛びかかって暴力をふるう(暴行) ／ brawl=人前で大勢が入り乱れるやかましい殴り合い(乱闘) ／ skirmish=本格的な戦いの手前の、小さく短い小競り合い ／ scuffle=数人が短く入り乱れるもみ合い(a scuffle broke out) ／ tussle=1つのものを引っぱり合う取っ組み合い→主導権争い(tussle over A) ／ raid=ふいに押し入り、さっと奪う・調べてすぐ去る(a raid on A・police raid) ／ assail=四方から次々に打ちかかる(言葉の非難・不安にも。be assailed by doubts) ／ rout=列をくずして散り散りに逃げさせる大勝・総崩れ(route と別)",
+      "note": "battle=ある場所でのひとつの戦い・激しい闘い ／ combat=問題や敵と正面から打ち合う(combat crime) ／ attack=こちらから攻めかかる(attack A ／ an attack on A) ／ assault=いきなり飛びかかって暴力をふるう(暴行) ／ brawl=人前で大勢が入り乱れるやかましい殴り合い(乱闘) ／ skirmish=本格的な戦いの手前の、小さく短い小競り合い ／ scuffle=数人が短く入り乱れるもみ合い(a scuffle broke out) ／ tussle=1つのものを引っぱり合う取っ組み合い→主導権争い(tussle over A) ／ raid=ふいに押し入り、さっと奪う・調べてすぐ去る(a raid on A・police raid) ／ assail=四方から次々に打ちかかる(言葉の非難・不安にも。be assailed by doubts) ／ rout=列をくずして散り散りに逃げさせる大勝・総崩れ(route と別) ／ invasion=境目をこえて中へずかずか入りこむ(本格的な侵略) ／ incursion=さっと入りこんですぐ引き返す(短く小さな侵入) ／ onslaught=次から次へと激しく打ちよせる猛攻(an onslaught of 批判) ／ foray=なじみの場所から外へちょっと出て試す(a foray into=新分野への進出)",
       "words": [
         "battle",
         "combat",
@@ -6690,7 +6692,11 @@
         "tussle",
         "raid",
         "assail",
-        "rout"
+        "rout",
+        "invasion",
+        "incursion",
+        "onslaught",
+        "foray"
       ]
     },
     {
@@ -7106,13 +7112,17 @@
     },
     {
       "title": "使い分け:好き・嫌い",
-      "note": "adore=あがめるほど大好き(adorable) ／ detest=見るのもいやなほど嫌う ／ loathe=むかむかするほど嫌う(loath=気が進まない) ／ for ／ to・for good=永久に) ／ abhor=ぞっとして身を引くほど道徳的に嫌う ／ aversion=思わず顔をそむけて身を引くほどの嫌悪(名詞。have an aversion to A)",
+      "note": "adore=あがめるほど大好き(adorable) ／ detest=見るのもいやなほど嫌う ／ loathe=むかむかするほど嫌う(loath=気が進まない) ／ for ／ to・for good=永久に) ／ abhor=ぞっとして身を引くほど道徳的に嫌う ／ aversion=思わず顔をそむけて身を引くほどの嫌悪(名詞。have an aversion to A) ／ disgust=口に合わず、うっと吐き出したくなる(感覚的な嫌悪) ／ loathing=胸の底からむかむかし続ける強い嫌悪(loathe の名詞) ／ antipathy=気持ちがはね返り合う根っからの反感(sympathy の反対) ／ repugnance=受けつけられず、ぞっと押し返す道徳的な嫌悪",
       "words": [
         "adore",
         "detest",
         "loathe",
         "abhor",
-        "aversion"
+        "aversion",
+        "disgust",
+        "loathing",
+        "antipathy",
+        "repugnance"
       ]
     },
     {
