@@ -1,0 +1,94 @@
+{
+  "word": "tycoon",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/taɪˈkuːn/",
+  "core_image": {
+    "text": "業界をまるごと動かす、大物の実業家",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"30\" height=\"90\"/><rect x=\"65\" y=\"30\" width=\"30\" height=\"110\"/><rect x=\"100\" y=\"70\" width=\"25\" height=\"70\"/><line x1=\"40\" y1=\"65\" x2=\"50\" y2=\"65\"/><line x1=\"75\" y1=\"45\" x2=\"85\" y2=\"45\"/><line x1=\"75\" y1=\"65\" x2=\"85\" y2=\"65\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"74\" x2=\"160\" y2=\"60\"/><line x1=\"180\" y1=\"74\" x2=\"200\" y2=\"60\"/></g><text x=\"180\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">業界の大物</text></svg>"
+  },
+  "etymology": "日本語「大君(たいくん)」→ 江戸時代、将軍を外国に向けて呼んだ称号 → 英語に入って「大きな力を持つ人」→ (業界を支配する)大物実業家",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is successful in business and has a lot of money and power."
+    }
+  ],
+  "cautions": [
+    "tycoon=一つの業界を支配するほどの大物実業家。a media tycoon(メディア王)、an oil tycoon(石油王)",
+    "magnate もほぼ同じ「大立者」。entrepreneur は「危険を引き受けて新しく事業を始める人」で、まだ小さくてもよい",
+    "日本語の「大君」から入った語。typhoon(台風)とつづりを混同しない",
+    "executive は会社の「幹部」(雇われていてもよい)。tycoon は自分で巨大な富と力を持つ人"
+  ],
+  "patterns": [
+    {
+      "form": "a media tycoon",
+      "meaning": "メディア王"
+    },
+    {
+      "form": "an oil tycoon",
+      "meaning": "石油王"
+    },
+    {
+      "form": "a business tycoon",
+      "meaning": "大物実業家"
+    },
+    {
+      "form": "a real estate tycoon",
+      "meaning": "不動産王"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "メディア王",
+      "en": "The newspaper is owned by a powerful media tycoon.",
+      "ja": "その新聞は力のあるメディア王が所有している。"
+    },
+    {
+      "source": "original",
+      "label": "石油王",
+      "en": "He was born poor but died as one of the richest oil tycoons in America.",
+      "ja": "彼は貧しく生まれたが、アメリカ有数の金持ちの石油王として死んだ。"
+    },
+    {
+      "source": "original",
+      "label": "影響",
+      "en": "Some people worry that business tycoons have too much influence over politics.",
+      "ja": "大物実業家が政治に影響を持ちすぎていると心配する人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "寄付",
+      "en": "The tycoon donated millions of dollars to build a new hospital.",
+      "ja": "その大物実業家は新しい病院を建てるために何百万ドルも寄付した。"
+    },
+    {
+      "source": "original",
+      "label": "不動産",
+      "en": "The real estate tycoon owns dozens of buildings in the city.",
+      "ja": "その不動産王は市内に何十ものビルを持っている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "He started as a young entrepreneur with one small shop and became a retail tycoon.",
+      "ja": "彼は小さな店一軒の若い起業家から始め、小売業界の大物になった。"
+    }
+  ],
+  "check_points": [
+    "語源(日本語の大君)が言えるか",
+    "entrepreneur・executive とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・人物伝の長文に出る。日本語由来の英単語として語源問題・話題にもなる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5697
+    }
+  ]
+}

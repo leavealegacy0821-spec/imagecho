@@ -1,0 +1,94 @@
+{
+  "word": "warehouse",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈwerhaʊs/",
+  "core_image": {
+    "text": "売る前の品を大量にしまっておく大きな建物",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"60\" width=\"160\" height=\"80\"/><polyline points=\"40,60 120,35 200,60\"/><rect x=\"55\" y=\"115\" width=\"20\" height=\"20\"/><rect x=\"80\" y=\"115\" width=\"20\" height=\"20\"/><rect x=\"105\" y=\"115\" width=\"20\" height=\"20\"/><rect x=\"55\" y=\"93\" width=\"20\" height=\"20\"/><rect x=\"80\" y=\"93\" width=\"20\" height=\"20\"/><rect x=\"140\" y=\"95\" width=\"45\" height=\"45\"/><line x1=\"140\" y1=\"110\" x2=\"185\" y2=\"110\"/><line x1=\"140\" y1=\"125\" x2=\"185\" y2=\"125\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">品を大量にしまう</text></svg>"
+  },
+  "etymology": "ware(品物・商品)+ house(建物)→ 商品をしまっておく建物 → 倉庫 ※software・hardware の ware(品)と同じ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large building where raw materials or manufactured goods are stored before they are sold or sent to shops."
+    }
+  ],
+  "cautions": [
+    "warehouse=売る前・配る前の「商品」を大量にしまっておく大きな倉庫",
+    "storehouse / storeroom=物をしまう所(家や店の物置の感じ)。warehouse は物流のための大きな建物",
+    "ware は「品物」。software・hardware・kitchenware(台所用品)の ware と同じで、数えない",
+    "inventory(在庫の一覧)は warehouse に「何がいくつあるか」を記したもの"
+  ],
+  "patterns": [
+    {
+      "form": "in a warehouse",
+      "meaning": "倉庫に"
+    },
+    {
+      "form": "a warehouse worker",
+      "meaning": "倉庫の作業員"
+    },
+    {
+      "form": "store A in a warehouse",
+      "meaning": "Aを倉庫に保管する"
+    },
+    {
+      "form": "a former warehouse",
+      "meaning": "元倉庫だった建物"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "保管",
+      "en": "The goods are kept in a warehouse until they are sent to the shops.",
+      "ja": "品は店に送られるまで倉庫に保管される。"
+    },
+    {
+      "source": "original",
+      "label": "通販",
+      "en": "Online stores need huge warehouses near big cities.",
+      "ja": "ネット通販の店は大都市の近くに巨大な倉庫を必要とする。"
+    },
+    {
+      "source": "original",
+      "label": "作業",
+      "en": "Robots now do much of the work in modern warehouses.",
+      "ja": "いまの倉庫では、作業の多くをロボットが行っている。"
+    },
+    {
+      "source": "original",
+      "label": "改装",
+      "en": "The old warehouse by the river has been turned into a gallery.",
+      "ja": "川べりの古い倉庫は画廊に改装された。"
+    },
+    {
+      "source": "original",
+      "label": "火事",
+      "en": "A fire broke out in the warehouse and destroyed thousands of books.",
+      "ja": "倉庫で火事が起き、何千冊もの本が焼けた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The shop only displays a few samples; the rest of the stock is in the warehouse.",
+      "ja": "店には見本を少し並べているだけで、残りの在庫は倉庫にある。"
+    }
+  ],
+  "check_points": [
+    "ware の意味(品物)を言えるか",
+    "warehouse と inventory の関係がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物流・ネット通販・自動化(ロボット)の長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5691
+    }
+  ]
+}

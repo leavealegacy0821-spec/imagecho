@@ -1,0 +1,94 @@
+{
+  "word": "shareholder",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈʃerhoʊldər/",
+  "core_image": {
+    "text": "会社を分けた持ち分(株)を持っている人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"70\" cy=\"80\" r=\"45\"/><line x1=\"70\" y1=\"80\" x2=\"70\" y2=\"35\"/><line x1=\"70\" y1=\"80\" x2=\"115\" y2=\"80\"/><line x1=\"70\" y1=\"80\" x2=\"38\" y2=\"112\"/><circle cx=\"185\" cy=\"52\" r=\"10\"/><line x1=\"185\" y1=\"62\" x2=\"185\" y2=\"106\"/><line x1=\"185\" y1=\"106\" x2=\"175\" y2=\"140\"/><line x1=\"185\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"105\" y1=\"55\" x2=\"165\" y2=\"70\"/><polyline points=\"159.1,64.6 165,70 157.3,72\"/><line x1=\"185\" y1=\"74\" x2=\"168\" y2=\"88\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/></g><text x=\"70\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">会社の持ち分</text></svg>"
+  },
+  "etymology": "share(分け前・持ち分 ← 切り分ける)+ holder(持っている人)→ 会社を細かく分けた持ち分(株)を持つ人 → 株主 ※share は「分ける・共有する」と同じ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or organization that owns shares in a company."
+    }
+  ],
+  "cautions": [
+    "shareholder=会社の持ち分(株)を「持っている」人=株主。stockholder もほぼ同じ意味(主にアメリカ)",
+    "stakeholder=事業の結果に何かを賭けている人すべて(株主・社員・客・住民まで)。shareholder はその中の「株を持つ人」だけ",
+    "share は「株(1株)」の意味で数えられる名詞(buy 100 shares)。stock は「株全体」で数えないことが多い",
+    "shareholders' meeting(株主総会)のようにアポストロフィの位置に注意"
+  ],
+  "patterns": [
+    {
+      "form": "a major shareholder",
+      "meaning": "大株主"
+    },
+    {
+      "form": "shareholders' meeting",
+      "meaning": "株主総会"
+    },
+    {
+      "form": "pay dividends to shareholders",
+      "meaning": "株主に配当を払う"
+    },
+    {
+      "form": "own shares in A",
+      "meaning": "Aの株を持つ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大株主",
+      "en": "He became the largest shareholder in the company.",
+      "ja": "彼はその会社の筆頭株主になった。"
+    },
+    {
+      "source": "original",
+      "label": "配当",
+      "en": "The company pays dividends to its shareholders twice a year.",
+      "ja": "その会社は年に2回、株主に配当を払う。"
+    },
+    {
+      "source": "original",
+      "label": "総会",
+      "en": "Angry shareholders demanded an explanation at the annual meeting.",
+      "ja": "怒った株主たちは年次総会で説明を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "株",
+      "en": "My father owns shares in several Japanese companies.",
+      "ja": "父は日本のいくつかの会社の株を持っている。"
+    },
+    {
+      "source": "original",
+      "label": "利益",
+      "en": "Some people say companies care too much about shareholders and too little about workers.",
+      "ja": "会社は株主のことを気にしすぎて、働く人のことを気にしなさすぎると言う人もいる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Shareholders want higher profits, but other stakeholders, such as local residents, may want cleaner air.",
+      "ja": "株主はより多い利益を望むが、地域の住民など他の利害関係者はきれいな空気を望むかもしれない。"
+    }
+  ],
+  "check_points": [
+    "stakeholder とのちがいが言えるか",
+    "share の「株」の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・企業の長文で頻出。stakeholder との区別、share(株)の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5695
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "inventory",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɪnvəntɔːri/",
+  "core_image": {
+    "text": "手もとにある品を、数えて書き出した一覧",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"25\" y=\"40\" width=\"90\" height=\"100\"/><line x1=\"25\" y1=\"73\" x2=\"115\" y2=\"73\"/><line x1=\"25\" y1=\"106\" x2=\"115\" y2=\"106\"/><rect x=\"35\" y=\"55\" width=\"18\" height=\"18\"/><rect x=\"58\" y=\"55\" width=\"18\" height=\"18\"/><rect x=\"35\" y=\"88\" width=\"18\" height=\"18\"/><rect x=\"35\" y=\"121\" width=\"18\" height=\"19\"/><rect x=\"58\" y=\"121\" width=\"18\" height=\"19\"/><rect x=\"150\" y=\"45\" width=\"60\" height=\"80\"/><polyline points=\"158,62 162,66 170,58\"/><line x1=\"176\" y1=\"62\" x2=\"202\" y2=\"62\"/><polyline points=\"158,82 162,86 170,78\"/><line x1=\"176\" y1=\"82\" x2=\"202\" y2=\"82\"/><polyline points=\"158,102 162,106 170,98\"/><line x1=\"176\" y1=\"102\" x2=\"202\" y2=\"102\"/><line x1=\"120\" y1=\"85\" x2=\"145\" y2=\"85\"/><polyline points=\"138,81.2 145,85 138,88.8\"/></g><text x=\"180\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">数えた一覧</text></svg>"
+  },
+  "etymology": "ラテン語 invenire(見つける ← in 中に + venire 来る)→ inventarium(見つけた物の一覧)→ 手もとにある物を一つずつ書き出した表 → 目録・在庫(品)・棚卸し ※invent(発明する=新しく見つけ出す)と同じ仲間",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a detailed list of all the things in a place, such as goods in a shop or furniture in a house."
+    },
+    {
+      "pos": "名詞",
+      "text": "(mainly American) the goods a shop or business has available; stock."
+    }
+  ],
+  "cautions": [
+    "inventory=「何がいくつあるか」を一つずつ数えて書き出した一覧(目録)。そこから「在庫品」そのもの、「棚卸し」の意味にもなる",
+    "stock=店にある品の「たくわえ」(in stock 在庫あり/out of stock 品切れ)。inventory は「数えて記録する」感じが強い",
+    "take (an) inventory of A=Aの目録を作る・棚卸しをする",
+    "invent(発明する)と同じ語源だが、inventor(発明者)とつづり・意味を混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "make an inventory of A",
+      "meaning": "Aの目録を作る"
+    },
+    {
+      "form": "take inventory",
+      "meaning": "棚卸しをする"
+    },
+    {
+      "form": "keep an inventory",
+      "meaning": "在庫を記録しておく"
+    },
+    {
+      "form": "a large inventory",
+      "meaning": "大量の在庫"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "一覧",
+      "en": "Before moving, we made an inventory of everything in the house.",
+      "ja": "引っ越しの前に、家の中の物をすべて一覧にした。"
+    },
+    {
+      "source": "original",
+      "label": "棚卸し",
+      "en": "The store closes early once a year to take inventory.",
+      "ja": "その店は年に一度、棚卸しのために早く閉まる。"
+    },
+    {
+      "source": "original",
+      "label": "在庫",
+      "en": "The company has too much inventory and needs to sell it at lower prices.",
+      "ja": "その会社は在庫を抱えすぎていて、値下げして売る必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "The computer keeps an inventory of every book in the library.",
+      "ja": "コンピューターが図書館のすべての本の記録をつけている。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "She took a careful inventory of her strengths and weaknesses.",
+      "ja": "彼女は自分の長所と短所をていねいに書き出してみた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The shirts are out of stock, according to our inventory.",
+      "ja": "在庫の記録によると、そのシャツは品切れだ。"
+    }
+  ],
+  "check_points": [
+    "stock とのちがいが言えるか",
+    "invent と同じ語源である理由(見つける)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・ビジネスの長文で「在庫」として出る。take inventory(棚卸し・自分を見つめ直す)の比喩も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5692
+    }
+  ]
+}

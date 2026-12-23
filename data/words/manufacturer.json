@@ -1,0 +1,98 @@
+{
+  "word": "manufacturer",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌmænjəˈfæktʃərər/",
+  "core_image": {
+    "text": "工場で同じ品を大量に作り出す会社",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"30,140 30,80 50,65 50,80 70,65 70,80 90,65 90,80 110,65 110,140\"/><rect x=\"94\" y=\"40\" width=\"10\" height=\"28\"/><rect x=\"45\" y=\"110\" width=\"18\" height=\"30\"/><rect x=\"150\" y=\"115\" width=\"25\" height=\"25\"/><rect x=\"185\" y=\"115\" width=\"25\" height=\"25\"/><line x1=\"115\" y1=\"127\" x2=\"145\" y2=\"127\"/><polyline points=\"138,123.2 145,127 138,130.8\"/></g><text x=\"170\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大量に作る</text></svg>"
+  },
+  "etymology": "ラテン語 manu(手で)+ factura(作ること)→ 手で作ること → manufacture(機械で大量に作る・製造する)→ -er(〜する者)→ 製造業者・メーカー",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a company or person that makes goods in large quantities, usually in a factory."
+    }
+  ],
+  "cautions": [
+    "manufacturer=品を「作る」側(メーカー)。日本語の「メーカー」は英語では maker より manufacturer がふつう(a car manufacturer)",
+    "supplier=作るのに必要な部品・材料を「届ける」側。distributor=できた品を店へ「分けて配る」側。作る・届ける・配るの区別",
+    "manufacture は動詞「製造する」にも名詞「製造」にも使う(the manufacture of cars)",
+    "an electronics manufacturer のように、前に作る品の名詞を置く"
+  ],
+  "patterns": [
+    {
+      "form": "a car manufacturer",
+      "meaning": "自動車メーカー"
+    },
+    {
+      "form": "a leading manufacturer of A",
+      "meaning": "Aの大手メーカー"
+    },
+    {
+      "form": "contact the manufacturer",
+      "meaning": "メーカーに問い合わせる"
+    },
+    {
+      "form": "the manufacturer's instructions",
+      "meaning": "メーカーの説明書"
+    },
+    {
+      "form": "manufacture A",
+      "meaning": "Aを製造する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "メーカー",
+      "en": "Toyota is one of the largest car manufacturers in the world.",
+      "ja": "トヨタは世界最大級の自動車メーカーの一つだ。"
+    },
+    {
+      "source": "original",
+      "label": "問い合わせ",
+      "en": "If the machine breaks, you should contact the manufacturer.",
+      "ja": "機械が壊れたら、メーカーに連絡すべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "説明書",
+      "en": "Always follow the manufacturer's instructions when using this medicine.",
+      "ja": "この薬を使うときは、必ず製造元の指示に従いなさい。"
+    },
+    {
+      "source": "original",
+      "label": "移転",
+      "en": "Many manufacturers have moved their factories to countries where labor is cheaper.",
+      "ja": "多くのメーカーが、人件費の安い国へ工場を移した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "These parts are manufactured in Germany and shipped to Japan.",
+      "ja": "これらの部品はドイツで製造され、日本へ送られる。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The manufacturer makes the phones, but a distributor delivers them to the shops.",
+      "ja": "メーカーが電話を作り、流通業者がそれを店へ届ける。"
+    }
+  ],
+  "check_points": [
+    "supplier・distributor とのちがいが言えるか",
+    "「自動車メーカー」を英語で言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・環境の長文で「メーカー・製造業者」として頻出。manufacture(製造する)の受け身も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5688
+    }
+  ]
+}

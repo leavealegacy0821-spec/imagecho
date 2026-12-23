@@ -1,0 +1,98 @@
+{
+  "word": "supplier",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/səˈplaɪər/",
+  "core_image": {
+    "text": "足りない所へ、必要な物を届けて満たす相手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"80\" y2=\"80\"/><rect x=\"80\" y=\"70\" width=\"24\" height=\"20\"/><line x1=\"110\" y1=\"80\" x2=\"150\" y2=\"80\"/><polyline points=\"143,76.2 150,80 143,83.8\"/><polyline points=\"155,140 155,90 175,75 175,90 195,75 195,90 215,75 215,140\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/></g><text x=\"130\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">必要な物を届ける</text></svg>"
+  },
+  "etymology": "ラテン語 sub(下から)+ plere(満たす)→ supplere(下から満たす・足りない分を補う)→ supply(供給する)→ -er(〜する者)→ 供給する会社・仕入れ先",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a company or person that provides goods, materials or services that another company needs."
+    }
+  ],
+  "cautions": [
+    "supplier=相手が必要とする物(部品・材料・燃料など)を切らさないように届ける側。「仕入れ先・納入業者」",
+    "manufacturer=品を作る側。supplier はその manufacturer に材料を届ける側のことも多い",
+    "supply A with B = supply B to A(AにBを供給する)の語順に注意。with と to の入れかえが入試で狙われる",
+    "supply and demand(需要と供給)は supply が先"
+  ],
+  "patterns": [
+    {
+      "form": "a supplier of A",
+      "meaning": "Aの供給業者"
+    },
+    {
+      "form": "a major supplier",
+      "meaning": "大手の仕入れ先"
+    },
+    {
+      "form": "supply A with B",
+      "meaning": "AにBを供給する"
+    },
+    {
+      "form": "supply B to A",
+      "meaning": "BをAに供給する"
+    },
+    {
+      "form": "in short supply",
+      "meaning": "品不足で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕入れ先",
+      "en": "The restaurant buys its vegetables from a local supplier.",
+      "ja": "そのレストランは地元の業者から野菜を仕入れている。"
+    },
+    {
+      "source": "original",
+      "label": "部品",
+      "en": "The factory had to stop because one of its suppliers could not deliver the parts.",
+      "ja": "仕入れ先の一つが部品を届けられず、工場は止まらざるをえなかった。"
+    },
+    {
+      "source": "original",
+      "label": "エネルギー",
+      "en": "Russia was once a major supplier of gas to Europe.",
+      "ja": "ロシアはかつてヨーロッパへの大手ガス供給国だった。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "The company supplies the hospital with medical equipment.",
+      "ja": "その会社は病院に医療機器を納めている。"
+    },
+    {
+      "source": "original",
+      "label": "不足",
+      "en": "Fresh water is in short supply in many parts of the world.",
+      "ja": "世界の多くの地域で真水が不足している。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "We changed suppliers because the old one kept raising its prices.",
+      "ja": "前の業者が値上げを続けたので、仕入れ先を変えた。"
+    }
+  ],
+  "check_points": [
+    "supply A with B を to で言いかえられるか",
+    "manufacturer とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "supply A with B / supply B to A の語法、in short supply が頻出。長文では「仕入れ先・供給国」。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5689
+    }
+  ]
+}
