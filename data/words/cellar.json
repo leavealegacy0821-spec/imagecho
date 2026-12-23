@@ -1,0 +1,94 @@
+{
+  "word": "cellar",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈselər/",
+  "core_image": {
+    "text": "地面の下の、物をしまっておく部屋",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"80\" x2=\"225\" y2=\"80\"/><rect x=\"60\" y=\"30\" width=\"120\" height=\"50\"/><polygon points=\"50,30 120,6 190,30\"/><rect x=\"80\" y=\"95\" width=\"80\" height=\"50\"/><rect x=\"92\" y=\"115\" width=\"8\" height=\"25\"/><rect x=\"108\" y=\"115\" width=\"8\" height=\"25\"/><rect x=\"124\" y=\"115\" width=\"8\" height=\"25\"/><polyline points=\"160,80 150,80 150,90 140,90 140,95\"/></g><text x=\"200\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地下の貯蔵室</text></svg>"
+  },
+  "etymology": "ラテン語 cella(小さな部屋・物置)→ cellarium(貯蔵する所)→ 地下にある貯蔵室 ※cell(小部屋・細胞)と同じ cella",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a room under the ground floor of a building, usually used for storing things such as wine or coal."
+    }
+  ],
+  "cautions": [
+    "cellar=「物をしまう」ための地下室(ワイン・食料・石炭など)。a wine cellar(ワイン貯蔵庫)",
+    "basement=建物の地下の「階」。人が住んだり、駐車場・売り場に使ったりする",
+    "salt cellar は「(食卓の)塩入れ」。部屋ではないので注意",
+    "反対側(屋根の下にしまう所)は attic"
+  ],
+  "patterns": [
+    {
+      "form": "a wine cellar",
+      "meaning": "ワイン貯蔵庫"
+    },
+    {
+      "form": "in the cellar",
+      "meaning": "地下室に"
+    },
+    {
+      "form": "go down to the cellar",
+      "meaning": "地下室へ降りる"
+    },
+    {
+      "form": "a salt cellar",
+      "meaning": "塩入れ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ワイン",
+      "en": "The restaurant has a wine cellar with over 2,000 bottles.",
+      "ja": "そのレストランには2,000本を超えるワイン貯蔵庫がある。"
+    },
+    {
+      "source": "original",
+      "label": "保存",
+      "en": "Potatoes keep well in a cool, dark cellar.",
+      "ja": "ジャガイモは涼しく暗い地下室でよくもつ。"
+    },
+    {
+      "source": "original",
+      "label": "降りる",
+      "en": "He went down to the cellar to get more firewood.",
+      "ja": "彼はまきを取りに地下室へ降りていった。"
+    },
+    {
+      "source": "original",
+      "label": "避難",
+      "en": "During the storm, the family hid in the cellar.",
+      "ja": "嵐のあいだ、家族は地下室に身を隠した。"
+    },
+    {
+      "source": "original",
+      "label": "塩入れ",
+      "en": "Could you pass me the salt cellar, please?",
+      "ja": "塩入れを取ってくれますか。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The house has a small cellar for storing food, but no basement to live in.",
+      "ja": "その家には食料をしまう小さな地下室はあるが、住める地下の階はない。"
+    }
+  ],
+  "check_points": [
+    "basement とのちがいが言えるか",
+    "a salt cellar の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文に出る。basement との使い分け、wine cellar の形で覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5680
+    }
+  ]
+}

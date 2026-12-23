@@ -1,0 +1,98 @@
+{
+  "word": "corridor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkɔːrɪdər/",
+  "core_image": {
+    "text": "部屋の並ぶあいだを通る、長い通路",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"55\" x2=\"225\" y2=\"55\"/><line x1=\"15\" y1=\"105\" x2=\"225\" y2=\"105\"/><rect x=\"25\" y=\"20\" width=\"55\" height=\"35\"/><rect x=\"92\" y=\"20\" width=\"55\" height=\"35\"/><rect x=\"159\" y=\"20\" width=\"55\" height=\"35\"/><rect x=\"25\" y=\"105\" width=\"55\" height=\"35\"/><rect x=\"92\" y=\"105\" width=\"55\" height=\"35\"/><rect x=\"159\" y=\"105\" width=\"55\" height=\"35\"/><line x1=\"30\" y1=\"88\" x2=\"210\" y2=\"88\"/><polyline points=\"203,84.2 210,88 203,91.8\"/></g><text x=\"120\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">部屋が並ぶ長い通路</text></svg>"
+  },
+  "etymology": "イタリア語 corridore(走る所)← correre(走る)→ 走れるほど長い通り道 → 建物の中の長い通路・廊下 → 細長い地帯(an economic corridor)※current(流れ)、courier(急使)と同じ cur(走る)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a long passage in a building or train, with doors leading into rooms on either side."
+    },
+    {
+      "pos": "名詞",
+      "text": "a long narrow area of land that connects two places."
+    }
+  ],
+  "cautions": [
+    "corridor=学校・病院・ホテル・列車など、大きな建物で部屋がずらりと並ぶ長い通路",
+    "hallway=家の中の、玄関や部屋をつなぐ通路。ふつうの家なら hallway",
+    "比ゆで「細長い地帯・回廊」(a transport corridor 交通の回廊)。the corridors of power(権力の中枢)も出る",
+    "down the corridor(廊下の先に・廊下を通って)の形が多い"
+  ],
+  "patterns": [
+    {
+      "form": "down / along the corridor",
+      "meaning": "廊下を(通って)・廊下の先に"
+    },
+    {
+      "form": "at the end of the corridor",
+      "meaning": "廊下のつきあたりに"
+    },
+    {
+      "form": "a hospital / hotel corridor",
+      "meaning": "病院・ホテルの廊下"
+    },
+    {
+      "form": "a (transport) corridor",
+      "meaning": "(交通の)回廊・細長い地帯"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "走る",
+      "en": "Students are not allowed to run in the corridors.",
+      "ja": "生徒は廊下を走ってはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "つきあたり",
+      "en": "The restroom is at the end of the corridor on the left.",
+      "ja": "トイレは廊下のつきあたりの左にある。"
+    },
+    {
+      "source": "original",
+      "label": "歩く",
+      "en": "A nurse walked quickly down the hospital corridor.",
+      "ja": "看護師が病院の廊下を急ぎ足で歩いていった。"
+    },
+    {
+      "source": "original",
+      "label": "列車",
+      "en": "He stood in the corridor of the train because all the seats were taken.",
+      "ja": "席がすべて埋まっていたので、彼は列車の通路に立っていた。"
+    },
+    {
+      "source": "original",
+      "label": "地帯",
+      "en": "The new railway will create an economic corridor between the two cities.",
+      "ja": "新しい鉄道は2つの都市を結ぶ経済回廊を作るだろう。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "My house has a short hallway, but the school has long corridors with many classrooms.",
+      "ja": "私の家には短い廊下があるだけだが、学校には教室がたくさん並ぶ長い廊下がある。"
+    }
+  ],
+  "check_points": [
+    "hallway とのちがいが言えるか",
+    "「細長い地帯」の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "学校・病院を舞台にした長文で頻出。比ゆの「回廊」も説明文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5684
+    }
+  ]
+}

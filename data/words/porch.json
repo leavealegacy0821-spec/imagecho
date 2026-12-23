@@ -1,0 +1,94 @@
+{
+  "word": "porch",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/pɔːrtʃ/",
+  "core_image": {
+    "text": "玄関の前に張り出した、屋根のある所",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"110\" y=\"40\" width=\"110\" height=\"100\"/><rect x=\"125\" y=\"90\" width=\"22\" height=\"50\"/><line x1=\"110\" y1=\"75\" x2=\"58\" y2=\"85\"/><line x1=\"64\" y1=\"84\" x2=\"64\" y2=\"140\"/><line x1=\"64\" y1=\"128\" x2=\"110\" y2=\"128\"/><circle cx=\"30\" cy=\"52\" r=\"10\"/><line x1=\"30\" y1=\"62\" x2=\"30\" y2=\"106\"/><line x1=\"30\" y1=\"106\" x2=\"20\" y2=\"140\"/><line x1=\"30\" y1=\"106\" x2=\"40\" y2=\"140\"/></g><text x=\"70\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">玄関前の屋根の下</text></svg>"
+  },
+  "etymology": "ラテン語 porta(門・入り口)→ porticus(柱の並ぶ入り口)→ 家の入り口の前の、屋根のある所 ※port(港=入り口)、portal(入り口)と同じ port",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a covered area at the entrance of a building, or (American English) a covered area along the front or side of a house."
+    }
+  ],
+  "cautions": [
+    "porch=1階の玄関前の、屋根付きのスペース(アメリカでは家の前の広いベランダも)",
+    "balcony=上の階から外へ張り出した台。地面の高さなら porch",
+    "on the porch(ポーチで)と on を使うことが多い",
+    "日本語の「ベランダ」は英語では balcony(上の階)か porch(1階)"
+  ],
+  "patterns": [
+    {
+      "form": "on the (front) porch",
+      "meaning": "(玄関前の)ポーチで"
+    },
+    {
+      "form": "sit on the porch",
+      "meaning": "ポーチに座る"
+    },
+    {
+      "form": "a porch light",
+      "meaning": "玄関の明かり"
+    },
+    {
+      "form": "leave A on the porch",
+      "meaning": "Aをポーチに置いていく"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "座る",
+      "en": "My grandparents like to sit on the porch in the evening.",
+      "ja": "祖父母は夕方ポーチに座るのが好きだ。"
+    },
+    {
+      "source": "original",
+      "label": "置く",
+      "en": "The delivery man left the package on the front porch.",
+      "ja": "配達員は荷物を玄関前のポーチに置いていった。"
+    },
+    {
+      "source": "original",
+      "label": "明かり",
+      "en": "Please leave the porch light on until I get home.",
+      "ja": "私が帰るまで玄関の明かりをつけておいてね。"
+    },
+    {
+      "source": "original",
+      "label": "雨宿り",
+      "en": "We waited on the porch until the rain stopped.",
+      "ja": "私たちは雨がやむまでポーチで待った。"
+    },
+    {
+      "source": "original",
+      "label": "家",
+      "en": "The old house had a wide porch with a swing.",
+      "ja": "その古い家にはブランコのある広いポーチがあった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Her apartment has a balcony on the fifth floor, but my house has a porch on the ground floor.",
+      "ja": "彼女のマンションには5階にバルコニーがあるが、私の家には1階にポーチがある。"
+    }
+  ],
+  "check_points": [
+    "balcony とのちがい(高さ)が言えるか",
+    "on the porch の形で使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "アメリカの家・生活を描く長文によく出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5682
+    }
+  ]
+}
