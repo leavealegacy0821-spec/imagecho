@@ -1,0 +1,94 @@
+{
+  "word": "rubble",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈrʌbl/",
+  "core_image": {
+    "text": "くずれた建物が残す、石やれんがの山",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 60,110 75,120 95,95 115,115 135,100 160,125 180,140\"/><rect x=\"65\" y=\"125\" width=\"14\" height=\"8\"/><polygon points=\"100,120 112,118 108,130\"/><rect x=\"140\" y=\"118\" width=\"10\" height=\"10\"/><polyline points=\"190,140 190,80 205,80 205,140\"/></g><text x=\"110\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くずれた石の山</text></svg>"
+  },
+  "etymology": "中世英語 robel(こわれた石のかけら)→ 建物がくずれたあとの石・れんが・コンクリートのがれき",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "broken pieces of stone, brick and concrete from buildings that have fallen down or been destroyed."
+    }
+  ],
+  "cautions": [
+    "数えられない名詞(a rubble ×、a pile of rubble ○)",
+    "reduce A to rubble=Aを(爆撃・地震で)がれきの山にする",
+    "debris=爆発・事故で散らばった破片全般/rubble=くずれた建物の石・れんが/wreckage=壊れた乗り物・建物の残がい",
+    "be buried under the rubble=がれきの下敷きになる"
+  ],
+  "patterns": [
+    {
+      "form": "a pile of rubble",
+      "meaning": "がれきの山"
+    },
+    {
+      "form": "under the rubble",
+      "meaning": "がれきの下に"
+    },
+    {
+      "form": "reduce A to rubble",
+      "meaning": "Aをがれきにする"
+    },
+    {
+      "form": "clear the rubble",
+      "meaning": "がれきを片づける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "下敷き",
+      "en": "Rescue workers searched for survivors under the rubble.",
+      "ja": "救助隊はがれきの下の生存者を探した。"
+    },
+    {
+      "source": "original",
+      "label": "地震",
+      "en": "The earthquake reduced the old town to rubble.",
+      "ja": "地震で古い町はがれきの山になった。"
+    },
+    {
+      "source": "original",
+      "label": "片づけ",
+      "en": "It took months to clear the rubble after the bombing.",
+      "ja": "爆撃のあとがれきを片づけるのに何か月もかかった。"
+    },
+    {
+      "source": "original",
+      "label": "山",
+      "en": "All that remained of the house was a pile of rubble.",
+      "ja": "その家で残ったのはがれきの山だけだった。"
+    },
+    {
+      "source": "original",
+      "label": "救出",
+      "en": "A little girl was pulled alive from the rubble.",
+      "ja": "小さな女の子ががれきの中から生きて助け出された。"
+    },
+    {
+      "source": "original",
+      "label": "再建",
+      "en": "The city was rebuilt from the rubble of the war.",
+      "ja": "その都市は戦争のがれきの中から再建された。"
+    }
+  ],
+  "check_points": [
+    "数えられない名詞として使えるか",
+    "debris・wreckage とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・戦争の長文で出る。reduce A to rubble の型と、debris との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5744
+    }
+  ]
+}

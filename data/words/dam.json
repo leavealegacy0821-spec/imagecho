@@ -1,0 +1,103 @@
+{
+  "word": "dam",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/dæm/",
+  "core_image": {
+    "text": "川をせき止めて、水をため込む壁",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"110,50 135,50 150,140 95,140\"/><line x1=\"15\" y1=\"65\" x2=\"105\" y2=\"65\"/><path d=\"M20 80 Q40 75 60 80 T100 80\"/><path d=\"M150 130 Q170 126 190 130 T225 130\"/></g><text x=\"55\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ためる</text><text x=\"190\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">少しずつ</text></svg>"
+  },
+  "etymology": "中世オランダ語 dam(せき・土手)→ 川をせき止める壁 → 動 せき止める・(感情を)抑える(dam up)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a wall built across a river to hold back the water, often to make a lake or produce electricity."
+    },
+    {
+      "pos": "動詞",
+      "text": "to build a dam across a river; to hold something back."
+    }
+  ],
+  "cautions": [
+    "動 dam (up) A=Aをせき止める・(感情を)ぐっと抑える",
+    "水力発電(hydroelectric power)・貯水(reservoir)と一緒に出やすい",
+    "levee=川沿いに長く築いてあふれを防ぐ堤防/dam=川を横切ってせき止める壁",
+    "damn(のろう)と発音が同じなので注意"
+  ],
+  "patterns": [
+    {
+      "form": "build a dam",
+      "meaning": "ダムを建設する"
+    },
+    {
+      "form": "dam a river",
+      "meaning": "川をせき止める"
+    },
+    {
+      "form": "dam up A",
+      "meaning": "Aをせき止める・抑える"
+    },
+    {
+      "form": "a hydroelectric dam",
+      "meaning": "水力発電ダム"
+    },
+    {
+      "form": "the dam bursts",
+      "meaning": "ダムが決壊する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "建設",
+      "en": "The government decided to build a dam across the river.",
+      "ja": "政府はその川にダムを建設することを決めた。"
+    },
+    {
+      "source": "original",
+      "label": "発電",
+      "en": "The dam produces electricity for half a million homes.",
+      "ja": "そのダムは50万世帯分の電気を生み出している。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "The new dam forced many villagers to leave their homes.",
+      "ja": "新しいダムのために多くの村人が家を離れざるをえなかった。"
+    },
+    {
+      "source": "original",
+      "label": "せき止める",
+      "en": "Beavers dam streams with branches and mud.",
+      "ja": "ビーバーは枝と泥で小川をせき止める。"
+    },
+    {
+      "source": "original",
+      "label": "決壊",
+      "en": "When the dam burst, the town below was flooded.",
+      "ja": "ダムが決壊すると、下の町は水びたしになった。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "She had dammed up her anger for years.",
+      "ja": "彼女は何年も怒りを抑え込んでいた。"
+    }
+  ],
+  "check_points": [
+    "川を横切ってせき止める壁とわかるか",
+    "levee とのちがい、動詞の使い方がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・エネルギーの長文で頻出。ダムの利点と問題点(移住・生態系)を論じる文章が多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5742
+    }
+  ]
+}

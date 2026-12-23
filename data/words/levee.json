@@ -1,0 +1,94 @@
+{
+  "word": "levee",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlevi/",
+  "core_image": {
+    "text": "川に沿って長く盛り上げ、あふれを防ぐ土手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M15 140 Q40 140 55 95 L85 95 Q100 140 120 140\"/><path d=\"M120 140 Q140 140 155 95 L185 95 Q200 140 225 140\"/><path d=\"M100 120 Q110 116 120 120 T140 120\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">土手で防ぐ</text></svg>"
+  },
+  "etymology": "フランス語 levée(持ち上げられたもの)← lever(上げる)→ 土を高く盛り上げた土手 → 川の氾濫を防ぐ堤防",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a raised bank of earth built along a river to stop it from flooding."
+    }
+  ],
+  "cautions": [
+    "川に「沿って」長く築く堤防(dam は川を「横切って」せき止める)",
+    "embankment / dike(dyke)もほぼ同じ「堤防」",
+    "the levee breaks / fails=堤防が決壊する(ハリケーン・洪水の記事で頻出)",
+    "lever(てこ)・elevate(持ち上げる)と同じ「上げる」の仲間"
+  ],
+  "patterns": [
+    {
+      "form": "build a levee",
+      "meaning": "堤防を築く"
+    },
+    {
+      "form": "the levee breaks",
+      "meaning": "堤防が決壊する"
+    },
+    {
+      "form": "raise the levees",
+      "meaning": "堤防をかさ上げする"
+    },
+    {
+      "form": "along the levee",
+      "meaning": "堤防沿いに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "決壊",
+      "en": "When the levees broke, much of the city was flooded.",
+      "ja": "堤防が決壊すると、都市の大部分が水につかった。"
+    },
+    {
+      "source": "original",
+      "label": "築く",
+      "en": "Farmers built levees to protect their fields from the river.",
+      "ja": "農民たちは川から畑を守るため堤防を築いた。"
+    },
+    {
+      "source": "original",
+      "label": "かさ上げ",
+      "en": "After the flood, the levees were raised by two meters.",
+      "ja": "洪水のあと、堤防は2メートルかさ上げされた。"
+    },
+    {
+      "source": "original",
+      "label": "散歩",
+      "en": "We walked along the levee and watched the river.",
+      "ja": "私たちは堤防を歩きながら川をながめた。"
+    },
+    {
+      "source": "original",
+      "label": "対策",
+      "en": "Levees alone cannot protect a city from every flood.",
+      "ja": "堤防だけでは都市をあらゆる洪水から守ることはできない。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Unlike a dam, a levee runs along the river, not across it.",
+      "ja": "ダムとちがって、堤防は川を横切るのではなく川に沿って延びる。"
+    }
+  ],
+  "check_points": [
+    "川に沿った堤防とわかるか",
+    "dam とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "洪水・防災の長文で出る(ハリケーン・カトリーナの堤防決壊など)。dam との区別が大切。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5743
+    }
+  ]
+}
