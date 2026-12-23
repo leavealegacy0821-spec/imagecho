@@ -1,0 +1,94 @@
+{
+  "word": "lecturer",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlektʃərər/",
+  "core_image": {
+    "text": "大勢の前で、話して聞かせる講義の人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"82\" y2=\"86\"/><polygon points=\"68,90 102,90 96,140 74,140\"/><line x1=\"112\" y1=\"80\" x2=\"140\" y2=\"80\"/><polyline points=\"133,76.2 140,80 133,83.8\"/><circle cx=\"160\" cy=\"105\" r=\"8\"/><circle cx=\"190\" cy=\"105\" r=\"8\"/><circle cx=\"175\" cy=\"128\" r=\"8\"/><circle cx=\"205\" cy=\"128\" r=\"8\"/><circle cx=\"145\" cy=\"128\" r=\"8\"/></g><text x=\"175\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">話して聞かせる</text></svg>"
+  },
+  "etymology": "ラテン語 legere(読む)→ lectura(読み上げること)→ lecture(本を読み上げて聞かせる → 講義)+ -er(人)→ 講義をする人 → 講師",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who gives lectures, especially as a teacher at a university or college."
+    }
+  ],
+  "cautions": [
+    "lecture=講義(名詞)/講義する(動詞)。lecturer=講義をする人(講師)",
+    "英国の大学では教授(professor)の下の職位が lecturer。米国では非常勤の講師をさすことが多い",
+    "lecture A on B=AにBのことでお説教する(動詞の比ゆ用法)も入試に出る",
+    "give / deliver a lecture=講義をする。attend a lecture=講義に出る"
+  ],
+  "patterns": [
+    {
+      "form": "a lecturer in A",
+      "meaning": "Aの講師"
+    },
+    {
+      "form": "a guest lecturer",
+      "meaning": "ゲスト講師"
+    },
+    {
+      "form": "give a lecture on A",
+      "meaning": "Aについて講義する"
+    },
+    {
+      "form": "attend a lecture",
+      "meaning": "講義に出る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "講師",
+      "en": "He works as a lecturer in history at a local college.",
+      "ja": "彼は地元の大学で歴史の講師として働いている。"
+    },
+    {
+      "source": "original",
+      "label": "講義",
+      "en": "The lecturer spoke for ninety minutes without notes.",
+      "ja": "講師はメモなしで90分話した。"
+    },
+    {
+      "source": "original",
+      "label": "ゲスト",
+      "en": "A guest lecturer from France talked about climate change.",
+      "ja": "フランスから来たゲスト講師が気候変動について話した。"
+    },
+    {
+      "source": "original",
+      "label": "地位",
+      "en": "After ten years as a lecturer, she finally became a professor.",
+      "ja": "講師として10年たって、彼女はついに教授になった。"
+    },
+    {
+      "source": "original",
+      "label": "聴衆",
+      "en": "The lecturer asked the audience if they had any questions.",
+      "ja": "講師は聴衆に何か質問はあるかとたずねた。"
+    },
+    {
+      "source": "original",
+      "label": "話し方",
+      "en": "A good lecturer keeps students interested with real examples.",
+      "ja": "よい講師は実例で学生の興味をひきつけておく。"
+    }
+  ],
+  "check_points": [
+    "lecture との品詞のちがいが言えるか",
+    "professor との地位のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "大学生活の会話文・長文に出る。lecture(講義/お説教する)とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5659
+    }
+  ]
+}

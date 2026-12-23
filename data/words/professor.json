@@ -1,0 +1,94 @@
+{
+  "word": "professor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/prəˈfesər/",
+  "core_image": {
+    "text": "専門を研究し、大学で前に立って教える人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"112\" y2=\"62\"/><rect x=\"115\" y=\"32\" width=\"105\" height=\"68\"/><line x1=\"128\" y1=\"52\" x2=\"205\" y2=\"52\"/><line x1=\"128\" y1=\"68\" x2=\"190\" y2=\"68\"/><line x1=\"128\" y1=\"84\" x2=\"200\" y2=\"84\"/></g><text x=\"167\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">研究して教える</text></svg>"
+  },
+  "etymology": "pro(前に・公に)+ fess(言う・宣言する)+ -or(人)→ 人前で公に「これを専門にする」と宣言する人 → 大学で専門を教える人 → 教授 動 profess(公言する) 名 profession(公言してなる職業)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a teacher of the highest rank in a department of a university."
+    }
+  ],
+  "cautions": [
+    "日本語の「先生」すべてではない。高校までの先生は teacher。professor は大学の教授",
+    "呼びかけ・肩書きは Professor Smith(大文字・the をつけない)",
+    "lecturer=講義をする講師(教授より下の地位も多い)。professor=教授(研究もする最上位の教員)",
+    "an associate professor=准教授、an assistant professor=助教"
+  ],
+  "patterns": [
+    {
+      "form": "a professor of A",
+      "meaning": "A(分野)の教授"
+    },
+    {
+      "form": "Professor + 名字",
+      "meaning": "〜教授(肩書き)"
+    },
+    {
+      "form": "an associate professor",
+      "meaning": "准教授"
+    },
+    {
+      "form": "a professor at A University",
+      "meaning": "A大学の教授"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "教授",
+      "en": "She is a professor of economics at a university in Tokyo.",
+      "ja": "彼女は東京の大学の経済学の教授だ。"
+    },
+    {
+      "source": "original",
+      "label": "肩書き",
+      "en": "Professor Tanaka will give the opening speech.",
+      "ja": "田中教授が開会のあいさつをする。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The professor has spent twenty years studying ancient languages.",
+      "ja": "その教授は古代の言語の研究に20年を費やしてきた。"
+    },
+    {
+      "source": "original",
+      "label": "指導",
+      "en": "My professor encouraged me to apply to graduate school.",
+      "ja": "指導教授は私に大学院を受けるようすすめてくれた。"
+    },
+    {
+      "source": "original",
+      "label": "昇進",
+      "en": "He was promoted from associate professor to full professor.",
+      "ja": "彼は准教授から教授に昇進した。"
+    },
+    {
+      "source": "original",
+      "label": "区別",
+      "en": "In high school we have teachers, but at college we have professors.",
+      "ja": "高校には先生がいるが、大学には教授がいる。"
+    }
+  ],
+  "check_points": [
+    "teacher とのちがいが言えるか",
+    "Professor + 名字の書き方がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "大学・研究を扱う長文で頻出。a professor of A の of、teacher との使い分けがポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5658
+    }
+  ]
+}

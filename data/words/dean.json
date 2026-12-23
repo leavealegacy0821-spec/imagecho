@@ -1,0 +1,94 @@
+{
+  "word": "dean",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/diːn/",
+  "core_image": {
+    "text": "大学の一つの学部をまとめる長",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"40\" y2=\"92\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"92\"/><rect x=\"120\" y=\"65\" width=\"100\" height=\"75\"/><polyline points=\"115,65 170,38 225,65\"/><rect x=\"160\" y=\"105\" width=\"20\" height=\"35\"/><line x1=\"135\" y1=\"80\" x2=\"150\" y2=\"80\"/><line x1=\"190\" y1=\"80\" x2=\"205\" y2=\"80\"/></g><text x=\"60\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">学部の長</text></svg>"
+  },
+  "etymology": "ラテン語 decanus(10人の長)< decem(10)→ 10人の兵や修道士をたばねる長 → 一つのまとまりをまとめる人 → 大学の学部長・(大聖堂の)首席司祭 ※decade(10年)と同じ decem",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person in charge of a faculty or department in a university; also, a priest in charge of a large church."
+    }
+  ],
+  "cautions": [
+    "president=大学全体の学長。dean=その中の一つの学部(faculty)の長",
+    "the dean of A=A学部の学部長(the dean of the law school など)",
+    "the dean of students=学生部長(学生生活の担当責任者)",
+    "比ゆで「ある分野の長老・第一人者」の意味もある(the dean of American poets)"
+  ],
+  "patterns": [
+    {
+      "form": "the dean of A",
+      "meaning": "A学部の学部長"
+    },
+    {
+      "form": "the dean of students",
+      "meaning": "学生部長"
+    },
+    {
+      "form": "the dean's office",
+      "meaning": "学部長室"
+    },
+    {
+      "form": "the dean of A(分野)",
+      "meaning": "Aの長老・第一人者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "学部長",
+      "en": "She was appointed dean of the Faculty of Medicine.",
+      "ja": "彼女は医学部の学部長に任命された。"
+    },
+    {
+      "source": "original",
+      "label": "許可",
+      "en": "You need permission from the dean to change your major.",
+      "ja": "専攻を変えるには学部長の許可が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "学生部長",
+      "en": "The dean of students met with the club leaders.",
+      "ja": "学生部長はクラブの代表者たちと会った。"
+    },
+    {
+      "source": "original",
+      "label": "区別",
+      "en": "The president runs the whole university, while each dean runs a faculty.",
+      "ja": "学長は大学全体を運営し、各学部長は学部を運営する。"
+    },
+    {
+      "source": "original",
+      "label": "部屋",
+      "en": "I was called to the dean's office after the incident.",
+      "ja": "その事件のあと私は学部長室に呼ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "He was known as the dean of Japanese jazz musicians.",
+      "ja": "彼は日本のジャズ界の長老として知られていた。"
+    }
+  ],
+  "check_points": [
+    "president とのちがいが言えるか",
+    "the dean of A の型が使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "大学を舞台にした長文・会話文に出る。president との役割のちがいを押さえる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5661
+    }
+  ]
+}
