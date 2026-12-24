@@ -1,0 +1,94 @@
+{
+  "word": "stipulation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌstɪpjuˈleɪʃən/",
+  "core_image": {
+    "text": "契約書の一行に「必ずこうすること」と書きこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"80\" y=\"26\" width=\"80\" height=\"108\"/><line x1=\"92\" y1=\"46\" x2=\"148\" y2=\"46\"/><line x1=\"92\" y1=\"62\" x2=\"148\" y2=\"62\"/><line x1=\"92\" y1=\"78\" x2=\"148\" y2=\"78\"/><line x1=\"92\" y1=\"94\" x2=\"148\" y2=\"94\"/><ellipse cx=\"120\" cy=\"78\" rx=\"34\" ry=\"9\"/><line x1=\"92\" y1=\"112\" x2=\"130\" y2=\"112\"/></g><text x=\"196\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">必ず〜</text></svg>"
+  },
+  "etymology": "stipulate(条件として定める:ラテン語 stipulari=約束を取りつける)+ -ion → 約束に書きこまれた条件 → (契約・遺言・法律の)規定・条件",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a condition that must be met as part of an agreement."
+    }
+  ],
+  "cautions": [
+    "動詞 stipulate that S (should) 原形 / stipulate A=〜と規定する:要求・命令の that 節なので should または原形",
+    "on the stipulation that 節=〜という条件で(on condition that の言いかえ)",
+    "condition=条件(一般語)/stipulation=契約・法律で明文化した条件(かたい)",
+    "caveat=話し手がつける「ただし気をつけて」/stipulation=相手が守るべきと定めた条件"
+  ],
+  "patterns": [
+    {
+      "form": "a stipulation that 節",
+      "meaning": "〜という規定"
+    },
+    {
+      "form": "on the stipulation that 節",
+      "meaning": "〜という条件で"
+    },
+    {
+      "form": "stipulate that S (should) 原形",
+      "meaning": "〜と規定する"
+    },
+    {
+      "form": "as stipulated in A",
+      "meaning": "Aに定められているとおり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "遺言",
+      "en": "Her will contained a stipulation that the house must never be sold.",
+      "ja": "彼女の遺言には、その家を決して売ってはならないという規定があった。"
+    },
+    {
+      "source": "original",
+      "label": "条件",
+      "en": "He was given the money on the stipulation that he use it for his studies.",
+      "ja": "彼は勉強に使うという条件でそのお金をもらった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The contract stipulates that payment be made within 30 days.",
+      "ja": "契約は支払いを30日以内に行うことを定めている。"
+    },
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "As stipulated in the law, all workers must have a break.",
+      "ja": "法律に定められているとおり、全労働者は休憩をとらなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The union accepted the offer with one stipulation.",
+      "ja": "組合は一つ条件をつけてその申し出を受け入れた。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "There is no stipulation about the length of the essay.",
+      "ja": "作文の長さについては何の規定もない。"
+    }
+  ],
+  "check_points": [
+    "stipulate that の後ろの動詞の形(原形)がわかるか",
+    "on the stipulation that を on condition that と言いかえられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "stipulate that S 原形(仮定法現在)の語法問題、契約の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5854
+    }
+  ]
+}

@@ -2648,7 +2648,7 @@
     },
     {
       "title": "使い分け:動機・衝動",
-      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim) ／ impetus=うしろから押して物事全体を前へ進める勢い(give impetus to A) ／ momentum=いったん転がり出したものが止まらずに増していく勢い(gain/lose momentum。impetus=動き出させる一押し)",
+      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim) ／ impetus=うしろから押して物事全体を前へ進める勢い(give impetus to A) ／ momentum=いったん転がり出したものが止まらずに増していく勢い(gain/lose momentum。impetus=動き出させる一押し) ／ deterrent=こわさを見せて足を止めさせる抑止力(incentive の逆。a deterrent to A)",
       "words": [
         "motive",
         "incentive",
@@ -2657,7 +2657,8 @@
         "inducement",
         "whim",
         "impetus",
-        "momentum"
+        "momentum",
+        "deterrent"
       ]
     },
     {
@@ -6820,6 +6821,25 @@
       ]
     },
     {
+      "title": "使い分け:条件・但し書き・免除",
+      "note": "stipulation=契約書に「必ずこうすること」と書きこんだ条件(stipulate that S 原形) ／ caveat=話のあとに「ただし気をつけて」とつける但し書き(with the caveat that) ／ waiver=当てはまるはずの権利・料金を自分や当局があえて手放す放棄・免除(waive a fee) ／ exemption=みんなにかかるルールの囲いから外へ取り出す免除(be exempt from A)",
+      "words": [
+        "stipulation",
+        "caveat",
+        "waiver",
+        "exemption"
+      ]
+    },
+    {
+      "title": "使い分け:層・段",
+      "note": "layer=平らなものが横に重なる一枚(何にでも使う一般語。the ozone layer) ／ stratum=地面を切ると見える一段の地層・社会の階層(かたい。複数 strata) ／ tier=ひな壇のように上下に並んだ段・ランク(a two-tier system/top-tier)",
+      "words": [
+        "layer",
+        "stratum",
+        "tier"
+      ]
+    },
+    {
       "title": "使い分け:誓う",
       "note": "promise=(ふつうに)約束する ／ pledge=人前でかたい約束を差し出す ／ vow=胸に手を当て、心に(神に)かたく誓う ／ swear=「本当だ」と神にかけて言い切る(ののしる も) ／ oath=神や法の前での正式な宣誓(名詞:take an oath)",
       "words": [
@@ -8487,7 +8507,7 @@
     },
     {
       "title": "使い分け:お話・たとえ(物語と言いかた)",
-      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ",
+      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ ／ overtone=表の音の上にかすかに響く、わりと聞きとれる含み(political overtones) ／ undertone=表の言葉の下をひそかに流れる気分(an undertone of anger/in an undertone=小声で)",
       "words": [
         "anecdote",
         "fable",
@@ -8504,7 +8524,9 @@
         "rumor",
         "hearsay",
         "sarcasm",
-        "pun"
+        "pun",
+        "overtone",
+        "undertone"
       ]
     },
     {

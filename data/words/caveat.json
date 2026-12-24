@@ -1,0 +1,94 @@
+{
+  "word": "caveat",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkæviæt/",
+  "core_image": {
+    "text": "話のあとに「ただし気をつけて」と手をあげる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"72\" y1=\"72\" x2=\"96\" y2=\"40\"/><rect x=\"140\" y=\"40\" width=\"56\" height=\"50\"/><line x1=\"168\" y1=\"50\" x2=\"168\" y2=\"72\"/><circle cx=\"168\" cy=\"81\" r=\"2\"/></g><text x=\"168\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ただし</text></svg>"
+  },
+  "etymology": "ラテン語 caveat(彼に用心させよ:cavere=用心する)→ 「気をつけよ」という一言 → ①(話につける)但し書き・注意 ②警告(caveat emptor=買い手は用心せよ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a warning that something is true only under certain conditions; a limitation added to a statement."
+    }
+  ],
+  "cautions": [
+    "with one caveat / with the caveat that 節=「ただし〜という条件つきで」:言ったことに制限を加える",
+    "warning=危険を知らせる警告全般/caveat=主張や推薦のあとにつける「ただし書き」",
+    "長文で「筆者は賛成だが caveat(留保)をつけている」という読み取りが問われる",
+    "stipulation=契約などで「必ず〜すること」と定めた条件(相手への要求)/caveat=話し手がつける注意"
+  ],
+  "patterns": [
+    {
+      "form": "with one caveat",
+      "meaning": "一つだけ注意点をつけて"
+    },
+    {
+      "form": "with the caveat that 節",
+      "meaning": "〜という但し書きをつけて"
+    },
+    {
+      "form": "add a caveat",
+      "meaning": "但し書きを加える"
+    },
+    {
+      "form": "an important caveat",
+      "meaning": "大事な注意点"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "推薦",
+      "en": "I recommend this book, with one caveat: it is very long.",
+      "ja": "この本はおすすめだ。ただ一つ注意点があって、とても長い。"
+    },
+    {
+      "source": "original",
+      "label": "that 節",
+      "en": "The plan was approved, with the caveat that costs must not rise.",
+      "ja": "計画は、費用を増やしてはならないという但し書きつきで承認された。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The researchers added a caveat about the small size of the sample.",
+      "ja": "研究者たちは標本数の少なさについて但し書きを加えた。"
+    },
+    {
+      "source": "original",
+      "label": "長文",
+      "en": "The author supports the idea, but with several caveats.",
+      "ja": "筆者はその考えを支持しているが、いくつかの留保をつけている。"
+    },
+    {
+      "source": "original",
+      "label": "警告",
+      "en": "An important caveat is that the drug has not been tested on children.",
+      "ja": "重要な注意点は、その薬が子どもでは試されていないことだ。"
+    },
+    {
+      "source": "original",
+      "label": "買い物",
+      "en": "\"Caveat emptor\" means that buyers must check goods themselves.",
+      "ja": "「買い手は用心せよ」とは、買う人が自分で品物を確かめなければならないということだ。"
+    }
+  ],
+  "check_points": [
+    "with the caveat that の意味がわかるか",
+    "warning とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論で「条件つきの賛成」を読み取る問題に関わる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5853
+    }
+  ]
+}

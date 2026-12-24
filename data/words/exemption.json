@@ -1,0 +1,98 @@
+{
+  "word": "exemption",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪɡˈzempʃən/",
+  "core_image": {
+    "text": "みんなにかかるルールの囲いから、外へ取り出される",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"30\" width=\"110\" height=\"110\"/><circle cx=\"55\" cy=\"52\" r=\"10\"/><line x1=\"55\" y1=\"62\" x2=\"55\" y2=\"106\"/><line x1=\"55\" y1=\"106\" x2=\"45\" y2=\"140\"/><line x1=\"55\" y1=\"106\" x2=\"65\" y2=\"140\"/><line x1=\"75\" y1=\"84\" x2=\"165\" y2=\"84\"/><polyline points=\"158,80.2 165,84 158,87.8\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/></g><text x=\"75\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ルール</text></svg>"
+  },
+  "etymology": "ex(外へ)+ emere(取る)→ 取り出す(exempt)→ 取り出された扱い → (義務・税・規則の)免除",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "permission not to do something or pay something that others must do or pay."
+    }
+  ],
+  "cautions": [
+    "exempt A from B=AをBから免除する/be exempt from B=Bを免除されている(形容詞):from を選ばせる問題が出る",
+    "tax exemption(免税)・exemption from military service(兵役免除)",
+    "exception=例外(ふつうと違うもの)/exemption=義務・税などを免れる扱い",
+    "waiver=当てはまるはずの権利や料金をあえて手放す・見送ること/exemption=はじめから対象の外に置くこと"
+  ],
+  "patterns": [
+    {
+      "form": "exemption from A",
+      "meaning": "Aの免除"
+    },
+    {
+      "form": "tax exemption",
+      "meaning": "免税"
+    },
+    {
+      "form": "be exempt from A",
+      "meaning": "Aを免除されている"
+    },
+    {
+      "form": "exempt A from B",
+      "meaning": "AをBから免除する"
+    },
+    {
+      "form": "grant / claim an exemption",
+      "meaning": "免除を認める・求める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "税",
+      "en": "Charities often receive tax exemptions.",
+      "ja": "慈善団体はしばしば免税を受ける。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "He got an exemption from military service because of his health.",
+      "ja": "彼は健康上の理由で兵役を免除された。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Food is exempt from this tax.",
+      "ja": "食品はこの税を免除されている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The new rule exempts small businesses from the fee.",
+      "ja": "新しい規則は小規模事業者をその料金から免除する。"
+    },
+    {
+      "source": "original",
+      "label": "申請",
+      "en": "You can claim an exemption if you earn less than a certain amount.",
+      "ja": "収入が一定額より少なければ免除を申請できる。"
+    },
+    {
+      "source": "original",
+      "label": "公平",
+      "en": "Some people think the exemption is unfair to other workers.",
+      "ja": "その免除はほかの労働者に不公平だと考える人もいる。"
+    }
+  ],
+  "check_points": [
+    "exempt A from B の前置詞を言えるか",
+    "exception とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be exempt from の語法、税・制度の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5856
+    }
+  ]
+}
