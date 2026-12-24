@@ -1,0 +1,107 @@
+{
+  "word": "bid",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/bɪd/",
+  "core_image": {
+    "text": "ほしい物に向かって「この値で」と名乗り出る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"62\" y1=\"72\" x2=\"84\" y2=\"46\"/><line x1=\"90\" y1=\"100\" x2=\"140\" y2=\"100\"/><polyline points=\"133,96.2 140,100 133,103.8\"/><rect x=\"150\" y=\"96\" width=\"50\" height=\"44\"/><line x1=\"165\" y1=\"80\" x2=\"185\" y2=\"90\"/><line x1=\"175\" y1=\"85\" x2=\"170\" y2=\"95\"/></g><text x=\"190\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この値で!</text></svg>"
+  },
+  "etymology": "古英語 biddan(頼む)と beodan(差し出す・告げる)が混ざった語 → 差し出す・名乗り出る → ①(競売で)値をつける ②入札する ③(名)値・入札・(手に入れようとする)試み ④(文)告げる(bid farewell)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to offer a price for something, especially at an auction; to try to win a contract; (formal) to say a greeting."
+    },
+    {
+      "pos": "名詞",
+      "text": "an offer of a price; an attempt to achieve or win something."
+    }
+  ],
+  "cautions": [
+    "名詞 a bid to do(〜しようとする試み)が長文で最頻出:in a bid to do=〜しようとして(attempt の言いかえ)",
+    "活用:値をつける意味は bid-bid-bid、「告げる」の古い意味は bade-bidden",
+    "bid A for B=Bに A(金額)の値をつける/bid for A=Aを手に入れようと名乗り出る(入札する)",
+    "attempt=やってみること(広い)/bid=何かを勝ち取ろうと名乗りをあげる試み(五輪招致・選挙・買収など)"
+  ],
+  "patterns": [
+    {
+      "form": "bid A for B",
+      "meaning": "BにA(金額)の値をつける"
+    },
+    {
+      "form": "bid for A",
+      "meaning": "Aに入札する・Aを得ようとする"
+    },
+    {
+      "form": "in a bid to do",
+      "meaning": "〜しようとして"
+    },
+    {
+      "form": "make a bid for A",
+      "meaning": "Aを得ようと試みる・Aに値をつける"
+    },
+    {
+      "form": "a bid to host A",
+      "meaning": "Aの招致"
+    },
+    {
+      "form": "bid A farewell",
+      "meaning": "Aに別れを告げる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "競売",
+      "en": "A collector bid $5,000 for the old painting.",
+      "ja": "ある収集家がその古い絵に5000ドルの値をつけた。"
+    },
+    {
+      "source": "original",
+      "label": "入札",
+      "en": "Three companies are bidding for the contract to build the bridge.",
+      "ja": "3社が橋の建設契約に入札している。"
+    },
+    {
+      "source": "original",
+      "label": "試み",
+      "en": "The city made a bid to host the Olympic Games.",
+      "ja": "その都市はオリンピック招致に名乗りをあげた。"
+    },
+    {
+      "source": "original",
+      "label": "in a bid to",
+      "en": "The government cut taxes in a bid to boost the economy.",
+      "ja": "政府は景気を押し上げようとして減税した。"
+    },
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "Her bid for re-election ended in failure.",
+      "ja": "彼女の再選への挑戦は失敗に終わった。"
+    },
+    {
+      "source": "original",
+      "label": "告げる",
+      "en": "He bade farewell to his hometown and left for Tokyo.",
+      "ja": "彼は故郷に別れを告げて東京へ旅立った。"
+    }
+  ],
+  "check_points": [
+    "in a bid to do の意味(〜しようとして)を言えるか",
+    "bid A for B の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "in a bid to do=in an attempt to do の言いかえ、ニュース英文の「招致・入札・挑戦」で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5838
+    }
+  ]
+}

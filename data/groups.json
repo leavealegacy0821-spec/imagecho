@@ -1006,7 +1006,7 @@
     },
     {
       "title": "使い分け:試みる・努力する",
-      "note": "try=やってみる ／ attempt=(成功するかわからず)試みる ／ strive=懸命に努める ／ endeavor=(堅)まじめに努める ／ venture=危険を冒して思い切ってする ／ struggle=押し返す力ともがきながら闘う(struggle to do=必死に〜しようとする) ／ toil=重荷を背に来る日も長くつらく骨を折る ／ slog=ぬかるみを進むように遅々として重く続ける(slog through)",
+      "note": "try=やってみる ／ attempt=(成功するかわからず)試みる ／ strive=懸命に努める ／ endeavor=(堅)まじめに努める ／ venture=危険を冒して思い切ってする ／ struggle=押し返す力ともがきながら闘う(struggle to do=必死に〜しようとする) ／ toil=重荷を背に来る日も長くつらく骨を折る ／ slog=ぬかるみを進むように遅々として重く続ける(slog through) ／ bid=何かを勝ち取ろうと名乗りをあげる試み(in a bid to do=〜しようとして)",
       "words": [
         "try",
         "attempt",
@@ -1016,7 +1016,8 @@
         "venture",
         "struggle",
         "toil",
-        "slog"
+        "slog",
+        "bid"
       ]
     },
     {
@@ -4101,7 +4102,7 @@
     },
     {
       "title": "使い分け:移る・移り住む",
-      "note": "move=動く・引っ越す(広い) ／ shift=位置をずらす ／ migrate=群れで遠くへ移り住む(渡り鳥・移住) ／ commute=毎日通う ／ settle=住みついて落ち着く ／ emigrate=自分の国から外へ出ていって住む(e-=外へ) ／ immigrate=よその国からこの国へ入ってきて住む(im-=中へ) ／ relocate=拠点ごと別の場所へ置き直す(会社・工場・家族の移転) ／ resettle=家を失った人を新しい土地にもう一度住みつかせる(難民) ／ repatriate=外国にいる人・お金・文化財を祖国へ連れ戻す",
+      "note": "move=動く・引っ越す(広い) ／ shift=位置をずらす ／ migrate=群れで遠くへ移り住む(渡り鳥・移住) ／ commute=毎日通う ／ settle=住みついて落ち着く ／ emigrate=自分の国から外へ出ていって住む(e-=外へ) ／ immigrate=よその国からこの国へ入ってきて住む(im-=中へ) ／ relocate=拠点ごと別の場所へ置き直す(会社・工場・家族の移転) ／ resettle=家を失った人を新しい土地にもう一度住みつかせる(難民) ／ repatriate=外国にいる人・お金・文化財を祖国へ連れ戻す ／ colonize=よその土地に入りこんで支配する・(生物が)住みついて広がる ／ naturalize=法的にその国の一員になる(帰化)・動植物がその土地に根づく",
       "words": [
         "move",
         "shift",
@@ -4112,7 +4113,9 @@
         "immigrate",
         "relocate",
         "resettle",
-        "repatriate"
+        "repatriate",
+        "colonize",
+        "naturalize"
       ]
     },
     {
@@ -4193,7 +4196,7 @@
     },
     {
       "title": "使い分け:病気・症状",
-      "note": "health=体と心がまるごと無事な状態 ／ illness=調子が悪く病気でいる状態・期間 ／ disease=名前・原因のある特定の病気 ／ symptom=病気といっしょに表に出るしるし ／ fever=体が燃えるように熱い ／ ache=じわじわ続くにぶい痛み ／ pain=痛み(広い) ／ injury=事故などで体を痛めたけが(be injured) ／ ailment=体のどこかが長く・軽く具合が悪い(軽い不調・持病) ／ malady=体や社会に巣くうたちの悪い病(文語・社会の病の比喩) ／ inflame=中に火をつけて燃え上がらせる(炎症・対立をあおる) ／ numb=感覚のスイッチが切れて何も感じない ／ sore=こすれてひりひり痛む(ache は中からうずく) ／ syndrome=いくつもの症状がいっしょに走ってそろって出る(symptom はその1つ1つ) ／ disorder=きちんとした並び・働きがくずれた状態(心身の障害・混乱。disease は原因のある病気) ／ itch=肌がむずむずしてかきたくなる(かく動作は scratch) ／ blister=こすれ・やけどで皮の下に水がたまったふくらみ ／ dizzy=頭がぐるぐる回ってふらつく(気を失う手前) ／ nausea=胃がむかむかして吐きそうな気分 ／ insomnia=夜になっても目がさえて眠れない状態が続く ／ allergy=ふつうの物にまで体が過剰に反応する(allergy to A) ／ tumor=細胞が勝手に増えてふくらんだかたまり(良性・悪性) ／ sneeze=鼻がむずむずして息が飛び出す「くしゃみ」(cough はのどの「せき」)",
+      "note": "health=体と心がまるごと無事な状態 ／ illness=調子が悪く病気でいる状態・期間 ／ disease=名前・原因のある特定の病気 ／ symptom=病気といっしょに表に出るしるし ／ fever=体が燃えるように熱い ／ ache=じわじわ続くにぶい痛み ／ pain=痛み(広い) ／ injury=事故などで体を痛めたけが(be injured) ／ ailment=体のどこかが長く・軽く具合が悪い(軽い不調・持病) ／ malady=体や社会に巣くうたちの悪い病(文語・社会の病の比喩) ／ inflame=中に火をつけて燃え上がらせる(炎症・対立をあおる) ／ numb=感覚のスイッチが切れて何も感じない ／ sore=こすれてひりひり痛む(ache は中からうずく) ／ syndrome=いくつもの症状がいっしょに走ってそろって出る(symptom はその1つ1つ) ／ disorder=きちんとした並び・働きがくずれた状態(心身の障害・混乱。disease は原因のある病気) ／ itch=肌がむずむずしてかきたくなる(かく動作は scratch) ／ blister=こすれ・やけどで皮の下に水がたまったふくらみ ／ dizzy=頭がぐるぐる回ってふらつく(気を失う手前) ／ nausea=胃がむかむかして吐きそうな気分 ／ insomnia=夜になっても目がさえて眠れない状態が続く ／ allergy=ふつうの物にまで体が過剰に反応する(allergy to A) ／ tumor=細胞が勝手に増えてふくらんだかたまり(良性・悪性) ／ sneeze=鼻がむずむずして息が飛び出す「くしゃみ」(cough はのどの「せき」) ／ queasy=胃が少しむかついて落ちつかない(気がとがめるの比喩も) ／ nauseous=船酔いのように胃がひっくり返りそうな吐き気 ／ feverish=熱っぽい・熱にうかされたように大あわての",
       "words": [
         "health",
         "illness",
@@ -4217,7 +4220,10 @@
         "insomnia",
         "allergy",
         "tumor",
-        "sneeze"
+        "sneeze",
+        "queasy",
+        "nauseous",
+        "feverish"
       ]
     },
     {
@@ -4568,7 +4574,7 @@
     },
     {
       "title": "使い分け:人当たり・敵意",
-      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い) ／ distant=心にすき間があいてよそよそしい",
+      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い) ／ distant=心にすき間があいてよそよそしい ／ combative=言われたら言い返す、戦いを受けて立つ構え(闘志のよい意味も) ／ bellicose=国・指導者が戦争へ進みたがる好戦的な気質・発言",
       "words": [
         "amiable",
         "cordial",
@@ -4585,7 +4591,9 @@
         "gruff",
         "hospitable",
         "convivial",
-        "distant"
+        "distant",
+        "combative",
+        "bellicose"
       ]
     },
     {
@@ -6184,7 +6192,7 @@
     },
     {
       "title": "使い分け:有頂天・しょんぼり(気分の形容詞)",
-      "note": "melancholy=理由もなく灰色の雲がしみじみかかる物悲しさ(名詞・形容詞) ／ nostalgic=過ぎた良い時代を遠くから温かくなつかしむ(homesick=家に帰りたい) ／ wistful=戻らない・手に入らないものを切なく見つめる未練 ／ despondent=望みを手放して肩を落とす(もうだめだ) ／ dejected=下へ投げ落とされたようにしょげる(見た目に出る) ／ forlorn=みんな去ってひとりぽつんと取り残されたわびしさ(a forlorn hope=はかない望み) ／ elated=うれしい結果に胸がぐんと持ち上がる意気揚々 ／ jubilant=勝利を祝って歓声をあげ、喜びを外に表す ／ ecstatic=うれしさで自分の外へ飛び出し我を忘れる(いちばん強い) ／ exuberant=元気・喜びが草木のようにあふれ出しておさえられない ／ jovial=人を迎えてにこにこ陽気(人柄) ／ merry=笑い声がひびく楽しいにぎわい(場面・集団) ／ gleeful=おもしろがって大喜び、人の失敗にほくそえむことも ／ triumphant=勝ってこぶしを突き上げ胸を張る ／ glum=がっかりして口をへの字にだまりこむ ／ crestfallen=得意で立っていたとさかが、期待外れでしゅんと垂れる(look crestfallen) ／ euphoric=体ごと浮くほどの一時的な最高の気分(名詞 euphoria) ／ ebullient=元気が泡のようにぶくぶくわき出る性格・話しぶり ／ blithe=足元も気にせずのんき、今は「無頓着な」の悪い意味が多い ／ jocular=冗談をとばしておどける口調(jovial=にこにこ陽気な人柄) ／ mournful=死・別れを悼むように沈んだ音・目 ／ woeful=嘆きたくなるほどお粗末な(woefully inadequate) ／ doleful=まゆも口元も下がったしょんぼり顔・声 ／ plaintive=助けを求めて訴えるような哀れっぽい声・音 ／ disconsolate=どんななぐさめも届かず沈みこむ",
+      "note": "melancholy=理由もなく灰色の雲がしみじみかかる物悲しさ(名詞・形容詞) ／ nostalgic=過ぎた良い時代を遠くから温かくなつかしむ(homesick=家に帰りたい) ／ wistful=戻らない・手に入らないものを切なく見つめる未練 ／ despondent=望みを手放して肩を落とす(もうだめだ) ／ dejected=下へ投げ落とされたようにしょげる(見た目に出る) ／ forlorn=みんな去ってひとりぽつんと取り残されたわびしさ(a forlorn hope=はかない望み) ／ elated=うれしい結果に胸がぐんと持ち上がる意気揚々 ／ jubilant=勝利を祝って歓声をあげ、喜びを外に表す ／ ecstatic=うれしさで自分の外へ飛び出し我を忘れる(いちばん強い) ／ exuberant=元気・喜びが草木のようにあふれ出しておさえられない ／ jovial=人を迎えてにこにこ陽気(人柄) ／ merry=笑い声がひびく楽しいにぎわい(場面・集団) ／ gleeful=おもしろがって大喜び、人の失敗にほくそえむことも ／ triumphant=勝ってこぶしを突き上げ胸を張る ／ glum=がっかりして口をへの字にだまりこむ ／ crestfallen=得意で立っていたとさかが、期待外れでしゅんと垂れる(look crestfallen) ／ euphoric=体ごと浮くほどの一時的な最高の気分(名詞 euphoria) ／ ebullient=元気が泡のようにぶくぶくわき出る性格・話しぶり ／ blithe=足元も気にせずのんき、今は「無頓着な」の悪い意味が多い ／ jocular=冗談をとばしておどける口調(jovial=にこにこ陽気な人柄) ／ mournful=死・別れを悼むように沈んだ音・目 ／ woeful=嘆きたくなるほどお粗末な(woefully inadequate) ／ doleful=まゆも口元も下がったしょんぼり顔・声 ／ plaintive=助けを求めて訴えるような哀れっぽい声・音 ／ disconsolate=どんななぐさめも届かず沈みこむ ／ giddy=うれしすぎて頭がふわっと浮き、地に足がつかない(めまいの意味も)",
       "words": [
         "melancholy",
         "nostalgic",
@@ -6210,7 +6218,8 @@
         "woeful",
         "doleful",
         "plaintive",
-        "disconsolate"
+        "disconsolate",
+        "giddy"
       ]
     },
     {
@@ -8130,9 +8139,10 @@
         "enmity",
         "antagonism",
         "resentful",
-        "vindictive"
+        "vindictive",
+        "acrimonious"
       ],
-      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A) ／ spite=相手を困らせたくて放つ小さな意地悪(out of spite／in spite of=にもかかわらず) ／ rancor=時間がたって腐ったように胸の中ですえた、深く苦い恨み(without rancor) ／ enmity=友好(amity)の反対:互いを敵とする長い反目の関係(enmity between A and B) ／ antagonism=向かい合って押し合う、意見・利害の対立(antagonize=敵に回す) ／ resentful=された事をかみしめて腹を立てている(恨みを抱えた状態) ／ vindictive=やられた分を必ずやり返そうとする(恨みが仕返しへ向かう)"
+      "note": "hostility=相手を敵と見てこぶしを向ける、表に出た敵意(複数形=戦闘) ／ animosity=心の奥にくすぶる根深い反感(animosity between A and B) ／ grudge=された事を胸にしまって長く抱えこむ恨み(bear a grudge against A) ／ malice=わざと人を傷つけようとするかくれた悪意(bear A no malice) ／ resent=された事をかみしめて腹を立てる(動詞。resent doing) ／ resentment=不公平に扱われたと感じて腹の底でくすぶる憤り(resent の名詞・resentment against A) ／ spite=相手を困らせたくて放つ小さな意地悪(out of spite／in spite of=にもかかわらず) ／ rancor=時間がたって腐ったように胸の中ですえた、深く苦い恨み(without rancor) ／ enmity=友好(amity)の反対:互いを敵とする長い反目の関係(enmity between A and B) ／ antagonism=向かい合って押し合う、意見・利害の対立(antagonize=敵に回す) ／ resentful=された事をかみしめて腹を立てている(恨みを抱えた状態) ／ vindictive=やられた分を必ずやり返そうとする(恨みが仕返しへ向かう) ／ acrimonious=とがった言葉で互いを傷つけ合うとげとげしい争い・別れ(議論・離婚を修飾)"
     },
     {
       "title": "使い分け:敵・相手",
