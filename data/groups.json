@@ -1044,7 +1044,7 @@
     },
     {
       "title": "使い分け:やめる・終える",
-      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ ／ culminate=積み上がって最後に頂上にたどり着く(culminate in A) ／ cancel=予定の上に×を引いてなかったことにする(予約・注文も。延期は postpone)",
+      "note": "stop=動きを止める ／ cease=(堅)ある状態が終わる ／ quit=すっぱりやめる ／ end=終わりにする ／ conclude=締めくくる ／ abolish=制度をなくす ／ finish=最後まで行きついて終える(finish doing) ／ complete=欠けなく満たして完成させる ／ terminate=境目で正式に打ち切る ／ halt=号令でぴたっと止まる(come to a halt) ／ pause=またすぐ続けるつもりで一瞬止まる ／ discontinue=続いてきた提供・生産を打ち切る ／ shelve=棚に置いて保留(あとで再開もある) ／ adjourn=始まった会議をいったん閉じて後日へ ／ culminate=積み上がって最後に頂上にたどり着く(culminate in A) ／ cancel=予定の上に×を引いてなかったことにする(予約・注文も。延期は postpone) ／ desist=言われて行為から身を引いてやめる(堅・desist from doing)",
       "words": [
         "stop",
         "cease",
@@ -1061,7 +1061,8 @@
         "shelve",
         "adjourn",
         "culminate",
-        "cancel"
+        "cancel",
+        "desist"
       ]
     },
     {
@@ -1843,7 +1844,7 @@
     },
     {
       "title": "使い分け:育てる",
-      "note": "raise=(子を)育てる ／ rear=(堅)養い育てる ／ breed=(動物を)繁殖させる ／ foster=(里親として)育成・促進する ／ nurture=栄養を与えて大切に育む ／ cultivate=耕して育てる・養う ／ train=訓練する ／ nourish=栄養をしみこませて中から育てる(体・土・心) ／ incubate=卵の上にじっと座って温め、中で育つのを待つ(潜伏期間=incubation period)",
+      "note": "raise=(子を)育てる ／ rear=(堅)養い育てる ／ breed=(動物を)繁殖させる ／ foster=(里親として)育成・促進する ／ nurture=栄養を与えて大切に育む ／ cultivate=耕して育てる・養う ／ train=訓練する ／ nourish=栄養をしみこませて中から育てる(体・土・心) ／ incubate=卵の上にじっと座って温め、中で育つのを待つ(潜伏期間=incubation period) ／ groom=毛並みをととのえ、特定の役目に向けて仕込む(groom A for B) ／ wean=たよっていたものから少しずつ引きはなす(wean A off B)",
       "words": [
         "raise",
         "rear",
@@ -1853,7 +1854,9 @@
         "cultivate",
         "train",
         "nourish",
-        "incubate"
+        "incubate",
+        "groom",
+        "wean"
       ]
     },
     {
@@ -3263,12 +3266,13 @@
     },
     {
       "title": "使い分け:いじる・手を出す",
-      "note": "tamper=さわってはいけない物をこっそりいじって狂わせる(tamper with・悪意) ／ tinker=うまく動くよう、あちこち少しずついじる(悪意なし) ／ dabble=本気でなく、ちょっとだけ手を出してみる(dabble in) ／ meddle=他人のことに首を突っこむ(おせっかい)",
+      "note": "tamper=さわってはいけない物をこっそりいじって狂わせる(tamper with・悪意) ／ tinker=うまく動くよう、あちこち少しずついじる(悪意なし) ／ dabble=本気でなく、ちょっとだけ手を出してみる(dabble in) ／ meddle=他人のことに首を突っこむ(おせっかい) ／ fiddle=落ち着かない指で意味なくちょこちょこいじる(fiddle with)",
       "words": [
         "tamper",
         "tinker",
         "dabble",
-        "meddle"
+        "meddle",
+        "fiddle"
       ]
     },
     {
@@ -4971,7 +4975,7 @@
     },
     {
       "title": "使い分け:抱く・握る",
-      "note": "hold=持つ ／ hug=両腕でぎゅっと親しみをこめて抱く ／ embrace=(堅く)抱きしめる・受け入れる ／ clasp=しっかり握り合わせる・留める ／ clutch=放すまいと必死にしがみつく ／ grip=強く握りしめる ／ clench=こぶし・歯をぎゅっとかたく閉じる(怒り・がまん) ／ cuddle=やさしく長く腕で包んでぬくもりを寄せる(hug はぎゅっと) ／ nestle=巣にこもるように自分が心地よく身をうずめる(村が谷に抱かれてある) ／ cradle=揺りかごのように下からそっと包んで支える(the cradle of civilization)",
+      "note": "hold=持つ ／ hug=両腕でぎゅっと親しみをこめて抱く ／ embrace=(堅く)抱きしめる・受け入れる ／ clasp=しっかり握り合わせる・留める ／ clutch=放すまいと必死にしがみつく ／ grip=強く握りしめる ／ clench=こぶし・歯をぎゅっとかたく閉じる(怒り・がまん) ／ cuddle=やさしく長く腕で包んでぬくもりを寄せる(hug はぎゅっと) ／ nestle=巣にこもるように自分が心地よく身をうずめる(村が谷に抱かれてある) ／ cradle=揺りかごのように下からそっと包んで支える(the cradle of civilization) ／ snuggle=自分があたたかい所へ体をまるめてもぐりこむ(snuggle up to)",
       "words": [
         "hold",
         "hug",
@@ -4982,7 +4986,8 @@
         "clench",
         "cuddle",
         "nestle",
-        "cradle"
+        "cradle",
+        "snuggle"
       ]
     },
     {
@@ -5009,7 +5014,7 @@
     },
     {
       "title": "使い分け:食べる・飲む",
-      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも) ／ imbibe=体や心の中へ吸いこむ(酒を飲む・考えを吸収する、硬い語) ／ swig=びんから口へぐいっとあおる ／ chomp=大口で音を立ててむしゃむしゃかむ ／ masticate=消化のために歯ですりつぶす(chew の学術語) ／ suck=口をすぼめて中へ吸いこむ(ストロー・飴) ／ crunch=かたい物をバリッと音を立ててかみくだく",
+      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも) ／ imbibe=体や心の中へ吸いこむ(酒を飲む・考えを吸収する、硬い語) ／ swig=びんから口へぐいっとあおる ／ chomp=大口で音を立ててむしゃむしゃかむ ／ masticate=消化のために歯ですりつぶす(chew の学術語) ／ suck=口をすぼめて中へ吸いこむ(ストロー・飴) ／ crunch=かたい物をバリッと音を立ててかみくだく ／ dine=席について正式な食事をとる(dine out=外食)",
       "words": [
         "eat",
         "bite",
@@ -5037,7 +5042,8 @@
         "chomp",
         "masticate",
         "suck",
-        "crunch"
+        "crunch",
+        "dine"
       ]
     },
     {
@@ -7071,7 +7077,7 @@
     },
     {
       "title": "使い分け:息・汗・せき",
-      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする ／ strangle=外から首をぎゅっとしめて止める(比ゆ:経済・成長をしめつける) ／ throttle=のどをしぼるように流れる量を細くする(at full throttle=全力で) ／ suffocate=空気がなくて息ができない(feel suffocated=息苦しい) ／ asphyxiate=酸素が届かず窒息する(suffocate のかたい医学的な語) ／ gargle=上を向いてのどの奥で水をガラガラ鳴らす(うがい) ／ sniffle=鼻水で何度もすすり上げる(sniff=においをかぐ と別)",
+      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする ／ strangle=外から首をぎゅっとしめて止める(比ゆ:経済・成長をしめつける) ／ throttle=のどをしぼるように流れる量を細くする(at full throttle=全力で) ／ suffocate=空気がなくて息ができない(feel suffocated=息苦しい) ／ asphyxiate=酸素が届かず窒息する(suffocate のかたい医学的な語) ／ gargle=上を向いてのどの奥で水をガラガラ鳴らす(うがい) ／ sniffle=鼻水で何度もすすり上げる(sniff=においをかぐ と別) ／ spit=口の中のものをぺっと吐き出す(spat) ／ drool=思わずよだれがたれる(drool over=欲しがる) ／ hiccup=ヒックと急に止まる(比ゆ:小さな支障) ／ belch=中にたまったガス・煙をぐっと吐き出す(げっぷ・煙を吐く)",
       "words": [
         "breath",
         "breathe",
@@ -7086,7 +7092,11 @@
         "suffocate",
         "asphyxiate",
         "gargle",
-        "sniffle"
+        "sniffle",
+        "spit",
+        "drool",
+        "hiccup",
+        "belch"
       ]
     },
     {
