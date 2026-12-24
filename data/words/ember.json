@@ -1,0 +1,98 @@
+{
+  "word": "ember",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈembə/",
+  "core_image": {
+    "text": "炎が消えたあとも赤く光る、燃えのこり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"70,140 100,118 140,118 170,140\"/><circle cx=\"105\" cy=\"126\" r=\"5\"/><circle cx=\"122\" cy=\"122\" r=\"5\"/><circle cx=\"138\" cy=\"128\" r=\"5\"/><path d=\"M118 112 Q112 98 120 88\"/><path d=\"M132 110 Q138 96 130 84\"/><line x1=\"180\" y1=\"52\" x2=\"145\" y2=\"116\"/><polyline points=\"151.7,111.7 145,116 145,108\"/></g><text x=\"170\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">赤い燃えのこり</text></svg>"
+  },
+  "etymology": "古英語 æmerge(燃えさし)→ 炎が消えても中でまだ赤く光る火 → 残り火・燃えさし → (比喩)消えかけてもくすぶる感情・記憶",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small piece of wood or coal that is still hot and glowing after a fire has stopped burning."
+    },
+    {
+      "pos": "名詞",
+      "text": "(literary) a feeling or memory that is fading but still exists."
+    }
+  ],
+  "cautions": [
+    "ember=まだ赤く熱い燃えさし/cinder=燃えて黒くなった燃えがら/ash=燃えつきた灰",
+    "ふつう複数形 embers で「残り火」",
+    "the dying embers of A=Aの消えかけた名残(比喩)",
+    "smolder(くすぶる)とセットで出やすい"
+  ],
+  "patterns": [
+    {
+      "form": "glowing embers",
+      "meaning": "赤く光る残り火"
+    },
+    {
+      "form": "the dying embers",
+      "meaning": "消えかけた残り火"
+    },
+    {
+      "form": "the embers of the fire",
+      "meaning": "火の燃えさし"
+    },
+    {
+      "form": "the embers of A",
+      "meaning": "Aの名残(比喩)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "残り火",
+      "en": "We sat around the glowing embers of the campfire.",
+      "ja": "私たちはキャンプファイヤーの赤く光る残り火を囲んで座った。"
+    },
+    {
+      "source": "original",
+      "label": "燃えさし",
+      "en": "Hot embers from the barbecue started a small fire in the grass.",
+      "ja": "バーベキューの熱い燃えさしが草に小さな火事を起こした。"
+    },
+    {
+      "source": "original",
+      "label": "舞い上がる",
+      "en": "The wind carried embers to the roofs of nearby houses.",
+      "ja": "風が燃えさしを近くの家の屋根まで運んだ。"
+    },
+    {
+      "source": "original",
+      "label": "消えかけ",
+      "en": "He stirred the dying embers to keep warm.",
+      "ja": "彼は暖を取るために消えかけた残り火をかき起こした。"
+    },
+    {
+      "source": "original",
+      "label": "名残",
+      "en": "The embers of their old friendship had not completely died.",
+      "ja": "二人の昔の友情の名残は完全には消えていなかった。"
+    },
+    {
+      "source": "original",
+      "label": "くすぶる",
+      "en": "The embers of anger still smoldered in her heart.",
+      "ja": "怒りの火種がまだ彼女の心の中でくすぶっていた。"
+    }
+  ],
+  "check_points": [
+    "cinder・ash とのちがいがわかるか",
+    "比喩の the embers of A の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で火事・キャンプの描写に出る。比喩の「消えかけた感情の名残」も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5768
+    }
+  ]
+}

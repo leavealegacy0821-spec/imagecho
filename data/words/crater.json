@@ -1,0 +1,97 @@
+{
+  "word": "crater",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkreɪtə/",
+  "core_image": {
+    "text": "上から見るとおわん形にくぼんだ大きな穴",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M20 140 L80 70 Q90 62 100 72 Q120 92 140 72 Q150 62 160 70 L220 140\"/><path d=\"M100 72 Q120 80 140 72\"/><line x1=\"170\" y1=\"42\" x2=\"128\" y2=\"74\"/><polyline points=\"135.9,72.8 128,74 131.3,66.7\"/></g><text x=\"185\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">おわん形の穴</text></svg>"
+  },
+  "etymology": "ギリシャ語 krater(酒を混ぜる大きな鉢)→ 鉢のようにくぼんだ穴 → 火口・噴火口 → 隕石や爆弾でできたくぼみ(クレーター)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the round open top of a volcano."
+    },
+    {
+      "pos": "名詞",
+      "text": "a large round hole in the ground made by something hitting it, such as a meteorite or a bomb."
+    }
+  ],
+  "cautions": [
+    "crater=火口や衝突でできたおわん形の大きなくぼみ/hole=穴一般/pit=掘った穴・くぼみ",
+    "月のクレーターも crater",
+    "a bomb crater=爆弾でできた穴",
+    "動詞で「(株価などが)暴落する」(くだけた米語)"
+  ],
+  "patterns": [
+    {
+      "form": "the crater of a volcano",
+      "meaning": "火山の火口"
+    },
+    {
+      "form": "a crater lake",
+      "meaning": "火口湖"
+    },
+    {
+      "form": "a bomb crater",
+      "meaning": "爆弾の穴"
+    },
+    {
+      "form": "craters on the moon",
+      "meaning": "月のクレーター"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "火口",
+      "en": "Smoke was rising from the crater of the volcano.",
+      "ja": "火山の火口から煙が上がっていた。"
+    },
+    {
+      "source": "original",
+      "label": "火口湖",
+      "en": "The crater filled with rainwater and became a lake.",
+      "ja": "その火口には雨水がたまって湖になった。"
+    },
+    {
+      "source": "original",
+      "label": "月",
+      "en": "The surface of the moon is covered with craters.",
+      "ja": "月の表面はクレーターでおおわれている。"
+    },
+    {
+      "source": "original",
+      "label": "隕石",
+      "en": "A huge meteorite left a crater a kilometer wide.",
+      "ja": "巨大な隕石が幅1キロのクレーターを残した。"
+    },
+    {
+      "source": "original",
+      "label": "爆弾",
+      "en": "The explosion left a deep crater in the road.",
+      "ja": "爆発で道路に深い穴があいた。"
+    },
+    {
+      "source": "original",
+      "label": "暴落",
+      "en": "The company's stock cratered after the scandal.",
+      "ja": "その会社の株は不祥事のあと暴落した。"
+    }
+  ],
+  "check_points": [
+    "火口と衝突のくぼみの両方の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で火山・宇宙・恐竜絶滅(隕石衝突)の話に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5773
+    }
+  ]
+}

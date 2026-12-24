@@ -1,0 +1,94 @@
+{
+  "word": "soot",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/sʊt/",
+  "core_image": {
+    "text": "煙がこびりついた、黒い粉のよごれ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"90\" y=\"20\" width=\"40\" height=\"120\"/><path d=\"M110 20 Q95 10 110 2\"/><circle cx=\"100\" cy=\"50\" r=\"2\"/><circle cx=\"118\" cy=\"60\" r=\"2\"/><circle cx=\"105\" cy=\"80\" r=\"2\"/><circle cx=\"122\" cy=\"95\" r=\"2\"/><circle cx=\"100\" cy=\"110\" r=\"2\"/><line x1=\"190\" y1=\"70\" x2=\"135\" y2=\"80\"/><polyline points=\"142.6,82.5 135,80 141.2,75\"/></g><text x=\"180\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">黒い粉</text></svg>"
+  },
+  "etymology": "古英語 sōt(すす)→ 煙の中の炭の粒が壁や煙突にこびりついた黒い粉 → すす・煤煙",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "black powder that is produced when wood, coal, etc. is burned, and that collects in chimneys or on walls."
+    }
+  ],
+  "cautions": [
+    "soot=煙がこびりついた黒い粉/ash=燃えつきたあとの灰/smoke=立ちのぼる煙そのもの",
+    "数えない名詞(a soot としない)",
+    "sooty=すすけた・すすで黒い",
+    "大気汚染の文脈で soot particles(すすの粒子)"
+  ],
+  "patterns": [
+    {
+      "form": "covered in soot",
+      "meaning": "すすだらけで"
+    },
+    {
+      "form": "black with soot",
+      "meaning": "すすで黒くなって"
+    },
+    {
+      "form": "soot particles",
+      "meaning": "すすの粒子"
+    },
+    {
+      "form": "sooty",
+      "meaning": "すすけた"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "すす",
+      "en": "The chimney sweep's face was covered in soot.",
+      "ja": "煙突掃除人の顔はすすだらけだった。"
+    },
+    {
+      "source": "original",
+      "label": "黒くなる",
+      "en": "The kitchen walls were black with soot from the old stove.",
+      "ja": "台所の壁は古いかまどのすすで黒くなっていた。"
+    },
+    {
+      "source": "original",
+      "label": "汚染",
+      "en": "Soot from factories polluted the air of the city.",
+      "ja": "工場からのすすが街の空気を汚した。"
+    },
+    {
+      "source": "original",
+      "label": "健康",
+      "en": "Breathing in soot particles can damage your lungs.",
+      "ja": "すすの粒子を吸いこむと肺を傷めることがある。"
+    },
+    {
+      "source": "original",
+      "label": "すすける",
+      "en": "The firefighter came out with a sooty face.",
+      "ja": "消防士はすすけた顔で出てきた。"
+    },
+    {
+      "source": "original",
+      "label": "掃除",
+      "en": "We had to clean the soot out of the fireplace.",
+      "ja": "暖炉からすすをかき出さなければならなかった。"
+    }
+  ],
+  "check_points": [
+    "ash・smoke とのちがいがわかるか",
+    "数えない名詞として使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で産業革命・大気汚染の話に出る。soot particles(すすの粒子)が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5770
+    }
+  ]
+}

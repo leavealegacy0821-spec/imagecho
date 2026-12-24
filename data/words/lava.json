@@ -1,0 +1,98 @@
+{
+  "word": "lava",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlɑːvə/",
+  "core_image": {
+    "text": "火山からどろどろ流れ出す、とけた岩",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30 140 L90 60 L130 60 L190 140\"/><path d=\"M110 60 Q100 90 115 110 Q125 125 110 140\"/><path d=\"M120 60 Q135 85 125 105\"/><line x1=\"205\" y1=\"80\" x2=\"135\" y2=\"100\"/><polyline points=\"142.8,101.8 135,100 140.7,94.4\"/></g><text x=\"180\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とけた岩</text></svg>"
+  },
+  "etymology": "イタリア語(ナポリ方言)lava(流れ・急流)← ラテン語 lavare(洗う)→ 山を洗うように流れ下るもの → 溶岩(流れる/冷えて固まったもの両方)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "hot liquid rock that comes out of a volcano."
+    },
+    {
+      "pos": "名詞",
+      "text": "this rock after it has cooled and become hard."
+    }
+  ],
+  "cautions": [
+    "magma=地下にあるとけた岩/lava=地上に出てきたもの",
+    "数えない名詞(a lava としない)",
+    "a lava flow=溶岩流",
+    "冷えて固まった溶岩も lava"
+  ],
+  "patterns": [
+    {
+      "form": "a lava flow",
+      "meaning": "溶岩流"
+    },
+    {
+      "form": "molten lava",
+      "meaning": "とけた溶岩"
+    },
+    {
+      "form": "lava pours out of A",
+      "meaning": "Aから溶岩が流れ出る"
+    },
+    {
+      "form": "cooled lava",
+      "meaning": "冷えて固まった溶岩"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "溶岩",
+      "en": "Red-hot lava poured down the side of the mountain.",
+      "ja": "真っ赤な溶岩が山腹を流れ下った。"
+    },
+    {
+      "source": "original",
+      "label": "溶岩流",
+      "en": "The lava flow destroyed several houses.",
+      "ja": "溶岩流が数軒の家を壊した。"
+    },
+    {
+      "source": "original",
+      "label": "magma",
+      "en": "When magma reaches the surface, it is called lava.",
+      "ja": "マグマが地表に達すると溶岩と呼ばれる。"
+    },
+    {
+      "source": "original",
+      "label": "固まる",
+      "en": "The island was formed from cooled lava.",
+      "ja": "その島は冷えて固まった溶岩からできた。"
+    },
+    {
+      "source": "original",
+      "label": "とけた",
+      "en": "Molten lava can reach temperatures of over 1,000 degrees.",
+      "ja": "とけた溶岩は1000度を超えることがある。"
+    },
+    {
+      "source": "original",
+      "label": "避難",
+      "en": "People fled as lava approached the village.",
+      "ja": "溶岩が村に迫り、人々は逃げた。"
+    }
+  ],
+  "check_points": [
+    "magma とのちがいがわかるか",
+    "数えない名詞として使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で火山の話に必ず出る。magma(地下)と lava(地上)の区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5774
+    }
+  ]
+}

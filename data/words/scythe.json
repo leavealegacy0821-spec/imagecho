@@ -1,0 +1,99 @@
+{
+  "word": "scythe",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/saɪð/",
+  "core_image": {
+    "text": "長い柄に大きな曲がり刃の、草をなぎ払う鎌",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"80\" y1=\"70\" x2=\"130\" y2=\"135\"/><path d=\"M130 135 Q170 130 200 110\"/><line x1=\"210\" y1=\"70\" x2=\"190\" y2=\"105\"/><polyline points=\"196.8,100.8 190,105 190.2,97\"/></g><text x=\"160\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">なぎ払う</text></svg>"
+  },
+  "etymology": "古英語 sīthe(鎌)→ 長い柄に大きく曲がった刃をつけ、両手で振って草や麦をなぎ払う道具 → 大鎌 → (動詞)なぎ払う・切りすすむ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a tool with a long handle and a curved blade, used for cutting grass or crops."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cut with a scythe, or to move through something quickly and forcefully."
+    }
+  ],
+  "cautions": [
+    "scythe=長い柄で両手で振る大鎌/sickle=片手で使う小さな鎌",
+    "発音注意:/saɪð/(c は発音しない)",
+    "死神(the Grim Reaper)が持つのも scythe",
+    "scythe through A=Aの中をなぎ払うように突き進む"
+  ],
+  "patterns": [
+    {
+      "form": "cut grass with a scythe",
+      "meaning": "大鎌で草を刈る"
+    },
+    {
+      "form": "scythe the grass",
+      "meaning": "草をなぎ払う"
+    },
+    {
+      "form": "scythe through A",
+      "meaning": "Aを切りすすむ"
+    },
+    {
+      "form": "the Grim Reaper's scythe",
+      "meaning": "死神の大鎌"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "大鎌",
+      "en": "The farmer cut the wheat with a scythe.",
+      "ja": "農夫は大鎌で小麦を刈った。"
+    },
+    {
+      "source": "original",
+      "label": "刈る",
+      "en": "He spent the morning scything the long grass.",
+      "ja": "彼は午前中、伸びた草を大鎌で刈った。"
+    },
+    {
+      "source": "original",
+      "label": "sickle",
+      "en": "A scythe is much larger than a sickle.",
+      "ja": "大鎌は小鎌よりずっと大きい。"
+    },
+    {
+      "source": "original",
+      "label": "死神",
+      "en": "Death is often shown as a skeleton holding a scythe.",
+      "ja": "死神は大鎌を持った骸骨として描かれることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "突き進む",
+      "en": "The ship scythed through the waves.",
+      "ja": "船は波を切り裂くように進んだ。"
+    },
+    {
+      "source": "original",
+      "label": "なぎ倒す",
+      "en": "The storm scythed through the forest, bringing down trees.",
+      "ja": "嵐は森をなぎ払い、木々を倒した。"
+    }
+  ],
+  "check_points": [
+    "sickle とのちがいがわかるか",
+    "発音 /saɪð/ がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で昔の農作業の描写に出る。発音(c と th)も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5777
+    }
+  ]
+}
