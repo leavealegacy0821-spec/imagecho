@@ -1,0 +1,103 @@
+{
+  "word": "spiral",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈspaɪrəl/",
+  "core_image": {
+    "text": "ぐるぐる回りながら、どんどん上へ・下へ進む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M120 130 Q90 120 100 100 Q130 84 150 100 Q160 130 110 136 Q70 130 70 96 Q80 60 130 60 Q180 66 176 110\"/><line x1=\"176\" y1=\"110\" x2=\"178\" y2=\"40\"/><polyline points=\"174,46.9 178,40 181.6,47.1\"/></g><text x=\"40\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぐるぐる</text></svg>"
+  },
+  "etymology": "ギリシャ語 speira(巻いたもの)→ らせん → (状況が)らせんを描くようにどんどん上がる・下がる → 悪循環",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a shape that winds around a central point; a continuous increase or decrease that gets faster."
+    },
+    {
+      "pos": "動詞",
+      "text": "to move in a spiral; to increase or decrease quickly and out of control."
+    }
+  ],
+  "cautions": [
+    "spiral out of control=どんどん手に負えなくなる(悪化が加速する)",
+    "a downward spiral=どんどん悪くなる流れ/an upward spiral=どんどん上がる流れ",
+    "vicious circle=原因と結果がめぐる悪循環/spiral=回りながら加速して上がる・下がる",
+    "物価:an inflationary spiral(物価と賃金の悪循環)"
+  ],
+  "patterns": [
+    {
+      "form": "spiral out of control",
+      "meaning": "どんどん手に負えなくなる"
+    },
+    {
+      "form": "a downward spiral",
+      "meaning": "悪化の一途"
+    },
+    {
+      "form": "spiral up / down",
+      "meaning": "らせんを描いて上がる・下がる"
+    },
+    {
+      "form": "a spiral staircase",
+      "meaning": "らせん階段"
+    },
+    {
+      "form": "a wage-price spiral",
+      "meaning": "賃金と物価の悪循環"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手に負えない",
+      "en": "The small argument spiraled out of control.",
+      "ja": "小さな口論がどんどん手に負えなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "悪化",
+      "en": "After losing his job, he fell into a downward spiral.",
+      "ja": "仕事を失ったあと、彼の生活は悪化の一途をたどった。"
+    },
+    {
+      "source": "original",
+      "label": "物価",
+      "en": "Prices continued to spiral upward.",
+      "ja": "物価はどんどん上がり続けた。"
+    },
+    {
+      "source": "original",
+      "label": "形",
+      "en": "We climbed the spiral staircase to the top of the tower.",
+      "ja": "私たちはらせん階段をのぼって塔のてっぺんまで行った。"
+    },
+    {
+      "source": "original",
+      "label": "動き",
+      "en": "The leaf spiraled down to the ground.",
+      "ja": "葉はくるくる回りながら地面に落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The country was caught in a wage-price spiral.",
+      "ja": "その国は賃金と物価の悪循環にとらわれた。"
+    }
+  ],
+  "check_points": [
+    "spiral out of control の意味がわかるか",
+    "vicious circle とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・社会の長文で a downward spiral / spiral out of control が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5837
+    }
+  ]
+}

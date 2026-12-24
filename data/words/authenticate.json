@@ -1,0 +1,94 @@
+{
+  "word": "authenticate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɔːˈθentɪkeɪt/",
+  "core_image": {
+    "text": "「これは本物だ」と調べて、お墨付きのはんこを押す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"110\" y=\"40\" width=\"80\" height=\"90\"/><circle cx=\"168\" cy=\"106\" r=\"14\"/><path d=\"M160 106 L166 112 L176 100\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"80\" x2=\"108\" y2=\"70\"/></g><text x=\"150\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本物</text></svg>"
+  },
+  "etymology": "authentic(本物の)+ -ate(〜にする)→ 本物だと確かめる → (作品・書類を)本物と証明する・(本人であることを)認証する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to prove that something is real or true, or that someone is who they say they are."
+    }
+  ],
+  "cautions": [
+    "美術品・書類・署名が本物かどうか(真偽)に使う:authenticate a painting",
+    "IT では「本人認証する」:authenticate users",
+    "verify=正しいか確かめる(事実・数字など)/confirm=すでにある話を確かにする/authenticate=本物か偽物かを確かめて証明する",
+    "名詞 authentication(認証)、形容詞 authentic(本物の)"
+  ],
+  "patterns": [
+    {
+      "form": "authenticate a painting / document",
+      "meaning": "絵・書類が本物だと証明する"
+    },
+    {
+      "form": "be authenticated as A",
+      "meaning": "Aだと(本物と)認められる"
+    },
+    {
+      "form": "authenticate users",
+      "meaning": "利用者を認証する"
+    },
+    {
+      "form": "two-factor authentication",
+      "meaning": "二段階認証"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "絵",
+      "en": "Experts were asked to authenticate the painting.",
+      "ja": "専門家たちはその絵が本物かどうか鑑定するよう頼まれた。"
+    },
+    {
+      "source": "original",
+      "label": "認める",
+      "en": "The letter was authenticated as one written by Lincoln.",
+      "ja": "その手紙はリンカンが書いた本物だと認められた。"
+    },
+    {
+      "source": "original",
+      "label": "IT",
+      "en": "The system authenticates users by their fingerprints.",
+      "ja": "そのシステムは指紋で利用者を認証する。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "You must have your passport authenticated at the embassy.",
+      "ja": "大使館でパスポートを本物だと証明してもらう必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Two-factor authentication makes accounts more secure.",
+      "ja": "二段階認証でアカウントはより安全になる。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "This restaurant serves authentic Italian food.",
+      "ja": "この店は本場のイタリア料理を出す。"
+    }
+  ],
+  "check_points": [
+    "verify とのちがいを言えるか",
+    "authentic / authentication と結びつけられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で美術品の鑑定・ネットの認証の話に出る。authentic とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5833
+    }
+  ]
+}

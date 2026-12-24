@@ -405,7 +405,7 @@
     },
     {
       "title": "使い分け:確かめる・確実にする",
-      "note": "confirm=正しいと裏づける ／ prove=証拠で正しさを示す ／ ensure=必ずそうなるようにする ／ assure=相手に請け合って安心させる ／ insure=保険をかける ／ guarantee=保証する ／ secure=しっかり確保する ／ verify=本当かどうか照らして確かめる ／ ascertain=手間をかけて調べ、事実をつきとめる ／ corroborate=別の証拠という柱を足して話を裏づける ／ substantiate=中身のない主張に証拠で中身をつめて立証する ／ validate=正しい・有効だと公式にはんこを押す ／ attest=その場にいた者として本物・事実だと裏書きする(attest to A=〜のあかし) ／ vouch=自分の信用をかけて人・事に太鼓判を押す(vouch for A) ／ certify=公の立場で書面にして確かだと認める(certificate=証明書)",
+      "note": "confirm=正しいと裏づける ／ prove=証拠で正しさを示す ／ ensure=必ずそうなるようにする ／ assure=相手に請け合って安心させる ／ insure=保険をかける ／ guarantee=保証する ／ secure=しっかり確保する ／ verify=本当かどうか照らして確かめる ／ ascertain=手間をかけて調べ、事実をつきとめる ／ corroborate=別の証拠という柱を足して話を裏づける ／ substantiate=中身のない主張に証拠で中身をつめて立証する ／ validate=正しい・有効だと公式にはんこを押す ／ attest=その場にいた者として本物・事実だと裏書きする(attest to A=〜のあかし) ／ vouch=自分の信用をかけて人・事に太鼓判を押す(vouch for A) ／ certify=公の立場で書面にして確かだと認める(certificate=証明書) ／ authenticate=本物だと調べてお墨付きを与える",
       "words": [
         "confirm",
         "prove",
@@ -421,7 +421,8 @@
         "validate",
         "attest",
         "vouch",
-        "certify"
+        "certify",
+        "authenticate"
       ]
     },
     {
@@ -1327,7 +1328,7 @@
     },
     {
       "title": "使い分け:与える",
-      "note": "give=与える(最も広い) ／ provide=前もって用意して与える ／ supply=不足を補って供給する ／ offer=差し出す(受けるかは相手次第) ／ grant=(願いを)認めて与える ／ furnish=家具・情報を備えつける ／ equip=装備させる ／ endow=才能・資金を授ける ／ confer=(称号を)授ける ／ bestow=上の立場から名誉・恩恵をうやうやしく授ける(bestow A on B) ／ donate=見返りなしに団体へお金・物を寄付する(donate A to B) ／ bequeath=遺言で財産・文化を後の人へ残す(⇔inherit) ／ award=審査・判定のうえ賞や賠償金を公式に与える",
+      "note": "give=与える(最も広い) ／ provide=前もって用意して与える ／ supply=不足を補って供給する ／ offer=差し出す(受けるかは相手次第) ／ grant=(願いを)認めて与える ／ furnish=家具・情報を備えつける ／ equip=装備させる ／ endow=才能・資金を授ける ／ confer=(称号を)授ける ／ bestow=上の立場から名誉・恩恵をうやうやしく授ける(bestow A on B) ／ donate=見返りなしに団体へお金・物を寄付する(donate A to B) ／ bequeath=遺言で財産・文化を後の人へ残す(⇔inherit) ／ award=審査・判定のうえ賞や賠償金を公式に与える ／ bless=上から恵みをさずける(be blessed with)",
       "words": [
         "give",
         "provide",
@@ -1341,7 +1342,8 @@
         "bestow",
         "donate",
         "bequeath",
-        "award"
+        "award",
+        "bless"
       ]
     },
     {
@@ -1377,13 +1379,14 @@
     },
     {
       "title": "使い分け:捧げる",
-      "note": "devote=時間・力を(一つに)注ぐ ／ dedicate=神聖なものとして捧げる ／ commit=全身で関わる ／ sacrifice=犠牲にする ／ contribute=力・お金を出し合う",
+      "note": "devote=時間・力を(一つに)注ぐ ／ dedicate=神聖なものとして捧げる ／ commit=全身で関わる ／ sacrifice=犠牲にする ／ contribute=力・お金を出し合う ／ consecrate=神聖なものとして清めて捧げる",
       "words": [
         "devote",
         "dedicate",
         "commit",
         "sacrifice",
-        "contribute"
+        "contribute",
+        "consecrate"
       ]
     },
     {
@@ -1526,7 +1529,7 @@
     },
     {
       "title": "使い分け:増える・高める",
-      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる ／ bulge=一部だけがぽこっと外へ出っぱる ／ proliferate=一つが次々に枝分かれして、短いあいだにあふれるほど数が増える(よくない響きが多い) ／ accrue=利子・利益が時間とともに自然に少しずつ積み上がる(accrue to A=Aに生じる) ／ wax=月のように少しずつ満ちて勢いを増す(⇔wane) ／ bloat=ガスや余分なものがたまってぶくっと不格好にふくれる(bloated budget) ／ puff=ぷっと短く吹き出す・ふわっとふくらむ(puff up) ／ distend=内側の圧力で四方へ押し広げられる(distended stomach) ／ dilate=ひとみ・血管など丸い穴が輪のまま大きく開く(↔ constrict) ／ uplift=沈んだ気持ちを下から持ち上げる(uplifting)",
+      "note": "increase=数量が増える ／ expand=外へ広がって大きくなる ／ boost=下から押し上げる ／ accumulate=積み重なる ／ enhance=質・価値を高める ／ improve=よくする ／ swell=中からふくらむ(swollen) ／ enlarge=形はそのまま実際のサイズを大きくする ／ magnify=レンズで見た目を大きく見せる・大げさにする ／ amplify=音や力そのものを増幅する ／ intensify=激しさ・濃さを増す ／ strengthen=太く丈夫にしてくずれにくくする ／ enrich=中身をつぎ足して豊かにする(人生・文化・土) ／ escalate=階段を上がるように争い・緊張が段々と激しくなる ／ heighten=感情・緊張・意識の度合いを一段高く引き上げる ／ augment=すでにあるものに外から足して増やす(収入・人員) ／ inflate=空気を吹きこんでふくらませる・数字や価格を不当につり上げる ／ bulge=一部だけがぽこっと外へ出っぱる ／ proliferate=一つが次々に枝分かれして、短いあいだにあふれるほど数が増える(よくない響きが多い) ／ accrue=利子・利益が時間とともに自然に少しずつ積み上がる(accrue to A=Aに生じる) ／ wax=月のように少しずつ満ちて勢いを増す(⇔wane) ／ bloat=ガスや余分なものがたまってぶくっと不格好にふくれる(bloated budget) ／ puff=ぷっと短く吹き出す・ふわっとふくらむ(puff up) ／ distend=内側の圧力で四方へ押し広げられる(distended stomach) ／ dilate=ひとみ・血管など丸い穴が輪のまま大きく開く(↔ constrict) ／ uplift=沈んだ気持ちを下から持ち上げる(uplifting) ／ spiral=回りながら加速して上がる(下がる)",
       "words": [
         "increase",
         "expand",
@@ -1554,7 +1557,8 @@
         "puff",
         "distend",
         "dilate",
-        "uplift"
+        "uplift",
+        "spiral"
       ]
     },
     {
@@ -3042,7 +3046,7 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life)",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く",
       "words": [
         "permanent",
         "eternal",
@@ -3059,7 +3063,9 @@
         "perennial",
         "interim",
         "makeshift",
-        "transitory"
+        "transitory",
+        "ceaseless",
+        "unremitting"
       ]
     },
     {
@@ -3302,7 +3308,7 @@
     },
     {
       "title": "使い分け:結びつける",
-      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする ／ incorporate=外のものを取りこんで自分の体の一部にする ／ append=本体の最後にぶら下げるように書き足す(append A to B)",
+      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする ／ incorporate=外のものを取りこんで自分の体の一部にする ／ append=本体の最後にぶら下げるように書き足す(append A to B) ／ unify=ばらばらを1つのまとまりにする",
       "words": [
         "combine",
         "integrate",
@@ -3314,7 +3320,8 @@
         "relate",
         "consolidate",
         "incorporate",
-        "append"
+        "append",
+        "unify"
       ]
     },
     {
@@ -4401,7 +4408,7 @@
     },
     {
       "title": "使い分け:やさしい・むごい",
-      "note": "kind=親切な(行い) ／ gentle=力を入れすぎずそっとやさしい ／ generous=惜しまずたっぷり分け与える ／ cruel=相手の痛みを平気で与える ／ malicious=わざと人を傷つけようとする悪意(重い・犯罪にも) ／ spiteful=根にもってちくりと意地悪を返す(個人的) ／ callous=心の皮がかたくなり人の痛みを感じない(無神経。わざと苦しめる cruel とちがう) ／ inconsiderate=まわりの人の都合を考えに入れない身勝手さ(It is inconsiderate of A to do) ／ tactless=気配りの感覚がなく相手の痛いところにずけずけ触れる(悪気はない。blunt より悪い) ／ insensitive=相手の気持ちを感じとるアンテナがない鈍さ(be insensitive to A。callous より弱い) ／ malevolent=相手に悪いことが起きるよう黒い願いを向ける(心・まなざしの悪意。⇔benevolent)",
+      "note": "kind=親切な(行い) ／ gentle=力を入れすぎずそっとやさしい ／ generous=惜しまずたっぷり分け与える ／ cruel=相手の痛みを平気で与える ／ malicious=わざと人を傷つけようとする悪意(重い・犯罪にも) ／ spiteful=根にもってちくりと意地悪を返す(個人的) ／ callous=心の皮がかたくなり人の痛みを感じない(無神経。わざと苦しめる cruel とちがう) ／ inconsiderate=まわりの人の都合を考えに入れない身勝手さ(It is inconsiderate of A to do) ／ tactless=気配りの感覚がなく相手の痛いところにずけずけ触れる(悪気はない。blunt より悪い) ／ insensitive=相手の気持ちを感じとるアンテナがない鈍さ(be insensitive to A。callous より弱い) ／ malevolent=相手に悪いことが起きるよう黒い願いを向ける(心・まなざしの悪意。⇔benevolent) ／ humane=扱いに人間らしさがあり、むだな苦しみを与えない ／ empathetic=相手の中に入って同じ気持ちを感じる",
       "words": [
         "kind",
         "gentle",
@@ -4413,7 +4420,9 @@
         "inconsiderate",
         "tactless",
         "insensitive",
-        "malevolent"
+        "malevolent",
+        "humane",
+        "empathetic"
       ]
     },
     {
@@ -4559,7 +4568,7 @@
     },
     {
       "title": "使い分け:人当たり・敵意",
-      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い)",
+      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い) ／ distant=心にすき間があいてよそよそしい",
       "words": [
         "amiable",
         "cordial",
@@ -4575,7 +4584,8 @@
         "congenial",
         "gruff",
         "hospitable",
-        "convivial"
+        "convivial",
+        "distant"
       ]
     },
     {
