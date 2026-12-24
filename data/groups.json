@@ -1991,7 +1991,7 @@
     },
     {
       "title": "使い分け:奪う・盗む",
-      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作) ／ swipe=すきを見てさっとくすねる(口語)",
+      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作) ／ swipe=すきを見てさっとくすねる(口語) ／ takeover=よその会社・国の支配権をまるごと取ること(買収)",
       "words": [
         "steal",
         "rob",
@@ -2013,7 +2013,8 @@
         "annex",
         "pillage",
         "ransom",
-        "swipe"
+        "swipe",
+        "takeover"
       ]
     },
     {
@@ -2425,7 +2426,7 @@
     },
     {
       "title": "使い分け:費用・料金",
-      "note": "price=物の値段 ／ cost=かかる費用 ／ fee=専門職・入場の料金 ／ fare=乗り物の運賃 ／ charge=サービスの料金 ／ expense=出費・経費 ／ toll=通行料 ／ rent=家賃 ／ bill=請求書 ／ exorbitant=軌道をはずれて不当に高すぎる(exorbitant prices) ／ nominal=名前だけの、ほんのわずかな額(for a nominal fee) ／ surcharge=ふつうの料金の上にもう1つ積む追加料金 ／ rebate=払ったあとで一部が戻る払い戻し(discount は払う前に引く) ／ deduction=全体から一部を引き出す控除・天引き(推論の意味も)",
+      "note": "price=物の値段 ／ cost=かかる費用 ／ fee=専門職・入場の料金 ／ fare=乗り物の運賃 ／ charge=サービスの料金 ／ expense=出費・経費 ／ toll=通行料 ／ rent=家賃 ／ bill=請求書 ／ exorbitant=軌道をはずれて不当に高すぎる(exorbitant prices) ／ nominal=名前だけの、ほんのわずかな額(for a nominal fee) ／ surcharge=ふつうの料金の上にもう1つ積む追加料金 ／ rebate=払ったあとで一部が戻る払い戻し(discount は払う前に引く) ／ deduction=全体から一部を引き出す控除・天引き(推論の意味も) ／ upkeep=物をいい状態に保ちつづけるための維持費",
       "words": [
         "price",
         "cost",
@@ -2440,7 +2441,8 @@
         "nominal",
         "surcharge",
         "rebate",
-        "deduction"
+        "deduction",
+        "upkeep"
       ]
     },
     {
@@ -2666,7 +2668,7 @@
     },
     {
       "title": "使い分け:結果",
-      "note": "result=結果(最も広い) ／ consequence=(良くない)なりゆき ／ effect=結果としての影響・効果 ／ end=結末 ／ outcome=いろいろあった末の最終的な決着 ／ aftermath=大きな悪い出来事のあとに残る混乱 ／ repercussion=あとから思わぬところまで響く悪い影響 ／ ensue=前の出来事の流れで続いて起こる(自動詞。the ensuing years=その後の数年) ／ backlash=強く押したぶん人々からはね返る反発(a backlash against A) ／ fallout=爆発のあとに降ってきて広がる悪い余波(the fallout from A) ／ ramifications=1つの決定から枝分かれして多方面に広がる影響 ／ byproduct=ねらいの物を作るついでにできる副産物・副次的結果 ／ offshoot=元の幹から分かれて独り立ちした派生物・分派 ／ upshot=あれこれあった末に「結局こうなった」結末(The upshot was that 〜)",
+      "note": "result=結果(最も広い) ／ consequence=(良くない)なりゆき ／ effect=結果としての影響・効果 ／ end=結末 ／ outcome=いろいろあった末の最終的な決着 ／ aftermath=大きな悪い出来事のあとに残る混乱 ／ repercussion=あとから思わぬところまで響く悪い影響 ／ ensue=前の出来事の流れで続いて起こる(自動詞。the ensuing years=その後の数年) ／ backlash=強く押したぶん人々からはね返る反発(a backlash against A) ／ fallout=爆発のあとに降ってきて広がる悪い余波(the fallout from A) ／ ramifications=1つの決定から枝分かれして多方面に広がる影響 ／ byproduct=ねらいの物を作るついでにできる副産物・副次的結果 ／ offshoot=元の幹から分かれて独り立ちした派生物・分派 ／ upshot=あれこれあった末に「結局こうなった」結末(The upshot was that 〜) ／ payoff=努力・投資に最後に返ってくる見返り",
       "words": [
         "result",
         "consequence",
@@ -2681,7 +2683,8 @@
         "ramification",
         "byproduct",
         "offshoot",
-        "upshot"
+        "upshot",
+        "payoff"
       ]
     },
     {
@@ -3243,7 +3246,7 @@
     },
     {
       "title": "使い分け:出す・放つ",
-      "note": "emit=(光・熱・ガスを)出す ／ discharge=中身を放出する・解放する ／ release=解き放つ ／ shed=(葉・涙・光を)落とす・発する ／ exude=内側からじわじわにじみ出る(雰囲気にも) ／ vent=たまった感情・空気を出口から吐き出す(vent one's anger on ~) ／ secrete=体・細胞が役立つ物を作ってしみ出させる(分泌) ／ excrete=いらない物を分けて体の外へ捨てる(排出)",
+      "note": "emit=(光・熱・ガスを)出す ／ discharge=中身を放出する・解放する ／ release=解き放つ ／ shed=(葉・涙・光を)落とす・発する ／ exude=内側からじわじわにじみ出る(雰囲気にも) ／ vent=たまった感情・空気を出口から吐き出す(vent one's anger on ~) ／ secrete=体・細胞が役立つ物を作ってしみ出させる(分泌) ／ excrete=いらない物を分けて体の外へ捨てる(排出) ／ outlet=中のものが外へ出ていく口(はけ口・販売店・コンセント)",
       "words": [
         "emit",
         "discharge",
@@ -3252,7 +3255,8 @@
         "exude",
         "vent",
         "secrete",
-        "excrete"
+        "excrete",
+        "outlet"
       ]
     },
     {
@@ -3317,14 +3321,15 @@
     },
     {
       "title": "使い分け:参加する",
-      "note": "participate in=活動に加わる ／ attend=出席する(他動詞) ／ engage in=携わる ／ enter=入る・参加する ／ enroll=名簿に名前を入れて入学・登録する ／ enlist=名簿に名前を入れて入隊する・協力者として引き入れる",
+      "note": "participate in=活動に加わる ／ attend=出席する(他動詞) ／ engage in=携わる ／ enter=入る・参加する ／ enroll=名簿に名前を入れて入学・登録する ／ enlist=名簿に名前を入れて入隊する・協力者として引き入れる ／ turnout=呼びかけに応じて出てきた人の数(投票率)",
       "words": [
         "participate",
         "attend",
         "engage",
         "enter",
         "enroll",
-        "enlist"
+        "enlist",
+        "turnout"
       ]
     },
     {
@@ -7507,7 +7512,7 @@
     },
     {
       "title": "使い分け:倒す・座から下ろす",
-      "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする ／ capsize=船が水の上でひっくり返る(船専用) ／ subvert=体制・価値観を下から・内側からじわじわひっくり返す(overthrow は力で一気に倒す) ／ dethrone=王座・一番の座から引きずり下ろす(王者・1位の商品にも)",
+      "note": "overthrow=上に立つ政府・支配者を力でひっくり返す ／ topple=ぐらつかせててっぺんから倒す(スキャンダル・選挙でも) ／ depose=王・指導者を高い座から下ろす(abdicate=自分から退位) ／ oust=権力の座から追い出す ／ usurp=権利がないのに座を横取りする ／ capsize=船が水の上でひっくり返る(船専用) ／ subvert=体制・価値観を下から・内側からじわじわひっくり返す(overthrow は力で一気に倒す) ／ dethrone=王座・一番の座から引きずり下ろす(王者・1位の商品にも) ／ downfall=高い地位にいた者が転げ落ちること(名詞・失脚)",
       "words": [
         "overthrow",
         "topple",
@@ -7516,7 +7521,8 @@
         "usurp",
         "capsize",
         "subvert",
-        "dethrone"
+        "dethrone",
+        "downfall"
       ]
     },
     {
@@ -8185,7 +8191,7 @@
     },
     {
       "title": "使い分け:怒り・いら立ち",
-      "note": "irritation=小さなとげにちくちく刺激されるいらいら ／ frustration=壁にはばまれて思うように進めないもどかしさ ／ anger=むかっとこみ上げるふつうの怒り ／ indignation=「おかしい!」と不正に向ける正義の怒り ／ outrage=限度をこえたひどさに人々がわき上がる激しい憤り(outrageous=法外な) ／ rage=おさえきれない激しい怒り ／ fury=理性がふっとぶほど荒れくるう激怒(嵐の猛威にも)",
+      "note": "irritation=小さなとげにちくちく刺激されるいらいら ／ frustration=壁にはばまれて思うように進めないもどかしさ ／ anger=むかっとこみ上げるふつうの怒り ／ indignation=「おかしい!」と不正に向ける正義の怒り ／ outrage=限度をこえたひどさに人々がわき上がる激しい憤り(outrageous=法外な) ／ rage=おさえきれない激しい怒り ／ fury=理性がふっとぶほど荒れくるう激怒(嵐の猛威にも) ／ outburst=おさえていた怒りが急にはじけ出たできごと",
       "words": [
         "irritation",
         "frustration",
@@ -8193,7 +8199,8 @@
         "indignation",
         "outrage",
         "rage",
-        "fury"
+        "fury",
+        "outburst"
       ]
     },
     {
@@ -8551,6 +8558,16 @@
       ]
     },
     {
+      "title": "使い分け:始まり",
+      "note": "outset=計画・話の最初(at / from the outset) ／ onset=病気・冬などよくないものが襲ってくる始まり ／ outbreak=戦争・病気が急に起こること ／ dawn=夜明けのように新しい時代が始まること",
+      "words": [
+        "outset",
+        "onset",
+        "outbreak",
+        "dawn"
+      ]
+    },
+    {
       "title": "使い分け:子どもっぽい・未熟な",
       "note": "immature=まだ熟していない:体も心も育ちきっていない・大人げない ／ callow=羽毛もそろわない:若くて世間知らず(青二才) ／ juvenile=法律・生物の区分で「未成年の・幼体の」、比喩で子どもじみた ／ puerile=大人がやるとあきれる、くだらない幼稚さ(けなすだけ)",
       "words": [
@@ -8596,7 +8613,7 @@
     },
     {
       "title": "使い分け:行き詰まり・泥沼",
-      "note": "impasse=行き止まりで先へ通れない ／ deadlock=両側ががっちり組み合いゆずらない ／ stalemate=どちらも打つ手がなく勝負がつかない ／ standstill=動いていたものがぴたりと止まる ／ gridlock=碁盤の目の道がぜんぶ詰まった大渋滞 ／ logjam=丸太がつかえて後ろにたまる ／ quagmire=もがくほど抜け出せないぬかるみ(長引く戦争など) ／ morass=ごちゃごちゃにもつれた沼(書類・細部) ／ mire=ずぶりと足をとられる泥(be mired in) ／ bog=足が沈んで進めない湿地(get bogged down)",
+      "note": "impasse=行き止まりで先へ通れない ／ deadlock=両側ががっちり組み合いゆずらない ／ stalemate=どちらも打つ手がなく勝負がつかない ／ standstill=動いていたものがぴたりと止まる ／ gridlock=碁盤の目の道がぜんぶ詰まった大渋滞 ／ logjam=丸太がつかえて後ろにたまる ／ quagmire=もがくほど抜け出せないぬかるみ(長引く戦争など) ／ morass=ごちゃごちゃにもつれた沼(書類・細部) ／ mire=ずぶりと足をとられる泥(be mired in) ／ bog=足が沈んで進めない湿地(get bogged down) ／ standoff=向かい合ってにらみ合い、どちらも引かない",
       "words": [
         "impasse",
         "deadlock",
@@ -8607,7 +8624,8 @@
         "quagmire",
         "morass",
         "mire",
-        "bog"
+        "bog",
+        "standoff"
       ]
     },
     {

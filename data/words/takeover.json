@@ -1,0 +1,98 @@
+{
+  "word": "takeover",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈteɪkoʊvər/",
+  "core_image": {
+    "text": "よその支配権を、まるごと自分の手に取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"60\" width=\"70\" height=\"80\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"76\" y1=\"80\" x2=\"132\" y2=\"80\"/><polyline points=\"125,76.2 132,80 125,83.8\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"30\"/><polygon points=\"160,30 186,38 160,46\"/></g><text x=\"90\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取る</text></svg>"
+  },
+  "etymology": "take over(引き継ぐ・支配権を取る)の名詞 → 会社の経営権を取ること=買収・乗っ取り → (武力で)国の権力を握ること=政権奪取",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of getting control of a company by buying most of its shares."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of taking control of a country or organization, especially by force."
+    }
+  ],
+  "cautions": [
+    "a takeover of A=Aの買収・乗っ取り(会社)",
+    "a military takeover=軍による権力奪取(クーデター)",
+    "句動詞 take over(引き継ぐ)は「仕事を引き継ぐ」意味でもよく出るが、名詞 takeover は「支配権を取る」が中心",
+    "merger=2つの会社が対等に合併/takeover=一方が他方を取りこむ"
+  ],
+  "patterns": [
+    {
+      "form": "a takeover of A",
+      "meaning": "Aの買収"
+    },
+    {
+      "form": "a takeover bid",
+      "meaning": "買収の申し出(TOB)"
+    },
+    {
+      "form": "a hostile takeover",
+      "meaning": "敵対的買収"
+    },
+    {
+      "form": "a military takeover",
+      "meaning": "軍による権力奪取"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "買収",
+      "en": "The takeover of the airline was completed last month.",
+      "ja": "その航空会社の買収は先月完了した。"
+    },
+    {
+      "source": "original",
+      "label": "敵対的",
+      "en": "The board rejected the hostile takeover.",
+      "ja": "取締役会は敵対的買収をはねつけた。"
+    },
+    {
+      "source": "original",
+      "label": "申し出",
+      "en": "A foreign company made a takeover bid for the firm.",
+      "ja": "外国企業がその会社に買収を申し出た。"
+    },
+    {
+      "source": "original",
+      "label": "軍",
+      "en": "The military takeover shocked the world.",
+      "ja": "軍による権力奪取は世界に衝撃を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "合併と比べて",
+      "en": "It was described as a merger, but in reality it was a takeover.",
+      "ja": "合併と言われたが、実際は吸収(乗っ取り)だった。"
+    },
+    {
+      "source": "original",
+      "label": "AI",
+      "en": "Some people fear a takeover of jobs by robots.",
+      "ja": "ロボットに仕事が奪われることを恐れる人もいる。"
+    }
+  ],
+  "check_points": [
+    "a hostile takeover の意味がわかるか",
+    "merger とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・政治の長文で「買収」「政権奪取」の意味が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5815
+    }
+  ]
+}
