@@ -169,3 +169,16 @@
 - gen/725(副詞句):on purpose, by accident, at random, in advance, for good, in vain, at a loss, in the long run, on the whole, at all costs
 - gen/726(句動詞):hand in, give off, come down with, pass away, wear out, see off, look up, think over, put aside, get by
 - イディオムのまとまりをさらに7個追加。イディオムは計121
+
+## 2026-12-24 イディオム70個を追加(本人:単語の内容を作りまくれ)
+
+- 単語は約5,500語まで進み、珍しい語が多くなっていた。一方で入試定番のイディオムが200個以上抜けていたので、そちらを優先した
+- gen/814(set・take):set off, set in, set aside, take off, take to, take down, take for granted, take place, take into account, take pride in
+- gen/815(lay・put・turn・cut・draw):lay off, put out, put down, put together, turn in, turn into, turn away, cut off, cut in, draw up
+- gen/816(fall・get・come・catch):fall short of, fall behind, fall apart, get across, get away with, get through, come by, come to terms with, catch on, cater to
+- gen/817(hold・hang・pull・stand):hold up, hang on, hand down, pull over, pull through, see through, show up, stand by, stand up for, sum up
+- gen/818(否定・ほとんど・だけ):by no means, anything but, nothing but, all but, far from, free from, let alone, out of the question, second to none, to say nothing of
+- gen/819(状況・立場・時の前置詞句):at stake, at the mercy of, at the expense of, on the verge of, in charge of, in the wake of, in light of, for the time being, once and for all, on the contrary
+- gen/820(見張る・やりくり・人への態度):keep an eye on, keep track of, lose sight of, let go of, make do with, make fun of, speak ill of, single out, run short of, look back on
+- イディオムは計191。groups.json の「イディオム:〜」に全部入れ、まとまりを新しく9個ほど追加
+- まだ無い定番(次の候補):give way to, keep in touch with, look out for 型の句動詞、in addition to, in favor of, in terms of 型の群前置詞、at large, by and large, as a rule, under way, up to date, no more than, had better, might as well など

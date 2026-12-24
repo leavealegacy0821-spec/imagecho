@@ -1,0 +1,82 @@
+{
+  "word": "take into account",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/teɪk ˌɪntu əˈkaʊnt/",
+  "core_image": {
+    "text": "計算の中に、それも入れておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"50\" width=\"100\" height=\"90\"/><line x1=\"124\" y1=\"74\" x2=\"196\" y2=\"74\"/><line x1=\"124\" y1=\"94\" x2=\"196\" y2=\"94\"/><line x1=\"124\" y1=\"120\" x2=\"196\" y2=\"120\"/><circle cx=\"46\" cy=\"96\" r=\"16\"/><line x1=\"68\" y1=\"96\" x2=\"118\" y2=\"108\"/><polyline points=\"112.1,102.6 118,108 110.3,110.1\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">計算に入れる</text></svg>"
+  },
+  "etymology": "take A into(Aを〜の中へ持ち込む)+ account(計算・勘定)→ Aを計算の中に入れる → 考慮する",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to consider particular facts when making a decision about something."
+    }
+  ],
+  "cautions": [
+    "T。目的語が長いと後ろに回る:take into account the fact that ~",
+    "= take account of A = allow for A = take A into consideration",
+    "ただ consider(考える)だけでなく「判断の材料に加える」こと"
+  ],
+  "patterns": [
+    {
+      "form": "take A into account",
+      "meaning": "Aを考慮に入れる"
+    },
+    {
+      "form": "take into account that ~",
+      "meaning": "〜ということを考慮する"
+    },
+    {
+      "form": "taking everything into account",
+      "meaning": "すべてを考え合わせると"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基本",
+      "en": "You should take his age into account.",
+      "ja": "彼の年齢を考慮に入れるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "後ろ置き",
+      "en": "The plan does not take into account the cost of labor.",
+      "ja": "その計画は人件費を考慮していない。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Weather conditions must be taken into account.",
+      "ja": "気象条件を考慮に入れなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "全体",
+      "en": "Taking everything into account, she did a good job.",
+      "ja": "すべてを考え合わせると、彼女はよくやった。"
+    },
+    {
+      "source": "original",
+      "label": "that節",
+      "en": "We failed to take into account that Monday was a holiday.",
+      "ja": "月曜が祝日だということを考えに入れていなかった。"
+    }
+  ],
+  "check_points": [
+    "同じ意味の言い方を2つ言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "allow for / take account of / consider との言いかえが定番。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 130
+    }
+  ]
+}

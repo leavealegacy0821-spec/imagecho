@@ -1,0 +1,82 @@
+{
+  "word": "in light of",
+  "pos": [
+    "群前置詞"
+  ],
+  "ipa": "/ɪn ˈlaɪt əv/",
+  "core_image": {
+    "text": "新しい事実の光を当てて、見直す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40 40 L64 40 L74 64 L30 64 Z\"/><line x1=\"78\" y1=\"70\" x2=\"126\" y2=\"96\"/><line x1=\"66\" y1=\"74\" x2=\"96\" y2=\"120\"/><line x1=\"88\" y1=\"58\" x2=\"150\" y2=\"72\"/><rect x=\"140\" y=\"84\" width=\"66\" height=\"48\"/><line x1=\"152\" y1=\"100\" x2=\"194\" y2=\"100\"/><line x1=\"152\" y1=\"114\" x2=\"184\" y2=\"114\"/></g><text x=\"170\" y=\"56\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">照らして見る</text></svg>"
+  },
+  "etymology": "in(〜の中で)+ light(光)+ of → 〜という光に照らして → 〜を考慮して・〜の観点から",
+  "en_definitions": [
+    {
+      "pos": "群前置詞",
+      "text": "after considering something; because of something you now know."
+    }
+  ],
+  "cautions": [
+    "of の後ろは evidence, fact, event など、判断を変えさせる情報",
+    "イギリス英語では in the light of も使う",
+    "in view of とほぼ同じ。in spite of(〜にもかかわらず)とは逆に、情報を判断に生かす"
+  ],
+  "patterns": [
+    {
+      "form": "in light of A",
+      "meaning": "Aを考慮して"
+    },
+    {
+      "form": "in light of the fact that ~",
+      "meaning": "〜という事実に照らして"
+    },
+    {
+      "form": "in light of recent events",
+      "meaning": "最近の出来事をふまえて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "The case was reopened in light of new evidence.",
+      "ja": "新しい証拠をふまえて、その事件は再捜査された。"
+    },
+    {
+      "source": "original",
+      "label": "事実",
+      "en": "In light of the fact that he is only ten, his work is amazing.",
+      "ja": "まだ10歳だということを考えると、彼の作品は驚くべきものだ。"
+    },
+    {
+      "source": "original",
+      "label": "変更",
+      "en": "We changed our plan in light of the weather forecast.",
+      "ja": "天気予報を考慮して計画を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "出来事",
+      "en": "In light of recent events, the school canceled the trip.",
+      "ja": "最近の出来事をふまえ、学校は旅行を中止した。"
+    },
+    {
+      "source": "original",
+      "label": "見直し",
+      "en": "The theory must be examined in light of these results.",
+      "ja": "その理論は、これらの結果に照らして検討されなければならない。"
+    }
+  ],
+  "check_points": [
+    "in view of に言いかえられるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "considering / in view of との言いかえ。論説文に多い。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 178
+    }
+  ]
+}

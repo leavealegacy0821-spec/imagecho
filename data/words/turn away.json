@@ -1,0 +1,86 @@
+{
+  "word": "turn away",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/tɜːrn əˈweɪ/",
+  "core_image": {
+    "text": "くるりと向きを変えて、遠ざける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"50\" width=\"50\" height=\"90\"/><circle cx=\"70\" cy=\"96\" r=\"3\"/><circle cx=\"130\" cy=\"52\" r=\"10\"/><line x1=\"130\" y1=\"62\" x2=\"130\" y2=\"106\"/><line x1=\"130\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"130\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"96\" x2=\"206\" y2=\"96\"/><polyline points=\"199,92.2 206,96 199,99.8\"/></g><text x=\"170\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">追い返す</text></svg>"
+  },
+  "etymology": "turn(向きを変える)+ away(離れたほうへ)→ 離れたほうへ向ける → (人を)追い返す・入場を断る/(自分の顔を)そむける",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to refuse to let somebody enter a place or to give them help."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to stop looking at or facing somebody or something."
+    }
+  ],
+  "cautions": [
+    "T なら「追い返す」、I なら「顔をそむける」",
+    "turn down=申し出・依頼を断る/turn away=来た人を入り口で断る",
+    "I のときは from:turn away from A"
+  ],
+  "patterns": [
+    {
+      "form": "turn A away",
+      "meaning": "Aを追い返す"
+    },
+    {
+      "form": "be turned away",
+      "meaning": "入場を断られる"
+    },
+    {
+      "form": "turn away from A",
+      "meaning": "Aから顔をそむける・Aを見捨てる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "追い返す",
+      "en": "The stadium was full, and hundreds of fans were turned away.",
+      "ja": "競技場は満員で、何百人ものファンが入場を断られた。"
+    },
+    {
+      "source": "original",
+      "label": "援助",
+      "en": "The hospital never turns away patients in need.",
+      "ja": "その病院は困っている患者を決して追い返さない。"
+    },
+    {
+      "source": "original",
+      "label": "顔",
+      "en": "She turned away to hide her tears.",
+      "ja": "彼女は涙を隠すために顔をそむけた。"
+    },
+    {
+      "source": "original",
+      "label": "離れる",
+      "en": "Many voters have turned away from the party.",
+      "ja": "多くの有権者がその党から離れた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "He turned down the job because it was too far away.",
+      "ja": "彼は遠すぎるという理由でその仕事を断った。"
+    }
+  ],
+  "check_points": [
+    "turn down とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "turn down との区別、受け身 be turned away の読み取り。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 138
+    }
+  ]
+}

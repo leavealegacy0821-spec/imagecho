@@ -1,0 +1,83 @@
+{
+  "word": "take place",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/teɪk ˈpleɪs/",
+  "core_image": {
+    "text": "出来事が、場所と時間の中に席を取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"50\" width=\"160\" height=\"80\"/><line x1=\"40\" y1=\"70\" x2=\"200\" y2=\"70\"/><line x1=\"80\" y1=\"70\" x2=\"80\" y2=\"130\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"130\"/><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"130\"/><line x1=\"40\" y1=\"100\" x2=\"200\" y2=\"100\"/><circle cx=\"140\" cy=\"85\" r=\"10\"/></g><text x=\"120\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">席を取る</text></svg>"
+  },
+  "etymology": "take(取る)+ place(場所)→ 出来事が自分の場所を取る → 行われる・起こる",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to happen, especially after previously being arranged or planned."
+    }
+  ],
+  "cautions": [
+    "I(自動詞)扱いなので受け身にしない:× The meeting was taken place",
+    "予定された行事によく使う。予期しない事故は happen / occur がふつう",
+    "take the place of A は「Aの代わりをする」で別の熟語"
+  ],
+  "patterns": [
+    {
+      "form": "A takes place",
+      "meaning": "Aが行われる"
+    },
+    {
+      "form": "take place in / at / on ~",
+      "meaning": "〜で・〜に行われる"
+    },
+    {
+      "form": "the change taking place",
+      "meaning": "起こりつつある変化"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "行事",
+      "en": "The ceremony will take place in the main hall.",
+      "ja": "式典は大ホールで行われる。"
+    },
+    {
+      "source": "original",
+      "label": "時",
+      "en": "The meeting took place on Monday.",
+      "ja": "会議は月曜日に行われた。"
+    },
+    {
+      "source": "original",
+      "label": "変化",
+      "en": "Great changes are taking place in education.",
+      "ja": "教育の世界で大きな変化が起きている。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The story takes place in a small village in Spain.",
+      "ja": "その物語の舞台はスペインの小さな村だ。"
+    },
+    {
+      "source": "original",
+      "label": "化学",
+      "en": "The reaction takes place at high temperatures.",
+      "ja": "その反応は高温で起こる。"
+    }
+  ],
+  "check_points": [
+    "なぜ受け身にできないか言えるか",
+    "take the place of とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "be held への言いかえと、受け身にする誤りが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 129
+    }
+  ]
+}

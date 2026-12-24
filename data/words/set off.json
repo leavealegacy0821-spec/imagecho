@@ -1,0 +1,96 @@
+{
+  "word": "set off",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/set ˈɔːf/",
+  "core_image": {
+    "text": "止まっていたものを、ポンと動き出させる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"84\" y1=\"100\" x2=\"130\" y2=\"100\"/><polyline points=\"123,96.2 130,100 123,103.8\"/><circle cx=\"170\" cy=\"110\" r=\"12\"/><line x1=\"170\" y1=\"90\" x2=\"170\" y2=\"72\"/><line x1=\"186\" y1=\"96\" x2=\"200\" y2=\"82\"/><line x1=\"154\" y1=\"96\" x2=\"142\" y2=\"80\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動き出す</text></svg>"
+  },
+  "etymology": "set(ある状態に置く)+ off(離れて)→ 今いる場所・止まった状態から離す → (人が)出発する/(爆弾・警報を)作動させる/(出来事を)引き起こす",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to start a journey."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to make something such as an alarm or a bomb start working or explode."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to cause a series of events."
+    }
+  ],
+  "cautions": [
+    "I(自動詞)なら「出発する」、T(他動詞)なら「作動させる・引き起こす」",
+    "出発の行き先は for:set off for Kyoto",
+    "go off=警報・爆弾がひとりでに鳴る・爆発する(I)/set off=それを鳴らす・爆発させる(T)",
+    "set out は「目的をもって乗り出す」感じが強く、set out to do の形がある"
+  ],
+  "patterns": [
+    {
+      "form": "set off for A",
+      "meaning": "Aに向けて出発する"
+    },
+    {
+      "form": "set off an alarm",
+      "meaning": "警報を鳴らしてしまう"
+    },
+    {
+      "form": "set off a bomb",
+      "meaning": "爆弾を爆発させる"
+    },
+    {
+      "form": "set off a chain reaction",
+      "meaning": "連鎖反応を引き起こす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "出発",
+      "en": "We set off for the mountains before dawn.",
+      "ja": "私たちは夜明け前に山へ向けて出発した。"
+    },
+    {
+      "source": "original",
+      "label": "警報",
+      "en": "Smoke from the kitchen set off the fire alarm.",
+      "ja": "台所の煙で火災報知器が鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "爆発",
+      "en": "The boys were setting off fireworks on the beach.",
+      "ja": "少年たちは浜辺で花火を打ち上げていた。"
+    },
+    {
+      "source": "original",
+      "label": "引き金",
+      "en": "The arrest set off a wave of protests.",
+      "ja": "その逮捕が抗議の波を引き起こした。"
+    },
+    {
+      "source": "original",
+      "label": "語順",
+      "en": "Be careful with that button, or you will set it off.",
+      "ja": "そのボタンに気をつけて。さもないと作動させてしまうよ。"
+    }
+  ],
+  "check_points": [
+    "set off と go off の主語のちがいを言えるか",
+    "「出発する」と「引き起こす」が同じイメージだと言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "「出発する」(=leave)と「引き起こす」(=trigger)の両方が問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 122
+    }
+  ]
+}

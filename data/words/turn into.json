@@ -1,0 +1,86 @@
+{
+  "word": "turn into",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ˈtɜːrn ˌɪntuː/",
+  "core_image": {
+    "text": "くるりと変わって、別のものの中に入る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"60\" cy=\"118\" rx=\"28\" ry=\"10\"/><path d=\"M36 112 q8 -12 16 0 q8 -12 16 0 q8 -12 14 0\"/><line x1=\"98\" y1=\"104\" x2=\"136\" y2=\"90\"/><polyline points=\"128.1,88.8 136,90 130.7,96\"/><path d=\"M178 90 C150 50 140 90 178 94 C146 104 156 130 178 96 C200 130 210 104 178 94 C216 90 206 50 178 90\"/></g><text x=\"120\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">別のものになる</text></svg>"
+  },
+  "etymology": "turn(くるりと向きが変わる)+ into(別の状態の中へ)→ 変わって別のものの中に入る → 〜に変わる・〜に変える",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to become something different."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to make something become something different."
+    }
+  ],
+  "cautions": [
+    "I:A turns into B(AがBになる)/T:turn A into B(AをBに変える)",
+    "into の後ろは「変わった後の姿」",
+    "形容詞が続くなら into はいらない:turn red(赤くなる)"
+  ],
+  "patterns": [
+    {
+      "form": "turn into A",
+      "meaning": "Aに変わる"
+    },
+    {
+      "form": "turn A into B",
+      "meaning": "AをBに変える"
+    },
+    {
+      "form": "turn into a nightmare",
+      "meaning": "悪夢に変わる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "自然",
+      "en": "Caterpillars turn into butterflies.",
+      "ja": "イモムシはチョウになる。"
+    },
+    {
+      "source": "original",
+      "label": "変える",
+      "en": "They turned the old factory into a museum.",
+      "ja": "彼らは古い工場を博物館に変えた。"
+    },
+    {
+      "source": "original",
+      "label": "悪化",
+      "en": "The holiday turned into a nightmare.",
+      "ja": "その休暇は悪夢に変わった。"
+    },
+    {
+      "source": "original",
+      "label": "展開",
+      "en": "A small argument turned into a serious fight.",
+      "ja": "ささいな口論が深刻なけんかになった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The leaves turned red and then turned into dust.",
+      "ja": "葉は赤くなり、やがてちりになった。"
+    }
+  ],
+  "check_points": [
+    "turn red に into がいらない理由を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "change into / convert A into B と並べて問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 137
+    }
+  ]
+}

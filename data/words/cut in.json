@@ -1,0 +1,86 @@
+{
+  "word": "cut in",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/kʌt ˈɪn/",
+  "core_image": {
+    "text": "流れを切って、間に割り込む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"116\" r=\"12\"/><circle cx=\"76\" cy=\"116\" r=\"12\"/><circle cx=\"154\" cy=\"116\" r=\"12\"/><circle cx=\"190\" cy=\"116\" r=\"12\"/><circle cx=\"115\" cy=\"58\" r=\"12\"/><line x1=\"115\" y1=\"74\" x2=\"115\" y2=\"116\"/><polyline points=\"118.8,109 115,116 111.2,109\"/></g><text x=\"170\" y=\"54\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">割り込む</text></svg>"
+  },
+  "etymology": "cut(切る)+ in(中へ)→ 流れを切って中へ入る → (話に)口をはさむ/(列・車の前に)割り込む",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to interrupt somebody when they are speaking."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to move suddenly in front of another vehicle or person."
+    }
+  ],
+  "cautions": [
+    "I(自動詞)。割り込む相手は on:cut in on A",
+    "interrupt は T なので前置詞なし:interrupt A",
+    "cut off=相手の話を断ち切る/cut in=話の中に入り込む"
+  ],
+  "patterns": [
+    {
+      "form": "cut in",
+      "meaning": "口をはさむ・割り込む"
+    },
+    {
+      "form": "cut in on A",
+      "meaning": "Aに割り込む"
+    },
+    {
+      "form": "cut in line",
+      "meaning": "列に割り込む"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "話",
+      "en": "\"That is not true,\" she cut in.",
+      "ja": "「それは違います」と彼女が口をはさんだ。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "He kept cutting in on our conversation.",
+      "ja": "彼は私たちの会話に何度も割り込んできた。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "A black car cut in right in front of us.",
+      "ja": "黒い車が私たちのすぐ前に割り込んできた。"
+    },
+    {
+      "source": "original",
+      "label": "列",
+      "en": "It is rude to cut in line.",
+      "ja": "列に割り込むのは失礼だ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Please do not interrupt me; let me finish before you cut in.",
+      "ja": "話をさえぎらず、口をはさむのは最後まで聞いてからにしてください。"
+    }
+  ],
+  "check_points": [
+    "cut in と interrupt の、後ろの形のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "interrupt の言いかえとして会話文に出る。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 140
+    }
+  ]
+}

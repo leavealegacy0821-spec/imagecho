@@ -1,0 +1,83 @@
+{
+  "word": "at stake",
+  "pos": [
+    "形容詞句"
+  ],
+  "ipa": "/ət ˈsteɪk/",
+  "core_image": {
+    "text": "賭け台の上に、置かれてしまっている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"90\" width=\"120\" height=\"10\"/><line x1=\"72\" y1=\"100\" x2=\"72\" y2=\"140\"/><line x1=\"168\" y1=\"100\" x2=\"168\" y2=\"140\"/><ellipse cx=\"120\" cy=\"84\" rx=\"18\" ry=\"5\"/><ellipse cx=\"120\" cy=\"74\" rx=\"18\" ry=\"5\"/><ellipse cx=\"120\" cy=\"64\" rx=\"18\" ry=\"5\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">失うかもしれない</text></svg>"
+  },
+  "etymology": "at(〜の状態で)+ stake(賭け金)→ 賭け金として出された状態で → 負ければ失う → (命・名誉・将来が)かかっている",
+  "en_definitions": [
+    {
+      "pos": "形容詞句",
+      "text": "that can be won or lost, depending on the success of a particular action."
+    }
+  ],
+  "cautions": [
+    "主語は「失うかもしれない大切なもの」:Lives are at stake.",
+    "at risk=危険にさらされている(被害を受けそう)/at stake=結果しだいで失う(賭かっている)",
+    "名詞の前には置けず、後ろから修飾:the issues at stake",
+    "stake=杭 と同じつづりなので、文脈で見分ける"
+  ],
+  "patterns": [
+    {
+      "form": "A is at stake",
+      "meaning": "Aがかかっている"
+    },
+    {
+      "form": "have a lot at stake",
+      "meaning": "多くのものがかかっている"
+    },
+    {
+      "form": "what is at stake",
+      "meaning": "かかっているもの"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "命",
+      "en": "Thousands of lives are at stake.",
+      "ja": "何千もの命がかかっている。"
+    },
+    {
+      "source": "original",
+      "label": "名誉",
+      "en": "His reputation is at stake in this trial.",
+      "ja": "この裁判には彼の名声がかかっている。"
+    },
+    {
+      "source": "original",
+      "label": "後置",
+      "en": "We must understand the issues at stake.",
+      "ja": "私たちは、何がかかっているのかを理解しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "多く",
+      "en": "With so much at stake, nobody could sleep.",
+      "ja": "あまりに多くのものがかかっていて、誰も眠れなかった。"
+    },
+    {
+      "source": "original",
+      "label": "将来",
+      "en": "The future of the company is at stake.",
+      "ja": "会社の将来がかかっている。"
+    }
+  ],
+  "check_points": [
+    "at risk とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "環境・政治の長文で頻出。at risk との使い分け。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 172
+    }
+  ]
+}

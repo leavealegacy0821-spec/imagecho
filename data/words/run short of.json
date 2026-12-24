@@ -1,0 +1,83 @@
+{
+  "word": "run short of",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/rʌn ˈʃɔːrt əv/",
+  "core_image": {
+    "text": "使っていくうちに、残りが足りなくなる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"80\" y=\"46\" width=\"70\" height=\"94\"/><line x1=\"80\" y1=\"122\" x2=\"150\" y2=\"122\"/><line x1=\"88\" y1=\"131\" x2=\"142\" y2=\"131\"/><line x1=\"170\" y1=\"60\" x2=\"170\" y2=\"118\"/><polyline points=\"173.8,111 170,118 166.2,111\"/><line x1=\"80\" y1=\"64\" x2=\"150\" y2=\"64\" stroke-dasharray=\"4 4\"/></g><text x=\"204\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">減っていく</text></svg>"
+  },
+  "etymology": "run(〜の状態になる)+ short of(〜が足りない)→ 〜が足りない状態になる → 不足する",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to have less of something than you need."
+    }
+  ],
+  "cautions": [
+    "run short of=足りなくなってきた(まだ少しある)/run out of=使い切ってゼロになる",
+    "物を主語にすると of は消える:Water is running short.",
+    "run は「走る」ではなく「(悪い状態に)なる」:run dry(干上がる)と同じ",
+    "fall short of は「目標に届かない」"
+  ],
+  "patterns": [
+    {
+      "form": "run short of A",
+      "meaning": "Aが不足する"
+    },
+    {
+      "form": "A runs short",
+      "meaning": "Aが不足する"
+    },
+    {
+      "form": "run out of A",
+      "meaning": "Aを使い切る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "We are running short of money.",
+      "ja": "お金が足りなくなってきた。"
+    },
+    {
+      "source": "original",
+      "label": "物が主語",
+      "en": "Food supplies are running short.",
+      "ja": "食糧が不足してきている。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "I ran short of time and could not check my answers.",
+      "ja": "時間が足りず、答えの見直しができなかった。"
+    },
+    {
+      "source": "original",
+      "label": "人手",
+      "en": "Hospitals are running short of nurses.",
+      "ja": "病院では看護師が不足してきている。"
+    },
+    {
+      "source": "original",
+      "label": "段階",
+      "en": "First we ran short of water, and then we ran out of it.",
+      "ja": "まず水が不足し、それからすっかりなくなった。"
+    }
+  ],
+  "check_points": [
+    "run out of とのちがいを量で説明できるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "run out of との区別、物が主語のときの形が問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 190
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "hold up",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/hoʊld ˈʌp/",
+  "core_image": {
+    "text": "上げたまま、その場で支えて止めておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"78\" x2=\"94\" y2=\"36\"/><line x1=\"120\" y1=\"78\" x2=\"146\" y2=\"36\"/><rect x=\"76\" y=\"20\" width=\"88\" height=\"14\"/></g><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">持ち上げて</text><text x=\"200\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">止める</text></svg>"
+  },
+  "etymology": "hold(持ったまま保つ)+ up(上に)→ 上げて支える → (理論・体が)持ちこたえる/(流れを持ち上げて止める)遅らせる",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to support something and stop it from falling."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to delay or block the movement or progress of somebody or something."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to remain strong and working effectively."
+    }
+  ],
+  "cautions": [
+    "T「遅らせる」は受け身が多い:be held up in traffic(渋滞で足止めされる)",
+    "I なら「持ちこたえる」:The theory holds up.(その理論は通用する)",
+    "「手を上げろ」から「強盗をはたらく」の意味もある。名詞は holdup"
+  ],
+  "patterns": [
+    {
+      "form": "be held up by A",
+      "meaning": "Aで遅れる"
+    },
+    {
+      "form": "hold up a bank",
+      "meaning": "銀行に強盗に入る"
+    },
+    {
+      "form": "hold up under A",
+      "meaning": "Aに持ちこたえる"
+    },
+    {
+      "form": "hold up one’s hand",
+      "meaning": "手を上げる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "遅れ",
+      "en": "I was held up in traffic for an hour.",
+      "ja": "渋滞で1時間足止めされた。"
+    },
+    {
+      "source": "original",
+      "label": "工事",
+      "en": "Bad weather held up the construction.",
+      "ja": "悪天候で工事が遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "支える",
+      "en": "Four pillars hold up the roof.",
+      "ja": "4本の柱が屋根を支えている。"
+    },
+    {
+      "source": "original",
+      "label": "通用",
+      "en": "His theory does not hold up under close examination.",
+      "ja": "彼の理論は細かく調べると通用しない。"
+    },
+    {
+      "source": "original",
+      "label": "強盗",
+      "en": "Two men held up the bank yesterday.",
+      "ja": "昨日、2人組の男が銀行に押し入った。"
+    }
+  ],
+  "check_points": [
+    "「支える」と「遅らせる」を1つの絵で説明できるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be held up=be delayed の言いかえが定番。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 152
+    }
+  ]
+}
