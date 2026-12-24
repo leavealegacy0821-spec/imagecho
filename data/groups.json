@@ -364,7 +364,7 @@
     },
     {
       "title": "使い分け:調べる",
-      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through) ／ audit=第三者が帳簿・仕組みを1行ずつ正式に点検する ／ vet=採用・承認の前に人や案を念入りにふるいにかける ／ frisk=服の上から手でぽんぽん叩いて人の体の隠し物を調べる",
+      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through) ／ audit=第三者が帳簿・仕組みを1行ずつ正式に点検する ／ vet=採用・承認の前に人や案を念入りにふるいにかける ／ frisk=服の上から手でぽんぽん叩いて人の体の隠し物を調べる ／ scrutiny=がらくたの中まで一つずつ拾って見る厳しい精査・世間の目(come under scrutiny)",
       "words": [
         "investigate",
         "inspect",
@@ -380,7 +380,8 @@
         "sift",
         "audit",
         "vet",
-        "frisk"
+        "frisk",
+        "scrutiny"
       ]
     },
     {
@@ -2642,7 +2643,7 @@
     },
     {
       "title": "使い分け:動機・衝動",
-      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim) ／ impetus=うしろから押して物事全体を前へ進める勢い(give impetus to A)",
+      "note": "motive=内側から人を行動へ動かすわけ(犯罪の動機・下心) ／ incentive=外からぶら下げるごほうび・励み ／ impulse=考えるより先に突き動かす一瞬の力(on impulse) ／ stimulus=外からつついて反応を起こさせる刺激・きっかけ(複数 stimuli) ／ inducement=こちらへ引き入れるために差し出す誘い・見返り ／ whim=理由もなくふっとわいた軽い思いつき(on a whim) ／ impetus=うしろから押して物事全体を前へ進める勢い(give impetus to A) ／ momentum=いったん転がり出したものが止まらずに増していく勢い(gain/lose momentum。impetus=動き出させる一押し)",
       "words": [
         "motive",
         "incentive",
@@ -2650,7 +2651,8 @@
         "stimulus",
         "inducement",
         "whim",
-        "impetus"
+        "impetus",
+        "momentum"
       ]
     },
     {
@@ -2733,6 +2735,16 @@
         "purview",
         "ambit"
       ]
+    },
+    {
+      "title": "使い分け:余地・ゆとり",
+      "words": [
+        "room",
+        "margin",
+        "leeway",
+        "latitude"
+      ],
+      "note": "room=何かが入る・できる空き(room for improvement=改善の余地。数えない) ／ margin=はしの余白=差・ゆとりの幅(by a narrow margin) ／ leeway=決まった枠の中で少しずれてもよいゆとり(時間・予算・規則) ／ latitude=横にひろがる幅=自分でどうするか決めてよい自由・裁量(give A latitude)"
     },
     {
       "title": "使い分け:権力・影響力",
@@ -4520,7 +4532,7 @@
     },
     {
       "title": "使い分け:まじめ・怠け・頑固",
-      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A) ／ impetuous=考えるより先に感情の勢いで突き進む ／ indolent=苦労をいやがりのんびり楽をする怠惰(lazy のかたい語) ／ assiduous=そばに座りこんでこつこつ念入りに続ける(diligent より硬い) ／ cursory=表面をさっと走るだけで奥を見ない(a cursory glance) ／ perfunctory=心をこめず義務だから形だけすませる ／ circumspect=まわりをぐるりと見回してから慎重に動く(cautious より硬い)",
+      "note": "diligent=好きで選んでこつこつ励む ／ careful=気を配ってまちがいのないよう慎重に ／ lazy=動くのがおっくうでだらだら ／ stubborn=切り株のようにてこでも動かない頑固さ ／ arrogant=自分を上に置いて人を見下す ／ cautious=危険がないか一歩ずつ確かめる用心深さ ／ prudent=先を見通して賢くそなえる ／ reckless=結果を気にもかけず突っ走る無謀さ ／ obstinate=立ちはだかって理屈ぬきに意見を変えない強情さ(悪い意味) ／ hasty=急ぎすぎて考える前に動く ／ rash=危険を見ずに勢いだけで飛びこむ ／ impulsive=内からの衝動に押されて思わず動く ／ negligent=すべき義務の注意を放っておく(過失。negligible=わずかな と区別) ／ heedless=危険・忠告が見えていても気にもとめない(heedless of A) ／ impetuous=考えるより先に感情の勢いで突き進む ／ indolent=苦労をいやがりのんびり楽をする怠惰(lazy のかたい語) ／ assiduous=そばに座りこんでこつこつ念入りに続ける(diligent より硬い) ／ cursory=表面をさっと走るだけで奥を見ない(a cursory glance) ／ perfunctory=心をこめず義務だから形だけすませる ／ circumspect=まわりをぐるりと見回してから慎重に動く(cautious より硬い) ／ earnest=ふざけず、まっすぐ前を見て本気で取り組む(in earnest=本気で・本格的に。sincere=気持ちにうそがない)",
       "words": [
         "diligent",
         "careful",
@@ -4541,7 +4553,8 @@
         "assiduous",
         "cursory",
         "perfunctory",
-        "circumspect"
+        "circumspect",
+        "earnest"
       ]
     },
     {
@@ -4802,7 +4815,7 @@
     },
     {
       "title": "使い分け:美しい・かわいい",
-      "note": "beautiful=心をうつほど美しい(広い) ／ pretty=小ぶりでかわいらしくきれい(副詞:かなり) ／ cute=小さくて守りたくなるかわいさ ／ lovely=愛したくなるほどすてき ／ gorgeous=目をみはるほど豪華・すばらしい ／ handsome=(男性)整ってりりしい ／ elegant=えりすぐった上品さ ／ attractive=人の気持ちを引き寄せる ／ charming=魔法のように心をとらえる ／ ugly=ぞっとするほど見苦しい ／ graceful=流れるようになめらかで美しい動き(gracious=親切と区別) ／ dainty=小さくきゃしゃで、そっと扱いたいかわいさ",
+      "note": "beautiful=心をうつほど美しい(広い) ／ pretty=小ぶりでかわいらしくきれい(副詞:かなり) ／ cute=小さくて守りたくなるかわいさ ／ lovely=愛したくなるほどすてき ／ gorgeous=目をみはるほど豪華・すばらしい ／ handsome=(男性)整ってりりしい ／ elegant=えりすぐった上品さ ／ attractive=人の気持ちを引き寄せる ／ charming=魔法のように心をとらえる ／ ugly=ぞっとするほど見苦しい ／ graceful=流れるようになめらかで美しい動き(gracious=親切と区別) ／ dainty=小さくきゃしゃで、そっと扱いたいかわいさ ／ exquisite=探し出し選びぬいた、細部まで完璧な極上の美しさ",
       "words": [
         "beautiful",
         "pretty",
@@ -4815,7 +4828,8 @@
         "charming",
         "ugly",
         "graceful",
-        "dainty"
+        "dainty",
+        "exquisite"
       ]
     },
     {
@@ -5615,7 +5629,7 @@
     },
     {
       "title": "使い分け:暗い・寒々しい(雰囲気・見通し)",
-      "note": "gloomy=どんより暗く気分も重い ／ bleak=さえぎる物も温もりもなく寒々しい、見通しが暗い(a bleak future) ／ grim=にこりともしない険しさ、直視したくない厳しい事実(the grim reality) ／ dismal=雨雲の下のように陰気、出来がひどくお粗末(a dismal failure) ／ stark=飾りをはぎ取ってむき出し、差がくっきり(in stark contrast to) ／ somber=色も声も沈めた暗く厳かな空気(a somber mood) ／ gloom=光も気分もどんより沈んだうす暗さ(名詞。形容詞が gloomy)",
+      "note": "gloomy=どんより暗く気分も重い ／ bleak=さえぎる物も温もりもなく寒々しい、見通しが暗い(a bleak future) ／ grim=にこりともしない険しさ、直視したくない厳しい事実(the grim reality) ／ dismal=雨雲の下のように陰気、出来がひどくお粗末(a dismal failure) ／ stark=飾りをはぎ取ってむき出し、差がくっきり(in stark contrast to) ／ somber=色も声も沈めた暗く厳かな空気(a somber mood) ／ gloom=光も気分もどんより沈んだうす暗さ(名詞。形容詞が gloomy) ／ solemn=儀式のように笑いが消え、空気がしんと引きしまる(somber=暗く沈む/solemn=厳か)",
       "words": [
         "gloomy",
         "bleak",
@@ -5623,7 +5637,8 @@
         "dismal",
         "stark",
         "somber",
-        "gloom"
+        "gloom",
+        "solemn"
       ]
     },
     {
@@ -6140,7 +6155,7 @@
     },
     {
       "title": "使い分け:うれしい・悲しい",
-      "note": "happy=運がめぐって満ち足りた幸せ ／ glad=あることを知ってほっとうれしい(補語だけ) ／ cheerful=明るい顔つきで朗らか ／ excited=気持ちがわき立ちわくわく(exciting=物事) ／ sad=心が重く沈んでかなしい ／ unhappy=満ち足りず不満・不幸 ／ miserable=あわれなほどみじめでつらい ／ depressed=下へ押しさげられ落ちこんだ ／ lonely=ひとりぼっちでさびしい(alone=ひとりで) ／ bored=おもしろくなくあきあき(boring=物事) ／ sullen=不満をかかえてむくれて黙りこむ ／ morose=気分が沈みこんで陰気なまま",
+      "note": "happy=運がめぐって満ち足りた幸せ ／ glad=あることを知ってほっとうれしい(補語だけ) ／ cheerful=明るい顔つきで朗らか ／ excited=気持ちがわき立ちわくわく(exciting=物事) ／ sad=心が重く沈んでかなしい ／ unhappy=満ち足りず不満・不幸 ／ miserable=あわれなほどみじめでつらい ／ depressed=下へ押しさげられ落ちこんだ ／ lonely=ひとりぼっちでさびしい(alone=ひとりで) ／ bored=おもしろくなくあきあき(boring=物事) ／ sullen=不満をかかえてむくれて黙りこむ ／ morose=気分が沈みこんで陰気なまま ／ poignant=悲しさ・切なさが胸をちくりと刺す(moving=心を動かす全般)",
       "words": [
         "happy",
         "glad",
@@ -6153,7 +6168,8 @@
         "lonely",
         "bored",
         "sullen",
-        "morose"
+        "morose",
+        "poignant"
       ]
     },
     {
@@ -8010,9 +8026,10 @@
         "feature",
         "attribute",
         "property",
-        "quality"
+        "quality",
+        "hallmark"
       ],
-      "note": "trait=その人を形づくる性格の線・遺伝形質 ／ characteristic=それだと見分けられる刻まれたしるし(be characteristic of A) ／ feature=目に見えて目立つ部分・顔立ち・機能 ／ attribute=その人・物に属すると考えられる性質 ／ property=物がもともと持つ性質(化学的性質) ／ quality=質・(人の)資質"
+      "note": "trait=その人を形づくる性格の線・遺伝形質 ／ characteristic=それだと見分けられる刻まれたしるし(be characteristic of A) ／ feature=目に見えて目立つ部分・顔立ち・機能 ／ attribute=その人・物に属すると考えられる性質 ／ property=物がもともと持つ性質(化学的性質) ／ quality=質・(人の)資質 ／ hallmark=本物の証しに押す刻印=「これぞAだ」と言える決定的な特徴(the hallmark of A)"
     },
     {
       "title": "使い分け:受けついだもの",
@@ -8472,13 +8489,14 @@
     },
     {
       "title": "使い分け:見せかけ・口実",
-      "note": "guise=中身はそのままで外の装いだけ変える(under the guise of A=A を装って) ／ pretext=本当の目的の前に織りこんだ表向きの理由(on the pretext of A=A を口実に) ／ pretense=前に広げて見せる「ふり」(under false pretenses=偽って、make no pretense of) ／ facade=建物の正面だけ立派に見せた顔(behind a facade of calm) ／ veneer=安い木に薄く貼った上等な表面=はがれやすいうわべ(a thin veneer of politeness)",
+      "note": "guise=中身はそのままで外の装いだけ変える(under the guise of A=A を装って) ／ pretext=本当の目的の前に織りこんだ表向きの理由(on the pretext of A=A を口実に) ／ pretense=前に広げて見せる「ふり」(under false pretenses=偽って、make no pretense of) ／ facade=建物の正面だけ立派に見せた顔(behind a facade of calm) ／ veneer=安い木に薄く貼った上等な表面=はがれやすいうわべ(a thin veneer of politeness) ／ semblance=中身はなくても外から見ると本物に少し似て見える形(a semblance of order)",
       "words": [
         "guise",
         "pretext",
         "pretense",
         "facade",
-        "veneer"
+        "veneer",
+        "semblance"
       ]
     },
     {

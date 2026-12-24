@@ -1,0 +1,94 @@
+{
+  "word": "momentum",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/moʊˈmentəm/",
+  "core_image": {
+    "text": "転がり出した玉が、止まらずにどんどん勢いを増す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"60\" x2=\"200\" y2=\"140\"/><circle cx=\"80\" cy=\"73\" r=\"12\"/><circle cx=\"150\" cy=\"100\" r=\"16\"/><line x1=\"180\" y1=\"104\" x2=\"216\" y2=\"120\"/><polyline points=\"211.1,113.6 216,120 208,120.7\"/></g><text x=\"150\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">勢い</text></svg>"
+  },
+  "etymology": "ラテン語 movere(動かす)→ momentum(動く力)→ ①(物理)運動量 ②(物事の)はずみ・勢い",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the force that keeps something moving or developing; (in physics) the quantity of motion of a moving body."
+    }
+  ],
+  "cautions": [
+    "gain / gather momentum(勢いを増す)と lose momentum(勢いを失う)がセットで出る",
+    "impetus=うしろから押して動き出させる力/momentum=いったん動いたものが止まらずに続く勢い",
+    "数えない名詞として使うのがふつう",
+    "物理では「運動量」"
+  ],
+  "patterns": [
+    {
+      "form": "gain / gather momentum",
+      "meaning": "勢いを増す"
+    },
+    {
+      "form": "lose momentum",
+      "meaning": "勢いを失う"
+    },
+    {
+      "form": "keep up / maintain momentum",
+      "meaning": "勢いを保つ"
+    },
+    {
+      "form": "build momentum",
+      "meaning": "勢いをつける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "運動",
+      "en": "The campaign gained momentum after the TV debate.",
+      "ja": "テレビ討論のあと、その運動は勢いを増した。"
+    },
+    {
+      "source": "original",
+      "label": "失う",
+      "en": "The team lost momentum in the second half.",
+      "ja": "そのチームは後半に勢いを失った。"
+    },
+    {
+      "source": "original",
+      "label": "保つ",
+      "en": "We need to keep up the momentum of the reform.",
+      "ja": "私たちは改革の勢いを保つ必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "物理",
+      "en": "A heavier object moving at the same speed has more momentum.",
+      "ja": "同じ速さで動くなら、重い物体ほど運動量が大きい。"
+    },
+    {
+      "source": "original",
+      "label": "坂",
+      "en": "The ball gathered momentum as it rolled down the hill.",
+      "ja": "その玉は坂を転がり落ちるにつれて勢いを増した。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The economic recovery is losing momentum.",
+      "ja": "景気の回復は勢いを失いつつある。"
+    }
+  ],
+  "check_points": [
+    "gain momentum / lose momentum の意味がわかるか",
+    "impetus とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で gain momentum が「広がる・勢いづく」の意味で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5824
+    }
+  ]
+}
