@@ -1,0 +1,99 @@
+{
+  "word": "cache",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/kæʃ/",
+  "core_image": {
+    "text": "見つからない所に、こっそりしまった隠し場所",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"110\" width=\"40\" height=\"30\"/><line x1=\"40\" y1=\"110\" x2=\"80\" y2=\"140\"/><line x1=\"80\" y1=\"110\" x2=\"40\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"150\" y2=\"96\"/><line x1=\"170\" y1=\"74\" x2=\"182\" y2=\"96\"/><line x1=\"140\" y1=\"90\" x2=\"88\" y2=\"120\"/><polyline points=\"96,119.8 88,120 92.2,113.2\"/></g><text x=\"60\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">隠し場所</text></svg>"
+  },
+  "etymology": "フランス語 cacher(隠す)→ 隠しておく場所 → 隠した物(武器・食料など)の貯え → コンピュータのキャッシュ(すぐ使えるように取っておくデータ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a hidden store of things such as weapons or food; a hidden place where things are kept."
+    },
+    {
+      "pos": "名詞",
+      "text": "(computing) a part of memory that stores data so it can be found quickly."
+    },
+    {
+      "pos": "動詞",
+      "text": "to store things in a hidden or safe place."
+    }
+  ],
+  "cautions": [
+    "a cache of A=Aの隠し場所・隠した貯え(a cache of weapons)",
+    "hoard=こっそりため込む(行為・ため込んだ物)/cache=隠し場所に隠した貯え",
+    "発音は /kæʃ/(cash と同じ)。cachet(威信)と区別",
+    "動詞 cache=隠しておく・(データを)一時保存する"
+  ],
+  "patterns": [
+    {
+      "form": "a cache of A",
+      "meaning": "Aの隠し場所・隠した貯え"
+    },
+    {
+      "form": "an arms cache",
+      "meaning": "武器の隠し場所"
+    },
+    {
+      "form": "clear the cache",
+      "meaning": "キャッシュを消す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "隠した武器",
+      "en": "Police discovered a cache of weapons in the basement.",
+      "ja": "警察は地下室で武器の隠し場所を発見した。"
+    },
+    {
+      "source": "original",
+      "label": "動物の貯え",
+      "en": "Squirrels make caches of nuts for the winter.",
+      "ja": "リスは冬に備えて木の実を隠しておく。"
+    },
+    {
+      "source": "original",
+      "label": "隠した食料",
+      "en": "The explorers left a cache of food along the route.",
+      "ja": "探検隊はルートの途中に食料を隠しておいた。"
+    },
+    {
+      "source": "original",
+      "label": "キャッシュ",
+      "en": "Try clearing your browser's cache if the page will not load.",
+      "ja": "ページが表示されないならブラウザのキャッシュを消してみて。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "A cache of old coins was found under the floor.",
+      "ja": "床下から古い硬貨の隠し場所が見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The birds cache seeds in the bark of trees.",
+      "ja": "その鳥は木の皮に種を隠しておく。"
+    }
+  ],
+  "check_points": [
+    "a cache of A の意味がわかるか",
+    "hoard とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動物の行動(食料を隠す)や事件の長文に出る。発音 /kæʃ/ に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5783
+    }
+  ]
+}

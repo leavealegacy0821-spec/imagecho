@@ -1,0 +1,95 @@
+{
+  "word": "sniffle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsnɪfəl/",
+  "core_image": {
+    "text": "鼻水が出て、何度もすすり上げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"110\" cy=\"52\" r=\"10\"/><line x1=\"110\" y1=\"62\" x2=\"110\" y2=\"106\"/><line x1=\"110\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"110\" y1=\"106\" x2=\"120\" y2=\"140\"/><polyline points=\"110,74 98,64 104,54\"/><path d=\"M118 56 Q122 64 118 70\"/><path d=\"M128 44 Q134 40 140 44\"/><path d=\"M130 52 Q136 48 142 52\"/></g><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ズズッ</text></svg>"
+  },
+  "etymology": "sniff(くんくん鼻で吸う)+ -le(くり返し)→ 何度も鼻をすする → (かぜ・泣いたあとで)鼻をぐずぐずさせる → (名詞)the sniffles=鼻かぜ",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to breathe in noisily through your nose again and again, because you have a cold or are crying."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act or sound of sniffling; (the sniffles) a slight cold."
+    }
+  ],
+  "cautions": [
+    "sniff=くんくん短く吸ってかぐ(においをかぐ)/sniffle=鼻水で何度もすすり上げる",
+    "have the sniffles=軽い鼻かぜをひいている",
+    "泣いたあとの様子にも使う(sniffle and wipe one's eyes)",
+    "sneeze=くしゃみ、cough=せき と区別"
+  ],
+  "patterns": [
+    {
+      "form": "sniffle",
+      "meaning": "鼻をすする"
+    },
+    {
+      "form": "have the sniffles",
+      "meaning": "鼻かぜをひいている"
+    },
+    {
+      "form": "sniffle and sob",
+      "meaning": "鼻をすすって泣く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "鼻をすする",
+      "en": "The boy sniffled and wiped his nose on his sleeve.",
+      "ja": "少年は鼻をすすって袖で鼻をふいた。"
+    },
+    {
+      "source": "original",
+      "label": "the sniffles",
+      "en": "I have the sniffles, but it's not serious.",
+      "ja": "鼻かぜぎみだけど、たいしたことはない。"
+    },
+    {
+      "source": "original",
+      "label": "泣いたあと",
+      "en": "She sniffled quietly after the movie ended.",
+      "ja": "映画が終わったあと、彼女は静かに鼻をすすっていた。"
+    },
+    {
+      "source": "original",
+      "label": "かぜ",
+      "en": "He was sniffling all through the lesson.",
+      "ja": "彼は授業中ずっと鼻をぐずぐずさせていた。"
+    },
+    {
+      "source": "original",
+      "label": "sniff とのちがい",
+      "en": "The dog sniffed the ground, while its owner sniffled in the cold.",
+      "ja": "犬は地面のにおいをかぎ、飼い主は寒さで鼻をすすっていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "I could hear sniffles from the back of the room.",
+      "ja": "部屋の後ろから鼻をすする音が聞こえた。"
+    }
+  ],
+  "check_points": [
+    "sniff とのちがいを言えるか",
+    "have the sniffles の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文でかぜ・泣いた場面の描写に出る。sniff との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5781
+    }
+  ]
+}

@@ -1409,7 +1409,7 @@
     },
     {
       "title": "使い分け:集める・ためる",
-      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する) ／ reap=実ったものをざっくり刈り取る=努力の成果を得る(reap the benefits) ／ glean=落ち穂を拾うように情報のかけらを少しずつ集める(glean A from B) ／ congregate=群れ(greg)のように人・動物が自然と寄り集まる(自動詞) ／ aggregate=ばらばらの数・物を寄せ集めた総計(in the aggregate) ／ disband=集めた組織をほどいて解散する(集めるの逆)",
+      "note": "gather=散らばったものを集める ／ assemble=部品・人を組み立てる・集める ／ accumulate=少しずつたまる ／ store=取っておく ／ stock=在庫として蓄える ／ compile=集めて1つにまとめる ／ hoard=人に見せずこっそりため込む ／ amass=時間をかけて大きな山に積み上げる ／ stockpile=もしもの時に備えて計画的に備蓄する ／ garner=あちこちから支持・注目などを集めて得る ／ convene=会議のために正式に呼び集める ／ muster=ここ一番で力・勇気・人をかき集める(muster up courage) ／ rally=散ったものが再びまとまって勢いを取り戻す ／ mobilize=集めるだけでなく一斉に動ける態勢にする(動員する) ／ reap=実ったものをざっくり刈り取る=努力の成果を得る(reap the benefits) ／ glean=落ち穂を拾うように情報のかけらを少しずつ集める(glean A from B) ／ congregate=群れ(greg)のように人・動物が自然と寄り集まる(自動詞) ／ aggregate=ばらばらの数・物を寄せ集めた総計(in the aggregate) ／ disband=集めた組織をほどいて解散する(集めるの逆) ／ cache=見つからない所にこっそり隠した貯え・隠し場所 ／ trove=見つけたら宝がざくざく出てくる宝の山(a treasure trove of A=Aの宝庫)",
       "words": [
         "gather",
         "assemble",
@@ -1429,7 +1429,9 @@
         "glean",
         "congregate",
         "aggregate",
-        "disband"
+        "disband",
+        "cache",
+        "trove"
       ]
     },
     {
@@ -5007,7 +5009,7 @@
     },
     {
       "title": "使い分け:食べる・飲む",
-      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも) ／ imbibe=体や心の中へ吸いこむ(酒を飲む・考えを吸収する、硬い語) ／ swig=びんから口へぐいっとあおる ／ chomp=大口で音を立ててむしゃむしゃかむ ／ masticate=消化のために歯ですりつぶす(chew の学術語)",
+      "note": "eat=口に入れてかんで飲みこむ(ate ／ eaten) ／ bite=歯でがぶりとかみつく ／ chew=歯で何度もかみくだく ／ nibble=小さくちょこちょこかじる ／ devour=がつがつ平らげる ／ lick=舌でぺろりとなめる ／ feast=ごちそうをたっぷり ／ drink=液体を流しこむ(drank ／ drunk) ／ sip=少しずつちびちびすする ／ gulp=ごくりと一気に飲みこむ ／ swallow=のどへ飲みこむ ／ gorge=のどいっぱいまでつめこむ(gorge oneself on) ／ gnaw=かたい物を歯でガリガリけずる(gnaw at=心をむしばむ) ／ munch=音を立ててむしゃむしゃかむ ／ gobble=急いでかまずにがつがつのみこむ(gobble up=使い尽くす) ／ slurp=音を立ててずずっとすする ／ guzzle=大量の飲み物をがぶがぶ流しこむ(燃料も) ／ voracious=大きな口で次々のみこむ(a voracious reader) ／ glutton=いつも食べすぎる人(a glutton for punishment) ／ binge=短い間に一気につめこむ(binge on A ／ binge-watch) ／ ingest=(硬い)口から体の中へ取りこむ(薬・毒・プラスチックも) ／ imbibe=体や心の中へ吸いこむ(酒を飲む・考えを吸収する、硬い語) ／ swig=びんから口へぐいっとあおる ／ chomp=大口で音を立ててむしゃむしゃかむ ／ masticate=消化のために歯ですりつぶす(chew の学術語) ／ suck=口をすぼめて中へ吸いこむ(ストロー・飴) ／ crunch=かたい物をバリッと音を立ててかみくだく",
       "words": [
         "eat",
         "bite",
@@ -5033,7 +5035,9 @@
         "imbibe",
         "swig",
         "chomp",
-        "masticate"
+        "masticate",
+        "suck",
+        "crunch"
       ]
     },
     {
@@ -6225,11 +6229,12 @@
     },
     {
       "title": "使い分け:積む・山",
-      "note": "pile=無造作にどさっと積み重なった山 ／ heap=ごちゃっと盛り上がった大きな山 ／ stack=同じ形のものをきちんと積み重ねる",
+      "note": "pile=無造作にどさっと積み重なった山 ／ heap=ごちゃっと盛り上がった大きな山 ／ stack=同じ形のものをきちんと積み重ねる ／ mound=土などがこんもり丸く盛り上がった小山(古墳・マウンド)",
       "words": [
         "pile",
         "heap",
-        "stack"
+        "stack",
+        "mound"
       ]
     },
     {
@@ -7066,7 +7071,7 @@
     },
     {
       "title": "使い分け:息・汗・せき",
-      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする ／ strangle=外から首をぎゅっとしめて止める(比ゆ:経済・成長をしめつける) ／ throttle=のどをしぼるように流れる量を細くする(at full throttle=全力で) ／ suffocate=空気がなくて息ができない(feel suffocated=息苦しい) ／ asphyxiate=酸素が届かず窒息する(suffocate のかたい医学的な語)",
+      "note": "breath=(名詞)すったりはいたりする息(out of breath) ／ breathe=(動詞)空気をすいこみはき出す( ／ briːð ／ ) ／ inhale=空気・煙を体の中へ吸いこむ(breathe in) ／ exhale=体の中の息を外へ吐き出す(breathe out) ／ gasp=驚いてはっと一回息をのむ・苦しくてあえぐ ／ pant=走ったあとハアハアと短い息を続ける ／ choke=のどがふさがって息・声がつまる(choke on) ／ wheeze=せまい気管をヒューヒュー鳴らして息をする ／ strangle=外から首をぎゅっとしめて止める(比ゆ:経済・成長をしめつける) ／ throttle=のどをしぼるように流れる量を細くする(at full throttle=全力で) ／ suffocate=空気がなくて息ができない(feel suffocated=息苦しい) ／ asphyxiate=酸素が届かず窒息する(suffocate のかたい医学的な語) ／ gargle=上を向いてのどの奥で水をガラガラ鳴らす(うがい) ／ sniffle=鼻水で何度もすすり上げる(sniff=においをかぐ と別)",
       "words": [
         "breath",
         "breathe",
@@ -7079,7 +7084,9 @@
         "strangle",
         "throttle",
         "suffocate",
-        "asphyxiate"
+        "asphyxiate",
+        "gargle",
+        "sniffle"
       ]
     },
     {
@@ -7989,9 +7996,18 @@
         "legacy",
         "inheritance",
         "bequest",
-        "endowment"
+        "endowment",
+        "heirloom"
       ],
-      "note": "heritage=社会がみんなで昔から受けついできた文化の宝(cultural heritage) ／ legacy=去った人・時代・出来事があとに置いていったもの(良くも悪くも) ／ inheritance=親から子へ手わたされる個人の相続財産・遺伝 ／ bequest=亡くなる人が遺言で「これを〜に」と言い残したもの(遺贈。学校・団体へも) ／ endowment=中へ持たせてあたえたもの=運営を長く支える基金・生まれつきの才能(be endowed with)"
+      "note": "heritage=社会がみんなで昔から受けついできた文化の宝(cultural heritage) ／ legacy=去った人・時代・出来事があとに置いていったもの(良くも悪くも) ／ inheritance=親から子へ手わたされる個人の相続財産・遺伝 ／ bequest=亡くなる人が遺言で「これを〜に」と言い残したもの(遺贈。学校・団体へも) ／ endowment=中へ持たせてあたえたもの=運営を長く支える基金・生まれつきの才能(be endowed with) ／ heirloom=親から子へ代々手わたされてきた1つの家宝(物)"
+    },
+    {
+      "title": "使い分け:記念・思い出の品",
+      "words": [
+        "souvenir",
+        "memento"
+      ],
+      "note": "souvenir=その場所を思い出すために持ち帰る旅・行事の記念品(人にあげる gift と別) ／ memento=人や出来事を心に呼びもどす個人的な小さな形見"
     },
     {
       "title": "使い分け:あとをつぐ人・前の人",
