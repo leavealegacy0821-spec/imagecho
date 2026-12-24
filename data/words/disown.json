@@ -1,0 +1,94 @@
+{
+  "word": "disown",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪsˈoʊn/",
+  "core_image": {
+    "text": "自分のものと認めず、縁を切って手放す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"170\" cy=\"62\" r=\"10\"/><line x1=\"170\" y1=\"72\" x2=\"170\" y2=\"110\"/><line x1=\"170\" y1=\"110\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"110\" x2=\"180\" y2=\"140\"/><line x1=\"115\" y1=\"40\" x2=\"115\" y2=\"140\"/><line x1=\"90\" y1=\"80\" x2=\"60\" y2=\"80\"/><polyline points=\"67,83.8 60,80 67,76.2\"/></g><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">縁を切る</text></svg>"
+  },
+  "etymology": "dis-(反対)+ own(自分のものと認める)→ 自分のものだと認めない → (家族・子と)縁を切る/(発言・行動との)関係を否定する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to say that you no longer want to have any connection with someone, especially a family member."
+    },
+    {
+      "pos": "動詞",
+      "text": "to say that you are not responsible for something."
+    }
+  ],
+  "cautions": [
+    "disown A=A(子・家族)と縁を切る。「勘当する」の感じ",
+    "発言・行動に対して「自分は関係ない」と否定する意味もある",
+    "abandon=見捨てて去る/disown=「自分のもの(身内)ではない」と宣言する",
+    "own=(動詞)自分のものと認める、がもとにある"
+  ],
+  "patterns": [
+    {
+      "form": "disown A",
+      "meaning": "Aと縁を切る"
+    },
+    {
+      "form": "be disowned by A",
+      "meaning": "Aに勘当される"
+    },
+    {
+      "form": "disown A's remarks",
+      "meaning": "Aの発言との関係を否定する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "勘当",
+      "en": "His father disowned him for marrying against his wishes.",
+      "ja": "父親は意に反して結婚した彼を勘当した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "She was disowned by her family.",
+      "ja": "彼女は家族から縁を切られた。"
+    },
+    {
+      "source": "original",
+      "label": "発言",
+      "en": "The party quickly disowned the candidate's comments.",
+      "ja": "党はすぐにその候補者の発言を党としてのものではないと否定した。"
+    },
+    {
+      "source": "original",
+      "label": "過去",
+      "en": "He later disowned the views he held as a young man.",
+      "ja": "彼は後に、若いころの考えを自分のものではないと否定した。"
+    },
+    {
+      "source": "original",
+      "label": "脅し",
+      "en": "My parents threatened to disown me if I left school.",
+      "ja": "学校をやめたら勘当すると両親に脅された。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "The government disowned any part in the attack.",
+      "ja": "政府はその攻撃への関与を一切否定した。"
+    }
+  ],
+  "check_points": [
+    "disown A の意味がわかるか",
+    "abandon とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文で disown(勘当する)、評論で「発言との関係を否定する」の意味が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5805
+    }
+  ]
+}

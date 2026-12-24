@@ -1,0 +1,98 @@
+{
+  "word": "undercut",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌʌndərˈkʌt/",
+  "core_image": {
+    "text": "下からけずって、相手の土台を弱くする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"40\" width=\"60\" height=\"60\"/><polygon points=\"96,100 144,100 132,140 108,140\"/><line x1=\"60\" y1=\"124\" x2=\"104\" y2=\"124\"/><line x1=\"30\" y1=\"124\" x2=\"60\" y2=\"124\"/><polyline points=\"53,120.2 60,124 53,127.8\"/></g><text x=\"190\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">下からけずる</text></svg>"
+  },
+  "etymology": "under(下を)+ cut(切る)→ 下のほうを切りこむ → 相手より安い値をつけて(値段の下をくぐって)客を奪う → 土台をけずって(立場・努力・主張を)弱める。活用は undercut-undercut-undercut",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to sell goods or services more cheaply than a competitor."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make something weaker or less effective."
+    }
+  ],
+  "cautions": [
+    "活用は cut と同じ:undercut-undercut-undercut(-ing 形は undercutting)",
+    "undercut A=Aより安く売る(A は競争相手)",
+    "undercut=undermine に近い「土台を弱める」意味も重要(努力・権威・主張を)",
+    "undermine=下を掘ってじわじわ崩す/undercut=値や効果を下からけずって出し抜く"
+  ],
+  "patterns": [
+    {
+      "form": "undercut A",
+      "meaning": "Aより安く売る"
+    },
+    {
+      "form": "undercut A by B",
+      "meaning": "AよりBだけ安くする"
+    },
+    {
+      "form": "undercut A's efforts",
+      "meaning": "Aの努力を台なしにする"
+    },
+    {
+      "form": "undercut A's authority",
+      "meaning": "Aの権威を弱める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "値下げ",
+      "en": "The new supermarket undercut its rivals by 10 percent.",
+      "ja": "新しいスーパーは競合店より1割安く売った。"
+    },
+    {
+      "source": "original",
+      "label": "競争",
+      "en": "Small shops cannot survive if big chains keep undercutting them.",
+      "ja": "大手チェーンが安売りを続ければ小さな店は生き残れない。"
+    },
+    {
+      "source": "original",
+      "label": "努力を台なしに",
+      "en": "His careless remarks undercut all our efforts.",
+      "ja": "彼の不用意な発言が私たちの努力をすべて台なしにした。"
+    },
+    {
+      "source": "original",
+      "label": "権威",
+      "en": "The scandal undercut the minister's authority.",
+      "ja": "その不祥事で大臣の権威が弱まった。"
+    },
+    {
+      "source": "original",
+      "label": "主張",
+      "en": "New data undercut the claim that the drug is safe.",
+      "ja": "新しいデータがその薬は安全だという主張を弱めた。"
+    },
+    {
+      "source": "original",
+      "label": "安い労働",
+      "en": "Cheap imports are undercutting local farmers.",
+      "ja": "安い輸入品が地元の農家の価格を下回っている。"
+    }
+  ],
+  "check_points": [
+    "過去形も undercut だとわかるか",
+    "「安く売る」と「弱める」の2つの意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で「安売りで競合を出し抜く」、評論で「主張を弱める」の意味が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5800
+    }
+  ]
+}

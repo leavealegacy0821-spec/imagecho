@@ -1,0 +1,98 @@
+{
+  "word": "circumscribe",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsɜːrkəmskraɪb/",
+  "core_image": {
+    "text": "まわりに線を引いて、その中だけに閉じこめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><ellipse cx=\"120\" cy=\"84\" rx=\"58\" ry=\"56\"/></g><text x=\"210\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">囲む</text></svg>"
+  },
+  "etymology": "ラテン語 circum(まわりに)+ scribere(書く)→ まわりに線を書く → 範囲を囲って区切る → (権力・自由・活動を)制限する。be circumscribed by A の形が多い",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to limit something, especially someone's power or freedom."
+    },
+    {
+      "pos": "動詞",
+      "text": "to draw a line around something."
+    }
+  ],
+  "cautions": [
+    "かたい語:「権力・自由・役割を(枠で)制限する」",
+    "be circumscribed by A=Aによって制限されている(受け身が多い)",
+    "limit=量・数を上限で抑える/circumscribe=まわりを線で囲って範囲を狭める",
+    "数学では「外接させる」(a circumscribed circle=外接円)"
+  ],
+  "patterns": [
+    {
+      "form": "circumscribe A",
+      "meaning": "Aを制限する"
+    },
+    {
+      "form": "be circumscribed by A",
+      "meaning": "Aによって制限されている"
+    },
+    {
+      "form": "narrowly circumscribed",
+      "meaning": "厳しく範囲が限られた"
+    },
+    {
+      "form": "circumscribe A's power",
+      "meaning": "Aの権力を制限する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "権力の制限",
+      "en": "The new law circumscribes the power of the police.",
+      "ja": "新しい法律は警察の権力を制限している。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Women's lives were circumscribed by tradition.",
+      "ja": "女性の生活は伝統によって制限されていた。"
+    },
+    {
+      "source": "original",
+      "label": "役割",
+      "en": "His role in the project is narrowly circumscribed.",
+      "ja": "そのプロジェクトでの彼の役割は狭く限られている。"
+    },
+    {
+      "source": "original",
+      "label": "自由",
+      "en": "Their freedom was circumscribed by strict rules.",
+      "ja": "彼らの自由は厳しい規則によって制限されていた。"
+    },
+    {
+      "source": "original",
+      "label": "範囲",
+      "en": "Our choices are circumscribed by our budget.",
+      "ja": "私たちの選択肢は予算によって限られている。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "Draw a circle that circumscribes the triangle.",
+      "ja": "その三角形に外接する円をかきなさい。"
+    }
+  ],
+  "check_points": [
+    "be circumscribed by A の意味がわかるか",
+    "limit とのちがい(まわりを囲って狭める)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "be circumscribed by A(Aに制限される)が歴史・社会の評論文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5803
+    }
+  ]
+}

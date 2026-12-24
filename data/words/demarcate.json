@@ -1,0 +1,94 @@
+{
+  "word": "demarcate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈdiːmɑːrkeɪt/",
+  "core_image": {
+    "text": "地面に線を引いて、ここからここまでと分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"140\" stroke-dasharray=\"6 6\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><rect x=\"160\" y=\"100\" width=\"40\" height=\"40\"/></g><text x=\"150\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">境界線</text></svg>"
+  },
+  "etymology": "スペイン語 demarcar(de-+marcar 印をつける)→ 境に印をつける → 境界線を定める → 範囲・役割・ちがいをはっきり区切る → demarcation(境界・区分)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to show or decide the limits of an area, or the difference between things."
+    }
+  ],
+  "cautions": [
+    "demarcate A=Aの境界を定める/範囲をはっきり区切る",
+    "demarcate A from B=AとBを区別する(from を使う)",
+    "名詞 demarcation(境界・区分):a demarcation line=境界線",
+    "distinguish=見分ける/demarcate=実際に境界線を引いて分ける"
+  ],
+  "patterns": [
+    {
+      "form": "demarcate A",
+      "meaning": "Aの境界を定める"
+    },
+    {
+      "form": "demarcate A from B",
+      "meaning": "AをBと区別する"
+    },
+    {
+      "form": "clearly demarcated",
+      "meaning": "はっきり区切られた"
+    },
+    {
+      "form": "a demarcation line",
+      "meaning": "境界線"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "White lines demarcate the parking spaces.",
+      "ja": "白い線が駐車スペースを区切っている。"
+    },
+    {
+      "source": "original",
+      "label": "国境",
+      "en": "The river demarcates the border between the two countries.",
+      "ja": "その川が2国の国境になっている。"
+    },
+    {
+      "source": "original",
+      "label": "役割",
+      "en": "We need to demarcate the duties of each department.",
+      "ja": "各部署の仕事の範囲をはっきり分ける必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "区別",
+      "en": "It is hard to demarcate science from pseudoscience.",
+      "ja": "科学をえせ科学と区別するのは難しい。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The fields are clearly demarcated by stone walls.",
+      "ja": "畑は石垣ではっきり区切られている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The demarcation between work and private life has blurred.",
+      "ja": "仕事と私生活の境目があいまいになった。"
+    }
+  ],
+  "check_points": [
+    "demarcate A from B の意味がわかるか",
+    "demarcation の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論で demarcate / demarcation(境界を引く・区分)が「境目があいまいになる」話題と出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5804
+    }
+  ]
+}
