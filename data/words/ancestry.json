@@ -1,0 +1,94 @@
+{
+  "word": "ancestry",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈænsestri/",
+  "core_image": {
+    "text": "自分の前を歩いてきた先祖たちの長い列",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"30\" cy=\"96\" r=\"7\"/><line x1=\"30\" y1=\"103\" x2=\"30\" y2=\"140\"/><circle cx=\"70\" cy=\"96\" r=\"7\"/><line x1=\"70\" y1=\"103\" x2=\"70\" y2=\"140\"/><circle cx=\"110\" cy=\"96\" r=\"7\"/><line x1=\"110\" y1=\"103\" x2=\"110\" y2=\"140\"/><circle cx=\"150\" cy=\"96\" r=\"7\"/><line x1=\"150\" y1=\"103\" x2=\"150\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"30\" y1=\"72\" x2=\"178\" y2=\"72\" stroke-dasharray=\"5 5\"/><polyline points=\"171,68.2 178,72 171,75.8\"/></g><text x=\"90\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">先祖たちの列</text></svg>"
+  },
+  "etymology": "ancestor(先祖)+ -ry(まとまり)→ ancestor は ante-(前を)+ cedere(行く)=前を歩いていった人 → 先祖たち全体の列 → ①家系・血筋 ②先祖(集合的に) ③(物事の)起源・系譜",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the people in a family who lived a long time ago; a person's family origins."
+    }
+  ],
+  "cautions": [
+    "ancestor=一人ひとりの先祖(可算)/ancestry=先祖たち全体・家系(ふつう単数・不可算)",
+    "of Japanese ancestry=日系の(descent とほぼ同じ意味で使える)",
+    "DNA ancestry test=祖先をたどる遺伝子検査、のように現代の長文にも出る",
+    "descent=家系を「上から下りてきた」流れとして見る/ancestry=自分から「さかのぼった」先祖の側を見る"
+  ],
+  "patterns": [
+    {
+      "form": "of A ancestry",
+      "meaning": "A系の・A人を先祖にもつ"
+    },
+    {
+      "form": "trace one's ancestry (back) to A",
+      "meaning": "家系をAまでさかのぼる"
+    },
+    {
+      "form": "a person of mixed ancestry",
+      "meaning": "いろいろな血を引く人"
+    },
+    {
+      "form": "common ancestry",
+      "meaning": "共通の祖先"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "家系",
+      "en": "She is proud of her Irish ancestry.",
+      "ja": "彼女はアイルランド系の家系を誇りにしている。"
+    },
+    {
+      "source": "original",
+      "label": "of ancestry",
+      "en": "Many Americans of Japanese ancestry live in Hawaii.",
+      "ja": "多くの日系アメリカ人がハワイに住んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "trace",
+      "en": "He traced his ancestry back to a samurai family.",
+      "ja": "彼は自分の家系を武士の家までさかのぼった。"
+    },
+    {
+      "source": "original",
+      "label": "共通の祖先",
+      "en": "Humans and chimpanzees share a common ancestry.",
+      "ja": "人間とチンパンジーは共通の祖先をもつ。"
+    },
+    {
+      "source": "original",
+      "label": "検査",
+      "en": "A DNA test revealed that she was of mixed ancestry.",
+      "ja": "DNA検査で彼女がいろいろな血を引いていることがわかった。"
+    },
+    {
+      "source": "original",
+      "label": "起源",
+      "en": "The ancestry of modern pop music can be found in the blues.",
+      "ja": "現代のポップ音楽の起源はブルースに見いだせる。"
+    }
+  ],
+  "check_points": [
+    "ancestor と ancestry のちがいを言えるか",
+    "of Japanese ancestry を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "of 〜 ancestry(〜系の)の形と、ancestor との区別が長文で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5878
+    }
+  ]
+}

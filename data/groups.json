@@ -5930,7 +5930,7 @@
     },
     {
       "title": "使い分け:同盟・体制・反乱(政治の長文の用語)",
-      "note": "alliance=同じ目的で国や人が手を結ぶ同盟(長く続くことも) ／ coalition=ちがう党・団体が一時的に寄り合った連合(coalition government=連立政権) ／ diplomacy=武器でなく話し合いで国どうしの問題を解く外交(人づきあいの如才なさも) ／ autonomy=大きなまとまりの中で自分のことを自分で決める自治・自主性(independence は完全に切りはなれる独立) ／ regime=国を上から押さえて動かす体制(government より批判的な響き) ／ bureaucracy=書類が窓口から窓口へ回る官僚制・お役所仕事 ／ hierarchy=上から下へ段になった序列のしくみ(rank は一人ひとりの位) ／ propaganda=都合のいい考えを一方的に広めて信じこませる宣伝(不可算、advertising は中立の広告) ／ rebellion=上の力にはむかって立ち上がる反乱・反抗(revolution は体制をひっくり返す革命) ／ autonomous=全体に属しつつ自分のきまりで動く・自治の(autonomous cars=自動運転車)",
+      "note": "alliance=同じ目的で国や人が手を結ぶ同盟(長く続くことも) ／ coalition=ちがう党・団体が一時的に寄り合った連合(coalition government=連立政権) ／ diplomacy=武器でなく話し合いで国どうしの問題を解く外交(人づきあいの如才なさも) ／ autonomy=大きなまとまりの中で自分のことを自分で決める自治・自主性(independence は完全に切りはなれる独立) ／ regime=国を上から押さえて動かす体制(government より批判的な響き) ／ bureaucracy=書類が窓口から窓口へ回る官僚制・お役所仕事 ／ hierarchy=上から下へ段になった序列のしくみ(rank は一人ひとりの位) ／ propaganda=都合のいい考えを一方的に広めて信じこませる宣伝(不可算、advertising は中立の広告) ／ rebellion=上の力にはむかって立ち上がる反乱・反抗(revolution は体制をひっくり返す革命) ／ autonomous=全体に属しつつ自分のきまりで動く・自治の(autonomous cars=自動運転車) ／ league=同じ約束でしばり合った仲間の集まり=連盟・リーグ(alliance より規約の色が強い。not in the same league=格がちがう、in league with=ぐるになって)",
       "words": [
         "alliance",
         "coalition",
@@ -5941,7 +5941,8 @@
         "hierarchy",
         "propaganda",
         "rebellion",
-        "autonomous"
+        "autonomous",
+        "league"
       ]
     },
     {
@@ -8118,9 +8119,22 @@
         "predecessor",
         "descendant",
         "offspring",
-        "posterity"
+        "posterity",
+        "progeny"
       ],
-      "note": "heir=前の人の財産・王位を次に受け取る権利のある人(h は読まない) ／ successor=前の人が去った席に入る後任(⇔predecessor) ／ predecessor=自分より前にその席にいた前任者・前のモデル(血筋は関係ない) ／ descendant=家系図を何代も下りた先の子孫(⇔ancestor) ／ offspring=親から直接生まれ出た子(動物も・複数も offspring) ／ posterity=自分のうしろに続いていく未来の人々全体(for posterity=後世のために。descendant は特定の人の子孫)"
+      "note": "heir=前の人の財産・王位を次に受け取る権利のある人(h は読まない) ／ successor=前の人が去った席に入る後任(⇔predecessor) ／ predecessor=自分より前にその席にいた前任者・前のモデル(血筋は関係ない) ／ descendant=家系図を何代も下りた先の子孫(⇔ancestor) ／ offspring=親から直接生まれ出た子(動物も・複数も offspring) ／ posterity=自分のうしろに続いていく未来の人々全体(for posterity=後世のために。descendant は特定の人の子孫) ／ progeny=前へ前へと生み出された子どもたち(offspring の改まった語。生物・遺伝の長文で)"
+    },
+    {
+      "title": "使い分け:家系・血筋・育ち",
+      "words": [
+        "ancestry",
+        "descent",
+        "lineage",
+        "pedigree",
+        "kin",
+        "upbringing"
+      ],
+      "note": "ancestry=自分からさかのぼった先祖たちの長い列(of Japanese ancestry=日系の。ancestor は一人の先祖) ／ descent=先祖から自分へ上から下りてきた流れ=家系・〜系(もとは「下降」。decent と区別) ／ lineage=親から子へ一本の線でたどる血筋・系譜(思想や生物の系統にも) ／ pedigree=何代さかのぼっても確かな血統の記録=血統書・(人の)りっぱな経歴 ／ kin=同じ血でつながった身内全体(next of kin=最も近い親族。relative は一人ひとりの親戚) ／ upbringing=家庭で下から持ち上げるように育てられた育ち・しつけ(bring up の名詞。education は学校の教育)"
     },
     {
       "title": "使い分け:先駆け・先駆者",
@@ -8820,6 +8834,17 @@
         "vulgar",
         "base"
       ]
+    },
+    {
+      "title": "使い分け:運動・キャンペーン",
+      "words": [
+        "campaign",
+        "crusade",
+        "petition",
+        "boycott",
+        "rally"
+      ],
+      "note": "campaign=目標に向けて計画的に繰り出す一連の行動=(社会・選挙・広告の)運動(campaign for / against) ／ crusade=正しいと信じる旗を掲げて悪に立ち向かう熱い運動(もとは十字軍。a crusade against A=Aの撲滅運動) ／ petition=大勢の署名を集めて上に差し出す請願・嘆願書 ／ boycott=買わない・参加しないことで相手に圧力をかける不買運動・ボイコット ／ rally=散らばった人を一か所に呼び集める集会・決起集会"
     },
     {
       "title": "イディオム:やめる・断る・延ばす",
