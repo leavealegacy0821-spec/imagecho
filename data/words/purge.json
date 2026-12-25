@@ -1,0 +1,93 @@
+{
+  "word": "purge",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/pɜːrdʒ/",
+  "core_image": {
+    "text": "中から不純なもの・じゃまな者を一掃してきれいにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"40\" width=\"100\" height=\"90\"/><circle cx=\"95\" cy=\"70\" r=\"5\"/><circle cx=\"140\" cy=\"100\" r=\"5\"/><circle cx=\"120\" cy=\"60\" r=\"5\"/><line x1=\"172\" y1=\"70\" x2=\"212\" y2=\"58\"/><polyline points=\"204.2,56.3 212,58 206.4,63.7\"/><line x1=\"172\" y1=\"100\" x2=\"212\" y2=\"112\"/><polyline points=\"206.4,106.3 212,112 204.2,113.7\"/><circle cx=\"222\" cy=\"55\" r=\"5\"/><circle cx=\"222\" cy=\"115\" r=\"5\"/><line x1=\"85\" y1=\"115\" x2=\"155\" y2=\"115\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一掃する</text></svg>"
+  },
+  "etymology": "ラテン語 purgare(=purus 清い + agere する → 清める)→ 不純なものを出して清める → ①(組織から人を)追放する・粛清する ②(心・体から悪いものを)取り除く・清める ③粛清",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove people from an organization because they are thought to be disloyal; to get rid of something bad or unwanted."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of removing unwanted people from an organization."
+    }
+  ],
+  "cautions": [
+    "purge A of B=AからBを一掃する(of を使う。rid / clear / rob と同じ型)/purge B from A の形もある",
+    "pure(清い)と同じ語源:「清くするために出す」",
+    "remove=取り去る一般/purge=組織や心から悪い・不忠なものを「根こそぎ」追い出す",
+    "名詞として「(政治的な)粛清」の意味で歴史の長文に出る"
+  ],
+  "patterns": [
+    {
+      "form": "purge A of B",
+      "meaning": "AからBを一掃する"
+    },
+    {
+      "form": "purge B from A",
+      "meaning": "AからBを追い出す"
+    },
+    {
+      "form": "a political purge",
+      "meaning": "政治的粛清"
+    },
+    {
+      "form": "purge oneself of guilt",
+      "meaning": "罪の意識を払いのける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "追放する",
+      "en": "The new leader purged the party of his opponents.",
+      "ja": "新しい指導者は党から反対派を一掃した。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "Corrupt officials were purged from the government.",
+      "ja": "汚職官僚たちは政府から追放された。"
+    },
+    {
+      "source": "original",
+      "label": "粛清",
+      "en": "Thousands of people died in the political purges.",
+      "ja": "その政治的粛清で何千人もの人が亡くなった。"
+    },
+    {
+      "source": "original",
+      "label": "清める",
+      "en": "He tried to purge his mind of negative thoughts.",
+      "ja": "彼は心から否定的な考えを払いのけようとした。"
+    },
+    {
+      "source": "original",
+      "label": "取り除く",
+      "en": "The company purged old data from its servers.",
+      "ja": "その会社はサーバーから古いデータを消去した。"
+    }
+  ],
+  "check_points": [
+    "purge A of B の語法(of)がわかるか",
+    "「粛清」の意味で訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史(粛清)の長文で出る。A of B の型は rid / deprive と同じ並べ替えで狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5904
+    }
+  ]
+}

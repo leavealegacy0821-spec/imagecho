@@ -1,0 +1,88 @@
+{
+  "word": "reconstruct",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌriːkənˈstrʌkt/",
+  "core_image": {
+    "text": "こわれたもの・失われたものを、もう一度組み立てなおす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"115\" width=\"25\" height=\"25\"/><rect x=\"60\" y=\"125\" width=\"20\" height=\"15\"/><line x1=\"40\" y1=\"110\" x2=\"75\" y2=\"118\"/><line x1=\"95\" y1=\"110\" x2=\"135\" y2=\"110\"/><polyline points=\"128,106.2 135,110 128,113.8\"/><rect x=\"150\" y=\"80\" width=\"60\" height=\"60\"/><polygon points=\"145,80 180,50 215,80\"/><rect x=\"172\" y=\"110\" width=\"16\" height=\"30\"/></g><text x=\"55\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こわれた</text><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">組み立てなおす</text></svg>"
+  },
+  "etymology": "re-(もう一度)+ con-(いっしょに)+ struere(積み上げる)→ もう一度積み上げる → ①(建物・国などを)再建する ②(事件・過去の出来事を)再現する・復元する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to build something again after it has been damaged; to get a complete description of a past event from pieces of information."
+    }
+  ],
+  "cautions": [
+    "「再建する」だけでなく「(事件・過去を)再現する・復元する」の意味が長文で狙われる",
+    "rebuild=建物を建てなおす(具体的)/reconstruct=建物にも、証拠から出来事を組み立てなおすことにも使う",
+    "名詞 reconstruction=再建・復興(post-war reconstruction=戦後復興)",
+    "restore=元の状態に戻す(修復)/reconstruct=いったん失われたものを組み立てなおす"
+  ],
+  "patterns": [
+    {
+      "form": "reconstruct a building / city",
+      "meaning": "建物・町を再建する"
+    },
+    {
+      "form": "reconstruct the crime / events",
+      "meaning": "事件・出来事を再現する"
+    },
+    {
+      "form": "reconstruct the past",
+      "meaning": "過去を復元する"
+    },
+    {
+      "form": "post-war reconstruction",
+      "meaning": "戦後復興"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "再建する",
+      "en": "The town was reconstructed after the earthquake.",
+      "ja": "その町は地震の後に再建された。"
+    },
+    {
+      "source": "original",
+      "label": "再現する",
+      "en": "The police tried to reconstruct the events of that night.",
+      "ja": "警察はその夜の出来事を再現しようとした。"
+    },
+    {
+      "source": "original",
+      "label": "復元する",
+      "en": "Scientists reconstructed the dinosaur's skeleton from fossils.",
+      "ja": "科学者たちは化石から恐竜の骨格を復元した。"
+    },
+    {
+      "source": "original",
+      "label": "過去",
+      "en": "Historians reconstruct the past from old documents.",
+      "ja": "歴史家は古い文書から過去を組み立てなおす。"
+    },
+    {
+      "source": "original",
+      "label": "reconstruction",
+      "en": "Japan achieved rapid post-war reconstruction.",
+      "ja": "日本は急速な戦後復興をなしとげた。"
+    }
+  ],
+  "check_points": [
+    "「再現する・復元する」の意味で訳せるか",
+    "restore とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・考古学・災害の長文で、「再建」「復元」の両方の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5905
+    }
+  ]
+}

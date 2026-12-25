@@ -1,0 +1,88 @@
+{
+  "word": "delete",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈliːt/",
+  "core_image": {
+    "text": "書いてあるものを消して、なかったことにする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"40\" width=\"110\" height=\"70\"/><line x1=\"55\" y1=\"60\" x2=\"135\" y2=\"60\"/><line x1=\"55\" y1=\"75\" x2=\"135\" y2=\"75\"/><line x1=\"55\" y1=\"90\" x2=\"100\" y2=\"90\"/><line x1=\"50\" y1=\"80\" x2=\"140\" y2=\"55\"/><rect x=\"175\" y=\"70\" width=\"40\" height=\"20\"/><line x1=\"172\" y1=\"80\" x2=\"152\" y2=\"80\"/><polyline points=\"159,83.8 152,80 159,76.2\"/></g><text x=\"195\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">消す</text></svg>"
+  },
+  "etymology": "ラテン語 delere(消し去る・ぬぐい取る)→ 書いたものを消す → ①(文字・データを)消す・削除する ②(リストなどから)取り除く",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove something written, printed, or stored on a computer."
+    }
+  ],
+  "cautions": [
+    "delete A from B=BからAを削除する(from を使う)",
+    "erase=こすって消す(黒板・録音・記憶)/delete=文字・データ・名前などを「取り消す」",
+    "名詞 deletion=削除",
+    "delete の反対は restore / undo(元に戻す)"
+  ],
+  "patterns": [
+    {
+      "form": "delete A from B",
+      "meaning": "BからAを削除する"
+    },
+    {
+      "form": "delete a file / an email",
+      "meaning": "ファイル・メールを消す"
+    },
+    {
+      "form": "delete one's account",
+      "meaning": "アカウントを削除する"
+    },
+    {
+      "form": "be deleted",
+      "meaning": "消される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "削除する",
+      "en": "I accidentally deleted the file.",
+      "ja": "うっかりそのファイルを削除してしまった。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "Please delete my name from the list.",
+      "ja": "名簿から私の名前を消してください。"
+    },
+    {
+      "source": "original",
+      "label": "メール",
+      "en": "He deletes spam emails without opening them.",
+      "ja": "彼は迷惑メールを開かずに消す。"
+    },
+    {
+      "source": "original",
+      "label": "アカウント",
+      "en": "She decided to delete her social media account.",
+      "ja": "彼女はSNSのアカウントを削除することにした。"
+    },
+    {
+      "source": "original",
+      "label": "取り消す",
+      "en": "The sentence was deleted from the final version.",
+      "ja": "その一文は最終版から削られた。"
+    }
+  ],
+  "check_points": [
+    "delete A from B の形で使えるか",
+    "erase とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "情報・ネット社会の長文や会話文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5903
+    }
+  ]
+}

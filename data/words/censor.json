@@ -1,0 +1,99 @@
+{
+  "word": "censor",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsensər/",
+  "core_image": {
+    "text": "外に出す前に中身を調べ、まずい部分を消す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"80\" height=\"100\"/><line x1=\"50\" y1=\"45\" x2=\"110\" y2=\"45\"/><rect x=\"50\" y=\"58\" width=\"60\" height=\"10\"/><line x1=\"50\" y1=\"80\" x2=\"110\" y2=\"80\"/><rect x=\"50\" y=\"93\" width=\"60\" height=\"10\"/><line x1=\"50\" y1=\"115\" x2=\"110\" y2=\"115\"/><circle cx=\"185\" cy=\"52\" r=\"10\"/><line x1=\"185\" y1=\"62\" x2=\"185\" y2=\"106\"/><line x1=\"185\" y1=\"106\" x2=\"175\" y2=\"140\"/><line x1=\"185\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"185\" y1=\"72\" x2=\"160\" y2=\"66\"/><line x1=\"185\" y1=\"72\" x2=\"205\" y2=\"86\"/></g><text x=\"80\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まずい所を消す</text></svg>"
+  },
+  "etymology": "ラテン語 censere(評価する・判定する)→ 人や中身を調べて判定する役人 → ①(出版物・映画・手紙などを)検閲する ②(不適切な部分を)削除する ③検閲官",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to examine books, films, letters, etc. and remove parts considered harmful or offensive."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person whose job is to censor things."
+    }
+  ],
+  "cautions": [
+    "名詞 censorship=検閲(長文では「表現の自由」とともに出る)",
+    "ban=丸ごと禁止する/censor=中身を調べて一部を削る(全部は禁止しないこともある)",
+    "sensor(センサー)とつづりがちがう。発音は同じ",
+    "censure(厳しく非難する)と混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "censor the press / news",
+      "meaning": "報道を検閲する"
+    },
+    {
+      "form": "be censored",
+      "meaning": "検閲を受ける・削除される"
+    },
+    {
+      "form": "government censorship",
+      "meaning": "政府による検閲"
+    },
+    {
+      "form": "self-censorship",
+      "meaning": "自主規制"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "検閲する",
+      "en": "The government censored all newspapers during the war.",
+      "ja": "戦争中、政府はすべての新聞を検閲した。"
+    },
+    {
+      "source": "original",
+      "label": "削除する",
+      "en": "Several scenes were censored from the film.",
+      "ja": "その映画からいくつかの場面が削除された。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "Some countries censor information on the internet.",
+      "ja": "インターネット上の情報を検閲する国もある。"
+    },
+    {
+      "source": "original",
+      "label": "censorship",
+      "en": "Censorship is a threat to freedom of expression.",
+      "ja": "検閲は表現の自由に対する脅威だ。"
+    },
+    {
+      "source": "original",
+      "label": "自主規制",
+      "en": "Fear of criticism can lead to self-censorship.",
+      "ja": "批判を恐れることが自主規制につながることがある。"
+    },
+    {
+      "source": "original",
+      "label": "検閲官",
+      "en": "The letter had been opened by a censor.",
+      "ja": "その手紙は検閲官に開封されていた。"
+    }
+  ],
+  "check_points": [
+    "ban とのちがいを言えるか",
+    "censorship / censure / sensor を区別できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "名詞 censorship とともに、表現の自由・メディアを扱う長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5902
+    }
+  ]
+}

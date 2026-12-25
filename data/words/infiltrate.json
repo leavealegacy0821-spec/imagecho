@@ -1,0 +1,84 @@
+{
+  "word": "infiltrate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɪnfɪltreɪt/",
+  "core_image": {
+    "text": "こっそり、すき間からしみこむように内側へ入りこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"110\" y=\"30\" width=\"110\" height=\"100\"/><line x1=\"110\" y1=\"70\" x2=\"110\" y2=\"90\" stroke-dasharray=\"3 3\"/><line x1=\"30\" y1=\"80\" x2=\"160\" y2=\"80\" stroke-dasharray=\"5 5\"/><polyline points=\"153,76.2 160,80 153,83.8\"/><circle cx=\"170\" cy=\"80\" r=\"5\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こっそり</text><text x=\"165\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">内側へ</text></svg>"
+  },
+  "etymology": "in-(中へ)+ filter(こす・ろ過する)→ こし器を通るように少しずつしみこむ → ①(液体・気体が)しみこむ ②(組織・場所に)こっそり潜入する ③(考えなどが)浸透する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to secretly become part of a group or enter a place in order to get information or cause harm; to pass slowly into something."
+    }
+  ],
+  "cautions": [
+    "infiltrate A=Aに潜入する(他動詞)/infiltrate into A の形もある",
+    "penetrate=力で突き抜けて入る/infiltrate=気づかれないように少しずつ入りこむ",
+    "名詞 infiltration=潜入・浸透",
+    "スパイ・犯罪組織の話題で出やすい"
+  ],
+  "patterns": [
+    {
+      "form": "infiltrate a group / an organization",
+      "meaning": "組織に潜入する"
+    },
+    {
+      "form": "infiltrate (into) A",
+      "meaning": "Aにしみこむ・入りこむ"
+    },
+    {
+      "form": "be infiltrated by A",
+      "meaning": "Aに入りこまれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "潜入する",
+      "en": "The spy infiltrated the enemy's headquarters.",
+      "ja": "そのスパイは敵の本部に潜入した。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "Police officers infiltrated the criminal gang.",
+      "ja": "警察官たちがその犯罪組織に潜入した。"
+    },
+    {
+      "source": "original",
+      "label": "しみこむ",
+      "en": "Water had infiltrated the walls of the old house.",
+      "ja": "水がその古い家の壁にしみこんでいた。"
+    },
+    {
+      "source": "original",
+      "label": "浸透する",
+      "en": "Western values gradually infiltrated the country's culture.",
+      "ja": "西洋の価値観がしだいにその国の文化に浸透した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The computer network was infiltrated by hackers.",
+      "ja": "そのコンピューターネットワークはハッカーに侵入された。"
+    }
+  ],
+  "check_points": [
+    "penetrate とのちがい(こっそり少しずつ)を言えるか",
+    "「潜入する」と「しみこむ」の両方で訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スパイ・サイバー犯罪・文化の浸透を扱う長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5901
+    }
+  ]
+}
