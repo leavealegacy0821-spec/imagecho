@@ -4117,7 +4117,7 @@
     },
     {
       "title": "使い分け:移る・移り住む",
-      "note": "move=動く・引っ越す(広い) ／ shift=位置をずらす ／ migrate=群れで遠くへ移り住む(渡り鳥・移住) ／ commute=毎日通う ／ settle=住みついて落ち着く ／ emigrate=自分の国から外へ出ていって住む(e-=外へ) ／ immigrate=よその国からこの国へ入ってきて住む(im-=中へ) ／ relocate=拠点ごと別の場所へ置き直す(会社・工場・家族の移転) ／ resettle=家を失った人を新しい土地にもう一度住みつかせる(難民) ／ repatriate=外国にいる人・お金・文化財を祖国へ連れ戻す ／ colonize=よその土地に入りこんで支配する・(生物が)住みついて広がる ／ naturalize=法的にその国の一員になる(帰化)・動植物がその土地に根づく",
+      "note": "move=動く・引っ越す(広い) ／ shift=位置をずらす ／ migrate=群れで遠くへ移り住む(渡り鳥・移住) ／ commute=毎日通う ／ settle=住みついて落ち着く ／ emigrate=自分の国から外へ出ていって住む(e-=外へ) ／ immigrate=よその国からこの国へ入ってきて住む(im-=中へ) ／ relocate=拠点ごと別の場所へ置き直す(会社・工場・家族の移転) ／ resettle=家を失った人を新しい土地にもう一度住みつかせる(難民) ／ repatriate=外国にいる人・お金・文化財を祖国へ連れ戻す ／ colonize=よその土地に入りこんで支配する・(生物が)住みついて広がる ／ naturalize=法的にその国の一員になる(帰化)・動植物がその土地に根づく ／ sedentary=じっと座ったまま動かない・定住の ／ nomadic=家ごと連れて移り歩く遊牧の(sedentary の反対) ／ migrant=仕事などを求めてよその土地へ移る人(向きを問わない)",
       "words": [
         "move",
         "shift",
@@ -4130,7 +4130,10 @@
         "resettle",
         "repatriate",
         "colonize",
-        "naturalize"
+        "naturalize",
+        "sedentary",
+        "nomadic",
+        "migrant"
       ]
     },
     {
@@ -5341,7 +5344,7 @@
     },
     {
       "title": "使い分け:場所・地域",
-      "note": "place=ものがそこにある一点・位置(広い) ／ location=地図の上で示せる位置 ／ site=何かがある・できる用地・現場 ／ space=何も入っていないひろがり・宇宙 ／ area=区切られたある広さの場所(広い) ／ neighborhood=家のまわりのご近所 ／ district=線を引いて分けた町の区 ／ zone=目的・特徴で帯状に区切った区域 ／ region=土地や文化でまとまった広い地方 ／ territory=自分のものとして支配する領土・なわばり",
+      "note": "place=ものがそこにある一点・位置(広い) ／ location=地図の上で示せる位置 ／ site=何かがある・できる用地・現場 ／ space=何も入っていないひろがり・宇宙 ／ area=区切られたある広さの場所(広い) ／ neighborhood=家のまわりのご近所 ／ district=線を引いて分けた町の区 ／ zone=目的・特徴で帯状に区切った区域 ／ region=土地や文化でまとまった広い地方 ／ territory=自分のものとして支配する領土・なわばり ／ venue=人が集まってイベントを開く会場 ／ locale=物語・出来事の舞台になる土地(local とちがう名詞) ／ terrain=歩いて感じる土地のでこぼこ・地形(territory=なわばり) ／ niche=ぴったりおさまる自分だけのくぼみ・適所",
       "words": [
         "place",
         "location",
@@ -5352,7 +5355,11 @@
         "district",
         "zone",
         "region",
-        "territory"
+        "territory",
+        "venue",
+        "locale",
+        "terrain",
+        "niche"
       ]
     },
     {
@@ -8672,12 +8679,15 @@
     },
     {
       "title": "使い分け:始まり",
-      "note": "outset=計画・話の最初(at / from the outset) ／ onset=病気・冬などよくないものが襲ってくる始まり ／ outbreak=戦争・病気が急に起こること ／ dawn=夜明けのように新しい時代が始まること",
+      "note": "outset=計画・話の最初(at / from the outset) ／ onset=病気・冬などよくないものが襲ってくる始まり ／ outbreak=戦争・病気が急に起こること ／ dawn=夜明けのように新しい時代が始まること ／ advent=新しいものが向こうからやって来る到来(the advent of A) ／ inception=組織・計画が立ち上がったその時点(since its inception) ／ genesis=考え・作品が生まれ出てくる成り立ち",
       "words": [
         "outset",
         "onset",
         "outbreak",
-        "dawn"
+        "dawn",
+        "advent",
+        "inception",
+        "genesis"
       ]
     },
     {

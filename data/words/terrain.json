@@ -1,0 +1,88 @@
+{
+  "word": "terrain",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/təˈreɪn/",
+  "core_image": {
+    "text": "足で歩いて感じる、土地のでこぼこのようす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"10,130 40,100 60,115 90,60 115,90 140,75 170,120 200,95 230,130\"/><line x1=\"10\" y1=\"140\" x2=\"230\" y2=\"140\"/><circle cx=\"75\" cy=\"85\" r=\"4\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">土地のようす</text></svg>"
+  },
+  "etymology": "ラテン語 terra(大地)→ 大地の表面 → ①(起伏・岩・森などの見た目から見た)地形・地勢 ②(比ゆ)分野・領域",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "land, especially when considering its physical features, such as whether it is rough or flat."
+    }
+  ],
+  "cautions": [
+    "形容詞を伴うのがふつう:rough / rugged / mountainous / difficult terrain(数えない名詞として使うことが多い)",
+    "territory=支配する領土・なわばり/terrain=起伏・岩など土地の表面のようす",
+    "land=土地そのもの/terrain=歩きやすさ・通りにくさなど、土地の状態",
+    "terrace・territory・Mediterranean と同じ terra(大地)の根"
+  ],
+  "patterns": [
+    {
+      "form": "rough / rugged terrain",
+      "meaning": "でこぼこの地形"
+    },
+    {
+      "form": "mountainous terrain",
+      "meaning": "山の多い地形"
+    },
+    {
+      "form": "familiar / unfamiliar terrain",
+      "meaning": "慣れた・未知の分野"
+    },
+    {
+      "form": "all-terrain vehicle",
+      "meaning": "全地形対応車"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "地形",
+      "en": "The vehicle can travel over rough terrain.",
+      "ja": "その車はでこぼこの地形の上を走ることができる。"
+    },
+    {
+      "source": "original",
+      "label": "山の多い",
+      "en": "The mountainous terrain made the journey difficult.",
+      "ja": "山の多い地形のせいで旅は困難になった。"
+    },
+    {
+      "source": "original",
+      "label": "歩く",
+      "en": "We walked for hours across rocky terrain.",
+      "ja": "私たちは何時間も岩だらけの土地を歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "生き物",
+      "en": "These animals have adapted to the harsh terrain of the desert.",
+      "ja": "これらの動物は砂漠の厳しい地形に適応してきた。"
+    },
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "For the young scientist, this research was unfamiliar terrain.",
+      "ja": "その若い科学者にとって、この研究は未知の分野だった。"
+    }
+  ],
+  "check_points": [
+    "territory とのちがいを言えるか",
+    "rough terrain を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "地理・探検・動物の適応を扱う長文に出る。territory と混同させる問題に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5913
+    }
+  ]
+}
