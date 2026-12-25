@@ -1,0 +1,90 @@
+{
+  "word": "overcharge",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌoʊvərˈtʃɑːrdʒ/",
+  "core_image": {
+    "text": "正しい値段より上の金額を相手に請求する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"50\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"150\" y=\"30\" width=\"40\" height=\"110\"/><line x1=\"95\" y1=\"95\" x2=\"145\" y2=\"40\" stroke-dasharray=\"5 5\"/><polyline points=\"137.4,42.6 145,40 143.1,47.8\"/></g><text x=\"70\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">正しい額</text><text x=\"170\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">請求額</text></svg>"
+  },
+  "etymology": "over(越えて)+ charge(料金を請求する)→ 正しい額を越えて請求する → ①(客に)高すぎる料金を取る・ぼったくる ②(電池を)充電しすぎる → 反対 undercharge(安く請求しすぎる)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to ask someone to pay too much money for something."
+    }
+  ],
+  "cautions": [
+    "overcharge A (by / for B)=Aに(Bの分・Bについて)過大な請求をする。人が目的語",
+    "I was overcharged by $10.=10ドル多く請求された。by は差額",
+    "charge=料金を請求する/cost=物に値段がかかる/overcharge=正しい額より多く取る",
+    "反対は undercharge。rip A off(Aからぼったくる)は口語の言いかえ"
+  ],
+  "patterns": [
+    {
+      "form": "overcharge A",
+      "meaning": "Aに過大な請求をする"
+    },
+    {
+      "form": "be overcharged (by $10)",
+      "meaning": "(10ドル)多く請求される"
+    },
+    {
+      "form": "overcharge A for B",
+      "meaning": "BについてAに高く請求する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ぼったくり",
+      "en": "The taxi driver overcharged us for the short trip.",
+      "ja": "タクシー運転手は短い距離なのに私たちに高い料金を取った。"
+    },
+    {
+      "source": "original",
+      "label": "差額",
+      "en": "I checked the bill and found I had been overcharged by 500 yen.",
+      "ja": "請求書を確かめたら500円多く請求されていた。"
+    },
+    {
+      "source": "original",
+      "label": "観光客",
+      "en": "Some shops overcharge tourists who don't know local prices.",
+      "ja": "地元の値段を知らない観光客に高く請求する店もある。"
+    },
+    {
+      "source": "original",
+      "label": "返金",
+      "en": "The hotel apologized for overcharging her and gave her a refund.",
+      "ja": "ホテルは彼女に過大な請求をしたことをわびて返金した。"
+    },
+    {
+      "source": "original",
+      "label": "電池",
+      "en": "Overcharging the battery can shorten its life.",
+      "ja": "電池を充電しすぎると寿命が短くなることがある。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company was fined for overcharging its customers.",
+      "ja": "その会社は顧客に過大な請求をしたとして罰金を科された。"
+    }
+  ],
+  "check_points": [
+    "be overcharged by $10 の by の意味を言えるか",
+    "overcharge の目的語が人であることを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話文・長文で I was overcharged.(多く請求された)が出る。charge の語法(charge A B for C)とあわせて。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5973
+    }
+  ]
+}

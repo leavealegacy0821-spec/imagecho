@@ -1,0 +1,99 @@
+{
+  "word": "distrust",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/dɪsˈtrʌst/",
+  "core_image": {
+    "text": "理由があって「この人は信用できない」と身を引く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"82\" y2=\"62\"/><line x1=\"60\" y1=\"72\" x2=\"82\" y2=\"80\"/><line x1=\"180\" y1=\"72\" x2=\"165\" y2=\"88\"/><line x1=\"180\" y1=\"72\" x2=\"195\" y2=\"88\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"140\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">信用しない</text><text x=\"180\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うそをついた</text></svg>"
+  },
+  "etymology": "dis(〜でない・反対)+ trust(信頼する)→ 信頼の反対側に立つ → ①(はっきりした理由・経験から)信用しない ②(名詞)不信感 → 形容詞 distrustful",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to not trust someone or something, usually because of a reason or past experience."
+    },
+    {
+      "pos": "名詞",
+      "text": "a feeling that you cannot trust someone or something."
+    }
+  ],
+  "cautions": [
+    "他動詞:distrust A=Aを信用しない(distrust of A は名詞:Aへの不信)",
+    "mistrust=なんとなく怪しいと感じる/distrust=経験・証拠があって信用しない(より強くはっきりした不信)",
+    "doubt=「〜ではない」と内容を疑う/suspect=「〜だろう」と悪いことを疑う/distrust=相手そのものを信用しない",
+    "形容詞は distrustful of A(Aを信用しない)。untrustworthy=信用できない(相手の性質)"
+  ],
+  "patterns": [
+    {
+      "form": "distrust A",
+      "meaning": "Aを信用しない"
+    },
+    {
+      "form": "(a) distrust of A",
+      "meaning": "Aへの不信感"
+    },
+    {
+      "form": "a deep distrust",
+      "meaning": "根深い不信"
+    },
+    {
+      "form": "be distrustful of A",
+      "meaning": "Aを信用していない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "経験",
+      "en": "After being cheated twice, she distrusts all salespeople.",
+      "ja": "2度だまされてから、彼女は販売員をみな信用しない。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "Many young people distrust politicians.",
+      "ja": "多くの若者は政治家を信用していない。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "There is a deep distrust of the government among the villagers.",
+      "ja": "村人の間には政府への根深い不信がある。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "I have good reason to distrust his promises.",
+      "ja": "私には彼の約束を信用しない十分な理由がある。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The cat was distrustful of strangers at first.",
+      "ja": "その猫は最初、見知らぬ人を警戒していた。"
+    },
+    {
+      "source": "original",
+      "label": "広がる",
+      "en": "The scandal increased public distrust of the media.",
+      "ja": "そのスキャンダルはメディアへの世間の不信を強めた。"
+    }
+  ],
+  "check_points": [
+    "distrust と mistrust のちがいを言えるか",
+    "distrust of A の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で distrust of A(〜への不信)が出る。trust の反対語・言いかえ(have no faith in)として問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5968
+    }
+  ]
+}

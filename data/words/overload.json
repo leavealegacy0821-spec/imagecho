@@ -1,0 +1,99 @@
+{
+  "word": "overload",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌoʊvərˈloʊd/",
+  "core_image": {
+    "text": "運べる量・こなせる量を越えて、上にさらに積む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"100\" y2=\"40\"/><line x1=\"120\" y1=\"72\" x2=\"140\" y2=\"40\"/><rect x=\"90\" y=\"12\" width=\"60\" height=\"28\"/><line x1=\"105\" y1=\"12\" x2=\"105\" y2=\"40\"/><line x1=\"135\" y1=\"12\" x2=\"135\" y2=\"40\"/></g><text x=\"45\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">積みすぎ</text><text x=\"195\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">重すぎる</text></svg>"
+  },
+  "etymology": "over(上に・越えて)+ load(荷を積む)→ 積める量を越えて積む → ①(車・人に)荷を積みすぎる ②(仕事・情報を)負わせすぎる ③(電気回路に)負荷をかけすぎる → 名詞 information overload(情報過多)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put too much weight, work, information or electricity on someone or something."
+    },
+    {
+      "pos": "名詞",
+      "text": "too much of something, such as work or information."
+    }
+  ],
+  "cautions": [
+    "be overloaded with A=Aを抱えこみすぎている(仕事・情報・荷物)",
+    "information overload=情報過多(評論で頻出)",
+    "burden=重荷を背負わせる(負担の重さ)/overload=限度を越えて積みすぎる(量が多すぎる)",
+    "電気:overload the circuit=回路に負荷をかけすぎる(ブレーカーが落ちる)"
+  ],
+  "patterns": [
+    {
+      "form": "overload A with B",
+      "meaning": "AにBを積みすぎる・負わせすぎる"
+    },
+    {
+      "form": "be overloaded with A",
+      "meaning": "Aを抱えすぎている"
+    },
+    {
+      "form": "information overload",
+      "meaning": "情報過多"
+    },
+    {
+      "form": "an overloaded truck",
+      "meaning": "荷を積みすぎたトラック"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "荷物",
+      "en": "The truck was overloaded and broke down on the hill.",
+      "ja": "そのトラックは荷を積みすぎて坂で故障した。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "Teachers are overloaded with paperwork.",
+      "ja": "教師たちは書類仕事を抱えすぎている。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "We suffer from information overload in the digital age.",
+      "ja": "デジタル時代には私たちは情報過多に苦しんでいる。"
+    },
+    {
+      "source": "original",
+      "label": "電気",
+      "en": "Don't overload the outlet with too many devices.",
+      "ja": "たくさんの機器でコンセントに負荷をかけすぎないで。"
+    },
+    {
+      "source": "original",
+      "label": "学生",
+      "en": "Students should not overload themselves with too many classes.",
+      "ja": "学生はあまり多くの授業を取りすぎるべきではない。"
+    },
+    {
+      "source": "original",
+      "label": "脳",
+      "en": "Too many choices can overload the brain.",
+      "ja": "選択肢が多すぎると脳に負担がかかりすぎることがある。"
+    }
+  ],
+  "check_points": [
+    "information overload の意味を言えるか",
+    "be overloaded with A の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "評論で information overload(情報過多)、be overloaded with(〜を抱えすぎる)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5971
+    }
+  ]
+}
