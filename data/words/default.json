@@ -1,0 +1,103 @@
+{
+  "word": "default",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/dɪˈfɔːlt/",
+  "core_image": {
+    "text": "すべきことが抜け落ちて、何もしない元の状態になる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"60\" width=\"160\" height=\"40\" rx=\"20\"/><circle cx=\"60\" cy=\"80\" r=\"14\"/><line x1=\"175\" y1=\"80\" x2=\"85\" y2=\"80\" stroke-dasharray=\"5 5\"/><polyline points=\"92,83.8 85,80 92,76.2\"/></g><text x=\"60\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">元の位置</text><text x=\"140\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">何もしないと</text></svg>"
+  },
+  "etymology": "古フランス語 defaute(欠けていること)← de(離れて)+ fallere(欠ける・あざむく)→ あるべきことが抜け落ちる → ①(支払い・義務の)不履行 ②(出場しないことによる)不戦敗・欠場 ③(手を加えないときの)初期設定 → 動詞:(借金などを)返さない",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "failure to pay a debt or do something required; the setting used when no other choice is made."
+    },
+    {
+      "pos": "動詞",
+      "text": "to fail to pay money that you owe or to do something you should do."
+    }
+  ],
+  "cautions": [
+    "「初期設定」だけで覚えると、長文の「債務不履行(default on a loan)」が読めない",
+    "動詞は default on A(Aの返済を怠る)。on を落とさない",
+    "by default=①何もしなければ自動的に ②(相手が出ず)不戦勝で",
+    "neglect=注意を払わず放っておく/default=決められた支払い・義務を果たさない"
+  ],
+  "patterns": [
+    {
+      "form": "default on A",
+      "meaning": "Aの返済を怠る・不履行になる"
+    },
+    {
+      "form": "by default",
+      "meaning": "初期設定で/自動的に/不戦勝で"
+    },
+    {
+      "form": "the default setting",
+      "meaning": "初期設定"
+    },
+    {
+      "form": "in default of A",
+      "meaning": "Aがない場合は"
+    },
+    {
+      "form": "a risk of default",
+      "meaning": "債務不履行の危険"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "初期設定",
+      "en": "You can change the default settings in the menu.",
+      "ja": "メニューで初期設定を変えられる。"
+    },
+    {
+      "source": "original",
+      "label": "不履行",
+      "en": "Many companies defaulted on their loans during the crisis.",
+      "ja": "その危機のあいだ、多くの会社がローンの返済を怠った。"
+    },
+    {
+      "source": "original",
+      "label": "自動的に",
+      "en": "If you do nothing, your data will be saved by default.",
+      "ja": "何もしなければ、データは自動的に保存される。"
+    },
+    {
+      "source": "original",
+      "label": "不戦勝",
+      "en": "The other team did not show up, so we won by default.",
+      "ja": "相手チームが来なかったので、私たちは不戦勝になった。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "Investors worried about the risk of default by the government.",
+      "ja": "投資家たちは政府の債務不履行の危険を心配した。"
+    },
+    {
+      "source": "original",
+      "label": "ふだんの",
+      "en": "His default reaction to stress is to stay silent.",
+      "ja": "ストレスを受けたときの彼のいつもの反応は黙りこむことだ。"
+    }
+  ],
+  "check_points": [
+    "default on a loan を訳せるか",
+    "by default の2つの意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済の長文で default on A(債務不履行)、IT・日常で by default / default settings が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5928
+    }
+  ]
+}

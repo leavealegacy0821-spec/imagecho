@@ -1,0 +1,94 @@
+{
+  "word": "prerequisite",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/priːˈrekwəzɪt/",
+  "core_image": {
+    "text": "先に済ませておかないと、次へ進めない条件",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"60\" width=\"60\" height=\"40\"/><line x1=\"95\" y1=\"80\" x2=\"140\" y2=\"80\"/><polyline points=\"133,76.2 140,80 133,83.8\"/><rect x=\"145\" y=\"60\" width=\"60\" height=\"40\"/><line x1=\"160\" y1=\"80\" x2=\"190\" y2=\"80\"/></g><text x=\"60\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まず先に</text><text x=\"175\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次へ</text></svg>"
+  },
+  "etymology": "pre(前に)+ requisite(必要なもの)← require(必要とする)→ 前もって必要なもの → ①前提条件・必須条件 ②(形容詞)前もって必要な",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something that must exist or happen before something else can happen."
+    },
+    {
+      "pos": "形容詞",
+      "text": "required as a condition before something else."
+    }
+  ],
+  "cautions": [
+    "前置詞は for / to:a prerequisite for / to A(Aの前提条件)",
+    "condition=条件一般/requirement=求められる条件/prerequisite=「その前に」必要な条件(時間の順序がある)",
+    "つづりに注意:pre-re-qui-site"
+  ],
+  "patterns": [
+    {
+      "form": "a prerequisite for / to A",
+      "meaning": "Aの前提条件"
+    },
+    {
+      "form": "a prerequisite for doing",
+      "meaning": "〜するための前提条件"
+    },
+    {
+      "form": "an essential prerequisite",
+      "meaning": "欠かせない前提条件"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "前提",
+      "en": "Good health is a prerequisite for a happy life.",
+      "ja": "健康は幸せな生活の前提条件だ。"
+    },
+    {
+      "source": "original",
+      "label": "授業",
+      "en": "Basic math is a prerequisite for this physics course.",
+      "ja": "基礎数学はこの物理の授業を受ける前提条件だ。"
+    },
+    {
+      "source": "original",
+      "label": "必須",
+      "en": "Trust is an essential prerequisite for any friendship.",
+      "ja": "信頼はどんな友情にも欠かせない前提条件だ。"
+    },
+    {
+      "source": "original",
+      "label": "平和",
+      "en": "Peace is a prerequisite to economic development.",
+      "ja": "平和は経済発展の前提条件である。"
+    },
+    {
+      "source": "original",
+      "label": "経験",
+      "en": "Experience abroad is not a prerequisite for the job.",
+      "ja": "海外での経験はその仕事に必須ではない。"
+    },
+    {
+      "source": "original",
+      "label": "理解",
+      "en": "Understanding the question is a prerequisite for answering it well.",
+      "ja": "問いを理解することは、うまく答えるための前提だ。"
+    }
+  ],
+  "check_points": [
+    "a prerequisite for ~ を訳せるか",
+    "condition とのちがい(先に必要)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "教育・社会の長文で a prerequisite for ~ の形。言いかえで precondition / requirement と結ぶ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5935
+    }
+  ]
+}

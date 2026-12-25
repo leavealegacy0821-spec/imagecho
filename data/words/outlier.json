@@ -1,0 +1,88 @@
+{
+  "word": "outlier",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈaʊtlaɪər/",
+  "core_image": {
+    "text": "群れからぽつんと離れた、外れの1点",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"30,20 30,140 220,140\"/><circle cx=\"70\" cy=\"110\" r=\"4\"/><circle cx=\"85\" cy=\"100\" r=\"4\"/><circle cx=\"95\" cy=\"115\" r=\"4\"/><circle cx=\"105\" cy=\"98\" r=\"4\"/><circle cx=\"115\" cy=\"108\" r=\"4\"/><circle cx=\"80\" cy=\"120\" r=\"4\"/><circle cx=\"195\" cy=\"40\" r=\"5\"/></g><text x=\"190\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外れ</text><text x=\"92\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">群れ</text></svg>"
+  },
+  "etymology": "out(外に)+ lie(横たわる)+ -er(もの)→ 本体から離れたところにあるもの → ①(統計の)外れ値 ②(集団の中の)例外的な人・もの",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or thing that is very different from the rest of a group; a value far from the others in a set of data."
+    }
+  ],
+  "cautions": [
+    "統計の「外れ値」がグラフ問題・長文で出る",
+    "anomaly=ふつうと異なる異常/exception=規則に当てはまらない例外/outlier=データの群れから離れた点",
+    "an outlier among A=Aの中で飛び抜けて異なるもの"
+  ],
+  "patterns": [
+    {
+      "form": "an outlier among A",
+      "meaning": "Aの中の例外"
+    },
+    {
+      "form": "remove / exclude outliers",
+      "meaning": "外れ値を取り除く"
+    },
+    {
+      "form": "a statistical outlier",
+      "meaning": "統計上の外れ値"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "外れ値",
+      "en": "One student's score was an outlier, far higher than the rest.",
+      "ja": "一人の生徒の点数は外れ値で、ほかよりはるかに高かった。"
+    },
+    {
+      "source": "original",
+      "label": "取り除く",
+      "en": "The researchers removed outliers before analyzing the data.",
+      "ja": "研究者たちはデータを分析する前に外れ値を取り除いた。"
+    },
+    {
+      "source": "original",
+      "label": "例外",
+      "en": "Japan is an outlier among rich countries in this respect.",
+      "ja": "この点で日本は豊かな国々の中で例外的だ。"
+    },
+    {
+      "source": "original",
+      "label": "グラフ",
+      "en": "The dot at the top right of the graph is clearly an outlier.",
+      "ja": "グラフの右上の点は明らかに外れ値だ。"
+    },
+    {
+      "source": "original",
+      "label": "異なる",
+      "en": "As a child, he felt like an outlier in his class.",
+      "ja": "子どものころ、彼はクラスの中で自分だけ浮いていると感じていた。"
+    },
+    {
+      "source": "original",
+      "label": "偶然",
+      "en": "A single outlier should not change our conclusion.",
+      "ja": "たった一つの外れ値で結論を変えるべきではない。"
+    }
+  ],
+  "check_points": [
+    "outlier が「外れ値・例外」だと言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "グラフ・統計を扱う長文で出る。anomaly / exception との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5937
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "proxy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈprɑːksi/",
+  "core_image": {
+    "text": "本人の代わりに立って、ふるまう人やもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"85\" y1=\"85\" x2=\"155\" y2=\"85\" stroke-dasharray=\"5 5\"/><polyline points=\"148,81.2 155,85 148,88.8\"/></g><text x=\"70\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本人</text><text x=\"170\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">代わり</text></svg>"
+  },
+  "etymology": "procuracy(代理)が短くなった語 ← ラテン語 procurare(代わりに世話をする)← pro(代わりに)+ curare(世話をする)→ 本人に代わって行う人・権限 → ①代理(人)・代理権 ②(数量などの)代わりの目安・指標",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person allowed to act for someone else, or the authority to do this; something used to represent or measure something else."
+    }
+  ],
+  "cautions": [
+    "by proxy=代理で(vote by proxy=代理で投票する)",
+    "a proxy for A=Aを測る代わりの目安(学術的な長文で多い)",
+    "substitute=取り替える代わりのもの/proxy=本人の権限をもって代わりにふるまう",
+    "a proxy war=代理戦争"
+  ],
+  "patterns": [
+    {
+      "form": "by proxy",
+      "meaning": "代理で"
+    },
+    {
+      "form": "a proxy for A",
+      "meaning": "Aの代わり・Aを測る目安"
+    },
+    {
+      "form": "act as (a) proxy for A",
+      "meaning": "Aの代理を務める"
+    },
+    {
+      "form": "a proxy war",
+      "meaning": "代理戦争"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "代理で",
+      "en": "She could not attend the meeting, so she voted by proxy.",
+      "ja": "彼女は会議に出られなかったので、代理で投票した。"
+    },
+    {
+      "source": "original",
+      "label": "目安",
+      "en": "Income is often used as a proxy for social class.",
+      "ja": "収入はしばしば社会階級の目安として使われる。"
+    },
+    {
+      "source": "original",
+      "label": "代理人",
+      "en": "He acted as proxy for his father at the ceremony.",
+      "ja": "彼は式典で父の代理を務めた。"
+    },
+    {
+      "source": "original",
+      "label": "代理戦争",
+      "en": "The conflict was seen as a proxy war between two great powers.",
+      "ja": "その紛争は二つの大国の代理戦争と見なされた。"
+    },
+    {
+      "source": "original",
+      "label": "測る",
+      "en": "Tree rings serve as a proxy for past climate.",
+      "ja": "木の年輪は昔の気候を知る手がかりになる。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "The school blocks access through proxy servers.",
+      "ja": "その学校はプロキシサーバーを通した接続を禁じている。"
+    }
+  ],
+  "check_points": [
+    "by proxy を訳せるか",
+    "a proxy for ~ の「目安」の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "学術的な長文で a proxy for ~ が出る。by proxy は語法問題に。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5936
+    }
+  ]
+}

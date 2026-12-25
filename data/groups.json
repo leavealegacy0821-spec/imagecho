@@ -501,7 +501,7 @@
     },
     {
       "title": "使い分け:必要とする",
-      "note": "need=足りなくて要る ／ require=(規則・状況が)要求する ／ demand=強く求める ／ want=欠けている ／ necessitate=(状況・出来事が主語で)必要な状態を生み出す(硬い語。人が要求するのは require)",
+      "note": "need=足りなくて要る ／ require=(規則・状況が)要求する ／ demand=強く求める ／ want=欠けている ／ necessitate=(状況・出来事が主語で)必要な状態を生み出す(硬い語。人が要求するのは require) ／ prerequisite=先に済ませないと次へ進めない前提条件",
       "words": [
         "need",
         "require",
@@ -511,7 +511,8 @@
         "necessary",
         "essential",
         "vital",
-        "necessitate"
+        "necessitate",
+        "prerequisite"
       ]
     },
     {
@@ -3042,13 +3043,14 @@
     },
     {
       "title": "使い分け:例外・異常・ずれ(名詞)",
-      "note": "anomaly=きれいな並びの中でひとつだけ規則に合わない、説明しにくい例外 ／ aberration=いつもの道から一時的にふっとそれた異常(a temporary aberration) ／ deviation=決められた道筋からどれだけそれたか(from・量で言える) ／ oddity=まわりと並べると浮いてしまう風変わりな人・物 ／ quirk=その人だけのくいっとした小さな癖・妙な偶然(a quirk of fate)",
+      "note": "anomaly=きれいな並びの中でひとつだけ規則に合わない、説明しにくい例外 ／ aberration=いつもの道から一時的にふっとそれた異常(a temporary aberration) ／ deviation=決められた道筋からどれだけそれたか(from・量で言える) ／ oddity=まわりと並べると浮いてしまう風変わりな人・物 ／ quirk=その人だけのくいっとした小さな癖・妙な偶然(a quirk of fate) ／ outlier=データの群れからぽつんと離れた外れの1点",
       "words": [
         "anomaly",
         "aberration",
         "deviation",
         "oddity",
-        "quirk"
+        "quirk",
+        "outlier"
       ]
     },
     {
@@ -3926,7 +3928,7 @@
     },
     {
       "title": "使い分け:典型・手本・元型・複製(名詞)",
-      "note": "epitome=その性質をぎゅっと1つに詰めこんだ典型(良くも悪くも・the epitome of A) ／ paragon=だれもが基準にする完ぺきなお手本(良い意味だけ・a paragon of virtue) ／ archetype=あとのものがみな型をとった最初の元型(物語・人物など抽象的) ／ prototype=量産前に作ってみる実物の試作1号(製品) ／ replica=本物を見ながらそっくりに作り直した複製(だます目的ではない) ／ exemplar=みんなが見てまねる手本・典型例(形容詞 exemplary=模範的な) ／ quintessence=煮つめて取り出したいちばん純粋な本質=真髄(quintessential=典型的な) ／ facsimile=文書・本・絵を原本どおりに写しとった複写(fax の元)",
+      "note": "epitome=その性質をぎゅっと1つに詰めこんだ典型(良くも悪くも・the epitome of A) ／ paragon=だれもが基準にする完ぺきなお手本(良い意味だけ・a paragon of virtue) ／ archetype=あとのものがみな型をとった最初の元型(物語・人物など抽象的) ／ prototype=量産前に作ってみる実物の試作1号(製品) ／ replica=本物を見ながらそっくりに作り直した複製(だます目的ではない) ／ exemplar=みんなが見てまねる手本・典型例(形容詞 exemplary=模範的な) ／ quintessence=煮つめて取り出したいちばん純粋な本質=真髄(quintessential=典型的な) ／ facsimile=文書・本・絵を原本どおりに写しとった複写(fax の元) ／ paradigm=時代のみんなが従う、ものの見方の枠組み",
       "words": [
         "epitome",
         "paragon",
@@ -3935,7 +3937,8 @@
         "replica",
         "exemplar",
         "quintessence",
-        "facsimile"
+        "facsimile",
+        "paradigm"
       ]
     },
     {
@@ -6188,7 +6191,7 @@
     },
     {
       "title": "使い分け:勝ち負け・競争",
-      "note": "win=勝つ ／ victory=相手に打ち勝つ勝利 ／ triumph=喜びにわきかえる大勝利・大成功 ／ success=うまくいく成功(successful ／ successive) ／ champion=勝ちぬいた優勝者 ／ defeat=打ちくずして負かす・敗北 ／ beat=負かす ／ loss=もっていたものをなくすこと・損失・負け ／ failure=ねらいからはずれる失敗 ／ competition=同じものを求めてきそい合う競争・大会 ／ contest=どちらが上かを争うコンテスト ／ rival=同じ川をはさんできそう好敵手 ／ vanquish=完全に打ち負かして足もとにひれ伏させる(defeat より強い) ／ overpower=力の差で上からぐっと押さえこむ(取り押さえる・においに参る) ／ subjugate=征服した後、くびきの下に押さえつけて従わせつづける ／ debacle=せき止めていた氷が一気に崩れるような総崩れ・大敗 ／ fiasco=期待されていたのにぶざまに終わる笑いものの大失敗 ／ opponent=その場で正面に向かい合う対戦相手・反対者",
+      "note": "win=勝つ ／ victory=相手に打ち勝つ勝利 ／ triumph=喜びにわきかえる大勝利・大成功 ／ success=うまくいく成功(successful ／ successive) ／ champion=勝ちぬいた優勝者 ／ defeat=打ちくずして負かす・敗北 ／ beat=負かす ／ loss=もっていたものをなくすこと・損失・負け ／ failure=ねらいからはずれる失敗 ／ competition=同じものを求めてきそい合う競争・大会 ／ contest=どちらが上かを争うコンテスト ／ rival=同じ川をはさんできそう好敵手 ／ vanquish=完全に打ち負かして足もとにひれ伏させる(defeat より強い) ／ overpower=力の差で上からぐっと押さえこむ(取り押さえる・においに参る) ／ subjugate=征服した後、くびきの下に押さえつけて従わせつづける ／ debacle=せき止めていた氷が一気に崩れるような総崩れ・大敗 ／ fiasco=期待されていたのにぶざまに終わる笑いものの大失敗 ／ opponent=その場で正面に向かい合う対戦相手・反対者 ／ vie=1つしかないものに何人もが手を伸ばして張り合う",
       "words": [
         "victory",
         "triumph",
@@ -6205,7 +6208,8 @@
         "subjugate",
         "debacle",
         "fiasco",
-        "opponent"
+        "opponent",
+        "vie"
       ]
     },
     {
@@ -7334,6 +7338,18 @@
         "stage",
         "system",
         "step"
+      ]
+    },
+    {
+      "title": "使い分け:目印・節目・足がかり",
+      "note": "landmark=遠くからでも見える目じるし・画期的な出来事 ／ milestone=進む道の途中の「ここまで来た」節目 ／ watershed=そこを境に流れの向きが変わる分かれ目 ／ foothold=上へ進むために最初に足をかける足場 ／ benchmark=比べて測るための基準点 ／ hallmark=本物・特徴を示す刻印",
+      "words": [
+        "landmark",
+        "milestone",
+        "watershed",
+        "foothold",
+        "benchmark",
+        "hallmark"
       ]
     },
     {
@@ -9641,7 +9657,7 @@
     },
     {
       "title": "多義語:名詞",
-      "note": "1語で意味がいくつも ／ tension=両側から引っ張られてぴんと張りつめた(緊張・対立。「テンション高い」の意味はない) ／ coin=型を打ちつけて新しいものを世に出す(硬貨・新語を作る)",
+      "note": "1語で意味がいくつも ／ tension=両側から引っ張られてぴんと張りつめた(緊張・対立。「テンション高い」の意味はない) ／ coin=型を打ちつけて新しいものを世に出す(硬貨・新語を作る) ／ default=すべきことが抜け落ちて、何もしない元の状態(不履行・初期設定)",
       "words": [
         "term",
         "party",
@@ -9748,7 +9764,8 @@
         "tide",
         "streak",
         "tension",
-        "coin"
+        "coin",
+        "default"
       ]
     },
     {
