@@ -1,0 +1,108 @@
+{
+  "word": "pinpoint",
+  "pos": [
+    "動詞",
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈpɪnpɔɪnt/",
+  "core_image": {
+    "text": "針の先ほどの1点を、ぴたりと突き止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"150\" cy=\"80\" r=\"50\"/><circle cx=\"150\" cy=\"80\" r=\"30\"/><circle cx=\"150\" cy=\"80\" r=\"4\"/><line x1=\"42\" y1=\"31\" x2=\"146\" y2=\"77\"/><circle cx=\"36\" cy=\"28\" r=\"6\"/></g><text x=\"45\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">針の先</text><text x=\"215\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この1点</text></svg>"
+  },
+  "etymology": "pin(針)+ point(点・先)→ 針の先 → ①(動詞)(位置・原因・時を)正確に突き止める・特定する ②(形容詞)非常に正確な ③(名詞)ごく小さな点",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to find out or describe exactly the position, cause or nature of something."
+    },
+    {
+      "pos": "形容詞",
+      "text": "very exact."
+    },
+    {
+      "pos": "名詞",
+      "text": "a very small point or spot, especially of light."
+    }
+  ],
+  "cautions": [
+    "他動詞:pinpoint A(Aを正確に特定する)。「原因・場所・時期」を目的語にとることが多い",
+    "identify=それが何か(だれか)を見分ける/pinpoint=どこ・いつ・何が原因かを1点までしぼり込む(正確さが強い)",
+    "形容詞:with pinpoint accuracy(寸分たがわぬ正確さで)",
+    "言いかえ:pinpoint = locate exactly / determine precisely"
+  ],
+  "patterns": [
+    {
+      "form": "pinpoint A",
+      "meaning": "Aを正確に突き止める"
+    },
+    {
+      "form": "pinpoint the cause of A",
+      "meaning": "Aの原因を特定する"
+    },
+    {
+      "form": "pinpoint where / when ~",
+      "meaning": "どこで/いつ〜かを特定する"
+    },
+    {
+      "form": "with pinpoint accuracy",
+      "meaning": "きわめて正確に"
+    },
+    {
+      "form": "a pinpoint of light",
+      "meaning": "ごく小さな光の点"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Doctors are trying to pinpoint the cause of the disease.",
+      "ja": "医師たちはその病気の原因を突き止めようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "場所",
+      "en": "GPS can pinpoint your location within a few meters.",
+      "ja": "GPS は数メートル以内まであなたの位置を特定できる。"
+    },
+    {
+      "source": "original",
+      "label": "時期",
+      "en": "It is hard to pinpoint exactly when the problem began.",
+      "ja": "その問題がいつ始まったのか正確に特定するのは難しい。"
+    },
+    {
+      "source": "original",
+      "label": "しぼる",
+      "en": "The report pinpoints three areas that need improvement.",
+      "ja": "報告書は改善が必要な3つの分野を的確に示している。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The pilot landed with pinpoint accuracy.",
+      "ja": "パイロットは寸分の狂いもなく着陸した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A tiny pinpoint of light appeared in the dark sky.",
+      "ja": "暗い空にごく小さな光の点が現れた。"
+    }
+  ],
+  "check_points": [
+    "pinpoint と identify のちがいを言えるか",
+    "with pinpoint accuracy の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で pinpoint the cause / location が出て、言いかえ(identify precisely)を問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5980
+    }
+  ]
+}

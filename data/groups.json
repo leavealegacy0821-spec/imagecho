@@ -1372,7 +1372,7 @@
     },
     {
       "title": "使い分け:預ける・任せる",
-      "note": "entrust=信じて任せる ／ confide=秘密を打ち明ける・信頼する ／ trust=信頼する ／ deposit=置いて預ける ／ invest=(お金・時間を)注ぎ込む ／ commit=ゆだねる・約束する ／ delegate=上の人が自分の仕事・権限を下の人に手渡して任せる",
+      "note": "entrust=信じて任せる ／ confide=秘密を打ち明ける・信頼する ／ trust=信頼する ／ deposit=置いて預ける ／ invest=(お金・時間を)注ぎ込む ／ commit=ゆだねる・約束する ／ delegate=上の人が自分の仕事・権限を下の人に手渡して任せる ／ outsource=仕事を組織の外の会社に出す(outsource A to B)",
       "words": [
         "entrust",
         "confide",
@@ -1380,7 +1380,8 @@
         "deposit",
         "invest",
         "commit",
-        "delegate"
+        "delegate",
+        "outsource"
       ]
     },
     {
@@ -4442,13 +4443,14 @@
     },
     {
       "title": "使い分け:見つける・作り出す",
-      "note": "find=見つける(日常) ／ discover=おおいを取ってもとからあったものを発見 ／ invent=なかったものを新しく発明 ／ detect=隠れたものを見つけ出す ／ devise=工夫して考え出す",
+      "note": "find=見つける(日常) ／ discover=おおいを取ってもとからあったものを発見 ／ invent=なかったものを新しく発明 ／ detect=隠れたものを見つけ出す ／ devise=工夫して考え出す ／ pinpoint=場所・原因・時を針の先の1点までしぼって突き止める",
       "words": [
         "find",
         "discover",
         "invent",
         "detect",
-        "devise"
+        "devise",
+        "pinpoint"
       ]
     },
     {
@@ -5525,7 +5527,7 @@
     },
     {
       "title": "使い分け:初心者・熟練者・素人",
-      "note": "novice=入ったばかりで経験の浅い新米(⇔veteran) ／ veteran=長い年月を経験してきた百戦錬磨の人(退役軍人も) ／ amateur=お金のためでなく好きでやる人(⇔professional。経験の長さは関係ない) ／ adept=むずかしいことも手なれてこなす(be adept at doing) ／ apprentice=親方について決まった期間、技を手で覚える見習い(be apprenticed to ~) ／ expert=試しぬいて分野を知りつくした専門家(on / in A) ／ layman=専門の囲いの外にいるふつうの人(⇔expert。in layman's terms) ／ connoisseur=味や質のわずかな差を見分ける目利き ／ virtuoso=神わざの腕前で弾きこなす名人(完成された技) ／ prodigy=幼いのに大人がおどろく才能(a child prodigy) ／ dilettante=あれこれ楽しんで浅くかじるだけ(けなす) ／ aficionado=熱をこめて追いかける大ファン・通 ／ rookie=1年目でまだ勝手がわからない新入り(rookie mistake) ／ pundit=メディアで意見を言う物知り・評論家 ／ protege=有力者に目をかけられ守り育てられる弟子(⇔mentor)",
+      "note": "novice=入ったばかりで経験の浅い新米(⇔veteran) ／ veteran=長い年月を経験してきた百戦錬磨の人(退役軍人も) ／ amateur=お金のためでなく好きでやる人(⇔professional。経験の長さは関係ない) ／ adept=むずかしいことも手なれてこなす(be adept at doing) ／ apprentice=親方について決まった期間、技を手で覚える見習い(be apprenticed to ~) ／ expert=試しぬいて分野を知りつくした専門家(on / in A) ／ layman=専門の囲いの外にいるふつうの人(⇔expert。in layman's terms) ／ connoisseur=味や質のわずかな差を見分ける目利き ／ virtuoso=神わざの腕前で弾きこなす名人(完成された技) ／ prodigy=幼いのに大人がおどろく才能(a child prodigy) ／ dilettante=あれこれ楽しんで浅くかじるだけ(けなす) ／ aficionado=熱をこめて追いかける大ファン・通 ／ rookie=1年目でまだ勝手がわからない新入り(rookie mistake) ／ pundit=メディアで意見を言う物知り・評論家 ／ protege=有力者に目をかけられ守り育てられる弟子(⇔mentor) ／ newcomer=あとから新しく来たばかりの人(腕前は問わない。newcomer to A)",
       "words": [
         "novice",
         "veteran",
@@ -5541,7 +5543,8 @@
         "aficionado",
         "rookie",
         "pundit",
-        "protege"
+        "protege",
+        "newcomer"
       ]
     },
     {
@@ -6650,7 +6653,7 @@
     },
     {
       "title": "使い分け:声・音の響き",
-      "note": "hoarse=のどを痛めてガラガラにかれた声 ／ husky=低く少しかすれた味のある声 ／ shrill=耳をつき刺す高く鋭い音 ／ strident=きしむように耳ざわりで、主張を押しつける ／ raucous=大勢ががなり立てる荒っぽい騒々しさ ／ mellow=熟して角がとれたまろやかな音 ／ sonorous=深く豊かに朗々と鳴る ／ resonant=はね返って長く響きつづける(心に響く) ／ muffled=布や壁ごしにこもってにぶい ／ audible=耳まで届いて聞きとれる",
+      "note": "hoarse=のどを痛めてガラガラにかれた声 ／ husky=低く少しかすれた味のある声 ／ shrill=耳をつき刺す高く鋭い音 ／ strident=きしむように耳ざわりで、主張を押しつける ／ raucous=大勢ががなり立てる荒っぽい騒々しさ ／ mellow=熟して角がとれたまろやかな音 ／ sonorous=深く豊かに朗々と鳴る ／ resonant=はね返って長く響きつづける(心に響く) ／ muffled=布や壁ごしにこもってにぶい ／ audible=耳まで届いて聞きとれる ／ resonate=同じふるえが伝わって共に鳴る・心に響く(resonate with A) ／ reverberate=壁にはね返って何度も鳴りわたる・影響が波及する",
       "words": [
         "hoarse",
         "husky",
@@ -6661,7 +6664,9 @@
         "sonorous",
         "resonant",
         "muffled",
-        "audible"
+        "audible",
+        "resonate",
+        "reverberate"
       ]
     },
     {
@@ -7740,7 +7745,7 @@
     },
     {
       "title": "使い分け:植えつける・吹きこむ",
-      "note": "instill=一滴ずつ時間をかけて考えを心にしみこませる(instill A in B) ／ imbue=布を染めるように性質・気持ちが全体に染みこんでいる(be imbued with A) ／ infuse=中に注ぎこんで新しい力を全体に行きわたらせる(infuse A with B) ／ insert=形のある物をすき間に差しこむ(insert A into B) ／ inject=一点から勢いよく中へ押しこむ(資金・活気も。inject A into B) ／ inculcate=かかとで踏みこむように、くり返し言い聞かせてたたきこむ(inculcate A in B) ／ indoctrinate=疑わせずに1つの考えだけを頭へ流しこむ(洗脳。educate の反対) ／ embed=まわりに囲まれてがっちりはまっている(be embedded in ~=組みこまれている・根づいている) ／ implant=外から差しこんで一度に根づかせる(implant A in B。医療の埋めこみも) ／ entrench=堀にこもるように守りを固めて動かない(entrenched=制度・偏見・権益が根深い) ／ ingrain=色が繊維にしみこんで落ちない(ingrained=習慣・考え方が身にしみついた)",
+      "note": "instill=一滴ずつ時間をかけて考えを心にしみこませる(instill A in B) ／ imbue=布を染めるように性質・気持ちが全体に染みこんでいる(be imbued with A) ／ infuse=中に注ぎこんで新しい力を全体に行きわたらせる(infuse A with B) ／ insert=形のある物をすき間に差しこむ(insert A into B) ／ inject=一点から勢いよく中へ押しこむ(資金・活気も。inject A into B) ／ inculcate=かかとで踏みこむように、くり返し言い聞かせてたたきこむ(inculcate A in B) ／ indoctrinate=疑わせずに1つの考えだけを頭へ流しこむ(洗脳。educate の反対) ／ embed=まわりに囲まれてがっちりはまっている(be embedded in ~=組みこまれている・根づいている) ／ implant=外から差しこんで一度に根づかせる(implant A in B。医療の埋めこみも) ／ entrench=堀にこもるように守りを固めて動かない(entrenched=制度・偏見・権益が根深い) ／ ingrain=色が繊維にしみこんで落ちない(ingrained=習慣・考え方が身にしみついた) ／ brainwash=元の考えを洗い流して強制的に入れ替える(into doing)",
       "words": [
         "instill",
         "imbue",
@@ -7752,7 +7757,8 @@
         "embed",
         "implant",
         "entrench",
-        "ingrain"
+        "ingrain",
+        "brainwash"
       ]
     },
     {
@@ -8838,13 +8844,14 @@
     },
     {
       "title": "使い分け:見ている人",
-      "note": "spectator=試合やショーを見に来て客席から見る人(観客) ／ audience=劇・講演・音楽を見聞きする聴衆(集団で1語、large audience) ／ bystander=出来事のそばにたまたま立っていただけの人(傍観者効果) ／ onlooker=足を止めて外から見物する人(やじ馬、look on) ／ witness=その場で見て、見たことを証言できる目撃者",
+      "note": "spectator=試合やショーを見に来て客席から見る人(観客) ／ audience=劇・講演・音楽を見聞きする聴衆(集団で1語、large audience) ／ bystander=出来事のそばにたまたま立っていただけの人(傍観者効果) ／ onlooker=足を止めて外から見物する人(やじ馬、look on) ／ witness=その場で見て、見たことを証言できる目撃者 ／ passerby=関わる前にただそばを通り過ぎる通行人(複数 passersby)",
       "words": [
         "spectator",
         "audience",
         "bystander",
         "onlooker",
-        "witness"
+        "witness",
+        "passerby"
       ]
     },
     {
@@ -8959,6 +8966,15 @@
         "oversleep",
         "overeat",
         "underpay"
+      ]
+    },
+    {
+      "title": "使い分け:入れる・出す・見渡す(情報・成果)",
+      "note": "input=外から中へ入れて役立てるもの(意見・入力・投入) ／ output=中で作られて外へ出てくる量(生産高・出力) ／ overview=上から全体をざっと見渡した概観(summary は後からの要約)",
+      "words": [
+        "input",
+        "output",
+        "overview"
       ]
     },
     {

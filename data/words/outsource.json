@@ -1,0 +1,94 @@
+{
+  "word": "outsource",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈaʊtsɔːrs/",
+  "core_image": {
+    "text": "自分の仕事を、外の会社に出してやってもらう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"60\" width=\"70\" height=\"80\"/><rect x=\"150\" y=\"60\" width=\"70\" height=\"80\"/><line x1=\"95\" y1=\"80\" x2=\"145\" y2=\"80\"/><polyline points=\"138,76.2 145,80 138,83.8\"/><rect x=\"112\" y=\"68\" width=\"16\" height=\"12\"/></g><text x=\"55\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自社</text><text x=\"185\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外の会社</text></svg>"
+  },
+  "etymology": "out(外)+ source(供給元・出どころ)→ 供給元を外に求める → ①(業務・製造を)外部に委託する・外注する ②(仕事を)海外に移す → 名詞 outsourcing",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to arrange for work to be done by people or companies outside your own organization, often in another country."
+    }
+  ],
+  "cautions": [
+    "他動詞:outsource A to B(AをBに外注する)。to の後ろは委託先(会社・国)",
+    "delegate=自分の仕事を組織の中の部下に任せる/outsource=組織の外の会社に出す/entrust=信頼して大事なものを預ける",
+    "社会問題の長文で「国内の仕事が海外に流出する」(雇用の空洞化)の文脈で出る",
+    "名詞 outsourcing(外部委託)。反対に、外注をやめて社内に戻すのは bring A in-house"
+  ],
+  "patterns": [
+    {
+      "form": "outsource A to B",
+      "meaning": "AをBに外注する"
+    },
+    {
+      "form": "outsource A overseas",
+      "meaning": "Aを海外に移す"
+    },
+    {
+      "form": "the outsourcing of A",
+      "meaning": "Aの外部委託"
+    },
+    {
+      "form": "outsourced work",
+      "meaning": "外注された仕事"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "外注",
+      "en": "The company outsources its customer service to a firm in India.",
+      "ja": "その会社は顧客対応をインドの会社に外注している。"
+    },
+    {
+      "source": "original",
+      "label": "製造",
+      "en": "Many electronics makers outsource production to other countries.",
+      "ja": "多くの電機メーカーは生産を他国に委託している。"
+    },
+    {
+      "source": "original",
+      "label": "雇用",
+      "en": "Workers worried that their jobs would be outsourced overseas.",
+      "ja": "労働者たちは自分の仕事が海外に移されるのを心配した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Outsourcing can reduce costs, but it can also lower quality.",
+      "ja": "外部委託は費用を下げられるが、質を下げることもある。"
+    },
+    {
+      "source": "original",
+      "label": "家事",
+      "en": "Busy families increasingly outsource cooking and cleaning.",
+      "ja": "忙しい家庭は料理や掃除をますます外に頼むようになっている。"
+    },
+    {
+      "source": "original",
+      "label": "判断",
+      "en": "We should not outsource our thinking to AI.",
+      "ja": "自分で考えることを AI に丸投げすべきではない。"
+    }
+  ],
+  "check_points": [
+    "outsource と delegate のちがいを言えるか",
+    "outsource A to B の to の後ろに何が来るか言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・雇用・グローバル化の長文で出る。名詞 outsourcing も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5981
+    }
+  ]
+}

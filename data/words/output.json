@@ -1,0 +1,103 @@
+{
+  "word": "output",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈaʊtpʊt/",
+  "core_image": {
+    "text": "中で作られたものが、外へ出てくる量",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"80\" y=\"50\" width=\"80\" height=\"60\"/><line x1=\"30\" y1=\"80\" x2=\"75\" y2=\"80\"/><polyline points=\"68,76.2 75,80 68,83.8\"/><line x1=\"165\" y1=\"80\" x2=\"215\" y2=\"80\"/><polyline points=\"208,76.2 215,80 208,83.8\"/><rect x=\"195\" y=\"95\" width=\"15\" height=\"15\"/><rect x=\"215\" y=\"95\" width=\"15\" height=\"15\"/><circle cx=\"120\" cy=\"80\" r=\"15\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">作る</text><text x=\"210\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">出てくる</text></svg>"
+  },
+  "etymology": "out(外へ)+ put(置く・出す)→ 外へ出したもの → ①(工場・人の)生産高・産出量 ②(機械・コンピュータの)出力 ③(学習で)覚えたことを使って出すこと → 動詞 output(出力する)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the amount of something that a person, machine or organization produces; information produced by a computer."
+    },
+    {
+      "pos": "動詞",
+      "text": "to produce information, sound, etc."
+    }
+  ],
+  "cautions": [
+    "「生産高・産出量」の意味が長文で多い:industrial output(工業生産高)、economic output",
+    "⇔ input(投入・入力・意見)。input が入れるもの、output が出てくるもの",
+    "production=作ること(過程)/output=作られて出てきた量(結果)/yield=土地・投資が生み出す収穫・利回り",
+    "動詞の過去形は output / outputted どちらも使う"
+  ],
+  "patterns": [
+    {
+      "form": "increase / reduce output",
+      "meaning": "生産高を増やす/減らす"
+    },
+    {
+      "form": "industrial / economic output",
+      "meaning": "工業/経済の生産高"
+    },
+    {
+      "form": "output of A",
+      "meaning": "Aの産出量"
+    },
+    {
+      "form": "input and output",
+      "meaning": "入力と出力"
+    },
+    {
+      "form": "output A",
+      "meaning": "A(情報など)を出力する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "生産高",
+      "en": "The factory increased its output by 20 percent.",
+      "ja": "その工場は生産高を20%増やした。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "Economic output fell sharply during the pandemic.",
+      "ja": "感染症の流行中、経済の生産高は急激に落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "出力",
+      "en": "The computer displays the output on the screen.",
+      "ja": "コンピュータは出力結果を画面に表示する。"
+    },
+    {
+      "source": "original",
+      "label": "電力",
+      "en": "The power plant has an output of 500 megawatts.",
+      "ja": "その発電所の出力は500メガワットだ。"
+    },
+    {
+      "source": "original",
+      "label": "学習",
+      "en": "Speaking and writing are important forms of output in language learning.",
+      "ja": "話すことと書くことは語学学習の大事なアウトプットだ。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "A tired worker has a lower output.",
+      "ja": "疲れた労働者は仕事量が落ちる。"
+    }
+  ],
+  "check_points": [
+    "output と production のちがいを言えるか",
+    "output の反対語を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・環境の長文で output(生産高・出力)が出る。input との対比も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5982
+    }
+  ]
+}
