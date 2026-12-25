@@ -1,0 +1,94 @@
+{
+  "word": "faction",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈfækʃən/",
+  "core_image": {
+    "text": "1つの組織の中で、意見ごとに割れてできた小さな派",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"55\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"135\"/><circle cx=\"92\" cy=\"68\" r=\"7\"/><circle cx=\"100\" cy=\"98\" r=\"7\"/><circle cx=\"80\" cy=\"88\" r=\"7\"/><circle cx=\"148\" cy=\"68\" r=\"7\"/><circle cx=\"140\" cy=\"98\" r=\"7\"/><circle cx=\"160\" cy=\"88\" r=\"7\"/></g><text x=\"40\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">内部で</text><text x=\"205\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">割れた派</text></svg>"
+  },
+  "etymology": "ラテン語 factio(いっしょに何かをする仲間)← facere(する)→ 同じことをしようと集まった一部の仲間 → ①(党・組織の中の)派閥・分派 ②派閥争い・内紛",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small group within a larger group, especially one that disagrees with the main group."
+    }
+  ],
+  "cautions": [
+    "「外の別の組織」ではなく、1つの党・組織の「中」にできた派(a faction within the party)",
+    "形容詞 factional=派閥の(factional disputes=派閥争い)。fraction(わずか・一部分)とつづりを混同しない",
+    "party=1つの政党全体/faction=その中の派閥/sect=宗教から分かれた一派",
+    "rival factions=対立する派閥 の形で長文によく出る"
+  ],
+  "patterns": [
+    {
+      "form": "a faction within A",
+      "meaning": "Aの中の派閥"
+    },
+    {
+      "form": "rival / opposing factions",
+      "meaning": "対立する派閥"
+    },
+    {
+      "form": "split into factions",
+      "meaning": "派閥に分かれる"
+    },
+    {
+      "form": "factional fighting",
+      "meaning": "派閥間の争い"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "派閥",
+      "en": "A small faction within the party opposed the new tax.",
+      "ja": "党内の小さな派閥が新しい税に反対した。"
+    },
+    {
+      "source": "original",
+      "label": "対立",
+      "en": "The two rival factions fought for control of the government.",
+      "ja": "対立する二つの派閥が政府の主導権を争った。"
+    },
+    {
+      "source": "original",
+      "label": "分かれる",
+      "en": "The club split into factions over the choice of a new leader.",
+      "ja": "そのクラブは新しい代表の選び方をめぐって派閥に分かれた。"
+    },
+    {
+      "source": "original",
+      "label": "内紛",
+      "en": "Factional fighting weakened the army from within.",
+      "ja": "派閥間の争いが軍を内側から弱めた。"
+    },
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "Each faction had its own idea of how to reform the school.",
+      "ja": "それぞれの派が学校の改革のしかたについて独自の考えをもっていた。"
+    },
+    {
+      "source": "original",
+      "label": "和解",
+      "en": "The president tried to unite the different factions.",
+      "ja": "大統領はさまざまな派閥をまとめようとした。"
+    }
+  ],
+  "check_points": [
+    "faction が「組織の中の派閥」だと言えるか",
+    "fraction とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・歴史の長文で rival factions / factional の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5918
+    }
+  ]
+}

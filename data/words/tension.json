@@ -1,0 +1,98 @@
+{
+  "word": "tension",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtenʃən/",
+  "core_image": {
+    "text": "両側から引っ張られて、ぴんと張りつめた状態",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"35\" cy=\"52\" r=\"10\"/><line x1=\"35\" y1=\"62\" x2=\"35\" y2=\"106\"/><line x1=\"35\" y1=\"106\" x2=\"25\" y2=\"140\"/><line x1=\"35\" y1=\"106\" x2=\"45\" y2=\"140\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"45\" y1=\"90\" x2=\"195\" y2=\"90\"/><line x1=\"35\" y1=\"72\" x2=\"45\" y2=\"90\"/><line x1=\"205\" y1=\"72\" x2=\"195\" y2=\"90\"/><line x1=\"95\" y1=\"112\" x2=\"65\" y2=\"112\"/><polyline points=\"72,115.8 65,112 72,108.2\"/><line x1=\"145\" y1=\"112\" x2=\"175\" y2=\"112\"/><polyline points=\"168,108.2 175,112 168,115.8\"/></g><text x=\"120\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぴんと張る</text></svg>"
+  },
+  "etymology": "ラテン語 tendere(張る・伸ばす)→ tensio(張ること)→ ぴんと張った状態 → ①(綱・筋肉の)張り ②(心の)緊張・不安 ③(人・国の間の)緊張関係・対立 ④(相反する力の)せめぎ合い",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the state of being stretched tight; a feeling of nervousness; a situation in which people or groups do not trust each other."
+    }
+  ],
+  "cautions": [
+    "日本語の「テンションが高い(=元気・ノリがいい)」の意味はない。英語の tension は「緊張・対立」",
+    "tension(s) between A and B=AとBの間の緊張関係(国際関係で複数形 tensions も多い)",
+    "ease / reduce tension=緊張をやわらげる/rising tension=高まる緊張",
+    "stress=外からの圧力による負担/tension=引っ張られて張りつめた状態・対立。形容詞は tense"
+  ],
+  "patterns": [
+    {
+      "form": "tension between A and B",
+      "meaning": "AとBの間の緊張関係"
+    },
+    {
+      "form": "ease / reduce tension(s)",
+      "meaning": "緊張をやわらげる"
+    },
+    {
+      "form": "rising / growing tension",
+      "meaning": "高まる緊張"
+    },
+    {
+      "form": "nervous tension",
+      "meaning": "精神的な緊張"
+    },
+    {
+      "form": "the tension of the rope / muscles",
+      "meaning": "綱・筋肉の張り"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "対立",
+      "en": "There is growing tension between the two countries.",
+      "ja": "二国間の緊張が高まっている。"
+    },
+    {
+      "source": "original",
+      "label": "やわらげる",
+      "en": "The leaders met to ease tensions in the region.",
+      "ja": "首脳たちはその地域の緊張をやわらげるために会談した。"
+    },
+    {
+      "source": "original",
+      "label": "心",
+      "en": "You could feel the tension in the room before the results were announced.",
+      "ja": "結果が発表される前、部屋の中の張りつめた空気が感じられた。"
+    },
+    {
+      "source": "original",
+      "label": "筋肉",
+      "en": "Stretching helps to relieve tension in your shoulders.",
+      "ja": "ストレッチは肩のこり(筋肉の張り)をほぐすのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "綱",
+      "en": "Check the tension of the rope before you climb.",
+      "ja": "登る前に綱の張りを確かめなさい。"
+    },
+    {
+      "source": "original",
+      "label": "せめぎ合い",
+      "en": "There is always a tension between freedom and safety.",
+      "ja": "自由と安全の間にはつねにせめぎ合いがある。"
+    }
+  ],
+  "check_points": [
+    "「テンションが高い」と訳さないと言えるか",
+    "tension between A and B を訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "国際関係・人間関係の長文で ease tensions / tension between が出る。和製英語との差も狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5923
+    }
+  ]
+}

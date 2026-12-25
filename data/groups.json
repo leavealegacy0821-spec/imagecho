@@ -1476,14 +1476,19 @@
     },
     {
       "title": "使い分け:人の集団",
-      "note": "gang=いつもつるむガラの悪い仲間 ／ mob=興奮してわっと押し寄せる群衆 ／ band=ひもで束ねたように目的で結びついた一団・楽団 ／ crew=乗り物や現場を持ち場を分けて動かすチーム ／ squad=任務のために選ばれた少人数の部隊 ／ troupe=各地を回って芸を見せる一座",
+      "note": "gang=いつもつるむガラの悪い仲間 ／ mob=興奮してわっと押し寄せる群衆 ／ band=ひもで束ねたように目的で結びついた一団・楽団 ／ crew=乗り物や現場を持ち場を分けて動かすチーム ／ squad=任務のために選ばれた少人数の部隊 ／ troupe=各地を回って芸を見せる一座 ／ faction=1つの組織の中で意見ごとに割れた派閥 ／ clique=仲のいい数人だけで閉じた内輪(よそ者を入れない) ／ clan=同じ祖先から枝分かれした一族(〜家・〜氏) ／ sect=宗教・思想の本体から切れて分かれた一派 ／ caste=生まれで決まり上下に積み重なった身分",
       "words": [
         "gang",
         "mob",
         "band",
         "crew",
         "squad",
-        "troupe"
+        "troupe",
+        "faction",
+        "clique",
+        "clan",
+        "sect",
+        "caste"
       ]
     },
     {
@@ -1774,7 +1779,7 @@
     },
     {
       "title": "使い分け:よみがえらせる・活気づける",
-      "note": "revive=しおれたものに再び命を吹きこむ(一般的) ／ revitalize=弱った経済・地域・産業に計画的に活力を入れ直す ／ rejuvenate=年をとった人・物を若いころの姿に巻き戻す(feel rejuvenated) ／ resuscitate=止まった息を外からの処置で呼びもどす(蘇生/死にかけた計画の立て直し) ／ invigorate=体にぴりっとした元気を流しこむ(冷たい空気・運動が主語。invigorating=爽快な) ／ reinvigorate=一度弱った勢い(運動・議論・経済)をもう一度満たす ／ enliven=退屈な会話・授業・部屋を楽しく盛り上げる(enliven A with B)",
+      "note": "revive=しおれたものに再び命を吹きこむ(一般的) ／ revitalize=弱った経済・地域・産業に計画的に活力を入れ直す ／ rejuvenate=年をとった人・物を若いころの姿に巻き戻す(feel rejuvenated) ／ resuscitate=止まった息を外からの処置で呼びもどす(蘇生/死にかけた計画の立て直し) ／ invigorate=体にぴりっとした元気を流しこむ(冷たい空気・運動が主語。invigorating=爽快な) ／ reinvigorate=一度弱った勢い(運動・議論・経済)をもう一度満たす ／ enliven=退屈な会話・授業・部屋を楽しく盛り上げる(enliven A with B) ／ resurrect=一度死んで消えたものを丸ごとまた立たせる(廃れた伝統・計画の復活)",
       "words": [
         "revive",
         "revitalize",
@@ -1782,7 +1787,8 @@
         "resuscitate",
         "invigorate",
         "reinvigorate",
-        "enliven"
+        "enliven",
+        "resurrect"
       ]
     },
     {
@@ -3934,7 +3940,7 @@
     },
     {
       "title": "使い分け:考え・説",
-      "note": "idea=頭にぱっと浮かんだ考え(広い) ／ thought=思いめぐらしたひとつの考え・配慮 ／ concept=例をまとめた抽象的な概念 ／ notion=ぼんやりいだく考え・思いこみ ／ opinion=自分にはこう見えるという意見(⇔fact) ／ theory=筋道立てた理論・説 ／ hypothesis=確かめる前の仮説 ／ assumption=確かめずに当然とした前提 ／ premise=議論を組み立てる前にわざと先に置く土台(on the premise that ~。premises=敷地) ／ axiom=証明しなくてもだれもが正しいと認める出発点(公理。axiomatic=自明の) ／ presumption=証拠を待たず先に「そうだ」と決めてかかる推定(推定無罪) ／ speculation=情報不足のまま見えない先を当て推量する憶測(投機も) ／ inference=わかった事実から結論を中へ運びこんで引き出す推論(infer↔imply) ／ induction=個々の事例から法則へ導き入れる帰納(deduction=演繹の逆)",
+      "note": "idea=頭にぱっと浮かんだ考え(広い) ／ thought=思いめぐらしたひとつの考え・配慮 ／ concept=例をまとめた抽象的な概念 ／ notion=ぼんやりいだく考え・思いこみ ／ opinion=自分にはこう見えるという意見(⇔fact) ／ theory=筋道立てた理論・説 ／ hypothesis=確かめる前の仮説 ／ assumption=確かめずに当然とした前提 ／ premise=議論を組み立てる前にわざと先に置く土台(on the premise that ~。premises=敷地) ／ axiom=証明しなくてもだれもが正しいと認める出発点(公理。axiomatic=自明の) ／ presumption=証拠を待たず先に「そうだ」と決めてかかる推定(推定無罪) ／ speculation=情報不足のまま見えない先を当て推量する憶測(投機も) ／ inference=わかった事実から結論を中へ運びこんで引き出す推論(infer↔imply) ／ induction=個々の事例から法則へ導き入れる帰納(deduction=演繹の逆) ／ conception=人が頭の中に宿した考え方・とらえ方(concept は概念そのもの)",
       "words": [
         "idea",
         "thought",
@@ -3949,7 +3955,8 @@
         "presumption",
         "speculation",
         "inference",
-        "induction"
+        "induction",
+        "conception"
       ]
     },
     {
@@ -4021,7 +4028,7 @@
     },
     {
       "title": "使い分け:作業・任務",
-      "note": "task=割り当てられたやるべき作業 ／ chore=毎日くり返す雑用(家事) ／ assignment=割り振られた課題・任務 ／ mission=使命をおびて送り出される務め ／ labor=体を使う骨折り仕事・労働力 ／ duty=果たすべき義務 ／ role=その場で受けもつ役(play a role in) ／ responsibility=応じてやりとげるべき責任(take responsibility for) ／ obligation=法律・約束にしばりつけられた義務(外からの縛り。have an obligation to do)",
+      "note": "task=割り当てられたやるべき作業 ／ chore=毎日くり返す雑用(家事) ／ assignment=割り振られた課題・任務 ／ mission=使命をおびて送り出される務め ／ labor=体を使う骨折り仕事・労働力 ／ duty=果たすべき義務 ／ role=その場で受けもつ役(play a role in) ／ responsibility=応じてやりとげるべき責任(take responsibility for) ／ obligation=法律・約束にしばりつけられた義務(外からの縛り。have an obligation to do) ／ onus=だれの肩に重荷が乗るかをはっきりさせる責任(the onus is on A to do)",
       "words": [
         "task",
         "chore",
@@ -4031,7 +4038,8 @@
         "duty",
         "role",
         "responsibility",
-        "obligation"
+        "obligation",
+        "onus"
       ]
     },
     {
@@ -9633,7 +9641,7 @@
     },
     {
       "title": "多義語:名詞",
-      "note": "1語で意味がいくつも",
+      "note": "1語で意味がいくつも ／ tension=両側から引っ張られてぴんと張りつめた(緊張・対立。「テンション高い」の意味はない) ／ coin=型を打ちつけて新しいものを世に出す(硬貨・新語を作る)",
       "words": [
         "term",
         "party",
@@ -9738,7 +9746,9 @@
         "service",
         "stroke",
         "tide",
-        "streak"
+        "streak",
+        "tension",
+        "coin"
       ]
     },
     {

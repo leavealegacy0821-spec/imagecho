@@ -1,0 +1,90 @@
+{
+  "word": "sect",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/sekt/",
+  "core_image": {
+    "text": "大きな宗教や思想から切り離れて、できた一派",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"85\" cy=\"85\" r=\"50\"/><circle cx=\"195\" cy=\"60\" r=\"22\"/><line x1=\"138\" y1=\"76\" x2=\"168\" y2=\"66\"/><polyline points=\"160.1,64.6 168,66 162.6,71.9\"/></g><text x=\"85\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もとの教え</text><text x=\"195\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">分かれた派</text></svg>"
+  },
+  "etymology": "ラテン語 secta(従う道・一派)← sequi(ついて行く)と secare(切る)が重なった語 → 特定の師について行き、本体から切れた一派 → ①(宗教の)宗派・分派 ②(思想・学問の)学派",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of people with particular religious or political beliefs that differ from those of a larger group."
+    }
+  ],
+  "cautions": [
+    "ふつう宗教の宗派(Buddhist sects=仏教の諸宗派)。思想・政治の分派にも",
+    "形容詞 sectarian=宗派の・宗派間の(sectarian violence=宗派間の暴力)",
+    "faction=組織の中の派閥(政治)/sect=宗教・思想から分かれた一派/cult=教祖を熱狂的にあがめる集団",
+    "section(部分)とは別語。発音は /sekt/"
+  ],
+  "patterns": [
+    {
+      "form": "a religious sect",
+      "meaning": "宗教の一派"
+    },
+    {
+      "form": "a sect of A",
+      "meaning": "Aの一派"
+    },
+    {
+      "form": "sectarian violence / conflict",
+      "meaning": "宗派間の暴力・対立"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "宗派",
+      "en": "Zen is one of the major sects of Buddhism in Japan.",
+      "ja": "禅は日本の仏教の主要な宗派の一つだ。"
+    },
+    {
+      "source": "original",
+      "label": "分派",
+      "en": "A small sect broke away from the church in the 17th century.",
+      "ja": "17世紀に小さな分派が教会から分かれ出た。"
+    },
+    {
+      "source": "original",
+      "label": "宗派間",
+      "en": "Sectarian violence has divided the region for decades.",
+      "ja": "宗派間の暴力がその地域を何十年も分断してきた。"
+    },
+    {
+      "source": "original",
+      "label": "信者",
+      "en": "Members of the sect lived together in the mountains.",
+      "ja": "その一派の信者たちは山の中でいっしょに暮らしていた。"
+    },
+    {
+      "source": "original",
+      "label": "学派",
+      "en": "Several sects of philosophers argued about the meaning of happiness.",
+      "ja": "いくつかの哲学の学派が幸福の意味について論じ合った。"
+    },
+    {
+      "source": "original",
+      "label": "多様",
+      "en": "There are many sects within Christianity.",
+      "ja": "キリスト教の中には多くの宗派がある。"
+    }
+  ],
+  "check_points": [
+    "sect と faction のちがいを言えるか",
+    "sectarian の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "宗教・歴史・国際問題の長文で sect / sectarian が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5921
+    }
+  ]
+}
