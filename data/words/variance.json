@@ -1,0 +1,94 @@
+{
+  "word": "variance",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈveriəns/",
+  "core_image": {
+    "text": "数値が平均からばらついている幅",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"80\" x2=\"220\" y2=\"80\"/><circle cx=\"40\" cy=\"55\" r=\"4\"/><circle cx=\"70\" cy=\"110\" r=\"4\"/><circle cx=\"100\" cy=\"45\" r=\"4\"/><circle cx=\"130\" cy=\"100\" r=\"4\"/><circle cx=\"160\" cy=\"60\" r=\"4\"/><circle cx=\"190\" cy=\"115\" r=\"4\"/><line x1=\"210\" y1=\"45\" x2=\"210\" y2=\"115\" stroke-dasharray=\"5 5\"/><polyline points=\"213.8,108 210,115 206.2,108\"/></g><text x=\"40\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらつき</text><text x=\"25\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平均</text></svg>"
+  },
+  "etymology": "ラテン語 variare(変わる・いろいろになる)→ 一定でなくばらばらになっていること → ①ばらつき・変動(統計では「分散」)②相違 ③ be at variance with A=Aと食いちがっている",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the amount by which something changes or is different from something else; (in statistics) a measure of how spread out numbers are."
+    }
+  ],
+  "cautions": [
+    "be at variance with A=Aと食いちがっている・相いれない(かたい表現で入試に出る)",
+    "統計の「分散」。科学・経済の長文で「ばらつき・変動」の意味",
+    "variety=種類の多さ/variation=変化(したもの)/variance=ばらつきの幅・食いちがい",
+    "vary(変わる)の名詞形の1つ。variable(変数・変わりやすい)も同じ仲間"
+  ],
+  "patterns": [
+    {
+      "form": "be at variance with A",
+      "meaning": "Aと食いちがっている"
+    },
+    {
+      "form": "variance in A",
+      "meaning": "Aのばらつき"
+    },
+    {
+      "form": "a variance of 5%",
+      "meaning": "5%の変動"
+    },
+    {
+      "form": "statistical variance",
+      "meaning": "統計上の分散"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "食いちがい",
+      "en": "His actions are at variance with his words.",
+      "ja": "彼の行動は言葉と食いちがっている。"
+    },
+    {
+      "source": "original",
+      "label": "ばらつき",
+      "en": "There is little variance in temperature on the island throughout the year.",
+      "ja": "その島では一年を通して気温のばらつきがほとんどない。"
+    },
+    {
+      "source": "original",
+      "label": "統計",
+      "en": "The scientists measured the variance of the test scores.",
+      "ja": "科学者たちはテストの得点の分散を測定した。"
+    },
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "The variance between the budget and actual spending was small.",
+      "ja": "予算と実際の支出の差は小さかった。"
+    },
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "The new findings are at variance with earlier studies.",
+      "ja": "新しい発見は以前の研究と相いれない。"
+    },
+    {
+      "source": "original",
+      "label": "個人差",
+      "en": "Genes explain only part of the variance in height among people.",
+      "ja": "遺伝子は人の身長のばらつきの一部しか説明しない。"
+    }
+  ],
+  "check_points": [
+    "be at variance with A の意味を言えるか",
+    "variance・variety・variation のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で be at variance with A(〜と食いちがう)が出る。科学・データ系の文で「ばらつき」の意味も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5960
+    }
+  ]
+}

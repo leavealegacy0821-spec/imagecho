@@ -1,0 +1,94 @@
+{
+  "word": "divergence",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/daɪˈvɜːrdʒəns/",
+  "core_image": {
+    "text": "同じ点から出た道が、だんだん離れていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"80\" r=\"5\"/><line x1=\"45\" y1=\"80\" x2=\"200\" y2=\"40\"/><polyline points=\"192.2,38 200,40 194.2,45.5\"/><line x1=\"45\" y1=\"80\" x2=\"200\" y2=\"120\"/><polyline points=\"194.2,114.5 200,120 192.2,122\"/></g><text x=\"40\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">出発点</text><text x=\"200\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">開いていく</text></svg>"
+  },
+  "etymology": "di(離れて)+ ラテン語 vergere(傾く・向かう)→ 別々の方向へ傾いていく → ①(意見・道筋の)分かれ・相違 ②(数値などが)開いていくこと → 動詞 diverge、反対 convergence(1点に集まる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the process of separating and moving in different directions; a difference between two or more things, opinions, etc."
+    }
+  ],
+  "cautions": [
+    "a divergence of opinion=意見の相違。a divergence between A and B=AとBの開き",
+    "動き(だんだん離れていく)が入っているのがポイント。反対は convergence(集まっていく)",
+    "discrepancy=同じはずのものの食いちがい/divergence=同じところから出て離れていくこと",
+    "動詞 diverge from A=Aから分かれる・それる"
+  ],
+  "patterns": [
+    {
+      "form": "a divergence of opinion",
+      "meaning": "意見の相違"
+    },
+    {
+      "form": "a divergence between A and B",
+      "meaning": "AとBの開き・相違"
+    },
+    {
+      "form": "divergence from A",
+      "meaning": "Aからのずれ・逸脱"
+    },
+    {
+      "form": "divergence and convergence",
+      "meaning": "分かれることと集まること"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "There was a sharp divergence of opinion within the committee.",
+      "ja": "委員会の中では意見がはっきり分かれた。"
+    },
+    {
+      "source": "original",
+      "label": "開き",
+      "en": "The divergence between rich and poor regions is growing.",
+      "ja": "豊かな地域と貧しい地域の開きは大きくなっている。"
+    },
+    {
+      "source": "original",
+      "label": "進化",
+      "en": "The divergence of the two species began millions of years ago.",
+      "ja": "その2つの種の分岐は何百万年も前に始まった。"
+    },
+    {
+      "source": "original",
+      "label": "ずれ",
+      "en": "Any divergence from the plan must be reported.",
+      "ja": "計画からのずれはどんなものでも報告しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "言語",
+      "en": "The study traces the divergence of English and German from a common language.",
+      "ja": "その研究は、英語とドイツ語が共通の言語から分かれていったあとをたどっている。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "The book discusses both the divergence and convergence of cultures.",
+      "ja": "その本は文化が分かれていくことと近づいていくことの両方を論じている。"
+    }
+  ],
+  "check_points": [
+    "divergence の反対語(convergence)を言えるか",
+    "a divergence of opinion の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・生物の長文で divergence(分岐・相違)と convergence の対比が出る。動詞 diverge from も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5959
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "vacuum",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈvækjuəm/",
+  "core_image": {
+    "text": "中に何もない、からっぽの空間",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"40\" width=\"130\" height=\"90\"/><line x1=\"150\" y1=\"85\" x2=\"225\" y2=\"85\"/><polyline points=\"218,81.2 225,85 218,88.8\"/></g><text x=\"90\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">からっぽ</text><text x=\"200\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">抜く</text></svg>"
+  },
+  "etymology": "ラテン語 vacuus(からの)→ 中身が何もない → ①真空 ②(人・物がいなくなった)空白 ③(動詞)掃除機をかける(vacuum cleaner の略から)→ 同じ仲間 vacant(空いている)・evacuate(からにする=避難させる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a space that is completely empty of all gas; a situation in which someone or something is missing."
+    },
+    {
+      "pos": "動詞",
+      "text": "to clean something using a vacuum cleaner."
+    }
+  ],
+  "cautions": [
+    "a power vacuum=権力の空白。fill the vacuum=空白をうめる(比ゆでよく使う)",
+    "in a vacuum=世間から切り離されて(Science does not develop in a vacuum.)",
+    "動詞「掃除機をかける」:vacuum the floor。名詞 vacuum cleaner(掃除機)",
+    "void=ぽっかり空いた穴・むなしさ/vacuum=物理的に何もない状態・あとに残った空白"
+  ],
+  "patterns": [
+    {
+      "form": "in a vacuum",
+      "meaning": "真空中で/周りから切り離されて"
+    },
+    {
+      "form": "fill a vacuum",
+      "meaning": "空白をうめる"
+    },
+    {
+      "form": "a power vacuum",
+      "meaning": "権力の空白"
+    },
+    {
+      "form": "vacuum the room",
+      "meaning": "部屋に掃除機をかける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "真空",
+      "en": "Sound cannot travel through a vacuum.",
+      "ja": "音は真空中を伝わることができない。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "No artist works in a vacuum; all are influenced by others.",
+      "ja": "真空の中で仕事をする芸術家はいない。みな他人の影響を受けている。"
+    },
+    {
+      "source": "original",
+      "label": "空白",
+      "en": "The king's sudden death created a power vacuum.",
+      "ja": "王の突然の死は権力の空白を生んだ。"
+    },
+    {
+      "source": "original",
+      "label": "うめる",
+      "en": "New companies quickly filled the vacuum left by the old firm.",
+      "ja": "新しい会社が、古い会社が残した空白をすばやくうめた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "I vacuum my room every Saturday.",
+      "ja": "私は毎週土曜日に部屋に掃除機をかける。"
+    },
+    {
+      "source": "original",
+      "label": "心",
+      "en": "After retiring, he felt a vacuum in his life.",
+      "ja": "退職後、彼は生活にぽっかり穴があいたように感じた。"
+    }
+  ],
+  "check_points": [
+    "in a vacuum の2つの意味を言えるか",
+    "fill a vacuum の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "科学の長文で vacuum(真空)、評論で in a vacuum(周りと切り離されて)・fill a vacuum が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5967
+    }
+  ]
+}

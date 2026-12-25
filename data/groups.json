@@ -4920,6 +4920,15 @@
       ]
     },
     {
+      "title": "使い分け:しるし・象徴(名詞)",
+      "note": "symbol=目に見える形が目に見えない考えを指す(a symbol of peace・元素記号も) ／ emblem=国・学校・団体の顔として公式に決めた図柄(national emblem・emblematic of) ／ motif=作品の中で同じ模様・イメージがくり返し現れる(a recurring motif。theme は作品全体の主題)",
+      "words": [
+        "symbol",
+        "emblem",
+        "motif"
+      ]
+    },
+    {
       "title": "使い分け:選挙",
       "note": "vote=票を入れて意思を示す(行為) ／ elect=投票で代表を選び出す(結果) ／ nominate=名前を挙げて候補に推す ／ ballot=秘密の用紙を箱に入れる無記名の投票(secret ballot) ／ poll=人の頭数を数えて意見の割合をつかむ世論調査(opinion poll) ／ referendum=1つの問いを国民全員に差し戻して決める国民投票 ／ incumbent=いまその席に就いている現職(⇔ challenger 挑戦者、former 前の)",
       "words": [
@@ -6774,7 +6783,7 @@
     },
     {
       "title": "使い分け:からっぽ・いっぱい",
-      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない) ／ replete=ふちまでたっぷり満たされている(replete with A。よいもの・中立) ／ laden=重い荷をずっしり積んでいる(laden with A。物・重荷・借金) ／ fraught=危なっかしいものを積みこんでいる(fraught with danger。危険・問題) ／ teeming=生き物・人が動き回ってうじゃうじゃあふれている(be teeming with A)",
+      "note": "vacant=(席・部屋・職が)使う人がいなくて空いている ／ blank=(紙・画面に)何も書かれていないまっ白 ／ crowded=人がぎっしり集まってこみ合った(crowded with) ／ packed=すき間なくぎっしり詰めこまれた ／ cram=すき間がないほどむりやり押しこむ(cram A into B・一夜漬け) ／ void=中身も効力もすっぽり抜けた(無効の・be void of A=Aがない) ／ replete=ふちまでたっぷり満たされている(replete with A。よいもの・中立) ／ laden=重い荷をずっしり積んでいる(laden with A。物・重荷・借金) ／ fraught=危なっかしいものを積みこんでいる(fraught with danger。危険・問題) ／ teeming=生き物・人が動き回ってうじゃうじゃあふれている(be teeming with A) ／ vacuum=空気すらない真空/人や力が抜けたあとの空白(fill the vacuum・in a vacuum)",
       "words": [
         "vacant",
         "blank",
@@ -6785,7 +6794,8 @@
         "replete",
         "laden",
         "fraught",
-        "teeming"
+        "teeming",
+        "vacuum"
       ]
     },
     {
@@ -7439,7 +7449,7 @@
     },
     {
       "title": "使い分け:比べる(ちがい・似ている・質)",
-      "note": "difference=比べたときのちがい・差(make a difference) ／ similarity=にかよったところ(類似点・similar to) ／ quality=どれくらいよいかの質・資質(⇔quantity) ／ disparity=並べると釣り合わない、大きくて不公平な差(a disparity between A and B) ／ resemblance=並べると見た目・性質が重なって見える(bear a resemblance to) ／ likeness=写しとったように見た目がそっくり・肖像 ／ analogy=見た目はちがっても仕組みが同じだと重ねるたとえ(draw an analogy between) ／ affinity=境を接するほど近く自然に引かれ合う親しみ・つながり",
+      "note": "difference=比べたときのちがい・差(make a difference) ／ similarity=にかよったところ(類似点・similar to) ／ quality=どれくらいよいかの質・資質(⇔quantity) ／ disparity=並べると釣り合わない、大きくて不公平な差(a disparity between A and B) ／ resemblance=並べると見た目・性質が重なって見える(bear a resemblance to) ／ likeness=写しとったように見た目がそっくり・肖像 ／ analogy=見た目はちがっても仕組みが同じだと重ねるたとえ(draw an analogy between) ／ affinity=境を接するほど近く自然に引かれ合う親しみ・つながり ／ discrepancy=一致するはずの2つ(数字・話)が食いちがう(a discrepancy between A and B) ／ divergence=同じ点から出た道がだんだん離れていく(反対は convergence) ／ variance=数値が平均からばらつく幅/be at variance with A=Aと食いちがう",
       "words": [
         "difference",
         "similarity",
@@ -7448,7 +7458,10 @@
         "resemblance",
         "likeness",
         "analogy",
-        "affinity"
+        "affinity",
+        "discrepancy",
+        "divergence",
+        "variance"
       ]
     },
     {
@@ -8156,9 +8169,11 @@
         "attribute",
         "property",
         "quality",
-        "hallmark"
+        "hallmark",
+        "idiosyncrasy",
+        "eccentricity"
       ],
-      "note": "trait=その人を形づくる性格の線・遺伝形質 ／ characteristic=それだと見分けられる刻まれたしるし(be characteristic of A) ／ feature=目に見えて目立つ部分・顔立ち・機能 ／ attribute=その人・物に属すると考えられる性質 ／ property=物がもともと持つ性質(化学的性質) ／ quality=質・(人の)資質 ／ hallmark=本物の証しに押す刻印=「これぞAだ」と言える決定的な特徴(the hallmark of A)"
+      "note": "trait=その人を形づくる性格の線・遺伝形質 ／ characteristic=それだと見分けられる刻まれたしるし(be characteristic of A) ／ feature=目に見えて目立つ部分・顔立ち・機能 ／ attribute=その人・物に属すると考えられる性質 ／ property=物がもともと持つ性質(化学的性質) ／ quality=質・(人の)資質 ／ hallmark=本物の証しに押す刻印=「これぞAだ」と言える決定的な特徴(the hallmark of A) ／ idiosyncrasy=その人だけが持つちょっと変わった流儀(形容詞 idiosyncratic) ／ eccentricity=ふつうの中心から外れた、誰が見ても奇抜なふるまい(eccentric)"
     },
     {
       "title": "使い分け:受けついだもの",
@@ -8297,13 +8312,14 @@
     },
     {
       "title": "使い分け:苦しみ・絶望",
-      "note": "anguish=胸をぎゅっとしめつけられる心の激痛(in anguish) ／ agony=体も心ももだえる闘うような最高度の苦しみ(in agony・agonizing) ／ despair=希望がすっかり消えた絶望(in despair・despair of doing・形容詞は desperate) ／ misery=みじめな状態に長く沈んで抜け出せない(live in misery・形容詞は miserable) ／ woe=胸に積もる嘆き(文語)/複数 woes で次々ふりかかる苦境(economic woes)",
+      "note": "anguish=胸をぎゅっとしめつけられる心の激痛(in anguish) ／ agony=体も心ももだえる闘うような最高度の苦しみ(in agony・agonizing) ／ despair=希望がすっかり消えた絶望(in despair・despair of doing・形容詞は desperate) ／ misery=みじめな状態に長く沈んで抜け出せない(live in misery・形容詞は miserable) ／ woe=胸に積もる嘆き(文語)/複数 woes で次々ふりかかる苦境(economic woes) ／ distress=心や体がぎゅっと締めつけられる苦しさ/助けが要る状態(in distress=遭難して)",
       "words": [
         "anguish",
         "agony",
         "despair",
         "misery",
-        "woe"
+        "woe",
+        "distress"
       ]
     },
     {
