@@ -1,0 +1,94 @@
+{
+  "word": "reword",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/riːˈwɜːrd/",
+  "core_image": {
+    "text": "文の中の語を入れかえて、書き直す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"70\" width=\"40\" height=\"25\"/><rect x=\"70\" y=\"70\" width=\"40\" height=\"25\"/><rect x=\"120\" y=\"70\" width=\"40\" height=\"25\" stroke-dasharray=\"4 4\"/><rect x=\"170\" y=\"70\" width=\"40\" height=\"25\"/><rect x=\"120\" y=\"120\" width=\"40\" height=\"25\"/><line x1=\"140\" y1=\"117\" x2=\"140\" y2=\"99\"/><polyline points=\"136.2,106 140,99 143.8,106\"/></g><text x=\"115\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">語を入れかえ</text><text x=\"195\" y=\"137\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">別の語</text></svg>"
+  },
+  "etymology": "re(再び)+ word(語/語で言い表す)→ 語を選び直す → ①(文書・規則・質問を)言葉を変えて書き直す ②(誤解されないよう)表現を改める → 名詞 rewording",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change the words of something written, such as a letter, rule, or question, usually to make it clearer or less offensive."
+    }
+  ],
+  "cautions": [
+    "主に書いた文(手紙・規則・質問・契約)の言葉を変えるときに使う。reword the letter / the rule",
+    "rewrite=全体を書き直す(構成も変える)/reword=中身・構成はそのままで語だけ選び直す",
+    "rephrase=言い回しを組み立て直す(話し言葉にも)/reword=語を入れかえる(書き言葉中心)",
+    "受け身 be reworded(言葉が改められる)も多い"
+  ],
+  "patterns": [
+    {
+      "form": "reword A",
+      "meaning": "Aの言葉を変えて書き直す"
+    },
+    {
+      "form": "reword A to make it clearer",
+      "meaning": "Aをわかりやすく書き直す"
+    },
+    {
+      "form": "be reworded",
+      "meaning": "言葉が改められる"
+    },
+    {
+      "form": "a reworded version",
+      "meaning": "書き直した版"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手紙",
+      "en": "She reworded the letter so that it sounded less angry.",
+      "ja": "彼女は怒った感じが和らぐよう手紙の言葉を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "規則",
+      "en": "The school reworded the rule to avoid confusion.",
+      "ja": "学校は混乱を避けるため規則の言い回しを改めた。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "The survey question was reworded because many people misunderstood it.",
+      "ja": "誤解する人が多かったので、アンケートの質問は書き直された。"
+    },
+    {
+      "source": "original",
+      "label": "clearer",
+      "en": "Could you reword this sentence to make it clearer?",
+      "ja": "この文をもっとわかりやすい言葉に書き直してくれますか。"
+    },
+    {
+      "source": "original",
+      "label": "版",
+      "en": "The reworded version was much easier to read.",
+      "ja": "書き直した版のほうがずっと読みやすかった。"
+    },
+    {
+      "source": "original",
+      "label": "契約",
+      "en": "The lawyer advised them to reword the contract.",
+      "ja": "弁護士は契約書の文言を改めるよう彼らに助言した。"
+    }
+  ],
+  "check_points": [
+    "reword と rewrite のちがい(語だけか、全体か)を言えるか",
+    "reword と rephrase のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "「文言を改める」の意味で長文・言いかえ問題に出る。rewrite・rephrase と区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6003
+    }
+  ]
+}

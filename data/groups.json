@@ -149,7 +149,7 @@
     },
     {
       "title": "使い分け:縮める・要約する",
-      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす ／ encapsulate=本質を小さなカプセルにぎゅっと詰めこむ(1語・1場面に凝縮) ／ synopsis=話の全体を一目で見わたせる短いまとめ=あらすじ(名詞・複数 synopses) ／ recap=すでに話した要点をもう一度ふり返る(to recap=要点をくり返すと)",
+      "note": "summarize=長い話から要点だけを拾って短く言う ／ condense=中身を残したまま、ぎゅっと小さくまとめる(凝結も) ／ compress=両側から押しつけて小さく固める(圧縮) ／ abbreviate=長い語の後ろを切って短い形にする(略す) ／ shrink=(自然に)縮む ／ abridge=中身を残して本・話を短い版にする(縮約版) ／ truncate=てっぺん・端を途中でぶつっと切り落とす ／ encapsulate=本質を小さなカプセルにぎゅっと詰めこむ(1語・1場面に凝縮) ／ synopsis=話の全体を一目で見わたせる短いまとめ=あらすじ(名詞・複数 synopses) ／ recap=すでに話した要点をもう一度ふり返る(to recap=要点をくり返すと) ／ recapitulate=話してきた要点を頭からもう一度たどり直す(recap のかたい形)",
       "words": [
         "summarize",
         "condense",
@@ -160,7 +160,8 @@
         "truncate",
         "encapsulate",
         "synopsis",
-        "recap"
+        "recap",
+        "recapitulate"
       ]
     },
     {
@@ -1803,7 +1804,7 @@
     },
     {
       "title": "使い分け:よみがえらせる・活気づける",
-      "note": "revive=しおれたものに再び命を吹きこむ(一般的) ／ revitalize=弱った経済・地域・産業に計画的に活力を入れ直す ／ rejuvenate=年をとった人・物を若いころの姿に巻き戻す(feel rejuvenated) ／ resuscitate=止まった息を外からの処置で呼びもどす(蘇生/死にかけた計画の立て直し) ／ invigorate=体にぴりっとした元気を流しこむ(冷たい空気・運動が主語。invigorating=爽快な) ／ reinvigorate=一度弱った勢い(運動・議論・経済)をもう一度満たす ／ enliven=退屈な会話・授業・部屋を楽しく盛り上げる(enliven A with B) ／ resurrect=一度死んで消えたものを丸ごとまた立たせる(廃れた伝統・計画の復活)",
+      "note": "revive=しおれたものに再び命を吹きこむ(一般的) ／ revitalize=弱った経済・地域・産業に計画的に活力を入れ直す ／ rejuvenate=年をとった人・物を若いころの姿に巻き戻す(feel rejuvenated) ／ resuscitate=止まった息を外からの処置で呼びもどす(蘇生/死にかけた計画の立て直し) ／ invigorate=体にぴりっとした元気を流しこむ(冷たい空気・運動が主語。invigorating=爽快な) ／ reinvigorate=一度弱った勢い(運動・議論・経済)をもう一度満たす ／ enliven=退屈な会話・授業・部屋を楽しく盛り上げる(enliven A with B) ／ resurrect=一度死んで消えたものを丸ごとまた立たせる(廃れた伝統・計画の復活) ／ energize=人・集団にエネルギーを流しこみ、動く力をわかせる(feel energized) ／ animate=動かない物に命の息を吹きこみ動き出させる(animated discussion=活発な議論)",
       "words": [
         "revive",
         "revitalize",
@@ -1812,7 +1813,9 @@
         "invigorate",
         "reinvigorate",
         "enliven",
-        "resurrect"
+        "resurrect",
+        "energize",
+        "animate"
       ]
     },
     {
@@ -4123,7 +4126,7 @@
     },
     {
       "title": "使い分け:訳す・解釈する",
-      "note": "translate=(文書を)別の言語へ意味を運ぶ ／ interpret=(自分なりに)読み解く・通訳する ／ convey=意味を運んで伝える ／ construe=言葉や行動を「こういう意味だ」と受け取る(construe A as B) ／ paraphrase=同じ言語のまま別の言葉で言い直す ／ decipher=暗号や読みにくい字を苦労して読み解く ／ misinterpret=相手の意図とちがう意味に読み取る ／ encode=意味を記号・暗号の形に詰めこむ(記憶に取りこむ) ／ decode=記号・暗号の箱を開けて意味を取り出す(しぐさの意味も読む)",
+      "note": "translate=(文書を)別の言語へ意味を運ぶ ／ interpret=(自分なりに)読み解く・通訳する ／ convey=意味を運んで伝える ／ construe=言葉や行動を「こういう意味だ」と受け取る(construe A as B) ／ paraphrase=同じ言語のまま別の言葉で言い直す ／ decipher=暗号や読みにくい字を苦労して読み解く ／ misinterpret=相手の意図とちがう意味に読み取る ／ encode=意味を記号・暗号の形に詰めこむ(記憶に取りこむ) ／ decode=記号・暗号の箱を開けて意味を取り出す(しぐさの意味も読む) ／ restate=一度言った立場・要点をもう一度はっきり述べ直す(中身が主役) ／ rephrase=同じ中身を伝わりやすい別の言い回しに作り直す(Let me rephrase that.) ／ reword=中身はそのまま、文書の語だけを入れかえて書き直す ／ encrypt=読める文を鍵がないと開かない暗号の箱に閉じこめる(秘密が目的。反対 decrypt)",
       "words": [
         "translate",
         "interpret",
@@ -4133,7 +4136,11 @@
         "decipher",
         "misinterpret",
         "encode",
-        "decode"
+        "decode",
+        "restate",
+        "rephrase",
+        "reword",
+        "encrypt"
       ]
     },
     {
@@ -6335,6 +6342,15 @@
         "onerous",
         "intricate",
         "convoluted"
+      ]
+    },
+    {
+      "title": "使い分け:簡単にする・複雑にする",
+      "note": "simplify=からまった線をほどいて1本のすっきりした線にする(中身・説明を単純に) ／ complicate=まっすぐな糸をからみ合わせてほどきにくくする(complicated=ややこしい) ／ streamline=流れに逆らわない形にしてむだな抵抗を減らす(組織・手順の効率化)",
+      "words": [
+        "simplify",
+        "complicate",
+        "streamline"
       ]
     },
     {

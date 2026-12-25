@@ -1,0 +1,94 @@
+{
+  "word": "simplify",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsɪmplɪfaɪ/",
+  "core_image": {
+    "text": "からまった線をほどいて、1本のすっきりした線にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M25 80 C40 40 60 120 75 70 S95 50 60 95 S30 60 85 85\"/><line x1=\"100\" y1=\"80\" x2=\"140\" y2=\"80\"/><polyline points=\"133,76.2 140,80 133,83.8\"/><line x1=\"155\" y1=\"80\" x2=\"215\" y2=\"80\"/></g><text x=\"55\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ごちゃごちゃ</text><text x=\"185\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すっきり</text></svg>"
+  },
+  "etymology": "simple(単純な)+ -ify(〜にする)→ 単純にする → ①(手続き・説明を)簡単にする・わかりやすくする ②(数式を)簡単な形にする → 名詞 simplification、形容詞 simplified(簡略化された)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something easier to do or understand by removing unnecessary parts."
+    }
+  ],
+  "cautions": [
+    "他動詞:simplify A(Aを簡単にする)。simplify A for B=Bにわかるように簡単にする",
+    "oversimplify=単純にしすぎる(大事な点まで落とす。悪い意味)/simplify=むだを除いてわかりやすくする(よい意味)",
+    "streamline=組織・手順のむだを省いて効率化する/simplify=中身・説明そのものを単純にする",
+    "形容詞 simplified Chinese=簡体字の中国語。simply=単に・まったく(副詞)"
+  ],
+  "patterns": [
+    {
+      "form": "simplify A",
+      "meaning": "Aを簡単にする"
+    },
+    {
+      "form": "simplify A for B",
+      "meaning": "Bのために(Bにわかるように)Aを簡単にする"
+    },
+    {
+      "form": "a simplified version of A",
+      "meaning": "Aの簡略版"
+    },
+    {
+      "form": "to simplify matters",
+      "meaning": "話を簡単にするために(言えば)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手続き",
+      "en": "The city simplified the process of applying for a passport.",
+      "ja": "市はパスポート申請の手続きを簡単にした。"
+    },
+    {
+      "source": "original",
+      "label": "説明",
+      "en": "The teacher simplified the explanation for the younger students.",
+      "ja": "先生は年下の生徒のために説明をわかりやすくした。"
+    },
+    {
+      "source": "original",
+      "label": "版",
+      "en": "This is a simplified version of the original story.",
+      "ja": "これは元の話の簡略版だ。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "Simplify the equation before you solve it.",
+      "ja": "解く前に式を簡単にしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "話",
+      "en": "To simplify matters, let us divide the problem into two parts.",
+      "ja": "話を簡単にするために、問題を2つに分けよう。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The report is a simplification of a very complex situation.",
+      "ja": "その報告書はとても複雑な状況を単純化したものだ。"
+    }
+  ],
+  "check_points": [
+    "simplify と oversimplify のちがい(よい意味か悪い意味か)を言えるか",
+    "simplify と streamline のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "手続き・説明を「簡単にする」の意味で長文・英作文に出る。反意語 complicate とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5998
+    }
+  ]
+}
