@@ -1,0 +1,98 @@
+{
+  "word": "context",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkɑːntekst/",
+  "core_image": {
+    "text": "ことばや出来事を取りかこむまわりの文・状況",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"77\" rx=\"95\" ry=\"55\"/><rect x=\"100\" y=\"65\" width=\"40\" height=\"24\"/><line x1=\"55\" y1=\"45\" x2=\"185\" y2=\"45\"/><line x1=\"40\" y1=\"77\" x2=\"90\" y2=\"77\"/><line x1=\"150\" y1=\"77\" x2=\"200\" y2=\"77\"/><line x1=\"55\" y1=\"109\" x2=\"185\" y2=\"109\"/></g><text x=\"120\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まわりの文・状況</text></svg>"
+  },
+  "etymology": "con-(いっしょに)+ texere(織る)→ いっしょに織りこまれたもの → ことばを取りかこむまわり → ①文脈・前後関係 ②(出来事の)背景・状況",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the words around a word or sentence that help explain its meaning; the situation in which something happens."
+    }
+  ],
+  "cautions": [
+    "in this context=この文脈では/この状況では。前置詞は in",
+    "out of context=前後関係から切りはなして(発言をねじ曲げるときの言い方)",
+    "「推測する」問題で guess the meaning from the context=文脈から意味を推測する、が定番",
+    "circumstance=人や出来事を取りまく事情/context=意味を決めるための「まわり」全体(文脈にも状況にも使う)"
+  ],
+  "patterns": [
+    {
+      "form": "in this context",
+      "meaning": "この文脈で・この状況では"
+    },
+    {
+      "form": "in the context of A",
+      "meaning": "Aという状況・枠の中で"
+    },
+    {
+      "form": "out of context",
+      "meaning": "前後関係を無視して"
+    },
+    {
+      "form": "from (the) context",
+      "meaning": "文脈から"
+    },
+    {
+      "form": "historical context",
+      "meaning": "歴史的な背景"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "文脈",
+      "en": "You can often guess the meaning of a new word from the context.",
+      "ja": "新しい語の意味は文脈から推測できることが多い。"
+    },
+    {
+      "source": "original",
+      "label": "in this context",
+      "en": "In this context, \"light\" means \"not heavy.\"",
+      "ja": "この文脈では light は「重くない」という意味だ。"
+    },
+    {
+      "source": "original",
+      "label": "out of context",
+      "en": "The politician complained that his words were taken out of context.",
+      "ja": "その政治家は、自分の発言が前後関係から切りはなされたと不満を言った。"
+    },
+    {
+      "source": "original",
+      "label": "背景",
+      "en": "To understand the novel, you need to know its historical context.",
+      "ja": "その小説を理解するには、その歴史的背景を知る必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "in the context of",
+      "en": "The problem should be discussed in the context of global warming.",
+      "ja": "その問題は地球温暖化という枠の中で論じるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "状況",
+      "en": "The same gesture can mean different things in different cultural contexts.",
+      "ja": "同じしぐさでも、文化的な状況がちがえば意味が変わることがある。"
+    }
+  ],
+  "check_points": [
+    "take ... out of context の意味がわかるか",
+    "「文脈」と「背景・状況」の両方で訳せるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "長文・語彙問題の常連。from the context(文脈から)や out of context の形が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5888
+    }
+  ]
+}

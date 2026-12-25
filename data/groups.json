@@ -731,7 +731,7 @@
     },
     {
       "title": "使い分け:制限する・閉じ込める",
-      "note": "limit=上限を決める ／ restrict=範囲を狭く縛る ／ confine=境界の中に閉じ込める ／ constrain=外から締めつけて制限する ／ suppress=押さえつける ／ circumscribe=まわりに線を引いて範囲を狭める(権力・自由を)",
+      "note": "limit=上限を決める ／ restrict=範囲を狭く縛る ／ confine=境界の中に閉じ込める ／ constrain=外から締めつけて制限する ／ suppress=押さえつける ／ circumscribe=まわりに線を引いて範囲を狭める(権力・自由を) ／ constraint=まわりからしめつけて自由を奪うしばり(名詞)",
       "words": [
         "limit",
         "restrict",
@@ -739,7 +739,8 @@
         "constrain",
         "suppress",
         "restrain",
-        "circumscribe"
+        "circumscribe",
+        "constraint"
       ]
     },
     {
@@ -1271,7 +1272,7 @@
     },
     {
       "title": "使い分け:反対する・争う",
-      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね ／ counter=向かってきたものに逆向きにはね返す(反論・対抗) ／ demur=すぐ従わず、ちょっと待ったと渋る(弱い反対・without demur) ／ grouse=口をとがらせてぶつぶつ不平をこぼす(grouse about A) ／ carp=小さな欠点をつまんであれこれけちをつける(carp at A)",
+      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね ／ counter=向かってきたものに逆向きにはね返す(反論・対抗) ／ demur=すぐ従わず、ちょっと待ったと渋る(弱い反対・without demur) ／ grouse=口をとがらせてぶつぶつ不平をこぼす(grouse about A) ／ carp=小さな欠点をつまんであれこれけちをつける(carp at A) ／ controversy=1つの問題で世間の意見が二つに割れる論争",
       "words": [
         "oppose",
         "object",
@@ -1294,7 +1295,8 @@
         "counter",
         "demur",
         "grouse",
-        "carp"
+        "carp",
+        "controversy"
       ]
     },
     {
@@ -1692,7 +1694,7 @@
     },
     {
       "title": "使い分け:変える",
-      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる",
+      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる ／ transition=ある状態から次の状態へ移っていく途中(名詞)",
       "words": [
         "change",
         "alter",
@@ -1702,7 +1704,8 @@
         "shift",
         "adjust",
         "vary",
-        "skew"
+        "skew",
+        "transition"
       ]
     },
     {
@@ -2697,14 +2700,15 @@
     },
     {
       "title": "使い分け:状況・場合",
-      "note": "circumstance=周りを取り囲む事情 ／ condition=状態・条件 ／ case=実際の場合・事例 ／ state=ありさま ／ occasion=特定の機会・場合",
+      "note": "circumstance=周りを取り囲む事情 ／ condition=状態・条件 ／ case=実際の場合・事例 ／ state=ありさま ／ occasion=特定の機会・場合 ／ context=ことばや出来事を取りかこむまわり(文脈・背景)",
       "words": [
         "circumstance",
         "condition",
         "case",
         "state",
         "occasion",
-        "instance"
+        "instance",
+        "context"
       ]
     },
     {
@@ -2874,7 +2878,7 @@
     },
     {
       "title": "使い分け:はっきりしない",
-      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed) ／ nebulous=雲のように輪郭が定まらず、考え・計画がまだ形にならない(vague よりかたい) ／ elusive=あるのに追うとするりと逃げて、つかめない・手に入らない ／ evasive=まっすぐな質問をひょいと横にかわす(an evasive answer) ／ equivocal=わざと2方向を同じだけ指してどちらとも取れる(⇔unequivocal) ／ blurry=輪郭がにじんで見えない(写真・視界。vague は考え・説明)",
+      "note": "vague=ぼんやりあいまい ／ ambiguous=2通り以上に取れる ／ obscure=暗くてわかりにくい・無名の ／ implicit=表に出さず暗に含まれた ／ abstract=抽象的な ／ tacit=口に出さないままおたがい了解している(暗黙の) ／ cryptic=ことばの意味が地下にかくされていて解読が要る(a cryptic message) ／ enigmatic=人・表情がなぞかけのようになぞめいている(an enigmatic smile) ／ opaque=光を通さず中が見えない・不透明な(⇔ transparent) ／ murky=泥で濁って見通せず、うしろ暗い(a murky past) ／ inscrutable=いくら調べても顔から心が読めない(an inscrutable face) ／ blur=輪郭・境目がにじんでぼやける・ぼやけさせる(blur the line between A and B) ／ hazy=ちり・熱気のもやで遠くがかすみ、記憶もあやふや ／ misty=細かな水滴の霧でしっとりかすみ、目も涙でうるむ(misty-eyed) ／ nebulous=雲のように輪郭が定まらず、考え・計画がまだ形にならない(vague よりかたい) ／ elusive=あるのに追うとするりと逃げて、つかめない・手に入らない ／ evasive=まっすぐな質問をひょいと横にかわす(an evasive answer) ／ equivocal=わざと2方向を同じだけ指してどちらとも取れる(⇔unequivocal) ／ blurry=輪郭がにじんで見えない(写真・視界。vague は考え・説明) ／ ambiguity=1つのことばが2通り以上に読めること(名詞)",
       "words": [
         "vague",
         "ambiguous",
@@ -2894,7 +2898,8 @@
         "elusive",
         "evasive",
         "equivocal",
-        "blurry"
+        "blurry",
+        "ambiguity"
       ]
     },
     {
@@ -3310,7 +3315,7 @@
     },
     {
       "title": "使い分け:結びつける",
-      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする ／ incorporate=外のものを取りこんで自分の体の一部にする ／ append=本体の最後にぶら下げるように書き足す(append A to B) ／ unify=ばらばらを1つのまとまりにする",
+      "note": "combine=2つ以上を合わせる ／ integrate=一体化して統合する ／ associate=結びつけて連想する ／ attach=くっつける ／ bind=縛って結ぶ ／ tie=ひもで結ぶ ／ bond=強いきずな ／ consolidate=ばらばらを1つにまとめて固め、強くする ／ incorporate=外のものを取りこんで自分の体の一部にする ／ append=本体の最後にぶら下げるように書き足す(append A to B) ／ unify=ばらばらを1つのまとまりにする ／ correlation=片方が動くともう片方もいっしょに動く関係(名詞)",
       "words": [
         "combine",
         "integrate",
@@ -3323,7 +3328,8 @@
         "consolidate",
         "incorporate",
         "append",
-        "unify"
+        "unify",
+        "correlation"
       ]
     },
     {
@@ -3740,7 +3746,7 @@
     },
     {
       "title": "使い分け:重要な・欠かせない",
-      "note": "important=中に運びこむほど値打ちがある(広い) ／ significant=はっきり意味をもつ・無視できない ／ crucial=十字路の分かれ目のように結果を決める ／ vital=命にかかわるほど必要 ／ essential=本質として欠かせない ／ indispensable=それ抜きでは成り立たない ／ urgent=今すぐ対応が必要 ／ serious=軽く扱えず重い ／ pivotal=全体がそこを軸にくるりと回る要の一点(play a pivotal role) ／ paramount=ほかのすべてより上、重要さの順位がてっぺん(of paramount importance) ／ momentous=その後の流れを大きく動かす、ずっしり重い出来事(a momentous decision)",
+      "note": "important=中に運びこむほど値打ちがある(広い) ／ significant=はっきり意味をもつ・無視できない ／ crucial=十字路の分かれ目のように結果を決める ／ vital=命にかかわるほど必要 ／ essential=本質として欠かせない ／ indispensable=それ抜きでは成り立たない ／ urgent=今すぐ対応が必要 ／ serious=軽く扱えず重い ／ pivotal=全体がそこを軸にくるりと回る要の一点(play a pivotal role) ／ paramount=ほかのすべてより上、重要さの順位がてっぺん(of paramount importance) ／ momentous=その後の流れを大きく動かす、ずっしり重い出来事(a momentous decision) ／ priority=大事な順に並べたとき先に来るもの(名詞)",
       "words": [
         "important",
         "significant",
@@ -3752,7 +3758,8 @@
         "serious",
         "pivotal",
         "paramount",
-        "momentous"
+        "momentous",
+        "priority"
       ]
     },
     {
@@ -4704,14 +4711,15 @@
     },
     {
       "title": "使い分け:始める",
-      "note": "begin=何もない所から最初の一歩(began ／ begun) ／ start=ぱっと動き出す(出発・機械・起業も) ／ commence=正式におごそかに開始 ／ initiate=口火を切って始めさせる ／ launch=勢いよく送り出す ／ inaugurate=式をあげて正式に始める・就任させる(be inaugurated as president)",
+      "note": "begin=何もない所から最初の一歩(began ／ begun) ／ start=ぱっと動き出す(出発・機械・起業も) ／ commence=正式におごそかに開始 ／ initiate=口火を切って始めさせる ／ launch=勢いよく送り出す ／ inaugurate=式をあげて正式に始める・就任させる(be inaugurated as president) ／ initiative=言われる前に自分から最初の一歩をふみ出すこと(名詞)",
       "words": [
         "begin",
         "start",
         "commence",
         "initiate",
         "launch",
-        "inaugurate"
+        "inaugurate",
+        "initiative"
       ]
     },
     {
@@ -8541,7 +8549,7 @@
     },
     {
       "title": "使い分け:お話・たとえ(物語と言いかた)",
-      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ ／ overtone=表の音の上にかすかに響く、わりと聞きとれる含み(political overtones) ／ undertone=表の言葉の下をひそかに流れる気分(an undertone of anger/in an undertone=小声で)",
+      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ ／ overtone=表の音の上にかすかに響く、わりと聞きとれる含み(political overtones) ／ undertone=表の言葉の下をひそかに流れる気分(an undertone of anger/in an undertone=小声で) ／ narrative=出来事を順につないだひと続きの話・その語り方",
       "words": [
         "anecdote",
         "fable",
@@ -8560,7 +8568,8 @@
         "sarcasm",
         "pun",
         "overtone",
-        "undertone"
+        "undertone",
+        "narrative"
       ]
     },
     {

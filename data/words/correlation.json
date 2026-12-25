@@ -1,0 +1,94 @@
+{
+  "word": "correlation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌkɔːrəˈleɪʃən/",
+  "core_image": {
+    "text": "片方が動くともう片方もいっしょに動く関係",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"140\" x2=\"220\" y2=\"140\"/><line x1=\"30\" y1=\"140\" x2=\"30\" y2=\"15\"/><circle cx=\"50\" cy=\"124\" r=\"3\"/><circle cx=\"75\" cy=\"116\" r=\"3\"/><circle cx=\"100\" cy=\"96\" r=\"3\"/><circle cx=\"125\" cy=\"90\" r=\"3\"/><circle cx=\"150\" cy=\"70\" r=\"3\"/><circle cx=\"175\" cy=\"60\" r=\"3\"/><circle cx=\"200\" cy=\"40\" r=\"3\"/><line x1=\"45\" y1=\"128\" x2=\"210\" y2=\"34\"/></g><text x=\"85\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">いっしょに動く</text></svg>"
+  },
+  "etymology": "cor-(=com- いっしょに)+ relation(関係)→ 互いに関係しあうこと → 一方が変わると他方も変わる関係 → ①相関(関係) ②(互いの)関連",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a connection between two things in which one changes when the other changes."
+    }
+  ],
+  "cautions": [
+    "correlation between A and B=AとBの相関。前置詞 between を使う",
+    "相関は「因果関係」ではない:correlation does not imply causation=相関があっても原因とはかぎらない(長文の定番テーマ)",
+    "a positive / negative correlation=正の/負の相関",
+    "relation=関係一般/correlation=数値や傾向が「連動して」動く関係"
+  ],
+  "patterns": [
+    {
+      "form": "a correlation between A and B",
+      "meaning": "AとBの相関"
+    },
+    {
+      "form": "a strong / weak correlation",
+      "meaning": "強い/弱い相関"
+    },
+    {
+      "form": "a positive / negative correlation",
+      "meaning": "正の/負の相関"
+    },
+    {
+      "form": "correlate with A",
+      "meaning": "Aと相関がある(動詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "相関",
+      "en": "There is a strong correlation between smoking and lung cancer.",
+      "ja": "喫煙と肺がんの間には強い相関がある。"
+    },
+    {
+      "source": "original",
+      "label": "正の",
+      "en": "Studies show a positive correlation between exercise and mood.",
+      "ja": "研究によると、運動と気分には正の相関がある。"
+    },
+    {
+      "source": "original",
+      "label": "負の",
+      "en": "The study found a negative correlation between screen time and sleep.",
+      "ja": "その研究は画面を見る時間と睡眠の間に負の相関を見いだした。"
+    },
+    {
+      "source": "original",
+      "label": "因果",
+      "en": "Remember that correlation does not necessarily mean causation.",
+      "ja": "相関があっても必ずしも因果関係があるわけではないことを覚えておきなさい。"
+    },
+    {
+      "source": "original",
+      "label": "correlate",
+      "en": "Income often correlates with level of education.",
+      "ja": "収入はしばしば教育の程度と相関する。"
+    },
+    {
+      "source": "original",
+      "label": "見つからない",
+      "en": "No clear correlation was found between the two factors.",
+      "ja": "2つの要因の間にははっきりした相関は見つからなかった。"
+    }
+  ],
+  "check_points": [
+    "correlation と causation のちがいを説明できるか",
+    "between A and B の形で使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "科学・社会系の長文で「相関と因果のちがい」とともに頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5890
+    }
+  ]
+}

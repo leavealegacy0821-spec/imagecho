@@ -1,0 +1,98 @@
+{
+  "word": "constraint",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kənˈstreɪnt/",
+  "core_image": {
+    "text": "まわりからしめつけて自由に動けなくするわく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"80\" y=\"30\" width=\"80\" height=\"110\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"88\" y2=\"72\"/><line x1=\"120\" y1=\"72\" x2=\"152\" y2=\"72\"/><line x1=\"80\" y1=\"30\" x2=\"72\" y2=\"22\"/><line x1=\"160\" y1=\"30\" x2=\"168\" y2=\"22\"/></g><text x=\"205\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しばり</text></svg>"
+  },
+  "etymology": "con-(しっかり)+ stringere(しめつける)→ しめつけること → ①(行動・選択をしばる)制約・制限 ②(気持ちの)遠慮・気がね",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something that limits or controls what you can do; a feeling of being held back."
+    }
+  ],
+  "cautions": [
+    "動詞 constrain は「しめつけて〜させない」。be constrained to do=〜せざるを得ない",
+    "time / financial / budget constraints=時間的/財政的/予算の制約(複数形が多い)",
+    "impose constraints on A=Aに制約を課す",
+    "limit=上限・限度の線/restriction=規則で決めた制限/constraint=状況にしめつけられて選べない「しばり」"
+  ],
+  "patterns": [
+    {
+      "form": "a constraint on A",
+      "meaning": "Aへの制約"
+    },
+    {
+      "form": "time / financial constraints",
+      "meaning": "時間の/財政上の制約"
+    },
+    {
+      "form": "impose constraints on A",
+      "meaning": "Aに制約を課す"
+    },
+    {
+      "form": "under constraint",
+      "meaning": "強いられて・しばられて"
+    },
+    {
+      "form": "without constraint",
+      "meaning": "遠慮なく・自由に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "制約",
+      "en": "Because of time constraints, we could not discuss every question.",
+      "ja": "時間の制約のため、すべての質問を話し合うことはできなかった。"
+    },
+    {
+      "source": "original",
+      "label": "財政",
+      "en": "The school faces serious financial constraints.",
+      "ja": "その学校は深刻な財政上の制約に直面している。"
+    },
+    {
+      "source": "original",
+      "label": "impose",
+      "en": "The new rules impose constraints on how companies use our data.",
+      "ja": "新しい規則は企業がデータをどう使うかに制約を課している。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "Lack of money is a major constraint on economic growth.",
+      "ja": "資金不足は経済成長への大きな制約だ。"
+    },
+    {
+      "source": "original",
+      "label": "遠慮",
+      "en": "The children spoke freely, without constraint.",
+      "ja": "子どもたちは遠慮なく自由に話した。"
+    },
+    {
+      "source": "original",
+      "label": "constrained",
+      "en": "I felt constrained to accept their offer.",
+      "ja": "私は彼らの申し出を受けざるを得ないと感じた。"
+    }
+  ],
+  "check_points": [
+    "time constraints を訳せるか",
+    "limit / restriction とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「制約」の意味で出る。time / financial constraints の形が多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5896
+    }
+  ]
+}
