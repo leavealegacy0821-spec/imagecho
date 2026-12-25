@@ -355,12 +355,13 @@
     },
     {
       "title": "使い分け:分類する",
-      "note": "classify=基準にしたがって性質ごとに仕分ける(classify A as B / into B) ／ sort=ざっと種類ごとに分ける(sort A into B) ／ winnow=風にあおって軽い不要物を飛ばし、良いものだけにしぼり込む ／ cull=群れの中から選んで抜き取る・間引く",
+      "note": "classify=基準にしたがって性質ごとに仕分ける(classify A as B / into B) ／ sort=ざっと種類ごとに分ける(sort A into B) ／ winnow=風にあおって軽い不要物を飛ばし、良いものだけにしぼり込む ／ cull=群れの中から選んで抜き取る・間引く ／ categorize=性質ごとの部類(箱)に入れて分ける",
       "words": [
         "classify",
         "sort",
         "winnow",
-        "cull"
+        "cull",
+        "categorize"
       ]
     },
     {
@@ -387,7 +388,7 @@
     },
     {
       "title": "使い分け:評価する",
-      "note": "assess=状況・価値を判定する ／ evaluate=価値(よしあし)を決める ／ estimate=数量をざっと見積もる ／ judge=判断を下す ／ rate=等級をつける ／ weigh=はかりにかけて比べる ／ appraise=専門家の目で値打ちに値段をつける(査定) ／ underestimate=数量・危険・難しさを実際より低く見積もる(甘く見る) ／ overestimate=数量・力を実際より高く見積もる(過信。cannot overestimate=非常に重要) ／ underrate=人・作品の実力や価値に実際より低い等級をつける(underrated=隠れた名作) ／ overrate=人・作品の実力や価値に実際より高い等級をつける(overrated=評判倒れ)",
+      "note": "assess=状況・価値を判定する ／ evaluate=価値(よしあし)を決める ／ estimate=数量をざっと見積もる ／ judge=判断を下す ／ rate=等級をつける ／ weigh=はかりにかけて比べる ／ appraise=専門家の目で値打ちに値段をつける(査定) ／ underestimate=数量・危険・難しさを実際より低く見積もる(甘く見る) ／ overestimate=数量・力を実際より高く見積もる(過信。cannot overestimate=非常に重要) ／ underrate=人・作品の実力や価値に実際より低い等級をつける(underrated=隠れた名作) ／ overrate=人・作品の実力や価値に実際より高い等級をつける(overrated=評判倒れ) ／ prioritize=どれから手をつけるか順番を決め、大事なものを先頭に",
       "words": [
         "assess",
         "evaluate",
@@ -401,7 +402,8 @@
         "underestimate",
         "overestimate",
         "underrate",
-        "overrate"
+        "overrate",
+        "prioritize"
       ]
     },
     {
@@ -886,7 +888,7 @@
     },
     {
       "title": "使い分け:心を乱す・怒らせる",
-      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up) ／ agitate=中身を激しくかき回してそわそわさせる(get agitated) ／ perturb=心の平静をすっかり乱して不安にする(unperturbed=平然と) ／ unsettle=足もとをぐらつかせて、なんとなく落ちつかなくする ／ faze=ひるませる(ふつう否定で:Nothing fazes her.) ／ incense=お香に火をつけるように怒りを燃え上がらせる(be incensed at) ／ nettle=イラクサのとげのように一言がちくっと刺さっていらっとさせる ／ gall=胆汁のように苦々しくむっとさせる(have the gall to do=ずうずうしくも〜する) ／ rankle=刺さったとげのように、不満がいつまでも心にうずく(The remark still rankles.) ／ chafe=こすれてひりひりする→しばり・制約にじりじりいらだつ(chafe at / under A) ／ grate=ギーギーこすれる音のように神経にさわる(grate on one’s nerves/すりおろす) ／ unnerve=度胸(神経)をぬきとっておどおどさせる(unnerving=気味の悪い) ／ ruffle=なめらかな表面を逆なでして、軽くいらっとさせる(ruffle feathers / unruffled=動じない) ／ mortify=死にたくなるほど恥ずかしい思いをさせる(be mortified。embarrass より強い)",
+      "note": "bother=小さく面倒をかける ／ disturb=静けさ・秩序を乱す ／ upset=ひっくり返して動揺させる ／ offend=気分を害する ／ provoke=わざと怒りをかき立てる ／ trouble=悩ませる ／ annoy=小さなことでいらっとさせる ／ irritate=神経・肌にさわってじりじりさせる ／ frustrate=思うようにいかずいらだたせる ／ insult=わざと失礼なことを言ってばかにする ／ infuriate=がまんできないほどかんかんに怒らせる ／ enrage=怒りの炎に入れてかっとさせる ／ exasperate=何度もじらされてがまんの限界まで来させる ／ irk=小さなことがくり返し気にさわってうんざりさせる ／ vex=解けない問題が頭にからみついて悩ませいらだたせる ／ rile=水底の泥をかき回すように怒りをかき立てる(rile A up) ／ agitate=中身を激しくかき回してそわそわさせる(get agitated) ／ perturb=心の平静をすっかり乱して不安にする(unperturbed=平然と) ／ unsettle=足もとをぐらつかせて、なんとなく落ちつかなくする ／ faze=ひるませる(ふつう否定で:Nothing fazes her.) ／ incense=お香に火をつけるように怒りを燃え上がらせる(be incensed at) ／ nettle=イラクサのとげのように一言がちくっと刺さっていらっとさせる ／ gall=胆汁のように苦々しくむっとさせる(have the gall to do=ずうずうしくも〜する) ／ rankle=刺さったとげのように、不満がいつまでも心にうずく(The remark still rankles.) ／ chafe=こすれてひりひりする→しばり・制約にじりじりいらだつ(chafe at / under A) ／ grate=ギーギーこすれる音のように神経にさわる(grate on one’s nerves/すりおろす) ／ unnerve=度胸(神経)をぬきとっておどおどさせる(unnerving=気味の悪い) ／ ruffle=なめらかな表面を逆なでして、軽くいらっとさせる(ruffle feathers / unruffled=動じない) ／ mortify=死にたくなるほど恥ずかしい思いをさせる(be mortified。embarrass より強い) ／ antagonize=逆なでして相手を敵に回す(対立が残る)",
       "words": [
         "bother",
         "disturb",
@@ -917,7 +919,8 @@
         "grate",
         "unnerve",
         "ruffle",
-        "mortify"
+        "mortify",
+        "antagonize"
       ]
     },
     {
@@ -1708,7 +1711,7 @@
     },
     {
       "title": "使い分け:変える",
-      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる ／ transition=ある状態から次の状態へ移っていく途中(名詞) ／ mutate=遺伝子レベルで、ある日ふいに形が変わる(ウイルス・生物) ／ morph=形がじわじわ途切れずに別の形へ移っていく ／ metamorphose=さなぎをへて、まったく別の姿に生まれ変わる(変態) ／ transmute=物の性質そのものを別の物質に変える(鉛→金)",
+      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる ／ transition=ある状態から次の状態へ移っていく途中(名詞) ／ mutate=遺伝子レベルで、ある日ふいに形が変わる(ウイルス・生物) ／ morph=形がじわじわ途切れずに別の形へ移っていく ／ metamorphose=さなぎをへて、まったく別の姿に生まれ変わる(変態) ／ transmute=物の性質そのものを別の物質に変える(鉛→金) ／ revolutionize=ぐるりとひっくり返し、やり方を根本から一変",
       "words": [
         "change",
         "alter",
@@ -1723,7 +1726,8 @@
         "mutate",
         "morph",
         "metamorphose",
-        "transmute"
+        "transmute",
+        "revolutionize"
       ]
     },
     {
@@ -2018,7 +2022,7 @@
     },
     {
       "title": "使い分け:追い出す",
-      "note": "expel=団体・学校・国から外へはじき出す ／ banish=罰として遠くへ追いやる ／ evict=住んでいる家・土地から法の力で立ち退かせる ／ oust=地位・権力の座から引きずりおろす ／ deport=外国人を国外へ強制送還する ／ ostracize=仲間の輪から口をきかずにはじき出す(陶片追放) ／ alienate=言動のせいで相手の心が離れ、よそ者にしてしまう(追い出しはしない) ／ exile=自分の国の人を祖国の外へ追い、帰れなくする(live in exile) ／ estrange=家族・友人など近かった人とよそよそしく離れてしまう(be estranged from) ／ extradite=容疑者を相手国の裁判のために国境の外へ引き渡す(deport は行き先を問わず国外へ)",
+      "note": "expel=団体・学校・国から外へはじき出す ／ banish=罰として遠くへ追いやる ／ evict=住んでいる家・土地から法の力で立ち退かせる ／ oust=地位・権力の座から引きずりおろす ／ deport=外国人を国外へ強制送還する ／ ostracize=仲間の輪から口をきかずにはじき出す(陶片追放) ／ alienate=言動のせいで相手の心が離れ、よそ者にしてしまう(追い出しはしない) ／ exile=自分の国の人を祖国の外へ追い、帰れなくする(live in exile) ／ estrange=家族・友人など近かった人とよそよそしく離れてしまう(be estranged from) ／ extradite=容疑者を相手国の裁判のために国境の外へ引き渡す(deport は行き先を問わず国外へ) ／ marginalize=中にはいるが端っこへ追いやり声を奪う ／ stigmatize=恥のしるしを押しつけて悪く見る",
       "words": [
         "expel",
         "banish",
@@ -2029,7 +2033,9 @@
         "alienate",
         "exile",
         "estrange",
-        "extradite"
+        "extradite",
+        "marginalize",
+        "stigmatize"
       ]
     },
     {
@@ -5974,6 +5980,16 @@
         "royalty",
         "franchise",
         "insurance"
+      ]
+    },
+    {
+      "title": "使い分け:社会・経済のしくみが変わる(長文の用語)",
+      "note": "polarize=真ん中が消え、両はしの極に引き裂かれる ／ monopolize=ひとりで全部かかえこみ、他人の分をゼロにする ／ privatize=持ち主を国・公から民間へ移す ／ commercialize=アイデアや文化をもうけの売り物に変える",
+      "words": [
+        "polarize",
+        "monopolize",
+        "privatize",
+        "commercialize"
       ]
     },
     {

@@ -1,0 +1,94 @@
+{
+  "word": "categorize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈkætəɡəraɪz/",
+  "core_image": {
+    "text": "ものを性質ごとの「箱」に入れて分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"55\" cy=\"35\" r=\"10\"/><polygon points=\"120,25 131,45 109,45\"/><rect x=\"175\" y=\"25\" width=\"20\" height=\"20\"/><line x1=\"55\" y1=\"52\" x2=\"55\" y2=\"92\"/><polyline points=\"58.8,85 55,92 51.2,85\"/><line x1=\"120\" y1=\"52\" x2=\"120\" y2=\"92\"/><polyline points=\"123.8,85 120,92 116.2,85\"/><line x1=\"185\" y1=\"52\" x2=\"185\" y2=\"92\"/><polyline points=\"188.8,85 185,92 181.2,85\"/><polyline points=\"30,100 30,140 80,140 80,100\"/><polyline points=\"95,100 95,140 145,140 145,100\"/><polyline points=\"160,100 160,140 210,140 210,100\"/></g><text x=\"88\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">種類</text><text x=\"152\" y=\"78\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ごと</text></svg>"
+  },
+  "etymology": "category(部類・区分)+ -ize → 部類に入れる → ①(ものを)分類する ②(人・物事を)〜だと決めつける(categorize A as B) → 名詞 category、categorization",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put people or things into groups according to their type or qualities."
+    }
+  ],
+  "cautions": [
+    "categorize A as B=AをBに分類する/Bだと見なす。categorize A into B=AをBというグループに分ける",
+    "classify=決まった基準で体系的に分類する(学問的)/categorize=性質の似たものを「部類」にまとめる(日常にも)",
+    "sort=ごちゃまぜを手で仕分ける/categorize=頭の中で部類を決めて分ける",
+    "「人を〜と決めつける」というやや否定的な意味でも使う(=label, pigeonhole)"
+  ],
+  "patterns": [
+    {
+      "form": "categorize A as B",
+      "meaning": "AをBに分類する・Bと見なす"
+    },
+    {
+      "form": "categorize A into B",
+      "meaning": "AをBに分ける"
+    },
+    {
+      "form": "categorize A by B",
+      "meaning": "AをBで分類する"
+    },
+    {
+      "form": "fall into the category of A",
+      "meaning": "Aの部類に入る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "分類",
+      "en": "The books are categorized by subject.",
+      "ja": "本は分野ごとに分類されている。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "We categorized the answers into three groups.",
+      "ja": "私たちは答えを3つのグループに分けた。"
+    },
+    {
+      "source": "original",
+      "label": "as",
+      "en": "This plant is categorized as a weed.",
+      "ja": "この植物は雑草に分類される。"
+    },
+    {
+      "source": "original",
+      "label": "決めつけ",
+      "en": "Don't categorize people by where they come from.",
+      "ja": "出身地で人を決めつけてはいけない。"
+    },
+    {
+      "source": "original",
+      "label": "部類",
+      "en": "Whales fall into the category of mammals.",
+      "ja": "クジラは哺乳類の部類に入る。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The categorization of these animals is still debated.",
+      "ja": "これらの動物の分類はいまも議論されている。"
+    }
+  ],
+  "check_points": [
+    "categorize A as B と into B のちがいを言えるか",
+    "classify・sort とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "categorize A as B の形で語彙・長文に出る。classify との使い分けも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5992
+    }
+  ]
+}
