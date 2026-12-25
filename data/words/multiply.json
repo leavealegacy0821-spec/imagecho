@@ -1,0 +1,94 @@
+{
+  "word": "multiply",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈmʌltɪplaɪ/",
+  "core_image": {
+    "text": "同じものが、何倍にもふえていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"80\" r=\"10\"/><line x1=\"55\" y1=\"80\" x2=\"85\" y2=\"80\"/><polyline points=\"78,76.2 85,80 78,83.8\"/><circle cx=\"105\" cy=\"65\" r=\"10\"/><circle cx=\"105\" cy=\"95\" r=\"10\"/><line x1=\"120\" y1=\"80\" x2=\"150\" y2=\"80\"/><polyline points=\"143,76.2 150,80 143,83.8\"/><circle cx=\"170\" cy=\"50\" r=\"10\"/><circle cx=\"170\" cy=\"75\" r=\"10\"/><circle cx=\"170\" cy=\"100\" r=\"10\"/><circle cx=\"195\" cy=\"62\" r=\"10\"/><circle cx=\"195\" cy=\"88\" r=\"10\"/></g><text x=\"40\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つが</text><text x=\"180\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">何倍にも</text></svg>"
+  },
+  "etymology": "ラテン語 multus(多くの)+ plicare(折り重ねる)→ 何重にも重ねる → ①(数を)かける・掛け算する ②(数・量が)大きくふえる ③(生物が)繁殖する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to add a number to itself a particular number of times; to increase greatly in number or amount; to produce more of the same kind."
+    }
+  ],
+  "cautions": [
+    "掛け算:multiply A by B(AにBをかける)。by を落とさない(divide A by B=AをBで割る)",
+    "自動詞で「大きくふえる」:Problems multiplied.(問題が増えた)",
+    "increase=ふえる(広い)/multiply=同じものが何倍にも次々ふえる(細菌・問題・数)",
+    "名詞 multiplication(掛け算・増殖)、形容詞 multiple(多数の・倍数)"
+  ],
+  "patterns": [
+    {
+      "form": "multiply A by B",
+      "meaning": "AにBをかける"
+    },
+    {
+      "form": "A multiplied by B",
+      "meaning": "AかけるB"
+    },
+    {
+      "form": "multiply rapidly",
+      "meaning": "急速にふえる・繁殖する"
+    },
+    {
+      "form": "multiple A",
+      "meaning": "多数のA"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "かける",
+      "en": "If you multiply 6 by 7, you get 42.",
+      "ja": "6に7をかけると42になる。"
+    },
+    {
+      "source": "original",
+      "label": "かける",
+      "en": "Five multiplied by three is fifteen.",
+      "ja": "5かける3は15だ。"
+    },
+    {
+      "source": "original",
+      "label": "繁殖",
+      "en": "Bacteria multiply quickly in warm conditions.",
+      "ja": "細菌は暖かい環境ですばやく繁殖する。"
+    },
+    {
+      "source": "original",
+      "label": "ふえる",
+      "en": "Our problems multiplied after the new system was introduced.",
+      "ja": "新しい制度が導入されてから、問題は何倍にも増えた。"
+    },
+    {
+      "source": "original",
+      "label": "ふやす",
+      "en": "Using the internet can multiply the effect of advertising.",
+      "ja": "インターネットを使うと広告の効果を何倍にも高められる。"
+    },
+    {
+      "source": "original",
+      "label": "多数の",
+      "en": "The accident had multiple causes.",
+      "ja": "その事故には複数の原因があった。"
+    }
+  ],
+  "check_points": [
+    "multiply A by B を使って掛け算を英語で言えるか",
+    "「細菌が繁殖する」を英語で言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "計算の英文で multiply A by B、生物の長文で「繁殖する」。multiple と合わせて出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5944
+    }
+  ]
+}

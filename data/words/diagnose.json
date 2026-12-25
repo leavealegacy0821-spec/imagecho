@@ -1,0 +1,98 @@
+{
+  "word": "diagnose",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌdaɪəɡˈnoʊs/",
+  "core_image": {
+    "text": "表に出たしるしを通して、原因を見分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"170\" cy=\"60\" r=\"22\"/><line x1=\"186\" y1=\"76\" x2=\"210\" y2=\"100\"/><line x1=\"80\" y1=\"70\" x2=\"150\" y2=\"62\"/></g><text x=\"170\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見分ける</text><text x=\"110\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原因</text></svg>"
+  },
+  "etymology": "ギリシャ語 dia(通して・見分けて)+ gnosis(知ること)→ しるしを通して見分けて知る → ①(病気を)診断する ②(問題・故障の原因を)突きとめる → 名詞 diagnosis(複数 diagnoses)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to find out what illness someone has or what is causing a problem."
+    }
+  ],
+  "cautions": [
+    "語順に注意:diagnose A as B / be diagnosed with B(Bと診断される)。患者が主語なら be diagnosed with",
+    "× The doctor diagnosed him cancer。〇 He was diagnosed with cancer.",
+    "examine=体を細かく調べる(診察)/diagnose=調べた結果、何の病気か見分ける(診断)",
+    "機械・社会の問題の原因を突きとめる意味でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "be diagnosed with A",
+      "meaning": "Aと診断される"
+    },
+    {
+      "form": "diagnose A as B",
+      "meaning": "AをBと診断する"
+    },
+    {
+      "form": "diagnose the cause of A",
+      "meaning": "Aの原因を突きとめる"
+    },
+    {
+      "form": "make a diagnosis",
+      "meaning": "診断を下す"
+    },
+    {
+      "form": "early diagnosis",
+      "meaning": "早期診断"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "診断される",
+      "en": "My grandfather was diagnosed with diabetes last year.",
+      "ja": "祖父は去年、糖尿病と診断された。"
+    },
+    {
+      "source": "original",
+      "label": "AをBと",
+      "en": "The doctor diagnosed the illness as a kind of flu.",
+      "ja": "医師はその病気を一種のインフルエンザと診断した。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "The mechanic quickly diagnosed the problem with the engine.",
+      "ja": "整備士はすぐにエンジンの不具合の原因を突きとめた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Early diagnosis can save many lives.",
+      "ja": "早期診断は多くの命を救いうる。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "The report diagnoses the causes of falling birth rates.",
+      "ja": "その報告書は出生率低下の原因を分析している。"
+    },
+    {
+      "source": "original",
+      "label": "下す",
+      "en": "It is difficult to make a diagnosis without more tests.",
+      "ja": "もっと検査をしなければ診断を下すのは難しい。"
+    }
+  ],
+  "check_points": [
+    "「彼はがんと診断された」を英語で言えるか",
+    "diagnosis の複数形を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "be diagnosed with A の語法が整序・英作文で狙われる。医療の長文で diagnosis も頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5942
+    }
+  ]
+}

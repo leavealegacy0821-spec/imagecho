@@ -1,0 +1,94 @@
+{
+  "word": "activate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈæktɪveɪt/",
+  "core_image": {
+    "text": "止まっているもののスイッチを入れて、動き出させる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"50\" width=\"50\" height=\"60\"/><circle cx=\"65\" cy=\"80\" r=\"12\"/><line x1=\"65\" y1=\"68\" x2=\"65\" y2=\"80\"/><line x1=\"100\" y1=\"80\" x2=\"150\" y2=\"80\"/><polyline points=\"143,76.2 150,80 143,83.8\"/><circle cx=\"185\" cy=\"80\" r=\"20\"/><line x1=\"185\" y1=\"45\" x2=\"185\" y2=\"35\"/><line x1=\"215\" y1=\"80\" x2=\"225\" y2=\"80\"/><line x1=\"155\" y1=\"80\" x2=\"145\" y2=\"80\"/></g><text x=\"65\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">スイッチ</text><text x=\"185\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">動き出す</text></svg>"
+  },
+  "etymology": "active(活動している)← ラテン語 agere(動かす・行う)+ -ate(〜にする)→ 活動している状態にする → ①(装置・機能を)作動させる・起動する ②(カード・アカウントを)有効にする ③(脳・細胞・化学反応を)活性化させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something start working; to make a chemical or biological process start or become more active."
+    }
+  ],
+  "cautions": [
+    "他動詞:activate A。「(警報などが)作動する」は be activated と受け身で言うことが多い",
+    "start=始める(広い)/activate=止まっている仕組みのスイッチを入れて働かせる(装置・機能・細胞)",
+    "反対語 deactivate=停止させる/無効にする",
+    "名詞 activation、カード・アカウントを「有効にする」もよく出る"
+  ],
+  "patterns": [
+    {
+      "form": "activate A",
+      "meaning": "Aを作動させる・起動する"
+    },
+    {
+      "form": "be activated by A",
+      "meaning": "Aによって作動する"
+    },
+    {
+      "form": "activate one’s account",
+      "meaning": "アカウントを有効にする"
+    },
+    {
+      "form": "activate the brain",
+      "meaning": "脳を活性化させる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "作動",
+      "en": "The alarm is activated when someone opens the door.",
+      "ja": "誰かがドアを開けると警報が作動する。"
+    },
+    {
+      "source": "original",
+      "label": "起動",
+      "en": "Press this button to activate the camera.",
+      "ja": "このボタンを押すとカメラが起動する。"
+    },
+    {
+      "source": "original",
+      "label": "有効",
+      "en": "You need to activate your new card before using it.",
+      "ja": "新しいカードは使う前に有効にする必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "脳",
+      "en": "Reading aloud activates many parts of the brain.",
+      "ja": "音読は脳の多くの部分を活性化させる。"
+    },
+    {
+      "source": "original",
+      "label": "体",
+      "en": "Sunlight activates the production of vitamin D in the skin.",
+      "ja": "日光は皮膚でのビタミンDの生成をうながす。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "Remember to deactivate the alarm when you come home.",
+      "ja": "帰宅したら警報を解除するのを忘れないで。"
+    }
+  ],
+  "check_points": [
+    "「警報が作動した」を受け身で言えるか",
+    "activate の反対語を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学の長文で「(脳・細胞を)活性化する」、説明文で「作動させる・有効にする」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5946
+    }
+  ]
+}

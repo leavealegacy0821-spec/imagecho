@@ -1,0 +1,103 @@
+{
+  "word": "coordinate",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/koʊˈɔːrdɪneɪt/",
+  "core_image": {
+    "text": "ばらばらの動きを、同じ順序にそろえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"50\" x2=\"95\" y2=\"75\"/><line x1=\"30\" y1=\"115\" x2=\"95\" y2=\"85\"/><line x1=\"25\" y1=\"80\" x2=\"95\" y2=\"80\"/><circle cx=\"115\" cy=\"80\" r=\"18\"/><line x1=\"140\" y1=\"60\" x2=\"215\" y2=\"60\"/><polyline points=\"208,56.2 215,60 208,63.8\"/><line x1=\"140\" y1=\"80\" x2=\"215\" y2=\"80\"/><polyline points=\"208,76.2 215,80 208,83.8\"/><line x1=\"140\" y1=\"100\" x2=\"215\" y2=\"100\"/><polyline points=\"208,96.2 215,100 208,103.8\"/></g><text x=\"45\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらばら</text><text x=\"180\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">そろえる</text></svg>"
+  },
+  "etymology": "co(いっしょに)+ ordinare(順に並べる)→ 同じ順序にそろえる → ①(活動・人を)調整する・まとめる ②(体の動きを)うまく合わせる ③(服の色などを)調和させる ④(名詞・複数で)座標",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to organize the different parts of an activity or people so that they work well together."
+    },
+    {
+      "pos": "名詞",
+      "text": "one of a set of numbers that show an exact position on a map or graph."
+    }
+  ],
+  "cautions": [
+    "他動詞:coordinate A(Aを調整する)。「協力する」は cooperate、「段取りしてまとめる」が coordinate",
+    "体の動きにも使う:coordinate your arms and legs(手足をうまく合わせて動かす)",
+    "名詞 coordination(調整・運動の協調)、coordinator(まとめ役)",
+    "名詞 coordinates(座標・複数形)は数学・地図で出る"
+  ],
+  "patterns": [
+    {
+      "form": "coordinate A",
+      "meaning": "Aを調整する・まとめる"
+    },
+    {
+      "form": "coordinate A with B",
+      "meaning": "AをBと合わせる"
+    },
+    {
+      "form": "coordinate efforts",
+      "meaning": "力を合わせるよう調整する"
+    },
+    {
+      "form": "in coordination with A",
+      "meaning": "Aと連携して"
+    },
+    {
+      "form": "the coordinates of A",
+      "meaning": "Aの座標"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "調整",
+      "en": "The teacher coordinated the activities of the three groups.",
+      "ja": "先生は3つのグループの活動を調整した。"
+    },
+    {
+      "source": "original",
+      "label": "連携",
+      "en": "The government coordinated its efforts with aid organizations.",
+      "ja": "政府は援助団体と連携して取り組みを調整した。"
+    },
+    {
+      "source": "original",
+      "label": "体",
+      "en": "Young children cannot yet coordinate their movements well.",
+      "ja": "幼い子どもはまだ体の動きをうまく合わせられない。"
+    },
+    {
+      "source": "original",
+      "label": "服",
+      "en": "She coordinated her bag with her shoes.",
+      "ja": "彼女はバッグを靴と合わせた。"
+    },
+    {
+      "source": "original",
+      "label": "まとめ役",
+      "en": "He works as a coordinator for international events.",
+      "ja": "彼は国際イベントのまとめ役として働いている。"
+    },
+    {
+      "source": "original",
+      "label": "座標",
+      "en": "Find the coordinates of the point on the graph.",
+      "ja": "グラフ上のその点の座標を求めよ。"
+    }
+  ],
+  "check_points": [
+    "coordinate と cooperate のちがいを言えるか",
+    "coordinates(座標)の意味を知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で coordinate efforts / coordination(協調)、運動の話で体の協調として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5940
+    }
+  ]
+}

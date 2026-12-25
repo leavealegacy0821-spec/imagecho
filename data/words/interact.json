@@ -1,0 +1,94 @@
+{
+  "word": "interact",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌɪntərˈækt/",
+  "core_image": {
+    "text": "2つのものの間で、働きかけが行ったり来たりする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"85\" y1=\"60\" x2=\"155\" y2=\"60\"/><polyline points=\"148,56.2 155,60 148,63.8\"/><line x1=\"155\" y1=\"85\" x2=\"85\" y2=\"85\"/><polyline points=\"92,88.8 85,85 92,81.2\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">働きかけ</text><text x=\"120\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">返ってくる</text></svg>"
+  },
+  "etymology": "inter(〜の間で)+ act(働く・行う)→ 間で働きかけ合う → ①(人と人が)交流する・関わり合う ②(物質・要素が)相互に作用する → 名詞 interaction、形容詞 interactive",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to communicate with or react to each other; to have an effect on each other."
+    }
+  ],
+  "cautions": [
+    "自動詞。interact with A(Aと関わる・交流する)。interact A は誤り",
+    "人だけでなく、薬・化学物質・要因どうしが「作用し合う」にも使う",
+    "communicate=情報・気持ちを伝える/interact=おたがいに働きかけて反応し合う(片方向ではない)",
+    "形容詞 interactive=双方向の(an interactive website)"
+  ],
+  "patterns": [
+    {
+      "form": "interact with A",
+      "meaning": "Aと交流する・相互に作用する"
+    },
+    {
+      "form": "interact with each other",
+      "meaning": "たがいに関わり合う"
+    },
+    {
+      "form": "social interaction",
+      "meaning": "人との交流"
+    },
+    {
+      "form": "an interactive A",
+      "meaning": "双方向のA"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "交流",
+      "en": "Children learn a lot by interacting with other children.",
+      "ja": "子どもはほかの子どもと関わることで多くを学ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "作用",
+      "en": "Some medicines interact badly with alcohol.",
+      "ja": "薬の中には酒と悪く作用し合うものがある。"
+    },
+    {
+      "source": "original",
+      "label": "たがいに",
+      "en": "Genes and the environment interact with each other.",
+      "ja": "遺伝子と環境はたがいに影響し合う。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Face-to-face interaction is still important in the digital age.",
+      "ja": "デジタルの時代でも、顔を合わせた交流は今なお大切だ。"
+    },
+    {
+      "source": "original",
+      "label": "双方向",
+      "en": "The museum has many interactive displays.",
+      "ja": "その博物館には体験型の展示がたくさんある。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Researchers watched how the monkeys interacted in groups.",
+      "ja": "研究者はサルが群れの中でどう関わり合うかを観察した。"
+    }
+  ],
+  "check_points": [
+    "interact の後ろに置く前置詞を言えるか",
+    "interactive の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で interact with / social interaction が頻出。遺伝と環境、薬の作用の話にも出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5941
+    }
+  ]
+}

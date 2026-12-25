@@ -1,0 +1,94 @@
+{
+  "word": "install",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪnˈstɔːl/",
+  "core_image": {
+    "text": "決まった場所に置いて、使える状態にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"160\" height=\"110\"/><rect x=\"100\" y=\"95\" width=\"40\" height=\"30\"/><line x1=\"120\" y1=\"10\" x2=\"120\" y2=\"88\"/><polyline points=\"123.8,81 120,88 116.2,81\"/></g><text x=\"170\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">設置する</text><text x=\"70\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">その場所</text></svg>"
+  },
+  "etymology": "in(中に)+ 中世ラテン語 stallum(座席・場所)→ 席に着かせる → ①(機械・設備を)取りつける・設置する ②(ソフトを)インストールする ③(人を役職に)就任させる ④(be installed in で)(人が)場所に落ち着く → 名詞 installation",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put a piece of equipment somewhere and make it ready to use; to put software onto a computer; to put someone in an important position."
+    }
+  ],
+  "cautions": [
+    "他動詞:install A in B(AをBに取りつける)",
+    "「人を役職に据える」の意味もある:install A as B(AをBに就任させる)",
+    "put=置く(広い)/install=決まった場所に固定し、使えるように接続までする",
+    "名詞 installation(設置・設備)、installment(分割払いの1回分)は別語"
+  ],
+  "patterns": [
+    {
+      "form": "install A in B",
+      "meaning": "AをBに取りつける"
+    },
+    {
+      "form": "install software",
+      "meaning": "ソフトをインストールする"
+    },
+    {
+      "form": "install A as B",
+      "meaning": "AをBに就任させる"
+    },
+    {
+      "form": "be installed in A",
+      "meaning": "Aに落ち着く・設置されている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "設置",
+      "en": "We had solar panels installed on the roof.",
+      "ja": "屋根に太陽光パネルを取りつけてもらった。"
+    },
+    {
+      "source": "original",
+      "label": "設置",
+      "en": "Security cameras were installed in every classroom.",
+      "ja": "どの教室にも防犯カメラが設置された。"
+    },
+    {
+      "source": "original",
+      "label": "ソフト",
+      "en": "Install the latest version of the app before the update.",
+      "ja": "更新の前にそのアプリの最新版をインストールしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "就任",
+      "en": "The new president was installed last month.",
+      "ja": "新しい学長が先月就任した。"
+    },
+    {
+      "source": "original",
+      "label": "人を",
+      "en": "They installed him as head of the team.",
+      "ja": "彼らは彼をチームの長に据えた。"
+    },
+    {
+      "source": "original",
+      "label": "落ち着く",
+      "en": "By evening, we were comfortably installed in the hotel.",
+      "ja": "夕方には、私たちはホテルにくつろいで落ち着いていた。"
+    }
+  ],
+  "check_points": [
+    "install A in B を使えるか",
+    "installation と installment のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "説明文・会話で「設置する・インストールする」。have A installed の使役の形でも出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5947
+    }
+  ]
+}
