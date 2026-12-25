@@ -1,0 +1,90 @@
+{
+  "word": "morph",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/mɔːrf/",
+  "core_image": {
+    "text": "形がじわじわ途切れずに別の形へ移っていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"60\" width=\"40\" height=\"40\"/><line x1=\"66\" y1=\"80\" x2=\"84\" y2=\"80\"/><polyline points=\"77,76.2 84,80 77,83.8\"/><rect x=\"90\" y=\"60\" width=\"40\" height=\"40\" rx=\"13\"/><line x1=\"136\" y1=\"80\" x2=\"154\" y2=\"80\"/><polyline points=\"147,76.2 154,80 147,83.8\"/><circle cx=\"182\" cy=\"80\" r=\"21\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">なめらかに</text><text x=\"120\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">形が移り変わる</text></svg>"
+  },
+  "etymology": "ギリシャ語 morphe(形)→ metamorphosis(変身)の後半が独立した語 → 形がなめらかに移り変わる → ①(徐々に)変わる・変身する ②(画像を)モーフィングする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change gradually and smoothly from one thing into another; to make something change in this way."
+    }
+  ],
+  "cautions": [
+    "morph into A=(だんだんと・なめらかに)Aに変わる。途中の形がつながっているイメージ",
+    "会話・報道でよく使うくだけた語。比ゆで「(人・組織・計画が)いつのまにか別物になる」",
+    "同語源:metamorphosis(変身)、morphology(形態学=形の学問)、amorphous(a=ない+形=形のはっきりしない)",
+    "metamorphose=幼虫→成虫のように段階をへて別の姿に生まれ変わる/morph=途切れずなめらかに形が移る"
+  ],
+  "patterns": [
+    {
+      "form": "morph into A",
+      "meaning": "(だんだん)Aに変わる"
+    },
+    {
+      "form": "morph from A into B",
+      "meaning": "AからBへと変わる"
+    },
+    {
+      "form": "morph A into B",
+      "meaning": "AをBに変える"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "変身",
+      "en": "In the movie, the robot morphs into a sports car.",
+      "ja": "その映画では、ロボットがスポーツカーに変身する。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The small online shop has morphed into a huge company.",
+      "ja": "その小さなネットショップは巨大企業へと姿を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "会話",
+      "en": "Our friendly debate slowly morphed into a real argument.",
+      "ja": "私たちの和やかな議論は、だんだん本物の口げんかに変わっていった。"
+    },
+    {
+      "source": "original",
+      "label": "画像",
+      "en": "The software can morph one face into another.",
+      "ja": "そのソフトは1つの顔を別の顔になめらかに変化させられる。"
+    },
+    {
+      "source": "original",
+      "label": "AからB",
+      "en": "The festival morphed from a local event into an international one.",
+      "ja": "その祭りは地元の行事から国際的な行事へと変わった。"
+    },
+    {
+      "source": "original",
+      "label": "形",
+      "en": "The clouds kept morphing into strange shapes.",
+      "ja": "雲は次々と奇妙な形に変わり続けた。"
+    }
+  ],
+  "check_points": [
+    "morph into A の意味を言えるか",
+    "同語源の metamorphosis・amorphous の意味を推測できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・英字記事で morph into A(〜へと変わる)が出る。語根 morph(形)は語彙推測に効く。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5949
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "word": "transmute",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/trænzˈmjuːt/",
+  "core_image": {
+    "text": "物の性質そのものを、別の物質に変えてしまう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"28\" y=\"70\" width=\"44\" height=\"30\"/><line x1=\"85\" y1=\"85\" x2=\"148\" y2=\"85\"/><polyline points=\"141,81.2 148,85 141,88.8\"/><rect x=\"165\" y=\"70\" width=\"44\" height=\"30\"/><line x1=\"187\" y1=\"62\" x2=\"187\" y2=\"50\"/><line x1=\"160\" y1=\"64\" x2=\"152\" y2=\"56\"/><line x1=\"214\" y1=\"64\" x2=\"222\" y2=\"56\"/></g><text x=\"50\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">鉛</text><text x=\"187\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">金</text><text x=\"116\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">性質ごと</text></svg>"
+  },
+  "etymology": "trans(向こうへ・別のものへ)+ ラテン語 mutare(変える)→ 別の物質へと変えてしまう → ①(錬金術で)変質させる(鉛を金に) ②(感情・考えを)別のものに変える → 名詞 transmutation",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change something completely into something different, especially into something better; to change in this way."
+    }
+  ],
+  "cautions": [
+    "transmute A into B=AをBに変える(性質・本質ごと)。錬金術の「鉛を金に」が元のイメージ",
+    "かたい語。比ゆで「苦しみを芸術に変える」など、よりよい別物に変えるときによく使う",
+    "mutate=遺伝子が変わり新しい型になる(自動詞)/transmute=物の本質を別物に変える(他動詞が中心)",
+    "transform=見た目・性質をがらりと変える(最もふつう)"
+  ],
+  "patterns": [
+    {
+      "form": "transmute A into B",
+      "meaning": "AをBに(本質から)変える"
+    },
+    {
+      "form": "be transmuted into A",
+      "meaning": "Aに変わる"
+    },
+    {
+      "form": "transmutation of A",
+      "meaning": "Aの変質"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "錬金術",
+      "en": "Alchemists tried to transmute lead into gold.",
+      "ja": "錬金術師たちは鉛を金に変えようとした。"
+    },
+    {
+      "source": "original",
+      "label": "芸術",
+      "en": "The poet transmuted her sorrow into beautiful songs.",
+      "ja": "その詩人は悲しみを美しい歌へと昇華させた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "In the nuclear reaction, one element is transmuted into another.",
+      "ja": "その核反応では、ある元素が別の元素に変わる。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "His anger was slowly transmuted into determination.",
+      "ja": "彼の怒りはしだいに決意へと変わっていった。"
+    },
+    {
+      "source": "original",
+      "label": "経験",
+      "en": "Great writers transmute everyday experience into art.",
+      "ja": "すぐれた作家は日常の経験を芸術へと変える。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The transmutation of metals was the dream of medieval science.",
+      "ja": "金属の変質は中世の科学の夢だった。"
+    }
+  ],
+  "check_points": [
+    "transmute A into B の意味を言えるか",
+    "transmute と mutate のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・歴史の長文で transmute A into B(本質から変える)が出る。語根 mut(変える)で推測できるかがカギ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5951
+    }
+  ]
+}

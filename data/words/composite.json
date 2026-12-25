@@ -1,0 +1,99 @@
+{
+  "word": "composite",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/kəmˈpɑːzət/",
+  "core_image": {
+    "text": "別々の部品を寄せ集めて組み立てた1つ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"38\" width=\"22\" height=\"22\"/><circle cx=\"31\" cy=\"85\" r=\"11\"/><polygon points=\"20,128 42,128 31,108\"/><line x1=\"55\" y1=\"85\" x2=\"95\" y2=\"85\"/><polyline points=\"88,81.2 95,85 88,88.8\"/><rect x=\"110\" y=\"45\" width=\"110\" height=\"80\"/><line x1=\"165\" y1=\"45\" x2=\"165\" y2=\"125\"/><line x1=\"110\" y1=\"85\" x2=\"165\" y2=\"85\"/><circle cx=\"192\" cy=\"85\" r=\"12\"/><polygon points=\"125,118 150,118 137,95\"/></g><text x=\"165\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">組み合わせ</text><text x=\"75\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">部品</text></svg>"
+  },
+  "etymology": "com(いっしょに)+ ラテン語 ponere(置く)の過去分詞 positus → いっしょに置いたもの → ①合成の・複合の ②合成物・合成写真(モンタージュ)→ 同語源 compose(組み立てる)・component(部品)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "made of different parts or materials."
+    },
+    {
+      "pos": "名詞",
+      "text": "something made by putting together different parts or materials."
+    }
+  ],
+  "cautions": [
+    "部品がそれぞれ見分けられる形で組み合わさっているイメージ(composite photo=合成写真)",
+    "compose(組み立てる)・component(部品)・composition(構成)と同語源。be composed of A=Aで構成されている",
+    "fusion=溶け合って境目がない/composite=部品の継ぎ目が見える寄せ集め",
+    "発音は com-PO-site(第2音節に強勢)"
+  ],
+  "patterns": [
+    {
+      "form": "a composite of A",
+      "meaning": "Aの合成物"
+    },
+    {
+      "form": "composite materials",
+      "meaning": "複合材料"
+    },
+    {
+      "form": "a composite picture",
+      "meaning": "合成写真・モンタージュ"
+    },
+    {
+      "form": "a composite index",
+      "meaning": "総合指数"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "合成写真",
+      "en": "The police released a composite picture of the suspect.",
+      "ja": "警察は容疑者のモンタージュ写真を公開した。"
+    },
+    {
+      "source": "original",
+      "label": "材料",
+      "en": "Modern aircraft are built from light composite materials.",
+      "ja": "現代の航空機は軽い複合材料で作られている。"
+    },
+    {
+      "source": "original",
+      "label": "人物",
+      "en": "The main character is a composite of several people the author knew.",
+      "ja": "主人公は作者が知っていた何人かを合わせた人物だ。"
+    },
+    {
+      "source": "original",
+      "label": "総合",
+      "en": "The report gives a composite score for each school.",
+      "ja": "その報告書は各学校の総合点を示している。"
+    },
+    {
+      "source": "original",
+      "label": "構成",
+      "en": "The final image is a composite of over a hundred photos.",
+      "ja": "最終的な画像は100枚以上の写真を合成したものだ。"
+    },
+    {
+      "source": "original",
+      "label": "同語源",
+      "en": "Water is composed of hydrogen and oxygen.",
+      "ja": "水は水素と酸素で構成されている。"
+    }
+  ],
+  "check_points": [
+    "composite picture の意味(モンタージュ写真)を言えるか",
+    "composite と fusion のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・技術の長文で composite materials、事件・心理の文で composite picture が出る。compose 系の語源で推測を。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5954
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "mutate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈmjuːteɪt/",
+  "core_image": {
+    "text": "遺伝子レベルで、ある日ふいに形が変わる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"55\" cy=\"80\" r=\"22\"/><line x1=\"90\" y1=\"80\" x2=\"145\" y2=\"80\"/><polyline points=\"138,76.2 145,80 138,83.8\"/><polygon points=\"190,52 198,70 218,68 204,82 214,100 194,92 180,108 178,88 160,84 176,72\"/></g><text x=\"55\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">元の形</text><text x=\"190\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">突然変異</text></svg>"
+  },
+  "etymology": "ラテン語 mutare(変える・取りかえる)→ 中身が入れかわって別のものになる → ①(生物・遺伝子が)突然変異する ②(ウイルスなどが)変異する ③(考え・組織が)別物に変わる → 名詞 mutation、形容詞 mutant",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a living thing or gene) to change and develop a new form, often because of a change in its genes; to change into a different form."
+    }
+  ],
+  "cautions": [
+    "自動詞が基本:The virus mutated.(ウイルスが変異した)。mutate into A=Aに変異する",
+    "ふつうの「変える」ではなく、遺伝子・細胞・ウイルスの話で使う語(科学系の長文で頻出)",
+    "名詞 mutation(突然変異)、mutant(突然変異体)。同語源 mutual(たがいに取りかわす)・commute(通勤=行き来を取りかえる)",
+    "transform=見た目・性質をがらりと変える/mutate=遺伝子が変わって新しい型が生まれる"
+  ],
+  "patterns": [
+    {
+      "form": "mutate into A",
+      "meaning": "Aに変異する"
+    },
+    {
+      "form": "a mutated gene",
+      "meaning": "変異した遺伝子"
+    },
+    {
+      "form": "genetic mutation",
+      "meaning": "遺伝子の突然変異"
+    },
+    {
+      "form": "mutate rapidly",
+      "meaning": "急速に変異する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ウイルス",
+      "en": "Viruses mutate quickly, so vaccines must be updated.",
+      "ja": "ウイルスはすばやく変異するので、ワクチンは更新されなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "変異して",
+      "en": "The bacteria mutated into a form that resisted the drug.",
+      "ja": "その細菌は薬に耐える型へと変異した。"
+    },
+    {
+      "source": "original",
+      "label": "遺伝子",
+      "en": "A mutated gene can cause this rare disease.",
+      "ja": "変異した遺伝子がこのまれな病気を引き起こすことがある。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Some mutations help animals survive in new environments.",
+      "ja": "突然変異の中には、動物が新しい環境で生き残るのを助けるものもある。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The small protest mutated into a nationwide movement.",
+      "ja": "小さな抗議は全国的な運動へと姿を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "進化",
+      "en": "Evolution depends on random mutation and natural selection.",
+      "ja": "進化は偶然の突然変異と自然選択によって起こる。"
+    }
+  ],
+  "check_points": [
+    "mutate とmutation の意味(突然変異)を言えるか",
+    "mutate と transform のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学系の長文(ウイルス・進化・遺伝)で mutate / mutation が出る。名詞 mutation の意味を問う語彙問題も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 5948
+    }
+  ]
+}

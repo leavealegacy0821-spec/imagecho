@@ -1707,7 +1707,7 @@
     },
     {
       "title": "使い分け:変える",
-      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる ／ transition=ある状態から次の状態へ移っていく途中(名詞)",
+      "note": "change=変える(最も広い) ／ alter=部分的に作り変える ／ modify=少し手直しする ／ transform=形・性質をがらりと変える ／ convert=別の用途・形へ変換する ／ shift=位置・方向をずらす ／ adjust=微調整する ／ skew=まっすぐなものを片方へかたむける→結果・データをかたよらせる ／ transition=ある状態から次の状態へ移っていく途中(名詞) ／ mutate=遺伝子レベルで、ある日ふいに形が変わる(ウイルス・生物) ／ morph=形がじわじわ途切れずに別の形へ移っていく ／ metamorphose=さなぎをへて、まったく別の姿に生まれ変わる(変態) ／ transmute=物の性質そのものを別の物質に変える(鉛→金)",
       "words": [
         "change",
         "alter",
@@ -1718,7 +1718,23 @@
         "adjust",
         "vary",
         "skew",
-        "transition"
+        "transition",
+        "mutate",
+        "morph",
+        "metamorphose",
+        "transmute"
+      ]
+    },
+    {
+      "title": "使い分け:混ざったもの・合わさったもの",
+      "note": "mixture=混ぜても一つひとつの成分が元のまま残っている ／ hybrid=2つの別の親から生まれ、両方の特徴を持つ1つ ／ fusion=熱で溶け合って、区別のない1つになる ／ composite=別々の部品を寄せ集め、継ぎ目が見える形で組み立てた1つ ／ alloy=金属どうしを溶かし合わせた新しい金属 ／ assortment=種類のちがうものを、別々のまま取りそろえた詰め合わせ",
+      "words": [
+        "mixture",
+        "hybrid",
+        "fusion",
+        "composite",
+        "alloy",
+        "assortment"
       ]
     },
     {
