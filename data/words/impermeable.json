@@ -1,0 +1,90 @@
+{
+  "word": "impermeable",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ɪmˈpɜːrmiəbl/",
+  "core_image": {
+    "text": "膜にすき間がなく、しみこむ物をせき止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"95\" x2=\"220\" y2=\"95\"/><line x1=\"20\" y1=\"105\" x2=\"220\" y2=\"105\"/><line x1=\"40\" y1=\"95\" x2=\"50\" y2=\"105\"/><line x1=\"80\" y1=\"95\" x2=\"90\" y2=\"105\"/><line x1=\"120\" y1=\"95\" x2=\"130\" y2=\"105\"/><line x1=\"160\" y1=\"95\" x2=\"170\" y2=\"105\"/><line x1=\"200\" y1=\"95\" x2=\"210\" y2=\"105\"/><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"88\"/><polyline points=\"73.8,81 70,88 66.2,81\"/><line x1=\"120\" y1=\"35\" x2=\"120\" y2=\"88\"/><polyline points=\"123.8,81 120,88 116.2,81\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"88\"/><polyline points=\"173.8,81 170,88 166.2,81\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水</text><text x=\"120\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しみこまない</text></svg>"
+  },
+  "etymology": "im(〜でない)+ per(通って)+ mea(行く)+ -able → 通って行けない → (液体・気体を)通さない、不浸透性の(permeable の反対)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not allowing liquid or gas to pass through."
+    }
+  ],
+  "cautions": [
+    "be impermeable to A(Aを通さない)。理科・地学の長文の語(地層・細胞膜・素材)",
+    "permeable=膜のすき間を通り抜けられる ⇔ impermeable=通り抜けられない。セットで覚える",
+    "impervious は人の心(批判に動じない)にも使うが、impermeable はほぼ物だけ",
+    "waterproof=(製品が)防水の/impermeable=性質として通さない(かたい語)"
+  ],
+  "patterns": [
+    {
+      "form": "be impermeable to A",
+      "meaning": "Aを通さない"
+    },
+    {
+      "form": "an impermeable layer",
+      "meaning": "不浸透性の層"
+    },
+    {
+      "form": "an impermeable membrane",
+      "meaning": "物を通さない膜"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "地層",
+      "en": "Oil collects under a layer of impermeable rock.",
+      "ja": "石油は水などを通さない岩の層の下にたまる。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "The cell wall is impermeable to large molecules.",
+      "ja": "その細胞壁は大きな分子を通さない。"
+    },
+    {
+      "source": "original",
+      "label": "素材",
+      "en": "Rubber gloves are impermeable to most chemicals.",
+      "ja": "ゴム手袋はたいていの化学物質を通さない。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "When the ground is frozen, it becomes almost impermeable, and floods are more likely.",
+      "ja": "地面が凍るとほとんど水を通さなくなり、洪水が起こりやすくなる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Sand is permeable, but clay is nearly impermeable.",
+      "ja": "砂は水を通すが、粘土はほとんど通さない。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "An impermeable sheet is laid under the floor to keep out moisture.",
+      "ja": "湿気を防ぐため、床の下に水を通さないシートが敷かれる。"
+    }
+  ],
+  "check_points": [
+    "permeable と impermeable の意味を言えるか",
+    "an impermeable layer を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理系の長文(地質・細胞膜・素材)で出る。permeable との反対語の組や、watertight / impervious との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6069
+    }
+  ]
+}
