@@ -1,0 +1,94 @@
+{
+  "word": "emissary",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈeməseri/",
+  "core_image": {
+    "text": "特別な用を託されて、相手のもとへ送り出される人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"15\" y=\"60\" width=\"50\" height=\"80\"/><polygon points=\"15,60 40,40 65,60\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><rect x=\"128\" y=\"76\" width=\"16\" height=\"12\"/><line x1=\"120\" y1=\"80\" x2=\"130\" y2=\"82\"/><line x1=\"150\" y1=\"100\" x2=\"200\" y2=\"100\"/><polyline points=\"193,96.2 200,100 193,103.8\"/><rect x=\"200\" y=\"70\" width=\"25\" height=\"70\"/></g><text x=\"40\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">送る側</text><text x=\"175\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">託された用</text></svg>"
+  },
+  "etymology": "ラテン語 emittere(送り出す:e- 外へ + mittere 送る、emit / mission と同じ根)→ 送り出された者 → 特別な任務を帯びて派遣される使者・密使",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person sent to deliver an official message or to do a special job, often secretly."
+    }
+  ],
+  "cautions": [
+    "an emissary of / from A(Aからの使者)、send an emissary to B(Bへ使者を送る)の型",
+    "ふつうは特定の用件のために一時的に送られる使者。ときに秘密の任務(密使)",
+    "ambassador=国を代表して常駐する大使/envoy=外交交渉のために送られる特使/emissary=特別な用を託された使者(秘密のことも)",
+    "messenger / envoy / agent との言いかえ"
+  ],
+  "patterns": [
+    {
+      "form": "an emissary of / from A",
+      "meaning": "Aからの使者"
+    },
+    {
+      "form": "send an emissary to B",
+      "meaning": "Bへ使者を送る"
+    },
+    {
+      "form": "a secret emissary",
+      "meaning": "密使"
+    },
+    {
+      "form": "a personal emissary",
+      "meaning": "個人的な使者・名代"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "派遣",
+      "en": "The king sent an emissary to the neighboring country to propose peace.",
+      "ja": "王は和平を申し出るため、隣国へ使者を送った。"
+    },
+    {
+      "source": "original",
+      "label": "密使",
+      "en": "A secret emissary carried the message across the enemy lines.",
+      "ja": "密使が敵の前線を越えて伝言を運んだ。"
+    },
+    {
+      "source": "original",
+      "label": "名代",
+      "en": "The president sent his personal emissary to the funeral.",
+      "ja": "大統領は葬儀に自分の名代を送った。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The singer became an unofficial emissary of Japanese culture abroad.",
+      "ja": "その歌手は海外で日本文化の非公式な使者となった。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The rebels met with an emissary from the government.",
+      "ja": "反乱軍は政府からの使者と会った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "An ambassador lives abroad as a representative; an emissary is sent on a particular errand.",
+      "ja": "ambassador は代表として外国に住み、emissary は特定の用件のために送られる。"
+    }
+  ],
+  "check_points": [
+    "send an emissary to B を訳せるか",
+    "emissary と ambassador のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・国際関係の長文で出る。envoy / messenger との言いかえ、emit / mission と同じ根からの意味推測で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6091
+    }
+  ]
+}

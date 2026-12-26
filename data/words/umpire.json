@@ -1,0 +1,95 @@
+{
+  "word": "umpire",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈʌmpaɪər/",
+  "core_image": {
+    "text": "決まった位置からじっと見て、セーフかアウトかを告げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"105,140 120,130 135,140\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"80\" x2=\"200\" y2=\"62\"/><line x1=\"170\" y1=\"80\" x2=\"145\" y2=\"90\"/><line x1=\"140\" y1=\"125\" x2=\"110\" y2=\"125\" stroke-dasharray=\"5 5\"/><polyline points=\"117,128.8 110,125 117,121.2\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">決まった位置</text><text x=\"215\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">アウト</text></svg>"
+  },
+  "etymology": "古いフランス語 nonper(同等でない者=第三者:non- + per 同等)→ a noumpere が an oumpere と区切り直された → 当事者でない第三者 → 審判 →(動詞)審判をする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official who watches a game such as baseball, tennis, or cricket from a fixed position and makes sure the rules are followed."
+    },
+    {
+      "pos": "動詞",
+      "text": "to act as an umpire."
+    }
+  ],
+  "cautions": [
+    "野球・テニス・クリケット・バレーボールなど、決まった位置から判定する競技の審判",
+    "referee=フィールドを動き回る審判(サッカー・バスケ・ボクシング)/umpire=定位置からの審判",
+    "語源は「当事者でない第三者」。争いの仲裁人の意味もある(かため)",
+    "a noumpere → an umpire の区切り直しは、a napron → an apron と同じ現象"
+  ],
+  "patterns": [
+    {
+      "form": "the umpire called him out",
+      "meaning": "審判が彼にアウトを宣告した"
+    },
+    {
+      "form": "umpire a game",
+      "meaning": "試合の審判をする"
+    },
+    {
+      "form": "the plate umpire",
+      "meaning": "球審"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "宣告",
+      "en": "The umpire called the runner out at second base.",
+      "ja": "審判は二塁でランナーにアウトを宣告した。"
+    },
+    {
+      "source": "original",
+      "label": "テニス",
+      "en": "The tennis player disagreed with the umpire's decision.",
+      "ja": "そのテニス選手は審判の判定に異議を唱えた。"
+    },
+    {
+      "source": "original",
+      "label": "球審",
+      "en": "The plate umpire stands behind the catcher.",
+      "ja": "球審はキャッチャーの後ろに立つ。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "My father umpires local baseball games on weekends.",
+      "ja": "父は週末に地元の野球の試合で審判をしている。"
+    },
+    {
+      "source": "original",
+      "label": "仲裁",
+      "en": "An independent umpire was appointed to settle the dispute.",
+      "ja": "その争いを解決するため、中立の仲裁人が任命された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "In tennis you argue with the umpire; in soccer, with the referee.",
+      "ja": "テニスで抗議する相手は umpire、サッカーなら referee だ。"
+    }
+  ],
+  "check_points": [
+    "umpire と referee をどの競技で使うか言えるか",
+    "called him out を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツの英文で出る。referee との使い分け(競技による)、語源の区切り直しの話題で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6096
+    }
+  ]
+}

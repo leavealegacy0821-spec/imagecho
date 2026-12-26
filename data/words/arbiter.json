@@ -1,0 +1,90 @@
+{
+  "word": "arbiter",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɑːrbɪtər/",
+  "core_image": {
+    "text": "高い所から両方を見て、どちらが正しいかを最終的に決める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"95\" y=\"118\" width=\"50\" height=\"22\"/><circle cx=\"120\" cy=\"30\" r=\"10\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"84\"/><line x1=\"120\" y1=\"84\" x2=\"110\" y2=\"118\"/><line x1=\"120\" y1=\"84\" x2=\"130\" y2=\"118\"/><line x1=\"120\" y1=\"58\" x2=\"150\" y2=\"50\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"105\" y1=\"72\" x2=\"60\" y2=\"88\"/><polyline points=\"67.9,89.3 60,88 65.3,82\"/></g><text x=\"195\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">最終判断</text><text x=\"40\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">言い分</text></svg>"
+  },
+  "etymology": "ラテン語 arbiter(立ち会って見届ける人・審判)→ 両方を見て判断する人 → 争いの裁定者 → (好み・流行・善悪の)最終的な決め手となる人・権威",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or group with the power to settle a disagreement or to decide what is right, good, or acceptable."
+    }
+  ],
+  "cautions": [
+    "the final arbiter (of A)(Aの最終的な裁定者)、an arbiter of taste / fashion(趣味・流行の権威)の型",
+    "争いの裁定だけでなく、「何がよいかを決める権威」にも広がる",
+    "mediator=判定せず歩み寄らせる/arbiter=言い分を聞いて最終判断を下す",
+    "動詞 arbitrate(仲裁する)、名詞 arbitration、形容詞 arbitrary(気まぐれな=裁定者の思うまま)と同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "the final arbiter of A",
+      "meaning": "Aの最終的な裁定者"
+    },
+    {
+      "form": "an arbiter of taste / fashion",
+      "meaning": "趣味・流行の権威"
+    },
+    {
+      "form": "act as arbiter",
+      "meaning": "裁定役を務める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "裁定",
+      "en": "The Supreme Court is the final arbiter of the Constitution.",
+      "ja": "最高裁判所が憲法の最終的な裁定者だ。"
+    },
+    {
+      "source": "original",
+      "label": "権威",
+      "en": "For decades the magazine was the arbiter of fashion.",
+      "ja": "何十年もその雑誌が流行を決める権威だった。"
+    },
+    {
+      "source": "original",
+      "label": "争い",
+      "en": "The two companies asked an independent expert to act as arbiter.",
+      "ja": "両社は独立した専門家に裁定役を頼んだ。"
+    },
+    {
+      "source": "original",
+      "label": "判断",
+      "en": "In the end, readers are the arbiters of whether a book succeeds.",
+      "ja": "結局、本が成功するかどうかを決めるのは読者だ。"
+    },
+    {
+      "source": "original",
+      "label": "派生",
+      "en": "The dispute was settled by arbitration.",
+      "ja": "その紛争は仲裁によって解決された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A mediator helps the sides agree; an arbiter makes the decision for them.",
+      "ja": "mediator は両者の合意を助け、arbiter が両者に代わって決定する。"
+    }
+  ],
+  "check_points": [
+    "the final arbiter of A を訳せるか",
+    "arbiter と mediator のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "法・文化・メディアの長文で出る。judge / authority との言いかえ、arbitrate / arbitrary との関係で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6094
+    }
+  ]
+}

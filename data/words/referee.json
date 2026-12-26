@@ -1,0 +1,99 @@
+{
+  "word": "referee",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˌrefəˈriː/",
+  "core_image": {
+    "text": "動き回る試合の中を走り、反則を判定する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"80\" x2=\"150\" y2=\"50\"/><rect x=\"148\" y=\"38\" width=\"10\" height=\"14\"/><line x1=\"120\" y1=\"80\" x2=\"95\" y2=\"95\"/><circle cx=\"60\" cy=\"130\" r=\"10\"/><line x1=\"40\" y1=\"110\" x2=\"85\" y2=\"110\" stroke-dasharray=\"5 5\"/><polyline points=\"78,106.2 85,110 78,113.8\"/></g><text x=\"185\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">反則!</text><text x=\"45\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">試合が動く</text></svg>"
+  },
+  "etymology": "refer(判断をゆだねる:re- もとへ + ferre 運ぶ)+ -ee(〜される人)→ 判断をゆだねられた人 → 審判・審査員 →(動詞)審判をする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official who controls a game and makes sure the rules are followed, or a person who checks the quality of work or gives a reference."
+    },
+    {
+      "pos": "動詞",
+      "text": "to act as a referee in a game or to judge the quality of work."
+    }
+  ],
+  "cautions": [
+    "サッカー・バスケ・ボクシングなど、選手と一緒にフィールドを動き回る競技の審判",
+    "umpire=野球・テニス・クリケットなど、決まった位置から判定する審判/referee=動き回る審判(どちらかは競技で決まる)",
+    "英国では「推薦状を書く人(身元保証人)」や「論文の査読者」の意味にもなる",
+    "refer(ゆだねる)の -ee。動詞 referee a match(試合の審判をする)"
+  ],
+  "patterns": [
+    {
+      "form": "the referee blew the whistle",
+      "meaning": "審判が笛を吹いた"
+    },
+    {
+      "form": "referee a match",
+      "meaning": "試合の審判をする"
+    },
+    {
+      "form": "act as a referee",
+      "meaning": "審判・身元保証人を務める"
+    },
+    {
+      "form": "refereed journal",
+      "meaning": "査読つき学術誌"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "審判",
+      "en": "The referee blew the whistle and the game began.",
+      "ja": "審判が笛を吹き、試合が始まった。"
+    },
+    {
+      "source": "original",
+      "label": "判定",
+      "en": "The players argued with the referee about the penalty.",
+      "ja": "選手たちはペナルティーについて審判に抗議した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He has refereed over a hundred professional matches.",
+      "ja": "彼は百を超えるプロの試合で審判をしてきた。"
+    },
+    {
+      "source": "original",
+      "label": "推薦人",
+      "en": "Please give the names of two referees on your application form.",
+      "ja": "申込書に推薦人を2名お書きください。"
+    },
+    {
+      "source": "original",
+      "label": "査読",
+      "en": "The paper was published in a refereed journal.",
+      "ja": "その論文は査読つきの学術誌に掲載された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A soccer referee runs with the players; a baseball umpire stays near the plate.",
+      "ja": "サッカーの referee は選手と一緒に走り、野球の umpire は本塁のそばにいる。"
+    }
+  ],
+  "check_points": [
+    "referee と umpire をどの競技で使うか言えるか",
+    "referee の「推薦人・査読者」の意味を知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツ・学術・就職の英文で出る。umpire との使い分け、refer との関係、推薦人の意味で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6095
+    }
+  ]
+}

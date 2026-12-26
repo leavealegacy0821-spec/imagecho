@@ -1,0 +1,90 @@
+{
+  "word": "mediator",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmiːdieɪtər/",
+  "core_image": {
+    "text": "争う2人の真ん中に立って、歩み寄らせる人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"40\" y1=\"80\" x2=\"62\" y2=\"72\"/><line x1=\"200\" y1=\"80\" x2=\"178\" y2=\"72\"/><line x1=\"120\" y1=\"80\" x2=\"98\" y2=\"92\"/><line x1=\"120\" y1=\"80\" x2=\"142\" y2=\"92\"/><line x1=\"75\" y1=\"40\" x2=\"98\" y2=\"52\"/><polyline points=\"93.5,45.4 98,52 90,52.2\"/><line x1=\"165\" y1=\"40\" x2=\"142\" y2=\"52\"/><polyline points=\"150,52.2 142,52 146.5,45.4\"/></g><text x=\"120\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">歩み寄らせる</text><text x=\"40\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">争う</text></svg>"
+  },
+  "etymology": "ラテン語 mediare(真ん中にいる:medi- 真ん中)+ -ator(する人)→ 真ん中に立つ人 → 対立する両者の間に入り、話し合いで解決へ導く調停者",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who tries to end a disagreement between two people or groups by helping them talk and agree."
+    }
+  ],
+  "cautions": [
+    "act as a mediator between A and B / in a dispute の型。動詞 mediate、名詞 mediation",
+    "決めるのは当事者どうし。mediator は話し合いを助けるだけで、判定は下さない",
+    "arbiter / arbitrator=両者の言い分を聞いて最終的に判定する人/mediator=判定せず歩み寄らせる人",
+    "peacemaker / go-between との言いかえ"
+  ],
+  "patterns": [
+    {
+      "form": "act as a mediator",
+      "meaning": "調停役を務める"
+    },
+    {
+      "form": "a mediator between A and B",
+      "meaning": "AとBの調停者"
+    },
+    {
+      "form": "a mediator in the dispute",
+      "meaning": "その紛争の調停者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "紛争",
+      "en": "Norway acted as a mediator in the peace talks.",
+      "ja": "ノルウェーが和平交渉で調停役を務めた。"
+    },
+    {
+      "source": "original",
+      "label": "労使",
+      "en": "A mediator was called in to settle the dispute between the union and the company.",
+      "ja": "組合と会社の争いを解決するため、調停者が呼ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "家庭",
+      "en": "The older sister often serves as a mediator between her quarreling brothers.",
+      "ja": "姉はけんかする弟たちのあいだでよく仲裁役になる。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The UN tried to mediate between the two countries.",
+      "ja": "国連は両国のあいだを調停しようとした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The case was resolved through mediation rather than a lawsuit.",
+      "ja": "その件は訴訟ではなく調停によって解決された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A mediator helps both sides agree; an arbiter decides for them.",
+      "ja": "mediator は両者が合意するのを助け、arbiter は両者に代わって決める。"
+    }
+  ],
+  "check_points": [
+    "act as a mediator in the dispute を訳せるか",
+    "mediator と arbiter のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "国際関係・労働問題の長文で出る。mediate / mediation の派生語、peacemaker との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6089
+    }
+  ]
+}

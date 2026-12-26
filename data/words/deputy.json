@@ -1,0 +1,95 @@
+{
+  "word": "deputy",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈdepjuti/",
+  "core_image": {
+    "text": "長のすぐ後ろに控え、いないときは代わりを務める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"80\" y1=\"42\" x2=\"100\" y2=\"42\"/><polygon points=\"80,42 84,32 90,40 96,32 100,42\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"80\" x2=\"130\" y2=\"88\"/><line x1=\"165\" y1=\"80\" x2=\"205\" y2=\"80\" stroke-dasharray=\"5 5\"/><polyline points=\"198,76.2 205,80 198,83.8\"/></g><text x=\"90\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">長</text><text x=\"200\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">代わりも</text></svg>"
+  },
+  "etymology": "ラテン語 deputare(割り当てる・任命する:de- + putare 見積もる)→ 仕事を割り当てられた者 → 長の下で補佐し、必要なら代理を務める副〜・代理人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the second most important person in an organization, who can act for the leader when necessary."
+    },
+    {
+      "pos": "形容詞",
+      "text": "having the second most important position (deputy director, deputy mayor)."
+    }
+  ],
+  "cautions": [
+    "deputy + 役職名(deputy prime minister 副首相/deputy mayor 副市長/deputy principal 教頭)の形がよく出る",
+    "「ふだんは補佐、長がいないときは代理」の両面。vice- とほぼ同じ働き",
+    "substitute=ほかの人の代わりに入る(交代要員)/deputy=決まった副の地位にいる人",
+    "動詞 deputize(for A の代理を務める)。米国では保安官補の意味も"
+  ],
+  "patterns": [
+    {
+      "form": "deputy + 役職",
+      "meaning": "副〜(deputy director 副所長)"
+    },
+    {
+      "form": "act as deputy for A",
+      "meaning": "Aの代理を務める"
+    },
+    {
+      "form": "deputize for A",
+      "meaning": "Aの代理を務める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "副",
+      "en": "The deputy prime minister met reporters while the prime minister was abroad.",
+      "ja": "首相が外国にいるあいだ、副首相が記者団に会った。"
+    },
+    {
+      "source": "original",
+      "label": "代理",
+      "en": "The vice-principal acted as deputy for the principal at the ceremony.",
+      "ja": "式では教頭が校長の代理を務めた。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "She was promoted to deputy director of the museum.",
+      "ja": "彼女は博物館の副館長に昇進した。"
+    },
+    {
+      "source": "original",
+      "label": "補佐",
+      "en": "The manager relies heavily on his deputy.",
+      "ja": "その部長は自分の補佐役を大いに頼りにしている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Mr. Sato will deputize for the chairman at tomorrow's meeting.",
+      "ja": "明日の会議では佐藤氏が議長の代理を務める。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A substitute fills in for a day; a deputy holds a fixed position under the leader.",
+      "ja": "substitute は1日だけ代わりに入り、deputy は長の下で決まった地位にいる。"
+    }
+  ],
+  "check_points": [
+    "deputy mayor を訳せるか",
+    "deputy と substitute のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "ニュース・政治の英文で deputy + 役職の形で出る。vice- / second-in-command との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6092
+    }
+  ]
+}

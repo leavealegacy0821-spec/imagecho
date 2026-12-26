@@ -1,0 +1,99 @@
+{
+  "word": "intermediary",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/ˌɪntərˈmiːdieri/",
+  "core_image": {
+    "text": "両側のあいだに入って、物や話を受け渡す人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"35\" cy=\"52\" r=\"10\"/><line x1=\"35\" y1=\"62\" x2=\"35\" y2=\"106\"/><line x1=\"35\" y1=\"106\" x2=\"25\" y2=\"140\"/><line x1=\"35\" y1=\"106\" x2=\"45\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"35\" y1=\"80\" x2=\"55\" y2=\"88\"/><line x1=\"120\" y1=\"80\" x2=\"98\" y2=\"88\"/><line x1=\"120\" y1=\"80\" x2=\"142\" y2=\"88\"/><line x1=\"205\" y1=\"80\" x2=\"185\" y2=\"88\"/><line x1=\"58\" y1=\"70\" x2=\"92\" y2=\"70\"/><polyline points=\"85,66.2 92,70 85,73.8\"/><line x1=\"148\" y1=\"70\" x2=\"182\" y2=\"70\"/><polyline points=\"175,66.2 182,70 175,73.8\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あいだで受け渡す</text><text x=\"205\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">相手</text></svg>"
+  },
+  "etymology": "inter-(あいだ)+ medi-(真ん中:medium と同じ)+ -ary(人・もの)→ 真ん中に立つ者 → 両者のあいだに入って取り次ぐ人・仲介者 →(形容詞)中間の",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or organization that helps other people or organizations to make an agreement or deal by passing things between them."
+    },
+    {
+      "pos": "形容詞",
+      "text": "coming between two things in time, place, or order."
+    }
+  ],
+  "cautions": [
+    "act as an intermediary between A and B(AとBのあいだの仲介役を務める)が基本の型",
+    "けんかの仲直りに限らず、商品・お金・情報を受け渡す業者・機関にも使う(中間業者・仲買人)",
+    "mediator=争いを解決するために間に入る人/intermediary=単に両者のあいだで取り次ぐ人(争いがなくてもよい)",
+    "go-between / middleman との言いかえが多い"
+  ],
+  "patterns": [
+    {
+      "form": "act as an intermediary between A and B",
+      "meaning": "AとBの仲介役を務める"
+    },
+    {
+      "form": "through an intermediary",
+      "meaning": "仲介者を通して"
+    },
+    {
+      "form": "financial intermediary",
+      "meaning": "金融仲介機関"
+    },
+    {
+      "form": "an intermediary stage",
+      "meaning": "中間の段階"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仲介",
+      "en": "The bank acted as an intermediary between the buyer and the seller.",
+      "ja": "銀行が買い手と売り手のあいだの仲介役を務めた。"
+    },
+    {
+      "source": "original",
+      "label": "通して",
+      "en": "The two governments communicated through an intermediary.",
+      "ja": "両政府は仲介者を通してやりとりした。"
+    },
+    {
+      "source": "original",
+      "label": "業者",
+      "en": "Buying directly from farmers cuts out the intermediaries.",
+      "ja": "農家から直接買えば、中間業者を省くことができる。"
+    },
+    {
+      "source": "original",
+      "label": "金融",
+      "en": "Banks are financial intermediaries that connect savers and borrowers.",
+      "ja": "銀行は、預ける人と借りる人をつなぐ金融仲介機関だ。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The caterpillar is an intermediary stage between the egg and the butterfly.",
+      "ja": "イモムシは卵とチョウのあいだの中間の段階だ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "An intermediary just passes things along; a mediator tries to settle a dispute.",
+      "ja": "intermediary は物事を取り次ぐだけで、mediator は争いを収めようとする。"
+    }
+  ],
+  "check_points": [
+    "act as an intermediary between A and B を訳せるか",
+    "intermediary と mediator のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・国際関係の長文で出る。go-between / middleman との言いかえ、cut out the intermediaries(中間業者を省く)の意味推測で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6088
+    }
+  ]
+}
