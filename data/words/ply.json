@@ -1,0 +1,99 @@
+{
+  "word": "ply",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/plaɪ/",
+  "core_image": {
+    "text": "同じ道を何度も行き来して、手を動かし続ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 120 Q120 112 225 120\"/><line x1=\"30\" y1=\"60\" x2=\"30\" y2=\"120\"/><line x1=\"210\" y1=\"60\" x2=\"210\" y2=\"120\"/><path d=\"M100 100 L140 100 L132 110 L108 110 Z\"/><line x1=\"120\" y1=\"100\" x2=\"120\" y2=\"85\"/><line x1=\"150\" y1=\"80\" x2=\"200\" y2=\"80\"/><polyline points=\"193,76.2 200,80 193,83.8\"/><line x1=\"90\" y1=\"90\" x2=\"40\" y2=\"90\"/><polyline points=\"47,93.8 40,90 47,86.2\"/></g><text x=\"35\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A港</text><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B港</text></svg>"
+  },
+  "etymology": "apply(あてがう・せっせと取り組む)の頭が落ちた形 → 道具を何度もせっせと使う・商売を営む(ply one's trade)→ 同じ航路を定期的に行き来する(ply between A and B)→ 何度もしつこく与える(ply A with B)。名詞 ply(糸の重なり・より:three-ply)は別の語",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to travel regularly along a route; to work at a job or use a tool steadily; (ply someone with) to keep giving someone food, drink, or questions."
+    },
+    {
+      "pos": "名詞",
+      "text": "a layer or strand of material such as wool, paper, or wood."
+    }
+  ],
+  "cautions": [
+    "ply between A and B=(船・バスが)AとBの間を定期的に行き来する",
+    "ply A with B=Aに(飲食物・質問)をしつこく次々と与える(ply him with questions)",
+    "ply one's trade=商売を営む(職人・物売りが手を動かし続ける)",
+    "名詞 ply=(糸・紙などの)重なり・より。two-ply tissue=2枚重ねのティッシュ"
+  ],
+  "patterns": [
+    {
+      "form": "ply between A and B",
+      "meaning": "AとBを定期的に行き来する"
+    },
+    {
+      "form": "ply A with B",
+      "meaning": "AにBを次々に与える"
+    },
+    {
+      "form": "ply one's trade",
+      "meaning": "商売を営む"
+    },
+    {
+      "form": "ply for business",
+      "meaning": "客を求めて回る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "航路",
+      "en": "Ferries ply between the island and the mainland every hour.",
+      "ja": "フェリーが1時間ごとに島と本土の間を行き来している。"
+    },
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "Reporters plied the minister with questions about the scandal.",
+      "ja": "記者たちは大臣に不祥事について次々と質問を浴びせた。"
+    },
+    {
+      "source": "original",
+      "label": "飲食",
+      "en": "Our hosts plied us with food and drink all evening.",
+      "ja": "主人役の人たちは一晩じゅう私たちに次々と食べ物と飲み物を勧めた。"
+    },
+    {
+      "source": "original",
+      "label": "商売",
+      "en": "Street vendors ply their trade near the station.",
+      "ja": "露天商が駅の近くで商売をしている。"
+    },
+    {
+      "source": "original",
+      "label": "客引き",
+      "en": "Taxis plied for business outside the hotel.",
+      "ja": "タクシーが客を求めてホテルの前を回っていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "I prefer three-ply toilet paper.",
+      "ja": "私は3枚重ねのトイレットペーパーのほうが好きだ。"
+    }
+  ],
+  "check_points": [
+    "ply A with questions を訳せるか",
+    "ply between A and B の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の意味推測で「定期運航する」「次々に勧める」が出る。apply とのつながりで覚えると効く。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6117
+    }
+  ]
+}

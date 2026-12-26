@@ -1,0 +1,99 @@
+{
+  "word": "scout",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/skaʊt/",
+  "core_image": {
+    "text": "本隊より先に出て、行く先のようすをこっそり見てくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"175\" cy=\"52\" r=\"10\"/><line x1=\"175\" y1=\"62\" x2=\"175\" y2=\"106\"/><line x1=\"175\" y1=\"106\" x2=\"165\" y2=\"140\"/><line x1=\"175\" y1=\"106\" x2=\"185\" y2=\"140\"/><line x1=\"175\" y1=\"72\" x2=\"192\" y2=\"64\"/><line x1=\"192\" y1=\"64\" x2=\"186\" y2=\"56\"/><line x1=\"175\" y1=\"78\" x2=\"160\" y2=\"95\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><circle cx=\"75\" cy=\"52\" r=\"10\"/><line x1=\"75\" y1=\"62\" x2=\"75\" y2=\"106\"/><line x1=\"75\" y1=\"106\" x2=\"65\" y2=\"140\"/><line x1=\"75\" y1=\"106\" x2=\"85\" y2=\"140\"/><line x1=\"95\" y1=\"40\" x2=\"150\" y2=\"40\" stroke-dasharray=\"5 5\"/><polyline points=\"143,36.2 150,40 143,43.8\"/></g><text x=\"60\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本隊</text><text x=\"215\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">先に見る</text></svg>"
+  },
+  "etymology": "古フランス語 escouter(耳をすます・聞く)→ 先に出て敵のようすをうかがう偵察兵 → 才能を探し回る人(スカウト)/(動詞)下見する・探し回る(scout for / scout out)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person sent ahead to get information; a person whose job is to find talented players or performers."
+    },
+    {
+      "pos": "動詞",
+      "text": "to search an area to find something or get information."
+    }
+  ],
+  "cautions": [
+    "scout for A=Aを探し回る/scout out A=Aを下見して見つけ出す",
+    "talent scout=才能を見つける人(日本語の「スカウトする」=勧誘する、とはずれる。勧誘は recruit)",
+    "search=ふつうに探す/scout=前もって出かけて、よい場所・人・情報を下見して探す",
+    "the Scouts=ボーイスカウト・ガールスカウト"
+  ],
+  "patterns": [
+    {
+      "form": "scout for A",
+      "meaning": "Aを探し回る"
+    },
+    {
+      "form": "scout out A",
+      "meaning": "Aを下見して見つける"
+    },
+    {
+      "form": "scout (around) A",
+      "meaning": "Aを偵察する・下見する"
+    },
+    {
+      "form": "a talent scout",
+      "meaning": "才能を見つける人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "偵察",
+      "en": "The soldiers sent two men ahead to scout the area.",
+      "ja": "兵士たちは周りを偵察させるため2人を先に行かせた。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "We scouted for a good place to set up our tent.",
+      "ja": "テントを張るのによい場所を探し回った。"
+    },
+    {
+      "source": "original",
+      "label": "out",
+      "en": "The director flew to Iceland to scout out locations for the film.",
+      "ja": "監督は映画のロケ地を下見するためにアイスランドへ飛んだ。"
+    },
+    {
+      "source": "original",
+      "label": "才能",
+      "en": "A talent scout from a professional team watched him play.",
+      "ja": "プロチームのスカウトが彼のプレーを見に来た。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The company did not scout him; he applied for the job himself.",
+      "ja": "会社が彼を見つけたのではなく、彼が自分で応募したのだ。"
+    },
+    {
+      "source": "original",
+      "label": "団体",
+      "en": "My brother joined the Scouts when he was ten.",
+      "ja": "兄は10歳でボーイスカウトに入った。"
+    }
+  ],
+  "check_points": [
+    "scout for A / scout out A を訳せるか",
+    "日本語の「スカウトする(勧誘)」とのずれを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「下見する・探す」の意味推測として出る。和製英語「スカウト」とのずれ(勧誘は recruit)に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6111
+    }
+  ]
+}

@@ -367,7 +367,7 @@
     },
     {
       "title": "使い分け:調べる",
-      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through) ／ audit=第三者が帳簿・仕組みを1行ずつ正式に点検する ／ vet=採用・承認の前に人や案を念入りにふるいにかける ／ frisk=服の上から手でぽんぽん叩いて人の体の隠し物を調べる ／ scrutiny=がらくたの中まで一つずつ拾って見る厳しい精査・世間の目(come under scrutiny)",
+      "note": "investigate=原因・真相を突き止める ／ inspect=細かく点検する ／ explore=未知を探って回る ／ check=合っているか確かめる ／ examine=一つずつ細かく調べる ／ analyze=ばらばらに分けてしくみを明らかにする ／ survey=全体を見渡して調べる(アンケート調査) ／ probe=細い棒をさし入れて、隠れた奥まで探る ／ scan=視線を端から端へ走らせて、目当てのものを探す(ざっと目を通す) ／ delve=奥へ奥へと掘り下げて深く調べる(delve into) ／ sift=ふるいにかけるように、大量のものを1つずつ調べてより分ける(sift through) ／ audit=第三者が帳簿・仕組みを1行ずつ正式に点検する ／ vet=採用・承認の前に人や案を念入りにふるいにかける ／ frisk=服の上から手でぽんぽん叩いて人の体の隠し物を調べる ／ scrutiny=がらくたの中まで一つずつ拾って見る厳しい精査・世間の目(come under scrutiny) ／ sieve=ふるいの目でこして細かい物と粗い物を分ける道具(比喩の「より分ける」は sift がふつう) ／ plumb=糸の先のおもりで底まで測るように、なぞ・心の奥底まで探る(plumb the depths)",
       "words": [
         "investigate",
         "inspect",
@@ -384,7 +384,9 @@
         "audit",
         "vet",
         "frisk",
-        "scrutiny"
+        "scrutiny",
+        "sieve",
+        "plumb"
       ]
     },
     {
@@ -1196,7 +1198,7 @@
     },
     {
       "title": "使い分け:得る・手に入れる",
-      "note": "get=手に入れる(最も広い) ／ gain=少しずつ増やして得る ／ obtain=努力して手に入れる ／ acquire=身につける・獲得する ／ earn=働いて稼ぐ・値して得る ／ win=勝ち取る ／ procure=あれこれ手を回して苦労して調達する",
+      "note": "get=手に入れる(最も広い) ／ gain=少しずつ増やして得る ／ obtain=努力して手に入れる ／ acquire=身につける・獲得する ／ earn=働いて稼ぐ・値して得る ／ win=勝ち取る ／ procure=あれこれ手を回して苦労して調達する ／ net=網ですくって、経費を引いて手もとに残った正味を得る(net profit)",
       "words": [
         "get",
         "gain",
@@ -1205,7 +1207,8 @@
         "earn",
         "win",
         "receive",
-        "procure"
+        "procure",
+        "net"
       ]
     },
     {
@@ -3458,7 +3461,7 @@
     },
     {
       "title": "使い分け:探し回る",
-      "note": "search=ふつうに探す(search A for B=Bを求めてAを探す) ／ rummage=中身をがさごそかき回して手さぐりで(自分のかばん・引き出し) ／ ransack=部屋じゅうを荒らし回って探す(泥棒・被害が残る) ／ scour=こすり取るようにすみずみまで徹底的に(広い範囲・ネットも) ／ forage=(動物・人が)食べ物を求めて広くあちこちあさる(forage for A) ／ scavenge=他が捨てた・残した物をあさって拾う(scavenge for A) ／ ferret=フェレットが穴にもぐるように、隠れた事実をしつこく探り出す(ferret out)",
+      "note": "search=ふつうに探す(search A for B=Bを求めてAを探す) ／ rummage=中身をがさごそかき回して手さぐりで(自分のかばん・引き出し) ／ ransack=部屋じゅうを荒らし回って探す(泥棒・被害が残る) ／ scour=こすり取るようにすみずみまで徹底的に(広い範囲・ネットも) ／ forage=(動物・人が)食べ物を求めて広くあちこちあさる(forage for A) ／ scavenge=他が捨てた・残した物をあさって拾う(scavenge for A) ／ ferret=フェレットが穴にもぐるように、隠れた事実をしつこく探り出す(ferret out) ／ trawl=底引き網でさらうように、大量の資料・場所を片っぱしから(trawl through) ／ rake=熊手でかくように、散らばった物をかき分けて探す・寄せ集める(rake through / rake in) ／ scout=本隊より先に出て、よい場所・人を下見して探す(scout for / scout out) ／ mine=地中を掘り進んで、埋もれた価値ある物・情報を取り出す(mine A for B)",
       "words": [
         "search",
         "rummage",
@@ -3466,7 +3469,11 @@
         "scour",
         "forage",
         "scavenge",
-        "ferret"
+        "ferret",
+        "trawl",
+        "rake",
+        "scout",
+        "mine"
       ]
     },
     {
@@ -9896,7 +9903,7 @@
     },
     {
       "title": "多義語:名詞",
-      "note": "1語で意味がいくつも ／ tension=両側から引っ張られてぴんと張りつめた(緊張・対立。「テンション高い」の意味はない) ／ coin=型を打ちつけて新しいものを世に出す(硬貨・新語を作る) ／ default=すべきことが抜け落ちて、何もしない元の状態(不履行・初期設定)",
+      "note": "1語で意味がいくつも ／ tension=両側から引っ張られてぴんと張りつめた(緊張・対立。「テンション高い」の意味はない) ／ coin=型を打ちつけて新しいものを世に出す(硬貨・新語を作る) ／ default=すべきことが抜け落ちて、何もしない元の状態(不履行・初期設定) ／ quarry=岩を切り出す石切り場/追い回される獲物(語源は別)",
       "words": [
         "term",
         "party",
@@ -10004,12 +10011,13 @@
         "streak",
         "tension",
         "coin",
-        "default"
+        "default",
+        "quarry"
       ]
     },
     {
       "title": "多義語:動詞",
-      "note": "核となるイメージで一気に",
+      "note": "核となるイメージで一気に ／ pan=平皿で砂をゆすって金だけ残す(pan out=うまくいく・酷評する) ／ ply=同じ道を何度も行き来して手を動かし続ける(定期運航する・ply A with B=次々勧める)",
       "words": [
         "run",
         "lead",
@@ -10089,7 +10097,9 @@
         "regurgitate",
         "whip",
         "activate",
-        "install"
+        "install",
+        "pan",
+        "ply"
       ]
     },
     {

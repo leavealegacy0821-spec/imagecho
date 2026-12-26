@@ -1,0 +1,99 @@
+{
+  "word": "sieve",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/sɪv/",
+  "core_image": {
+    "text": "ふるいの目を通して、細かいものと粗いものを分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"50\" rx=\"60\" ry=\"14\"/><line x1=\"60\" y1=\"50\" x2=\"75\" y2=\"85\"/><line x1=\"180\" y1=\"50\" x2=\"165\" y2=\"85\"/><line x1=\"75\" y1=\"85\" x2=\"165\" y2=\"85\"/><circle cx=\"100\" cy=\"72\" r=\"6\"/><circle cx=\"135\" cy=\"74\" r=\"5\"/><circle cx=\"105\" cy=\"105\" r=\"1.5\"/><circle cx=\"120\" cy=\"115\" r=\"1.5\"/><circle cx=\"135\" cy=\"108\" r=\"1.5\"/><circle cx=\"115\" cy=\"130\" r=\"1.5\"/><line x1=\"70\" y1=\"145\" x2=\"170\" y2=\"145\"/></g><text x=\"40\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">残る</text><text x=\"200\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通る</text></svg>"
+  },
+  "etymology": "ふるい・こし器(sieve)→ 細かい目でこして、細かいものを通し粗いものを残す → (動詞)ふるいにかける・より分ける/(名詞)a memory like a sieve=ざるのような記憶(すぐ忘れる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a tool with a wire net, used to separate small pieces from large ones or solids from liquids."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put something through a sieve."
+    }
+  ],
+  "cautions": [
+    "have a memory like a sieve=記憶力がざるのようだ(すぐ忘れる)はよく出る表現",
+    "leak like a sieve=ざるのように水漏れする・情報がだだ漏れ",
+    "sift=ふるいにかける動作・大量の情報を調べる比喩に強い/sieve=道具そのもの(名詞が中心)。比喩の「より分ける」は sift のほうがふつう",
+    "発音 /sɪv/(ie を「イー」と読まない)"
+  ],
+  "patterns": [
+    {
+      "form": "put A through a sieve",
+      "meaning": "Aをふるいにかける"
+    },
+    {
+      "form": "sieve the flour",
+      "meaning": "小麦粉をふるう"
+    },
+    {
+      "form": "have a memory like a sieve",
+      "meaning": "すぐ忘れてしまう"
+    },
+    {
+      "form": "leak like a sieve",
+      "meaning": "ざるのように漏れる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "Sieve the flour before adding it to the eggs.",
+      "ja": "卵に加える前に小麦粉をふるいなさい。"
+    },
+    {
+      "source": "original",
+      "label": "道具",
+      "en": "Pour the soup through a sieve to remove the bones.",
+      "ja": "骨を取るため、スープをこし器に通しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "I have a memory like a sieve — I forget people's names right away.",
+      "ja": "私は記憶がざるで、人の名前をすぐ忘れてしまう。"
+    },
+    {
+      "source": "original",
+      "label": "漏れる",
+      "en": "The old roof leaked like a sieve during the storm.",
+      "ja": "嵐のあいだ、古い屋根はざるのように雨漏りした。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The exam works as a sieve, letting only the best students through.",
+      "ja": "その試験はふるいの役目をして、優秀な生徒だけを通す。"
+    },
+    {
+      "source": "original",
+      "label": "砂",
+      "en": "The children sieved the sand to find small shells.",
+      "ja": "子どもたちは砂をふるって小さな貝殻を探した。"
+    }
+  ],
+  "check_points": [
+    "have a memory like a sieve を訳せるか",
+    "sieve と sift のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "a memory like a sieve の意味推測として出る。発音(/sɪv/)を問う問題にも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6110
+    }
+  ]
+}

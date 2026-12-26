@@ -1,0 +1,103 @@
+{
+  "word": "mine",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/maɪn/",
+  "core_image": {
+    "text": "地中を掘り進んで、埋まっている宝を取り出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M60 140 L60 120 Q90 100 120 120 L120 140\"/><line x1=\"90\" y1=\"140\" x2=\"90\" y2=\"150\"/><polygon points=\"160,150 175,145 185,152 170,158\"/><polygon points=\"195,148 205,144 212,150 203,155\"/><line x1=\"100\" y1=\"125\" x2=\"160\" y2=\"148\"/><line x1=\"145\" y1=\"110\" x2=\"175\" y2=\"135\" stroke-dasharray=\"5 5\"/><polyline points=\"172.1,127.6 175,135 167.2,133.5\"/></g><text x=\"195\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中に眠る宝</text><text x=\"50\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">掘って取り出す</text></svg>"
+  },
+  "etymology": "鉱山(mine)→ 地中を掘って石炭・金を取り出す → (データ・資料から)価値ある情報を掘り出す(data mining)/地中に埋めた爆弾=地雷/a mine of information=知識の宝庫",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a deep hole in the ground from which coal, gold, etc. are dug; a bomb hidden under the ground."
+    },
+    {
+      "pos": "動詞",
+      "text": "to dig coal, gold, etc. from the ground; to get useful information from a large amount of data."
+    }
+  ],
+  "cautions": [
+    "代名詞 mine(私のもの)と同じつづりの別の語",
+    "a (gold) mine of information=知識・情報の宝庫(人・本にも使う)",
+    "data mining=大量データから役立つ規則・傾向を掘り出すこと",
+    "名詞「地雷」(land mine)も入試の長文で出る。miner=鉱山労働者 / mineral=鉱物"
+  ],
+  "patterns": [
+    {
+      "form": "mine (for) A",
+      "meaning": "Aを採掘する"
+    },
+    {
+      "form": "mine A for B",
+      "meaning": "AからBを掘り出す"
+    },
+    {
+      "form": "a mine of information",
+      "meaning": "情報の宝庫"
+    },
+    {
+      "form": "a gold mine",
+      "meaning": "金鉱・ドル箱"
+    },
+    {
+      "form": "a land mine",
+      "meaning": "地雷"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "採掘",
+      "en": "The village grew rich by mining copper.",
+      "ja": "その村は銅を採掘して豊かになった。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Companies mine customer data for patterns in shopping habits.",
+      "ja": "企業は顧客データから買い物の傾向を掘り出す。"
+    },
+    {
+      "source": "original",
+      "label": "宝庫",
+      "en": "My grandmother is a mine of information about the town's history.",
+      "ja": "祖母は町の歴史に関する知識の宝庫だ。"
+    },
+    {
+      "source": "original",
+      "label": "ドル箱",
+      "en": "The small café turned out to be a gold mine.",
+      "ja": "その小さなカフェは大もうけのドル箱になった。"
+    },
+    {
+      "source": "original",
+      "label": "地雷",
+      "en": "Many people are still injured by land mines left after the war.",
+      "ja": "戦後に残された地雷で、いまも多くの人がけがをしている。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Writers often mine their own childhood for story ideas.",
+      "ja": "作家はよく自分の子ども時代から物語の題材を掘り出す。"
+    }
+  ],
+  "check_points": [
+    "a mine of information を訳せるか",
+    "mine A for B の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で data mining・land mine・a mine of information が出る。代名詞 mine とのつづりの一致に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6113
+    }
+  ]
+}

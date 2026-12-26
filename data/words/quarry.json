@@ -1,0 +1,99 @@
+{
+  "word": "quarry",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkwɔːri/",
+  "core_image": {
+    "text": "追われる獲物/岩山を切り出す石切り場",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"15,140 15,60 70,60 70,90 120,90 120,120 170,120 170,140\"/><rect x=\"185\" y=\"122\" width=\"30\" height=\"18\"/><line x1=\"160\" y1=\"105\" x2=\"195\" y2=\"115\"/><polyline points=\"189.3,109.4 195,115 187.2,116.8\"/><line x1=\"60\" y1=\"60\" x2=\"60\" y2=\"90\"/></g><text x=\"175\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切り出す</text><text x=\"200\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">石</text></svg>"
+  },
+  "etymology": "①古フランス語 quarriere(石を四角く切る所:ラテン語 quadrum 四角)→ 石切り場・石を切り出す ②古フランス語 cuiree(猟犬に与える獲物の分け前)→ 追われる獲物・ねらわれる相手。2つは別の語源",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a place where stone is dug out of the ground; an animal or person that is being hunted or chased."
+    },
+    {
+      "pos": "動詞",
+      "text": "to dig stone from a quarry."
+    }
+  ],
+  "cautions": [
+    "「石切り場」と「獲物(追われる相手)」の2つの別の意味がある",
+    "prey=食べられる獲物(fall prey to)/quarry=追いかけ回される獲物・追跡の的(警察・記者が追う人にも)",
+    "動詞は「(石を)切り出す」。quarry for A=Aを掘り出す・(資料から)探し出す",
+    "発音 /ˈkwɔːri/(query 質問 /ˈkwɪri/ とまちがえない)"
+  ],
+  "patterns": [
+    {
+      "form": "a stone quarry",
+      "meaning": "石切り場"
+    },
+    {
+      "form": "quarry A (from B)",
+      "meaning": "(Bから)Aを切り出す"
+    },
+    {
+      "form": "the hunter's quarry",
+      "meaning": "狩人の獲物"
+    },
+    {
+      "form": "A's quarry",
+      "meaning": "Aがねらう相手"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "石切り場",
+      "en": "The old quarry has been turned into a lake.",
+      "ja": "古い石切り場は湖に変えられた。"
+    },
+    {
+      "source": "original",
+      "label": "切り出す",
+      "en": "The stone for the castle was quarried in the nearby hills.",
+      "ja": "城の石は近くの丘で切り出された。"
+    },
+    {
+      "source": "original",
+      "label": "獲物",
+      "en": "The hawk circled above, watching its quarry.",
+      "ja": "タカは獲物を見ながら上空を旋回した。"
+    },
+    {
+      "source": "original",
+      "label": "追跡",
+      "en": "The detectives finally cornered their quarry in an empty warehouse.",
+      "ja": "刑事たちはついに追っていた男を空き倉庫に追いつめた。"
+    },
+    {
+      "source": "original",
+      "label": "記者",
+      "en": "The actor became the quarry of photographers wherever he went.",
+      "ja": "その俳優は行く先々でカメラマンに追い回された。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The rabbit was the fox's quarry, but it escaped into a hole.",
+      "ja": "ウサギはキツネの獲物だったが、穴に逃げこんだ。"
+    }
+  ],
+  "check_points": [
+    "quarry の2つの意味を言えるか",
+    "prey と quarry のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の意味推測で「獲物・追われる相手」が出る。石切り場の意味とのまぎれに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6114
+    }
+  ]
+}

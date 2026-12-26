@@ -1,0 +1,108 @@
+{
+  "word": "net",
+  "pos": [
+    "名詞",
+    "動詞",
+    "形容詞"
+  ],
+  "ipa": "/net/",
+  "core_image": {
+    "text": "網ですくって、手もとに残った正味だけを取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"80\" y2=\"70\"/><line x1=\"80\" y1=\"70\" x2=\"140\" y2=\"50\"/><ellipse cx=\"165\" cy=\"55\" rx=\"25\" ry=\"15\"/><path d=\"M145 60 Q165 100 185 60\"/><line x1=\"155\" y1=\"65\" x2=\"160\" y2=\"85\"/><line x1=\"175\" y1=\"65\" x2=\"170\" y2=\"85\"/><circle cx=\"165\" cy=\"78\" r=\"4\"/><line x1=\"205\" y1=\"115\" x2=\"205\" y2=\"90\" stroke-dasharray=\"5 5\"/><polyline points=\"201.2,97 205,90 208.8,97\"/></g><text x=\"200\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">網に残る</text><text x=\"205\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">正味</text></svg>"
+  },
+  "etymology": "網(net)→ 網でとらえる → (努力して)手に入れる・(利益を)得る/網の目を通り抜けて最後に残った分 → 正味の(net profit・net weight:差し引いたあと手もとに残る量)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a material made of strings with spaces between them, used for catching fish."
+    },
+    {
+      "pos": "動詞",
+      "text": "to catch something in a net; to earn or get something as a profit."
+    },
+    {
+      "pos": "形容詞",
+      "text": "remaining after taxes or costs have been taken away."
+    }
+  ],
+  "cautions": [
+    "形容詞 net=差し引いた正味の(net profit 純利益/net weight 正味重量)⇔ gross=全体の・差し引く前の",
+    "動詞 net A=A(利益・賞)を手に入れる(他動詞)。net A B=AにBをもたらす",
+    "get=ふつうに得る/earn=働いて稼ぐ/net=経費を差し引いて最後に手もとに残る額を得る・網でとらえるように獲得する",
+    "the Net=インターネット"
+  ],
+  "patterns": [
+    {
+      "form": "net profit / income",
+      "meaning": "純利益・手取り収入"
+    },
+    {
+      "form": "net A (from B)",
+      "meaning": "(Bで)Aを得る"
+    },
+    {
+      "form": "net A B",
+      "meaning": "AにBをもたらす"
+    },
+    {
+      "form": "net weight",
+      "meaning": "正味重量"
+    },
+    {
+      "form": "a safety net",
+      "meaning": "安全網(最低限の保障)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "正味",
+      "en": "The company's net profit rose by 10 percent this year.",
+      "ja": "その会社の純利益は今年10%増えた。"
+    },
+    {
+      "source": "original",
+      "label": "手取り",
+      "en": "After taxes, her net income is about 3 million yen a year.",
+      "ja": "税金を引いた彼女の手取りは年300万円ほどだ。"
+    },
+    {
+      "source": "original",
+      "label": "得る",
+      "en": "The sale of the land netted the family a large sum of money.",
+      "ja": "土地の売却で一家は大金を手にした。"
+    },
+    {
+      "source": "original",
+      "label": "獲得",
+      "en": "She netted her third gold medal at the national championships.",
+      "ja": "彼女は全国大会で3つ目の金メダルを獲得した。"
+    },
+    {
+      "source": "original",
+      "label": "捕る",
+      "en": "The fishermen netted a huge tuna.",
+      "ja": "漁師たちは巨大なマグロを網で捕らえた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Welfare is meant to be a safety net for people in need.",
+      "ja": "福祉は困っている人のための安全網であるべきものだ。"
+    }
+  ],
+  "check_points": [
+    "net profit と gross profit のちがいを言えるか",
+    "netted the family a large sum を訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "グラフ・経済の長文で net(正味の)⇔ gross が問われる。safety net の意味推測も頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6116
+    }
+  ]
+}
