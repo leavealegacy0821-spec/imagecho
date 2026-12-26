@@ -3113,7 +3113,7 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く ／ recurrent=いったん去ってもまた走って戻ってくる(間をおいて再発) ／ everlasting=これから先どこまで行っても終わりが来ない(皮肉でうんざりも) ／ timeless=時代が変わっても色あせない(名作・美しさ)",
       "words": [
         "permanent",
         "eternal",
@@ -3132,7 +3132,10 @@
         "makeshift",
         "transitory",
         "ceaseless",
-        "unremitting"
+        "unremitting",
+        "recurrent",
+        "everlasting",
+        "timeless"
       ]
     },
     {
@@ -6604,7 +6607,7 @@
     },
     {
       "title": "使い分け:賢い・愚かな",
-      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A) ／ ingenious=今までにない仕掛け・方法を頭からひねり出す(名詞 ingenuity) ／ ingenuous=隠しごとがなく心が透けて見える無邪気さ(naive=世間知らずの甘さ) ／ discerning=たくさんの中から良いものを見分ける目がある(a discerning customer) ／ discriminating=細かく分けて違いを見る(目の肥えた/discriminate against A=差別する)",
+      "note": "clever=頭の回転が速くうまく工夫する ／ smart=頭がきれる・身なりがぱりっと(体型は slim) ／ wise=経験を積んで正しく判断できる ／ intelligent=理解し考える知能が高い ／ shrewd=抜け目なく先を読んで得をする ／ cunning=人をだましてずる賢い(カンニング=cheating) ／ foolish=判断を誤ってばかなことをする ／ stupid=頭がにぶい(強い・失礼) ／ silly=くだらなくばかばかしい(軽い) ／ naive=経験が足りず人をすぐ信じる(繊細=sensitive) ／ sly=こっそり人を出し抜く(いたずらっぽい笑みにも) ／ crafty=技を凝らして手の込んだ策を練る ／ wily=経験で身につけた手管で相手をかわす ／ devious=まっすぐな道をそれて遠回りにあざむく ／ astute=状況をすばやく見抜いてうまく立ち回る(ほめる) ／ gullible=言われたことをうのみにしてすぐだまされる ／ judicious=てんびんで量ってちょうどよく決める(the judicious use of A) ／ canny=わなや損を先に読んでよける抜け目なさ(cunning=だますずる賢さ) ／ perceptive=人が見のがす小さな変化にすっと気づく ／ insightful=表面をつきぬけて本質を見とおす(insight into A) ／ ingenious=今までにない仕掛け・方法を頭からひねり出す(名詞 ingenuity) ／ ingenuous=隠しごとがなく心が透けて見える無邪気さ(naive=世間知らずの甘さ) ／ discerning=たくさんの中から良いものを見分ける目がある(a discerning customer) ／ discriminating=細かく分けて違いを見る(目の肥えた/discriminate against A=差別する) ／ savvy=その分野のコツを実際によく知っている(tech-savvy)",
       "words": [
         "clever",
         "smart",
@@ -6629,7 +6632,8 @@
         "ingenious",
         "ingenuous",
         "discerning",
-        "discriminating"
+        "discriminating",
+        "savvy"
       ]
     },
     {
@@ -7840,7 +7844,7 @@
     },
     {
       "title": "使い分け:古い・時代遅れ",
-      "note": "ancient=大昔の(古代) ／ antique=古くなったぶん値うちが出た品(骨董) ／ archaic=昔の形のままで今では古めかしい ／ obsolete=新しいものに取って代わられ、もう使われない ／ old-fashioned=型が古い(まだ使える) ／ outdated=日付が過ぎて今に追い越された(情報・設備) ／ outmoded=流行・型の流れから外れた(考え・方法) ／ primitive=発達のいちばん最初の段階のまま ／ conventional=みんなで決めた世間おきまりの型どおり(ありきたり・従来の) ／ antiquated=古すぎて今の役に立たない(antique の逆の評価) ／ dated=その時代の日付がついたまま今見ると古くさい(look dated) ／ quaint=古風で、それが味・魅力になっている ／ vintage=当たり年に生まれ年月で値うちが出た(年代物) ／ bygone=そばを通りすぎてもう戻らない昔の(a bygone era) ／ defunct=役目を終えてもう存在・機能しない",
+      "note": "ancient=大昔の(古代) ／ antique=古くなったぶん値うちが出た品(骨董) ／ archaic=昔の形のままで今では古めかしい ／ obsolete=新しいものに取って代わられ、もう使われない ／ old-fashioned=型が古い(まだ使える) ／ outdated=日付が過ぎて今に追い越された(情報・設備) ／ outmoded=流行・型の流れから外れた(考え・方法) ／ primitive=発達のいちばん最初の段階のまま ／ conventional=みんなで決めた世間おきまりの型どおり(ありきたり・従来の) ／ antiquated=古すぎて今の役に立たない(antique の逆の評価) ／ dated=その時代の日付がついたまま今見ると古くさい(look dated) ／ quaint=古風で、それが味・魅力になっている ／ vintage=当たり年に生まれ年月で値うちが出た(年代物) ／ bygone=そばを通りすぎてもう戻らない昔の(a bygone era) ／ defunct=役目を終えてもう存在・機能しない ／ orthodox=権威が「正しい」と認めたまっすぐな型(正統の) ／ unorthodox=正統の道から外れた自分流(型破り、ほめ言葉にも)",
       "words": [
         "antique",
         "archaic",
@@ -7854,7 +7858,9 @@
         "quaint",
         "vintage",
         "bygone",
-        "defunct"
+        "defunct",
+        "orthodox",
+        "unorthodox"
       ]
     },
     {
@@ -7898,14 +7904,15 @@
     },
     {
       "title": "使い分け:実現できる・現実的な",
-      "note": "possible=可能性がある(いちばん広い) ／ feasible=時間・お金・技術から見て実際にやれる(計画が主語) ／ viable=始めた後も生きのびて成り立つ(事業・代案) ／ practical=理屈より実際にやって役に立つ(practically=ほとんど) ／ realistic=夢でなく地に足のついた見通し・目標 ／ conceivable=頭の中に宿せる(考えうる) ／ pragmatic=主義や理想より、実際にうまくいく方を選ぶ(⇔ idealistic)",
+      "note": "possible=可能性がある(いちばん広い) ／ feasible=時間・お金・技術から見て実際にやれる(計画が主語) ／ viable=始めた後も生きのびて成り立つ(事業・代案) ／ practical=理屈より実際にやって役に立つ(practically=ほとんど) ／ realistic=夢でなく地に足のついた見通し・目標 ／ conceivable=頭の中に宿せる(考えうる) ／ pragmatic=主義や理想より、実際にうまくいく方を選ぶ(⇔ idealistic) ／ idealistic=足もとの現実より遠くの理想を見る(⇔pragmatic、甘いの意味にも)",
       "words": [
         "feasible",
         "viable",
         "practical",
         "realistic",
         "conceivable",
-        "pragmatic"
+        "pragmatic",
+        "idealistic"
       ]
     },
     {
@@ -8291,13 +8298,16 @@
     },
     {
       "title": "使い分け:裏切り者・異端者・一匹狼",
-      "note": "traitor=仲間を敵の手に引き渡す裏切り者(a traitor to A) ／ defector=自分の側を見捨てて向こう側へ移る亡命者(defect from A to B) ／ dissident=国内で皆から離れて座り、体制に「否」と言う反体制派 ／ heretic=決められた教えの外で自分で選んだ考えを持つ異端者(⇔orthodox) ／ maverick=群れの印をもたず一頭だけ別の道を行く一匹狼(ほめ言葉にも)",
+      "note": "traitor=仲間を敵の手に引き渡す裏切り者(a traitor to A) ／ defector=自分の側を見捨てて向こう側へ移る亡命者(defect from A to B) ／ dissident=国内で皆から離れて座り、体制に「否」と言う反体制派 ／ heretic=決められた教えの外で自分で選んだ考えを持つ異端者(⇔orthodox) ／ maverick=群れの印をもたず一頭だけ別の道を行く一匹狼(ほめ言葉にも) ／ heretical=決められた教えにそむいて別の考えを選ぶ(異端の、強い非難) ／ iconoclast=みんながあがめる像=伝統・常識をたたき壊しにかかる人 ／ nonconformist=戦うより、ただ周りと同じ形にそろえない人",
       "words": [
         "traitor",
         "defector",
         "dissident",
         "heretic",
-        "maverick"
+        "maverick",
+        "heretical",
+        "iconoclast",
+        "nonconformist"
       ]
     },
     {

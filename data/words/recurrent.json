@@ -1,0 +1,94 @@
+{
+  "word": "recurrent",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/rɪˈkɜːrənt/",
+  "core_image": {
+    "text": "いったん去っても、また走って戻ってくる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M40 100 Q120 20 200 100\"/><path d=\"M200 100 Q120 150 40 100\"/><line x1=\"190\" y1=\"88\" x2=\"200\" y2=\"100\"/><polyline points=\"198.5,92.2 200,100 192.6,97.1\"/><line x1=\"52\" y1=\"112\" x2=\"40\" y2=\"100\"/><polyline points=\"42.3,107.7 40,100 47.7,102.3\"/><circle cx=\"120\" cy=\"60\" r=\"8\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">また来る</text><text x=\"120\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くり返し</text></svg>"
+  },
+  "etymology": "re(再び)+ currere(走る)→ 走って戻ってくる → くり返し起こる・再発する(夢・痛み・問題・テーマ)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "happening again and again, often at intervals; (of an illness or pain) coming back after an absence."
+    }
+  ],
+  "cautions": [
+    "名詞の前で使うことが多い:a recurrent dream / a recurrent theme(くり返し出てくるテーマ)",
+    "recurring もほぼ同じ意味(recurring は口語・数学「循環小数 recurring decimal」)",
+    "動詞 recur(再発する・くり返し起こる)は自動詞:The problem recurred.(受け身にしない)",
+    "perpetual=途切れずにずっと続く/recurrent=いったん止まっては、また戻ってくる(間がある)"
+  ],
+  "patterns": [
+    {
+      "form": "a recurrent dream",
+      "meaning": "くり返し見る夢"
+    },
+    {
+      "form": "a recurrent theme",
+      "meaning": "くり返し出てくるテーマ"
+    },
+    {
+      "form": "recurrent pain / infection",
+      "meaning": "再発する痛み・感染"
+    },
+    {
+      "form": "a recurrent problem",
+      "meaning": "くり返し起こる問題"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "夢",
+      "en": "I have a recurrent dream about missing the train.",
+      "ja": "電車に乗り遅れる夢をくり返し見る。"
+    },
+    {
+      "source": "original",
+      "label": "テーマ",
+      "en": "Loneliness is a recurrent theme in her novels.",
+      "ja": "孤独は彼女の小説にくり返し出てくるテーマだ。"
+    },
+    {
+      "source": "original",
+      "label": "病気",
+      "en": "He suffers from recurrent headaches.",
+      "ja": "彼はくり返す頭痛に悩んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "Flooding is a recurrent problem in this area.",
+      "ja": "洪水はこの地域でくり返し起こる問題だ。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "If the pain recurs, see a doctor immediately.",
+      "ja": "痛みが再発したら、すぐに医者にみてもらいなさい。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Unlike a perpetual noise, recurrent noise stops and starts again.",
+      "ja": "途切れない騒音とちがって、くり返す騒音は止まってはまた始まる。"
+    }
+  ],
+  "check_points": [
+    "recurrent と perpetual のちがい(間があるかどうか)を言えるか",
+    "動詞 recur を使って「問題が再発した」と言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・物語で a recurrent theme、医療の長文で recurrent infection として出る。re+cur(走る)の語源で推測させる問題も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6028
+    }
+  ]
+}
