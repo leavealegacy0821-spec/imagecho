@@ -1,0 +1,95 @@
+{
+  "word": "stump",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/stʌmp/",
+  "core_image": {
+    "text": "切り株に行く手をはばまれ、立ち往生する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><rect x=\"140\" y=\"110\" width=\"40\" height=\"30\"/><ellipse cx=\"160\" cy=\"110\" rx=\"20\" ry=\"5\"/><path d=\"M68 35 Q80 20 72 15\"/><circle cx=\"73\" cy=\"10\" r=\"1\"/></g><text x=\"200\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切り株</text><text x=\"25\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">困った</text></svg>"
+  },
+  "etymology": "もとは「木の切り株」(名詞)→ 動詞は(難問が)人を行きづまらせる・答えに窮させる → be stumped(答えが出ずお手上げ)。2つのつながりは確かでないので、切り株に行く手をふさがれる絵で覚える",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the part of a tree left in the ground after it has been cut down."
+    },
+    {
+      "pos": "動詞",
+      "text": "to ask someone a question that is too difficult for them to answer."
+    }
+  ],
+  "cautions": [
+    "動詞は A stump B(AがBを困らせる)/B be stumped (by A)(BがAに答えられない)の向きに注意",
+    "be stumped=答えがまったく出ず、お手上げ(I'm stumped. の口語でも)",
+    "baffle / puzzle に近いが、stump は「質問・問題に答えられない」場面に特に使う",
+    "名詞は「(木の)切り株」。tree stump。政治の stump speech(遊説)もある"
+  ],
+  "patterns": [
+    {
+      "form": "stump A",
+      "meaning": "Aを困らせる・答えに窮させる"
+    },
+    {
+      "form": "be stumped (by A)",
+      "meaning": "(Aに)答えられず困る"
+    },
+    {
+      "form": "a tree stump",
+      "meaning": "木の切り株"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "質問",
+      "en": "The last question on the test stumped most of the students.",
+      "ja": "テストの最後の問題には、ほとんどの生徒が答えられなかった。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Scientists are still stumped by the cause of the disease.",
+      "ja": "科学者たちはその病気の原因にまだ頭を抱えている。"
+    },
+    {
+      "source": "original",
+      "label": "口語",
+      "en": "\"What's the answer?\" \"I'm stumped.\"",
+      "ja": "「答えは何?」「さっぱりわからない。」"
+    },
+    {
+      "source": "original",
+      "label": "なぞ",
+      "en": "The riddle stumped everyone at the party.",
+      "ja": "そのなぞなぞにはパーティーの全員が答えられなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We sat on an old tree stump to rest.",
+      "ja": "私たちは古い木の切り株に座って休んだ。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Many puzzles baffle us, but stump is used especially for questions we cannot answer.",
+      "ja": "多くのなぞは私たちを困惑させるが、stump は特に答えられない質問に使う。"
+    }
+  ],
+  "check_points": [
+    "I'm stumped. の意味を言えるか",
+    "The question stumped him. を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話文で I'm stumped.、読解で be stumped by A(〜に頭を抱える)として出る。baffle / puzzle との言いかえ、受け身の向きで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6086
+    }
+  ]
+}

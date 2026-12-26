@@ -1,0 +1,90 @@
+{
+  "word": "garble",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɡɑːrbl/",
+  "core_image": {
+    "text": "伝わるあいだに言葉がまぜこぜになり、意味がくずれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"60\" y1=\"60\" x2=\"85\" y2=\"60\"/><path d=\"M90 60 Q100 45 110 65 Q120 85 130 55 Q140 40 150 65\"/><line x1=\"152\" y1=\"62\" x2=\"180\" y2=\"62\"/><polyline points=\"173,58.2 180,62 173,65.8\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まぜこぜ</text><text x=\"120\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">くずれた言葉</text></svg>"
+  },
+  "etymology": "もとはアラビア語由来で「ふるいにかける」→ 中身をより分けて都合よく選ぶ → (話・言葉を)ゆがめて伝える・(音声・文字が)乱れて意味が通じなくなる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to mix up words or sounds so that a message is confusing or difficult to understand."
+    }
+  ],
+  "cautions": [
+    "ほぼ過去分詞 garbled の形で出る:a garbled message(意味の通じないメッセージ)",
+    "わざとでなくても(電波・機械・あわてた話し方で)言葉が乱れることに使う",
+    "distort=事実をねじ曲げる(故意のことが多い)/garble=言葉や音がまぜこぜで通じなくなる",
+    "muddle / jumble との言いかえ。garbage(ごみ)とは別の語"
+  ],
+  "patterns": [
+    {
+      "form": "a garbled message / account",
+      "meaning": "意味の通じないメッセージ・混乱した説明"
+    },
+    {
+      "form": "garble A",
+      "meaning": "Aをまぜこぜにする・ゆがめて伝える"
+    },
+    {
+      "form": "become garbled",
+      "meaning": "(音声などが)乱れて聞き取れなくなる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "電話",
+      "en": "The phone line was bad, and her message was garbled.",
+      "ja": "電話の回線が悪く、彼女の伝言は聞き取れなかった。"
+    },
+    {
+      "source": "original",
+      "label": "説明",
+      "en": "The witness gave a garbled account of the accident.",
+      "ja": "目撃者は事故について混乱した説明をした。"
+    },
+    {
+      "source": "original",
+      "label": "機械",
+      "en": "The translation software garbled the meaning of the sentence.",
+      "ja": "翻訳ソフトがその文の意味をめちゃくちゃにした。"
+    },
+    {
+      "source": "original",
+      "label": "あわて",
+      "en": "In his panic, he garbled the instructions.",
+      "ja": "あわてて彼は指示をまぜこぜにして伝えた。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "The file was garbled during the transfer.",
+      "ja": "そのファイルは転送中に文字化けした。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "A liar distorts the facts on purpose; a bad radio signal simply garbles the words.",
+      "ja": "うそつきは事実をわざとねじ曲げ、悪い電波はただ言葉をまぜこぜにする。"
+    }
+  ],
+  "check_points": [
+    "a garbled message を訳せるか",
+    "garble と distort のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "通信・伝言・説明の文で garbled(意味の通じない)として出る。confused / jumbled / unclear との言いかえ、意味推測で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6087
+    }
+  ]
+}
