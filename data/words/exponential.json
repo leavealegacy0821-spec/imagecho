@@ -1,0 +1,90 @@
+{
+  "word": "exponential",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˌekspəˈnenʃl/",
+  "core_image": {
+    "text": "増えれば増えるほど速くなり、最後はぐんと跳ね上がる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"140\" x2=\"220\" y2=\"140\"/><line x1=\"30\" y1=\"140\" x2=\"30\" y2=\"20\"/><path d=\"M30 136 C120 134 170 115 195 25\"/><polyline points=\"186,32 195,25 198,36\"/></g><text x=\"90\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">どんどん加速</text><text x=\"90\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はじめはゆっくり</text></svg>"
+  },
+  "etymology": "ex(外へ)+ pon(置く)→ exponent(数の右上に置く数=指数)→ 指数関数的な → 増えるほど加速度的に急増する",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of an increase) becoming faster and faster as the amount gets bigger."
+    }
+  ],
+  "cautions": [
+    "exponential growth / increase(爆発的な増加)の形が最頻出",
+    "ただの「急な」ではなく、「増えるほど増え方が速くなる」がポイント(倍々ゲーム)",
+    "副詞 exponentially:grow exponentially=爆発的に増える",
+    "rapid=速い(速さ一定でもよい)/exponential=加速しながら増える/incremental=一段ずつ少しずつ"
+  ],
+  "patterns": [
+    {
+      "form": "exponential growth",
+      "meaning": "指数関数的な増加"
+    },
+    {
+      "form": "grow exponentially",
+      "meaning": "爆発的に増える"
+    },
+    {
+      "form": "at an exponential rate",
+      "meaning": "加速度的なペースで"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "増加",
+      "en": "The virus spread at an exponential rate.",
+      "ja": "ウイルスは加速度的なペースで広がった。"
+    },
+    {
+      "source": "original",
+      "label": "人口",
+      "en": "The world population saw exponential growth in the 20th century.",
+      "ja": "20世紀に世界の人口は爆発的に増えた。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The amount of data online is growing exponentially.",
+      "ja": "ネット上のデータ量は爆発的に増えている。"
+    },
+    {
+      "source": "original",
+      "label": "技術",
+      "en": "Computing power has increased exponentially since the 1970s.",
+      "ja": "1970年代以来、コンピューターの処理能力は加速度的に向上してきた。"
+    },
+    {
+      "source": "original",
+      "label": "倍々",
+      "en": "If something doubles every day, its growth is exponential.",
+      "ja": "毎日2倍になるものの増え方は指数関数的だ。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The risks increase exponentially as you drive faster.",
+      "ja": "速く運転するほど、危険は加速度的に高まる。"
+    }
+  ],
+  "check_points": [
+    "exponential growth を訳せるか",
+    "rapid とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "科学・技術・人口の長文で頻出。rapidly / dramatically との言いかえ、グラフ問題で「急カーブ」の読み取りに出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6125
+    }
+  ]
+}

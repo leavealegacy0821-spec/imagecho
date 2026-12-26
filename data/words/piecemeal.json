@@ -1,0 +1,95 @@
+{
+  "word": "piecemeal",
+  "pos": [
+    "形容詞",
+    "副詞"
+  ],
+  "ipa": "/ˈpiːsmiːl/",
+  "core_image": {
+    "text": "全体の計画なしに、一つずつばらばらに当てはめていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"50\" width=\"120\" height=\"80\"/><rect x=\"40\" y=\"50\" width=\"40\" height=\"40\"/><rect x=\"80\" y=\"90\" width=\"40\" height=\"40\"/><rect x=\"120\" y=\"50\" width=\"40\" height=\"40\"/><rect x=\"190\" y=\"100\" width=\"30\" height=\"30\"/><line x1=\"40\" y1=\"70\" x2=\"60\" y2=\"50\"/><line x1=\"40\" y1=\"90\" x2=\"80\" y2=\"50\"/><line x1=\"60\" y1=\"90\" x2=\"80\" y2=\"70\"/><line x1=\"80\" y1=\"110\" x2=\"100\" y2=\"90\"/><line x1=\"80\" y1=\"130\" x2=\"120\" y2=\"90\"/><line x1=\"100\" y1=\"130\" x2=\"120\" y2=\"110\"/><line x1=\"120\" y1=\"70\" x2=\"140\" y2=\"50\"/><line x1=\"120\" y1=\"90\" x2=\"160\" y2=\"50\"/><line x1=\"140\" y1=\"90\" x2=\"160\" y2=\"70\"/><line x1=\"190\" y1=\"115\" x2=\"205\" y2=\"100\"/><line x1=\"190\" y1=\"130\" x2=\"220\" y2=\"100\"/><line x1=\"205\" y1=\"130\" x2=\"220\" y2=\"115\"/><line x1=\"188\" y1=\"112\" x2=\"166\" y2=\"108\"/><polyline points=\"172.2,113 166,108 173.6,105.5\"/></g><text x=\"100\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一つずつ</text><text x=\"205\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あとから</text></svg>"
+  },
+  "etymology": "piece(一切れ)+ meal(一回分・量)→ 一切れずつ → (全体の計画なしに)少しずつ・断片的に・場当たり的に",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "done or happening a little at a time, often without a clear plan."
+    },
+    {
+      "pos": "副詞",
+      "text": "a little at a time."
+    }
+  ],
+  "cautions": [
+    "良くない意味(場当たり的・ちぐはぐ)を含むことが多い:a piecemeal approach",
+    "副詞でも使う:The work was done piecemeal.(少しずつ行われた)",
+    "incremental=計画的に一段ずつ積み上げる/piecemeal=全体の設計なく、ばらばらに少しずつ",
+    "反対は comprehensive / systematic(包括的・体系的)"
+  ],
+  "patterns": [
+    {
+      "form": "a piecemeal approach",
+      "meaning": "場当たり的なやり方"
+    },
+    {
+      "form": "piecemeal reform",
+      "meaning": "小出しの改革"
+    },
+    {
+      "form": "do A piecemeal",
+      "meaning": "Aを少しずつ行う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "やり方",
+      "en": "A piecemeal approach will not solve the housing problem.",
+      "ja": "場当たり的なやり方では住宅問題は解決しない。"
+    },
+    {
+      "source": "original",
+      "label": "改革",
+      "en": "The government introduced the changes in a piecemeal fashion.",
+      "ja": "政府は変更を小出しに導入した。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The old house was repaired piecemeal over several years.",
+      "ja": "その古い家は何年もかけて少しずつ修理された。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "Information about the accident came out piecemeal.",
+      "ja": "事故の情報は断片的に少しずつ出てきた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "We need a comprehensive plan, not piecemeal solutions.",
+      "ja": "必要なのは場当たり的な解決策ではなく、包括的な計画だ。"
+    },
+    {
+      "source": "original",
+      "label": "学習",
+      "en": "Studying grammar piecemeal makes it hard to see the whole system.",
+      "ja": "文法を断片的に勉強すると、全体の仕組みが見えにくい。"
+    }
+  ],
+  "check_points": [
+    "a piecemeal approach を訳せるか",
+    "incremental とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政策・社会問題の長文で「場当たり的な」の意味で出る。comprehensive との対比で筆者の主張を読ませる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6126
+    }
+  ]
+}

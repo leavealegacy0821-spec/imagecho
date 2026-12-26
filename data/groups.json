@@ -433,7 +433,7 @@
     },
     {
       "title": "使い分け:似ている・一致する",
-      "note": "resemble=見た目・性質が似ている(他動詞) ／ alike=互いに似て(be alike) ／ similar=似ている(to) ／ match=ぴったり合う・対になる ／ correspond=互いに対応する ／ coincide=同時に起こる・一致する ／ analogous=見た目はちがっても組み立て・働きが対応している(to・かたい語)",
+      "note": "resemble=見た目・性質が似ている(他動詞) ／ alike=互いに似て(be alike) ／ similar=似ている(to) ／ match=ぴったり合う・対になる ／ correspond=互いに対応する ／ coincide=同時に起こる・一致する ／ analogous=見た目はちがっても組み立て・働きが対応している(to・かたい語) ／ equivalent=形はちがっても価値・働きが同じ(be equivalent to / the equivalent of) ／ tantamount=(悪いことと)実質それと同じ(be tantamount to のみ)",
       "words": [
         "resemble",
         "alike",
@@ -441,7 +441,9 @@
         "match",
         "correspond",
         "coincide",
-        "analogous"
+        "analogous",
+        "equivalent",
+        "tantamount"
       ]
     },
     {
@@ -3936,13 +3938,17 @@
     },
     {
       "title": "使い分け:急に・少しずつ",
-      "note": "sudden=前ぶれなくいきなり ／ abrupt=途中でぷつりと断ち切れる・ぶっきらぼう ／ instant=間をおかずその一瞬で ／ immediate=すぐの・直接の ／ gradual=階段を一段ずつ少しずつ",
+      "note": "sudden=前ぶれなくいきなり ／ abrupt=途中でぷつりと断ち切れる・ぶっきらぼう ／ instant=間をおかずその一瞬で ／ immediate=すぐの・直接の ／ gradual=階段を一段ずつ少しずつ ／ incremental=階段を一段ずつ、小さく少しずつ増える ／ exponential=増えるほど加速し、最後はぐんと跳ね上がる ／ cumulative=前の分が消えずに積み重なって全体がふくらむ ／ piecemeal=全体の計画なしに一つずつばらばらに(場当たり的)",
       "words": [
         "sudden",
         "abrupt",
         "instant",
         "immediate",
-        "gradual"
+        "gradual",
+        "incremental",
+        "exponential",
+        "cumulative",
+        "piecemeal"
       ]
     },
     {
@@ -5500,6 +5506,15 @@
       ]
     },
     {
+      "title": "使い分け:比例する・見合う",
+      "note": "proportional=片方が増えるともう片方も同じ割合で増える(be proportional to) ／ commensurate=天びんにかけて働きと見返りが見合っている(be commensurate with) ／ disproportionate=つり合うはずの量よりずっと大きく偏っている(be disproportionate to)",
+      "words": [
+        "proportional",
+        "commensurate",
+        "disproportionate"
+      ]
+    },
+    {
       "title": "使い分け:つなぐ・まぜる・分ける",
       "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植) ／ meld=境目が消えるまで自然にとけ合う(味・文化) ／ whisk=泡立て器で空気を入れるようにさっと混ぜる ／ churn=中身全体をぐるぐる激しくかき回す(churn out=次々に量産) ／ cement=固まる接着剤のように関係・地位をがっちり固める",
       "words": [
@@ -6262,7 +6277,7 @@
     },
     {
       "title": "使い分け:残り・なごり",
-      "note": "remnant=大部分が消えたあとに残る一部(the remnants of A) ／ residue=中身が出たあと底にこびりつくかす・残留物 ／ vestige=ほとんど消えたものが残したかすかな足あと・名残 ／ relic=過ぎた時代から今に伝わる物・遺物(a relic of the past) ／ trace=たどれるわずかな跡 ／ remainder=取り去ったあとに残った全体の残りの部分 ／ sediment=液体や川の底にしずんでたまったもの ／ dregs=飲み物の底に残る、捨てるしかないかす ／ fossil=大昔の生き物が石になって残ったもの(fossil fuels=化石燃料) ／ rubble=くずれた建物が残す石・れんがの山(不可算・reduce A to rubble) ／ wreckage=ぶつかってつぶれた乗り物・建物の残がい一式(不可算・wreck は可算)",
+      "note": "remnant=大部分が消えたあとに残る一部(the remnants of A) ／ residue=中身が出たあと底にこびりつくかす・残留物 ／ vestige=ほとんど消えたものが残したかすかな足あと・名残 ／ relic=過ぎた時代から今に伝わる物・遺物(a relic of the past) ／ trace=たどれるわずかな跡 ／ remainder=取り去ったあとに残った全体の残りの部分 ／ sediment=液体や川の底にしずんでたまったもの ／ dregs=飲み物の底に残る、捨てるしかないかす ／ fossil=大昔の生き物が石になって残ったもの(fossil fuels=化石燃料) ／ rubble=くずれた建物が残す石・れんがの山(不可算・reduce A to rubble) ／ wreckage=ぶつかってつぶれた乗り物・建物の残がい一式(不可算・wreck は可算) ／ residual=(形容詞)大部分が去ったあとも底に少し残っている",
       "words": [
         "remnant",
         "residue",
@@ -6274,7 +6289,8 @@
         "dregs",
         "fossil",
         "rubble",
-        "wreckage"
+        "wreckage",
+        "residual"
       ]
     },
     {

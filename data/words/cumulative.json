@@ -1,0 +1,90 @@
+{
+  "word": "cumulative",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈkjuːmjələtɪv/",
+  "core_image": {
+    "text": "前の分の上に一段ずつ積み重なって、全体がふくらむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"120\" width=\"30\" height=\"20\"/><rect x=\"70\" y=\"100\" width=\"30\" height=\"40\"/><line x1=\"70\" y1=\"120\" x2=\"100\" y2=\"120\"/><rect x=\"110\" y=\"80\" width=\"30\" height=\"60\"/><line x1=\"110\" y1=\"120\" x2=\"140\" y2=\"120\"/><line x1=\"110\" y1=\"100\" x2=\"140\" y2=\"100\"/><rect x=\"150\" y=\"60\" width=\"30\" height=\"80\"/><line x1=\"150\" y1=\"120\" x2=\"180\" y2=\"120\"/><line x1=\"150\" y1=\"100\" x2=\"180\" y2=\"100\"/><line x1=\"150\" y1=\"80\" x2=\"180\" y2=\"80\"/><rect x=\"190\" y=\"40\" width=\"30\" height=\"100\"/><line x1=\"190\" y1=\"120\" x2=\"220\" y2=\"120\"/><line x1=\"190\" y1=\"100\" x2=\"220\" y2=\"100\"/><line x1=\"190\" y1=\"80\" x2=\"220\" y2=\"80\"/><line x1=\"190\" y1=\"60\" x2=\"220\" y2=\"60\"/></g><text x=\"70\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">積み重なる</text></svg>"
+  },
+  "etymology": "cumul(積み上げた山)+ -ative(〜の性質の)→ 前のものの上に積み上がっていく → 累積的な・積もり積もった",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "increasing gradually as more of something is added over time."
+    }
+  ],
+  "cautions": [
+    "the cumulative effect of A(Aの積み重なった影響)が最頻出の型",
+    "一つ一つは小さくても、合わせると大きくなる、という文脈で使う",
+    "動詞 accumulate(たまる・ためる)とつながる",
+    "incremental=一段ずつ少しずつ増える(増え方)/cumulative=前の分が消えずに足し合わされる(合計)"
+  ],
+  "patterns": [
+    {
+      "form": "the cumulative effect of A",
+      "meaning": "Aの累積効果"
+    },
+    {
+      "form": "cumulative total",
+      "meaning": "累計"
+    },
+    {
+      "form": "cumulative damage",
+      "meaning": "積もり積もった害"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "効果",
+      "en": "The cumulative effect of small daily habits can be huge.",
+      "ja": "毎日の小さな習慣の積み重ねの効果は大きなものになりうる。"
+    },
+    {
+      "source": "original",
+      "label": "害",
+      "en": "Lack of sleep has a cumulative effect on your health.",
+      "ja": "睡眠不足は積もり積もって健康に影響する。"
+    },
+    {
+      "source": "original",
+      "label": "累計",
+      "en": "The cumulative total of visitors reached one million.",
+      "ja": "来場者の累計は100万人に達した。"
+    },
+    {
+      "source": "original",
+      "label": "成績",
+      "en": "Your final grade is based on your cumulative scores over the year.",
+      "ja": "最終成績は1年間の点数の累計で決まる。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "The cumulative damage to the forest took decades to appear.",
+      "ja": "森への積もり積もった被害が表に出るまでに数十年かかった。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "Cumulatively, these changes made a big difference.",
+      "ja": "合わせてみれば、これらの変化は大きなちがいを生んだ。"
+    }
+  ],
+  "check_points": [
+    "the cumulative effect of A を訳せるか",
+    "incremental とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "健康・環境・経済の長文で「積み重なった」の意味で出る。accumulated との言いかえ、内容一致で効く。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6123
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "residual",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/rɪˈzɪdʒuəl/",
+  "core_image": {
+    "text": "中身が出ていったあとも、底にまだ少し残っている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M75 50 L88 140 L152 140 L165 50\"/><line x1=\"86\" y1=\"124\" x2=\"154\" y2=\"124\"/><line x1=\"95\" y1=\"132\" x2=\"110\" y2=\"132\"/><line x1=\"125\" y1=\"132\" x2=\"145\" y2=\"132\"/><line x1=\"170\" y1=\"70\" x2=\"215\" y2=\"35\"/><polyline points=\"207.1,36.3 215,35 211.8,42.3\"/></g><text x=\"195\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まだ残る</text><text x=\"60\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ほとんど出た</text></svg>"
+  },
+  "etymology": "re(うしろに)+ sid(すわる)→ residue(あとに座ったまま残ったもの)→ (形)残りの・残留する/(名詞)残りかす・残余",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "remaining after most of something has gone or been used."
+    },
+    {
+      "pos": "名詞",
+      "text": "a part or amount that is left over."
+    }
+  ],
+  "cautions": [
+    "名詞の前に置く:residual heat(余熱)/residual effects(後遺的な影響)/residual income",
+    "「大部分がなくなったあとの残り」がポイント。少しだけ残る感じ",
+    "名詞 residue=残りかす・残留物(物)、residual は主に形容詞",
+    "remaining=ただ残っている(量は問わない)/residual=大部分が去ったあとにかすかに残っている"
+  ],
+  "patterns": [
+    {
+      "form": "residual heat",
+      "meaning": "余熱"
+    },
+    {
+      "form": "residual effects",
+      "meaning": "あとに残る影響"
+    },
+    {
+      "form": "residual risk",
+      "meaning": "残存リスク"
+    },
+    {
+      "form": "residual value",
+      "meaning": "残存価値"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "余熱",
+      "en": "Turn off the oven a few minutes early and let the residual heat finish the cooking.",
+      "ja": "オーブンを数分早く切り、余熱で仕上げなさい。"
+    },
+    {
+      "source": "original",
+      "label": "影響",
+      "en": "Some patients suffer residual effects long after the illness.",
+      "ja": "病気が治ったずっと後まで影響が残る患者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "There was still some residual anger between the two brothers.",
+      "ja": "兄弟の間にはまだ怒りが少しくすぶっていた。"
+    },
+    {
+      "source": "original",
+      "label": "農薬",
+      "en": "The vegetables were tested for residual chemicals.",
+      "ja": "野菜は残留農薬の検査を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "リスク",
+      "en": "Even after the repairs, a residual risk remains.",
+      "ja": "修理の後でも、いくらかの危険は残る。"
+    },
+    {
+      "source": "original",
+      "label": "価値",
+      "en": "The residual value of the car after five years is low.",
+      "ja": "5年後のその車の残存価値は低い。"
+    }
+  ],
+  "check_points": [
+    "residual heat を訳せるか",
+    "residue とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・医療・環境の長文で出る。remaining / leftover との言いかえ、residue との品詞のちがいが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6127
+    }
+  ]
+}

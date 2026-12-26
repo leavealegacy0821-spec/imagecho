@@ -1,0 +1,94 @@
+{
+  "word": "proportional",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/prəˈpɔːrʃənl/",
+  "core_image": {
+    "text": "片方が増えると、もう片方も同じ割合で増える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"140\" x2=\"220\" y2=\"140\"/><line x1=\"30\" y1=\"140\" x2=\"30\" y2=\"20\"/><line x1=\"30\" y1=\"140\" x2=\"210\" y2=\"30\"/><line x1=\"90\" y1=\"140\" x2=\"90\" y2=\"103\"/><line x1=\"30\" y1=\"103\" x2=\"90\" y2=\"103\"/><line x1=\"150\" y1=\"140\" x2=\"150\" y2=\"67\"/><line x1=\"30\" y1=\"67\" x2=\"150\" y2=\"67\"/><circle cx=\"90\" cy=\"103\" r=\"3\"/><circle cx=\"150\" cy=\"67\" r=\"3\"/></g><text x=\"85\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">同じ割合で</text><text x=\"185\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふえる</text></svg>"
+  },
+  "etymology": "pro(〜に応じて)+ portion(分け前)→ 分け前が全体に応じて決まる → (数量が)比例した/(大きさ・程度が)つり合った",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "corresponding in size, amount or degree to something else."
+    }
+  ],
+  "cautions": [
+    "be proportional to A(Aに比例する)の型で to を使う。directly / inversely proportional=正比例/反比例",
+    "proportionate とほぼ同じだが、数量・計算の比例は proportional、「(罰・対応が)ほどよくつり合った」は proportionate が多い",
+    "反対は disproportionate(不釣り合いなほど大きい)。名詞 proportion=割合・つり合い",
+    "commensurate=(報酬などが)働きに見合った/proportional=数量が同じ割合で連動する"
+  ],
+  "patterns": [
+    {
+      "form": "be proportional to A",
+      "meaning": "Aに比例する"
+    },
+    {
+      "form": "directly proportional",
+      "meaning": "正比例の"
+    },
+    {
+      "form": "inversely proportional",
+      "meaning": "反比例の"
+    },
+    {
+      "form": "proportional representation",
+      "meaning": "比例代表制"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "比例",
+      "en": "The cost of the trip is proportional to the distance traveled.",
+      "ja": "旅行の費用は移動距離に比例する。"
+    },
+    {
+      "source": "original",
+      "label": "正比例",
+      "en": "In this experiment, the force is directly proportional to the weight.",
+      "ja": "この実験では、力は重さに正比例する。"
+    },
+    {
+      "source": "original",
+      "label": "反比例",
+      "en": "The time it takes is inversely proportional to the speed.",
+      "ja": "かかる時間は速さに反比例する。"
+    },
+    {
+      "source": "original",
+      "label": "つり合い",
+      "en": "Your reward will be proportional to the effort you put in.",
+      "ja": "報酬はかけた努力に応じたものになる。"
+    },
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "Many countries use a system of proportional representation.",
+      "ja": "多くの国が比例代表制を採用している。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "Prices rose, and wages increased proportionally.",
+      "ja": "物価が上がり、それに応じて賃金も上がった。"
+    }
+  ],
+  "check_points": [
+    "be proportional to A を「Aに比例する」と訳せるか",
+    "directly / inversely proportional の区別ができるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "説明文・グラフ問題で「〜に比例する」として出る。in proportion to A との言いかえが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6118
+    }
+  ]
+}
