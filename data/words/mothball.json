@@ -1,0 +1,94 @@
+{
+  "word": "mothball",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈmɔːθbɔːl/",
+  "core_image": {
+    "text": "防虫剤と一緒に、しばらく使わずにしまい込む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"80\" width=\"100\" height=\"60\"/><polyline points=\"70,80 90,55 190,55 170,80\"/><circle cx=\"95\" cy=\"120\" r=\"4\"/><circle cx=\"120\" cy=\"126\" r=\"4\"/><circle cx=\"145\" cy=\"118\" r=\"4\"/><line x1=\"40\" y1=\"30\" x2=\"95\" y2=\"72\"/><polyline points=\"91.7,64.7 95,72 87.1,70.8\"/></g><text x=\"120\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しまっておく</text><text x=\"200\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">いつか再開</text></svg>"
+  },
+  "etymology": "moth(衣類を食う蛾)+ ball(玉)→ 防虫剤の玉 → 服を防虫剤と一緒に箱にしまう → (動詞)計画・工場・船などを使わずに保管しておく・凍結する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stop using or working on something such as a plan or a factory, but keep it so that it can be used later."
+    },
+    {
+      "pos": "名詞",
+      "text": "a small ball of a strong-smelling chemical used to keep insects away from clothes."
+    }
+  ],
+  "cautions": [
+    "他動詞。受動態 be mothballed(使われずにしまわれる・凍結される)が多い",
+    "計画・工場・発電所・軍艦など大きなものに使う",
+    "shelve=棚にのせて計画を保留にする/mothball=いつでも再開できるよう保存したまま止めておく(cancel のように捨てない)"
+  ],
+  "patterns": [
+    {
+      "form": "mothball a plan / project",
+      "meaning": "計画を凍結する"
+    },
+    {
+      "form": "be mothballed",
+      "meaning": "凍結される・使われずに保管される"
+    },
+    {
+      "form": "in mothballs",
+      "meaning": "しまい込まれて・保管中で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The plan to build a new airport was mothballed because of the recession.",
+      "ja": "新空港の建設計画は不況のため凍結された。"
+    },
+    {
+      "source": "original",
+      "label": "工場",
+      "en": "The company mothballed two of its factories but did not sell them.",
+      "ja": "会社は工場を2つ休止させたが、売りはしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "軍艦",
+      "en": "The old warships were mothballed in case they were needed again.",
+      "ja": "古い軍艦は、また必要になったときのために保管された。"
+    },
+    {
+      "source": "original",
+      "label": "in mothballs",
+      "en": "The project has been in mothballs for five years.",
+      "ja": "その計画は5年間しまい込まれたままだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "My grandmother's coat smelled of mothballs.",
+      "ja": "祖母のコートは防虫剤のにおいがした。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "They mothballed the power plant instead of tearing it down.",
+      "ja": "彼らは発電所を取り壊さず、使わないまま保存した。"
+    }
+  ],
+  "check_points": [
+    "be mothballed を訳せるか",
+    "mothball と cancel のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・政治の長文で「凍結する・休止する」の意味推測で出る。shelve / put on hold との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6103
+    }
+  ]
+}

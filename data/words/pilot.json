@@ -1,0 +1,104 @@
+{
+  "word": "pilot",
+  "pos": [
+    "名詞",
+    "動詞",
+    "形容詞"
+  ],
+  "ipa": "/ˈpaɪlət/",
+  "core_image": {
+    "text": "本番の前に、先に立って道を試し導く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"130\" x2=\"225\" y2=\"130\"/><polygon points=\"150,118 185,118 178,130 157,130\"/><line x1=\"167\" y1=\"118\" x2=\"167\" y2=\"106\"/><polygon points=\"20,105 95,105 85,130 30,130\"/><rect x=\"40\" y=\"90\" width=\"30\" height=\"15\"/><line x1=\"100\" y1=\"112\" x2=\"145\" y2=\"120\" stroke-dasharray=\"5 5\"/><polyline points=\"138.8,115 145,120 137.4,122.5\"/></g><text x=\"170\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まず試しに</text><text x=\"55\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本番</text></svg>"
+  },
+  "etymology": "フランス語 pilote(水先案内人)→ 大きな船の前に立ち、安全な道を導く人 → 操縦士 →(形容詞)本番の前に先に試す、試験的な →(動詞)試験的に行う・操縦する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who flies an aircraft, or who guides ships into a harbor."
+    },
+    {
+      "pos": "形容詞",
+      "text": "done on a small scale to test something before it is introduced more widely."
+    },
+    {
+      "pos": "動詞",
+      "text": "to test a new idea or plan with a small group before using it widely; to fly an aircraft."
+    }
+  ],
+  "cautions": [
+    "形容詞的に pilot project / scheme / study(試験的な計画・予備調査)と使うのが入試の頻出",
+    "動詞 pilot A=Aを試験的に導入する(他動詞)。「操縦する」だけで覚えると誤訳する",
+    "trial=実際にやってみて確かめること全般/pilot=本格導入の前に小規模で先に試すこと",
+    "名詞の元の意味「水先案内人」から、autopilot(自動操縦:on autopilot=何も考えずに)も"
+  ],
+  "patterns": [
+    {
+      "form": "a pilot project / scheme",
+      "meaning": "試験的な計画"
+    },
+    {
+      "form": "a pilot study",
+      "meaning": "予備調査"
+    },
+    {
+      "form": "pilot A",
+      "meaning": "Aを試験的に導入する"
+    },
+    {
+      "form": "on autopilot",
+      "meaning": "自動操縦で・無意識に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The city started a pilot project to let people rent bicycles.",
+      "ja": "市は自転車を貸し出す試験的な計画を始めた。"
+    },
+    {
+      "source": "original",
+      "label": "予備調査",
+      "en": "A pilot study was carried out with 50 students before the main survey.",
+      "ja": "本調査の前に50人の生徒で予備調査が行われた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Several schools are piloting a four-day week.",
+      "ja": "いくつかの学校が週4日制を試験的に導入している。"
+    },
+    {
+      "source": "original",
+      "label": "操縦",
+      "en": "The plane was piloted by an experienced captain.",
+      "ja": "その飛行機はベテランの機長が操縦していた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The ship waited for the pilot to guide it into the harbor.",
+      "ja": "船は港へ導いてくれる水先案内人を待った。"
+    },
+    {
+      "source": "original",
+      "label": "autopilot",
+      "en": "I was so tired that I walked home on autopilot.",
+      "ja": "とても疲れていて、何も考えずに家まで歩いた。"
+    }
+  ],
+  "check_points": [
+    "a pilot project を「試験的な計画」と訳せるか",
+    "pilot が動詞で「試験的に導入する」になることを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で pilot program / pilot study の意味推測が出る。trial / experimental との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6102
+    }
+  ]
+}

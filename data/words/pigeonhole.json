@@ -1,0 +1,95 @@
+{
+  "word": "pigeonhole",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈpɪdʒənhoʊl/",
+  "core_image": {
+    "text": "仕切り棚の1つの穴に押し込んで、それだけの人と決めつける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"30\" width=\"120\" height=\"105\"/><line x1=\"100\" y1=\"30\" x2=\"100\" y2=\"135\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"135\"/><line x1=\"60\" y1=\"65\" x2=\"180\" y2=\"65\"/><line x1=\"60\" y1=\"100\" x2=\"180\" y2=\"100\"/><circle cx=\"160\" cy=\"80\" r=\"6\"/><line x1=\"160\" y1=\"86\" x2=\"160\" y2=\"98\"/><line x1=\"215\" y1=\"82\" x2=\"172\" y2=\"82\"/><polyline points=\"179,85.8 172,82 179,78.2\"/></g><text x=\"30\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">型に</text><text x=\"205\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">決めつけ</text></svg>"
+  },
+  "etymology": "pigeon(ハト)+ hole(穴)→ ハト小屋の巣穴のように並んだ仕切り棚 → 書類を穴ごとに分けて入れる → (動詞)人を1つの型に分類して決めつける・(書類を棚に入れたまま)放っておく",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put someone into a particular group or category, often unfairly; to put a plan aside and ignore it."
+    },
+    {
+      "pos": "名詞",
+      "text": "one of a set of small open boxes on a wall used for putting letters or messages in."
+    }
+  ],
+  "cautions": [
+    "他動詞。pigeonhole A as B(AをBだと決めつける)の型。受動態 be pigeonholed as B が多い",
+    "悪い意味(不当に、狭い型に押し込む)で使うことが多い",
+    "label=言葉のレッテルを貼る/pigeonhole=1つの仕切りに押し込んで、ほかの面を見ない",
+    "「計画を放っておく(shelve)」の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "pigeonhole A as B",
+      "meaning": "AをBだと決めつける"
+    },
+    {
+      "form": "be pigeonholed as B",
+      "meaning": "Bだと決めつけられる"
+    },
+    {
+      "form": "refuse to be pigeonholed",
+      "meaning": "型にはめられるのを拒む"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "決めつけ",
+      "en": "People tend to pigeonhole others by their blood type.",
+      "ja": "人は血液型で他人を決めつけがちだ。"
+    },
+    {
+      "source": "original",
+      "label": "受動態",
+      "en": "The actor was pigeonholed as a comedian and could not get serious roles.",
+      "ja": "その俳優はお笑い役者と決めつけられ、まじめな役をもらえなかった。"
+    },
+    {
+      "source": "original",
+      "label": "拒む",
+      "en": "She is a singer, writer, and painter who refuses to be pigeonholed.",
+      "ja": "彼女は歌手・作家・画家で、型にはめられることを拒んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "放置",
+      "en": "The proposal was pigeonholed and never discussed again.",
+      "ja": "その提案は棚上げされ、二度と話し合われなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The teacher left a note in each student's pigeonhole.",
+      "ja": "先生は生徒一人ひとりの仕切り棚にメモを入れた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Don't pigeonhole yourself as \"not a math person\" so early.",
+      "ja": "そんなに早く自分を「数学向きではない人」と決めつけないで。"
+    }
+  ],
+  "check_points": [
+    "be pigeonholed as B を訳せるか",
+    "pigeonhole と label のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文化・心理の長文で「決めつける・型にはめる」の意味推測で出る。categorize / stereotype との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6107
+    }
+  ]
+}

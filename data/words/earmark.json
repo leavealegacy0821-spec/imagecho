@@ -1,0 +1,99 @@
+{
+  "word": "earmark",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈɪrmɑːrk/",
+  "core_image": {
+    "text": "耳に印をつけて、「これはこの用途」と取っておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"60\" width=\"50\" height=\"40\"/><rect x=\"95\" y=\"60\" width=\"50\" height=\"40\"/><rect x=\"160\" y=\"60\" width=\"50\" height=\"40\"/><polyline points=\"160,72 172,60\"/><line x1=\"185\" y1=\"100\" x2=\"185\" y2=\"130\"/><line x1=\"160\" y1=\"130\" x2=\"210\" y2=\"130\"/></g><text x=\"185\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この用途に</text><text x=\"85\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">印をつけて取っておく</text></svg>"
+  },
+  "etymology": "ear(耳)+ mark(印)→ 家畜の耳につける持ち主の印 → (動詞)お金・物に「この目的用」と印をつけてとっておく →(名詞)特徴・しるし",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to decide that something, especially money, will be used for a particular purpose."
+    },
+    {
+      "pos": "名詞",
+      "text": "a feature that shows what something is or is like."
+    }
+  ],
+  "cautions": [
+    "他動詞。earmark A for B / earmark A to do(AをBのために・〜するために取っておく)の型",
+    "受動態 be earmarked for A(Aに充てられる)が最頻出",
+    "allocate=全体を分けてそれぞれに割り当てる/earmark=先に印をつけて特定の用途に確保しておく",
+    "名詞 have all the earmarks of A=Aの特徴をすべて備えている"
+  ],
+  "patterns": [
+    {
+      "form": "earmark A for B",
+      "meaning": "AをBのために取っておく"
+    },
+    {
+      "form": "be earmarked for A",
+      "meaning": "Aに充てられる"
+    },
+    {
+      "form": "be earmarked to do",
+      "meaning": "〜するのに充てられる"
+    },
+    {
+      "form": "have all the earmarks of A",
+      "meaning": "Aの特徴をすべて備えている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予算",
+      "en": "The government earmarked $10 million for disaster relief.",
+      "ja": "政府は災害救援に1千万ドルを充てた。"
+    },
+    {
+      "source": "original",
+      "label": "受動態",
+      "en": "This money is earmarked for building a new library.",
+      "ja": "このお金は新しい図書館の建設に充てられる。"
+    },
+    {
+      "source": "original",
+      "label": "to do",
+      "en": "Part of the land has been earmarked to become a park.",
+      "ja": "土地の一部は公園にすることが決まっている。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "She was earmarked as the next captain of the team.",
+      "ja": "彼女はチームの次のキャプテンに目されていた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The attack had all the earmarks of a professional job.",
+      "ja": "その襲撃はプロの仕業の特徴をすべて備えていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The city allocated its budget, earmarking a large part for education.",
+      "ja": "市は予算を割り振り、大部分を教育用に確保した。"
+    }
+  ],
+  "check_points": [
+    "be earmarked for A を訳せるか",
+    "earmark と allocate のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・政治の長文で予算の話に出る。set aside / allocate / reserve との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6106
+    }
+  ]
+}

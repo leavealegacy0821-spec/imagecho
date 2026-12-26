@@ -1,0 +1,99 @@
+{
+  "word": "sideline",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈsaɪdlaɪn/",
+  "core_image": {
+    "text": "コートの線の外へ出して、脇で見ているだけにさせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"70\" y1=\"140\" x2=\"70\" y2=\"40\"/><line x1=\"70\" y1=\"40\" x2=\"225\" y2=\"40\"/><circle cx=\"150\" cy=\"52\" r=\"10\"/><line x1=\"150\" y1=\"62\" x2=\"150\" y2=\"106\"/><line x1=\"150\" y1=\"106\" x2=\"140\" y2=\"140\"/><line x1=\"150\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"150\" y1=\"80\" x2=\"135\" y2=\"100\"/><line x1=\"150\" y1=\"80\" x2=\"165\" y2=\"100\"/><circle cx=\"35\" cy=\"52\" r=\"10\"/><line x1=\"35\" y1=\"62\" x2=\"35\" y2=\"106\"/><line x1=\"35\" y1=\"106\" x2=\"25\" y2=\"140\"/><line x1=\"35\" y1=\"106\" x2=\"45\" y2=\"140\"/><line x1=\"35\" y1=\"80\" x2=\"25\" y2=\"105\"/><line x1=\"35\" y1=\"80\" x2=\"45\" y2=\"105\"/><line x1=\"120\" y1=\"25\" x2=\"50\" y2=\"25\" stroke-dasharray=\"5 5\"/><polyline points=\"57,28.8 50,25 57,21.2\"/></g><text x=\"160\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中心</text><text x=\"35\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外で見る</text></svg>"
+  },
+  "etymology": "side(横・脇)+ line(線)→ 競技場の外側の線 → 線の外は控えや観客の場所 → (動詞)試合・中心的な役割から外す・脇へ追いやる →(名詞)本業の脇の副業",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to prevent someone from playing in a team or taking part in an activity; to make someone or something less important."
+    },
+    {
+      "pos": "名詞",
+      "text": "a line along the side of a sports field; an activity done in addition to your main job."
+    }
+  ],
+  "cautions": [
+    "受動態 be sidelined (by injury / with an injury)(けがで欠場する)が最頻出の型",
+    "人だけでなく、意見・問題を「脇へ追いやる・軽視する」にも使う",
+    "oust=今の地位から追い出す/sideline=追い出しはせず、中心から外して脇で控えさせる",
+    "名詞 on the sidelines=傍観して、 a sideline=副業"
+  ],
+  "patterns": [
+    {
+      "form": "be sidelined by / with an injury",
+      "meaning": "けがで欠場する"
+    },
+    {
+      "form": "sideline A",
+      "meaning": "Aを中心から外す・軽視する"
+    },
+    {
+      "form": "on the sidelines",
+      "meaning": "傍観して"
+    },
+    {
+      "form": "as a sideline",
+      "meaning": "副業として"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "けが",
+      "en": "Our best player was sidelined for a month with a knee injury.",
+      "ja": "いちばんうまい選手がひざのけがで1か月欠場した。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "The manager felt he had been sidelined after the merger.",
+      "ja": "その部長は、合併のあと自分は脇へ追いやられたと感じた。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "Environmental issues were sidelined during the election campaign.",
+      "ja": "選挙戦のあいだ、環境問題は後回しにされた。"
+    },
+    {
+      "source": "original",
+      "label": "傍観",
+      "en": "Many countries stayed on the sidelines during the conflict.",
+      "ja": "その紛争のあいだ、多くの国は傍観していた。"
+    },
+    {
+      "source": "original",
+      "label": "副業",
+      "en": "He teaches English as a sideline.",
+      "ja": "彼は副業として英語を教えている。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "She was not fired, but she was sidelined from important decisions.",
+      "ja": "彼女は首にはならなかったが、重要な決定からは外された。"
+    }
+  ],
+  "check_points": [
+    "be sidelined with an injury を訳せるか",
+    "on the sidelines の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツ・政治の長文で出る。exclude / marginalize との言いかえ、on the sidelines の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6104
+    }
+  ]
+}

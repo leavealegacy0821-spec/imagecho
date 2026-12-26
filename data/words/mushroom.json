@@ -1,0 +1,99 @@
+{
+  "word": "mushroom",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈmʌʃruːm/",
+  "core_image": {
+    "text": "雨あがりのキノコのように、一気にあちこち生える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"40\" y1=\"140\" x2=\"40\" y2=\"128\"/><path d=\"M30 128 Q40 112 50 128 Z\"/><line x1=\"95\" y1=\"140\" x2=\"95\" y2=\"126\"/><path d=\"M83 126 Q95 108 107 126 Z\"/><line x1=\"125\" y1=\"140\" x2=\"125\" y2=\"130\"/><path d=\"M116 130 Q125 116 134 130 Z\"/><line x1=\"170\" y1=\"140\" x2=\"170\" y2=\"124\"/><path d=\"M156 124 Q170 104 184 124 Z\"/><line x1=\"200\" y1=\"140\" x2=\"200\" y2=\"128\"/><path d=\"M190 128 Q200 112 210 128 Z\"/><line x1=\"148\" y1=\"140\" x2=\"148\" y2=\"132\"/><path d=\"M141 132 Q148 121 155 132 Z\"/><line x1=\"40\" y1=\"85\" x2=\"200\" y2=\"85\"/><polyline points=\"193,81.2 200,85 193,88.8\"/></g><text x=\"120\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">短い間に一気に増える</text><text x=\"40\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つ</text></svg>"
+  },
+  "etymology": "mushroom(キノコ)→ 雨のあと一晩でにょきにょき生える → (動詞)短い期間に数・規模が急に増える・広がる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to grow or increase very quickly in number or size."
+    },
+    {
+      "pos": "名詞",
+      "text": "a fungus with a round top and a short stem, some kinds of which can be eaten."
+    }
+  ],
+  "cautions": [
+    "自動詞。「〜を増やす」の意味で目的語は取らない(Shops have mushroomed. ○)",
+    "現在完了・進行形で「〜が急増している」とよく言う。mushroom into A=急に広がってAになる",
+    "proliferate=数がどんどん増殖する(硬い語)/mushroom=キノコのように短期間にあちこち出てくる(くだけた語)",
+    "名詞 mushroom cloud=(原爆の)きのこ雲"
+  ],
+  "patterns": [
+    {
+      "form": "A have mushroomed",
+      "meaning": "Aが急増した"
+    },
+    {
+      "form": "mushroom into A",
+      "meaning": "急に広がってAになる"
+    },
+    {
+      "form": "mushroom from A to B",
+      "meaning": "AからBへ急増する"
+    },
+    {
+      "form": "a mushroom cloud",
+      "meaning": "きのこ雲"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "急増",
+      "en": "Convenience stores have mushroomed all over the city.",
+      "ja": "コンビニが町じゅうに急に増えた。"
+    },
+    {
+      "source": "original",
+      "label": "数字",
+      "en": "The town's population mushroomed from 5,000 to 50,000 in ten years.",
+      "ja": "その町の人口は10年で5千から5万へ急増した。"
+    },
+    {
+      "source": "original",
+      "label": "into",
+      "en": "The small protest mushroomed into a nationwide movement.",
+      "ja": "小さな抗議が急に広がって全国的な運動になった。"
+    },
+    {
+      "source": "original",
+      "label": "進行形",
+      "en": "Online courses are mushrooming as more people study from home.",
+      "ja": "家で学ぶ人が増え、オンライン講座が急増している。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A huge mushroom cloud rose over the city.",
+      "ja": "巨大なきのこ雲が町の上にわき上がった。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Cafés mushroomed near the station after the new university opened.",
+      "ja": "新しい大学ができると、駅の近くにカフェがにょきにょき増えた。"
+    }
+  ],
+  "check_points": [
+    "Shops have mushroomed. を「急増した」と訳せるか",
+    "mushroom が自動詞であることを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「急増する」の意味推測として出る。increase rapidly / proliferate との言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6098
+    }
+  ]
+}
