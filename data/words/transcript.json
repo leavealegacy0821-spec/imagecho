@@ -1,0 +1,94 @@
+{
+  "word": "transcript",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtrænskrɪpt/",
+  "core_image": {
+    "text": "話されたことばを、そっくり文字に写し取ったもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><path d=\"M75 55 Q85 60 75 65\"/><path d=\"M82 50 Q95 60 82 70\"/><line x1=\"95\" y1=\"60\" x2=\"140\" y2=\"60\"/><polyline points=\"133,56.2 140,60 133,63.8\"/><rect x=\"150\" y=\"40\" width=\"70\" height=\"90\"/><line x1=\"160\" y1=\"55\" x2=\"210\" y2=\"55\"/><line x1=\"160\" y1=\"70\" x2=\"210\" y2=\"70\"/><line x1=\"160\" y1=\"85\" x2=\"210\" y2=\"85\"/><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"100\"/></g><text x=\"115\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">話</text><text x=\"185\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">記録</text></svg>"
+  },
+  "etymology": "trans(向こうへ・移して)+ script(書かれたもの)→ 別の形に写して書いたもの → ①(話・録音・会議の)書き起こし・記録 ②(米)成績証明書",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a written or printed copy of words that were spoken; (American English) an official record of a student's courses and grades."
+    }
+  ],
+  "cautions": [
+    "a transcript of A=Aの書き起こし(インタビュー・裁判・放送)",
+    "動詞 transcribe(書き写す・書き起こす)とセット",
+    "アメリカでは「成績証明書」の意味もある(留学の話題で出る)",
+    "manuscript=手で書いた原稿/transcript=話されたものを文字に写した記録"
+  ],
+  "patterns": [
+    {
+      "form": "a transcript of A",
+      "meaning": "Aの書き起こし・記録"
+    },
+    {
+      "form": "a full transcript",
+      "meaning": "全文の記録"
+    },
+    {
+      "form": "an academic transcript",
+      "meaning": "成績証明書"
+    },
+    {
+      "form": "transcribe A",
+      "meaning": "Aを書き起こす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "インタビュー",
+      "en": "A full transcript of the interview is available online.",
+      "ja": "インタビューの全文の書き起こしはネットで読める。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The lawyer read from the transcript of the trial.",
+      "ja": "弁護士は裁判の記録を読み上げた。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "Please check the transcript of yesterday's meeting.",
+      "ja": "昨日の会議の記録を確認してください。"
+    },
+    {
+      "source": "original",
+      "label": "成績",
+      "en": "The university asked me to send my high school transcript.",
+      "ja": "大学から高校の成績証明書を送るよう求められた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "It took hours to transcribe the recording into a transcript.",
+      "ja": "その録音を書き起こして記録にするのに何時間もかかった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The transcript showed that he never said those words.",
+      "ja": "記録を見ると、彼がその言葉を一度も言っていないことがわかった。"
+    }
+  ],
+  "check_points": [
+    "transcript の2つの意味(書き起こし・成績証明書)を言えるか",
+    "transcript と manuscript のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "会話・留学の話題で「成績証明書」、ニュースで「書き起こし」として出る。transcribe とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6027
+    }
+  ]
+}

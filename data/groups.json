@@ -4132,12 +4132,13 @@
     },
     {
       "title": "使い分け:なまり・方言",
-      "note": "accent=発音・抑揚に出る音のくせ ／ dialect=語や文法までちがう土地のことば ／ jargon=職業・専門の仲間内だけで通じる、外にはわかりにくい用語 ／ slang=友達どうしのくだけた崩しことば(正式な場では使わない)",
+      "note": "accent=発音・抑揚に出る音のくせ ／ dialect=語や文法までちがう土地のことば ／ jargon=職業・専門の仲間内だけで通じる、外にはわかりにくい用語 ／ slang=友達どうしのくだけた崩しことば(正式な場では使わない) ／ vernacular=公用語・学問語に対して、土地の人が家でふだん使う日常語",
       "words": [
         "accent",
         "dialect",
         "jargon",
-        "slang"
+        "slang",
+        "vernacular"
       ]
     },
     {
@@ -8683,7 +8684,7 @@
     },
     {
       "title": "使い分け:お話・たとえ(物語と言いかた)",
-      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ ／ overtone=表の音の上にかすかに響く、わりと聞きとれる含み(political overtones) ／ undertone=表の言葉の下をひそかに流れる気分(an undertone of anger/in an undertone=小声で) ／ narrative=出来事を順につないだひと続きの話・その語り方",
+      "note": "anecdote=本当にあった短い一場面の話(anecdotal=体験談だけの) ／ fable=動物がしゃべって最後に教訓が残る作り話 ／ parable=身近な人間の話をそばに並べて教えを示すたとえ話 ／ allegory=表の物語の下に別の意味がまるごと隠れた寓意物語 ／ legend=昔から語りつがれ、事実と作り話がまざった言い伝え(実在の人物・場所) ／ myth=神々の話/みんなが信じてきたが本当とはかぎらない俗説 ／ metaphor=AをBと言い切って意味を運ぶ隠喩(like/as なし) ／ irony=言葉や成り行きが期待と逆を向く(皮肉) ／ connotation=言葉にいっしょにくっついてくる気分・印象(⇔denotation) ／ paradox=常識に反して矛盾して見えるのに、実は本当(逆説)。irony=予想と逆になる皮肉 ／ folklore=ふつうの人々が口づてに伝えてきた昔話・風習の全体(数えられない) ／ epic=英雄の長い冒険と戦いを語る壮大な物語(形容詞:壮大な) ／ rumor=出どころのわからない話が人から人へ広がる(It is rumored that) ／ hearsay=自分で見ず人から聞いただけの話(証拠にならない) ／ sarcasm=ほめるふりで相手を刺す皮肉 ／ pun=1つの音に2つの意味を重ねるしゃれ ／ overtone=表の音の上にかすかに響く、わりと聞きとれる含み(political overtones) ／ undertone=表の言葉の下をひそかに流れる気分(an undertone of anger/in an undertone=小声で) ／ narrative=出来事を順につないだひと続きの話・その語り方 ／ rhetoric=ことばを飾り立てて人を動かそうとする話しぶり(口先だけの意味も。eloquence は本当に心を動かす) ／ euphemism=言いにくい事実をやわらかい言葉でくるむ婉曲表現(pass away=die) ／ simile=like/as でAとBを横に並べてくらべる直喩(metaphor は言い切る) ／ oxymoron=反対の2語をわざとくっつけた語句(deafening silence。paradox は考え全体) ／ saga=何代・何年も続く長い物語/長々と続く騒動(epic は英雄の壮大な冒険)",
       "words": [
         "anecdote",
         "fable",
@@ -8703,7 +8704,12 @@
         "pun",
         "overtone",
         "undertone",
-        "narrative"
+        "narrative",
+        "rhetoric",
+        "euphemism",
+        "simile",
+        "oxymoron",
+        "saga"
       ]
     },
     {
@@ -9023,6 +9029,16 @@
         "input",
         "output",
         "overview"
+      ]
+    },
+    {
+      "title": "使い分け:文章の一部・原稿・記録",
+      "note": "excerpt=長い作品から1切れ切り取って別に見せる抜粋(an excerpt from A) ／ passage=文章の中を通り抜けるひと続きの部分・一節(長文問題の本文) ／ manuscript=手で書かれた、本になる前の原稿・写本 ／ transcript=話されたことばをそっくり文字に写した書き起こし(米:成績証明書)",
+      "words": [
+        "excerpt",
+        "passage",
+        "manuscript",
+        "transcript"
       ]
     },
     {

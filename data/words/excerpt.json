@@ -1,0 +1,95 @@
+{
+  "word": "excerpt",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈeksɜːrpt/",
+  "core_image": {
+    "text": "長い作品から、ひと切れだけ切り取って見せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"30\" width=\"80\" height=\"105\"/><line x1=\"40\" y1=\"45\" x2=\"100\" y2=\"45\"/><line x1=\"40\" y1=\"60\" x2=\"100\" y2=\"60\"/><line x1=\"40\" y1=\"75\" x2=\"100\" y2=\"75\"/><line x1=\"40\" y1=\"90\" x2=\"100\" y2=\"90\"/><line x1=\"40\" y1=\"105\" x2=\"100\" y2=\"105\"/><rect x=\"36\" y=\"68\" width=\"70\" height=\"28\"/><line x1=\"115\" y1=\"82\" x2=\"155\" y2=\"82\"/><polyline points=\"148,78.2 155,82 148,85.8\"/><rect x=\"160\" y=\"68\" width=\"70\" height=\"28\"/><line x1=\"166\" y1=\"75\" x2=\"224\" y2=\"75\"/><line x1=\"166\" y1=\"89\" x2=\"224\" y2=\"89\"/></g><text x=\"70\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">作品全体</text><text x=\"195\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">抜粋</text></svg>"
+  },
+  "etymology": "ラテン語 ex(外へ)+ carpere(摘む)→ 摘み取ったもの → (本・映画・演説などの)抜粋・引用部分/抜粋する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a short piece taken from a book, film, piece of music or speech."
+    },
+    {
+      "pos": "動詞",
+      "text": "to take a short piece from a longer work in order to publish or use it."
+    }
+  ],
+  "cautions": [
+    "an excerpt from A=Aからの抜粋(from を使う)",
+    "passage=文章の中の一続きの部分(長文問題の本文)/excerpt=全体から抜き出して別に示した部分",
+    "extract も名詞で「抜粋」の意味があるが、excerpt のほうが本・映画・演説の引用に多い",
+    "名詞は ÉXcerpt(前にアクセント)"
+  ],
+  "patterns": [
+    {
+      "form": "an excerpt from A",
+      "meaning": "Aからの抜粋"
+    },
+    {
+      "form": "read an excerpt",
+      "meaning": "抜粋を読む"
+    },
+    {
+      "form": "be excerpted from A",
+      "meaning": "Aから抜粋されている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "本",
+      "en": "The following is an excerpt from her autobiography.",
+      "ja": "次は彼女の自伝からの抜粋である。"
+    },
+    {
+      "source": "original",
+      "label": "演説",
+      "en": "The news showed a short excerpt from the president's speech.",
+      "ja": "ニュースは大統領の演説の短い抜粋を流した。"
+    },
+    {
+      "source": "original",
+      "label": "授業",
+      "en": "We read an excerpt from a Japanese novel in English class.",
+      "ja": "英語の授業で日本の小説の抜粋を読んだ。"
+    },
+    {
+      "source": "original",
+      "label": "映画",
+      "en": "The museum played excerpts from old silent films.",
+      "ja": "博物館は昔の無声映画の抜粋を上映した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "This article was excerpted from a longer report.",
+      "ja": "この記事は、より長い報告書から抜粋されたものだ。"
+    },
+    {
+      "source": "original",
+      "label": "試験",
+      "en": "Each question is based on an excerpt from a famous essay.",
+      "ja": "各問題は有名な随筆の抜粋をもとにしている。"
+    }
+  ],
+  "check_points": [
+    "an excerpt ___ A の前置詞(from)を言えるか",
+    "excerpt と passage のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の出典表示「an excerpt from …」でよく目にする。設問文で意味を知っておきたい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6024
+    }
+  ]
+}

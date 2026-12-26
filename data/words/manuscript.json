@@ -1,0 +1,89 @@
+{
+  "word": "manuscript",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmænjuskrɪpt/",
+  "core_image": {
+    "text": "人の手で書かれた、まだ本になる前の原稿",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"95\" y2=\"95\"/><rect x=\"100\" y=\"85\" width=\"80\" height=\"55\"/><path d=\"M110 100 Q120 95 130 100 T150 100\"/><path d=\"M110 115 Q120 110 130 115 T160 115\"/><line x1=\"95\" y1=\"95\" x2=\"110\" y2=\"80\"/></g><text x=\"180\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手書き</text><text x=\"140\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原稿</text></svg>"
+  },
+  "etymology": "ラテン語 manu(手で)+ scriptus(書かれた)→ 手で書かれたもの → ①(印刷前の)手書きの写本・古文書 ②(出版前の)原稿(今はパソコン打ちも含む)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a book or document written by hand before printing existed; the original text of a book or article before it is published."
+    }
+  ],
+  "cautions": [
+    "manual(手の)・script(書かれたもの)と同じ語源",
+    "①印刷前の時代の写本(medieval manuscripts)②出版前の原稿(submit a manuscript)",
+    "in manuscript=原稿のまま・未出版で。draft=何度も直す下書き/manuscript=出版社に渡す完成した原稿"
+  ],
+  "patterns": [
+    {
+      "form": "an ancient manuscript",
+      "meaning": "古い写本"
+    },
+    {
+      "form": "submit a manuscript",
+      "meaning": "原稿を提出する"
+    },
+    {
+      "form": "in manuscript",
+      "meaning": "原稿のまま(未出版で)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "写本",
+      "en": "The library owns a rare manuscript from the 12th century.",
+      "ja": "その図書館は12世紀の珍しい写本を所蔵している。"
+    },
+    {
+      "source": "original",
+      "label": "提出",
+      "en": "She sent her manuscript to five publishers.",
+      "ja": "彼女は自分の原稿を5つの出版社に送った。"
+    },
+    {
+      "source": "original",
+      "label": "発見",
+      "en": "The original manuscript of the poem was found in an attic.",
+      "ja": "その詩の元の原稿が屋根裏で見つかった。"
+    },
+    {
+      "source": "original",
+      "label": "修正",
+      "en": "The editor returned the manuscript with many red marks.",
+      "ja": "編集者は赤い書きこみだらけの原稿を返してきた。"
+    },
+    {
+      "source": "original",
+      "label": "未出版",
+      "en": "The novel remained in manuscript for fifty years.",
+      "ja": "その小説は50年間原稿のまま出版されなかった。"
+    },
+    {
+      "source": "original",
+      "label": "手書き",
+      "en": "Before printing, books were copied as manuscripts by monks.",
+      "ja": "印刷が始まる前、本は修道士の手で写本として写された。"
+    }
+  ],
+  "check_points": [
+    "manuscript の語源(manu=手+script=書く)から意味を言えるか",
+    "manuscript と draft のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史(印刷術以前)や出版の長文で出る。語源 manu-(手)は manual・manufacture と共通。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6026
+    }
+  ]
+}

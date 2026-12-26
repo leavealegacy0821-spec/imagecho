@@ -1,0 +1,94 @@
+{
+  "word": "vernacular",
+  "pos": [
+    "名詞",
+    "形容詞"
+  ],
+  "ipa": "/vərˈnækjələr/",
+  "core_image": {
+    "text": "その土地の人がふだん家で使っている、ふつうのことば",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"15,140 15,60 65,25 115,60 115,140\"/><circle cx=\"65\" cy=\"52\" r=\"10\"/><line x1=\"65\" y1=\"62\" x2=\"65\" y2=\"106\"/><line x1=\"65\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"65\" y1=\"106\" x2=\"75\" y2=\"140\"/><line x1=\"140\" y1=\"140\" x2=\"140\" y2=\"50\"/><rect x=\"150\" y=\"55\" width=\"70\" height=\"45\"/><line x1=\"160\" y1=\"70\" x2=\"210\" y2=\"70\"/><line x1=\"160\" y1=\"85\" x2=\"200\" y2=\"85\"/></g><text x=\"65\" y=\"14\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふだんの言葉</text><text x=\"185\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">公式の言葉</text></svg>"
+  },
+  "etymology": "ラテン語 verna(家で生まれた召使い)→ 家の中のもの → 土地の人が日常で話すことば → ①(公用語・ラテン語に対して)土地の言語・日常語 ②(形容詞)その土地の・日常語の/(建築が)土地に根づいた",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the language spoken by ordinary people in a particular country or region, rather than the official or formal language."
+    },
+    {
+      "pos": "形容詞",
+      "text": "in or using the ordinary language of a place; (of buildings) built in a local traditional style."
+    }
+  ],
+  "cautions": [
+    "公用語・学問の言葉(昔のラテン語など)と対比して「庶民のふだんのことば」",
+    "dialect=語・文法までちがう地域の方言/vernacular=公式・学問語に対する日常語(国語全体のことも)",
+    "in the vernacular=日常語で・俗な言い方で。vernacular architecture=その土地の伝統的な建築"
+  ],
+  "patterns": [
+    {
+      "form": "in the vernacular",
+      "meaning": "日常語で・くだけた言い方で"
+    },
+    {
+      "form": "the local vernacular",
+      "meaning": "土地のことば"
+    },
+    {
+      "form": "vernacular architecture",
+      "meaning": "その土地の伝統的建築"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "Luther translated the Bible into the German vernacular.",
+      "ja": "ルターは聖書を日常のドイツ語に翻訳した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Latin was used in church, but people spoke the vernacular at home.",
+      "ja": "教会ではラテン語が使われたが、人々は家では日常語を話した。"
+    },
+    {
+      "source": "original",
+      "label": "俗語",
+      "en": "In the vernacular of teenagers, \"cool\" can mean almost anything good.",
+      "ja": "10代のくだけた言い方では、cool はほとんど何でも「いい」を意味しうる。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "The guide explained the sign in the local vernacular.",
+      "ja": "ガイドは看板を土地のことばで説明してくれた。"
+    },
+    {
+      "source": "original",
+      "label": "建築",
+      "en": "The village is famous for its vernacular architecture.",
+      "ja": "その村は土地に根づいた伝統的な建築で有名だ。"
+    },
+    {
+      "source": "original",
+      "label": "文学",
+      "en": "The poet chose to write in the vernacular, not in Latin.",
+      "ja": "その詩人はラテン語ではなく日常語で書くことを選んだ。"
+    }
+  ],
+  "check_points": [
+    "vernacular と dialect のちがいを言えるか",
+    "in the vernacular の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "言語史・文化の評論で出る(ラテン語 vs 各国語)。建築の形容詞用法もときどき。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6023
+    }
+  ]
+}
