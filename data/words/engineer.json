@@ -1,0 +1,107 @@
+{
+  "word": "engineer",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌendʒɪˈnɪər/",
+  "core_image": {
+    "text": "エンジンを組むように、裏で段取りを設計して起こす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"88\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"94\"/><circle cx=\"130\" cy=\"96\" r=\"16\"/><circle cx=\"130\" cy=\"96\" r=\"5\"/><circle cx=\"168\" cy=\"110\" r=\"12\"/><circle cx=\"168\" cy=\"110\" r=\"4\"/><line x1=\"184\" y1=\"100\" x2=\"214\" y2=\"70\"/><polyline points=\"206.3,72.3 214,70 211.7,77.7\"/><rect x=\"200\" y=\"40\" width=\"22\" height=\"22\"/></g><text x=\"150\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">裏の仕組み</text><text x=\"211\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結果</text></svg>"
+  },
+  "etymology": "engine(しかけ・機械。ラテン語 ingenium=生まれもった才・工夫)+ -eer(人)→ しかけを設計・製作する人(技師)→ 動詞:しかけを組むように物事を計画して起こす → (悪い意味で)裏で画策する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to arrange for something to happen, especially secretly or cleverly."
+    },
+    {
+      "pos": "動詞",
+      "text": "to design and build machines, structures, or genes."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person whose job is to design or build machines, roads, bridges, etc."
+    }
+  ],
+  "cautions": [
+    "動詞「(巧みに・ひそかに)仕組む・画策する」が長文で狙われる:engineer a coup / engineer his escape",
+    "genetically engineered=遺伝子組み換えの(genetic engineering=遺伝子工学)",
+    "名詞は技師・エンジニア。動詞は「工夫して起こす」でよい意味にも悪い意味にもなる",
+    "mastermind=計画全体を考える黒幕(人)/engineer=しかけを組んで実際に起こす/orchestrate=多くの人・動きを指揮してまとめる"
+  ],
+  "patterns": [
+    {
+      "form": "engineer A",
+      "meaning": "Aを(巧みに)仕組む・画策する"
+    },
+    {
+      "form": "engineer a coup",
+      "meaning": "クーデターをたくらむ"
+    },
+    {
+      "form": "genetically engineered",
+      "meaning": "遺伝子組み換えの"
+    },
+    {
+      "form": "genetic engineering",
+      "meaning": "遺伝子工学"
+    },
+    {
+      "form": "a civil engineer",
+      "meaning": "土木技師"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "画策",
+      "en": "The minister was accused of engineering the downfall of his rival.",
+      "ja": "大臣はライバルの失脚を仕組んだと非難された。"
+    },
+    {
+      "source": "original",
+      "label": "逃亡",
+      "en": "His friends engineered his escape from prison.",
+      "ja": "友人たちが彼の脱獄を手引きした。"
+    },
+    {
+      "source": "original",
+      "label": "よい意味",
+      "en": "The new coach engineered a remarkable turnaround for the team.",
+      "ja": "新しい監督がチームの見事な立て直しをやってのけた。"
+    },
+    {
+      "source": "original",
+      "label": "遺伝子",
+      "en": "Some crops are genetically engineered to resist insects.",
+      "ja": "害虫に強くなるよう遺伝子組み換えされた作物もある。"
+    },
+    {
+      "source": "original",
+      "label": "設計",
+      "en": "The bridge was engineered to withstand strong earthquakes.",
+      "ja": "その橋は強い地震に耐えられるよう設計された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "She works as an engineer at a car company.",
+      "ja": "彼女は自動車会社で技術者として働いている。"
+    }
+  ],
+  "check_points": [
+    "動詞 engineer=「(巧みに・ひそかに)仕組む」が言えるか",
+    "genetically engineered の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "名詞の「技師」は基本。動詞の「仕組む・画策する」と genetically engineered が長文で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6148
+    }
+  ]
+}

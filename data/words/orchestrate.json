@@ -1,0 +1,98 @@
+{
+  "word": "orchestrate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈɔːrkɪstreɪt/",
+  "core_image": {
+    "text": "楽団を指揮するように、多くの動きをまとめて動かす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"74\" y2=\"58\"/><line x1=\"74\" y1=\"58\" x2=\"90\" y2=\"42\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"94\"/><circle cx=\"140\" cy=\"100\" r=\"7\"/><line x1=\"140\" y1=\"107\" x2=\"140\" y2=\"140\"/><circle cx=\"175\" cy=\"100\" r=\"7\"/><line x1=\"175\" y1=\"107\" x2=\"175\" y2=\"140\"/><circle cx=\"210\" cy=\"100\" r=\"7\"/><line x1=\"210\" y1=\"107\" x2=\"210\" y2=\"140\"/><line x1=\"96\" y1=\"48\" x2=\"136\" y2=\"86\" stroke-dasharray=\"5 5\"/><polyline points=\"133.6,78.4 136,86 128.3,83.9\"/><line x1=\"100\" y1=\"44\" x2=\"172\" y2=\"86\" stroke-dasharray=\"5 5\"/><polyline points=\"167.9,79.1 172,86 164,85.8\"/></g><text x=\"175\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">みんなを一つに</text></svg>"
+  },
+  "etymology": "orchestra(楽団)+ -ate(〜させる)→ 曲を楽団用に編曲する → 楽団を指揮するように、多くの人や動きを組み合わせてまとめ上げる → (裏で)お膳立てする・画策する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to carefully organize a complicated plan or event, often secretly."
+    },
+    {
+      "pos": "動詞",
+      "text": "to arrange a piece of music for an orchestra."
+    }
+  ],
+  "cautions": [
+    "「計画・運動を(裏で)組織する・お膳立てする」が中心:orchestrate a campaign / a carefully orchestrated protest",
+    "carefully / well orchestrated=周到に計画された(自然に見えて実は仕組まれた、という含みが出やすい)",
+    "名詞 orchestration=編曲・組織化",
+    "engineer=しかけを組んで1つの結果を起こす/orchestrate=多くの人・動きを指揮者のようにまとめて動かす"
+  ],
+  "patterns": [
+    {
+      "form": "orchestrate a campaign",
+      "meaning": "運動を組織する"
+    },
+    {
+      "form": "a carefully orchestrated A",
+      "meaning": "周到に仕組まれたA"
+    },
+    {
+      "form": "orchestrate an attack",
+      "meaning": "攻撃を指揮する"
+    },
+    {
+      "form": "orchestration",
+      "meaning": "名 編曲・組織化"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "運動",
+      "en": "She orchestrated a campaign to save the old library.",
+      "ja": "彼女は古い図書館を守る運動をまとめ上げた。"
+    },
+    {
+      "source": "original",
+      "label": "仕組まれた",
+      "en": "The protest was carefully orchestrated by a small group.",
+      "ja": "その抗議は少数のグループによって周到に仕組まれたものだった。"
+    },
+    {
+      "source": "original",
+      "label": "攻撃",
+      "en": "Police believe one man orchestrated the attacks.",
+      "ja": "警察は1人の男がその襲撃を指揮したとみている。"
+    },
+    {
+      "source": "original",
+      "label": "行事",
+      "en": "The festival was orchestrated by volunteers from the town.",
+      "ja": "その祭りは町のボランティアがとりしきった。"
+    },
+    {
+      "source": "original",
+      "label": "音楽",
+      "en": "He orchestrated the piano piece for a full orchestra.",
+      "ja": "彼はそのピアノ曲を大編成のオーケストラ用に編曲した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The success of the event owed much to careful orchestration.",
+      "ja": "その行事の成功は入念な段取りによるところが大きかった。"
+    }
+  ],
+  "check_points": [
+    "orchestra から「多くの動きをまとめて動かす」が出せるか",
+    "a carefully orchestrated protest のニュアンス(仕組まれた)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「組織する・画策する」の意味で出る。orchestra からの推測問題にも。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6149
+    }
+  ]
+}
