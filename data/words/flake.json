@@ -1,0 +1,103 @@
+{
+  "word": "flake",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/fleɪk/",
+  "core_image": {
+    "text": "うすいかけらが、ぽろぽろとはがれ落ちる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"40\" width=\"80\" height=\"100\"/><polygon points=\"150,70 162,74 156,82\"/><polygon points=\"160,98 172,100 166,108\"/><polygon points=\"150,124 160,128 154,134\"/><line x1=\"140\" y1=\"60\" x2=\"148\" y2=\"66\"/><line x1=\"180\" y1=\"70\" x2=\"180\" y2=\"120\"/><polyline points=\"183.8,113 180,120 176.2,113\"/></g><text x=\"206\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はがれる</text></svg>"
+  },
+  "etymology": "うすいかけら(flake)→ 雪片・ペンキのはがれ・コーンフレーク → (動詞)うすく層になってはがれる(flake off)→ (口語)約束をすっぽかす・あてにならない人(flaky)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small thin piece that breaks off something larger."
+    },
+    {
+      "pos": "動詞",
+      "text": "to come off a surface in small thin pieces."
+    },
+    {
+      "pos": "動詞",
+      "text": "(informal) flake (out): to fail to do something you promised."
+    }
+  ],
+  "cautions": [
+    "flake off=(ペンキ・皮膚が)はがれ落ちる。peel=ぺろりと一枚はがす/flake=小さなかけらがぽろぽろ",
+    "snowflake=雪片(雪の結晶ひとつ)",
+    "口語 flaky=あてにならない・気まぐれな(a flaky friend)",
+    "flake on A(米口語)=Aとの約束をすっぽかす"
+  ],
+  "patterns": [
+    {
+      "form": "flake off",
+      "meaning": "はがれ落ちる"
+    },
+    {
+      "form": "a flake of A",
+      "meaning": "Aのひとかけら"
+    },
+    {
+      "form": "snowflakes",
+      "meaning": "雪片"
+    },
+    {
+      "form": "flake out (on A)",
+      "meaning": "(Aとの約束を)すっぽかす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ペンキ",
+      "en": "The paint on the old fence is starting to flake off.",
+      "ja": "古い柵のペンキがはがれ始めている。"
+    },
+    {
+      "source": "original",
+      "label": "雪",
+      "en": "Large flakes of snow drifted down past the window.",
+      "ja": "大きな雪片が窓の外をふわふわ落ちていった。"
+    },
+    {
+      "source": "original",
+      "label": "皮膚",
+      "en": "Dry skin may flake in winter.",
+      "ja": "冬には乾いた肌がぽろぽろむけることがある。"
+    },
+    {
+      "source": "original",
+      "label": "料理",
+      "en": "Cook the fish until it flakes easily with a fork.",
+      "ja": "フォークで簡単にほぐれるまで魚を焼きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "口語",
+      "en": "He said he would help, but he flaked out at the last minute.",
+      "ja": "彼は手伝うと言ったが、土壇場ですっぽかした。"
+    },
+    {
+      "source": "original",
+      "label": "あてにならない",
+      "en": "Don't rely on her; she's a bit flaky.",
+      "ja": "彼女をあてにしないほうがいい。ちょっと気まぐれだから。"
+    }
+  ],
+  "check_points": [
+    "flake off と peel のちがいが言えるか",
+    "口語の flake out / flaky の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "描写文の flake off(はがれる)、会話の flaky(あてにならない)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6236
+    }
+  ]
+}
