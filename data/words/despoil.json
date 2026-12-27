@@ -1,0 +1,94 @@
+{
+  "word": "despoil",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪˈspɔɪl/",
+  "core_image": {
+    "text": "身ぐるみはぐように、中身を根こそぎ奪って荒らす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"40,140 40,90 80,64 120,90 120,140\"/><rect x=\"66\" y=\"110\" width=\"28\" height=\"30\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"72\" x2=\"160\" y2=\"80\"/><rect x=\"186\" y=\"78\" width=\"26\" height=\"22\"/><line x1=\"128\" y1=\"100\" x2=\"156\" y2=\"90\"/><polyline points=\"148.1,88.7 156,90 150.7,96\"/></g><text x=\"80\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">からっぽ</text><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">根こそぎ</text></svg>"
+  },
+  "etymology": "de-(すっかり)+ spoliare(はぎ取る。spoil=戦利品・台なしにする と同じ根)→ 着ているものまで全部はぎ取る → (場所・人から)価値あるものを根こそぎ奪う → (自然・景観を)荒らして台なしにする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to steal everything valuable from a place, or to make a place much less beautiful."
+    }
+  ],
+  "cautions": [
+    "despoil A of B=AからBを奪う(rob A of B と同じ型)",
+    "「自然・景観を荒らす」の意味でも出る:despoil the countryside",
+    "spoil(台なしにする)と同じ根で、「奪う+台なしにする」の両方の感じがある",
+    "plunder=戦争などで大量に略奪する/loot=混乱に乗じて盗む/despoil=中身を根こそぎ奪い、場所そのものを荒れ果てさせる"
+  ],
+  "patterns": [
+    {
+      "form": "despoil A",
+      "meaning": "A(場所)を荒らす・略奪する"
+    },
+    {
+      "form": "despoil A of B",
+      "meaning": "AからBを奪う"
+    },
+    {
+      "form": "despoil the environment",
+      "meaning": "環境を荒らす"
+    },
+    {
+      "form": "despoliation",
+      "meaning": "名 略奪・破壊"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "略奪",
+      "en": "Invaders despoiled the temples of their treasures.",
+      "ja": "侵略者たちは寺院から宝物を根こそぎ奪った。"
+    },
+    {
+      "source": "original",
+      "label": "自然",
+      "en": "Mining has despoiled large areas of the countryside.",
+      "ja": "採掘で田園地帯の広い地域が荒らされた。"
+    },
+    {
+      "source": "original",
+      "label": "景観",
+      "en": "Critics say the new highway will despoil the valley.",
+      "ja": "批判する人たちは、新しい高速道路が谷の景観を台なしにすると言う。"
+    },
+    {
+      "source": "original",
+      "label": "A of B",
+      "en": "The dictator despoiled the people of their land.",
+      "ja": "独裁者は人々から土地を奪った。"
+    },
+    {
+      "source": "original",
+      "label": "墓",
+      "en": "Many ancient tombs were despoiled long ago.",
+      "ja": "多くの古代の墓はずっと昔に盗掘された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The despoliation of the forest continued for decades.",
+      "ja": "森林の破壊は何十年も続いた。"
+    }
+  ],
+  "check_points": [
+    "despoil A of B の形が言えるか",
+    "spoil との関係から「奪って荒らす」が出せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で環境破壊・略奪の文脈に出る。A of B の型は rob と同じ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6162
+    }
+  ]
+}
