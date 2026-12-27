@@ -1,0 +1,94 @@
+{
+  "word": "redact",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/rɪˈdækt/",
+  "core_image": {
+    "text": "公開する前に、見せられない所を黒く塗りつぶす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"20\" width=\"120\" height=\"125\"/><line x1=\"76\" y1=\"40\" x2=\"164\" y2=\"40\"/><rect x=\"76\" y=\"54\" width=\"70\" height=\"10\"/><line x1=\"76\" y1=\"80\" x2=\"164\" y2=\"80\"/><rect x=\"100\" y=\"94\" width=\"64\" height=\"10\"/><line x1=\"76\" y1=\"120\" x2=\"150\" y2=\"120\"/><line x1=\"76\" y1=\"57\" x2=\"146\" y2=\"57\"/><line x1=\"76\" y1=\"61\" x2=\"146\" y2=\"61\"/><line x1=\"100\" y1=\"97\" x2=\"164\" y2=\"97\"/><line x1=\"100\" y1=\"101\" x2=\"164\" y2=\"101\"/></g><text x=\"210\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">黒塗り</text></svg>"
+  },
+  "etymology": "re(もとへ)+ dact(導く・整える)→ ラテン語 redigere(まとめ直す)→ 文書を整えて編集する → (公開前に)機密・個人情報の部分を黒く塗る・削る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove or hide words, such as secret or private information, from a document before it is published."
+    }
+  ],
+  "cautions": [
+    "現代ではほぼ「(機密・個人情報を)黒塗りにする・伏せる」の意味(a redacted document=黒塗りの文書)",
+    "censor=都合の悪い中身を検閲して消す・禁じる/redact=公開はするが、見せられない部分だけを伏せる",
+    "delete=取り消してなくす/redact=元の文書は残したまま、一部を読めなくする",
+    "名詞 redaction=黒塗り・編集"
+  ],
+  "patterns": [
+    {
+      "form": "redact A",
+      "meaning": "Aを黒塗りにする"
+    },
+    {
+      "form": "a redacted document",
+      "meaning": "黒塗りされた文書"
+    },
+    {
+      "form": "heavily redacted",
+      "meaning": "大部分が黒塗りの"
+    },
+    {
+      "form": "redact A from B",
+      "meaning": "BからAを伏せる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "文書",
+      "en": "The names of the witnesses were redacted.",
+      "ja": "証人の名前は黒塗りにされていた。"
+    },
+    {
+      "source": "original",
+      "label": "政府",
+      "en": "The government released a heavily redacted version of the report.",
+      "ja": "政府はその報告書の大部分を黒塗りした版を公開した。"
+    },
+    {
+      "source": "original",
+      "label": "個人情報",
+      "en": "Please redact all personal information before sharing the file.",
+      "ja": "ファイルを共有する前に、個人情報をすべて伏せてください。"
+    },
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "Parts of the court record were redacted for security reasons.",
+      "ja": "安全上の理由で裁判記録の一部が伏せられた。"
+    },
+    {
+      "source": "original",
+      "label": "from",
+      "en": "Phone numbers were redacted from the emails.",
+      "ja": "メールから電話番号が伏せられた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The redactions made the letter almost impossible to read.",
+      "ja": "黒塗りのせいでその手紙はほとんど読めなかった。"
+    }
+  ],
+  "check_points": [
+    "a redacted document の意味が言えるか",
+    "censor とのちがい(一部だけ伏せる)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "時事・情報公開の長文で redacted(黒塗りの)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6226
+    }
+  ]
+}

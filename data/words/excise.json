@@ -1,0 +1,99 @@
+{
+  "word": "excise",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ɪkˈsaɪz/",
+  "core_image": {
+    "text": "悪い部分だけを、外へ切り取る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"40\" width=\"110\" height=\"80\"/><line x1=\"44\" y1=\"56\" x2=\"126\" y2=\"56\"/><line x1=\"44\" y1=\"72\" x2=\"126\" y2=\"72\"/><line x1=\"44\" y1=\"88\" x2=\"126\" y2=\"88\"/><line x1=\"44\" y1=\"104\" x2=\"126\" y2=\"104\"/><rect x=\"180\" y=\"62\" width=\"44\" height=\"20\"/><line x1=\"188\" y1=\"72\" x2=\"216\" y2=\"72\"/><line x1=\"130\" y1=\"72\" x2=\"174\" y2=\"72\"/><polyline points=\"167,68.2 174,72 167,75.8\"/></g><text x=\"200\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切り取る</text></svg>"
+  },
+  "etymology": "ex(外へ)+ cise(切る=scissors の仲間)→ 外へ切り出す → (腫瘍などを)切除する/(文章の一部を)削除する。※名詞「物品税・消費税」は別の語から来た同じつづり",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove something completely, by cutting it out of the body or out of a piece of writing."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tax on certain goods produced or sold inside a country, such as alcohol or tobacco."
+    }
+  ],
+  "cautions": [
+    "動詞=切除する・削除する(excise a tumor / excise a passage)。名詞=物品税(excise tax / excise duty)で別の意味",
+    "delete=文字・データを消す(中立)/excise=全体から悪い・不要な部分を切り取る(手術のイメージ)",
+    "cut out と言いかえられる。excise A from B=BからAを切り取る",
+    "発音:動詞は後ろ強勢、名詞は前強勢になることが多い"
+  ],
+  "patterns": [
+    {
+      "form": "excise A from B",
+      "meaning": "BからAを切り取る"
+    },
+    {
+      "form": "excise a tumor",
+      "meaning": "腫瘍を切除する"
+    },
+    {
+      "form": "excise a passage",
+      "meaning": "一節を削除する"
+    },
+    {
+      "form": "excise tax / duty",
+      "meaning": "物品税"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手術",
+      "en": "The surgeon excised the tumor from his lung.",
+      "ja": "外科医は彼の肺から腫瘍を切除した。"
+    },
+    {
+      "source": "original",
+      "label": "文章",
+      "en": "Several scenes were excised from the film.",
+      "ja": "その映画からいくつかの場面が削除された。"
+    },
+    {
+      "source": "original",
+      "label": "検閲",
+      "en": "The government excised all criticism from the report.",
+      "ja": "政府は報告書から批判を残らず削った。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "We must excise corruption from our political system.",
+      "ja": "政治の仕組みから腐敗を取り除かなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "税",
+      "en": "Excise taxes on tobacco have been raised again.",
+      "ja": "たばこへの物品税がまた引き上げられた。"
+    },
+    {
+      "source": "original",
+      "label": "編集",
+      "en": "The author agreed to excise the offensive remarks.",
+      "ja": "著者は不快な発言を削除することに同意した。"
+    }
+  ],
+  "check_points": [
+    "動詞 excise の意味(切除・削除)が言えるか",
+    "名詞 excise(物品税)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・医療系で「切除する」、経済系で excise tax(物品税)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6225
+    }
+  ]
+}

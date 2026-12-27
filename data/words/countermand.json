@@ -1,0 +1,94 @@
+{
+  "word": "countermand",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌkaʊntərˈmænd/",
+  "core_image": {
+    "text": "出した命令に、反対の命令をぶつけて打ち消す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"74\" y2=\"64\"/><line x1=\"50\" y1=\"72\" x2=\"36\" y2=\"96\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"72\" x2=\"166\" y2=\"64\"/><line x1=\"190\" y1=\"72\" x2=\"204\" y2=\"96\"/><line x1=\"80\" y1=\"52\" x2=\"116\" y2=\"52\"/><polyline points=\"109,48.2 116,52 109,55.8\"/><line x1=\"160\" y1=\"52\" x2=\"124\" y2=\"52\"/><polyline points=\"131,55.8 124,52 131,48.2\"/><line x1=\"112\" y1=\"38\" x2=\"128\" y2=\"66\"/><line x1=\"128\" y1=\"38\" x2=\"112\" y2=\"66\"/></g><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">命令を打ち消す</text></svg>"
+  },
+  "etymology": "counter(反対に)+ mand(命じる=mandate と同じ)→ 前の命令に反対の命令を出す → (命令・指示を)取り消す・撤回させる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cancel an order that has already been given, especially by giving a different order."
+    }
+  ],
+  "cautions": [
+    "目的語は order / instruction / decision など「命令・指示」",
+    "revoke=一度与えた許可・免許を取り消す/countermand=出した命令を、新しい命令で取り消す",
+    "上の立場の人が、部下の出した命令を取り消すときにもよく使う",
+    "堅い語。軍隊・会社・役所の文脈"
+  ],
+  "patterns": [
+    {
+      "form": "countermand an order",
+      "meaning": "命令を取り消す"
+    },
+    {
+      "form": "countermand A's instructions",
+      "meaning": "Aの指示を取り消す"
+    },
+    {
+      "form": "countermand a decision",
+      "meaning": "決定を覆す"
+    },
+    {
+      "form": "be countermanded by A",
+      "meaning": "Aによって取り消される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "命令",
+      "en": "The general countermanded the order to attack.",
+      "ja": "将軍は攻撃命令を取り消した。"
+    },
+    {
+      "source": "original",
+      "label": "上司",
+      "en": "The manager countermanded his assistant's instructions.",
+      "ja": "部長は補佐の出した指示を取り消した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The order was countermanded by headquarters an hour later.",
+      "ja": "その命令は1時間後に本部によって取り消された。"
+    },
+    {
+      "source": "original",
+      "label": "決定",
+      "en": "The president countermanded the decision to close the factory.",
+      "ja": "社長は工場閉鎖の決定を覆した。"
+    },
+    {
+      "source": "original",
+      "label": "混乱",
+      "en": "Orders were given and countermanded, which confused the soldiers.",
+      "ja": "命令が出されては取り消され、兵士たちは混乱した。"
+    },
+    {
+      "source": "original",
+      "label": "学校",
+      "en": "The principal countermanded the teacher's ban on phones.",
+      "ja": "校長は先生の出した携帯禁止令を取り消した。"
+    }
+  ],
+  "check_points": [
+    "countermand an order の意味が言えるか",
+    "revoke とのちがい(命令か許可か)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で「命令を取り消す」の意味で出る。cancel / revoke との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6223
+    }
+  ]
+}

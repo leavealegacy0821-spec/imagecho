@@ -681,7 +681,7 @@
     },
     {
       "title": "使い分け:禁止する",
-      "note": "forbid=(個人が)してはいけないと言う ／ prohibit=(法・規則で)禁じる ／ ban=(公に)全面禁止する ／ bar=横木でさえぎって締め出す ／ veto=決まりかけた案に権限で1人「ノー」を突きつける ／ outlaw=法律の囲いの外へ追い出す=法律で違法にする(目的語は行為・物) ／ censor=外に出す前に中身を調べ、まずい部分だけ消す",
+      "note": "forbid=(個人が)してはいけないと言う ／ prohibit=(法・規則で)禁じる ／ ban=(公に)全面禁止する ／ bar=横木でさえぎって締め出す ／ veto=決まりかけた案に権限で1人「ノー」を突きつける ／ outlaw=法律の囲いの外へ追い出す=法律で違法にする(目的語は行為・物) ／ censor=外に出す前に中身を調べ、まずい部分だけ消す ／ proscribe=名を書き出して掲げ、公に禁じる(prescribe=処方する と区別)",
       "words": [
         "forbid",
         "prohibit",
@@ -689,7 +689,8 @@
         "bar",
         "veto",
         "outlaw",
-        "censor"
+        "censor",
+        "proscribe"
       ]
     },
     {
@@ -1665,7 +1666,7 @@
     },
     {
       "title": "使い分け:切り詰める・削る",
-      "note": "trim=はみ出した端を少し切って形を整える(trim costs) ／ prune=木を育てるためにいらない枝を切り落とす・むだを削る ／ slash=刃を大きくふるってばっさり大幅に切り下げる(slash prices) ／ pare=ナイフで外側をうすくそぐ・pare down=少しずつ切りつめて最小限に ／ whittle=木切れを少しずつ削る・whittle down=少しずつ減らして絞りこむ ／ clip=はさみでパチンと短く切る・切り抜く(clip A to B=クリップで留める も) ／ snip=はさみの先でちょきっと小さく切る ／ shave=肌すれすれに刃をすべらせうすくそぐ・shave A off B=記録や値段をわずかに削る ／ mow=刃を横になぎはらって広い面の草を一様に刈る(mow down=なぎ倒す) ／ shear=大ばさみで羊の毛をごっそり刈る(be shorn of=奪われる)",
+      "note": "trim=はみ出した端を少し切って形を整える(trim costs) ／ prune=木を育てるためにいらない枝を切り落とす・むだを削る ／ slash=刃を大きくふるってばっさり大幅に切り下げる(slash prices) ／ pare=ナイフで外側をうすくそぐ・pare down=少しずつ切りつめて最小限に ／ whittle=木切れを少しずつ削る・whittle down=少しずつ減らして絞りこむ ／ clip=はさみでパチンと短く切る・切り抜く(clip A to B=クリップで留める も) ／ snip=はさみの先でちょきっと小さく切る ／ shave=肌すれすれに刃をすべらせうすくそぐ・shave A off B=記録や値段をわずかに削る ／ mow=刃を横になぎはらって広い面の草を一様に刈る(mow down=なぎ倒す) ／ shear=大ばさみで羊の毛をごっそり刈る(be shorn of=奪われる) ／ lop=枝を根もとからばっさり切り落とす・lop A off B=BからAを削る ／ excise=悪い部分だけ外へ切り取る(切除・削除)",
       "words": [
         "trim",
         "prune",
@@ -1676,7 +1677,9 @@
         "snip",
         "shave",
         "mow",
-        "shear"
+        "shear",
+        "lop",
+        "excise"
       ]
     },
     {
@@ -2065,7 +2068,7 @@
     },
     {
       "title": "使い分け:奪う・盗む",
-      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作) ／ swipe=すきを見てさっとくすねる(口語) ／ takeover=よその会社・国の支配権をまるごと取ること(買収) ／ despoil=身ぐるみはぐように根こそぎ奪い、場所を荒れ果てさせる",
+      "note": "steal=物をこっそり盗む(steal A from B) ／ rob=人・場所から奪う(rob B of A) ／ deprive=人から奪って欠けさせる(deprive B of A) ／ strip=はぎ取る ／ plunder=力ずくで町・国からありったけを奪い去る ／ loot=騒ぎのどさくさに店・家から持ち去る ／ smuggle=禁じられた物を隠して境界の向こうへ運ぶ ／ kidnap=人をさらって閉じこめ身代金を求める ／ abduct=力ずくでもとの場所から引き離して連れ去る ／ hijack=動いている乗り物をのっとる ／ extort=おどしてねじり取る(extort A from B) ／ embezzle=預かっている金をこっそり自分のものに(横領) ／ poach=人の縄張りに入って獲物・人材を取る ／ pilfer=小さな物を目立たないよう少しずつくすねる ／ filch=見ていないすきにさっと一回ちょろまかす(くだけた語) ／ wrest=しっかり握ってねじり、抵抗する相手からもぎ取る(wrest A from B) ／ commandeer=「命令だ」と権限をかさにきて、使うために取り上げる(徴発する) ／ annex=小さな土地を自国にくっつけて正式に組みこむ(併合する) ／ pillage=戦争の勢いで町じゅうを荒らして奪う(目的語は場所) ／ ransom=とらえた人をお金と引きかえに返す身代金(kidnap は連れ去る動作) ／ swipe=すきを見てさっとくすねる(口語) ／ takeover=よその会社・国の支配権をまるごと取ること(買収) ／ despoil=身ぐるみはぐように根こそぎ奪い、場所を荒れ果てさせる ／ purloin=人の物をこっそり遠くへ持ち去る(堅い・おどけた言い方)",
       "words": [
         "steal",
         "rob",
@@ -2089,7 +2092,8 @@
         "ransom",
         "swipe",
         "takeover",
-        "despoil"
+        "despoil",
+        "purloin"
       ]
     },
     {
@@ -3182,13 +3186,17 @@
     },
     {
       "title": "使い分け:まねる",
-      "note": "imitate=形ややり方をまねる(中立・広い) ／ mimic=声やしぐさをそっくりまねて演じる(からかいも) ／ emulate=あこがれの手本に追いつこうと見習う(ほめる意味) ／ impersonate=その人の姿をかぶってなりすます(だます・物まね芸) ／ simulate=状況・現象を作り物で本物そっくりに再現する(訓練・実験)",
+      "note": "imitate=形ややり方をまねる(中立・広い) ／ mimic=声やしぐさをそっくりまねて演じる(からかいも) ／ emulate=あこがれの手本に追いつこうと見習う(ほめる意味) ／ impersonate=その人の姿をかぶってなりすます(だます・物まね芸) ／ simulate=状況・現象を作り物で本物そっくりに再現する(訓練・実験) ／ parrot=意味もわからず言葉をオウム返しに受け売りする ／ ape=中身なしに形だけぎこちなくまねる(けなす) ／ mimicry=(名)そっくりに似せるまねの技・生物の擬態 ／ copycat=(名)人のしたことをそのまま写すまね屋・copycat crime=模倣犯罪",
       "words": [
         "imitate",
         "mimic",
         "emulate",
         "impersonate",
-        "simulate"
+        "simulate",
+        "parrot",
+        "ape",
+        "mimicry",
+        "copycat"
       ]
     },
     {
@@ -7781,7 +7789,7 @@
     },
     {
       "title": "使い分け:取り消す・撤回する",
-      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A) ／ renege=一度した約束から後で手を引いて果たさない(renege on a promise。retract は言葉を引っこめる) ／ override=上の立場から他人の決定を押しのけて無効にする ／ backtrack=押されて来た道を引き返すように、約束・発言から後退する(backtrack on A) ／ disavow=「わたしとは無関係だ」と関係・責任をつき放す(deny は事実の否定) ／ abjure=誓いを立てて信仰・主義を公に捨てる ／ forswear=手を上げて「二度としない」と悪い習慣を断つと誓う ／ abrogate=条約・法・権利を公の力で取り去る(一方的な破棄にも)",
+      "note": "revoke=一度与えた許可・免許を呼びもどして取り消す ／ retract=自分が出した発言を引っこめる ／ repeal=議会が法律を廃止する ／ renounce=持っている権利・地位を「いらない」と公に手放す ／ nullify=効力をゼロにして無効にする ／ annul=結婚・契約・選挙結果を、はじめから無かったことにして白紙にもどす ／ rescind=自分たちが出した決定・命令・方針を公式に引っこめる(revoke は与えた許可を取り上げる) ／ recant=前に唱えた信念・主張・証言を公に取り消す(retract は発言・記事を引っこめる) ／ invalidate=条件が欠けて書類・保証・結果が通用しなくなる/理論をくつがえす ／ negate=反対向きの働きで効果を打ち消してゼロにする(negate the effects of A) ／ renege=一度した約束から後で手を引いて果たさない(renege on a promise。retract は言葉を引っこめる) ／ override=上の立場から他人の決定を押しのけて無効にする ／ backtrack=押されて来た道を引き返すように、約束・発言から後退する(backtrack on A) ／ disavow=「わたしとは無関係だ」と関係・責任をつき放す(deny は事実の否定) ／ abjure=誓いを立てて信仰・主義を公に捨てる ／ forswear=手を上げて「二度としない」と悪い習慣を断つと誓う ／ abrogate=条約・法・権利を公の力で取り去る(一方的な破棄にも) ／ countermand=出した命令に反対の命令をぶつけて取り消す",
       "words": [
         "revoke",
         "retract",
@@ -7799,7 +7807,8 @@
         "disavow",
         "abjure",
         "forswear",
-        "abrogate"
+        "abrogate",
+        "countermand"
       ]
     },
     {
@@ -7809,9 +7818,10 @@
         "efface",
         "expunge",
         "obliterate",
-        "delete"
+        "delete",
+        "redact"
       ],
-      "note": "erase=消しゴムなどでこすって消す ／ efface=表面の跡を見えなくなるまで消す(時の流れで消える) ／ expunge=正式な記録から印をつけて削り取る ／ obliterate=跡形もなく完全に消し去る ／ delete=書いた文字・データを取り消してなかったことにする"
+      "note": "erase=消しゴムなどでこすって消す ／ efface=表面の跡を見えなくなるまで消す(時の流れで消える) ／ expunge=正式な記録から印をつけて削り取る ／ obliterate=跡形もなく完全に消し去る ／ delete=書いた文字・データを取り消してなかったことにする ／ redact=公開前に見せられない所だけ黒く塗って伏せる"
     },
     {
       "title": "使い分け:ためらう・ぐらつく",
