@@ -1,0 +1,97 @@
+{
+  "word": "fissure",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈfɪʃər/",
+  "core_image": {
+    "text": "地面や岩が深く裂けてできた、細長い割れ目",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"100\" width=\"180\" height=\"40\"/><polyline points=\"110,100 118,110 112,120 122,130 116,140\"/><polyline points=\"130,100 124,110 132,120 126,130 132,140\"/><line x1=\"80\" y1=\"70\" x2=\"108\" y2=\"96\"/><polyline points=\"105.5,88.4 108,96 100.2,94\"/></g><text x=\"60\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">深い割れ目</text></svg>"
+  },
+  "etymology": "ラテン語 findere(裂く)→ fissura(裂け目)→ 岩・地面・氷などが裂けてできた細長く深い割れ目 → 比喩:組織・関係の亀裂。fission(核分裂)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a long, narrow, deep crack in rock or the ground."
+    },
+    {
+      "pos": "名詞",
+      "text": "a split or division in an organization or relationship."
+    }
+  ],
+  "cautions": [
+    "crack=ひび全般(小さくても)/fissure=岩・地面・氷などに入った細長く深い割れ目(地学・火山の文で頻出)",
+    "比喩で「(党・同盟の)亀裂・分裂」:a fissure in the party",
+    "関連:fission=核分裂/細胞分裂。同じ「裂く」の根"
+  ],
+  "patterns": [
+    {
+      "form": "a fissure in A",
+      "meaning": "Aにできた割れ目"
+    },
+    {
+      "form": "volcanic fissure",
+      "meaning": "火山の割れ目(噴出口)"
+    },
+    {
+      "form": "a deep fissure",
+      "meaning": "深い割れ目"
+    },
+    {
+      "form": "fissures within A",
+      "meaning": "A内部の亀裂(比喩)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "地震",
+      "en": "The earthquake opened a huge fissure in the road.",
+      "ja": "地震で道路に巨大な割れ目ができた。"
+    },
+    {
+      "source": "original",
+      "label": "火山",
+      "en": "Lava poured out of a long fissure on the mountainside.",
+      "ja": "山腹の長い割れ目から溶岩が流れ出た。"
+    },
+    {
+      "source": "original",
+      "label": "氷",
+      "en": "Climbers must watch out for fissures in the glacier.",
+      "ja": "登山者は氷河の割れ目に注意しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "岩",
+      "en": "Water seeped through fissures in the rock.",
+      "ja": "水が岩の割れ目からしみ出てきた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The scandal exposed deep fissures within the government.",
+      "ja": "そのスキャンダルで政府内部の深い亀裂が明らかになった。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "There is a growing fissure between the two allies.",
+      "ja": "両同盟国の間には亀裂が広がっている。"
+    }
+  ],
+  "check_points": [
+    "crack とのちがい(細長く深い・岩や地面)が言えるか",
+    "比喩の「組織の亀裂」で読めるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "地学・災害の長文で出る。比喩の「亀裂」も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6168
+    }
+  ]
+}

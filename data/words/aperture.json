@@ -1,0 +1,94 @@
+{
+  "word": "aperture",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæpərtʃər/",
+  "core_image": {
+    "text": "光や空気を通すために、わざと開けた口",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"100\" y=\"40\" width=\"20\" height=\"100\"/><rect x=\"100\" y=\"78\" width=\"20\" height=\"24\"/><line x1=\"30\" y1=\"90\" x2=\"96\" y2=\"90\"/><polyline points=\"89,86.2 96,90 89,93.8\"/><line x1=\"124\" y1=\"90\" x2=\"200\" y2=\"70\"/><line x1=\"124\" y1=\"90\" x2=\"200\" y2=\"110\"/></g><text x=\"56\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光</text><text x=\"170\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">開口部</text></svg>"
+  },
+  "etymology": "ラテン語 aperire(開ける)→ apertura(開いたところ)→ 光・空気などを通すための開口部 → カメラの絞り。open と近い、April(花が開く月)も同じ根とされる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small opening, especially one that lets light into a camera or other device."
+    }
+  ],
+  "cautions": [
+    "hole=穴全般/aperture=光・空気などを通すための「機能をもつ」開口部(科学・カメラの文)",
+    "カメラの「絞り(の開き)」:a wide aperture=絞りを開いた状態",
+    "gap/chink=たまたまできたすき間/aperture=意図して作った開口部",
+    "同じ根:aperitif(食前酒=食欲を開く)、overt(公然の)"
+  ],
+  "patterns": [
+    {
+      "form": "a narrow aperture",
+      "meaning": "細い開口部"
+    },
+    {
+      "form": "through an aperture",
+      "meaning": "開口部を通って"
+    },
+    {
+      "form": "lens aperture",
+      "meaning": "レンズの絞り"
+    },
+    {
+      "form": "adjust the aperture",
+      "meaning": "絞りを調節する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "光",
+      "en": "Light enters the box through a tiny aperture.",
+      "ja": "光は小さな開口部から箱の中に入る。"
+    },
+    {
+      "source": "original",
+      "label": "カメラ",
+      "en": "Use a wide aperture to blur the background.",
+      "ja": "背景をぼかすには絞りを開けなさい。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "Narrow apertures in the castle walls let in air and light.",
+      "ja": "城壁の細い開口部から空気と光が入った。"
+    },
+    {
+      "source": "original",
+      "label": "科学",
+      "en": "The telescope has an aperture of two meters.",
+      "ja": "その望遠鏡の口径は2メートルだ。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "Insects breathe through small apertures in their bodies.",
+      "ja": "昆虫は体にある小さな開口部で呼吸する。"
+    },
+    {
+      "source": "original",
+      "label": "調節",
+      "en": "The pupil acts like the aperture of a camera.",
+      "ja": "瞳孔はカメラの絞りのような働きをする。"
+    }
+  ],
+  "check_points": [
+    "hole / chink とのちがい(意図して作った開口部)が言えるか",
+    "カメラの「絞り」の意味を知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・写真の説明文で出る。語根 aperire(開ける)から推測できる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6171
+    }
+  ]
+}
