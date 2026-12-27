@@ -1,0 +1,102 @@
+{
+  "word": "suspension",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/səˈspenʃən/",
+  "core_image": {
+    "text": "宙につるして、いったん止めておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"20\" y1=\"14\" x2=\"220\" y2=\"14\"/><line x1=\"90\" y1=\"14\" x2=\"90\" y2=\"60\"/><line x1=\"150\" y1=\"14\" x2=\"150\" y2=\"60\"/><rect x=\"70\" y=\"60\" width=\"100\" height=\"30\"/><line x1=\"120\" y1=\"96\" x2=\"120\" y2=\"132\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,125 120,132 116.2,125\"/></g><text x=\"196\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">宙に止める</text></svg>"
+  },
+  "etymology": "sus-(下に)+ pendere(つるす)→ suspendere(つり下げる)→ 宙につるす → 途中で止めておく(一時停止・停学・出場停止)→ 結論を出さずに宙に浮かせる(判断の保留・サスペンス)。suspend の名詞",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of officially stopping something for a period of time."
+    },
+    {
+      "pos": "名詞",
+      "text": "a punishment in which someone is not allowed to go to school, work, or play for a period of time."
+    },
+    {
+      "pos": "名詞",
+      "text": "the system of springs that reduces the effect of bumps on a vehicle."
+    }
+  ],
+  "cautions": [
+    "「終わり」ではなく「いったん止めて、また再開しうる」のがポイント(cancellation=取り消し・中止とちがう)",
+    "学校:suspension=停学(expulsion=退学)/スポーツ:出場停止",
+    "液体の「懸濁液」(粒が宙に浮いた状態)、車の「サスペンション」も同じ「つるす」",
+    "suspend A from B=AをBから一時追放する(be suspended from school=停学になる)"
+  ],
+  "patterns": [
+    {
+      "form": "the suspension of A",
+      "meaning": "Aの一時停止"
+    },
+    {
+      "form": "a three-day suspension",
+      "meaning": "3日間の停学(出場停止)"
+    },
+    {
+      "form": "under suspension",
+      "meaning": "停止(停学)処分中で"
+    },
+    {
+      "form": "suspension of disbelief",
+      "meaning": "(物語を楽しむための)疑いの一時停止"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "停止",
+      "en": "The storm led to the suspension of all train services.",
+      "ja": "嵐で全列車の運行が一時停止された。"
+    },
+    {
+      "source": "original",
+      "label": "停学",
+      "en": "He received a one-week suspension for fighting.",
+      "ja": "彼はけんかで1週間の停学処分を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "スポーツ",
+      "en": "The player is serving a two-game suspension.",
+      "ja": "その選手は2試合の出場停止処分中だ。"
+    },
+    {
+      "source": "original",
+      "label": "再開",
+      "en": "After the suspension, talks resumed in the spring.",
+      "ja": "一時中断のあと、春に交渉が再開された。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "The car's suspension makes the ride smooth on rough roads.",
+      "ja": "その車のサスペンションのおかげで悪路でも乗り心地がいい。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "Enjoying fantasy requires a suspension of disbelief.",
+      "ja": "ファンタジーを楽しむには疑う気持ちをいったん止める必要がある。"
+    }
+  ],
+  "check_points": [
+    "cancellation とのちがい(再開しうる)が言えるか",
+    "停学・出場停止の意味で読めるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "ニュース・学校生活の長文で出る。suspend の名詞として。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6179
+    }
+  ]
+}

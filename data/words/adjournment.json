@@ -1,0 +1,94 @@
+{
+  "word": "adjournment",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈdʒɜːrnmənt/",
+  "core_image": {
+    "text": "会議をいったん閉じて、別の日に持ちこす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"100\" width=\"70\" height=\"8\"/><line x1=\"30\" y1=\"108\" x2=\"30\" y2=\"140\"/><line x1=\"80\" y1=\"108\" x2=\"80\" y2=\"140\"/><line x1=\"100\" y1=\"100\" x2=\"150\" y2=\"100\"/><polyline points=\"143,96.2 150,100 143,103.8\"/><rect x=\"160\" y=\"66\" width=\"60\" height=\"60\"/><line x1=\"160\" y1=\"82\" x2=\"220\" y2=\"82\"/><line x1=\"176\" y1=\"58\" x2=\"176\" y2=\"72\"/><line x1=\"204\" y1=\"58\" x2=\"204\" y2=\"72\"/></g><text x=\"55\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">会議</text><text x=\"190\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">別の日</text></svg>"
+  },
+  "etymology": "古フランス語 ajorner(a- 〜へ + jour 日)=「日を決める」→ 会議・裁判を別の日に移す → 休会・延期。journal(日誌)・journey(1日の旅)と同じ jour(日)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a short break in a meeting or trial, or the act of moving it to a later time."
+    }
+  ],
+  "cautions": [
+    "postponement=始まる前に予定を後ろへずらす/adjournment=始まった会議・裁判をいったん閉じて別の日に続ける(休会・休廷)",
+    "adjourn the meeting until Monday=月曜まで休会する。動詞 adjourn は自動詞でも:The court adjourned.",
+    "recess=短い休けい(同じ日に戻ることも)/adjournment=その回をいったん閉じる",
+    "adjourn to A=(会議のあと)Aへ場所を移す(くだけた用法)"
+  ],
+  "patterns": [
+    {
+      "form": "an adjournment of A",
+      "meaning": "Aの休会・延期"
+    },
+    {
+      "form": "ask for an adjournment",
+      "meaning": "休廷(延期)を求める"
+    },
+    {
+      "form": "adjourn A until B",
+      "meaning": "AをBまで休会する"
+    },
+    {
+      "form": "the court adjourned",
+      "meaning": "法廷が休廷した"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "裁判",
+      "en": "The lawyer asked for an adjournment to gather more evidence.",
+      "ja": "弁護士は証拠をさらに集めるため休廷を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "After a long debate, the chairperson announced an adjournment.",
+      "ja": "長い議論のあと、議長は休会を告げた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The meeting was adjourned until next Tuesday.",
+      "ja": "会議は来週の火曜日まで休会となった。"
+    },
+    {
+      "source": "original",
+      "label": "休廷",
+      "en": "The judge granted a two-week adjournment.",
+      "ja": "裁判官は2週間の休廷を認めた。"
+    },
+    {
+      "source": "original",
+      "label": "議会",
+      "en": "The adjournment of parliament delayed the new law.",
+      "ja": "議会の休会で新しい法律が遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "採決",
+      "en": "The session ended in adjournment without a vote.",
+      "ja": "その会期は採決なしで休会となった。"
+    }
+  ],
+  "check_points": [
+    "postponement とのちがい(始まった会議を閉じる)が言えるか",
+    "jour(日)の語源とつながるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "裁判・議会の長文で出る。adjourn until の形も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6180
+    }
+  ]
+}

@@ -3149,7 +3149,7 @@
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く ／ recurrent=いったん去ってもまた走って戻ってくる(間をおいて再発) ／ everlasting=これから先どこまで行っても終わりが来ない(皮肉でうんざりも) ／ timeless=時代が変わっても色あせない(名作・美しさ)",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く ／ recurrent=いったん去ってもまた走って戻ってくる(間をおいて再発) ／ everlasting=これから先どこまで行っても終わりが来ない(皮肉でうんざりも) ／ timeless=時代が変わっても色あせない(名作・美しさ) ／ stopgap=あいた穴をとりあえずふさぐ一時しのぎ(a stopgap measure=暫定措置) ／ expedient=正しさより目的に早く届く都合のいい手(politically expedient・a temporary expedient)",
       "words": [
         "permanent",
         "eternal",
@@ -3171,7 +3171,9 @@
         "unremitting",
         "recurrent",
         "everlasting",
-        "timeless"
+        "timeless",
+        "stopgap",
+        "expedient"
       ]
     },
     {
@@ -3984,7 +3986,7 @@
     },
     {
       "title": "使い分け:頻度",
-      "note": "frequent=間をあけず何度も ／ regular=決まった間かくで定期的に ／ occasional=ときどきぽつりぽつり ／ rare=まばらでめったにない ／ seldom=めったに〜ない(否定語) ／ chronic=悪いものが長く居すわって去らない(慢性の) ／ sporadic=種をまいたように不規則にぽつりぽつり ／ intermittent=止まってはまたつく、とぎれとぎれ ／ incessant=一度もやまずうんざりするほど続く ／ periodic=一定の間隔をあけてくり返しやってくる(定期的・周期的)",
+      "note": "frequent=間をあけず何度も ／ regular=決まった間かくで定期的に ／ occasional=ときどきぽつりぽつり ／ rare=まばらでめったにない ／ seldom=めったに〜ない(否定語) ／ chronic=悪いものが長く居すわって去らない(慢性の) ／ sporadic=種をまいたように不規則にぽつりぽつり ／ intermittent=止まってはまたつく、とぎれとぎれ ／ incessant=一度もやまずうんざりするほど続く ／ periodic=一定の間隔をあけてくり返しやってくる(定期的・周期的) ／ episodic=ひと続きでなく一話ずつ区切れて起こる(断続的な・一話完結の・episodic memory)",
       "words": [
         "frequent",
         "regular",
@@ -3995,7 +3997,8 @@
         "sporadic",
         "intermittent",
         "incessant",
-        "periodic"
+        "periodic",
+        "episodic"
       ]
     },
     {
@@ -4985,13 +4988,15 @@
     },
     {
       "title": "使い分け:すき間・割れ目・開口部",
-      "note": "fissure=岩や地面が深く裂けた細長い割れ目(比喩で組織の亀裂) ／ cleft=まん中でぱっくり二つに分かれたV字のくぼみ(割れあご・岩の裂け目) ／ chink=光がもれる程度の細いすき間(a chink in one's armor=弱点) ／ aperture=光や空気を通すためにわざと開けた口(カメラの絞り) ／ nook=奥まった小さな片すみ(every nook and cranny=すみずみまで)",
+      "note": "fissure=岩や地面が深く裂けた細長い割れ目(比喩で組織の亀裂) ／ cleft=まん中でぱっくり二つに分かれたV字のくぼみ(割れあご・岩の裂け目) ／ chink=光がもれる程度の細いすき間(a chink in one's armor=弱点) ／ aperture=光や空気を通すためにわざと開けた口(カメラの絞り) ／ nook=奥まった小さな片すみ(every nook and cranny=すみずみまで) ／ lacuna=あるはずの所がぽっかり抜け落ちた空白(記録・知識・法の欠落) ／ interstice=粒や石など物と物のあいだにできる細かいすき間(ふつう複数形)",
       "words": [
         "fissure",
         "cleft",
         "chink",
         "aperture",
-        "nook"
+        "nook",
+        "lacuna",
+        "interstice"
       ]
     },
     {
@@ -8783,6 +8788,17 @@
         "lapse",
         "stint",
         "bout"
+      ]
+    },
+    {
+      "title": "使い分け:止める・中止(公式の一時停止)",
+      "note": "moratorium=「当面ストップ」と政府などが公式に宣言する一時停止(a moratorium on A・lift a moratorium) ／ suspension=宙につるしていったん止める、再開もありうる(停学・出場停止) ／ adjournment=始まった会議・裁判をいったん閉じて別の日に持ちこす(休会・休廷) ／ abeyance=決まらないまま宙ぶらりんで保留されている状態(in abeyance) ／ cessation=続いていたものがぴたりとやむ(cease の名詞・smoking cessation=禁煙)",
+      "words": [
+        "moratorium",
+        "suspension",
+        "adjournment",
+        "abeyance",
+        "cessation"
       ]
     },
     {

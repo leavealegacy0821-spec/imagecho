@@ -1,0 +1,99 @@
+{
+  "word": "expedient",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ɪkˈspiːdiənt/",
+  "core_image": {
+    "text": "正しさより、目的に早く届く都合のいい手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,120 Q120,10 210,120\"/><circle cx=\"24\" cy=\"126\" r=\"5\"/><line x1=\"212\" y1=\"96\" x2=\"212\" y2=\"130\"/><polygon points=\"212,96 228,102 212,108\"/><line x1=\"32\" y1=\"128\" x2=\"204\" y2=\"128\"/><polyline points=\"197,124.2 204,128 197,131.8\"/></g><text x=\"120\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">遠回り</text><text x=\"120\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">近道</text></svg>"
+  },
+  "etymology": "ex-(外へ)+ pes(足)→ expedire(足かせを外す・はかどらせる)→ 物事をはかどらせる → 目的に早く届く・好都合な → 原則より都合を優先する(便宜的な)。expedite(はかどらせる)・expedition(遠征)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "useful or helpful for a purpose, even if it is not morally right."
+    },
+    {
+      "pos": "名詞",
+      "text": "an action that is useful for achieving a purpose, although it may not be fair or right."
+    }
+  ],
+  "cautions": [
+    "「都合がいい」には「正しいかどうかは別として」という裏の意味がつきやすい:politically expedient=政治的に好都合な",
+    "it is expedient (for A) to do=〜するのが得策だ",
+    "convenient=使って便利・楽/expedient=目的を果たすのに好都合(道徳より都合)",
+    "反意語 inexpedient=得策でない。名詞 expediency=便宜主義・ご都合主義"
+  ],
+  "patterns": [
+    {
+      "form": "it is expedient to do",
+      "meaning": "〜するのが得策だ"
+    },
+    {
+      "form": "politically expedient",
+      "meaning": "政治的に好都合な"
+    },
+    {
+      "form": "a temporary expedient",
+      "meaning": "一時的な便法"
+    },
+    {
+      "form": "by the expedient of doing",
+      "meaning": "〜という手段で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "The president made a politically expedient decision.",
+      "ja": "大統領は政治的に好都合な決定をした。"
+    },
+    {
+      "source": "original",
+      "label": "得策",
+      "en": "It may be expedient to delay the announcement.",
+      "ja": "発表を遅らせるのが得策かもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "道徳",
+      "en": "He chose what was expedient rather than what was right.",
+      "ja": "彼は正しいことよりも都合のいいことを選んだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Borrowing money was only a temporary expedient.",
+      "ja": "お金を借りたのは一時しのぎの手段にすぎなかった。"
+    },
+    {
+      "source": "original",
+      "label": "手段",
+      "en": "They solved the problem by the simple expedient of moving the desk.",
+      "ja": "彼らは机を動かすという簡単な手で問題を解決した。"
+    },
+    {
+      "source": "original",
+      "label": "うそ",
+      "en": "Lying may seem expedient, but it causes trouble later.",
+      "ja": "うそは都合がよく見えるかもしれないが、あとで面倒を起こす。"
+    }
+  ],
+  "check_points": [
+    "convenient とのちがい(正しさより都合)が言えるか",
+    "it is expedient to do が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論の長文で出る。expediency(ご都合主義)とあわせて。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6184
+    }
+  ]
+}

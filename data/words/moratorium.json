@@ -1,0 +1,102 @@
+{
+  "word": "moratorium",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌmɔːrəˈtɔːriəm/",
+  "core_image": {
+    "text": "「当面ストップ」と公式に宣言して止める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"8\" height=\"70\"/><rect x=\"40\" y=\"70\" width=\"140\" height=\"14\"/><line x1=\"70\" y1=\"70\" x2=\"84\" y2=\"84\"/><line x1=\"110\" y1=\"70\" x2=\"124\" y2=\"84\"/><line x1=\"150\" y1=\"70\" x2=\"164\" y2=\"84\"/><circle cx=\"204\" cy=\"52\" r=\"10\"/><line x1=\"204\" y1=\"62\" x2=\"204\" y2=\"106\"/><line x1=\"204\" y1=\"106\" x2=\"194\" y2=\"140\"/><line x1=\"204\" y1=\"106\" x2=\"214\" y2=\"140\"/></g><text x=\"100\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">当面禁止</text></svg>"
+  },
+  "etymology": "ラテン語 mora(遅れ)→ morari(ぐずぐずする)→ 「遅らせる」ための取り決め → 政府などが公式に宣言する一時停止・猶予(支払い猶予・開発の一時停止)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an official decision to stop an activity for a period of time."
+    },
+    {
+      "pos": "名詞",
+      "text": "a legal period during which people are allowed to delay paying debts."
+    }
+  ],
+  "cautions": [
+    "ban=禁止(期限なし)/moratorium=「当面の間」止めると公式に決めた一時停止(いつか見直す前提)",
+    "前置詞は on:a moratorium on whaling=捕鯨の一時停止",
+    "declare / impose / lift a moratorium=宣言する/課す/解除する の動詞とセットで出る",
+    "suspension=活動・資格などを一時止めること全般/moratorium=政府・団体が政策として宣言する停止"
+  ],
+  "patterns": [
+    {
+      "form": "a moratorium on A",
+      "meaning": "Aの一時停止"
+    },
+    {
+      "form": "declare a moratorium",
+      "meaning": "一時停止を宣言する"
+    },
+    {
+      "form": "impose a moratorium on A",
+      "meaning": "Aに一時停止を課す"
+    },
+    {
+      "form": "lift a moratorium",
+      "meaning": "一時停止を解除する"
+    },
+    {
+      "form": "a debt moratorium",
+      "meaning": "債務の支払い猶予"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Many countries agreed to a moratorium on commercial whaling.",
+      "ja": "多くの国が商業捕鯨の一時停止に合意した。"
+    },
+    {
+      "source": "original",
+      "label": "科学",
+      "en": "Scientists called for a moratorium on the new gene-editing research.",
+      "ja": "科学者たちはその新しい遺伝子編集研究の一時停止を求めた。"
+    },
+    {
+      "source": "original",
+      "label": "開発",
+      "en": "The city imposed a moratorium on building tall hotels near the beach.",
+      "ja": "市は海岸近くの高層ホテル建設を一時禁止した。"
+    },
+    {
+      "source": "original",
+      "label": "解除",
+      "en": "The government lifted the moratorium after five years.",
+      "ja": "政府は5年後にその一時停止を解除した。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "A debt moratorium gave poor nations time to recover.",
+      "ja": "債務の支払い猶予で貧しい国々は立ち直る時間を得た。"
+    },
+    {
+      "source": "original",
+      "label": "刑罰",
+      "en": "The state declared a moratorium on the death penalty.",
+      "ja": "その州は死刑の執行停止を宣言した。"
+    }
+  ],
+  "check_points": [
+    "ban とのちがい(当面・見直す前提)が言えるか",
+    "a moratorium on A の前置詞が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・科学・経済の長文で出る。lift a moratorium の形も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6178
+    }
+  ]
+}
