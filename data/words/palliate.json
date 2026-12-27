@@ -1,0 +1,98 @@
+{
+  "word": "palliate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈpæliˌeɪt/",
+  "core_image": {
+    "text": "根は治さず、表面の苦しみにマントをかける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"50\" y=\"96\" width=\"90\" height=\"44\"/><polyline points=\"62,124 74,108 86,126 98,108 110,126 122,110\"/><path d=\"M40 100 Q95 58 150 100\"/><circle cx=\"196\" cy=\"52\" r=\"10\"/><line x1=\"196\" y1=\"62\" x2=\"196\" y2=\"106\"/><line x1=\"196\" y1=\"106\" x2=\"186\" y2=\"140\"/><line x1=\"196\" y1=\"106\" x2=\"206\" y2=\"140\"/><line x1=\"196\" y1=\"72\" x2=\"160\" y2=\"84\"/><line x1=\"196\" y1=\"72\" x2=\"214\" y2=\"98\"/></g><text x=\"95\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">表面だけ覆う</text></svg>"
+  },
+  "etymology": "ラテン語 pallium(マント・外套)→ palliare(マントで覆う)→ 覆い隠す → 病気の原因は治さず痛み・症状だけを和らげる。palliative care=緩和ケア",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make the symptoms of a disease less painful without curing the disease itself."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a bad situation or a wrong act seem less serious."
+    }
+  ],
+  "cautions": [
+    "cure=根本から治す/palliate=原因はそのままで苦しみだけを軽くする、という対比が大事",
+    "形容詞 palliative(緩和的な)がとくに頻出:palliative care=緩和ケア(終末期医療)",
+    "alleviate=痛み・問題を軽くする(一般的)/palliate=「根本は治らない」含みのある硬い語",
+    "「罪・失敗を言いつくろって軽く見せる」意もある(覆い隠すイメージ)"
+  ],
+  "patterns": [
+    {
+      "form": "palliate the pain",
+      "meaning": "痛みを和らげる"
+    },
+    {
+      "form": "palliate the symptoms",
+      "meaning": "症状を緩和する"
+    },
+    {
+      "form": "palliative care",
+      "meaning": "緩和ケア"
+    },
+    {
+      "form": "palliate a fault",
+      "meaning": "過ちを言いつくろう"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "医療",
+      "en": "The drug can palliate the pain, but it cannot cure the disease.",
+      "ja": "その薬は痛みを和らげることはできるが、病気を治すことはできない。"
+    },
+    {
+      "source": "original",
+      "label": "ケア",
+      "en": "Palliative care focuses on making patients comfortable.",
+      "ja": "緩和ケアは患者を楽にすることに重点を置く。"
+    },
+    {
+      "source": "original",
+      "label": "症状",
+      "en": "Doctors tried to palliate her symptoms while searching for the cause.",
+      "ja": "医師たちは原因を探しながら、彼女の症状を和らげようとした。"
+    },
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "Food aid may palliate hunger, but it does not solve poverty.",
+      "ja": "食料援助は飢えを和らげても、貧困を解決するわけではない。"
+    },
+    {
+      "source": "original",
+      "label": "言い訳",
+      "en": "Nothing he said could palliate his rude behavior.",
+      "ja": "彼が何を言っても、無礼なふるまいを軽く見せることはできなかった。"
+    },
+    {
+      "source": "original",
+      "label": "対症療法",
+      "en": "Raising taxes only palliated the problem for a few years.",
+      "ja": "増税は数年間その問題をしのいだにすぎなかった。"
+    }
+  ],
+  "check_points": [
+    "cure とのちがい(根は治さない)が言えるか",
+    "palliative care が読めるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療系の長文で palliative care の形でよく出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6189
+    }
+  ]
+}
