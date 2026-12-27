@@ -1,0 +1,102 @@
+{
+  "word": "compass",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkʌmpəs/",
+  "core_image": {
+    "text": "どこにいても北を指し、進む向きを示す針",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"44\"/><circle cx=\"120\" cy=\"80\" r=\"4\"/><polygon points=\"120,42 128,80 120,118 112,80\"/><line x1=\"76\" y1=\"80\" x2=\"84\" y2=\"80\"/><line x1=\"156\" y1=\"80\" x2=\"164\" y2=\"80\"/></g><text x=\"120\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">北</text></svg>"
+  },
+  "etymology": "ラテン語 com(ともに)+ passus(歩み)→ 歩幅で測る・ぐるりと囲む → 円を描く道具(コンパス)/範囲 → 方位を示す道具(羅針盤・方位磁針)→ (心の)指針",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an instrument with a needle that always points north, used to find direction."
+    },
+    {
+      "pos": "名詞",
+      "text": "(compasses / a pair of compasses) a tool for drawing circles."
+    },
+    {
+      "pos": "名詞",
+      "text": "the range or limits of something."
+    }
+  ],
+  "cautions": [
+    "円を描く「コンパス」は (a pair of) compasses と複数形で言うことが多い",
+    "a moral compass=道徳の羅針盤(何が正しいかを判断する心の指針)",
+    "within the compass of A=Aの範囲内で(堅)。「ぐるりと囲む範囲」から",
+    "rudder=実際に向きを変える/compass=進むべき向きを「示す」だけ"
+  ],
+  "patterns": [
+    {
+      "form": "a moral compass",
+      "meaning": "道徳的な指針"
+    },
+    {
+      "form": "a pair of compasses",
+      "meaning": "(製図用の)コンパス"
+    },
+    {
+      "form": "within the compass of A",
+      "meaning": "Aの範囲内で"
+    },
+    {
+      "form": "by compass",
+      "meaning": "方位磁針をたよりに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "方位",
+      "en": "We found our way through the forest by compass.",
+      "ja": "私たちは方位磁針をたよりに森を抜けた。"
+    },
+    {
+      "source": "original",
+      "label": "針",
+      "en": "The needle of a compass always points north.",
+      "ja": "方位磁針の針はいつも北を指す。"
+    },
+    {
+      "source": "original",
+      "label": "道徳",
+      "en": "Children need a strong moral compass.",
+      "ja": "子どもにはしっかりした道徳の指針が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "製図",
+      "en": "Draw a circle with a pair of compasses.",
+      "ja": "コンパスで円を描きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "範囲",
+      "en": "That question is beyond the compass of this book.",
+      "ja": "その問いはこの本の扱う範囲を超えている。"
+    },
+    {
+      "source": "original",
+      "label": "指針",
+      "en": "Her values served as a compass in hard times.",
+      "ja": "苦しい時、彼女の価値観が指針となった。"
+    }
+  ],
+  "check_points": [
+    "a moral compass の意味が言えるか",
+    "「方位磁針」「コンパス」「範囲」の3つの意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で a moral compass(道徳の指針)が頻出。a pair of compasses も語法で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6217
+    }
+  ]
+}

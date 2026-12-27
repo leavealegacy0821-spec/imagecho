@@ -1,0 +1,98 @@
+{
+  "word": "helm",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/hɛlm/",
+  "core_image": {
+    "text": "船のかじ輪を握る、指揮の持ち場",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"150\" cy=\"80\" r=\"30\"/><circle cx=\"150\" cy=\"80\" r=\"6\"/><line x1=\"110\" y1=\"80\" x2=\"190\" y2=\"80\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"120\"/><line x1=\"121.7\" y1=\"51.7\" x2=\"178.3\" y2=\"108.3\"/><line x1=\"178.3\" y1=\"51.7\" x2=\"121.7\" y2=\"108.3\"/><line x1=\"150\" y1=\"120\" x2=\"150\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"110\" y2=\"80\"/><line x1=\"70\" y1=\"72\" x2=\"52\" y2=\"96\"/></g><text x=\"150\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">かじ取り</text></svg>"
+  },
+  "etymology": "古英語 helma(かじの柄)→ 船のかじ・舵輪 → かじを握る持ち場 → (組織の)指揮・支配の座",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the handle or wheel used to steer a ship or boat."
+    },
+    {
+      "pos": "名詞",
+      "text": "a position of leadership or control."
+    }
+  ],
+  "cautions": [
+    "at the helm (of A)=(Aの)かじを取って・指揮をとって(at the helm of the company=社長として)",
+    "take the helm=かじ取り役になる・指揮をとり始める(前置詞・動詞の組み合わせが狙われる)",
+    "rudder=水中で実際に向きを変える板/helm=人が握って操作する「かじ取りの場所・立場」",
+    "steer=かじを取る(動詞)/helm=かじ(と、そこに立つ役目)"
+  ],
+  "patterns": [
+    {
+      "form": "at the helm (of A)",
+      "meaning": "(Aの)指揮をとって"
+    },
+    {
+      "form": "take the helm",
+      "meaning": "かじ取り役になる"
+    },
+    {
+      "form": "be at the helm",
+      "meaning": "指揮をとっている"
+    },
+    {
+      "form": "take over the helm",
+      "meaning": "かじ取りを引き継ぐ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The captain stood at the helm all night.",
+      "ja": "船長は一晩中かじの前に立っていた。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "She has been at the helm of the company for ten years.",
+      "ja": "彼女は10年間その会社の指揮をとっている。"
+    },
+    {
+      "source": "original",
+      "label": "就任",
+      "en": "A new coach took the helm of the national team.",
+      "ja": "新しい監督が代表チームの指揮をとった。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "With a young leader at the helm, the party changed quickly.",
+      "ja": "若い指導者がかじを取り、党はすばやく変わった。"
+    },
+    {
+      "source": "original",
+      "label": "引き継ぎ",
+      "en": "His son took over the helm when he retired.",
+      "ja": "彼が引退すると息子がかじ取りを引き継いだ。"
+    },
+    {
+      "source": "original",
+      "label": "操作",
+      "en": "The sailor turned the helm to avoid the rocks.",
+      "ja": "船乗りは岩をよけるためにかじを回した。"
+    }
+  ],
+  "check_points": [
+    "at the helm of A の意味が言えるか",
+    "take the helm の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "ニュース・長文で at the helm of(〜の指揮をとって)、take the helm が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6215
+    }
+  ]
+}
