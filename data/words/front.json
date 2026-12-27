@@ -1,0 +1,115 @@
+{
+  "word": "front",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/frʌnt/",
+  "core_image": {
+    "text": "人目に向けている「顔」の側",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"60\" width=\"80\" height=\"80\"/><polyline points=\"34,60 80,30 126,60\"/><rect x=\"70\" y=\"106\" width=\"20\" height=\"34\"/><circle cx=\"172\" cy=\"52\" r=\"10\"/><line x1=\"172\" y1=\"62\" x2=\"172\" y2=\"106\"/><line x1=\"172\" y1=\"106\" x2=\"162\" y2=\"140\"/><line x1=\"172\" y1=\"106\" x2=\"182\" y2=\"140\"/><line x1=\"172\" y1=\"72\" x2=\"150\" y2=\"94\"/><line x1=\"172\" y1=\"72\" x2=\"194\" y2=\"94\"/><line x1=\"196\" y1=\"30\" x2=\"228\" y2=\"30\"/><polyline points=\"221,26.2 228,30 221,33.8\"/></g><text x=\"80\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">表の顔</text></svg>"
+  },
+  "etymology": "ラテン語 frons(ひたい・顔)→ 顔を向けている側 → 前・正面 → 人目に見せる表の顔 → 見せかけ・隠れみの/(戦いの)前線・(活動の)分野/(天気の)前線",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the part or side of something that faces forward or is seen first."
+    },
+    {
+      "pos": "名詞",
+      "text": "a way of behaving or an organization that hides the real feelings or activity."
+    },
+    {
+      "pos": "動詞",
+      "text": "to face something, or to be the leader or public face of a group."
+    },
+    {
+      "pos": "名詞",
+      "text": "an area where fighting happens, or a particular area of activity."
+    }
+  ],
+  "cautions": [
+    "a front for A=Aの隠れみの(表向きの店・団体):The shop was a front for drug dealing.",
+    "put up a (brave) front=(つらいのに)平気なふりをする。front は「人に見せる顔」",
+    "on the ... front=〜の面では(on the economic front=経済面では)。「前線」から「分野」へ広がった",
+    "facade=建物の正面から「うわべ」/front=「裏の活動を隠す表の看板」の意が強い。in front of(前に)と in the front of(内部の前方に)の区別も狙われる"
+  ],
+  "patterns": [
+    {
+      "form": "in front of A",
+      "meaning": "Aの前に"
+    },
+    {
+      "form": "in the front of A",
+      "meaning": "Aの(内部の)前方に"
+    },
+    {
+      "form": "a front for A",
+      "meaning": "Aの隠れみの"
+    },
+    {
+      "form": "put up a brave front",
+      "meaning": "平気なふりをする"
+    },
+    {
+      "form": "on the A front",
+      "meaning": "Aの面で"
+    },
+    {
+      "form": "a cold front",
+      "meaning": "寒冷前線"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "位置",
+      "en": "There is a tall tree in front of the school.",
+      "ja": "学校の前に高い木がある。"
+    },
+    {
+      "source": "original",
+      "label": "座席",
+      "en": "I always sit in the front of the bus.",
+      "ja": "私はいつもバスの前のほうに座る。"
+    },
+    {
+      "source": "original",
+      "label": "隠れみの",
+      "en": "The restaurant was just a front for illegal gambling.",
+      "ja": "そのレストランは違法賭博の隠れみのにすぎなかった。"
+    },
+    {
+      "source": "original",
+      "label": "ふり",
+      "en": "She put up a brave front, but she was deeply hurt.",
+      "ja": "彼女は平気なふりをしていたが、深く傷ついていた。"
+    },
+    {
+      "source": "original",
+      "label": "分野",
+      "en": "On the economic front, the news is more hopeful.",
+      "ja": "経済面では、ニュースはもっと希望が持てる。"
+    },
+    {
+      "source": "original",
+      "label": "天気",
+      "en": "A cold front will bring rain tomorrow.",
+      "ja": "寒冷前線が明日雨をもたらすだろう。"
+    }
+  ],
+  "check_points": [
+    "a front for A の意味が言えるか",
+    "in front of と in the front of のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "in front of の区別は文法問題の定番。長文では a front for(隠れみの)・on the ... front(〜の面で)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6198
+    }
+  ]
+}

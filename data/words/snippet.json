@@ -1,0 +1,94 @@
+{
+  "word": "snippet",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsnɪpɪt/",
+  "core_image": {
+    "text": "長いものから、ちょきんと切りとった切れ端",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"70\" width=\"120\" height=\"20\"/><line x1=\"100\" y1=\"70\" x2=\"100\" y2=\"90\"/><rect x=\"170\" y=\"104\" width=\"30\" height=\"20\"/><circle cx=\"104\" cy=\"56\" r=\"6\"/><circle cx=\"120\" cy=\"56\" r=\"6\"/><line x1=\"108\" y1=\"61\" x2=\"122\" y2=\"80\"/><line x1=\"116\" y1=\"61\" x2=\"102\" y2=\"80\"/><line x1=\"146\" y1=\"86\" x2=\"166\" y2=\"104\"/><polyline points=\"163.3,96.5 166,104 158.2,102.2\"/></g><text x=\"186\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切れ端</text></svg>"
+  },
+  "etymology": "snip(はさみでちょきんと切る)+ -et(小さいもの)→ 切りとった小さな切れ端 → (会話・情報・文章・音楽の)断片・一部分",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small piece of something, especially of information or conversation."
+    }
+  ],
+  "cautions": [
+    "snippets of conversation=(聞こえてきた)会話の断片。全体ではなく「切りとった一部」がポイント",
+    "fragment=壊れて欠けたかけら/snippet=長いものから一部分を切りとったもの",
+    "excerpt=本・映画などから「選んで」抜き出した一節(まとまりがある)/snippet=短く切れた断片",
+    "tidbit=おもしろい情報の一片/snippet=量の少ない断片(おもしろさは問わない)"
+  ],
+  "patterns": [
+    {
+      "form": "a snippet of A",
+      "meaning": "Aの断片"
+    },
+    {
+      "form": "snippets of conversation",
+      "meaning": "会話の断片"
+    },
+    {
+      "form": "a news snippet",
+      "meaning": "短いニュース"
+    },
+    {
+      "form": "a snippet of music",
+      "meaning": "曲の一部分"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "会話",
+      "en": "I overheard snippets of their conversation on the train.",
+      "ja": "電車で彼らの会話がとぎれとぎれに聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "情報",
+      "en": "The article only gave a snippet of the full story.",
+      "ja": "その記事は話全体のほんの一部しか伝えていなかった。"
+    },
+    {
+      "source": "original",
+      "label": "音楽",
+      "en": "The radio played a short snippet of the new song.",
+      "ja": "ラジオは新曲の短い一部分を流した。"
+    },
+    {
+      "source": "original",
+      "label": "検索",
+      "en": "Search results show a snippet of text from each page.",
+      "ja": "検索結果には各ページの文章の一部が表示される。"
+    },
+    {
+      "source": "original",
+      "label": "記憶",
+      "en": "Only snippets of that day remain in my memory.",
+      "ja": "その日のことは断片しか記憶に残っていない。"
+    },
+    {
+      "source": "original",
+      "label": "映像",
+      "en": "They posted a snippet of the speech online.",
+      "ja": "彼らはそのスピーチの一部をネットに投稿した。"
+    }
+  ],
+  "check_points": [
+    "excerpt・fragment とのちがいが言えるか",
+    "snippets of conversation が訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「会話・情報の断片」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6202
+    }
+  ]
+}

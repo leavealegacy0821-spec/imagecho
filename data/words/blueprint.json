@@ -1,0 +1,98 @@
+{
+  "word": "blueprint",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈbluːˌprɪnt/",
+  "core_image": {
+    "text": "建てる前に引いた、全体の設計図",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"40\" width=\"110\" height=\"80\"/><polyline points=\"55,100 55,75 85,58 115,75 115,100 55,100\"/><rect x=\"77\" y=\"82\" width=\"14\" height=\"18\"/><circle cx=\"186\" cy=\"52\" r=\"10\"/><line x1=\"186\" y1=\"62\" x2=\"186\" y2=\"106\"/><line x1=\"186\" y1=\"106\" x2=\"176\" y2=\"140\"/><line x1=\"186\" y1=\"106\" x2=\"196\" y2=\"140\"/><line x1=\"186\" y1=\"72\" x2=\"146\" y2=\"78\"/><line x1=\"186\" y1=\"72\" x2=\"204\" y2=\"96\"/></g><text x=\"85\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">設計図</text></svg>"
+  },
+  "etymology": "blue(青)+ print(焼きつけ)→ 昔の設計図は青地に白い線で焼きつけた → 建物・機械の設計図 → (計画・行動の)青写真・手本となる案",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a photographic print of a plan for a building or machine."
+    },
+    {
+      "pos": "名詞",
+      "text": "a detailed plan or a model for how to achieve something."
+    }
+  ],
+  "cautions": [
+    "a blueprint for A=Aのための青写真(詳しい計画・手本)。for をとることが多い",
+    "plan=計画一般/blueprint=最初に全体像を細部まで描いた「設計図」としての計画",
+    "template=同じ形をくり返し作る型紙/blueprint=1つのものを作るための全体の図",
+    "遺伝子(DNA)を「生命の設計図」と言うときにも使う:a genetic blueprint"
+  ],
+  "patterns": [
+    {
+      "form": "a blueprint for A",
+      "meaning": "Aの青写真・設計図"
+    },
+    {
+      "form": "draw up a blueprint",
+      "meaning": "設計図(計画案)を作る"
+    },
+    {
+      "form": "a genetic blueprint",
+      "meaning": "遺伝子の設計図"
+    },
+    {
+      "form": "follow the blueprint",
+      "meaning": "設計図どおりに進める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "建築",
+      "en": "The architect showed us the blueprints for the new library.",
+      "ja": "建築家は新しい図書館の設計図を見せてくれた。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The report offers a blueprint for reforming the school system.",
+      "ja": "その報告書は学校制度を改革するための青写真を示している。"
+    },
+    {
+      "source": "original",
+      "label": "DNA",
+      "en": "DNA contains the genetic blueprint of every living thing.",
+      "ja": "DNAにはあらゆる生物の遺伝子の設計図が入っている。"
+    },
+    {
+      "source": "original",
+      "label": "手本",
+      "en": "Their success became a blueprint for other small towns.",
+      "ja": "彼らの成功はほかの小さな町の手本になった。"
+    },
+    {
+      "source": "original",
+      "label": "作成",
+      "en": "The committee drew up a blueprint for peace.",
+      "ja": "委員会は和平の計画案を作った。"
+    },
+    {
+      "source": "original",
+      "label": "実行",
+      "en": "The builders followed the blueprint exactly.",
+      "ja": "建設業者は設計図どおりに正確に作業した。"
+    }
+  ],
+  "check_points": [
+    "a blueprint for A の意味が言えるか",
+    "plan とのちがい(全体の設計図)が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「計画・手本」や「遺伝子の設計図」の比喩として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6199
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "word": "template",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtɛmplət/",
+  "core_image": {
+    "text": "同じ形を何度も写しとる型紙",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"24\" y=\"44\" width=\"70\" height=\"70\"/><polygon points=\"59,58 78,96 40,96\"/><polygon points=\"130,96 148,62 166,96\"/><polygon points=\"176,130 194,96 212,130\"/><line x1=\"100\" y1=\"80\" x2=\"124\" y2=\"80\"/><polyline points=\"117,76.2 124,80 117,83.8\"/></g><text x=\"59\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">型紙</text></svg>"
+  },
+  "etymology": "元は建築・工作で使う「型板」(templet)→ その形に合わせて同じ物を何度も切り出す → 型紙・ひな形 → (文書・データの)テンプレート/(後のものの)手本",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a shape cut from metal, paper, etc. used to make many copies of the same shape."
+    },
+    {
+      "pos": "名詞",
+      "text": "a document or file with a set format that you use as a starting point."
+    },
+    {
+      "pos": "名詞",
+      "text": "something that is used as a model for others to copy."
+    }
+  ],
+  "cautions": [
+    "日本語の「テンプレ(ありきたり)」のような悪い意味はなく、ふつうは中立の「ひな形・手本」",
+    "a template for A=Aのひな形・手本(The plan became a template for other cities.)",
+    "blueprint=1つの物を建てるための全体の設計図/template=同じ形をくり返し作るための型",
+    "model=手本一般/template=そのまま当てはめて写せる「型」"
+  ],
+  "patterns": [
+    {
+      "form": "a template for A",
+      "meaning": "Aのひな形・手本"
+    },
+    {
+      "form": "use A as a template",
+      "meaning": "Aを型として使う"
+    },
+    {
+      "form": "a letter template",
+      "meaning": "手紙のひな形"
+    },
+    {
+      "form": "serve as a template",
+      "meaning": "手本となる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "工作",
+      "en": "Cut out the star using the paper template.",
+      "ja": "紙の型紙を使って星を切り抜きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "文書",
+      "en": "You can use this template to write your report.",
+      "ja": "このひな形を使ってレポートを書くことができる。"
+    },
+    {
+      "source": "original",
+      "label": "手本",
+      "en": "The program served as a template for similar projects abroad.",
+      "ja": "その計画は海外の似た事業の手本となった。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "DNA acts as a template for making new copies of itself.",
+      "ja": "DNAは自分の新しい複製を作るための鋳型として働く。"
+    },
+    {
+      "source": "original",
+      "label": "型",
+      "en": "She used her mother's old recipe as a template.",
+      "ja": "彼女は母の古いレシピを型として使った。"
+    },
+    {
+      "source": "original",
+      "label": "ビジネス",
+      "en": "Many companies copied this template for online sales.",
+      "ja": "多くの会社がこのオンライン販売のやり方を手本にした。"
+    }
+  ],
+  "check_points": [
+    "blueprint とのちがい(くり返し写す型)が言えるか",
+    "serve as a template の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「手本・ひな形」、生物の話で「鋳型」として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6200
+    }
+  ]
+}

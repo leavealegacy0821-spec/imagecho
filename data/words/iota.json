@@ -1,0 +1,90 @@
+{
+  "word": "iota",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/aɪˈoʊtə/",
+  "core_image": {
+    "text": "文字の中でいちばん小さい一画",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"40\" width=\"120\" height=\"80\"/><line x1=\"56\" y1=\"60\" x2=\"56\" y2=\"100\"/><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"100\"/><circle cx=\"104\" cy=\"96\" r=\"2\"/><line x1=\"122\" y1=\"60\" x2=\"122\" y2=\"100\"/><line x1=\"180\" y1=\"70\" x2=\"110\" y2=\"92\"/><polyline points=\"117.8,93.6 110,92 115.5,86.2\"/></g><text x=\"190\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ほんの少し</text></svg>"
+  },
+  "etymology": "ギリシャ文字 ι(イオタ:アルファベットでいちばん小さい文字)→ ごく小さなもの → not one iota=ほんの少しも〜ない",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an extremely small amount, used especially in negative sentences."
+    }
+  ],
+  "cautions": [
+    "ほぼ否定文で使う:not one iota / not an iota of A=Aがまったくない",
+    "There is not an iota of truth in it.=それには真実のかけらもない",
+    "modicum=「最低限ほどほどの」少量(a modicum of sense)/iota=「ゼロに近い」ごくわずか、否定で使う",
+    "shred / scrap も not a shred of evidence のように否定で使うが、iota は「量・程度」の小ささに使う"
+  ],
+  "patterns": [
+    {
+      "form": "not one iota",
+      "meaning": "少しも〜ない"
+    },
+    {
+      "form": "not an iota of A",
+      "meaning": "Aがまったくない"
+    },
+    {
+      "form": "change not one iota",
+      "meaning": "少しも変わらない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "真実",
+      "en": "There is not an iota of truth in that rumor.",
+      "ja": "そのうわさには真実のかけらもない。"
+    },
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "His opinion has not changed one iota.",
+      "ja": "彼の意見は少しも変わっていない。"
+    },
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "They found not an iota of evidence against him.",
+      "ja": "彼に不利な証拠は少しも見つからなかった。"
+    },
+    {
+      "source": "original",
+      "label": "関心",
+      "en": "She showed not one iota of interest in the plan.",
+      "ja": "彼女はその計画にまったく興味を示さなかった。"
+    },
+    {
+      "source": "original",
+      "label": "譲歩",
+      "en": "The company refused to move one iota on prices.",
+      "ja": "その会社は価格について一歩も譲ろうとしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "後悔",
+      "en": "I don't feel an iota of regret.",
+      "ja": "私は少しも後悔していない。"
+    }
+  ],
+  "check_points": [
+    "not one iota の意味が言えるか",
+    "modicum とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "否定の強調 not an iota of として長文・言いかえ問題に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6207
+    }
+  ]
+}
