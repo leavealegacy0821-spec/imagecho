@@ -1,0 +1,102 @@
+{
+  "word": "verse",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/vɜːrs/",
+  "core_image": {
+    "text": "行の終わりで、くるりと向きを変えて折り返す詩の行",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"40\" y1=\"40\" x2=\"150\" y2=\"40\"/><path d=\"M150 40 Q166 50 150 60\"/><line x1=\"150\" y1=\"60\" x2=\"40\" y2=\"60\"/><line x1=\"40\" y1=\"80\" x2=\"150\" y2=\"80\"/><path d=\"M150 80 Q166 90 150 100\"/><line x1=\"150\" y1=\"100\" x2=\"40\" y2=\"100\"/><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"116\"/><polyline points=\"43.8,109 40,116 36.2,109\"/></g><text x=\"178\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">折り返す</text></svg>"
+  },
+  "etymology": "ラテン語 versus(すきで畑を耕すときに向きを変えること → 折り返した列:vertere=向きを変える。reverse・convert と同じ根)→ 行の終わりで折り返す文 → ①韻文・詩(不可算) ②(詩・歌の)節・1番 ③(聖書の)節",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "writing arranged in lines with a regular rhythm; poetry."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of lines in a poem or song."
+    }
+  ],
+  "cautions": [
+    "「韻文・詩」の意味では不可算(in verse)、「(歌の)1番・節」の意味では可算(the second verse)",
+    "⇔ prose(区切らずに続ける散文)",
+    "poem=1編の詩(可算)/poetry=詩というジャンル全体/verse=行で区切ってリズムをつけた文の形",
+    "歌の「サビ」は chorus、それ以外の「〜番」が verse"
+  ],
+  "patterns": [
+    {
+      "form": "in verse",
+      "meaning": "韻文で"
+    },
+    {
+      "form": "the first / second verse",
+      "meaning": "(歌・詩の)1番/2番"
+    },
+    {
+      "form": "a verse of A",
+      "meaning": "A(詩・歌)の1節"
+    },
+    {
+      "form": "free verse",
+      "meaning": "自由詩"
+    },
+    {
+      "form": "prose and verse",
+      "meaning": "散文と韻文"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "韻文",
+      "en": "Shakespeare wrote many of his plays in verse.",
+      "ja": "シェイクスピアは劇の多くを韻文で書いた。"
+    },
+    {
+      "source": "original",
+      "label": "節",
+      "en": "Let's sing the first verse again.",
+      "ja": "1番をもう一度歌いましょう。"
+    },
+    {
+      "source": "original",
+      "label": "1節",
+      "en": "She read a verse of the poem aloud in class.",
+      "ja": "彼女は授業でその詩の1節を音読した。"
+    },
+    {
+      "source": "original",
+      "label": "自由詩",
+      "en": "Free verse does not follow a fixed rhythm or rhyme.",
+      "ja": "自由詩は決まったリズムや韻に従わない。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "The book contains both prose and verse.",
+      "ja": "その本には散文と韻文の両方が入っている。"
+    },
+    {
+      "source": "original",
+      "label": "合唱",
+      "en": "Each verse of the song is followed by the chorus.",
+      "ja": "その歌の各節のあとにサビが続く。"
+    }
+  ],
+  "check_points": [
+    "prose とのちがいを言えるか",
+    "poem / poetry / verse のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文学・音楽の長文で「韻文・(歌の)節」。可算・不可算で意味が変わる点に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6316
+    }
+  ]
+}

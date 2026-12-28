@@ -1,0 +1,102 @@
+{
+  "word": "candidate",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkændɪdət/",
+  "core_image": {
+    "text": "「わたしが」と名乗り出て、選ばれるのを待つ人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"56\" y2=\"96\"/><line x1=\"70\" y1=\"74\" x2=\"96\" y2=\"54\"/><rect x=\"140\" y=\"96\" width=\"50\" height=\"44\"/><line x1=\"155\" y1=\"96\" x2=\"175\" y2=\"96\"/><rect x=\"158\" y=\"70\" width=\"14\" height=\"20\"/><line x1=\"160\" y1=\"62\" x2=\"100\" y2=\"40\" stroke-dasharray=\"5 5\"/><polyline points=\"105.3,46 100,40 107.9,38.8\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">選ばれる?</text><text x=\"50\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">候補者</text></svg>"
+  },
+  "etymology": "ラテン語 candidatus(白い衣を着た人:古代ローマで官職に立つ人は真っ白な服を着た。candid=白い・ありのままの と同じ根)→ 選ばれようと名乗り出た人 → ①(選挙の)候補者 ②(職・試験の)志願者・受験者 ③〜になりそうなもの・人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is trying to be elected or chosen for a job."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person taking an exam, or a person or thing likely to be chosen for something."
+    }
+  ],
+  "cautions": [
+    "「候補者」は選挙だけでなく、就職の応募者・試験の受験者にも使う",
+    "a candidate for A=Aの候補(for が基本。A は職・地位)",
+    "人以外にも:a strong candidate for the cause=原因の有力候補",
+    "nominee=推されて候補に名前を挙げられた人/candidate=選ばれる立場にいる人(自分で名乗り出ることも)"
+  ],
+  "patterns": [
+    {
+      "form": "a candidate for A",
+      "meaning": "Aの候補者・志願者"
+    },
+    {
+      "form": "stand / run as a candidate",
+      "meaning": "候補者として立候補する"
+    },
+    {
+      "form": "a presidential candidate",
+      "meaning": "大統領候補"
+    },
+    {
+      "form": "a strong / likely candidate",
+      "meaning": "有力な候補"
+    },
+    {
+      "form": "a candidate for the job",
+      "meaning": "その職の応募者"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "選挙",
+      "en": "Three candidates are running for mayor this year.",
+      "ja": "今年は3人の候補者が市長選に出馬している。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "She is a candidate for the student council president.",
+      "ja": "彼女は生徒会長の候補者だ。"
+    },
+    {
+      "source": "original",
+      "label": "就職",
+      "en": "We interviewed ten candidates for the position.",
+      "ja": "その職のために10人の応募者を面接した。"
+    },
+    {
+      "source": "original",
+      "label": "試験",
+      "en": "Candidates must write their names on the answer sheet.",
+      "ja": "受験者は解答用紙に名前を書かなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "有力",
+      "en": "This small town is a strong candidate to host the festival.",
+      "ja": "この小さな町は祭りの開催地の有力候補だ。"
+    },
+    {
+      "source": "original",
+      "label": "もの",
+      "en": "Stress is a likely candidate for the cause of his illness.",
+      "ja": "ストレスが彼の病気の原因としてありそうなものだ。"
+    }
+  ],
+  "check_points": [
+    "選挙以外(応募者・受験者)の意味で読めるか",
+    "a candidate for A の for を使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "選挙・就職の長文で必須。「受験者」「〜の有力候補(もの)」の意味が言いかえ問題で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6308
+    }
+  ]
+}

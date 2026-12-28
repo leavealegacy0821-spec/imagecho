@@ -1,0 +1,98 @@
+{
+  "word": "electorate",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪˈlektərət/",
+  "core_image": {
+    "text": "投票できる人を、ひとかたまりにまとめた全体",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><circle cx=\"130\" cy=\"52\" r=\"10\"/><line x1=\"130\" y1=\"62\" x2=\"130\" y2=\"106\"/><line x1=\"130\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"130\" y1=\"106\" x2=\"140\" y2=\"140\"/><path d=\"M28 34 L28 26 L142 26 L142 34\"/><line x1=\"150\" y1=\"90\" x2=\"182\" y2=\"90\"/><polyline points=\"175,86.2 182,90 175,93.8\"/><rect x=\"190\" y=\"104\" width=\"34\" height=\"36\"/><line x1=\"200\" y1=\"104\" x2=\"214\" y2=\"104\"/></g><text x=\"85\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">有権者(全体)</text></svg>"
+  },
+  "etymology": "elect(e=外へ + legere=選び取る)+ -orate(〜の集まり・身分)→ 選ぶ力をもつ人のかたまり → ①(ある国・地域の)有権者全体 ②選挙民",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "all the people in a country or area who have the right to vote."
+    }
+  ],
+  "cautions": [
+    "1人の有権者ではなく「有権者全体」を指す集合名詞(the electorate)。1人は a voter",
+    "the electorate は単数・複数どちらの扱いもある(イギリスは複数扱いも多い)",
+    "voter=票を入れる1人/electorate=投票できる人をまとめた全体/constituency=1つの選挙区(の人々)",
+    "「選挙」は election。electorate と混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "the electorate",
+      "meaning": "有権者全体"
+    },
+    {
+      "form": "the young electorate",
+      "meaning": "若い有権者層"
+    },
+    {
+      "form": "appeal to the electorate",
+      "meaning": "有権者に訴える"
+    },
+    {
+      "form": "a large / small electorate",
+      "meaning": "有権者が多い/少ない"
+    },
+    {
+      "form": "N% of the electorate",
+      "meaning": "有権者のN%"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "全体",
+      "en": "Only half of the electorate voted in the last election.",
+      "ja": "前回の選挙では有権者の半分しか投票しなかった。"
+    },
+    {
+      "source": "original",
+      "label": "訴える",
+      "en": "The party appealed to the electorate with promises of lower taxes.",
+      "ja": "その党は減税の約束で有権者に訴えた。"
+    },
+    {
+      "source": "original",
+      "label": "若者",
+      "en": "Politicians are trying to win the support of the young electorate.",
+      "ja": "政治家たちは若い有権者層の支持を得ようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "割合",
+      "en": "About 30% of the electorate is over sixty-five.",
+      "ja": "有権者の約30%が65歳を超えている。"
+    },
+    {
+      "source": "original",
+      "label": "意思",
+      "en": "The electorate made it clear that they wanted change.",
+      "ja": "有権者は変化を望んでいることをはっきり示した。"
+    },
+    {
+      "source": "original",
+      "label": "voter",
+      "en": "Every voter is part of the electorate, but not everyone in the country is.",
+      "ja": "投票者はみな有権者全体の一部だが、国民全員がそうではない。"
+    }
+  ],
+  "check_points": [
+    "electorate が「1人」ではなく「全体」だと言えるか",
+    "voter / election とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "選挙・民主主義の長文で「有権者(全体)」。the electorate を voters に言いかえる設問。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6309
+    }
+  ]
+}

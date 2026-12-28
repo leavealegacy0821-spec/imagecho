@@ -1,0 +1,102 @@
+{
+  "word": "migration",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/maɪˈɡreɪʃən/",
+  "core_image": {
+    "text": "群れが元の場所を離れて、まるごと別の場所へ移っていく流れ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M30 50 Q36 44 42 50 Q48 44 54 50\"/><path d=\"M62 38 Q68 32 74 38 Q80 32 86 38\"/><path d=\"M66 64 Q72 58 78 64 Q84 58 90 64\"/><path d=\"M98 50 Q104 44 110 50 Q116 44 122 50\"/><line x1=\"132\" y1=\"50\" x2=\"200\" y2=\"50\"/><polyline points=\"193,46.2 200,50 193,53.8\"/><path d=\"M20 140 L40 110 L60 140\"/><path d=\"M180 140 L200 118 L220 140\"/></g><text x=\"164\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">大移動</text></svg>"
+  },
+  "etymology": "migrate(ラテン語 migrare=住む場所を移す)+ -tion → 住む場所をまるごと移すこと → ①(鳥・動物の)渡り・季節移動 ②(人の)移住・人口移動 ③(データなどの)移行",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the movement of animals or birds from one place to another, often with the seasons."
+    },
+    {
+      "pos": "名詞",
+      "text": "the movement of a large number of people to a new place to live or work."
+    }
+  ],
+  "cautions": [
+    "方向を言わない「移動」そのもの。国から出る=emigration、国に入る=immigration",
+    "人にも動物にも使う(the migration of birds=鳥の渡り)",
+    "季節ごとに行き来する移動にも、一方向の移住にも使う",
+    "commute=毎日行き帰りする通勤/migration=住む場所ごと移す"
+  ],
+  "patterns": [
+    {
+      "form": "the migration of A",
+      "meaning": "Aの移動・渡り"
+    },
+    {
+      "form": "migration from A to B",
+      "meaning": "AからBへの移住"
+    },
+    {
+      "form": "seasonal migration",
+      "meaning": "季節移動"
+    },
+    {
+      "form": "mass migration",
+      "meaning": "大規模な移住"
+    },
+    {
+      "form": "rural-urban migration",
+      "meaning": "農村から都市への人口移動"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "渡り",
+      "en": "The migration of birds has been studied for centuries.",
+      "ja": "鳥の渡りは何世紀もの間研究されてきた。"
+    },
+    {
+      "source": "original",
+      "label": "移住",
+      "en": "Migration from rural areas to cities increased rapidly.",
+      "ja": "農村から都市への移住が急速に増えた。"
+    },
+    {
+      "source": "original",
+      "label": "季節",
+      "en": "Some whales make a seasonal migration of over 10,000 kilometers.",
+      "ja": "1万キロ以上の季節移動をするクジラもいる。"
+    },
+    {
+      "source": "original",
+      "label": "大規模",
+      "en": "The war caused a mass migration of people across the border.",
+      "ja": "戦争で国境を越える人々の大規模な移動が起きた。"
+    },
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "Climate change may affect the migration patterns of animals.",
+      "ja": "気候変動は動物の移動のパターンに影響するかもしれない。"
+    },
+    {
+      "source": "original",
+      "label": "移行",
+      "en": "The data migration to the new system took two weeks.",
+      "ja": "新しいシステムへのデータの移行に2週間かかった。"
+    }
+  ],
+  "check_points": [
+    "emigration / immigration とのちがい(方向)を言えるか",
+    "動物の「渡り」でも読めるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "人口・環境・動物の長文で頻出。emigrate / immigrate / migrate の区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6311
+    }
+  ]
+}

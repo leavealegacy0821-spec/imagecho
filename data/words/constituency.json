@@ -1,0 +1,102 @@
+{
+  "word": "constituency",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kənˈstɪtʃuənsi/",
+  "core_image": {
+    "text": "1人の代表を選び出すために、線で区切られたまとまり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M20 30 L80 22 L96 70 L40 86 Z\"/><path d=\"M96 70 L80 22 L150 28 L156 78 Z\"/><path d=\"M156 78 L150 28 L220 36 L212 90 Z\"/><circle cx=\"74\" cy=\"74\" r=\"4\"/><circle cx=\"118\" cy=\"44\" r=\"4\"/><circle cx=\"128\" cy=\"58\" r=\"4\"/><circle cx=\"186\" cy=\"46\" r=\"4\"/><line x1=\"120\" y1=\"96\" x2=\"120\" y2=\"140\"/><rect x=\"104\" y=\"112\" width=\"32\" height=\"28\"/></g><text x=\"52\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">選挙区</text><text x=\"184\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">区</text></svg>"
+  },
+  "etymology": "constituent(con=いっしょに + stituere=立てる・作り上げる:代表を立てる人たち)+ -ency → いっしょに代表を立てる人々のまとまり → ①選挙区 ②(その選挙区の)有権者 ③支持層",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area that elects a representative, or the voters who live there."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of people who support a person or idea."
+    }
+  ],
+  "cautions": [
+    "「土地(区域)」だけでなく「そこに住む有権者たち」も指す",
+    "議員は自分の constituency の人々=constituents の声を代表する",
+    "electorate=国や地域の有権者全体/constituency=1つの選挙区(とその人々)",
+    "「支持層」の意味も:a strong constituency among young people"
+  ],
+  "patterns": [
+    {
+      "form": "a constituency",
+      "meaning": "選挙区"
+    },
+    {
+      "form": "represent a constituency",
+      "meaning": "選挙区を代表する"
+    },
+    {
+      "form": "in one's constituency",
+      "meaning": "自分の選挙区で"
+    },
+    {
+      "form": "a constituency of A",
+      "meaning": "Aからなる支持層"
+    },
+    {
+      "form": "constituents",
+      "meaning": "選挙区の有権者たち"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "選挙区",
+      "en": "The country is divided into 300 constituencies.",
+      "ja": "その国は300の選挙区に分けられている。"
+    },
+    {
+      "source": "original",
+      "label": "代表",
+      "en": "She has represented this constituency for twelve years.",
+      "ja": "彼女は12年間この選挙区を代表してきた。"
+    },
+    {
+      "source": "original",
+      "label": "地元",
+      "en": "The politician went back to his constituency every weekend.",
+      "ja": "その政治家は毎週末、自分の選挙区に帰った。"
+    },
+    {
+      "source": "original",
+      "label": "人々",
+      "en": "The whole constituency was angry about the closing of the hospital.",
+      "ja": "選挙区の人々全体が病院の閉鎖に怒っていた。"
+    },
+    {
+      "source": "original",
+      "label": "支持層",
+      "en": "The new policy has a large constituency among working parents.",
+      "ja": "その新しい政策は働く親たちの間に大きな支持層がある。"
+    },
+    {
+      "source": "original",
+      "label": "constituents",
+      "en": "A good politician listens to the voices of her constituents.",
+      "ja": "よい政治家は選挙区の有権者たちの声を聞く。"
+    }
+  ],
+  "check_points": [
+    "「区域」と「その有権者」の両方で読めるか",
+    "electorate とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治の長文で「選挙区」。constituent(有権者・構成要素)との関係も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6310
+    }
+  ]
+}
