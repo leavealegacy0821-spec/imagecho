@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#10131a">
+<meta name="theme-color" content="#0e0f12">
 <meta name="robots" content="noindex, nofollow">
 <meta name="format-detection" content="telephone=no">
 <!-- iPhone のホーム画面に追加したときの設定 -->
@@ -17,8 +17,6 @@
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="css/style.css">
-<!-- 見た目は「墨と金」に決定(style.css の上に重ねる) -->
-<link rel="stylesheet" href="css/themes/b.css">
 </head>
 <body>
 <div id="app">
@@ -26,7 +24,7 @@
   <header id="masthead" hidden>
     <h1 class="title"><a href="#/">単語イメージ帳</a></h1>
     <form id="search-form" class="search" role="search" autocomplete="off">
-      <label for="q" class="search-label">検索</label>
+      <label for="q" class="search-label"><span class="sr">検索</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></span></label>
       <input id="q" class="search-input" type="search" inputmode="search" enterkeyhint="search"
              placeholder="英単語・日本語" autocapitalize="off" autocorrect="off" spellcheck="false">
       <button type="button" id="q-clear" class="search-clear" hidden>消す</button>
@@ -40,7 +38,10 @@
   <p id="sync" class="sync" hidden></p>
 </div>
 
-<!-- 単語詳細の画面下に固定する、前後移動とマークのボタン -->
+<!-- 単語詳細以外の画面の下に浮くタブバー -->
+<nav id="tabs" class="tabs" aria-label="画面の切り替え" hidden></nav>
+
+<!-- 単語詳細の画面下に浮く、前後移動とマークのボタン -->
 <nav id="pager" class="pager" aria-label="前後の単語とマーク" hidden></nav>
 
 <!-- 小さなお知らせ(読み上げ非対応など) -->

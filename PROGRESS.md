@@ -182,3 +182,13 @@
 - gen/820(見張る・やりくり・人への態度):keep an eye on, keep track of, lose sight of, let go of, make do with, make fun of, speak ill of, single out, run short of, look back on
 - イディオムは計191。groups.json の「イディオム:〜」に全部入れ、まとまりを新しく9個ほど追加
 - まだ無い定番(次の候補):give way to, keep in touch with, look out for 型の句動詞、in addition to, in favor of, in terms of 型の群前置詞、at large, by and large, as a rule, under way, up to date, no more than, had better, might as well など
+
+## 2026-12-28 デザインの作り直し(本人の了承済み)
+
+- 「墨と金」をやめ、デザインの型(アクセント1色・カード・下に浮くバー)で全画面を作り直した。前の版は `backup-sumi-kin-design` ブランチに残してある
+- 地 #0e0f12、アクセントはオレンジ #ff7a3d の1色だけ(押すボタン・例文の見出し語・苦手・進み具合)。線画のカードだけ紙の色。決まりごとは `css/style.css` の先頭に書いた
+- ホーム:続きからのカードを一番上に、数字3つ(苦手・覚えた・全単語)、まとまり/単語集/自分の の切り替え。まとまりは語の並び1行だけ(説明文の壁をやめた)
+- 新しい画面 `#/group/<番号>`:まとまりの語を「語=一言」(groups.json の note)で比べる一覧
+- 単語詳細:項目へ飛ぶボタンの列、語源を「→」ごとに段に、下に浮く前後・苦手・覚えたのバー。9項目と例文は削っていない
+- 検索:まとまりの名前に合うものを先に出す。単語は 見出し語の一致 → 核となるイメージの一致 → 索引の日本語の一致 の順
+- `css/themes/b.css` は削除(元に戻すときは backup ブランチから)

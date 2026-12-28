@@ -3,7 +3,7 @@
 // ★アプリの部品(html / css / js / アイコン / manifest)を書き換えたら、
 //   下の APP_VERSION の数字を必ず1つ上げること。
 //   上げると新しい部品を取り直し、古い部品のキャッシュは消える。
-const APP_VERSION = 'v120';
+const APP_VERSION = 'v121';
 
 const APP_CACHE = 'imagecho-app-' + APP_VERSION; // アプリの部品
 const INDEX_CACHE = 'imagecho-index';            // data/index.json の控え
@@ -13,7 +13,6 @@ const WORDS_PREFIX = 'imagecho-words-';          // 単語ファイル(データ
 const SHELL = [
   './',
   'css/style.css',
-  'css/themes/b.css',
   'fonts/cormorantgaramond-var.woff2',
   'fonts/cormorantgaramond-italic-var.woff2',
   'js/app.js',

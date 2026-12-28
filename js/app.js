@@ -21,6 +21,7 @@ const $qClear = document.getElementById('q-clear');
 const $pager = document.getElementById('pager');
 const $sync = document.getElementById('sync');
 const $toast = document.getElementById('toast');
+const $tabs = document.getElementById('tabs');
 
 // ───────── 小さな道具 ─────────
 
@@ -75,13 +76,21 @@ const fmt = (n) => Number(n).toLocaleString('ja-JP');
 const two = (n) => String(n).padStart(2, '0');
 
 // 印や読み上げボタンの絵(すべて黒1色の図形。アプリ内で決めた固定の文字列)
-const ICONS = {
-  weak: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 15 14H1z" fill="currentColor"/></svg>',
-  known: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6.2 13 14 3" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>',
-  speaker: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3.5L11 4v12l-4.5-3.5H3z" fill="currentColor"/><path d="M13.5 7a4 4 0 0 1 0 6M15.6 4.6a7.6 7.6 0 0 1 0 10.8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>',
+const ICONS = { // 24px の格子・線 1.5px の1セット(css の .ico svg で線にする)
+  weak: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5 20.5 19h-17z"/><path d="M12 10v4"/></svg>',
+  known: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  speaker: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
+  back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>',
+  next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>',
+  home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z"/></svg>',
+  search: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>',
+  book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10a3 3 0 0 1 3 3V20H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h10"/></svg>',
+  flag: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 4 2.5 4H6"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
 };
 const MARK_NAMES = { weak: '苦手', known: '覚えた' };
 
+const markIcon = (kind) => icon(kind, kind === 'weak' ? 'is-weak' : '');
 function icon(name, cls) {
   const span = h('span', { class: 'ico' + (cls ? ' ' + cls : '') });
   span.innerHTML = ICONS[name];
@@ -153,14 +162,15 @@ function search(query) {
   const q = String(query).trim().toLowerCase();
   if (!q) return [];
   if (lastSearch.q === q) return lastSearch.items;
-  const exact = [], head = [], mid = [], ja = [];
+  const exact = [], head = [], mid = [], core = [], ja = [];
   for (const w of allWords) {
     const i = w._lw.indexOf(q);
     if (i === 0) (w._lw.length === q.length ? exact : head).push(w);
     else if (i > 0) mid.push(w);
+    else if (String(w.core || '').toLowerCase().includes(q)) core.push(w);
     else if (w._ja.includes(q)) ja.push(w);
   }
-  const items = exact.concat(head, mid, ja).map((w) => ({ w }));
+  const items = exact.concat(head, mid, core, ja).map((w) => ({ w }));
   lastSearch = { q, items };
   return items;
 }
@@ -267,6 +277,7 @@ function parseHash() {
   const seg = path.split('/').filter(Boolean).map(safeDecode);
   if (seg[0] === 'list' && seg[1]) return { name: 'list', id: seg[1] };
   if (seg[0] === 'mine' && seg[1]) return { name: 'mine', id: seg[1] };
+  if (seg[0] === 'group' && seg[1]) return { name: 'group', index: Number(seg[1]) };
   if (seg[0] === 'marks' && MARK_NAMES[seg[1]]) return { name: 'marks', kind: seg[1] };
   if (seg[0] === 'word' && seg[1]) return { name: 'word', word: seg.slice(1).join('/'), params };
   if (seg[0] === 'search') return { name: 'home', q: params.get('q') || '' };
@@ -293,12 +304,14 @@ function route() {
   const r = parseHash();
   const y = revisit ? (scrollPos.get(cur.id) || 0) : 0;
   if (r.name === 'word') {
+    $tabs.hidden = true;
     renderWord(r, y);
   } else {
     $pager.hidden = true;
     document.body.classList.remove('has-pager');
     $sync.classList.remove('is-hidden');
-    const rows = r.name === 'list' ? renderList(r) : r.name === 'mine' ? renderMine(r)
+    renderTabs(r);
+    const rows = r.name === 'list' ? renderList(r) : r.name === 'mine' ? renderMine(r) : r.name === 'group' ? renderGroup(r)
       : r.name === 'marks' ? renderMarks(r) : r.name === 'sync' ? renderSync() : renderHome(r.q);
     window.scrollTo(0, y);
     if (rows) rows.draw(); // 戻した位置の行をすぐ描く
@@ -314,7 +327,7 @@ function backLink(href, label) {
     onclick: (e) => {
       if (cur.from === href) { e.preventDefault(); history.back(); }
     },
-  }, h('span', { class: 'crumb-arrow', 'aria-hidden': 'true' }, '‹'), label);
+  }, h('span', { class: 'crumb-arrow', 'aria-hidden': 'true' }, icon('back')), h('span', null, label));
 }
 
 function note(text) {
@@ -345,7 +358,7 @@ function mountRows(items, suffix, showRefs) {
           refs ? h('span', { class: 'row-ref' }, refs) : null),
         h('span', { class: 'row-core' }, w.core || '')),
       h('span', { class: 'row-mark', title: mark ? MARK_NAMES[mark] : null },
-        mark ? [icon(mark), h('span', { class: 'sr' }, MARK_NAMES[mark])] : null));
+        mark ? [markIcon(mark), h('span', { class: 'sr' }, MARK_NAMES[mark])] : null));
   };
 
   const draw = () => {
@@ -394,6 +407,57 @@ function showRows(rows) {
 
 // ───────── 画面1:単語集一覧(ホーム)/ 画面4:検索 ─────────
 
+// 下に浮くタブバー(単語詳細以外の画面)
+function renderTabs(r) {
+  const firstList = lists[0] ? '#/list/' + enc(lists[0].id) : '#/';
+  const on = r.name === 'home' ? (r.q ? 'search' : 'home') : r.name === 'list' ? 'list' : r.name === 'marks' ? 'marks' : '';
+  const tab = (key, href, ico, label, onclick) => h('a', {
+    href, 'aria-label': label, 'aria-current': on === key ? 'page' : null, onclick,
+  }, icon(ico));
+  $tabs.replaceChildren(
+    tab('home', '#/', 'home', 'ホーム'),
+    // 検索:検索欄にすぐ入力できるようにする(押した処理の中で直接フォーカスする)
+    tab('search', '#/', 'search', '検索', (e) => {
+      e.preventDefault();
+      const stay = ['home', 'list', 'sync'].includes(parseHash().name);
+      $masthead.hidden = false;
+      $q.focus();
+      window.scrollTo(0, 0);
+      if (!stay) location.hash = '#/';
+    }),
+    tab('list', firstList, 'book', '単語集'),
+    tab('marks', '#/marks/weak', 'flag', '印を付けた単語'));
+  $tabs.hidden = false;
+}
+
+// まとまりの名前「使い分け:見る」を、種類と名前に分ける
+function splitTitle(t) {
+  const i = String(t).indexOf(':');
+  return i > 0 ? [t.slice(0, i), t.slice(i + 1)] : ['', String(t)];
+}
+// まとまりの note「see=自然に目に入る ／ look=…」から、語ごとの一言を取り出す
+function notePhrases(note) {
+  const m = new Map();
+  for (const part of String(note || '').split('／')) {
+    const i = part.indexOf('=');
+    if (i > 0) m.set(part.slice(0, i).trim().toLowerCase(), part.slice(i + 1).trim());
+  }
+  return m;
+}
+const groupWords = (g) => flow.slice(g.start, g.start + g.size).map((it) => it.w);
+
+// まとまりの行(ホームと検索で使う)
+function groupRow(g, gi) {
+  const [kind, name] = splitTitle(g.title);
+  return h('li', null, h('a', { class: 'flow-g', href: '#/group/' + gi },
+    h('span', { class: 'flow-g-head' },
+      h('span', { class: 'flow-g-title' }, kind ? h('span', { class: 'flow-g-kind' }, kind) : null, name),
+      h('span', { class: 'flow-g-size' }, h('b', null, String(g.size)), ' 語')),
+    h('span', { class: 'flow-g-note', lang: 'en' }, groupWords(g).map((w) => w.word).join(' · '))));
+}
+
+let homeTab = 'groups'; // ホームの切り替え(まとまり/単語集/自分の)
+
 function renderHome(q) {
   $masthead.hidden = false;
   if ($q.value !== q) $q.value = q;
@@ -402,76 +466,137 @@ function renderHome(q) {
 
   if (!q.trim()) {
     const total = lists.reduce((sum, l) => sum + Number(l.count || 0), 0);
-    // めくって覚える:続きから/まとまりを選んで始める
+    // 続きから(画面の主役。押してほしいボタンはこの1つ)
     let resume = 0;
     try { resume = Number(localStorage.getItem(FLOW_KEY)) || 0; } catch (e) { resume = 0; }
     if (!(resume >= 0 && resume < flow.length)) resume = 0;
-    const flowBlock = flow.length
-      ? h('section', { class: 'block flow-home' },
-        h('h2', { class: 'block-h' }, h('span', null, 'めくって覚える'), h('span', { class: 'block-h-side' }, groups.length + ' まとまり')),
-        h('a', { class: 'flow-start', href: flowHref(resume) },
-          h('span', { class: 'flow-start-label' }, resume > 0 ? '続きから' : 'はじめから'),
-          h('span', { class: 'flow-start-word', lang: 'en' }, flow[resume].w.word),
-          h('span', { class: 'flow-start-group' }, groups[flow[resume].g].title)),
-        h('ul', { class: 'flow-groups' }, groups.map((g) =>
-          h('li', null, h('a', { class: 'flow-g', href: flowHref(g.start) },
-            h('span', { class: 'flow-g-title' }, g.title),
-            h('span', { class: 'flow-g-note' }, g.note),
-            h('span', { class: 'flow-g-size' }, g.size + ' 語'))))))
-      : '';
-    const mineBlock = h('section', { class: 'block mine-home' },
-      h('h2', { class: 'block-h' }, h('span', null, '自分のまとまり'), h('span', { class: 'block-h-side' }, mine.length + ' まとまり')),
-      mine.length
-        ? h('ul', { class: 'flow-groups' }, mine.map((g) => {
-          const items = mineItems(g);
-          return h('li', null, h('a', { class: 'flow-g', href: '#/mine/' + enc(g.id) },
-            h('span', { class: 'flow-g-title' }, g.title),
-            h('span', { class: 'flow-g-note', lang: 'en' }, items.map((it) => it.w.word).join(', ') || 'まだ単語がありません'),
-            h('span', { class: 'flow-g-size' }, items.length + ' 語')));
-        }))
-        : h('p', { class: 'mine-hint' }, '覚えたい単語を自分で選んで、自分だけのまとまりを作れます。'),
-      h('p', { class: 'mine-new' }, h('button', {
-        type: 'button', class: 'plain-btn',
-        onclick: () => { const g = newMine(); location.hash = '#/mine/' + enc(g.id) + '?new=1'; },
-      }, '＋ 新しいまとまりを作る')));
+    let hero = null;
+    if (flow.length) {
+      const it = flow[resume], g = groups[it.g];
+      const thumb = h('span', { class: 'thumb', 'aria-hidden': 'true' });
+      hero = h('section', { class: 'card hero', 'aria-label': resume > 0 ? '続きから' : 'はじめから' },
+        h('p', { class: 'hero-lab' }, (resume > 0 ? '続きから' : 'はじめから') + ' · ' + g.title),
+        h('div', { class: 'hero-row' },
+          h('div', { class: 'hero-main' },
+            h('p', { class: 'hero-hw', lang: 'en' }, it.w.word),
+            h('p', { class: 'hero-core' }, it.w.core || '')),
+          thumb),
+        h('div', { class: 'prog' },
+          h('span', { class: 'bar' }, h('i', { style: 'width:' + Math.round((it.k + 1) / g.size * 100) + '%' })),
+          h('span', { class: 'num' }, h('b', null, String(it.k + 1)), ' / ' + g.size + ' 語')),
+        h('a', { class: 'btn', href: flowHref(resume) },
+          h('span', { class: 'en', lang: 'en' }, it.w.word), resume > 0 ? ' から続ける' : ' からはじめる'),
+        h('p', { class: 'calm' }, '進み具合と印は、この端末に自動で残ります'));
+      // 線画の小さな見本(保存済みならすぐ出る。出せなければ何も出さない)
+      fetch(wordUrl(it.w._lw)).then((res) => (res.ok ? res.json() : null)).then((d) => {
+        const svg = d && d.core_image && buildSvg(d.core_image.svg, d.core_image.text);
+        if (svg && thumb.isConnected) thumb.replaceChildren(svg);
+      }).catch(() => {});
+    }
+
     const weakN = markedItems('weak').length, knownN = markedItems('known').length;
-    const marksBlock = h('section', { class: 'block marks-home' },
-      h('h2', { class: 'block-h' }, h('span', null, '印を付けた単語')),
-      h('ul', { class: 'flow-groups' },
-        h('li', null, h('a', { class: 'flow-g', href: '#/marks/weak' },
-          h('span', { class: 'flow-g-title' }, icon('weak'), ' 苦手'),
-          h('span', { class: 'flow-g-note' }, weakN ? '苦手の印を付けた単語をまとめて見る・めくる' : 'まだありません(単語のページの下の「苦手」で付けられます)'),
-          h('span', { class: 'flow-g-size' }, weakN + ' 語'))),
-        h('li', null, h('a', { class: 'flow-g', href: '#/marks/known' },
-          h('span', { class: 'flow-g-title' }, icon('known'), ' 覚えた'),
-          h('span', { class: 'flow-g-note' }, knownN ? '覚えたの印を付けた単語' : 'まだありません'),
-          h('span', { class: 'flow-g-size' }, knownN + ' 語')))));
-    $view.replaceChildren(
-      marksBlock,
-      mineBlock,
-      flowBlock,
-      h('section', { class: 'block' },
-        h('h2', { class: 'block-h' }, h('span', null, '単語集'), h('span', { class: 'block-h-side' }, lists.length + ' 冊')),
-        lists.length
-          ? h('ul', { class: 'books' }, lists.map((l) =>
-            h('li', null,
-              h('a', { class: 'book', href: '#/list/' + enc(l.id) },
-                h('span', { class: 'book-name' }, l.name),
-                h('span', { class: 'book-dots', 'aria-hidden': 'true' }),
-                h('span', { class: 'book-count' }, h('b', null, fmt(l.count)), ' 語')))))
-          : note('単語集がまだありません。')),
-      lists.length > 1 ? h('p', { class: 'fine' }, 'のべ ' + fmt(total) + ' 語') : '',
-      cloudEnabled() ? h('p', { class: 'fine' }, h('a', { href: '#/sync' }, 'ほかの端末と同期')) : '');
+    const stats = h('div', { class: 'stats' },
+      h('a', { class: 'stat', href: '#/marks/weak' }, h('b', null, fmt(weakN)), h('span', null, '苦手')),
+      h('a', { class: 'stat', href: '#/marks/known' }, h('b', null, fmt(knownN)), h('span', null, '覚えた')),
+      h('a', { class: 'stat', href: lists[0] ? '#/list/' + enc(lists[0].id) : '#/' }, h('b', null, fmt(total)), h('span', null, '全単語')));
+
+    const seg = h('div', { class: 'seg', role: 'group', 'aria-label': '一覧の切り替え' },
+      [['groups', 'まとまり'], ['books', '単語集'], ['mine', '自分の']].map(([k, label]) => h('button', {
+        type: 'button', 'aria-pressed': String(homeTab === k),
+        onclick: () => { homeTab = k; renderHome(''); },
+      }, label)));
+
+    let pane;
+    if (homeTab === 'books') {
+      pane = lists.length
+        ? h('ul', { class: 'books' }, lists.map((l) => h('li', null,
+          h('a', { class: 'book', href: '#/list/' + enc(l.id) },
+            h('span', { class: 'book-name' }, l.name),
+            h('span', { class: 'book-count' }, h('b', null, fmt(l.count)), ' 語')))))
+        : note('単語集がまだありません。');
+    } else if (homeTab === 'mine') {
+      pane = h('section', { class: 'mine-home' },
+        mine.length
+          ? h('ul', { class: 'flow-groups' }, mine.map((g) => {
+            const items = mineItems(g);
+            return h('li', null, h('a', { class: 'flow-g', href: '#/mine/' + enc(g.id) },
+              h('span', { class: 'flow-g-head' },
+                h('span', { class: 'flow-g-title' }, g.title),
+                h('span', { class: 'flow-g-size' }, h('b', null, String(items.length)), ' 語')),
+              h('span', { class: 'flow-g-note', lang: 'en' }, items.map((it) => it.w.word).join(' · ') || 'まだ単語がありません')));
+          }))
+          : h('p', { class: 'mine-hint' }, '覚えたい単語だけを集めた、自分のまとまりを作れます。'),
+        h('p', { class: 'mine-new' }, h('button', {
+          type: 'button', class: 'plain-btn',
+          onclick: () => { const g = newMine(); location.hash = '#/mine/' + enc(g.id) + '?new=1'; },
+        }, icon('plus'), '新しいまとまりを作る')));
+    } else {
+      pane = h('ul', { class: 'flow-groups' }, groups.map(groupRow));
+    }
+
+    $view.replaceChildren(h('div', { class: 'scr' }, ...[
+      hero, stats, seg, pane,
+      lists.length > 1 && homeTab === 'books' ? h('p', { class: 'fine' }, 'のべ ' + fmt(total) + ' 語') : null,
+      cloudEnabled() ? h('p', { class: 'fine' }, h('a', { href: '#/sync' }, 'ほかの端末と同期')) : null,
+    ].filter(Boolean)));
     return null;
   }
 
+  // 検索結果:まとまりの名前に合うものを先に、そのあと単語
   const items = search(q);
+  const qq = q.trim().toLowerCase();
+  const gHits = groups.map((g, gi) => [g, gi]).filter(([g]) => g.title.toLowerCase().includes(qq)).slice(0, 6);
   const rows = mountRows(items, '?q=' + enc(q.trim()), true);
-  $view.replaceChildren(
-    h('section', { class: 'block' },
-      h('h2', { class: 'block-h' }, h('span', null, '検索結果'), h('span', { class: 'block-h-side' }, fmt(items.length) + ' 語')),
-      items.length ? rows.el : note('「' + q.trim() + '」に当てはまる単語はありません。')));
+  $view.replaceChildren(h('section', { class: 'block' }, ...[
+    gHits.length ? h('p', { class: 'res-h' }, h('span', null, 'まとまり'), h('span', { class: 'num' }, String(gHits.length))) : null,
+    ...gHits.map(([g, gi]) => {
+      const [kind, name] = splitTitle(g.title);
+      return h('a', { class: 'gmatch', href: '#/group/' + gi },
+        h('span', null,
+          h('span', { class: 'gmatch-k' }, (kind || 'まとまり') + ' · ' + g.size + ' 語'),
+          h('span', { class: 'gmatch-t' }, name),
+          h('span', { class: 'gmatch-w', lang: 'en' }, groupWords(g).map((w) => w.word).join(' · '))),
+        icon('next'));
+    }),
+    h('p', { class: 'res-h' }, h('span', null, '単語'), h('span', { class: 'num' }, fmt(items.length) + ' 語')),
+    items.length ? rows.el : note('「' + q.trim() + '」に当てはまる単語はありません。'),
+  ].filter(Boolean)));
   return showRows(rows);
+}
+
+// ───────── 画面:まとまり(似た意味の語を「語=一言」で比べる) ─────────
+
+function renderGroup(r) {
+  $masthead.hidden = true;
+  if ($q.value) { $q.value = ''; $qClear.hidden = true; }
+  const g = groups[r.index];
+  const crumb = h('nav', { class: 'crumb' }, backLink('#/', 'ホーム'));
+  if (!g) {
+    $view.replaceChildren(crumb, note('このまとまりは見つかりません。'));
+    return null;
+  }
+  const [kind, name] = splitTitle(g.title);
+  document.title = g.title + ' — 単語イメージ帳';
+  const ph = notePhrases(g.note);
+  const words = groupWords(g);
+  $view.replaceChildren(h('div', { class: 'scr' },
+    crumb,
+    h('header', { class: 'list-head' },
+      h('p', { class: 'list-kind' }, (kind || 'まとまり') + ' · ' + g.size + ' 語'),
+      h('h1', { class: 'list-name' }, name),
+      kind === '使い分け' ? h('p', { class: 'list-sub' }, '似た意味の語を、コアイメージの一言で見分けます。') : null),
+    h('a', { class: 'btn', href: flowHref(g.start) },
+      h('span', { class: 'en', lang: 'en' }, words[0].word), ' からめくって覚える'),
+    h('div', { class: 'cmp' }, words.map((w, k) => {
+      const mark = getMark(w.word);
+      return h('a', { href: flowHref(g.start + k) },
+        h('span', { class: 'cmp-w', lang: 'en' }, w.word),
+        h('span', { class: 'cmp-p' }, ph.get(w._lw) || w.core || ''),
+        mark ? h('span', { class: 'row-mark', title: MARK_NAMES[mark] }, markIcon(mark), h('span', { class: 'sr' }, MARK_NAMES[mark])) : icon('next'));
+    })),
+    // note に「語=一言」の形でない説明があれば、そのまま下に出す(語法・多義語のまとまりなど)
+    ph.size ? null : (g.note ? h('p', { class: 'note pre' }, g.note) : null)));
+  return null;
 }
 
 // 検索欄:入力しながら結果を出す
@@ -506,14 +631,14 @@ function renderList(r) {
   if ($q.value) { $q.value = ''; $qClear.hidden = true; }
   const list = listById.get(r.id);
   if (!list) {
-    $view.replaceChildren(h('nav', { class: 'crumb' }, backLink('#/', '単語集')), note('この単語集は見つかりません。'));
+    $view.replaceChildren(h('nav', { class: 'crumb' }, backLink('#/', 'ホーム')), note('この単語集は見つかりません。'));
     return null;
   }
   document.title = list.name + ' — 単語イメージ帳';
   const items = listWords.get(r.id) || [];
   const rows = mountRows(items, '?list=' + enc(list.id), false);
   $view.replaceChildren(
-    h('nav', { class: 'crumb' }, backLink('#/', '単語集')),
+    h('nav', { class: 'crumb' }, backLink('#/', 'ホーム')),
     h('header', { class: 'list-head' },
       h('h1', { class: 'list-name' }, list.name),
       h('p', { class: 'list-count' }, h('b', null, fmt(items.length)), ' 語')),
@@ -527,7 +652,7 @@ function renderMine(r) {
   $masthead.hidden = true;
   if ($q.value) { $q.value = ''; $qClear.hidden = true; }
   const g = mineById(r.id);
-  const crumb = h('nav', { class: 'crumb' }, backLink('#/', '単語集'));
+  const crumb = h('nav', { class: 'crumb' }, backLink('#/', 'ホーム'));
   if (!g) {
     $view.replaceChildren(crumb, note('このまとまりは見つかりません。'));
     return null;
@@ -618,9 +743,8 @@ function renderMine(r) {
     h('header', { class: 'list-head mine-head' }, title,
       h('p', { class: 'list-count' }, h('b', null, fmt(items.length)), ' 語')),
     items.length
-      ? h('a', { class: 'flow-start', href: '#/word/' + enc(items[0].w.word) + '?mine=' + enc(g.id) },
-        h('span', { class: 'flow-start-label' }, 'このまとまりをめくる'),
-        h('span', { class: 'flow-start-word', lang: 'en' }, items[0].w.word))
+      ? h('a', { class: 'btn flow-start', href: '#/word/' + enc(items[0].w.word) + '?mine=' + enc(g.id) },
+        h('span', { class: 'en', lang: 'en' }, items[0].w.word), ' からめくる')
       : null,
     form, sugg, msg,
     items.length ? list : note('まだ単語がありません。上の欄に単語を入れて「足す」を押してください。単語の詳細ページからも足せます。'),
@@ -649,14 +773,16 @@ function renderMarks(r) {
   const suffix = '?mark=' + r.kind;
   const rows = mountRows(items, suffix, true);
   $view.replaceChildren(...[
-    h('nav', { class: 'crumb' }, backLink('#/', '単語集')),
+    h('nav', { class: 'crumb' }, backLink('#/', 'ホーム')),
     h('header', { class: 'list-head' },
-      h('h1', { class: 'list-name' }, icon(r.kind), ' ' + name + 'の単語'),
+      h('h1', { class: 'list-name' }, markIcon(r.kind), name + 'の単語'),
       h('p', { class: 'list-count' }, h('b', null, fmt(items.length)), ' 語')),
+    h('nav', { class: 'seg seg--2', 'aria-label': '印の種類' }, ['weak', 'known'].map((k) => h('a', {
+      href: '#/marks/' + k, 'aria-current': k === r.kind ? 'page' : null,
+    }, MARK_NAMES[k] + ' ', h('span', { class: 'num' }, fmt(markedItems(k).length))))),
     items.length
-      ? h('a', { class: 'flow-start', href: '#/word/' + enc(items[0].w.word) + suffix },
-        h('span', { class: 'flow-start-label' }, 'まとめてめくる'),
-        h('span', { class: 'flow-start-word', lang: 'en' }, items[0].w.word))
+      ? h('a', { class: 'btn flow-start', href: '#/word/' + enc(items[0].w.word) + suffix },
+        h('span', { class: 'en', lang: 'en' }, items[0].w.word), ' からまとめてめくる')
       : null,
     items.length ? rows.el : note('まだありません。単語のページの下にある「' + name + '」を押すと、ここに集まります。'),
     items.length ? h('p', { class: 'fine' }, '新しく印を付けた順。印を外すとここから消えます。') : null,
@@ -759,8 +885,8 @@ function sayButton(text, label, cls) {
 }
 
 // 番号つきの小見出しと、その中身
-function sec(no, title, ...body) {
-  return h('section', { class: 'sec' },
+function sec(no, title, id, cls, ...body) {
+  return h('section', { class: 'sec' + (cls ? ' ' + cls : ''), id: 's-' + id },
     h('h2', { class: 'sec-h' }, h('span', { class: 'sec-no' }, two(no)), title),
     body);
 }
@@ -768,20 +894,19 @@ const dash = () => h('p', { class: 'body' }, '—');
 
 function markBadge(word) {
   const mark = getMark(word);
-  return mark ? [icon(mark), MARK_NAMES[mark]] : [];
+  return mark ? [markIcon(mark), MARK_NAMES[mark]] : [];
 }
 
 function renderPager(seq, index, word) {
   const link = (dir, item) => {
     const isPrev = dir === 'prev';
-    const head = h('span', { class: 'pg-dir' }, isPrev ? '‹ 前の単語' : '次の単語 ›');
     if (!item) {
-      return h('span', { class: 'pg pg--' + dir + ' is-off', 'aria-disabled': 'true' }, head,
-        h('span', { class: 'pg-word' }, isPrev ? '(最初)' : '(最後)'));
+      return h('span', { class: 'pg pg--' + dir + ' is-off', 'aria-disabled': 'true' },
+        isPrev ? [icon('back'), h('span', { class: 'sr' }, '前の単語はありません')] : [h('span', { class: 'pg-dir' }, 'ここで最後'), icon('next')]);
     }
     const href = seq.hrefFor ? seq.hrefFor(index + (isPrev ? -1 : 1)) : '#/word/' + enc(item.w.word) + seq.suffix;
     return h('a', {
-      class: 'pg pg--' + dir, href, rel: dir,
+      class: 'pg pg--' + dir, href, rel: dir, 'aria-label': (isPrev ? '前の単語 ' : '次の単語 ') + item.w.word,
       onclick: (e) => {
         // 前後移動は履歴を増やさない(「戻る」1回で一覧に戻れる)
         e.preventDefault();
@@ -789,7 +914,7 @@ function renderPager(seq, index, word) {
         slideDir = dir;
         location.replace(href);
       },
-    }, head, h('span', { class: 'pg-word', lang: 'en' }, item.w.word));
+    }, isPrev ? icon('back') : [h('span', { class: 'pg-dir' }, '次'), h('span', { class: 'pg-word', lang: 'en' }, item.w.word), icon('next')]);
   };
   const markButton = (kind) => {
     const btn = h('button', { type: 'button', class: 'pg-mark', 'data-mark': kind, 'aria-pressed': String(getMark(word) === kind) },
@@ -878,15 +1003,14 @@ async function renderWord(r, y) {
   $masthead.hidden = true;
   $sync.classList.add('is-hidden');
   const fg = seq.flow && index >= 0 ? groups[flow[index].g] : null;
-  const crumb = h('nav', { class: 'crumb' },
+  const crumb = h('div', { class: 'wtop' }, h('nav', { class: 'crumb' },
     backLink(seq.back, seq.label),
-    index >= 0 ? h('span', { class: 'crumb-pos' }, fmt(index + 1) + ' / ' + fmt(seq.items.length)) : null);
+    index >= 0 ? h('span', { class: 'crumb-pos' }, h('b', null, fmt(index + 1)), ' / ' + fmt(seq.items.length)) : null));
   // めくる形式では、いまどのまとまりの何語目かを出す(脈絡がわかるように)
   const groupBar = fg
     ? h('p', { class: 'flow-group' },
-      h('span', { class: 'flow-group-title' }, fg.title),
-      h('span', { class: 'flow-group-note' }, fg.note),
-      h('span', { class: 'flow-group-pos' }, (flow[index].k + 1) + ' / ' + fg.size))
+      h('a', { href: '#/group/' + flow[index].g }, fg.title),
+      h('span', { class: 'flow-group-pos num' }, (flow[index].k + 1) + ' / ' + fg.size + ' 語'))
     : null;
   renderPager(seq, index, key);
   // 指で左右に払って前後の単語へ(一覧に戻らずに次々めくれる)
@@ -928,69 +1052,99 @@ async function renderWord(r, y) {
   const svg = buildSvg(core.svg, core.text);
 
   const slide = slideDir; slideDir = '';
+  const FREQ = { '最頻出': 3, '頻出': 2, '標準': 1 };
+  const ety = String(d.etymology || '').split(/\s*→\s*/).filter(Boolean);
+  const SECS = [['img', 'イメージ'], ['ety', '語源'], ['def', '英英の定義'], ['cau', '注意点'], ['pat', 'よくある型'], ['ex', '例文'], ['chk', '確認ポイント'], ['exam', '出題度']];
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const chips = h('nav', { class: 'chips no-swipe', 'aria-label': '項目へ移動' }, SECS.map(([id, label], k) => h('a', {
+    href: '#', class: k === 0 ? 'on' : null, 'data-go': id,
+    onclick: (e) => { e.preventDefault(); const t = document.getElementById('s-' + id); if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); },
+  }, label)));
+  crumb.append(chips);
+
   $view.replaceChildren(...[crumb, groupBar].filter(Boolean), h('article', { class: 'entry' + (slide ? ' slide-' + slide : '') },
-    // 01 見出し
+    // 見出し
     h('header', { class: 'head' },
-      h('p', { class: 'sec-h' }, h('span', { class: 'sec-no' }, '01'), '見出し'),
-      h('div', { class: 'head-row' },
-        h('h1', { class: 'hw', lang: 'en' }, d.word),
+      h('div', { class: 'head-row' }, h('h1', { class: 'hw', lang: 'en' }, d.word)),
+      h('div', { class: 'head-meta' },
+        ...(d.pos || []).map((p) => h('span', { class: 'pos' }, p)),
+        h('span', { class: 'ipa', lang: 'en' }, d.ipa || ''),
         sayButton(d.word, '単語', 'say--word')),
-      h('p', { class: 'head-meta' },
-        h('span', { class: 'pos' }, (d.pos || []).join('・')),
-        h('span', { class: 'ipa', lang: 'en' }, d.ipa || '')),
       h('p', { class: 'head-refs' },
         h('span', null, refs.map((l) => l.name + ' ' + l.number).join('・')),
         h('span', { class: 'mark-badge', id: 'mark-badge' }, markBadge(key))),
       minePanel(d.word)),
 
-    // 02 核となるイメージ(線画＋一言を大きく)
-    sec(2, '核となるイメージ',
+    // 核となるイメージ(紙の色のカード。画面の主役)
+    sec(2, '核となるイメージ', 'img', 'sec--core',
       svg ? h('div', { class: 'fig' }, svg) : null,
       h('p', { class: 'core-text' }, core.text || '')),
 
-    sec(3, '語源', h('p', { class: 'body pre' }, d.etymology || '—')),
+    // 語源:「→」ごとに段にする
+    sec(3, '語源', 'ety', '', ety.length > 1
+      ? h('ol', { class: 'steps' }, ety.map((x) => h('li', null, x)))
+      : h('p', { class: 'body pre' }, d.etymology || '—')),
 
-    sec(4, '英英の定義', defs.length
+    sec(4, '英英の定義', 'def', '', defs.length
       ? h('ul', { class: 'defs' }, defs.map((x) => h('li', null,
         h('span', { class: 'def-pos' }, x.pos || ''),
         h('span', { class: 'def-text', lang: 'en' }, x.text || ''))))
       : dash()),
 
-    sec(5, '注意点', cautions.length
+    sec(5, '注意点', 'cau', '', cautions.length
       ? h('ol', { class: 'points' }, cautions.map((x, i) => h('li', null,
         h('span', { class: 'point-no' }, String(i + 1)), h('span', { class: 'pre' }, x))))
       : dash()),
 
-    sec(6, 'よくある型', patterns.length
+    sec(6, 'よくある型', 'pat', '', patterns.length
       ? h('dl', { class: 'patterns' }, patterns.map((x) => h('div', null,
         h('dt', { lang: 'en' }, x.form || ''), h('dd', null, x.meaning || ''))))
       : dash()),
 
-    // 07 例文(データの順のまま。単語帳の例文は黒い札、自作は白い札)
-    sec(7, '例文', examples.length
+    // 例文(データの順のまま。単語帳の例文は太字の札、自作は灰色の札)
+    sec(7, '例文 ' + examples.length, 'ex', '', examples.length
       ? h('ol', { class: 'examples' }, examples.map((x, i) => {
         const own = x.source === 'original';
         return h('li', { class: 'ex' },
           h('div', { class: 'ex-body' },
             h('p', { class: 'ex-top' },
               h('span', { class: 'ex-no' }, String(i + 1)),
-              h('span', { class: 'tag ' + (own ? 'tag--own' : 'tag--book') }, own ? '自作' : String(x.source || '単語帳')),
-              h('span', { class: 'ex-label' }, x.label || '')),
+              h('span', { class: 'ex-label' }, x.label || ''),
+              h('span', { class: 'tag ' + (own ? 'tag--own' : 'tag--book') }, own ? '自作' : String(x.source || '単語帳'))),
             h('p', { class: 'ex-en', lang: 'en' }, markWord(x.en || '', d.word)),
             h('p', { class: 'ex-ja' }, x.ja || '')),
           sayButton(x.en || '', '例文' + (i + 1), 'say--ex'));
       }))
       : dash()),
 
-    sec(8, '確認ポイント', checks.length
+    sec(8, '確認ポイント', 'chk', '', checks.length
       ? h('ol', { class: 'points points--q' }, checks.map((x, i) => h('li', null,
         h('span', { class: 'point-no' }, 'Q' + (i + 1)), h('span', { class: 'pre' }, x))))
       : dash()),
 
-    // 09 入試での出題度(ページの一番下)
-    sec(9, '入試での出題度',
-      h('p', { class: 'exam-freq' }, exam.frequency || '—'),
+    // 入試での出題度(ページの一番下)
+    sec(9, '入試での出題度', 'exam', '',
+      h('div', { class: 'freq' },
+        h('p', { class: 'exam-freq' }, exam.frequency || '—'),
+        FREQ[exam.frequency] ? h('span', { class: 'dots', 'aria-hidden': 'true' }, [1, 2, 3].map((n) => h('i', { class: n <= FREQ[exam.frequency] ? 'on' : null }))) : null),
       h('p', { class: 'body pre' }, exam.note || ''))));
+
+  // 読んでいる項目のボタンを光らせる
+  let chipTick = 0;
+  const syncChips = () => {
+    chipTick = 0;
+    let curId = 'img';
+    for (const el of $view.querySelectorAll('[id^="s-"]')) if (el.getBoundingClientRect().top <= 170) curId = el.id.slice(2);
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) curId = 'exam';
+    for (const c of chips.children) {
+      const on = c.dataset.go === curId;
+      if (on !== c.classList.contains('on')) { c.classList.toggle('on', on); if (on) chips.scrollTo({ left: c.offsetLeft - 20 }); }
+    }
+  };
+  const onChipScroll = () => { if (!chipTick) chipTick = requestAnimationFrame(syncChips); };
+  window.addEventListener('scroll', onChipScroll, { passive: true });
+  const before = cleanupView;
+  cleanupView = () => { if (before) before(); window.removeEventListener('scroll', onChipScroll); };
 
   window.scrollTo(0, y);
 }
@@ -1017,6 +1171,7 @@ const SYNC_WORDS = { off: '同期していません', syncing: '同期中…', o
 
 function renderSync() {
   $masthead.hidden = false;
+  if ($q.value) { $q.value = ''; $qClear.hidden = true; }
   document.title = '同期 - 単語イメージ帳';
   const st = getStatus();
   const $state = h('p', { class: 'mine-hint', id: 'sync-state' },
