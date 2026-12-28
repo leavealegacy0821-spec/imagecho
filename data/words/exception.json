@@ -1,0 +1,102 @@
+{
+  "word": "exception",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪkˈsepʃn/",
+  "core_image": {
+    "text": "同じ並びから1つだけ取り出された別もの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"40\" cy=\"90\" r=\"12\"/><circle cx=\"80\" cy=\"90\" r=\"12\"/><circle cx=\"120\" cy=\"90\" r=\"12\"/><polygon points=\"148,102 172,102 160,78\"/><circle cx=\"200\" cy=\"90\" r=\"12\"/><line x1=\"160\" y1=\"38\" x2=\"160\" y2=\"70\"/><polyline points=\"163.8,63 160,70 156.2,63\"/></g><text x=\"160\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">例外</text><text x=\"80\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふつうの規則</text></svg>"
+  },
+  "etymology": "ラテン語 ex(外へ)+ capere(取る)→ 取り出す → ①例外 ②除外(with the exception of A=Aを除いて) ③(take exception to で)異議・不服",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person or thing that is not included in a general statement or does not follow a rule."
+    },
+    {
+      "pos": "名詞",
+      "text": "(take exception to) to object strongly to something."
+    }
+  ],
+  "cautions": [
+    "with the exception of A=except (for) A=Aを除いて",
+    "without exception=例外なく",
+    "take exception to A=Aに異議を唱える・腹を立てる(例外とは訳さない)",
+    "The exception proves the rule.=例外があるのは規則がある証拠。形容詞 exceptional=例外的な→並はずれた・優れた"
+  ],
+  "patterns": [
+    {
+      "form": "with the exception of A",
+      "meaning": "Aを除いて"
+    },
+    {
+      "form": "without exception",
+      "meaning": "例外なく"
+    },
+    {
+      "form": "make an exception (for A)",
+      "meaning": "(Aを)例外扱いにする"
+    },
+    {
+      "form": "take exception to A",
+      "meaning": "Aに異議を唱える"
+    },
+    {
+      "form": "be no exception",
+      "meaning": "例外ではない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "除外",
+      "en": "Everyone came to the party, with the exception of Ken.",
+      "ja": "ケンを除いて全員がパーティーに来た。"
+    },
+    {
+      "source": "original",
+      "label": "例外なく",
+      "en": "All students, without exception, must wear a uniform.",
+      "ja": "全生徒が例外なく制服を着なければならない。"
+    },
+    {
+      "source": "original",
+      "label": "例外扱い",
+      "en": "We do not usually accept late reports, but we will make an exception this time.",
+      "ja": "ふだんは遅れた報告書は受けつけないが、今回は例外にしよう。"
+    },
+    {
+      "source": "original",
+      "label": "異議",
+      "en": "She took exception to his rude remarks.",
+      "ja": "彼女は彼の失礼な発言に腹を立てた。"
+    },
+    {
+      "source": "original",
+      "label": "例外でない",
+      "en": "Prices are rising everywhere, and Japan is no exception.",
+      "ja": "物価はどこでも上がっていて、日本も例外ではない。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "He has an exceptional talent for music.",
+      "ja": "彼には並はずれた音楽の才能がある。"
+    }
+  ],
+  "check_points": [
+    "take exception to を訳せるか",
+    "exceptional の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "with the exception of / without exception / take exception to が熟語・言いかえ問題の定番。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6351
+    }
+  ]
+}

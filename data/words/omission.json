@@ -1,0 +1,98 @@
+{
+  "word": "omission",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/oʊˈmɪʃn/",
+  "core_image": {
+    "text": "あるべきものが列から抜け落ちていること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"70\" width=\"26\" height=\"30\"/><rect x=\"60\" y=\"70\" width=\"26\" height=\"30\"/><rect x=\"110\" y=\"70\" width=\"26\" height=\"30\" stroke-dasharray=\"5 5\"/><rect x=\"160\" y=\"70\" width=\"26\" height=\"30\"/><rect x=\"200\" y=\"70\" width=\"26\" height=\"30\"/><line x1=\"123\" y1=\"30\" x2=\"123\" y2=\"62\"/><polyline points=\"126.8,55 123,62 119.2,55\"/></g><text x=\"123\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">抜け落ち</text><text x=\"123\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あるべき所が空</text></svg>"
+  },
+  "etymology": "ラテン語 omittere = ob(すっかり)+ mittere(放す・送る)→ 手放して抜かす → ①(うっかりした)省略・脱落・記入もれ ②(意図的な)除外 ③(すべきことを)しないこと・怠慢",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of not including someone or something, or something that has been left out."
+    },
+    {
+      "pos": "名詞",
+      "text": "a failure to do something that should be done."
+    }
+  ],
+  "cautions": [
+    "動詞は omit(t が1つ)、名詞は omission(s が2つ)。つづりが狙われる",
+    "「うっかり抜けた」にも「わざと外した」にも使う。文脈で判断",
+    "sins of omission=すべきことをしなかった罪(⇔ sins of commission=悪いことをした罪)",
+    "exclusion=輪の外へ閉め出す(人・集団に多い)/omission=並びの中のあるべき1つが抜ける(リスト・文章に多い)"
+  ],
+  "patterns": [
+    {
+      "form": "the omission of A from B",
+      "meaning": "BからAが抜けていること"
+    },
+    {
+      "form": "an obvious / serious omission",
+      "meaning": "明らかな/重大な脱落"
+    },
+    {
+      "form": "errors and omissions",
+      "meaning": "誤りと脱落"
+    },
+    {
+      "form": "by omission",
+      "meaning": "しないことによって"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名簿",
+      "en": "The omission of her name from the list was a simple mistake.",
+      "ja": "名簿から彼女の名前が抜けていたのは単純なミスだった。"
+    },
+    {
+      "source": "original",
+      "label": "本",
+      "en": "The book is excellent, but there is one serious omission: it says nothing about Asia.",
+      "ja": "その本はすばらしいが、重大な欠落が1つある。アジアについて何も書いていないのだ。"
+    },
+    {
+      "source": "original",
+      "label": "意図",
+      "en": "The omission of the scene was the director's own decision.",
+      "ja": "その場面を省いたのは監督自身の判断だった。"
+    },
+    {
+      "source": "original",
+      "label": "怠慢",
+      "en": "He was blamed for the accident because of his omission to check the brakes.",
+      "ja": "ブレーキの点検を怠ったために、彼は事故の責任を問われた。"
+    },
+    {
+      "source": "original",
+      "label": "うそ",
+      "en": "Lying by omission means hiding the truth by not saying something.",
+      "ja": "言わないことによるうそとは、何かを口にしないことで真実を隠すことだ。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Please do not omit any details from your report.",
+      "ja": "報告書からどんな細かい点も省かないでください。"
+    }
+  ],
+  "check_points": [
+    "omit / omission のつづりを書けるか",
+    "lie by omission を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「欠落・省略」、語彙問題で omit の名詞形として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6348
+    }
+  ]
+}
