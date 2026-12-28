@@ -1,0 +1,98 @@
+{
+  "word": "give way to",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/ɡɪv ˈweɪ tuː/",
+  "core_image": {
+    "text": "押されて、道を相手にあけわたす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><rect x=\"160\" y=\"104\" width=\"60\" height=\"36\"/><circle cx=\"174\" cy=\"140\" r=\"6\"/><circle cx=\"206\" cy=\"140\" r=\"6\"/><line x1=\"150\" y1=\"120\" x2=\"96\" y2=\"120\"/><polyline points=\"103,123.8 96,120 103,116.2\"/></g><text x=\"170\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">道をゆずる</text></svg>"
+  },
+  "etymology": "give(与える)+ way(道)+ to(〜に)→ 自分のいた道を相手に与える → 道をゆずる・屈する/(古いものが)新しいものに取って代わられる/(重さに負けて)くずれる",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to allow somebody or something to go first; to stop resisting somebody or something."
+    },
+    {
+      "pos": "句動詞",
+      "text": "to be replaced by something."
+    }
+  ],
+  "cautions": [
+    "to は前置詞なので後ろは名詞・doing(give way to crying)",
+    "A gives way to B=AがBに取って代わられる(AからBへ変わる)。向きに注意",
+    "to なしの give way だけだと「(橋・床が)くずれる」",
+    "yield to=力に屈して従う/give way to=押されて場所をあけわたす(交代のイメージが強い)"
+  ],
+  "patterns": [
+    {
+      "form": "give way to A",
+      "meaning": "Aに道をゆずる・屈する"
+    },
+    {
+      "form": "A give way to B",
+      "meaning": "AがBに取って代わられる"
+    },
+    {
+      "form": "give way to pressure",
+      "meaning": "圧力に屈する"
+    },
+    {
+      "form": "give way",
+      "meaning": "(橋などが)くずれる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "道",
+      "en": "Drivers must give way to people crossing the road.",
+      "ja": "運転手は道路を渡る人に道をゆずらなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "屈する",
+      "en": "The government finally gave way to public pressure.",
+      "ja": "政府はついに世論の圧力に屈した。"
+    },
+    {
+      "source": "original",
+      "label": "交代",
+      "en": "Her anger soon gave way to sadness.",
+      "ja": "彼女の怒りはやがて悲しみに変わった。"
+    },
+    {
+      "source": "original",
+      "label": "交代",
+      "en": "Old houses have given way to tall apartment buildings.",
+      "ja": "古い家々は高いマンションに取って代わられた。"
+    },
+    {
+      "source": "original",
+      "label": "感情",
+      "en": "She gave way to tears when she heard the news.",
+      "ja": "その知らせを聞いて彼女はこらえきれずに泣き出した。"
+    },
+    {
+      "source": "original",
+      "label": "くずれる",
+      "en": "The old bridge gave way under the weight of the truck.",
+      "ja": "古い橋はトラックの重みでくずれ落ちた。"
+    }
+  ],
+  "check_points": [
+    "A gives way to B の向き(AがBに変わる)を言えるか",
+    "give way だけの意味(くずれる)を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "yield to / be replaced by の言いかえ問題、A gives way to B の和訳で出る。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 192
+    }
+  ]
+}

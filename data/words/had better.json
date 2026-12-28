@@ -1,0 +1,90 @@
+{
+  "word": "had better",
+  "pos": [
+    "助動詞句"
+  ],
+  "ipa": "/həd ˈbetər/",
+  "core_image": {
+    "text": "そうしないと困ったことになるぞ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"0\" y1=\"140\" x2=\"150\" y2=\"140\"/><line x1=\"150\" y1=\"140\" x2=\"150\" y2=\"158\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"90\" y1=\"90\" x2=\"140\" y2=\"90\"/><polyline points=\"133,86.2 140,90 133,93.8\"/></g><text x=\"196\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しないとまずい</text></svg>"
+  },
+  "etymology": "had(仮定の過去形)+ better(よりよい)→ 〜したほうがよりよい状態になるのに → 〜しないと困ったことになる・〜すべきだ(強い忠告・警告)",
+  "en_definitions": [
+    {
+      "pos": "助動詞句",
+      "text": "used to tell somebody what they should do, often with the idea that something bad will happen if they do not."
+    }
+  ],
+  "cautions": [
+    "had better do と動詞の原形(to はつけない)",
+    "否定は had better not do(had not better ×)",
+    "目上の人に使うと命令・脅しのように聞こえる。ていねいに勧めるなら should / It might be a good idea to",
+    "過去形に見えるが今・これからのこと。短縮形は You'd better"
+  ],
+  "patterns": [
+    {
+      "form": "had better do",
+      "meaning": "〜したほうがいい(しないとまずい)"
+    },
+    {
+      "form": "had better not do",
+      "meaning": "〜しないほうがいい"
+    },
+    {
+      "form": "You’d better do",
+      "meaning": "〜しなさいよ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "忠告",
+      "en": "You had better see a doctor.",
+      "ja": "医者に診てもらったほうがいいよ。"
+    },
+    {
+      "source": "original",
+      "label": "警告",
+      "en": "You'd better hurry, or you'll miss the bus.",
+      "ja": "急がないとバスに乗り遅れるよ。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "You had better not tell him the truth.",
+      "ja": "彼に本当のことは言わないほうがいい。"
+    },
+    {
+      "source": "original",
+      "label": "自分",
+      "en": "I'd better go home now. It's getting dark.",
+      "ja": "もう帰らなきゃ。暗くなってきた。"
+    },
+    {
+      "source": "original",
+      "label": "脅し",
+      "en": "You'd better give it back to me.",
+      "ja": "それを返したほうが身のためだぞ。"
+    },
+    {
+      "source": "original",
+      "label": "ていねい",
+      "en": "You should take an umbrella just in case.",
+      "ja": "念のため傘を持っていったほうがいいですよ。"
+    }
+  ],
+  "check_points": [
+    "否定の語順(had better not do)を言えるか",
+    "目上に使うと失礼になる理由を言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "否定の位置・原形・should との違いが文法問題の定番。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 200
+    }
+  ]
+}

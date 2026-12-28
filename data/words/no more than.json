@@ -1,0 +1,93 @@
+{
+  "word": "no more than",
+  "pos": [
+    "副詞句"
+  ],
+  "ipa": "/noʊ ˈmɔːr ðæn/",
+  "core_image": {
+    "text": "それより上は何もない=たったそれだけ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"50\" x2=\"210\" y2=\"50\" stroke-dasharray=\"6 5\"/><line x1=\"30\" y1=\"140\" x2=\"210\" y2=\"140\"/><rect x=\"96\" y=\"110\" width=\"48\" height=\"30\"/><line x1=\"120\" y1=\"56\" x2=\"120\" y2=\"104\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,97 120,104 116.2,97\"/></g><text x=\"180\" y=\"96\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たった〜</text></svg>"
+  },
+  "etymology": "no(ゼロ)+ more(より多く)+ than → 〜より多い部分がゼロ → 〜しかない(少ないと感じる気持ち)= only",
+  "en_definitions": [
+    {
+      "pos": "副詞句",
+      "text": "only; used to emphasize that an amount or number is small."
+    }
+  ],
+  "cautions": [
+    "no more than=only(たった。少ないという気持ち)/not more than=at most(多くても。客観的な上限)",
+    "no less than=as many(much) as(〜も。多いという気持ち)/not less than=at least(少なくとも)",
+    "no は「差がゼロ」と強く打ち消すので気持ちが入る。not は単に「超えない」",
+    "A is no more B than C is D(AがBでないのはCがDでないのと同じ)は別の構文"
+  ],
+  "patterns": [
+    {
+      "form": "no more than + 数",
+      "meaning": "たった〜"
+    },
+    {
+      "form": "not more than + 数",
+      "meaning": "多くても〜"
+    },
+    {
+      "form": "no less than + 数",
+      "meaning": "〜も(多い)"
+    },
+    {
+      "form": "not less than + 数",
+      "meaning": "少なくとも〜"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "数",
+      "en": "The village has no more than fifty people.",
+      "ja": "その村にはたった50人しかいない。"
+    },
+    {
+      "source": "original",
+      "label": "お金",
+      "en": "I have no more than 500 yen in my wallet.",
+      "ja": "財布には500円しかない。"
+    },
+    {
+      "source": "original",
+      "label": "年齢",
+      "en": "She was no more than a child when she left home.",
+      "ja": "彼女が家を出たとき、ほんの子どもにすぎなかった。"
+    },
+    {
+      "source": "original",
+      "label": "at most",
+      "en": "The trip will cost not more than 20,000 yen.",
+      "ja": "その旅行は多くても2万円だろう。"
+    },
+    {
+      "source": "original",
+      "label": "no less",
+      "en": "No less than 3,000 people came to the concert.",
+      "ja": "3,000人もの人がコンサートに来た。"
+    },
+    {
+      "source": "original",
+      "label": "at least",
+      "en": "You must sleep not less than seven hours a day.",
+      "ja": "1日に少なくとも7時間は寝なければならない。"
+    }
+  ],
+  "check_points": [
+    "no more than / not more than / no less than / not less than を言いかえられるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "only / at most / as many as / at least の4つの言いかえが定番。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 199
+    }
+  ]
+}
