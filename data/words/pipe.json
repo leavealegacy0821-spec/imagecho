@@ -1,0 +1,115 @@
+{
+  "word": "pipe",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/paɪp/",
+  "core_image": {
+    "text": "中が空洞の細長い筒(流す・吹く)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 60 H150 Q180 60 180 90 V140\"/><path d=\"M20 84 H150 Q156 84 156 90 V140\"/><line x1=\"40\" y1=\"72\" x2=\"130\" y2=\"72\"/><polyline points=\"123,68.2 130,72 123,75.8\"/></g><text x=\"80\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中が空洞の管</text></svg>"
+  },
+  "etymology": "ラテン語 pipare(ピーピー鳴く)→ 吹いて鳴らす笛 → 中が空洞の細長い筒 → 水やガスを流す管/たばこのパイプ → 管で送る(動詞)・笛のように高い声を出す(pipe up)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a tube through which water, gas or oil can flow."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tube with a small bowl at one end, used for smoking tobacco."
+    },
+    {
+      "pos": "動詞",
+      "text": "to send a liquid or gas through a pipe."
+    },
+    {
+      "pos": "動詞",
+      "text": "(pipe up) to suddenly start speaking."
+    }
+  ],
+  "cautions": [
+    "pipe up=(黙っていた人が)急に口をはさむ/pipe down=静かにする(くだけた命令)",
+    "a pipe dream=実現しそうにない夢(夢物語)",
+    "pipeline=パイプライン/in the pipeline=準備中・進行中(計画・製品)",
+    "tube=柔らかいものも含む筒全般/pipe=水やガスを通す硬い管"
+  ],
+  "patterns": [
+    {
+      "form": "a water / gas pipe",
+      "meaning": "水道管/ガス管"
+    },
+    {
+      "form": "pipe A into / to B",
+      "meaning": "AをBに管で送る"
+    },
+    {
+      "form": "pipe up",
+      "meaning": "急に口をはさむ"
+    },
+    {
+      "form": "pipe down",
+      "meaning": "静かにする"
+    },
+    {
+      "form": "a pipe dream",
+      "meaning": "夢物語"
+    },
+    {
+      "form": "in the pipeline",
+      "meaning": "準備中で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "管",
+      "en": "A water pipe burst during the cold night.",
+      "ja": "寒い夜に水道管が破裂した。"
+    },
+    {
+      "source": "original",
+      "label": "送る",
+      "en": "Oil is piped from the field to the port.",
+      "ja": "石油は油田から港までパイプで送られる。"
+    },
+    {
+      "source": "original",
+      "label": "パイプ",
+      "en": "My grandfather used to smoke a pipe.",
+      "ja": "祖父は昔パイプをふかしていた。"
+    },
+    {
+      "source": "original",
+      "label": "口をはさむ",
+      "en": "\"I know the answer,\" a small boy piped up.",
+      "ja": "「答えわかるよ」と小さな男の子が口をはさんだ。"
+    },
+    {
+      "source": "original",
+      "label": "夢物語",
+      "en": "Owning a house in the city is just a pipe dream for us.",
+      "ja": "都会に家を持つなんて私たちには夢物語だ。"
+    },
+    {
+      "source": "original",
+      "label": "準備中",
+      "en": "Several new projects are in the pipeline.",
+      "ja": "新しい計画がいくつか準備中だ。"
+    }
+  ],
+  "check_points": [
+    "pipe up / pipe down の意味が言えるか",
+    "a pipe dream・in the pipeline を知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "a pipe dream、in the pipeline(準備中)が長文・言いかえで出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6278
+    }
+  ]
+}

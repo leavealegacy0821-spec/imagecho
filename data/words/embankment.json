@@ -1,0 +1,93 @@
+{
+  "word": "embankment",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɪmˈbæŋkmənt/",
+  "core_image": {
+    "text": "土や石を盛り上げてつくった長い土手",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"60,140 100,80 160,80 200,140\"/><rect x=\"112\" y=\"68\" width=\"36\" height=\"12\"/><path d=\"M15 124 Q25 118 35 124 T60 124\"/></g><text x=\"130\" y=\"116\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">盛った土</text><text x=\"130\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上に道や線路</text></svg>"
+  },
+  "etymology": "em-(〜の中に・〜にする)+ bank(土手)+ -ment(もの)→ 土手にしたもの → 水をせき止める堤防・道路や線路を通す盛り土",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a wall of earth or stone built to stop a river from flooding or to carry a road or railway."
+    }
+  ],
+  "cautions": [
+    "川の堤防にも、道路・線路を高く通す盛り土にも使う",
+    "bank=川の岸(そのままの土地)/embankment=人が土を盛ってつくった土手",
+    "levee=(主に米)洪水を防ぐ川の堤防/dam=川をせき止めて水をためる",
+    "railway embankment=鉄道の盛り土"
+  ],
+  "patterns": [
+    {
+      "form": "a river embankment",
+      "meaning": "川の堤防"
+    },
+    {
+      "form": "a railway embankment",
+      "meaning": "鉄道の盛り土"
+    },
+    {
+      "form": "build / raise an embankment",
+      "meaning": "堤防を築く/かさ上げする"
+    },
+    {
+      "form": "the embankment collapses / gives way",
+      "meaning": "堤防が崩れる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "堤防",
+      "en": "The embankment protected the town from the flood.",
+      "ja": "堤防が町を洪水から守った。"
+    },
+    {
+      "source": "original",
+      "label": "崩れる",
+      "en": "Heavy rain caused the embankment to collapse.",
+      "ja": "大雨で堤防が崩れた。"
+    },
+    {
+      "source": "original",
+      "label": "線路",
+      "en": "The train runs along a high embankment.",
+      "ja": "列車は高い盛り土の上を走っている。"
+    },
+    {
+      "source": "original",
+      "label": "道",
+      "en": "We walked along the embankment by the river.",
+      "ja": "私たちは川沿いの土手を歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "築く",
+      "en": "Villagers built an embankment to keep the sea out.",
+      "ja": "村人たちは海水を防ぐために堤防を築いた。"
+    },
+    {
+      "source": "original",
+      "label": "かさ上げ",
+      "en": "The city plans to raise the embankment by two meters.",
+      "ja": "市は堤防を2メートルかさ上げする計画だ。"
+    }
+  ],
+  "check_points": [
+    "bank(岸)と embankment(盛った土手)のちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・治水の長文に出る。bank・levee・dam との区別を押さえる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6284
+    }
+  ]
+}

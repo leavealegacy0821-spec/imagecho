@@ -1,0 +1,98 @@
+{
+  "word": "valve",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/vælv/",
+  "core_image": {
+    "text": "開けたり閉めたりして、流れを1つの向きに調節する弁",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"80\" x2=\"220\" y2=\"80\"/><line x1=\"20\" y1=\"104\" x2=\"220\" y2=\"104\"/><polygon points=\"105,80 135,104 135,80 105,104\"/><line x1=\"120\" y1=\"92\" x2=\"120\" y2=\"52\"/><ellipse cx=\"120\" cy=\"48\" rx=\"22\" ry=\"6\"/><line x1=\"30\" y1=\"92\" x2=\"90\" y2=\"92\"/><polyline points=\"83,88.2 90,92 83,95.8\"/></g><text x=\"120\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">開けて閉める</text><text x=\"180\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">流れを調節</text></svg>"
+  },
+  "etymology": "ラテン語 valva(両開きの扉の片方)→ 開いたり閉じたりする扉 → 管の中で開け閉めして流れを調節する弁 → 心臓の弁/(比ゆ)たまったものを逃がす出口(safety valve)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a device in a pipe that controls the flow of a liquid or gas."
+    },
+    {
+      "pos": "名詞",
+      "text": "a part of the heart or a vein that lets blood flow in one direction only."
+    }
+  ],
+  "cautions": [
+    "heart valve=心臓の弁(血液を一方向にだけ流す)",
+    "a safety valve=安全弁 →(比ゆ)不満やストレスのはけ口",
+    "turn on / off は tap / faucet(蛇口)/valve=流れを開け閉めする仕組みそのもの",
+    "vent=たまったものを外へ出す穴/valve=開け閉めして流れを調節する弁"
+  ],
+  "patterns": [
+    {
+      "form": "open / close a valve",
+      "meaning": "弁を開ける/閉める"
+    },
+    {
+      "form": "a safety valve",
+      "meaning": "安全弁・はけ口"
+    },
+    {
+      "form": "a heart valve",
+      "meaning": "心臓の弁"
+    },
+    {
+      "form": "a valve controls the flow of A",
+      "meaning": "弁がAの流れを調節する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "弁",
+      "en": "Turn this valve to stop the flow of gas.",
+      "ja": "このバルブを回すとガスが止まる。"
+    },
+    {
+      "source": "original",
+      "label": "調節",
+      "en": "The valve controls how much water enters the tank.",
+      "ja": "その弁がタンクに入る水の量を調節する。"
+    },
+    {
+      "source": "original",
+      "label": "心臓",
+      "en": "He had surgery to replace a heart valve.",
+      "ja": "彼は心臓の弁を取りかえる手術を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "一方向",
+      "en": "Valves in the veins keep blood from flowing backward.",
+      "ja": "静脈の弁が血液の逆流を防いでいる。"
+    },
+    {
+      "source": "original",
+      "label": "はけ口",
+      "en": "Sports can be a safety valve for stress.",
+      "ja": "スポーツはストレスのはけ口になりうる。"
+    },
+    {
+      "source": "original",
+      "label": "安全",
+      "en": "The safety valve released steam before the boiler exploded.",
+      "ja": "ボイラーが爆発する前に安全弁が蒸気を逃がした。"
+    }
+  ],
+  "check_points": [
+    "valve=流れを調節する弁と言えるか",
+    "a safety valve(はけ口)の比ゆを知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "心臓・静脈の弁(一方向に流す)が理系長文に、safety valve(はけ口)が評論に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6281
+    }
+  ]
+}

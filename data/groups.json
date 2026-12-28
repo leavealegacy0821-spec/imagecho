@@ -6608,7 +6608,7 @@
     },
     {
       "title": "使い分け:境・ふち・はずれ",
-      "note": "border=国と国が接するへりの線(国境) ／ boundary=ここまでという境界線・限界 ／ frontier=その先は未知の最前線 ／ rim=まるい器のふち ／ fringe=中心からはずれたへり・少数派 ／ outskirts=町の中心からはずれた外まわり(on the) ／ suburb=都市のすぐ外の住宅地(in the) ／ brink=がけっぷち・破滅の寸前 ／ verge=今にも〜しそうなへり ／ threshold=またげば中に入る敷居・始まり ／ periphery=中心からいちばん遠い、まわりの縁(場所にも立場にも) ／ hinterland=港・海岸・都市のうしろに広がる奥の土地",
+      "note": "border=国と国が接するへりの線(国境) ／ boundary=ここまでという境界線・限界 ／ frontier=その先は未知の最前線 ／ rim=まるい器のふち ／ fringe=中心からはずれたへり・少数派 ／ outskirts=町の中心からはずれた外まわり(on the) ／ suburb=都市のすぐ外の住宅地(in the) ／ brink=がけっぷち・破滅の寸前 ／ verge=今にも〜しそうなへり ／ threshold=またげば中に入る敷居・始まり ／ periphery=中心からいちばん遠い、まわりの縁(場所にも立場にも) ／ hinterland=港・海岸・都市のうしろに広がる奥の土地 ／ perimeter=囲まれた場所の外まわりの線(周囲の長さ・外周)",
       "words": [
         "border",
         "boundary",
@@ -6621,7 +6621,8 @@
         "verge",
         "threshold",
         "periphery",
-        "hinterland"
+        "hinterland",
+        "perimeter"
       ]
     },
     {
@@ -9092,12 +9093,14 @@
     },
     {
       "title": "使い分け:設備・装置・しくみ",
-      "note": "equipment=目的のためにそろえる道具ひとそろい(不可算) ／ facility=ことを楽にしてくれる建物・場所の設備(ふつう facilities) ／ device=目的のために工夫した1つの機器(可算) ／ mechanism=中で部品がかみ合って動くしくみ",
+      "note": "equipment=目的のためにそろえる道具ひとそろい(不可算) ／ facility=ことを楽にしてくれる建物・場所の設備(ふつう facilities) ／ device=目的のために工夫した1つの機器(可算) ／ mechanism=中で部品がかみ合って動くしくみ ／ lever=支点で小さな力を大きくする棒(→相手を動かす手段) ／ gear=かみ合って動きを伝える歯車・そろえた道具一式",
       "words": [
         "equipment",
         "facility",
         "device",
-        "mechanism"
+        "mechanism",
+        "lever",
+        "gear"
       ]
     },
     {
@@ -9205,14 +9208,27 @@
     },
     {
       "title": "使い分け:港・水を治める施設",
-      "note": "pier=岸から沖へ細長く突き出した桟橋 ／ wharf=岸に沿って船を横づけし荷を上げ下ろす岸壁 ／ dock=船をすっぽり入れる囲いの区画(動 入港する・dock A's pay=給料を差し引く) ／ canal=人が掘ったまっすぐな水路(river は自然の川) ／ dam=川を横切ってせき止め水をためる壁 ／ levee=川に沿って長く盛り上げ、あふれを防ぐ土手",
+      "note": "pier=岸から沖へ細長く突き出した桟橋 ／ wharf=岸に沿って船を横づけし荷を上げ下ろす岸壁 ／ dock=船をすっぽり入れる囲いの区画(動 入港する・dock A's pay=給料を差し引く) ／ canal=人が掘ったまっすぐな水路(river は自然の川) ／ dam=川を横切ってせき止め水をためる壁 ／ levee=川に沿って長く盛り上げ、あふれを防ぐ土手 ／ floodgate=せき止めた水を一気に放つ水門(open the floodgates=どっと押し寄せさせる) ／ aqueduct=遠くの水を橋の上の水路で町へ運ぶ ／ embankment=土を盛ってつくった長い土手(堤防・線路の盛り土)",
       "words": [
         "pier",
         "wharf",
         "dock",
         "canal",
         "dam",
-        "levee"
+        "levee",
+        "floodgate",
+        "aqueduct",
+        "embankment"
+      ]
+    },
+    {
+      "title": "使い分け:管・弁(流れを通す・調節する)",
+      "note": "pipe=中が空洞の硬い筒(水やガスを流す) ／ duct=空気や体液を決まった所へ導く管 ／ conduit=中を通して受け渡す通り道(→情報・資金の仲立ち) ／ valve=開け閉めして流れを一方向に調節する弁",
+      "words": [
+        "pipe",
+        "duct",
+        "conduit",
+        "valve"
       ]
     },
     {

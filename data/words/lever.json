@@ -1,0 +1,107 @@
+{
+  "word": "lever",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈlevər/",
+  "core_image": {
+    "text": "支点を使い、小さな力で重いものを持ち上げる棒",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"90,140 100,120 110,140\"/><line x1=\"30\" y1=\"109\" x2=\"210\" y2=\"138\"/><circle cx=\"38\" cy=\"97\" r=\"11\"/><line x1=\"190\" y1=\"90\" x2=\"190\" y2=\"126\"/><polyline points=\"193.8,119 190,126 186.2,119\"/><line x1=\"38\" y1=\"80\" x2=\"38\" y2=\"58\"/><polyline points=\"34.2,65 38,58 41.8,65\"/></g><text x=\"150\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小さな力で</text><text x=\"92\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">重いものが上がる</text></svg>"
+  },
+  "etymology": "古フランス語 levier(持ち上げるもの)、lever(持ち上げる)から(ラテン語 levare=軽くする・持ち上げる)→ てこ → 機械を動かすレバー → 相手を動かす手段・圧力(比ゆ)→ leverage(てこの力・影響力)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a bar used to lift or move something heavy, by pushing one end."
+    },
+    {
+      "pos": "名詞",
+      "text": "a handle that you push or pull to operate a machine."
+    },
+    {
+      "pos": "名詞",
+      "text": "something used to put pressure on someone to make them do something."
+    },
+    {
+      "pos": "動詞",
+      "text": "to move something with a lever."
+    }
+  ],
+  "cautions": [
+    "比ゆ:use A as a lever=Aを(相手を動かす)交渉の手段に使う",
+    "動詞:lever A open / up=Aをてこでこじ開ける・持ち上げる",
+    "leverage=てこの力 →(比ゆ)影響力・交渉力(よく出る派生語)",
+    "発音:米 /ˈlevər/・英 /ˈliːvə/。同じ根:elevate(持ち上げる)・relieve"
+  ],
+  "patterns": [
+    {
+      "form": "pull / push a lever",
+      "meaning": "レバーを引く/押す"
+    },
+    {
+      "form": "use A as a lever (to do)",
+      "meaning": "Aを(〜する)手段に使う"
+    },
+    {
+      "form": "lever A open / up",
+      "meaning": "Aをこじ開ける/持ち上げる"
+    },
+    {
+      "form": "a lever for change",
+      "meaning": "変化を起こす手段"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "てこ",
+      "en": "He used a long pole as a lever to move the rock.",
+      "ja": "彼は長い棒をてこにして岩を動かした。"
+    },
+    {
+      "source": "original",
+      "label": "レバー",
+      "en": "Pull this lever to start the machine.",
+      "ja": "このレバーを引くと機械が動く。"
+    },
+    {
+      "source": "original",
+      "label": "こじ開ける",
+      "en": "She levered the box open with a screwdriver.",
+      "ja": "彼女はドライバーで箱をこじ開けた。"
+    },
+    {
+      "source": "original",
+      "label": "手段",
+      "en": "The country used trade as a lever to change the policy.",
+      "ja": "その国は貿易を政策を変えさせる手段に使った。"
+    },
+    {
+      "source": "original",
+      "label": "原理",
+      "en": "With a lever, a small force can lift a heavy weight.",
+      "ja": "てこを使えば、小さな力で重いものを持ち上げられる。"
+    },
+    {
+      "source": "original",
+      "label": "持ち上げる",
+      "en": "They levered the heavy lid up.",
+      "ja": "彼らは重いふたをてこで持ち上げた。"
+    }
+  ],
+  "check_points": [
+    "use A as a lever(手段)の比ゆが言えるか",
+    "leverage(影響力)とのつながりがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "てこの原理の説明文、use A as a lever(交渉の手段)が長文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6286
+    }
+  ]
+}

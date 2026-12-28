@@ -1,0 +1,89 @@
+{
+  "word": "aqueduct",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈækwɪdʌkt/",
+  "core_image": {
+    "text": "遠くの水を、橋の上の水路で町まで運ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"40\" width=\"200\" height=\"16\"/><line x1=\"30\" y1=\"48\" x2=\"210\" y2=\"48\"/><polyline points=\"203,44.2 210,48 203,51.8\"/><path d=\"M20 56 V140 M220 56 V140\"/><path d=\"M30 140 V90 Q50 66 70 90 V140\"/><path d=\"M90 140 V90 Q110 66 130 90 V140\"/><path d=\"M150 140 V90 Q170 66 190 90 V140\"/></g><text x=\"120\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水を橋で運ぶ</text></svg>"
+  },
+  "etymology": "ラテン語 aqua(水)+ ductus(導くこと)→ 水を導くもの → 遠くの水源から町へ水を運ぶ水路・水道橋(古代ローマのものが有名)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a bridge or channel that carries water over a long distance, especially across a valley."
+    }
+  ],
+  "cautions": [
+    "aqua=水(aquarium・aquatic)+ duct=導く(conduct・duct)の組み合わせで覚える",
+    "古代ローマの土木技術の話(長文)でよく出る",
+    "canal=船が通る運河/aqueduct=飲み水などを町へ運ぶ水路・水道橋",
+    "つづりは aque-(×aqua-duct)"
+  ],
+  "patterns": [
+    {
+      "form": "a Roman aqueduct",
+      "meaning": "ローマの水道橋"
+    },
+    {
+      "form": "an aqueduct carries water to A",
+      "meaning": "水道橋がAへ水を運ぶ"
+    },
+    {
+      "form": "build an aqueduct",
+      "meaning": "水道を造る"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "水道橋",
+      "en": "The Romans built aqueducts to bring water to their cities.",
+      "ja": "ローマ人は町に水を引くため水道橋を造った。"
+    },
+    {
+      "source": "original",
+      "label": "遠く",
+      "en": "The aqueduct carried water from mountains fifty kilometers away.",
+      "ja": "その水道は50キロ離れた山から水を運んだ。"
+    },
+    {
+      "source": "original",
+      "label": "谷",
+      "en": "A stone aqueduct crosses the valley.",
+      "ja": "石造りの水道橋が谷をまたいでいる。"
+    },
+    {
+      "source": "original",
+      "label": "技術",
+      "en": "The aqueduct shows how advanced Roman engineering was.",
+      "ja": "その水道橋はローマの土木技術がいかに進んでいたかを示す。"
+    },
+    {
+      "source": "original",
+      "label": "遺跡",
+      "en": "Parts of the ancient aqueduct can still be seen today.",
+      "ja": "古代の水道橋の一部は今でも見ることができる。"
+    },
+    {
+      "source": "original",
+      "label": "都市",
+      "en": "Without aqueducts, large cities could not have grown.",
+      "ja": "水道橋がなければ、大都市は発展できなかっただろう。"
+    }
+  ],
+  "check_points": [
+    "aqua(水)+ duct(導く)で意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "古代ローマの都市・技術の長文に出る。語根 aqua / duct を使って推測させる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6283
+    }
+  ]
+}

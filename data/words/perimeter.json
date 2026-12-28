@@ -1,0 +1,98 @@
+{
+  "word": "perimeter",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/pəˈrɪmɪtər/",
+  "core_image": {
+    "text": "ある場所をぐるりと囲む、外まわりの線",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"34\" width=\"160\" height=\"96\"/><line x1=\"40\" y1=\"24\" x2=\"200\" y2=\"24\"/><polyline points=\"193,20.2 200,24 193,27.8\"/><line x1=\"210\" y1=\"34\" x2=\"210\" y2=\"130\"/><polyline points=\"213.8,123 210,130 206.2,123\"/><line x1=\"200\" y1=\"140\" x2=\"40\" y2=\"140\"/><polyline points=\"47,143.8 40,140 47,136.2\"/><line x1=\"30\" y1=\"130\" x2=\"30\" y2=\"34\"/><polyline points=\"26.2,41 30,34 33.8,41\"/></g><text x=\"120\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外まわり</text></svg>"
+  },
+  "etymology": "ギリシャ語 peri-(まわり)+ metron(はかり)→ まわりをはかったもの → 図形の周囲の長さ → 土地・施設の外周・境界(警備線)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the outside edge of an area of land."
+    },
+    {
+      "pos": "名詞",
+      "text": "the total length of the sides of a shape."
+    }
+  ],
+  "cautions": [
+    "数学:the perimeter of a rectangle=長方形の周囲の長さ(area=面積と区別)",
+    "警備:secure the perimeter=外周を固める(立ち入り禁止線)",
+    "peri-=まわり(periphery・periscope)、meter=はかる(diameter・thermometer)",
+    "boundary=内と外を分ける線(きまり)/perimeter=囲まれた場所の外まわりそのもの"
+  ],
+  "patterns": [
+    {
+      "form": "the perimeter of A",
+      "meaning": "Aの外周・周囲の長さ"
+    },
+    {
+      "form": "around the perimeter",
+      "meaning": "外周に沿って"
+    },
+    {
+      "form": "a perimeter fence",
+      "meaning": "外周のフェンス"
+    },
+    {
+      "form": "secure the perimeter",
+      "meaning": "外周を固める"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "周囲の長さ",
+      "en": "Calculate the perimeter of the triangle.",
+      "ja": "その三角形の周囲の長さを求めよ。"
+    },
+    {
+      "source": "original",
+      "label": "外周",
+      "en": "A fence runs around the perimeter of the airport.",
+      "ja": "空港の外周にはフェンスが張りめぐらされている。"
+    },
+    {
+      "source": "original",
+      "label": "警備",
+      "en": "Police secured the perimeter of the building.",
+      "ja": "警察は建物の外周を固めた。"
+    },
+    {
+      "source": "original",
+      "label": "歩く",
+      "en": "We jogged around the perimeter of the park.",
+      "ja": "私たちは公園の外周をジョギングした。"
+    },
+    {
+      "source": "original",
+      "label": "面積",
+      "en": "The area is 24 square meters, and the perimeter is 20 meters.",
+      "ja": "面積は24平方メートル、周囲の長さは20メートルだ。"
+    },
+    {
+      "source": "original",
+      "label": "周辺",
+      "en": "Small shops are located on the perimeter of the city.",
+      "ja": "小さな店は町の外れにある。"
+    }
+  ],
+  "check_points": [
+    "perimeter(周囲の長さ)と area(面積)を区別できるか",
+    "peri-(まわり)+ meter(はかる)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "数学的な文章(周囲の長さ)と、施設の外周の両方で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6285
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "duct",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/dʌkt/",
+  "core_image": {
+    "text": "空気や液を、決まった方へ導く管",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"8\" width=\"200\" height=\"24\"/><line x1=\"30\" y1=\"20\" x2=\"200\" y2=\"20\"/><polyline points=\"193,16.2 200,20 193,23.8\"/><rect x=\"60\" y=\"32\" width=\"30\" height=\"8\"/><rect x=\"150\" y=\"32\" width=\"30\" height=\"8\"/><line x1=\"75\" y1=\"44\" x2=\"75\" y2=\"80\"/><polyline points=\"78.8,73 75,80 71.2,73\"/><line x1=\"165\" y1=\"44\" x2=\"165\" y2=\"80\"/><polyline points=\"168.8,73 165,80 161.2,73\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/></g><text x=\"40\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">導く管</text></svg>"
+  },
+  "etymology": "ラテン語 ducere(導く)の ductus(導くこと)→ 空気・液体を導く管 → 建物の送風管・体の中の管(涙管など)。conduct・produce・aqueduct と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a pipe or tube that carries air, gas or wires inside a building."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tube in the body that carries a liquid such as tears."
+    }
+  ],
+  "cautions": [
+    "建物:air duct=送風管/体:tear duct=涙管(医学・生物の長文)",
+    "duct tape=ダクトテープ(強力な布テープ)",
+    "duc / duct=導く:conduct(導く・行う)・deduce・induce・aqueduct",
+    "pipe=水やガスを流す管/duct=空気や配線・体液を決まった所へ導く管"
+  ],
+  "patterns": [
+    {
+      "form": "an air duct",
+      "meaning": "送風管"
+    },
+    {
+      "form": "a tear duct",
+      "meaning": "涙管"
+    },
+    {
+      "form": "duct tape",
+      "meaning": "ダクトテープ"
+    },
+    {
+      "form": "a heating duct",
+      "meaning": "暖房の配管"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "送風管",
+      "en": "Warm air flows through the ducts into every room.",
+      "ja": "暖かい空気が送風管を通ってどの部屋にも流れる。"
+    },
+    {
+      "source": "original",
+      "label": "掃除",
+      "en": "The air ducts need to be cleaned once a year.",
+      "ja": "送風管は年に1度掃除する必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "涙管",
+      "en": "Tears drain into the nose through the tear ducts.",
+      "ja": "涙は涙管を通って鼻に流れる。"
+    },
+    {
+      "source": "original",
+      "label": "配線",
+      "en": "The cables run through a duct under the floor.",
+      "ja": "ケーブルは床下の管の中を通っている。"
+    },
+    {
+      "source": "original",
+      "label": "テープ",
+      "en": "He fixed the broken box with duct tape.",
+      "ja": "彼は壊れた箱をダクトテープで直した。"
+    },
+    {
+      "source": "original",
+      "label": "体の管",
+      "en": "The liver sends bile through a duct to the intestine.",
+      "ja": "肝臓は管を通して胆汁を腸に送る。"
+    }
+  ],
+  "check_points": [
+    "duct=導く管(建物・体)と言えるか",
+    "duc(導く)の仲間 conduct・aqueduct が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "air duct・tear duct が理系の長文に出る。語根 duc(導く)を問う問題もある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6279
+    }
+  ]
+}
