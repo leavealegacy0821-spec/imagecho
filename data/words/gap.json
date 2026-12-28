@@ -1,0 +1,114 @@
+{
+  "word": "gap",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɡæp/",
+  "core_image": {
+    "text": "つながるはずの2つのあいだに空いたすき間",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"80\" width=\"70\" height=\"60\"/><rect x=\"140\" y=\"80\" width=\"70\" height=\"60\"/><line x1=\"104\" y1=\"70\" x2=\"136\" y2=\"70\" stroke-dasharray=\"5 5\"/><polyline points=\"129,66.2 136,70 129,73.8\"/></g><text x=\"120\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すき間</text><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">埋まっていない</text></svg>"
+  },
+  "etymology": "古ノルド語 gap(裂け目)→ 2つの物のあいだに空いたすき間 → 時間の空白・とぎれ → 2つのあいだの差・隔たり(世代間の溝)→ 足りない部分・欠落",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a space between two things or in the middle of something."
+    },
+    {
+      "pos": "名詞",
+      "text": "a period of time when something stops."
+    },
+    {
+      "pos": "名詞",
+      "text": "a big difference between two people, groups or things."
+    },
+    {
+      "pos": "名詞",
+      "text": "something that is missing."
+    }
+  ],
+  "cautions": [
+    "difference=ちがい一般/gap=本来つながるべき2つのあいだが離れていて「埋めるべき」差(the gap between rich and poor)",
+    "fill (in) the gap=すき間・欠けた所を埋める/bridge the gap=差を縮める・橋渡しする",
+    "a gap in one's knowledge=知識の抜け/a gap of ten years=10年の空白",
+    "似た語:chink=光がもれる細いすき間/gap=広さに関係なく「あいだが空いている」こと全般"
+  ],
+  "patterns": [
+    {
+      "form": "the gap between A and B",
+      "meaning": "AとBの差・隔たり"
+    },
+    {
+      "form": "fill (in) the gap",
+      "meaning": "すき間・欠けた所を埋める"
+    },
+    {
+      "form": "bridge / close / narrow the gap",
+      "meaning": "差を埋める・縮める"
+    },
+    {
+      "form": "the generation gap",
+      "meaning": "世代間の断絶"
+    },
+    {
+      "form": "a gap in A",
+      "meaning": "Aの空白・抜け"
+    },
+    {
+      "form": "after a gap of N years",
+      "meaning": "N年ぶりに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "すき間",
+      "en": "The cat squeezed through a gap in the fence.",
+      "ja": "猫が塀のすき間をすり抜けた。"
+    },
+    {
+      "source": "original",
+      "label": "差",
+      "en": "The gap between rich and poor is getting wider.",
+      "ja": "貧富の差がますます広がっている。"
+    },
+    {
+      "source": "original",
+      "label": "縮める",
+      "en": "The new policy aims to close the gender gap in wages.",
+      "ja": "新しい政策は男女間の賃金格差をなくすことを目指している。"
+    },
+    {
+      "source": "original",
+      "label": "空白",
+      "en": "She returned to work after a gap of five years.",
+      "ja": "彼女は5年ぶりに仕事に復帰した。"
+    },
+    {
+      "source": "original",
+      "label": "抜け",
+      "en": "This book fills a gap in our knowledge of ancient Japan.",
+      "ja": "この本は古代日本についての私たちの知識の抜けを埋めてくれる。"
+    },
+    {
+      "source": "original",
+      "label": "世代",
+      "en": "Music can help bridge the generation gap.",
+      "ja": "音楽は世代間の溝を埋める助けになりうる。"
+    }
+  ],
+  "check_points": [
+    "the gap between A and B を「AとBの差」と訳せるか",
+    "fill / bridge / close the gap の使い分けを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "the gap between A and B(格差)が長文の主題・内容一致で頻出。bridge the gap も定番。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6268
+    }
+  ]
+}

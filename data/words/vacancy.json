@@ -1,0 +1,106 @@
+{
+  "word": "vacancy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈveɪkənsi/",
+  "core_image": {
+    "text": "埋まるはずの席・部屋がぽっかり空いている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"30\" width=\"180\" height=\"110\"/><line x1=\"30\" y1=\"85\" x2=\"210\" y2=\"85\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"140\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"140\"/><circle cx=\"60\" cy=\"56\" r=\"10\"/><line x1=\"60\" y1=\"66\" x2=\"60\" y2=\"85\"/><circle cx=\"180\" cy=\"56\" r=\"10\"/><line x1=\"180\" y1=\"66\" x2=\"180\" y2=\"85\"/><circle cx=\"60\" cy=\"111\" r=\"10\"/><line x1=\"60\" y1=\"121\" x2=\"60\" y2=\"140\"/><circle cx=\"180\" cy=\"111\" r=\"10\"/><line x1=\"180\" y1=\"121\" x2=\"180\" y2=\"140\"/></g><text x=\"120\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空き</text><text x=\"120\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空室</text></svg>"
+  },
+  "etymology": "ラテン語 vacare(空である)→ vacant(空いている)・vacation(仕事を空ける=休暇)・vacuum(真空)と同じ根 → 空いている部屋(ホテルの空室)→ 空いている職(欠員)→ 心が空っぽ=放心",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a room in a hotel that is available."
+    },
+    {
+      "pos": "名詞",
+      "text": "a job that is available for someone to do."
+    },
+    {
+      "pos": "名詞",
+      "text": "lack of interest or thought; emptiness."
+    }
+  ],
+  "cautions": [
+    "No Vacancy / No Vacancies=満室(ホテルの表示)。「空きなし」",
+    "fill a vacancy=欠員を補充する/a vacancy for A=Aの求人",
+    "vacant(形容詞:空いている)と品詞を区別:a vacant seat / a vacancy in the team",
+    "似た語:opening=求人(口語的)/vacancy=埋まるべき席・部屋が空いている状態"
+  ],
+  "patterns": [
+    {
+      "form": "have a vacancy / vacancies",
+      "meaning": "空室・欠員がある"
+    },
+    {
+      "form": "No Vacancy",
+      "meaning": "満室"
+    },
+    {
+      "form": "fill a vacancy",
+      "meaning": "欠員を補充する"
+    },
+    {
+      "form": "a vacancy for A",
+      "meaning": "Aの求人・空き"
+    },
+    {
+      "form": "job vacancies",
+      "meaning": "求人"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "空室",
+      "en": "Do you have any vacancies for this weekend?",
+      "ja": "今週末、空室はありますか。"
+    },
+    {
+      "source": "original",
+      "label": "満室",
+      "en": "The sign outside the motel said \"No Vacancy.\"",
+      "ja": "モーテルの外の看板には「満室」と書いてあった。"
+    },
+    {
+      "source": "original",
+      "label": "欠員",
+      "en": "The company is trying to fill the vacancy left by the manager.",
+      "ja": "会社は部長が抜けたあとの欠員を補充しようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "求人",
+      "en": "There is a vacancy for an English teacher at our school.",
+      "ja": "うちの学校で英語教師の求人がある。"
+    },
+    {
+      "source": "original",
+      "label": "求人",
+      "en": "The number of job vacancies has increased this year.",
+      "ja": "今年は求人数が増えた。"
+    },
+    {
+      "source": "original",
+      "label": "放心",
+      "en": "He stared out the window with a look of vacancy.",
+      "ja": "彼はうつろな表情で窓の外を見つめていた。"
+    }
+  ],
+  "check_points": [
+    "No Vacancy=満室と言えるか",
+    "fill a vacancy を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ホテル・求人の場面の会話文・広告問題で頻出。vacant / vacation / vacuum と同じ根。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6276
+    }
+  ]
+}

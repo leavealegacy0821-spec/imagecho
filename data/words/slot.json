@@ -1,0 +1,107 @@
+{
+  "word": "slot",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/slɑːt/",
+  "core_image": {
+    "text": "決まった物がぴったりはまる細長い口・枠",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"40\" width=\"100\" height=\"100\"/><rect x=\"100\" y=\"60\" width=\"40\" height=\"6\"/><rect x=\"108\" y=\"14\" width=\"24\" height=\"24\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"56\"/><polyline points=\"123.8,49 120,56 116.2,49\"/></g><text x=\"200\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">差しこみ口</text><text x=\"200\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぴったり</text></svg>"
+  },
+  "etymology": "(語源ははっきりしない)コインやカードを差しこむ細長い口 → 決まった物がぴったりはまる「枠」→ 時間割・番組・順番の枠(time slot)→ 動詞:枠にはめこむ・割りこませる(slot A into B)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a long narrow opening that you put something into."
+    },
+    {
+      "pos": "名詞",
+      "text": "a time or position that is given to someone or something in a list or plan."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put something into a space that fits it; to find a place or time for something."
+    }
+  ],
+  "cautions": [
+    "「穴」より「決まった物が入る口・枠」が核。時間の枠にも使う(a time slot=時間帯の枠)",
+    "slot A into B=AをBにはめこむ/slot in=(予定に)組みこむ・すき間にうまく入る",
+    "a parking slot=駐車枠/a slot machine=コインを入れる口のある機械",
+    "似た語:opening=開いている口一般/slot=決まった物用の細長い口・枠"
+  ],
+  "patterns": [
+    {
+      "form": "put A in(to) the slot",
+      "meaning": "Aを差しこみ口に入れる"
+    },
+    {
+      "form": "a time slot",
+      "meaning": "時間の枠"
+    },
+    {
+      "form": "slot A into B",
+      "meaning": "AをBにはめこむ"
+    },
+    {
+      "form": "slot in / slot A in",
+      "meaning": "(予定などに)組みこむ"
+    },
+    {
+      "form": "a slot for A",
+      "meaning": "Aのための枠"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "口",
+      "en": "Insert your card into the slot and enter your PIN.",
+      "ja": "カードを差しこみ口に入れて暗証番号を入力してください。"
+    },
+    {
+      "source": "original",
+      "label": "枠",
+      "en": "The show was moved to a later time slot.",
+      "ja": "その番組はもっと遅い時間帯の枠に移された。"
+    },
+    {
+      "source": "original",
+      "label": "順番",
+      "en": "Our band got the last slot at the festival.",
+      "ja": "私たちのバンドはフェスの最後の出番を手に入れた。"
+    },
+    {
+      "source": "original",
+      "label": "はめる",
+      "en": "He slotted the last piece into the puzzle.",
+      "ja": "彼はパズルの最後の1ピースをはめこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "組みこむ",
+      "en": "The doctor can slot you in at three o'clock.",
+      "ja": "医師が3時にあなたの診察を入れてくれます。"
+    },
+    {
+      "source": "original",
+      "label": "枠",
+      "en": "There are only two slots left for new members.",
+      "ja": "新しいメンバーの枠はあと2つしか残っていない。"
+    }
+  ],
+  "check_points": [
+    "a time slot(時間の枠)の意味がわかるか",
+    "slot A in(予定に入れる)を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "time slot や slot A in が会話文・長文で出る。「差しこみ口→枠」の発想で訳せればよい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6269
+    }
+  ]
+}
