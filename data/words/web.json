@@ -1,0 +1,106 @@
+{
+  "word": "web",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/web/",
+  "core_image": {
+    "text": "糸を張りめぐらせ、からめ取る網",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"20\" x2=\"180\" y2=\"120\"/><line x1=\"180\" y1=\"20\" x2=\"60\" y2=\"120\"/><line x1=\"120\" y1=\"14\" x2=\"120\" y2=\"126\"/><line x1=\"50\" y1=\"70\" x2=\"190\" y2=\"70\"/><polygon points=\"120,44 140,52 146,70 140,88 120,96 100,88 94,70 100,52\"/><polygon points=\"120,30 152,42 162,70 152,98 120,110 88,98 78,70 88,42\"/><circle cx=\"120\" cy=\"70\" r=\"4\"/></g><text x=\"206\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">クモの巣</text><text x=\"206\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">からめ取る</text></svg>"
+  },
+  "etymology": "古英語 webb(織ったもの)→ 糸を縦横に張りめぐらせた網 → ①クモの巣 ②(複雑にからみ合った)網・つながり(a web of lies) ③(the Web)ウェブ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a net of thin threads made by a spider to catch insects."
+    },
+    {
+      "pos": "名詞",
+      "text": "a complicated pattern of things that are closely connected to each other."
+    },
+    {
+      "pos": "名詞",
+      "text": "(the Web) the World Wide Web."
+    }
+  ],
+  "cautions": [
+    "a web of A=「Aが複雑にからみ合ったもの」(a web of lies=うその網・うそにうそを重ねたもの)",
+    "人を「からめ取る」ニュアンス:caught in a web of debt=借金にからめ取られて",
+    "the Web=インターネット上のウェブ(on the Web)",
+    "network=点と点がつながり行き来する/web=からみ合って抜け出しにくい"
+  ],
+  "patterns": [
+    {
+      "form": "a spider's web",
+      "meaning": "クモの巣"
+    },
+    {
+      "form": "a web of A",
+      "meaning": "Aの複雑な網・からみ合い"
+    },
+    {
+      "form": "a web of lies",
+      "meaning": "うその積み重ね"
+    },
+    {
+      "form": "caught in a web of A",
+      "meaning": "Aにからめ取られて"
+    },
+    {
+      "form": "on the Web",
+      "meaning": "ウェブ上で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "クモの巣",
+      "en": "A spider was waiting patiently in the middle of its web.",
+      "ja": "クモが巣の真ん中でじっと待っていた。"
+    },
+    {
+      "source": "original",
+      "label": "うそ",
+      "en": "He told one lie after another and was soon caught in a web of lies.",
+      "ja": "彼はうそを重ね、すぐにうその網から抜け出せなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "生態系",
+      "en": "Every species is part of the complex web of life.",
+      "ja": "どの種も複雑な生命の網の一部である。"
+    },
+    {
+      "source": "original",
+      "label": "借金",
+      "en": "Many farmers were trapped in a web of debt.",
+      "ja": "多くの農家が借金にからめ取られていた。"
+    },
+    {
+      "source": "original",
+      "label": "ウェブ",
+      "en": "You can find the timetable on the Web.",
+      "ja": "時刻表はウェブで見られる。"
+    },
+    {
+      "source": "original",
+      "label": "関係",
+      "en": "The novel describes a web of relationships in a small town.",
+      "ja": "その小説は小さな町の入り組んだ人間関係を描いている。"
+    }
+  ],
+  "check_points": [
+    "a web of lies を訳せるか",
+    "network とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文の比喩 a web of A(複雑なからみ合い)と the web of life が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6328
+    }
+  ]
+}

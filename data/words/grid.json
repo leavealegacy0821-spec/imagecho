@@ -1,0 +1,98 @@
+{
+  "word": "grid",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɡrɪd/",
+  "core_image": {
+    "text": "縦横の線がまっすぐ交わる碁盤の目",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"60\" y=\"20\" width=\"120\" height=\"100\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"120\"/><line x1=\"120\" y1=\"20\" x2=\"120\" y2=\"120\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"120\"/><line x1=\"60\" y1=\"45\" x2=\"180\" y2=\"45\"/><line x1=\"60\" y1=\"70\" x2=\"180\" y2=\"70\"/><line x1=\"60\" y1=\"95\" x2=\"180\" y2=\"95\"/><circle cx=\"135\" cy=\"57\" r=\"5\"/></g><text x=\"212\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">碁盤の目</text><text x=\"22\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">縦横</text></svg>"
+  },
+  "etymology": "gridiron(焼き網)の短縮 → 縦横に棒を渡した網 → ①格子・碁盤の目(道路・地図) ②(電気の)送電網(the grid)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a pattern of straight lines that cross each other to form squares."
+    },
+    {
+      "pos": "名詞",
+      "text": "(the grid) the network of wires that carry electricity across an area."
+    }
+  ],
+  "cautions": [
+    "道路が碁盤の目:streets laid out in a grid(京都・ニューヨーク)",
+    "the (power) grid=送電網。off the grid=電力網につながらず自給自足で暮らす",
+    "地図の格子:grid reference(座標)",
+    "lattice=斜めに組んだ格子(装飾的)/grid=縦横まっすぐの四角い目"
+  ],
+  "patterns": [
+    {
+      "form": "in a grid (pattern)",
+      "meaning": "碁盤の目状に"
+    },
+    {
+      "form": "the power grid",
+      "meaning": "送電網"
+    },
+    {
+      "form": "off the grid",
+      "meaning": "電力網に頼らずに"
+    },
+    {
+      "form": "a grid of A",
+      "meaning": "Aの格子"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "The streets of the old city are laid out in a grid.",
+      "ja": "その古い都市の通りは碁盤の目状に作られている。"
+    },
+    {
+      "source": "original",
+      "label": "送電網",
+      "en": "The storm knocked out part of the power grid.",
+      "ja": "嵐で送電網の一部が止まった。"
+    },
+    {
+      "source": "original",
+      "label": "自給",
+      "en": "They live off the grid, using solar panels for electricity.",
+      "ja": "彼らは太陽光パネルで電気をまかない、送電網に頼らず暮らしている。"
+    },
+    {
+      "source": "original",
+      "label": "紙",
+      "en": "Draw the graph on paper with a grid of small squares.",
+      "ja": "小さなます目の入った紙にグラフを描きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "地図",
+      "en": "Each square on the map grid has a number.",
+      "ja": "地図の格子の各ますには番号がある。"
+    },
+    {
+      "source": "original",
+      "label": "再生エネ",
+      "en": "Wind power is now feeding electricity into the national grid.",
+      "ja": "いまでは風力が全国の送電網に電気を送っている。"
+    }
+  ],
+  "check_points": [
+    "the power grid を訳せるか",
+    "off the grid の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "エネルギーの長文で the (power) grid=送電網が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6331
+    }
+  ]
+}

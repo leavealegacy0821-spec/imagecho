@@ -1,0 +1,99 @@
+{
+  "word": "mesh",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/meʃ/",
+  "core_image": {
+    "text": "細かい目の網で、通すものと止めるものを分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"30\" width=\"100\" height=\"70\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"100\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"100\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"100\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"100\"/><line x1=\"70\" y1=\"48\" x2=\"170\" y2=\"48\"/><line x1=\"70\" y1=\"65\" x2=\"170\" y2=\"65\"/><line x1=\"70\" y1=\"82\" x2=\"170\" y2=\"82\"/><circle cx=\"40\" cy=\"60\" r=\"7\"/><circle cx=\"200\" cy=\"64\" r=\"2\"/><circle cx=\"210\" cy=\"74\" r=\"2\"/><line x1=\"30\" y1=\"76\" x2=\"66\" y2=\"76\"/><polyline points=\"59,72.2 66,76 59,79.8\"/><line x1=\"174\" y1=\"76\" x2=\"222\" y2=\"90\"/><polyline points=\"216.3,84.4 222,90 214.2,91.7\"/></g><text x=\"30\" y=\"128\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">止める</text><text x=\"206\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通す</text></svg>"
+  },
+  "etymology": "古英語 masc(網の目)→ 細かい目の網 → ①網(目)・メッシュ ②(歯車の歯・考えが)かみ合う(mesh with A)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "material made of threads or wires with small spaces between them."
+    },
+    {
+      "pos": "動詞",
+      "text": "to fit together or match well."
+    }
+  ],
+  "cautions": [
+    "名詞は「網目の素材」:wire mesh=金網、a mesh bag=網の袋",
+    "動詞 mesh (with A)=(歯車の歯が)かみ合う→(考え・計画が)うまく合う",
+    "fit とちがい「別々のものがかみ合って一緒に動く」感じ",
+    "net=網そのもの(道具)/mesh=網目の細かさ・素材"
+  ],
+  "patterns": [
+    {
+      "form": "wire mesh",
+      "meaning": "金網"
+    },
+    {
+      "form": "a fine mesh",
+      "meaning": "細かい網目"
+    },
+    {
+      "form": "mesh with A",
+      "meaning": "Aとかみ合う・合う"
+    },
+    {
+      "form": "A and B mesh (well)",
+      "meaning": "AとBがうまくかみ合う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "金網",
+      "en": "The window is covered with wire mesh to keep insects out.",
+      "ja": "虫が入らないよう窓は金網で覆われている。"
+    },
+    {
+      "source": "original",
+      "label": "網目",
+      "en": "Pour the soup through a fine mesh to remove the seeds.",
+      "ja": "種を取りのぞくため、スープを細かい網でこしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "歯車",
+      "en": "The gears did not mesh, and the machine stopped.",
+      "ja": "歯車がかみ合わず、機械が止まった。"
+    },
+    {
+      "source": "original",
+      "label": "考え",
+      "en": "His ideas did not mesh with the company's plans.",
+      "ja": "彼の考えは会社の計画とかみ合わなかった。"
+    },
+    {
+      "source": "original",
+      "label": "チーム",
+      "en": "The new players meshed well with the rest of the team.",
+      "ja": "新加入の選手たちはチームにうまくなじんだ。"
+    },
+    {
+      "source": "original",
+      "label": "仕事と家庭",
+      "en": "It is hard to make work and family life mesh.",
+      "ja": "仕事と家庭をうまく両立させるのは難しい。"
+    }
+  ],
+  "check_points": [
+    "mesh with A の意味を言えるか",
+    "net とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞 mesh(かみ合う・うまく合う)が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6329
+    }
+  ]
+}

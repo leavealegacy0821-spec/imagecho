@@ -1,0 +1,94 @@
+{
+  "word": "lattice",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈlætɪs/",
+  "core_image": {
+    "text": "細い棒を斜めに交差させて組んだ格子",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"24\" width=\"100\" height=\"100\"/><line x1=\"70\" y1=\"54\" x2=\"100\" y2=\"24\"/><line x1=\"70\" y1=\"94\" x2=\"140\" y2=\"24\"/><line x1=\"80\" y1=\"124\" x2=\"170\" y2=\"34\"/><line x1=\"120\" y1=\"124\" x2=\"170\" y2=\"74\"/><line x1=\"100\" y1=\"24\" x2=\"170\" y2=\"94\"/><line x1=\"70\" y1=\"34\" x2=\"160\" y2=\"124\"/><line x1=\"70\" y1=\"74\" x2=\"120\" y2=\"124\"/><line x1=\"140\" y1=\"24\" x2=\"170\" y2=\"54\"/></g><text x=\"204\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ななめ格子</text><text x=\"30\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">組む</text></svg>"
+  },
+  "etymology": "古フランス語 lattis(細い木の板で組んだもの)→ 細い棒を斜めに組んだ格子 → ①格子(窓・垣根) ②(原子などが規則正しく並んだ)結晶格子",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a pattern of strips of wood or metal that cross each other with spaces between them."
+    },
+    {
+      "pos": "名詞",
+      "text": "a regular repeated arrangement of points or objects, such as atoms in a crystal."
+    }
+  ],
+  "cautions": [
+    "格子戸・格子垣:a lattice fence, a lattice window",
+    "理科の文で crystal lattice=結晶格子(原子が規則正しく並ぶ)",
+    "形容詞的に lattice pattern=格子模様",
+    "grid=縦横まっすぐの四角/lattice=斜めに組んだひし形の格子"
+  ],
+  "patterns": [
+    {
+      "form": "a lattice of A",
+      "meaning": "Aの格子"
+    },
+    {
+      "form": "a lattice fence / window",
+      "meaning": "格子垣・格子窓"
+    },
+    {
+      "form": "a crystal lattice",
+      "meaning": "結晶格子"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "垣根",
+      "en": "Roses climbed up the wooden lattice by the door.",
+      "ja": "バラが戸口の木の格子をはい上がっていた。"
+    },
+    {
+      "source": "original",
+      "label": "窓",
+      "en": "Light came in through a lattice window.",
+      "ja": "格子窓から光が差しこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "結晶",
+      "en": "In a crystal, atoms are arranged in a regular lattice.",
+      "ja": "結晶では原子が規則正しい格子状に並んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "模様",
+      "en": "The pie had a lattice of pastry on top.",
+      "ja": "そのパイには生地を格子に組んだ飾りが上にのっていた。"
+    },
+    {
+      "source": "original",
+      "label": "枝",
+      "en": "Above us, the branches formed a lattice against the sky.",
+      "ja": "頭上では枝が空を背に格子模様をつくっていた。"
+    },
+    {
+      "source": "original",
+      "label": "構造",
+      "en": "The bridge is supported by a steel lattice.",
+      "ja": "その橋は鋼鉄の格子で支えられている。"
+    }
+  ],
+  "check_points": [
+    "crystal lattice を訳せるか",
+    "grid とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理科系の長文で crystal lattice(結晶格子)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6332
+    }
+  ]
+}

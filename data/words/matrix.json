@@ -1,0 +1,94 @@
+{
+  "word": "matrix",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmeɪtrɪks/",
+  "core_image": {
+    "text": "中に何かを抱え、生み出し支える母体",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"120\" cy=\"74\" rx=\"70\" ry=\"44\"/><circle cx=\"96\" cy=\"64\" r=\"8\"/><circle cx=\"130\" cy=\"86\" r=\"8\"/><circle cx=\"148\" cy=\"58\" r=\"8\"/><circle cx=\"104\" cy=\"94\" r=\"5\"/><line x1=\"196\" y1=\"74\" x2=\"226\" y2=\"74\"/><polyline points=\"219,70.2 226,74 219,77.8\"/></g><text x=\"30\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">母体</text><text x=\"204\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">生み出す</text></svg>"
+  },
+  "etymology": "ラテン語 mater(母)→ matrix(子宮)→ 中に何かを抱えて育てる母体 → ①(物を生み出す・埋めこむ)基盤・母体 ②(数学)行列・表",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the social, cultural, or physical conditions in which something develops."
+    },
+    {
+      "pos": "名詞",
+      "text": "an arrangement of numbers or symbols in rows and columns."
+    }
+  ],
+  "cautions": [
+    "語源は mater(母)=「中に抱えて生み出すもの」(mother と同語源)",
+    "論説で the matrix of A=Aが生まれ育つ土台(社会・文化の基盤)",
+    "数学・表の matrix=行列(複数形 matrices も)",
+    "network=つながり/matrix=中に抱えて育てる土台"
+  ],
+  "patterns": [
+    {
+      "form": "a matrix of A",
+      "meaning": "Aの基盤・母体"
+    },
+    {
+      "form": "the cultural / social matrix",
+      "meaning": "文化的・社会的な土台"
+    },
+    {
+      "form": "matrices",
+      "meaning": "(複数)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "基盤",
+      "en": "Language develops within a social matrix.",
+      "ja": "言語は社会という土台の中で育つ。"
+    },
+    {
+      "source": "original",
+      "label": "化石",
+      "en": "The fossil was embedded in a matrix of hard rock.",
+      "ja": "その化石は硬い岩の母岩に埋まっていた。"
+    },
+    {
+      "source": "original",
+      "label": "文化",
+      "en": "Religion formed the cultural matrix of medieval Europe.",
+      "ja": "宗教が中世ヨーロッパの文化的な土台をなしていた。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "A matrix is a set of numbers arranged in rows and columns.",
+      "ja": "行列とは数を行と列に並べたものである。"
+    },
+    {
+      "source": "original",
+      "label": "表",
+      "en": "The report uses a matrix to compare the costs of each plan.",
+      "ja": "その報告書は表を使って各案の費用を比べている。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "Bone cells live in a matrix of minerals.",
+      "ja": "骨の細胞はミネラルの基質の中で生きている。"
+    }
+  ],
+  "check_points": [
+    "語源 mater(母)から核となるイメージを言えるか",
+    "複数形 matrices を知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論説・理科系で「基盤・母体」。複数形 matrices も注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6333
+    }
+  ]
+}
