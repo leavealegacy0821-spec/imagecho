@@ -1501,7 +1501,7 @@
     },
     {
       "title": "使い分け:人の集団",
-      "note": "gang=いつもつるむガラの悪い仲間 ／ mob=興奮してわっと押し寄せる群衆 ／ band=ひもで束ねたように目的で結びついた一団・楽団 ／ crew=乗り物や現場を持ち場を分けて動かすチーム ／ squad=任務のために選ばれた少人数の部隊 ／ troupe=各地を回って芸を見せる一座 ／ faction=1つの組織の中で意見ごとに割れた派閥 ／ clique=仲のいい数人だけで閉じた内輪(よそ者を入れない) ／ clan=同じ祖先から枝分かれした一族(〜家・〜氏) ／ sect=宗教・思想の本体から切れて分かれた一派 ／ caste=生まれで決まり上下に積み重なった身分",
+      "note": "gang=いつもつるむガラの悪い仲間 ／ mob=興奮してわっと押し寄せる群衆 ／ band=ひもで束ねたように目的で結びついた一団・楽団 ／ crew=乗り物や現場を持ち場を分けて動かすチーム ／ squad=任務のために選ばれた少人数の部隊 ／ troupe=各地を回って芸を見せる一座 ／ faction=1つの組織の中で意見ごとに割れた派閥 ／ clique=仲のいい数人だけで閉じた内輪(よそ者を入れない) ／ clan=同じ祖先から枝分かれした一族(〜家・〜氏) ／ sect=宗教・思想の本体から切れて分かれた一派 ／ caste=生まれで決まり上下に積み重なった身分 ／ delegation=任されて送り出された代表団(1人は delegate) ／ entourage=有名人のまわりを取り巻いて付いて回る人たち ／ retinue=王・貴族の後ろに仕えて従う従者の列 ／ brigade=ある仕事のために組まれた大きな隊(fire brigade=消防隊) ／ platoon=ひとかたまりで動く小さな兵の一団(小隊)",
       "words": [
         "gang",
         "mob",
@@ -1513,7 +1513,12 @@
         "clique",
         "clan",
         "sect",
-        "caste"
+        "caste",
+        "delegation",
+        "entourage",
+        "retinue",
+        "brigade",
+        "platoon"
       ]
     },
     {
@@ -1528,7 +1533,7 @@
     },
     {
       "title": "使い分け:運ぶ・伝える",
-      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする ／ impart=自分の持つ知識を相手の中に分け入れる(impart A to B) ／ relay=受け取ったものを次の人へ取り次ぐ・中継する ／ lug=重い物をよいしょと苦労して運ぶ・持ち歩く(lugged) ／ dispatch=任務のため目的地へすばやく送り出す・派遣する ／ forward=受け取ったものを先へ回す・転送する ／ fetch=行って取ってきて持ち帰る(往復。bring は片道)",
+      "note": "carry=持って運ぶ ／ bring=こちらへ持ってくる ／ take=向こうへ持っていく ／ convey=(意味・物を)運んで伝える ／ transmit=(電波・病気を)送り伝える ／ transfer=別の場所へ移す ／ deliver=送り届ける ／ transport=乗り物でまとめて輸送する ／ ferry=決まった区間を何度も往復して運ぶ・送り迎えする ／ impart=自分の持つ知識を相手の中に分け入れる(impart A to B) ／ relay=受け取ったものを次の人へ取り次ぐ・中継する ／ lug=重い物をよいしょと苦労して運ぶ・持ち歩く(lugged) ／ dispatch=任務のため目的地へすばやく送り出す・派遣する ／ forward=受け取ったものを先へ回す・転送する ／ fetch=行って取ってきて持ち帰る(往復。bring は片道) ／ courier=書類・荷物を走って急いで届ける配達人(by courier) ／ shuttle=決まった2地点のあいだを行ったり来たり往復する ／ cart=車輪つきの荷台でごろごろ運ぶ・むりやり連れて行く(cart off) ／ parcel=全体から分けたひとまとまり→小包(part and parcel of) ／ wire=細い金属の線でつなぐ→電信で送金する(wire money)",
       "words": [
         "carry",
         "bring",
@@ -1544,7 +1549,12 @@
         "lug",
         "dispatch",
         "forward",
-        "fetch"
+        "fetch",
+        "courier",
+        "shuttle",
+        "cart",
+        "parcel",
+        "wire"
       ]
     },
     {

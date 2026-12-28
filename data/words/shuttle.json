@@ -1,0 +1,103 @@
+{
+  "word": "shuttle",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈʃʌtəl/",
+  "core_image": {
+    "text": "決まった2つの場所のあいだを、行ったり来たり",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"15\" y=\"90\" width=\"32\" height=\"50\"/><rect x=\"193\" y=\"90\" width=\"32\" height=\"50\"/><rect x=\"88\" y=\"104\" width=\"64\" height=\"26\"/><line x1=\"100\" y1=\"104\" x2=\"100\" y2=\"118\"/><line x1=\"120\" y1=\"104\" x2=\"120\" y2=\"118\"/><line x1=\"140\" y1=\"104\" x2=\"140\" y2=\"118\"/><line x1=\"88\" y1=\"118\" x2=\"152\" y2=\"118\"/><circle cx=\"102\" cy=\"133\" r=\"6\"/><circle cx=\"138\" cy=\"133\" r=\"6\"/><line x1=\"60\" y1=\"86\" x2=\"180\" y2=\"86\"/><polyline points=\"173,82.2 180,86 173,89.8\"/><line x1=\"180\" y1=\"72\" x2=\"60\" y2=\"72\"/><polyline points=\"67,75.8 60,72 67,68.2\"/></g><text x=\"120\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">行ったり来たり</text></svg>"
+  },
+  "etymology": "古英語 scytel(投げるもの)→ 機織りで糸を通す杼(ひ):左右に投げられ行ったり来たりする → 2地点を往復する乗り物(シャトルバス・スペースシャトル)→ 動詞:往復する・何度も行き来させる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a vehicle or plane that travels regularly between two places."
+    },
+    {
+      "pos": "動詞",
+      "text": "to travel or move people regularly between two places."
+    }
+  ],
+  "cautions": [
+    "「2地点の往復」が核:a shuttle bus between the station and the airport",
+    "動詞:shuttle between A and B=AとBのあいだを行き来する(人を運ぶ他動詞にも)",
+    "shuttle diplomacy=仲介者が両国を何度も行き来して進める外交",
+    "ferry=決まった区間を往復して運ぶ(船が原義)/shuttle=2点のあいだをせわしなく行き来する"
+  ],
+  "patterns": [
+    {
+      "form": "a shuttle bus / service",
+      "meaning": "シャトルバス・往復便"
+    },
+    {
+      "form": "shuttle between A and B",
+      "meaning": "AとBのあいだを行き来する"
+    },
+    {
+      "form": "shuttle A to B",
+      "meaning": "AをBへ(往復便で)運ぶ"
+    },
+    {
+      "form": "shuttle diplomacy",
+      "meaning": "往復外交"
+    },
+    {
+      "form": "the space shuttle",
+      "meaning": "スペースシャトル"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "往復便",
+      "en": "A free shuttle bus runs between the hotel and the airport.",
+      "ja": "ホテルと空港のあいだを無料のシャトルバスが走っている。"
+    },
+    {
+      "source": "original",
+      "label": "行き来する",
+      "en": "After the divorce, the boy shuttled between his parents' homes.",
+      "ja": "離婚後、その少年は両親の家のあいだを行き来した。"
+    },
+    {
+      "source": "original",
+      "label": "運ぶ",
+      "en": "Volunteers shuttled the elderly to the polling station.",
+      "ja": "ボランティアがお年寄りを投票所まで送り迎えした。"
+    },
+    {
+      "source": "original",
+      "label": "外交",
+      "en": "The minister engaged in shuttle diplomacy between the two countries.",
+      "ja": "大臣は両国のあいだで往復外交を行った。"
+    },
+    {
+      "source": "original",
+      "label": "せわしなく",
+      "en": "I spent the whole day shuttling between meetings.",
+      "ja": "私は会議から会議へと一日中走り回った。"
+    },
+    {
+      "source": "original",
+      "label": "機織り",
+      "en": "In weaving, the shuttle carries the thread back and forth.",
+      "ja": "機織りでは、杼が糸を運んで行ったり来たりする。"
+    }
+  ],
+  "check_points": [
+    "shuttle between A and B の意味を言えるか",
+    "ferry との違いを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "交通案内の英文(シャトルバス)と、shuttle between の動詞用法が読解で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6304
+    }
+  ]
+}

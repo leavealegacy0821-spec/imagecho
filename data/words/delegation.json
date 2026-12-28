@@ -1,0 +1,102 @@
+{
+  "word": "delegation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌdelɪˈɡeɪʃən/",
+  "core_image": {
+    "text": "「代わりに行ってこい」と任されて送り出された一団",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"72\" cy=\"52\" r=\"10\"/><line x1=\"72\" y1=\"62\" x2=\"72\" y2=\"106\"/><line x1=\"72\" y1=\"106\" x2=\"62\" y2=\"140\"/><line x1=\"72\" y1=\"106\" x2=\"82\" y2=\"140\"/><circle cx=\"104\" cy=\"52\" r=\"10\"/><line x1=\"104\" y1=\"62\" x2=\"104\" y2=\"106\"/><line x1=\"104\" y1=\"106\" x2=\"94\" y2=\"140\"/><line x1=\"104\" y1=\"106\" x2=\"114\" y2=\"140\"/><line x1=\"122\" y1=\"60\" x2=\"152\" y2=\"60\"/><polyline points=\"145,56.2 152,60 145,63.8\"/><rect x=\"160\" y=\"75\" width=\"60\" height=\"65\"/><line x1=\"160\" y1=\"95\" x2=\"220\" y2=\"95\"/><rect x=\"182\" y=\"112\" width=\"16\" height=\"28\"/></g><text x=\"190\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">代表団</text></svg>"
+  },
+  "etymology": "delegate(de=離れて + legare=使者として送る・任せる)+ -tion → 自分の代わりに人を送り出す・仕事を任せる → ①任されて送られた代表団 ②権限をゆだねること(委任)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of people chosen to represent others, especially at a meeting."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of giving part of your work or authority to someone else."
+    }
+  ],
+  "cautions": [
+    "delegation は「一団」全体、1人1人は delegate(代表・代議員)",
+    "「委任」の意味もある:delegation of authority=権限の委譲",
+    "a delegation from Japan=日本の代表団(from で送り出した国・団体)",
+    "entourage=有名人を取り巻く人たち/delegation=任務を任されて送られた代表"
+  ],
+  "patterns": [
+    {
+      "form": "a delegation from A",
+      "meaning": "Aからの代表団"
+    },
+    {
+      "form": "a delegation of N",
+      "meaning": "N人の代表団"
+    },
+    {
+      "form": "send a delegation to A",
+      "meaning": "Aに代表団を送る"
+    },
+    {
+      "form": "lead a delegation",
+      "meaning": "代表団を率いる"
+    },
+    {
+      "form": "delegation of A (to B)",
+      "meaning": "A(権限など)の(Bへの)委任"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "代表団",
+      "en": "A delegation from China arrived in Tokyo for the trade talks.",
+      "ja": "中国からの代表団が貿易交渉のため東京に到着した。"
+    },
+    {
+      "source": "original",
+      "label": "人数",
+      "en": "A delegation of ten students visited our sister school in Canada.",
+      "ja": "10人の生徒の代表団がカナダの姉妹校を訪れた。"
+    },
+    {
+      "source": "original",
+      "label": "送る",
+      "en": "The union sent a delegation to meet the company president.",
+      "ja": "組合は社長と会うために代表団を送った。"
+    },
+    {
+      "source": "original",
+      "label": "率いる",
+      "en": "The foreign minister led the delegation at the conference.",
+      "ja": "外務大臣が会議で代表団を率いた。"
+    },
+    {
+      "source": "original",
+      "label": "委任",
+      "en": "Good leaders understand the importance of delegation.",
+      "ja": "よいリーダーは仕事を任せることの大切さをわかっている。"
+    },
+    {
+      "source": "original",
+      "label": "delegate との違い",
+      "en": "Each delegate in the delegation had one vote.",
+      "ja": "代表団の代表一人ひとりが1票を持っていた。"
+    }
+  ],
+  "check_points": [
+    "delegation と delegate の違い(一団/1人)を言えるか",
+    "「委任」の意味で使えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "国際会議・交渉の長文で「代表団」。動詞 delegate(任せる)との派生も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6298
+    }
+  ]
+}
