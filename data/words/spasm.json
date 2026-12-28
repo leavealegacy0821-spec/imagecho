@@ -1,0 +1,98 @@
+{
+  "word": "spasm",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈspæzəm/",
+  "core_image": {
+    "text": "体が勝手にびくっと縮む、短い発作",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"100\" y2=\"96\"/><line x1=\"120\" y1=\"74\" x2=\"140\" y2=\"96\"/><polyline points=\"40,60 52,48 60,72 70,40 80,76 88,60\"/><polyline points=\"152,60 164,48 172,72 182,40 192,76 200,60\"/></g><text x=\"120\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">びくっ</text></svg>"
+  },
+  "etymology": "ギリシャ語 spasmos(引きつる・ひっぱる) → 筋肉が勝手にぎゅっと引きつる → けいれん → (感情・活動の)突然の発作・ひとしきり",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a sudden tightening of a muscle that you cannot control."
+    },
+    {
+      "pos": "名詞",
+      "text": "a sudden short period of strong feeling or activity."
+    }
+  ],
+  "cautions": [
+    "a muscle spasm=筋肉のけいれん/twitch=ぴくっと小さく動く(spasm はもっと強く続く)",
+    "a spasm of pain / coughing=激痛・せきの発作",
+    "形容詞 spasmodic=けいれん的な/とぎれとぎれの(spasmodic efforts=断続的な努力)",
+    "cramp=痛みを伴ってぎゅっと固まる/spasm=勝手に縮む動き"
+  ],
+  "patterns": [
+    {
+      "form": "a muscle spasm",
+      "meaning": "筋肉のけいれん"
+    },
+    {
+      "form": "a spasm of pain",
+      "meaning": "激痛の発作"
+    },
+    {
+      "form": "go into spasm(s)",
+      "meaning": "けいれんを起こす"
+    },
+    {
+      "form": "spasmodic",
+      "meaning": "断続的な"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "けいれん",
+      "en": "He felt a sudden spasm in his back.",
+      "ja": "彼は背中に突然けいれんを感じた。"
+    },
+    {
+      "source": "original",
+      "label": "発作",
+      "en": "A spasm of pain crossed her face.",
+      "ja": "激痛が走り、彼女の顔がゆがんだ。"
+    },
+    {
+      "source": "original",
+      "label": "せきの発作",
+      "en": "The old man had a spasm of coughing.",
+      "ja": "老人はひとしきり激しくせきこんだ。"
+    },
+    {
+      "source": "original",
+      "label": "感情の発作",
+      "en": "In a spasm of anger, he threw the book across the room.",
+      "ja": "かっとなって、彼は本を部屋の向こうへ投げつけた。"
+    },
+    {
+      "source": "original",
+      "label": "spasmodic(断続的な)",
+      "en": "The government made only spasmodic efforts to fix the problem.",
+      "ja": "政府はその問題に断続的にしか取り組まなかった。"
+    },
+    {
+      "source": "original",
+      "label": "twitch との違い",
+      "en": "An eyelid twitch is small, but a back spasm can stop you from walking.",
+      "ja": "まぶたのぴくつきは小さいが、背中のけいれんは歩けなくなることもある。"
+    }
+  ],
+  "check_points": [
+    "spasm と cramp・twitch の違いを言えるか",
+    "spasmodic の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医学・健康の長文と、a spasm of anger のような比喩で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6292
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "prickle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈprɪkəl/",
+  "core_image": {
+    "text": "細いとげが当たって、ちくちくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"140\" x2=\"60\" y2=\"60\"/><line x1=\"60\" y1=\"80\" x2=\"46\" y2=\"70\"/><line x1=\"60\" y1=\"96\" x2=\"74\" y2=\"86\"/><line x1=\"60\" y1=\"112\" x2=\"46\" y2=\"102\"/><line x1=\"60\" y1=\"70\" x2=\"74\" y2=\"62\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"160\" y1=\"74\" x2=\"138\" y2=\"86\"/><line x1=\"160\" y1=\"74\" x2=\"174\" y2=\"96\"/></g><text x=\"200\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ちくちく</text></svg>"
+  },
+  "etymology": "prick(針でちくっとさす)+ -le(くり返し) → 小さなとげが何度もちくちく当たる → 名詞:とげ/動詞:肌がちくちくする・(恐怖で)ぞわっとする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small sharp point on a plant or animal."
+    },
+    {
+      "pos": "動詞",
+      "text": "to have a slight stinging feeling on the skin, often from fear or rough material."
+    }
+  ],
+  "cautions": [
+    "セーターがちくちくする・恐怖で首すじがぞわっとする=prickle",
+    "prick=1回ちくっとさす/prickle=細かいとげが何度もちくちく",
+    "形容詞 prickly=とげだらけの/(人が)とげとげしい・怒りっぽい",
+    "sting は鋭く痛む・tingle はじんじん・prickle はちくちく"
+  ],
+  "patterns": [
+    {
+      "form": "A prickle(s)",
+      "meaning": "A(肌)がちくちくする"
+    },
+    {
+      "form": "the back of A's neck prickled",
+      "meaning": "首すじがぞわっとした"
+    },
+    {
+      "form": "prickly",
+      "meaning": "とげだらけの・怒りっぽい"
+    },
+    {
+      "form": "a prickle of fear",
+      "meaning": "恐怖のぞわっとする感じ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ちくちくする",
+      "en": "This wool sweater makes my skin prickle.",
+      "ja": "このウールのセーターは肌がちくちくする。"
+    },
+    {
+      "source": "original",
+      "label": "ぞわっとする",
+      "en": "The back of my neck prickled when I heard footsteps behind me.",
+      "ja": "後ろで足音がして首すじがぞわっとした。"
+    },
+    {
+      "source": "original",
+      "label": "とげ(名詞)",
+      "en": "A hedgehog is covered with sharp prickles.",
+      "ja": "ハリネズミは鋭いとげにおおわれている。"
+    },
+    {
+      "source": "original",
+      "label": "prickly(とげだらけの)",
+      "en": "Be careful of the prickly leaves.",
+      "ja": "とげだらけの葉に気をつけて。"
+    },
+    {
+      "source": "original",
+      "label": "prickly(怒りっぽい)",
+      "en": "He gets prickly when people ask about his past.",
+      "ja": "人に過去を聞かれると彼はとげとげしくなる。"
+    },
+    {
+      "source": "original",
+      "label": "prick との違い",
+      "en": "I pricked my finger on a rose, and it prickled all day.",
+      "ja": "バラのとげで指をちくっとさし、一日中ちくちくした。"
+    }
+  ],
+  "check_points": [
+    "prick と prickle の違いを言えるか",
+    "prickly の2つの意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の恐怖の描写(neck prickled)と prickly が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6290
+    }
+  ]
+}

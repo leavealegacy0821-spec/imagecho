@@ -4346,7 +4346,7 @@
     },
     {
       "title": "使い分け:病気・症状",
-      "note": "health=体と心がまるごと無事な状態 ／ illness=調子が悪く病気でいる状態・期間 ／ disease=名前・原因のある特定の病気 ／ symptom=病気といっしょに表に出るしるし ／ fever=体が燃えるように熱い ／ ache=じわじわ続くにぶい痛み ／ pain=痛み(広い) ／ injury=事故などで体を痛めたけが(be injured) ／ ailment=体のどこかが長く・軽く具合が悪い(軽い不調・持病) ／ malady=体や社会に巣くうたちの悪い病(文語・社会の病の比喩) ／ inflame=中に火をつけて燃え上がらせる(炎症・対立をあおる) ／ numb=感覚のスイッチが切れて何も感じない ／ sore=こすれてひりひり痛む(ache は中からうずく) ／ syndrome=いくつもの症状がいっしょに走ってそろって出る(symptom はその1つ1つ) ／ disorder=きちんとした並び・働きがくずれた状態(心身の障害・混乱。disease は原因のある病気) ／ itch=肌がむずむずしてかきたくなる(かく動作は scratch) ／ blister=こすれ・やけどで皮の下に水がたまったふくらみ ／ dizzy=頭がぐるぐる回ってふらつく(気を失う手前) ／ nausea=胃がむかむかして吐きそうな気分 ／ insomnia=夜になっても目がさえて眠れない状態が続く ／ allergy=ふつうの物にまで体が過剰に反応する(allergy to A) ／ tumor=細胞が勝手に増えてふくらんだかたまり(良性・悪性) ／ sneeze=鼻がむずむずして息が飛び出す「くしゃみ」(cough はのどの「せき」) ／ queasy=胃が少しむかついて落ちつかない(気がとがめるの比喩も) ／ nauseous=船酔いのように胃がひっくり返りそうな吐き気 ／ feverish=熱っぽい・熱にうかされたように大あわての",
+      "note": "health=体と心がまるごと無事な状態 ／ illness=調子が悪く病気でいる状態・期間 ／ disease=名前・原因のある特定の病気 ／ symptom=病気といっしょに表に出るしるし ／ fever=体が燃えるように熱い ／ ache=じわじわ続くにぶい痛み ／ pain=痛み(広い) ／ injury=事故などで体を痛めたけが(be injured) ／ ailment=体のどこかが長く・軽く具合が悪い(軽い不調・持病) ／ malady=体や社会に巣くうたちの悪い病(文語・社会の病の比喩) ／ inflame=中に火をつけて燃え上がらせる(炎症・対立をあおる) ／ numb=感覚のスイッチが切れて何も感じない ／ sore=こすれてひりひり痛む(ache は中からうずく) ／ syndrome=いくつもの症状がいっしょに走ってそろって出る(symptom はその1つ1つ) ／ disorder=きちんとした並び・働きがくずれた状態(心身の障害・混乱。disease は原因のある病気) ／ itch=肌がむずむずしてかきたくなる(かく動作は scratch) ／ blister=こすれ・やけどで皮の下に水がたまったふくらみ ／ dizzy=頭がぐるぐる回ってふらつく(気を失う手前) ／ nausea=胃がむかむかして吐きそうな気分 ／ insomnia=夜になっても目がさえて眠れない状態が続く ／ allergy=ふつうの物にまで体が過剰に反応する(allergy to A) ／ tumor=細胞が勝手に増えてふくらんだかたまり(良性・悪性) ／ sneeze=鼻がむずむずして息が飛び出す「くしゃみ」(cough はのどの「せき」) ／ queasy=胃が少しむかついて落ちつかない(気がとがめるの比喩も) ／ nauseous=船酔いのように胃がひっくり返りそうな吐き気 ／ feverish=熱っぽい・熱にうかされたように大あわての ／ cramp=筋肉がぎゅっと縮んで固まって痛む(足がつる。cramped=窮屈な) ／ spasm=筋肉が勝手にびくっと縮む短い発作(a spasm of anger=かっとなる) ／ vomit=胃の中のものを口から実際に吐き出す(throw up / be sick) ／ retch=吐きそうでおえっとなるが何も出ない(からえずき)",
       "words": [
         "health",
         "illness",
@@ -4373,7 +4373,22 @@
         "sneeze",
         "queasy",
         "nauseous",
-        "feverish"
+        "feverish",
+        "cramp",
+        "spasm",
+        "vomit",
+        "retch"
+      ]
+    },
+    {
+      "title": "使い分け:肌の感覚(ちくちく・じんじん)",
+      "note": "sting=針でさされて一瞬鋭くひりっと痛む(目にしみるも。sting–stung–stung) ／ tingle=電気が走るようにじんじん・ぞくぞくする(しびれ・興奮) ／ prickle=細いとげが何度も当たってちくちく・ぞわっとする(prickly) ／ itch=肌がむずむずしてかきたくなる ／ numb=しびれて感覚がなくなる(tingle のあと)",
+      "words": [
+        "sting",
+        "tingle",
+        "prickle",
+        "itch",
+        "numb"
       ]
     },
     {
@@ -6871,7 +6886,7 @@
     },
     {
       "title": "使い分け:疲れる・眠い",
-      "note": "exhausted=力を出しつくしてへとへと ／ weary=長く続いて心も体も疲れはてた(wary=用心深い) ／ sleepy=まぶたが重くうとうと(asleep=眠っている) ／ fatigue=(名詞)積み重なってたまった疲れ ／ drowsy=まぶたが重く眠りに落ちかけ(薬の眠気) ／ jaded=くり返しに疲れ、何を見ても心が動かない ／ groggy=寝起きのように頭がぼうっとしてふらつく(drowsy は眠気)",
+      "note": "exhausted=力を出しつくしてへとへと ／ weary=長く続いて心も体も疲れはてた(wary=用心深い) ／ sleepy=まぶたが重くうとうと(asleep=眠っている) ／ fatigue=(名詞)積み重なってたまった疲れ ／ drowsy=まぶたが重く眠りに落ちかけ(薬の眠気) ／ jaded=くり返しに疲れ、何を見ても心が動かない ／ groggy=寝起きのように頭がぼうっとしてふらつく(drowsy は眠気) ／ lethargy=(名詞)体も心も重くて動く気が起きないだるさ(lethargic) ／ torpor=(名詞)しびれたように動きそのものが止まった状態(動物の休眠・経済の沈滞)",
       "words": [
         "exhausted",
         "weary",
@@ -6879,7 +6894,9 @@
         "fatigue",
         "drowsy",
         "jaded",
-        "groggy"
+        "groggy",
+        "lethargy",
+        "torpor"
       ]
     },
     {
@@ -9020,12 +9037,13 @@
     },
     {
       "title": "使い分け:頭・感覚をぼうっとさせる",
-      "note": "daze=頭を打たれたように一瞬ぼうっとさせる(in a daze) ／ stupefy=薬・退屈・驚きで頭のはたらきを止めてしまう(stupefying) ／ befuddle=酔ったように頭の中をこんがらがらせる(be befuddled by the rules) ／ deaden=音・痛み・感情を死んだように弱める(deaden the pain)",
+      "note": "daze=頭を打たれたように一瞬ぼうっとさせる(in a daze) ／ stupefy=薬・退屈・驚きで頭のはたらきを止めてしまう(stupefying) ／ befuddle=酔ったように頭の中をこんがらがらせる(be befuddled by the rules) ／ deaden=音・痛み・感情を死んだように弱める(deaden the pain) ／ stupor=(名詞)酒・薬・ショックで意識がほとんど消えた深いもうろう(in a stupor。daze より深い)",
       "words": [
         "daze",
         "stupefy",
         "befuddle",
-        "deaden"
+        "deaden",
+        "stupor"
       ]
     },
     {
