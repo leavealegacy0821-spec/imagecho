@@ -1,0 +1,89 @@
+{
+  "word": "glade",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɡleɪd/",
+  "core_image": {
+    "text": "森の中にぽっかり開けた、明るい草地",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"30\" cy=\"70\" r=\"16\"/><line x1=\"30\" y1=\"86\" x2=\"30\" y2=\"140\"/><circle cx=\"56\" cy=\"84\" r=\"14\"/><line x1=\"56\" y1=\"98\" x2=\"56\" y2=\"140\"/><circle cx=\"210\" cy=\"70\" r=\"16\"/><line x1=\"210\" y1=\"86\" x2=\"210\" y2=\"140\"/><circle cx=\"184\" cy=\"84\" r=\"14\"/><line x1=\"184\" y1=\"98\" x2=\"184\" y2=\"140\"/><circle cx=\"120\" cy=\"30\" r=\"12\"/><line x1=\"120\" y1=\"48\" x2=\"120\" y2=\"60\"/><line x1=\"102\" y1=\"44\" x2=\"94\" y2=\"52\"/><line x1=\"138\" y1=\"44\" x2=\"146\" y2=\"52\"/><path d=\"M84 140 Q90 130 96 140\"/><path d=\"M130 140 Q136 130 142 140\"/></g><text x=\"120\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">開けた所</text></svg>"
+  },
+  "etymology": "語源ははっきりしない → 森の中で木がなく、日の光が差しこむ開けた草地",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an open grassy space in a forest, without trees."
+    }
+  ],
+  "cautions": [
+    "clearing とほぼ同じ意味(clearing=木を切って開けた所、の感じが強い)",
+    "meadow=開けた草原(森の中とは限らない)/glade=森に囲まれた小さな草地",
+    "grove=木立そのもの/glade=木立の中の「木がない」所。逆なので注意",
+    "文学的な語。物語・詩の情景描写で出る"
+  ],
+  "patterns": [
+    {
+      "form": "a forest glade",
+      "meaning": "森の中の空き地"
+    },
+    {
+      "form": "a sunny glade",
+      "meaning": "日の当たる草地"
+    },
+    {
+      "form": "in a glade",
+      "meaning": "開けた草地で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "日の光",
+      "en": "Sunlight poured into the small glade.",
+      "ja": "小さな草地に日の光が降り注いでいた。"
+    },
+    {
+      "source": "original",
+      "label": "シカ",
+      "en": "A deer was grazing in a quiet forest glade.",
+      "ja": "静かな森の空き地でシカが草をはんでいた。"
+    },
+    {
+      "source": "original",
+      "label": "ピクニック",
+      "en": "We found a sunny glade and had a picnic.",
+      "ja": "私たちは日の当たる草地を見つけてピクニックをした。"
+    },
+    {
+      "source": "original",
+      "label": "テント",
+      "en": "The campers pitched their tent in a glade.",
+      "ja": "キャンプの人たちは森の空き地にテントを張った。"
+    },
+    {
+      "source": "original",
+      "label": "花",
+      "en": "The glade was full of wild flowers in spring.",
+      "ja": "春、その草地は野の花でいっぱいだった。"
+    },
+    {
+      "source": "original",
+      "label": "meadow との差",
+      "en": "A glade is surrounded by trees, but a meadow need not be.",
+      "ja": "glade は木に囲まれているが、meadow はそうとは限らない。"
+    }
+  ],
+  "check_points": [
+    "grove・meadow とのちがい(森の中の開けた草地)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の情景描写に出る。clearing との言いかえに注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6255
+    }
+  ]
+}

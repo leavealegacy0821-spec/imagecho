@@ -1,0 +1,99 @@
+{
+  "word": "silt",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/sɪlt/",
+  "core_image": {
+    "text": "水が運んで、底に積もる細かい泥",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 40 Q45 30 75 40 Q105 50 135 40 Q165 30 195 40 Q215 46 225 40\"/><line x1=\"30\" y1=\"70\" x2=\"90\" y2=\"70\"/><polyline points=\"83,66.2 90,70 83,73.8\"/><line x1=\"120\" y1=\"70\" x2=\"180\" y2=\"70\"/><polyline points=\"173,66.2 180,70 173,73.8\"/><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M15 132 Q60 124 120 130 Q180 136 225 128\"/><circle cx=\"50\" cy=\"136\" r=\"1.5\"/><circle cx=\"80\" cy=\"134\" r=\"1.5\"/><circle cx=\"110\" cy=\"136\" r=\"1.5\"/><circle cx=\"140\" cy=\"135\" r=\"1.5\"/><circle cx=\"170\" cy=\"136\" r=\"1.5\"/><circle cx=\"200\" cy=\"134\" r=\"1.5\"/><circle cx=\"96\" cy=\"100\" r=\"1.5\"/><circle cx=\"150\" cy=\"96\" r=\"1.5\"/><line x1=\"96\" y1=\"104\" x2=\"96\" y2=\"122\" stroke-dasharray=\"5 5\"/><polyline points=\"99.8,115 96,122 92.2,115\"/><line x1=\"150\" y1=\"100\" x2=\"150\" y2=\"122\" stroke-dasharray=\"5 5\"/><polyline points=\"153.8,115 150,122 146.2,115\"/></g><text x=\"196\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">細かい泥</text></svg>"
+  },
+  "etymology": "中英語から。川や海の水が運んできた細かい土 → 底に積もる泥 → (動詞)silt up=泥がたまって埋まる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "sand, mud, or soil carried by water and left at the bottom of a river, lake, etc."
+    },
+    {
+      "pos": "動詞",
+      "text": "to become blocked with silt (silt up)."
+    }
+  ],
+  "cautions": [
+    "silt up=(川・港が)泥でふさがる(句動詞で出る)",
+    "sediment=水の底にたまる物すべて/silt=その中で砂より細かく粘土より粗い泥",
+    "mud=どろどろの泥(一般)/silt=水が運んで積もらせた細かい泥(地理・環境の語)",
+    "肥えた土を運ぶ良い面(ナイル川の洪水)と、ダムや港を埋める悪い面の両方で出る"
+  ],
+  "patterns": [
+    {
+      "form": "silt up",
+      "meaning": "泥で埋まる"
+    },
+    {
+      "form": "be silted up",
+      "meaning": "泥で埋まっている"
+    },
+    {
+      "form": "deposit silt",
+      "meaning": "泥を積もらせる"
+    },
+    {
+      "form": "a layer of silt",
+      "meaning": "泥の層"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ナイル川",
+      "en": "The Nile used to deposit rich silt on the fields every year.",
+      "ja": "ナイル川はかつて毎年、肥えた泥を畑に積もらせていた。"
+    },
+    {
+      "source": "original",
+      "label": "港",
+      "en": "The old harbor has silted up and ships can no longer enter.",
+      "ja": "その古い港は泥で埋まり、もう船が入れない。"
+    },
+    {
+      "source": "original",
+      "label": "ダム",
+      "en": "Silt builds up behind the dam over many years.",
+      "ja": "長い年月の間にダムの上流に泥がたまる。"
+    },
+    {
+      "source": "original",
+      "label": "層",
+      "en": "A thick layer of silt covered the floor after the flood.",
+      "ja": "洪水のあと、床は厚い泥の層におおわれていた。"
+    },
+    {
+      "source": "original",
+      "label": "魚",
+      "en": "Too much silt in the water can harm fish.",
+      "ja": "水中の泥が多すぎると魚に害が出ることがある。"
+    },
+    {
+      "source": "original",
+      "label": "sediment との差",
+      "en": "Silt is one kind of sediment, finer than sand.",
+      "ja": "silt は堆積物の一種で、砂より細かい。"
+    }
+  ],
+  "check_points": [
+    "silt up の意味(泥で埋まる)が言えるか",
+    "sediment とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論文(地理・環境)でダムや川の話題に出る。silt up の型に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6257
+    }
+  ]
+}

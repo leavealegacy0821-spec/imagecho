@@ -1,0 +1,98 @@
+{
+  "word": "clank",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/klæŋk/",
+  "core_image": {
+    "text": "重い金属がぶつかって、鈍くガチャンと鳴る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"60\" cy=\"40\" rx=\"8\" ry=\"14\"/><ellipse cx=\"60\" cy=\"64\" rx=\"8\" ry=\"14\"/><ellipse cx=\"60\" cy=\"88\" rx=\"8\" ry=\"14\"/><line x1=\"60\" y1=\"102\" x2=\"60\" y2=\"110\"/><rect x=\"40\" y=\"110\" width=\"40\" height=\"30\"/><line x1=\"92\" y1=\"118\" x2=\"104\" y2=\"112\"/><line x1=\"92\" y1=\"130\" x2=\"108\" y2=\"130\"/><line x1=\"28\" y1=\"118\" x2=\"16\" y2=\"112\"/></g><text x=\"150\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ガチャン</text></svg>"
+  },
+  "etymology": "金属どうしがぶつかる音をまねた語(擬音語)→ 重い金属が鈍くガチャンと鳴る → その音を立てて動く(鎖・よろい・機械)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a loud dull sound like heavy pieces of metal hitting each other."
+    },
+    {
+      "pos": "名詞",
+      "text": "a loud dull sound of metal hitting metal."
+    }
+  ],
+  "cautions": [
+    "clang=鐘のように高く響きわたる金属音/clank=重くて鈍い、響かない金属音(鎖・よろい・重い扉)",
+    "clink=グラスや硬貨が触れる小さく軽いカチン/clank=重くて大きい",
+    "自動詞(The chains clanked.)も他動詞(He clanked the pots.)もある",
+    "clank along / past=ガチャガチャ音を立てて進む"
+  ],
+  "patterns": [
+    {
+      "form": "A clank(s)",
+      "meaning": "Aがガチャンと鳴る"
+    },
+    {
+      "form": "clank along / past",
+      "meaning": "ガチャガチャ音を立てて進む"
+    },
+    {
+      "form": "the clank of chains",
+      "meaning": "鎖のガチャガチャいう音"
+    },
+    {
+      "form": "with a clank",
+      "meaning": "ガチャンと音を立てて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "鎖",
+      "en": "The prisoner's chains clanked as he walked.",
+      "ja": "囚人が歩くと、鎖がガチャガチャと鳴った。"
+    },
+    {
+      "source": "original",
+      "label": "扉",
+      "en": "The heavy iron gate shut with a clank.",
+      "ja": "重い鉄の門がガチャンと閉まった。"
+    },
+    {
+      "source": "original",
+      "label": "なべ",
+      "en": "Someone was clanking pots and pans in the kitchen.",
+      "ja": "だれかが台所でなべやフライパンをガチャガチャいわせていた。"
+    },
+    {
+      "source": "original",
+      "label": "電車",
+      "en": "An old freight train clanked past the station.",
+      "ja": "古い貨物列車がガチャガチャ音を立てて駅を通り過ぎた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We heard the clank of metal from the factory.",
+      "ja": "工場から金属のガチャンという音が聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "clang との差",
+      "en": "A church bell clangs, but a chain clanks.",
+      "ja": "教会の鐘は高く響くが、鎖は鈍くガチャンと鳴る。"
+    }
+  ],
+  "check_points": [
+    "clang・clink とのちがい(重く鈍い金属音)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の情景描写で出る。clang/clink との音の質のちがいを問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6248
+    }
+  ]
+}
