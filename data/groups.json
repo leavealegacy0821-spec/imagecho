@@ -746,7 +746,7 @@
     },
     {
       "title": "使い分け:制限する・閉じ込める",
-      "note": "limit=上限を決める ／ restrict=範囲を狭く縛る ／ confine=境界の中に閉じ込める ／ constrain=外から締めつけて制限する ／ suppress=押さえつける ／ circumscribe=まわりに線を引いて範囲を狭める(権力・自由を) ／ constraint=まわりからしめつけて自由を奪うしばり(名詞)",
+      "note": "limit=上限を決める ／ restrict=範囲を狭く縛る ／ confine=境界の中に閉じ込める ／ constrain=外から締めつけて制限する ／ suppress=押さえつける ／ circumscribe=まわりに線を引いて範囲を狭める(権力・自由を) ／ constraint=まわりからしめつけて自由を奪うしばり(名詞) ／ cap=上からふたをしてそれ以上増やさない(金額・数の上限。a cap on A / be capped at)",
       "words": [
         "limit",
         "restrict",
@@ -755,7 +755,8 @@
         "suppress",
         "restrain",
         "circumscribe",
-        "constraint"
+        "constraint",
+        "cap"
       ]
     },
     {
@@ -2379,7 +2380,7 @@
     },
     {
       "title": "使い分け:避難所・とりで",
-      "note": "refuge=追われて逃げこみ、ひと息つける所(take refuge in) ／ sanctuary=聖なる囲いの中はだれも手を出せない(保護区) ／ haven=嵐をよけて船が休む静かな港(safe haven) ／ asylum=国を逃れ、よその国に守ってもらう(法的な保護・亡命) ／ fortress=厚い壁で敵を寄せつけない大きな城(物) ／ stronghold=勢力をしっかり握っている拠点(〜の牙城・地盤) ／ bulwark=押し寄せるものを前で食い止める防壁(a bulwark against A) ／ bastion=まわりが変わっても最後まで残るとりで(the last bastion of A)",
+      "note": "refuge=追われて逃げこみ、ひと息つける所(take refuge in) ／ sanctuary=聖なる囲いの中はだれも手を出せない(保護区) ／ haven=嵐をよけて船が休む静かな港(safe haven) ／ asylum=国を逃れ、よその国に守ってもらう(法的な保護・亡命) ／ fortress=厚い壁で敵を寄せつけない大きな城(物) ／ stronghold=勢力をしっかり握っている拠点(〜の牙城・地盤) ／ bulwark=押し寄せるものを前で食い止める防壁(a bulwark against A) ／ bastion=まわりが変わっても最後まで残るとりで(the last bastion of A) ／ fort=兵が詰めて守る軍の拠点(hold the fort=留守を預かる) ／ citadel=町を見下ろす高台に立つ最後の守りの城(a citadel of A=Aの牙城) ／ rampart=土を盛り上げた上に立つ防壁(the ramparts=城壁) ／ moat=城をぐるりと囲む水の溝(掘り下げる側。economic moat)",
       "words": [
         "refuge",
         "sanctuary",
@@ -2388,7 +2389,11 @@
         "fortress",
         "stronghold",
         "bulwark",
-        "bastion"
+        "bastion",
+        "fort",
+        "citadel",
+        "rampart",
+        "moat"
       ]
     },
     {
@@ -5754,6 +5759,17 @@
         "pundit",
         "protege",
         "newcomer"
+      ]
+    },
+    {
+      "title": "使い分け:預言者・賢者",
+      "note": "prophet=神に代わって先を「語る」人(a prophet of doom=悲観論者) ／ oracle=聞かれて神のお告げを答える口(神託所・何でも知る権威) ／ seer=ふつうの人に見えない先が「見える」人(see+er) ／ sage=長い経験で道理がわかった賢い老人(sage advice) ／ savant=ある分野でずば抜けた知識・才(savant syndrome)",
+      "words": [
+        "prophet",
+        "oracle",
+        "seer",
+        "sage",
+        "savant"
       ]
     },
     {

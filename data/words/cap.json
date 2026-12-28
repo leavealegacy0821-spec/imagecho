@@ -1,0 +1,108 @@
+{
+  "word": "cap",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/kæp/",
+  "core_image": {
+    "text": "上からかぶせてふさぐ=それ以上行かない上限",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"40\" y1=\"56\" x2=\"210\" y2=\"56\"/><rect x=\"50\" y=\"110\" width=\"20\" height=\"30\"/><rect x=\"80\" y=\"90\" width=\"20\" height=\"50\"/><rect x=\"110\" y=\"70\" width=\"20\" height=\"70\"/><rect x=\"140\" y=\"60\" width=\"20\" height=\"80\"/><rect x=\"170\" y=\"60\" width=\"20\" height=\"80\"/><line x1=\"205\" y1=\"120\" x2=\"205\" y2=\"64\"/><polyline points=\"201.2,71 205,64 208.8,71\"/></g><text x=\"125\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上からふた=上限</text></svg>"
+  },
+  "etymology": "ラテン語 caput(頭)→ 頭にかぶるもの → ①帽子 ②(びん・ペンの)ふた ③(ふたをする→)上限・上限を設ける ④(上にのせる→)締めくくる(to cap it all)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a soft hat with a hard curved part at the front; a cover for the end of a pen or bottle."
+    },
+    {
+      "pos": "名詞",
+      "text": "an upper limit on an amount of money or something that can be used."
+    },
+    {
+      "pos": "動詞",
+      "text": "to limit the amount of something; to end something in a very good or very bad way."
+    }
+  ],
+  "cautions": [
+    "長文の頻出は「上限」:a cap on A=Aの上限(a cap on spending)",
+    "動詞 cap=上限を設ける(過去 capped):cap prices at $10=価格の上限を10ドルにする",
+    "to cap it all=おまけに・挙げ句の果てに(悪いことの締めくくり)",
+    "limit=範囲・限度一般/cap=上からふたをしてそれ以上増えないようにする(金額・数)"
+  ],
+  "patterns": [
+    {
+      "form": "a cap on A",
+      "meaning": "Aの上限"
+    },
+    {
+      "form": "cap A at B",
+      "meaning": "Aの上限をBにする"
+    },
+    {
+      "form": "put a cap on A",
+      "meaning": "Aに上限を設ける"
+    },
+    {
+      "form": "to cap it all",
+      "meaning": "おまけに・挙げ句に"
+    },
+    {
+      "form": "a bottle cap",
+      "meaning": "びんのふた"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "上限",
+      "en": "The government put a cap on the price of rice.",
+      "ja": "政府は米の価格に上限を設けた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Class sizes will be capped at 30 students.",
+      "ja": "1クラスの人数は30人が上限になる。"
+    },
+    {
+      "source": "original",
+      "label": "排出",
+      "en": "The new law caps carbon emissions from factories.",
+      "ja": "新しい法律は工場からの二酸化炭素排出に上限を設ける。"
+    },
+    {
+      "source": "original",
+      "label": "締めくくり",
+      "en": "He capped his career with a gold medal.",
+      "ja": "彼は金メダルで選手生活を締めくくった。"
+    },
+    {
+      "source": "original",
+      "label": "おまけに",
+      "en": "I missed the bus, and to cap it all, it started to rain.",
+      "ja": "バスに乗り遅れ、おまけに雨が降り出した。"
+    },
+    {
+      "source": "original",
+      "label": "ふた",
+      "en": "Don't forget to put the cap back on the pen.",
+      "ja": "ペンのキャップを戻すのを忘れないで。"
+    }
+  ],
+  "check_points": [
+    "a cap on A を訳せるか",
+    "to cap it all の意味を言えるか",
+    "limit とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・環境の長文で a cap on A / be capped at が頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6347
+    }
+  ]
+}

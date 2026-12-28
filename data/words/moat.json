@@ -1,0 +1,94 @@
+{
+  "word": "moat",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/moʊt/",
+  "core_image": {
+    "text": "城をぐるりと囲む、水を張った溝",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"95\" y=\"50\" width=\"50\" height=\"40\"/><ellipse cx=\"120\" cy=\"70\" rx=\"75\" ry=\"48\"/><ellipse cx=\"120\" cy=\"70\" rx=\"55\" ry=\"34\"/><path d=\"M48,70 q3,-4 6,0 q3,4 6,0\"/><path d=\"M180,70 q3,-4 6,0 q3,4 6,0\"/><path d=\"M114,30 q3,-4 6,0 q3,4 6,0\"/></g><text x=\"120\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">城</text><text x=\"120\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水の堀</text></svg>"
+  },
+  "etymology": "古フランス語 mote(盛り土・土手)→ 掘って土を盛った溝 → ①(城の)堀 ②(比喩・経済)他社が入りこめない守り(economic moat)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a deep wide channel filled with water around a castle, built to protect it."
+    },
+    {
+      "pos": "名詞",
+      "text": "a strong advantage that protects a business from competitors."
+    }
+  ],
+  "cautions": [
+    "城の周りを「囲む」溝:be surrounded by a moat",
+    "経済の文で economic moat=他社が越えられない強み(堀のように会社を守る)",
+    "ditch=道ばたの溝(排水)/moat=守るために城を囲む堀",
+    "rampart=土を盛り上げた壁/moat=掘り下げて水を張った溝(上と下で対になる)"
+  ],
+  "patterns": [
+    {
+      "form": "be surrounded by a moat",
+      "meaning": "堀に囲まれている"
+    },
+    {
+      "form": "cross the moat",
+      "meaning": "堀を渡る"
+    },
+    {
+      "form": "an economic moat",
+      "meaning": "(企業の)競争上の守り"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "城",
+      "en": "The castle is surrounded by a wide moat.",
+      "ja": "その城は広い堀に囲まれている。"
+    },
+    {
+      "source": "original",
+      "label": "橋",
+      "en": "A drawbridge was lowered across the moat.",
+      "ja": "はね橋が堀の上に下ろされた。"
+    },
+    {
+      "source": "original",
+      "label": "防衛",
+      "en": "The moat made it hard for enemies to reach the walls.",
+      "ja": "堀のせいで敵は城壁に近づきにくかった。"
+    },
+    {
+      "source": "original",
+      "label": "観光",
+      "en": "Swans were swimming in the moat of the palace.",
+      "ja": "宮殿の堀には白鳥が泳いでいた。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "A strong brand gives a company a moat against competitors.",
+      "ja": "強いブランドは会社に競争相手を寄せつけない守りを与える。"
+    },
+    {
+      "source": "original",
+      "label": "日本",
+      "en": "The moat around the castle in Tokyo is a popular place for walking.",
+      "ja": "東京の皇居のお堀のまわりは人気の散歩コースだ。"
+    }
+  ],
+  "check_points": [
+    "economic moat を説明できるか",
+    "rampart とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・観光の長文で堀、経済の文で比喩が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6346
+    }
+  ]
+}
