@@ -1,0 +1,103 @@
+{
+  "word": "staff",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/stæf/",
+  "core_image": {
+    "text": "1本の杖で支える→組織を支える人たちの全体",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"66\" y1=\"36\" x2=\"66\" y2=\"140\"/><rect x=\"120\" y=\"56\" width=\"100\" height=\"10\"/><line x1=\"135\" y1=\"66\" x2=\"135\" y2=\"140\"/><line x1=\"160\" y1=\"66\" x2=\"160\" y2=\"140\"/><line x1=\"185\" y1=\"66\" x2=\"185\" y2=\"140\"/><line x1=\"210\" y1=\"66\" x2=\"210\" y2=\"140\"/></g><text x=\"50\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">杖</text><text x=\"170\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">組織を支える</text></svg>"
+  },
+  "etymology": "古英語 stæf(棒・杖)→ 体を支える杖 → 組織を支える人たち(職員全体)→ 杖=しるしの棒から、楽譜の五線(staff/stave)も",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "all the people who work for an organization."
+    },
+    {
+      "pos": "動詞",
+      "text": "to provide the workers for an organization."
+    },
+    {
+      "pos": "名詞",
+      "text": "(old use) a long stick used for walking or as a sign of authority."
+    }
+  ],
+  "cautions": [
+    "集合名詞:職員1人ではない。1人は a staff member / a member of staff",
+    "The staff is / are 〜:全体を1つと見れば単数、1人1人を思えば複数(英は複数が多い)",
+    "×many staffs(職員の人数を言うとき)→ many staff members",
+    "動詞:be staffed by / with A=Aが職員として配置されている(short-staffed=人手不足の)"
+  ],
+  "patterns": [
+    {
+      "form": "a member of staff / a staff member",
+      "meaning": "職員1人"
+    },
+    {
+      "form": "teaching staff",
+      "meaning": "教員(全体)"
+    },
+    {
+      "form": "be staffed by A",
+      "meaning": "Aが勤務している"
+    },
+    {
+      "form": "short-staffed",
+      "meaning": "人手不足の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "職員全体",
+      "en": "The hotel staff were very kind to us.",
+      "ja": "ホテルの従業員はとても親切だった。"
+    },
+    {
+      "source": "original",
+      "label": "1人",
+      "en": "A member of staff will help you shortly.",
+      "ja": "まもなく係の者がお手伝いします。"
+    },
+    {
+      "source": "original",
+      "label": "人数",
+      "en": "The company has a staff of about fifty.",
+      "ja": "その会社には約50人の社員がいる。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The center is staffed by volunteers.",
+      "ja": "そのセンターではボランティアが働いている。"
+    },
+    {
+      "source": "original",
+      "label": "人手不足",
+      "en": "The hospital is short-staffed this week.",
+      "ja": "その病院は今週、人手が足りない。"
+    },
+    {
+      "source": "original",
+      "label": "杖",
+      "en": "The old man walked with a wooden staff.",
+      "ja": "老人は木の杖をついて歩いた。"
+    }
+  ],
+  "check_points": [
+    "staff が集合名詞で「職員1人」ではないと言えるか",
+    "a member of staff の言い方を知っているか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "集合名詞の数の扱い(× a staff=職員1人)が正誤問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6259
+    }
+  ]
+}

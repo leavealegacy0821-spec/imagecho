@@ -1,0 +1,120 @@
+{
+  "word": "square",
+  "pos": [
+    "名詞",
+    "形容詞",
+    "動詞"
+  ],
+  "ipa": "/skwer/",
+  "core_image": {
+    "text": "四隅がきっちりそろった四角",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"40\" width=\"80\" height=\"80\"/><polyline points=\"40,52 52,52 52,40\"/><polyline points=\"108,40 108,52 120,52\"/><polyline points=\"40,108 52,108 52,120\"/><polyline points=\"108,120 108,108 120,108\"/><line x1=\"160\" y1=\"60\" x2=\"220\" y2=\"60\"/><line x1=\"190\" y1=\"60\" x2=\"190\" y2=\"130\"/><line x1=\"175\" y1=\"130\" x2=\"205\" y2=\"130\"/><line x1=\"160\" y1=\"60\" x2=\"152\" y2=\"80\"/><line x1=\"160\" y1=\"60\" x2=\"168\" y2=\"80\"/><line x1=\"150\" y1=\"80\" x2=\"170\" y2=\"80\"/><line x1=\"220\" y1=\"60\" x2=\"212\" y2=\"80\"/><line x1=\"220\" y1=\"60\" x2=\"228\" y2=\"80\"/><line x1=\"210\" y1=\"80\" x2=\"230\" y2=\"80\"/></g><text x=\"80\" y=\"138\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">四隅がそろう</text><text x=\"190\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">貸し借りなし</text></svg>"
+  },
+  "etymology": "ラテン語 ex-(すっかり)+ quadra(四角)→ きっちり四角にする → 四角・正方形 → 四角い広場/2乗(正方形の面積)→ きっちりそろった(公正な・貸し借りなしの)→ 一致させる(square with)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a shape with four equal sides and four right angles."
+    },
+    {
+      "pos": "名詞",
+      "text": "an open area in a town, often with buildings around it."
+    },
+    {
+      "pos": "名詞",
+      "text": "the number you get when you multiply a number by itself."
+    },
+    {
+      "pos": "形容詞",
+      "text": "fair and honest; (be square) not owing anything to each other."
+    },
+    {
+      "pos": "動詞",
+      "text": "(square with) to match or agree with something."
+    }
+  ],
+  "cautions": [
+    "広場:Times Square など(四角い場所)",
+    "2乗:The square of 3 is 9./square root=平方根",
+    "be (all) square=貸し借りなし・同点/a square deal=公正な取引",
+    "square with A=Aと一致する(=agree with A, match):His story doesn't square with the facts."
+  ],
+  "patterns": [
+    {
+      "form": "a town / village square",
+      "meaning": "町の広場"
+    },
+    {
+      "form": "the square of A",
+      "meaning": "Aの2乗"
+    },
+    {
+      "form": "square root",
+      "meaning": "平方根"
+    },
+    {
+      "form": "be (all) square",
+      "meaning": "貸し借りなし・同点だ"
+    },
+    {
+      "form": "a square meal",
+      "meaning": "(栄養の)しっかりした食事"
+    },
+    {
+      "form": "square with A",
+      "meaning": "Aと一致する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "広場",
+      "en": "People gathered in the town square to celebrate.",
+      "ja": "人々はお祝いをしに町の広場に集まった。"
+    },
+    {
+      "source": "original",
+      "label": "2乗",
+      "en": "The square of 5 is 25.",
+      "ja": "5の2乗は25だ。"
+    },
+    {
+      "source": "original",
+      "label": "面積",
+      "en": "The room is about twenty square meters.",
+      "ja": "その部屋は約20平方メートルだ。"
+    },
+    {
+      "source": "original",
+      "label": "貸し借りなし",
+      "en": "I paid for your lunch, so now we're square.",
+      "ja": "君の昼食代を払ったから、これで貸し借りなしだ。"
+    },
+    {
+      "source": "original",
+      "label": "一致",
+      "en": "His explanation doesn't square with the evidence.",
+      "ja": "彼の説明は証拠と合わない。"
+    },
+    {
+      "source": "original",
+      "label": "食事",
+      "en": "The children need three square meals a day.",
+      "ja": "子どもたちには1日3回しっかりした食事が必要だ。"
+    }
+  ],
+  "check_points": [
+    "広場・2乗・貸し借りなしの意味が言えるか",
+    "square with A=agree with A を知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "square with=一致する、a square meal、広場の意味が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6267
+    }
+  ]
+}

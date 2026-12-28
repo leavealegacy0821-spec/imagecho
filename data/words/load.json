@@ -1,0 +1,114 @@
+{
+  "word": "load",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/loʊd/",
+  "core_image": {
+    "text": "上に重さをどさっと載せる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"100\" width=\"120\" height=\"20\"/><circle cx=\"65\" cy=\"130\" r=\"10\"/><circle cx=\"135\" cy=\"130\" r=\"10\"/><rect x=\"160\" y=\"86\" width=\"30\" height=\"34\"/><rect x=\"50\" y=\"76\" width=\"30\" height=\"24\"/><rect x=\"84\" y=\"76\" width=\"30\" height=\"24\"/><rect x=\"118\" y=\"76\" width=\"30\" height=\"24\"/><rect x=\"84\" y=\"30\" width=\"30\" height=\"24\"/><line x1=\"99\" y1=\"56\" x2=\"99\" y2=\"74\"/><polyline points=\"102.8,67 99,74 95.2,67\"/></g><text x=\"190\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">どさっと載せる</text></svg>"
+  },
+  "etymology": "古英語 lād(運ぶこと・道)→ 運ぶ荷物 → 背負う重さ(負担・仕事量)→ 荷を載せる・詰め込む(弾・データ・フィルム)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "something heavy that is carried by a person, vehicle or animal."
+    },
+    {
+      "pos": "名詞",
+      "text": "an amount of work or worry that someone has to deal with."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put a large amount of things into or onto a vehicle or container."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put data or a program into a computer."
+    }
+  ],
+  "cautions": [
+    "load A with B=AにBを積む/load B into / onto A=BをAに積む(何を目的語にするかで前置詞が変わる)",
+    "a load of / loads of A=たくさんのA(くだけた言い方)",
+    "workload=仕事量/a load off one's mind=肩の荷が下りる",
+    "be loaded with A=Aでいっぱいだ(loaded=金持ちの、とも)"
+  ],
+  "patterns": [
+    {
+      "form": "load A with B",
+      "meaning": "AにBを積む"
+    },
+    {
+      "form": "load B into / onto A",
+      "meaning": "BをAに積み込む"
+    },
+    {
+      "form": "a heavy load",
+      "meaning": "重い荷・重い負担"
+    },
+    {
+      "form": "loads of A",
+      "meaning": "たくさんのA"
+    },
+    {
+      "form": "be loaded with A",
+      "meaning": "Aでいっぱいだ"
+    },
+    {
+      "form": "take a load off A's mind",
+      "meaning": "Aを安心させる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "積む(with)",
+      "en": "They loaded the truck with boxes.",
+      "ja": "彼らはトラックに箱を積んだ。"
+    },
+    {
+      "source": "original",
+      "label": "積む(into)",
+      "en": "They loaded the boxes into the truck.",
+      "ja": "彼らは箱をトラックに積み込んだ。"
+    },
+    {
+      "source": "original",
+      "label": "負担",
+      "en": "Teachers have a heavy work load these days.",
+      "ja": "最近の教師は仕事量が多い。"
+    },
+    {
+      "source": "original",
+      "label": "たくさん",
+      "en": "We have loads of time before the train leaves.",
+      "ja": "電車が出るまで時間はたっぷりある。"
+    },
+    {
+      "source": "original",
+      "label": "パソコン",
+      "en": "The page took a long time to load.",
+      "ja": "そのページは読み込みに時間がかかった。"
+    },
+    {
+      "source": "original",
+      "label": "安心",
+      "en": "Hearing that she was safe took a load off my mind.",
+      "ja": "彼女が無事だと聞いて肩の荷が下りた。"
+    }
+  ],
+  "check_points": [
+    "load A with B と load B into A の語順と前置詞が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "load A with B / load B onto A の型が語法問題で出る(supply・provide と同じ形)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6264
+    }
+  ]
+}

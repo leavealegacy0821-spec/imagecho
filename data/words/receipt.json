@@ -1,0 +1,102 @@
+{
+  "word": "receipt",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/rɪˈsiːt/",
+  "core_image": {
+    "text": "差し出されたものを、たしかに受け取ったこと",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"160\" cy=\"52\" r=\"10\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"106\"/><line x1=\"160\" y1=\"106\" x2=\"150\" y2=\"140\"/><line x1=\"160\" y1=\"106\" x2=\"170\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"30\" height=\"24\"/><line x1=\"76\" y1=\"82\" x2=\"146\" y2=\"82\"/><polyline points=\"139,78.2 146,82 139,85.8\"/><rect x=\"180\" y=\"16\" width=\"30\" height=\"36\"/><line x1=\"186\" y1=\"26\" x2=\"204\" y2=\"26\"/><line x1=\"186\" y1=\"34\" x2=\"204\" y2=\"34\"/><line x1=\"186\" y1=\"42\" x2=\"198\" y2=\"42\"/></g><text x=\"108\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">受け取った</text></svg>"
+  },
+  "etymology": "receive(受け取る)と同じ根(re- 自分の方へ + capere 取る)→ 受け取ること → 受領 → 受け取ったしるしの紙(領収書・レシート)→ 受け取った金(receipts=収入)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a piece of paper that shows you have paid for something."
+    },
+    {
+      "pos": "名詞",
+      "text": "the act of receiving something."
+    },
+    {
+      "pos": "名詞",
+      "text": "(receipts) money that a business receives."
+    }
+  ],
+  "cautions": [
+    "p は発音しない /rɪˈsiːt/",
+    "on / upon receipt of A=Aを受け取りしだい(手紙・ビジネス文の定型)",
+    "be in receipt of A=Aを受け取っている(かたい言い方)",
+    "receipts(複数)=受取額・収入(revenue に近い)"
+  ],
+  "patterns": [
+    {
+      "form": "keep the receipt",
+      "meaning": "レシートを取っておく"
+    },
+    {
+      "form": "on / upon receipt of A",
+      "meaning": "Aを受け取りしだい"
+    },
+    {
+      "form": "acknowledge receipt of A",
+      "meaning": "Aを受け取ったことを知らせる"
+    },
+    {
+      "form": "be in receipt of A",
+      "meaning": "Aを受け取っている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "レシート",
+      "en": "Please keep the receipt in case you want to return it.",
+      "ja": "返品するときのためにレシートを取っておいてください。"
+    },
+    {
+      "source": "original",
+      "label": "受け取りしだい",
+      "en": "Payment must be made on receipt of the goods.",
+      "ja": "代金は商品を受け取りしだい支払うこと。"
+    },
+    {
+      "source": "original",
+      "label": "受領",
+      "en": "We acknowledge receipt of your letter.",
+      "ja": "お手紙、たしかに受け取りました。"
+    },
+    {
+      "source": "original",
+      "label": "かたい言い方",
+      "en": "The office is in receipt of your application.",
+      "ja": "事務所はあなたの申込書を受理しています。"
+    },
+    {
+      "source": "original",
+      "label": "収入",
+      "en": "Ticket receipts rose sharply last year.",
+      "ja": "昨年はチケット収入が大きく伸びた。"
+    },
+    {
+      "source": "original",
+      "label": "発音",
+      "en": "The \"p\" in \"receipt\" is silent.",
+      "ja": "receipt の p は発音しない。"
+    }
+  ],
+  "check_points": [
+    "on receipt of A の意味が言えるか",
+    "p を発音しないことを知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "発音(p が黙字)とビジネス文の on receipt of が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6261
+    }
+  ]
+}

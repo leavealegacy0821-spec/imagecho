@@ -1,0 +1,105 @@
+{
+  "word": "agent",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈeɪdʒənt/",
+  "core_image": {
+    "text": "人に代わって動き、何かを起こすもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"54\" y1=\"76\" x2=\"106\" y2=\"76\"/><polyline points=\"99,72.2 106,76 99,79.8\"/><line x1=\"134\" y1=\"86\" x2=\"184\" y2=\"86\"/><polyline points=\"177,82.2 184,86 177,89.8\"/><rect x=\"190\" y=\"90\" width=\"30\" height=\"50\"/></g><text x=\"80\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">任せる</text><text x=\"170\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">代わりに動く</text></svg>"
+  },
+  "etymology": "ラテン語 agere(行う・動かす)+ -ent(〜するもの)→ 行うもの・動かすもの → 人に代わって行う人(代理人・仲介業者・スパイ)→ 変化を起こすもの(作用物質・要因)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person whose job is to act for another person or company."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who works secretly for a government; a spy."
+    },
+    {
+      "pos": "名詞",
+      "text": "a substance or thing that causes a change."
+    }
+  ],
+  "cautions": [
+    "代理人・仲介者:travel agent=旅行代理店の人/real estate agent=不動産業者",
+    "act(行う)と同じ根:agency=代理店・(行為する)力/agenda=行うべきこと",
+    "化学:a cleaning agent=洗浄剤、an agent of change=変化を起こすもの",
+    "representative=集団の代表として立つ/agent=頼まれて代わりに動く(手続き・取引)"
+  ],
+  "patterns": [
+    {
+      "form": "a travel / real estate agent",
+      "meaning": "旅行代理店の人/不動産業者"
+    },
+    {
+      "form": "a secret agent",
+      "meaning": "スパイ"
+    },
+    {
+      "form": "an agent for A",
+      "meaning": "Aの代理人"
+    },
+    {
+      "form": "a cleaning / chemical agent",
+      "meaning": "洗浄剤/化学物質"
+    },
+    {
+      "form": "an agent of change",
+      "meaning": "変化を起こすもの"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "代理店",
+      "en": "I booked the tour through a travel agent.",
+      "ja": "旅行代理店を通してそのツアーを予約した。"
+    },
+    {
+      "source": "original",
+      "label": "代理人",
+      "en": "The player's agent negotiated a new contract.",
+      "ja": "その選手の代理人が新しい契約を交渉した。"
+    },
+    {
+      "source": "original",
+      "label": "スパイ",
+      "en": "He worked as a secret agent during the war.",
+      "ja": "彼は戦争中、スパイとして働いた。"
+    },
+    {
+      "source": "original",
+      "label": "物質",
+      "en": "Soap acts as a cleaning agent.",
+      "ja": "せっけんは洗浄剤として働く。"
+    },
+    {
+      "source": "original",
+      "label": "要因",
+      "en": "Education can be a powerful agent of social change.",
+      "ja": "教育は社会を変える強い力になりうる。"
+    },
+    {
+      "source": "original",
+      "label": "病原体",
+      "en": "Scientists identified the agent that caused the disease.",
+      "ja": "科学者たちはその病気を引き起こす病原体を突き止めた。"
+    }
+  ],
+  "check_points": [
+    "「代理人」と「作用を起こす物質・要因」の2つが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「作用物質・要因」の意味が出て、「代理人」だと誤読しやすい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6260
+    }
+  ]
+}
