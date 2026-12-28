@@ -1,0 +1,98 @@
+{
+  "word": "trustee",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/trʌˈstiː/",
+  "core_image": {
+    "text": "他人の財産を、信じて任された人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><rect x=\"104\" y=\"86\" width=\"30\" height=\"22\"/><line x1=\"104\" y1=\"94\" x2=\"134\" y2=\"94\"/><line x1=\"66\" y1=\"80\" x2=\"100\" y2=\"92\"/><polyline points=\"94.7,86 100,92 92.1,93.3\"/><line x1=\"180\" y1=\"74\" x2=\"140\" y2=\"96\"/><line x1=\"180\" y1=\"74\" x2=\"194\" y2=\"96\"/></g><text x=\"50\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">信じて</text><text x=\"180\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">任された人</text></svg>"
+  },
+  "etymology": "trust(信じて任せる)+ -ee(〜される人:employee と同じ)→ 信じて任された人 → ①(財産の)受託者 ②(大学・財団などの)理事・評議員",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who has legal control of money or property for another person."
+    },
+    {
+      "pos": "名詞",
+      "text": "a member of a group that manages a college, charity, or other organization."
+    }
+  ],
+  "cautions": [
+    "-ee は「〜される人」:trustee=信じて任される人(任せる人ではない)",
+    "board of trustees=理事会・評議員会",
+    "trust=信頼/信託(財産を任せるしくみ)",
+    "steward=預かったものを切り回す/trustee=法的に任されて管理する"
+  ],
+  "patterns": [
+    {
+      "form": "a trustee of A",
+      "meaning": "Aの理事・受託者"
+    },
+    {
+      "form": "the board of trustees",
+      "meaning": "理事会"
+    },
+    {
+      "form": "act as (a) trustee",
+      "meaning": "受託者を務める"
+    },
+    {
+      "form": "in trust",
+      "meaning": "信託されて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "受託者",
+      "en": "The money is held by a trustee until the child turns eighteen.",
+      "ja": "そのお金は子どもが18歳になるまで受託者が管理する。"
+    },
+    {
+      "source": "original",
+      "label": "理事会",
+      "en": "The board of trustees approved the new budget.",
+      "ja": "理事会が新しい予算を承認した。"
+    },
+    {
+      "source": "original",
+      "label": "理事",
+      "en": "He serves as a trustee of a local charity.",
+      "ja": "彼は地元の慈善団体の理事を務めている。"
+    },
+    {
+      "source": "original",
+      "label": "大学",
+      "en": "The university trustees decided to raise tuition fees.",
+      "ja": "大学の理事たちは授業料を上げることに決めた。"
+    },
+    {
+      "source": "original",
+      "label": "責任",
+      "en": "A trustee must act in the best interests of the people the money is for.",
+      "ja": "受託者は、そのお金の受け取り手の利益を第一に行動しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "-ee",
+      "en": "An employer hires; an employee is hired. Likewise, a trustee is the one who is trusted.",
+      "ja": "employer は雇い、employee は雇われる。同じように trustee は信頼される側だ。"
+    }
+  ],
+  "check_points": [
+    "-ee が「〜される人」だと言えるか",
+    "board of trustees を「理事会」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "大学・財団の長文で「理事(会)」。-ee の語形成の理解が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6324
+    }
+  ]
+}

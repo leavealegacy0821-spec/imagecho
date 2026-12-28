@@ -1,0 +1,103 @@
+{
+  "word": "steward",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈstuːərd/",
+  "core_image": {
+    "text": "主人に代わって、家や財産をうまく切り回す人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"60\" width=\"70\" height=\"80\"/><path d=\"M134 60 L175 30 L216 60\"/><rect x=\"166\" y=\"106\" width=\"18\" height=\"34\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"108\" y2=\"70\"/><line x1=\"80\" y1=\"74\" x2=\"62\" y2=\"92\"/><line x1=\"98\" y1=\"66\" x2=\"122\" y2=\"66\"/></g><text x=\"60\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">任されて切り回す</text></svg>"
+  },
+  "etymology": "古英語 stigweard(sty=家・広間 + weard=番をする人:ward と同じ)→ 屋敷の番をし、主人に代わって切り回す人 → ①(財産・資源の)管理者 ②(船・飛行機の)客室係(stewardess の元) ③(行事の)世話役 ④(動)管理する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who takes care of something, such as land or resources, for others."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person who serves passengers on a ship or plane, or who helps organize a public event."
+    },
+    {
+      "pos": "動詞",
+      "text": "to manage or take care of something for others."
+    }
+  ],
+  "cautions": [
+    "もとは「主人に代わって家を預かる人」。自分のものでない財産・自然を大切に管理するイメージ",
+    "stewardship=(資源・環境の)責任ある管理:environmental stewardship",
+    "今は「客室乗務員」は flight attendant が普通。steward は行事の世話役にも",
+    "custodian=預かって保管する/steward=預かったものを活かしながら切り回す"
+  ],
+  "patterns": [
+    {
+      "form": "a steward of A",
+      "meaning": "Aの管理者"
+    },
+    {
+      "form": "stewardship of A",
+      "meaning": "Aの責任ある管理"
+    },
+    {
+      "form": "environmental stewardship",
+      "meaning": "環境の保全管理"
+    },
+    {
+      "form": "steward A",
+      "meaning": "Aを管理する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "管理者",
+      "en": "Farmers should be good stewards of the land.",
+      "ja": "農家はよい土地の管理者であるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "stewardship",
+      "en": "The report calls for better stewardship of water resources.",
+      "ja": "その報告書は水資源のよりよい管理を求めている。"
+    },
+    {
+      "source": "original",
+      "label": "世代",
+      "en": "We are stewards of this planet for future generations.",
+      "ja": "私たちは将来の世代のためにこの惑星を預かっている。"
+    },
+    {
+      "source": "original",
+      "label": "世話役",
+      "en": "Stewards guided the crowd to the exits after the concert.",
+      "ja": "コンサートのあと、係員が観客を出口へ案内した。"
+    },
+    {
+      "source": "original",
+      "label": "船",
+      "en": "The ship's steward brought tea to our cabin.",
+      "ja": "船の客室係が私たちの船室にお茶を運んできた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "She stewarded the company through a difficult period.",
+      "ja": "彼女は困難な時期に会社を切り回した。"
+    }
+  ],
+  "check_points": [
+    "stewardship を「(責任ある)管理」と読めるか",
+    "「自分のものでないものを預かる」感じを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境の論説で steward / stewardship(資源を預かって管理する)が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6320
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "word": "warden",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈwɔːrdn/",
+  "core_image": {
+    "text": "決まりが守られるよう、持ち場を見張っている人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"140\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"140\"/><line x1=\"180\" y1=\"60\" x2=\"180\" y2=\"140\"/><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"140\"/><line x1=\"130\" y1=\"60\" x2=\"210\" y2=\"60\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"74\" x2=\"56\" y2=\"96\"/><line x1=\"70\" y1=\"74\" x2=\"86\" y2=\"96\"/><circle cx=\"66\" cy=\"50\" r=\"2\"/><circle cx=\"74\" cy=\"50\" r=\"2\"/><line x1=\"84\" y1=\"48\" x2=\"126\" y2=\"48\" stroke-dasharray=\"5 5\"/><polyline points=\"119,44.2 126,48 119,51.8\"/></g><text x=\"170\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見張る</text><text x=\"40\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">番人</text></svg>"
+  },
+  "etymology": "古フランス語 wardein(ward=見張る・守る:guard と同じ根)→ 持ち場を見張る人 → ①(刑務所の)所長 ②(公園・森などの)監視員・管理官 ③(寮の)舎監 ④(交通)取締員",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is in charge of a place and makes sure rules are obeyed."
+    },
+    {
+      "pos": "名詞",
+      "text": "(American English) the person in charge of a prison."
+    }
+  ],
+  "cautions": [
+    "「見張って決まりを守らせる」が核。管理だけでなく取り締まりの感じがある",
+    "a traffic warden=(英)駐車違反取締員/a game warden=狩猟監視官",
+    "(米)刑務所長=warden、(英)governor",
+    "ward=病棟・被後見人・区/warden=見張り役 と同じ根"
+  ],
+  "patterns": [
+    {
+      "form": "a prison warden",
+      "meaning": "刑務所長"
+    },
+    {
+      "form": "a park / forest warden",
+      "meaning": "公園・森の監視員"
+    },
+    {
+      "form": "a traffic warden",
+      "meaning": "駐車違反取締員"
+    },
+    {
+      "form": "a game warden",
+      "meaning": "狩猟監視官"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "刑務所",
+      "en": "The prison warden refused to let reporters inside.",
+      "ja": "刑務所長は記者を中に入れるのを拒んだ。"
+    },
+    {
+      "source": "original",
+      "label": "公園",
+      "en": "A park warden told us not to feed the deer.",
+      "ja": "公園の監視員が鹿にえさをやらないよう注意した。"
+    },
+    {
+      "source": "original",
+      "label": "取締",
+      "en": "I got a parking ticket from a traffic warden.",
+      "ja": "駐車違反取締員に違反切符を切られた。"
+    },
+    {
+      "source": "original",
+      "label": "森",
+      "en": "Forest wardens watch for fires during the dry season.",
+      "ja": "森林監視員は乾季に火事を見張る。"
+    },
+    {
+      "source": "original",
+      "label": "寮",
+      "en": "The warden of the dormitory checks that everyone is in by ten.",
+      "ja": "寮の舎監は全員が10時までに戻っているか確かめる。"
+    },
+    {
+      "source": "original",
+      "label": "密猟",
+      "en": "Game wardens work to protect elephants from hunters.",
+      "ja": "狩猟監視官は象を密猟者から守るために働いている。"
+    }
+  ],
+  "check_points": [
+    "「見張って決まりを守らせる」感じを言えるか",
+    "ward / guard とのつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "自然保護・社会の長文で「監視員・所長」。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6322
+    }
+  ]
+}

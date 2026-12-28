@@ -1,0 +1,98 @@
+{
+  "word": "custodian",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kʌˈstoʊdiən/",
+  "core_image": {
+    "text": "大事なものを、鍵をかけて預かり守る人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"88\" y2=\"86\"/><line x1=\"60\" y1=\"74\" x2=\"46\" y2=\"96\"/><circle cx=\"94\" cy=\"86\" r=\"5\"/><line x1=\"99\" y1=\"86\" x2=\"112\" y2=\"86\"/><line x1=\"108\" y1=\"86\" x2=\"108\" y2=\"92\"/><rect x=\"140\" y=\"70\" width=\"70\" height=\"70\"/><circle cx=\"175\" cy=\"105\" r=\"10\"/><line x1=\"175\" y1=\"105\" x2=\"183\" y2=\"99\"/></g><text x=\"175\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">預かって守る</text></svg>"
+  },
+  "etymology": "custody(ラテン語 custodia=見張り・保管)+ -ian(〜する人)→ 鍵をかけて保管する人 → ①(財産・文化財などの)管理者・保管者 ②(伝統・価値の)守り手 ③(米)建物の管理人",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is responsible for taking care of or protecting something valuable."
+    },
+    {
+      "pos": "名詞",
+      "text": "(American English) a person whose job is to take care of a large building."
+    }
+  ],
+  "cautions": [
+    "持ち主ではなく「預かって守る人」。ownerとはちがう",
+    "the custodian of A=Aの管理者・守り手(文化・伝統にも)",
+    "custody=保管・親権・拘留(in custody=拘留されて)と同じ根",
+    "guardian=人(子ども)を守る/custodian=物・価値を預かって守る"
+  ],
+  "patterns": [
+    {
+      "form": "the custodian of A",
+      "meaning": "Aの管理者・守り手"
+    },
+    {
+      "form": "act as custodian",
+      "meaning": "管理者を務める"
+    },
+    {
+      "form": "a museum custodian",
+      "meaning": "博物館の管理者"
+    },
+    {
+      "form": "custody of A",
+      "meaning": "Aの保管・親権"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "管理者",
+      "en": "The bank acts as custodian of the company's funds.",
+      "ja": "その銀行が会社の資金の管理者を務めている。"
+    },
+    {
+      "source": "original",
+      "label": "文化財",
+      "en": "The museum is the custodian of many national treasures.",
+      "ja": "その博物館は多くの国宝を管理している。"
+    },
+    {
+      "source": "original",
+      "label": "伝統",
+      "en": "Elders are seen as the custodians of the village's traditions.",
+      "ja": "長老たちは村の伝統の守り手と見なされている。"
+    },
+    {
+      "source": "original",
+      "label": "持ち主",
+      "en": "We are not the owners of the earth but only its custodians.",
+      "ja": "私たちは地球の持ち主ではなく、その管理者にすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "The school custodian unlocked the gym early in the morning.",
+      "ja": "学校の管理人が朝早く体育館の鍵を開けた。"
+    },
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "The city archive is the custodian of records going back 400 years.",
+      "ja": "市の公文書館は400年前にさかのぼる記録を保管している。"
+    }
+  ],
+  "check_points": [
+    "owner とのちがい(持ち主ではない)を言えるか",
+    "custody とのつながりを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・文化の論説で「(地球・伝統の)守り手」。owner との対比が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6319
+    }
+  ]
+}

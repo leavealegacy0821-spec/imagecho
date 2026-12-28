@@ -1,0 +1,98 @@
+{
+  "word": "clerk",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/klɜːrk/",
+  "core_image": {
+    "text": "机に向かって書類を書き記し、受付をする係",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"100\" y=\"90\" width=\"90\" height=\"10\"/><line x1=\"110\" y1=\"100\" x2=\"110\" y2=\"140\"/><line x1=\"180\" y1=\"100\" x2=\"180\" y2=\"140\"/><rect x=\"130\" y=\"80\" width=\"24\" height=\"10\"/><circle cx=\"145\" cy=\"52\" r=\"10\"/><line x1=\"145\" y1=\"62\" x2=\"145\" y2=\"106\"/><line x1=\"145\" y1=\"106\" x2=\"135\" y2=\"140\"/><line x1=\"145\" y1=\"106\" x2=\"155\" y2=\"140\"/><line x1=\"145\" y1=\"74\" x2=\"134\" y2=\"86\"/><line x1=\"145\" y1=\"74\" x2=\"158\" y2=\"84\"/><line x1=\"158\" y1=\"84\" x2=\"166\" y2=\"76\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"76\" y2=\"80\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/></g><text x=\"200\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">書き記す</text><text x=\"50\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">受付</text></svg>"
+  },
+  "etymology": "古英語 clerc(聖職者:昔、読み書きできるのは主に聖職者だった。cleric と同じ根)→ 読み書きの仕事をする人 → ①事務員・書記 ②(米)店員(a sales clerk)③(ホテルの)フロント係 ④(役所・裁判所の)書記官",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who works in an office keeping records and doing written work."
+    },
+    {
+      "pos": "名詞",
+      "text": "(American English) a person who serves customers in a shop or at a hotel desk."
+    }
+  ],
+  "cautions": [
+    "(米)では「店員」(a sales clerk / store clerk)、ホテルの「フロント係」(desk clerk)",
+    "もとは「聖職者」(cleric, clergy と同じ根)。読み書きできる人→書記",
+    "発音(英)/klɑːk/(米)/klɜːrk/",
+    "secretary=上司の仕事を補佐する秘書/clerk=記録・受付などの事務を受けもつ係"
+  ],
+  "patterns": [
+    {
+      "form": "a bank / office clerk",
+      "meaning": "銀行員・事務員"
+    },
+    {
+      "form": "a sales / store clerk",
+      "meaning": "(米)店員"
+    },
+    {
+      "form": "a desk clerk",
+      "meaning": "(ホテルの)フロント係"
+    },
+    {
+      "form": "a court clerk",
+      "meaning": "裁判所書記官"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事務員",
+      "en": "My father worked as a clerk at the city office.",
+      "ja": "父は市役所で事務員として働いていた。"
+    },
+    {
+      "source": "original",
+      "label": "店員",
+      "en": "The clerk put my purchases in a paper bag.",
+      "ja": "店員が買った物を紙袋に入れてくれた。"
+    },
+    {
+      "source": "original",
+      "label": "ホテル",
+      "en": "The desk clerk gave us the key to our room.",
+      "ja": "フロント係が部屋の鍵を渡してくれた。"
+    },
+    {
+      "source": "original",
+      "label": "銀行",
+      "en": "A bank clerk counted the money twice.",
+      "ja": "銀行員はそのお金を2回数えた。"
+    },
+    {
+      "source": "original",
+      "label": "裁判所",
+      "en": "The court clerk read the charges aloud.",
+      "ja": "裁判所の書記官が罪状を読み上げた。"
+    },
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "Clerks kept records of every birth and death in the town.",
+      "ja": "書記たちは町のすべての出生と死亡を記録した。"
+    }
+  ],
+  "check_points": [
+    "(米)の「店員・フロント係」の意味で読めるか",
+    "secretary とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "会話・長文で「店員・フロント係・事務員」。(米)の用法が会話問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6326
+    }
+  ]
+}

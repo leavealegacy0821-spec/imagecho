@@ -1,0 +1,102 @@
+{
+  "word": "guardian",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɡɑːrdiən/",
+  "core_image": {
+    "text": "弱い者の前に立って、代わりに見守り守る人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><circle cx=\"130\" cy=\"96\" r=\"8\"/><line x1=\"130\" y1=\"104\" x2=\"130\" y2=\"124\"/><line x1=\"130\" y1=\"124\" x2=\"124\" y2=\"140\"/><line x1=\"130\" y1=\"124\" x2=\"136\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"124\" y2=\"84\"/><line x1=\"80\" y1=\"74\" x2=\"64\" y2=\"96\"/><path d=\"M40 40 Q80 14 120 40\"/></g><text x=\"186\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">見守る</text><text x=\"170\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">子ども</text></svg>"
+  },
+  "etymology": "guard(見張って守る)+ -ian(〜する人)→ 前に立って見張り守る人 → ①(未成年の)保護者・後見人 ②守護者・守り手(the guardian of A)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who is legally responsible for a child whose parents are dead or cannot care for him or her."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person or organization that protects something."
+    }
+  ],
+  "cautions": [
+    "parent(親)とは限らない。親の代わりに法的に責任を負う人=後見人(legal guardian)",
+    "学校の書類の parent or guardian=「保護者」",
+    "「守り手・守護者」の意味も:the guardian of freedom=自由の守り手",
+    "guard=持ち場で見張る人(警備員)/guardian=責任をもって長く見守る人"
+  ],
+  "patterns": [
+    {
+      "form": "a (legal) guardian",
+      "meaning": "(法的な)後見人"
+    },
+    {
+      "form": "parent or guardian",
+      "meaning": "保護者"
+    },
+    {
+      "form": "the guardian of A",
+      "meaning": "Aの守り手・守護者"
+    },
+    {
+      "form": "act as A's guardian",
+      "meaning": "Aの後見人になる"
+    },
+    {
+      "form": "a guardian angel",
+      "meaning": "守護天使"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "後見人",
+      "en": "After her parents died, her uncle became her legal guardian.",
+      "ja": "両親が亡くなったあと、おじが彼女の法的な後見人になった。"
+    },
+    {
+      "source": "original",
+      "label": "保護者",
+      "en": "This form must be signed by a parent or guardian.",
+      "ja": "この用紙には保護者の署名が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "守り手",
+      "en": "The court sees itself as the guardian of the constitution.",
+      "ja": "裁判所は自らを憲法の守り手だと考えている。"
+    },
+    {
+      "source": "original",
+      "label": "自然",
+      "en": "Local people have acted as guardians of the forest for centuries.",
+      "ja": "地元の人々は何世紀もの間、森の守り手となってきた。"
+    },
+    {
+      "source": "original",
+      "label": "責任",
+      "en": "As her guardian, he had to make decisions about her schooling.",
+      "ja": "後見人として、彼は彼女の学校のことを決めなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "天使",
+      "en": "She felt as if a guardian angel was watching over her.",
+      "ja": "彼女は守護天使に見守られているような気がした。"
+    }
+  ],
+  "check_points": [
+    "parent or guardian を「保護者」と訳せるか",
+    "guard とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "学校・家族の文で「保護者」、論説で「守り手」。the guardian of A の形が多い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6318
+    }
+  ]
+}
