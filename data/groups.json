@@ -979,7 +979,7 @@
     },
     {
       "title": "使い分け:望む",
-      "note": "want=欠けていてほしい ／ wish=かなわないことを思う ／ hope=実現しそうなことを望む ／ long for=遠くのものを長く望む ／ eager=〜したくてたまらない ／ keen=熱心で〜したがる ／ willing=頼まれれば〜する ／ desire=手の届かないものを強く求める(改まった語) ／ ambition=高い目標をめざして上へ進む大望 ／ crave=からだや心が今すぐどうしてもほしがる ／ yearn=遠く手の届かないものに思いこがれる ／ aspire to=高い目標を見上げて息をはずませ志す ／ hanker=ほしい気持ちがいつまでもぶら下がって消えない(after / for) ／ pine=会えない人や場所をやせ細るほど恋しがる(for)",
+      "note": "want=欠けていてほしい ／ wish=かなわないことを思う ／ hope=実現しそうなことを望む ／ long for=遠くのものを長く望む ／ eager=〜したくてたまらない ／ keen=熱心で〜したがる ／ willing=頼まれれば〜する ／ desire=手の届かないものを強く求める(改まった語) ／ ambition=高い目標をめざして上へ進む大望 ／ crave=からだや心が今すぐどうしてもほしがる ／ yearn=遠く手の届かないものに思いこがれる ／ aspire to=高い目標を見上げて息をはずませ志す ／ hanker=ほしい気持ちがいつまでもぶら下がって消えない(after / for) ／ pine=会えない人や場所をやせ細るほど恋しがる(for) ／ longing=(名詞)遠くのものへ心が長く静かにのびるあこがれ・恋しさ ／ yearning=(名詞)届かないものに胸がうずくほど強く切なくこがれる思い",
       "words": [
         "want",
         "wish",
@@ -995,7 +995,9 @@
         "yearn",
         "aspire",
         "hanker",
-        "pine"
+        "pine",
+        "longing",
+        "yearning"
       ]
     },
     {
@@ -8287,7 +8289,7 @@
     },
     {
       "title": "使い分け:元気な・だるい",
-      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性) ／ lively=生き生き動きまわってにぎやか(人・場所・議論) ／ animated=命が吹きこまれたように表情・身ぶりが動く(会話) ／ spirited=中に気力が満ち、逆風にも負けずに向かう ／ vivacious=命がはじけて人を引きつける快活さ(人だけ) ／ sprightly=妖精のようにぴょんと軽やかで気持ちも弾む(-ly だが形容詞) ／ spry=年をとっても足腰が達者できびきび動く(お年寄り専用) ／ languid=力が抜けてだらりとけだるい(けだるく心地よい午後にも) ／ torpid=冬眠のようにしびれてほとんど動かない(停滞した経済にも) ／ vibrant=エネルギーが震えるようにあふれる(町・文化・経済・鮮やかな色) ／ vigor=体と心に生きる力がみなぎる活力(名詞。形容詞 vigorous)",
+      "note": "vigorous=力がみなぎってぐいぐい勢いよく(vigorous exercise=激しい運動) ／ energetic=エネルギーがあふれてじっとしていられない ／ dynamic=止まらずに動き、次々と変化を生む(⇔ static) ／ brisk=てきぱきとさっさと進む(a brisk walk/風がひんやりさわやか) ／ sluggish=ナメクジのようにのろのろ重い(経済・機械にも) ／ lethargic=体も心も重く気力がわかない(主に人の状態) ／ listless=「したい」がからっぽでだらりと力が抜けた ／ inertia=(名詞)今のままでいようとする重い動かなさ(慣性・惰性) ／ lively=生き生き動きまわってにぎやか(人・場所・議論) ／ animated=命が吹きこまれたように表情・身ぶりが動く(会話) ／ spirited=中に気力が満ち、逆風にも負けずに向かう ／ vivacious=命がはじけて人を引きつける快活さ(人だけ) ／ sprightly=妖精のようにぴょんと軽やかで気持ちも弾む(-ly だが形容詞) ／ spry=年をとっても足腰が達者できびきび動く(お年寄り専用) ／ languid=力が抜けてだらりとけだるい(けだるく心地よい午後にも) ／ torpid=冬眠のようにしびれてほとんど動かない(停滞した経済にも) ／ vibrant=エネルギーが震えるようにあふれる(町・文化・経済・鮮やかな色) ／ vigor=体と心に生きる力がみなぎる活力(名詞。形容詞 vigorous) ／ vitality=(名詞)命そのものから内側にわき出る活力・活気(人・町・経済)",
       "words": [
         "vigorous",
         "energetic",
@@ -8306,7 +8308,8 @@
         "languid",
         "torpid",
         "vibrant",
-        "vigor"
+        "vigor",
+        "vitality"
       ]
     },
     {
@@ -8752,7 +8755,7 @@
     },
     {
       "title": "使い分け:好奇心・熱意・退屈(名詞)",
-      "note": "curiosity=気になってのぞきこまずにいられない心(out of curiosity) ／ enthusiasm=神が中に入ったようにわくわくがあふれる熱中(for / about) ／ passion=身を焦がすほど燃える情熱(好きなものへ) ／ zeal=信じる目的に燃えながらまっしぐらに進む熱意 ／ boredom=何も起こらず時間がのろのろ過ぎる退屈(out of boredom) ／ zest=物事にぴりっと味をつける楽しむ気持ち(zest for life) ／ gusto=おいしい物を味わうように思いきり楽しむ勢い(with gusto) ／ fervor=心がぐつぐつ沸き立つ熱狂(信仰・愛国。形容詞 fervent) ／ ardor=胸の中で火のように燃え続ける思い(恋・理想。形容詞 ardent) ／ verve=言葉・演技が生き生きとはずむ勢い(with verve)",
+      "note": "curiosity=気になってのぞきこまずにいられない心(out of curiosity) ／ enthusiasm=神が中に入ったようにわくわくがあふれる熱中(for / about) ／ passion=身を焦がすほど燃える情熱(好きなものへ) ／ zeal=信じる目的に燃えながらまっしぐらに進む熱意 ／ boredom=何も起こらず時間がのろのろ過ぎる退屈(out of boredom) ／ zest=物事にぴりっと味をつける楽しむ気持ち(zest for life) ／ gusto=おいしい物を味わうように思いきり楽しむ勢い(with gusto) ／ fervor=心がぐつぐつ沸き立つ熱狂(信仰・愛国。形容詞 fervent) ／ ardor=胸の中で火のように燃え続ける思い(恋・理想。形容詞 ardent) ／ verve=言葉・演技が生き生きとはずむ勢い(with verve) ／ obsession=頭に居すわって追い出せない度を越した執着(obsession with A) ／ preoccupation=先に頭をふさいで目の前のことに気が回らない気がかり(上の空)",
       "words": [
         "curiosity",
         "enthusiasm",
@@ -8763,7 +8766,9 @@
         "gusto",
         "fervor",
         "ardor",
-        "verve"
+        "verve",
+        "obsession",
+        "preoccupation"
       ]
     },
     {
@@ -8782,14 +8787,19 @@
     },
     {
       "title": "使い分け:根気・忍耐(名詞)",
-      "note": "patience=いらだたずにじっと待って受けとめるがまん強さ(lose one's patience) ／ perseverance=困難があっても目標までやり通す根気(ほめ言葉) ／ persistence=やめずにしつこく続ける(ねばり強さ・しつこさ両方) ／ endurance=重い苦しみに長く耐え抜く力(beyond endurance) ／ stamina=長く動き続けられる体力・気力のたくわえ ／ determination=心に線を引いて「こうする」とゆるがない決意(be determined to do)",
+      "note": "patience=いらだたずにじっと待って受けとめるがまん強さ(lose one's patience) ／ perseverance=困難があっても目標までやり通す根気(ほめ言葉) ／ persistence=やめずにしつこく続ける(ねばり強さ・しつこさ両方) ／ endurance=重い苦しみに長く耐え抜く力(beyond endurance) ／ stamina=長く動き続けられる体力・気力のたくわえ ／ determination=心に線を引いて「こうする」とゆるがない決意(be determined to do) ／ tenacity=一度つかんだら放さない粘り強さ(ほめる) ／ resilience=へこんでも元の形にはね返って立ち直る力 ／ diligence=毎日手を休めずこつこつ積み上げる勤勉さ ／ commitment=やると決めたことに自分を結びつけてやり通す責任・献身(commitment to doing) ／ dedication=大切な目的に時間も力もすべて捧げるひたむきさ",
       "words": [
         "patience",
         "perseverance",
         "persistence",
         "endurance",
         "stamina",
-        "determination"
+        "determination",
+        "tenacity",
+        "resilience",
+        "diligence",
+        "commitment",
+        "dedication"
       ]
     },
     {
