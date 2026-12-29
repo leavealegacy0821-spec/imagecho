@@ -1,0 +1,99 @@
+{
+  "word": "lance",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/læns/",
+  "core_image": {
+    "text": "長い槍を前にまっすぐ構え、一点を突きやぶる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"92\" width=\"60\" height=\"24\" rx=\"10\"/><line x1=\"40\" y1=\"116\" x2=\"34\" y2=\"140\"/><line x1=\"80\" y1=\"116\" x2=\"86\" y2=\"140\"/><line x1=\"90\" y1=\"100\" x2=\"104\" y2=\"84\"/><circle cx=\"60\" cy=\"68\" r=\"9\"/><line x1=\"60\" y1=\"77\" x2=\"60\" y2=\"92\"/><line x1=\"60\" y1=\"84\" x2=\"196\" y2=\"84\"/><polygon points=\"196,84 186,79 186,89\"/><line x1=\"214\" y1=\"64\" x2=\"214\" y2=\"140\"/></g><text x=\"140\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まっすぐ構えて突く</text><text x=\"150\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一点を突きやぶる</text></svg>"
+  },
+  "etymology": "ラテン語 lancea(やり)→ 馬上の騎士が前に構えて突く長いやり → ①(名)(騎士の)槍 ②(動)(医者が)メスで切開する(できものを突いて膿を出す) ③freelance=どの主君にも仕えない「槍一本の雇われ兵」→ 自由契約の(人)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a long weapon with a pointed end, used in the past by soldiers riding on horses."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cut open a swollen place on the body with a sharp tool so that the liquid inside comes out."
+    }
+  ],
+  "cautions": [
+    "spear=歩兵が持つ・投げるやり、lance=騎士が馬上で前に構えて突っこむ長いやり",
+    "動詞は医療の「(できもの・腫れを)切開する」(lance a boil)。「やりで突く」より、こちらが入試の長文・語彙で出やすい",
+    "freelance(フリーランスの・自由契約で働く)の lance はこの槍。work freelance / a freelance writer",
+    "発音 /læns/(ランス)"
+  ],
+  "patterns": [
+    {
+      "form": "lance a boil",
+      "meaning": "できものを切開する"
+    },
+    {
+      "form": "a knight with a lance",
+      "meaning": "槍を持った騎士"
+    },
+    {
+      "form": "freelance",
+      "meaning": "自由契約の(で)"
+    },
+    {
+      "form": "work freelance",
+      "meaning": "フリーで働く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "騎士",
+      "en": "The knight lowered his lance and charged at his opponent.",
+      "ja": "騎士は槍を前に下ろし、相手に突進した。"
+    },
+    {
+      "source": "original",
+      "label": "切開",
+      "en": "The doctor lanced the boil to let the infection drain.",
+      "ja": "医者は感染した膿が出るように、できものを切開した。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Her honest speech lanced the tension in the room.",
+      "ja": "彼女の率直なスピーチが部屋の張りつめた空気を突きやぶった。"
+    },
+    {
+      "source": "original",
+      "label": "自由契約",
+      "en": "After leaving the company, he started working as a freelance designer.",
+      "ja": "会社を辞めた後、彼はフリーのデザイナーとして働き始めた。"
+    },
+    {
+      "source": "original",
+      "label": "働き方",
+      "en": "Many young people choose to work freelance rather than join a firm.",
+      "ja": "多くの若者が会社に入るより、フリーで働くことを選ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "Medieval tournaments featured knights fighting with lances on horseback.",
+      "ja": "中世の馬上試合では、騎士たちが馬に乗って槍で戦った。"
+    }
+  ],
+  "check_points": [
+    "spear と lance の持ち方・使い手のちがいを言えるか",
+    "lance a boil の意味と freelance の由来を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "名詞「騎士の槍」は歴史の長文、動詞「切開する」は医療の長文で出る。freelance は頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6409
+    }
+  ]
+}

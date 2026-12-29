@@ -1,0 +1,90 @@
+{
+  "word": "impale",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ɪmˈpeɪl/",
+  "core_image": {
+    "text": "とがった棒が体をつらぬいて、そこに留めてしまう",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"140\" x2=\"120\" y2=\"40\"/><polygon points=\"120,30 115,42 125,42\"/><ellipse cx=\"120\" cy=\"80\" rx=\"30\" ry=\"12\"/><line x1=\"70\" y1=\"40\" x2=\"104\" y2=\"62\"/><polyline points=\"100.2,55 104,62 96,61.4\"/></g><text x=\"188\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">つらぬいて留める</text><text x=\"60\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とがった杭</text></svg>"
+  },
+  "etymology": "im(中へ)+ pale(杭。palisade=杭のさく と同じ)→ 杭を中へ突き通す → ①(とがった物が)突き刺さって留める・串刺しにする ②(受け身)be impaled on ~=~に突き刺さる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to push a sharp pointed object through something or someone, so that it is held there."
+    }
+  ],
+  "cautions": [
+    "刺すだけでなく「つらぬいて、そのまま留まる」まで言う(stab は刺して抜く、impale は刺さったまま)",
+    "受け身 be impaled on/upon a spike/fence(柵・とげに突き刺さる)の形が多い",
+    "pale は「杭」(beyond the pale=杭の柵の外 → 許される範囲をこえて)。色の pale とは別",
+    "昆虫標本をピンで留めるのも impale"
+  ],
+  "patterns": [
+    {
+      "form": "be impaled on ~",
+      "meaning": "~に突き刺さる"
+    },
+    {
+      "form": "impale A on B",
+      "meaning": "A を B に突き刺す"
+    },
+    {
+      "form": "impale A with B",
+      "meaning": "A を B で串刺しにする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事故",
+      "en": "The climber fell and was nearly impaled on a sharp branch.",
+      "ja": "登山者は落ちて、とがった枝に危うく突き刺さるところだった。"
+    },
+    {
+      "source": "original",
+      "label": "鳥",
+      "en": "Some birds impale insects on thorns to store them for later.",
+      "ja": "虫をとげに突き刺してあとで食べるために蓄える鳥もいる。"
+    },
+    {
+      "source": "original",
+      "label": "柵",
+      "en": "The fence was topped with spikes that could impale anyone who climbed it.",
+      "ja": "柵の上には、登る者を突き刺しかねない杭が並んでいた。"
+    },
+    {
+      "source": "original",
+      "label": "標本",
+      "en": "The scientist impaled each butterfly on a thin pin.",
+      "ja": "科学者はチョウを1匹ずつ細いピンで留めた。"
+    },
+    {
+      "source": "original",
+      "label": "串",
+      "en": "The cook impaled the vegetables on long sticks before grilling them.",
+      "ja": "料理人は焼く前に野菜を長い串に刺した。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "He felt impaled by her cold stare.",
+      "ja": "彼は彼女の冷たい視線に射すくめられたように感じた。"
+    }
+  ],
+  "check_points": [
+    "stab と impale のちがい(刺さったまま留まるか)を言えるか",
+    "be impaled on ~ の形で使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文・自然科学(モズのはやにえ)の長文で出る。pale=杭 の語源が助けになる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6410
+    }
+  ]
+}

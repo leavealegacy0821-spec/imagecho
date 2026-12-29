@@ -1,0 +1,103 @@
+{
+  "word": "chill",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/tʃɪl/",
+  "core_image": {
+    "text": "ひやっとした冷たさが、体や心にしみこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"78\" x2=\"58\" y2=\"96\"/><line x1=\"70\" y1=\"78\" x2=\"82\" y2=\"96\"/><line x1=\"58\" y1=\"96\" x2=\"82\" y2=\"96\"/><path d=\"M48 60 Q44 66 48 72\"/><path d=\"M92 60 Q96 66 92 72\"/><line x1=\"200\" y1=\"40\" x2=\"120\" y2=\"70\" stroke-dasharray=\"5 5\"/><polyline points=\"127.9,71.1 120,70 125.2,63.9\"/><line x1=\"210\" y1=\"80\" x2=\"130\" y2=\"96\" stroke-dasharray=\"5 5\"/><polyline points=\"137.6,98.4 130,96 136.1,90.9\"/></g><text x=\"180\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひやっと</text><text x=\"180\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">冷たさがしみこむ</text></svg>"
+  },
+  "etymology": "古英語 ciele(冷たさ)→ 体にしみこむひやっとした冷え → ①(名)冷え・寒け(catch a chill=寒けがする) ②(動)冷やす(chill the wine) ③(動)ぞっとさせる(chill A to the bone) ④(口語)chill (out)=頭を冷やしてくつろぐ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a feeling of being cold; a sudden feeling of fear."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make something cold, especially food or drink; to frighten someone."
+    }
+  ],
+  "cautions": [
+    "cold=冷たい(状態)、chilly=ひんやり肌寒い(形容詞)、chill=ひやっとしみこむ冷え(名詞・動詞が中心)",
+    "「ぞっとする」の意味:send a chill down one's spine(背すじをぞっとさせる)、chilling(ぞっとするような)",
+    "料理では chill=冷蔵庫で冷やす(freeze=凍らせる とちがう)",
+    "口語 chill out=落ち着く・くつろぐ"
+  ],
+  "patterns": [
+    {
+      "form": "catch a chill",
+      "meaning": "寒けがする・かぜをひく"
+    },
+    {
+      "form": "chill A in the fridge",
+      "meaning": "A を冷蔵庫で冷やす"
+    },
+    {
+      "form": "send a chill down one's spine",
+      "meaning": "背すじをぞっとさせる"
+    },
+    {
+      "form": "chilling",
+      "meaning": "ぞっとするような"
+    },
+    {
+      "form": "chill out",
+      "meaning": "くつろぐ・落ち着く"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "冷え",
+      "en": "There was a chill in the air as autumn arrived.",
+      "ja": "秋が来て、空気にひんやりした冷えがあった。"
+    },
+    {
+      "source": "original",
+      "label": "寒け",
+      "en": "Come inside before you catch a chill.",
+      "ja": "寒けがしないうちに中に入りなさい。"
+    },
+    {
+      "source": "original",
+      "label": "冷やす",
+      "en": "Chill the dessert in the fridge for two hours before serving.",
+      "ja": "出す前にデザートを冷蔵庫で2時間冷やしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "ぞっと",
+      "en": "The strange noise sent a chill down my spine.",
+      "ja": "その奇妙な音に背すじがぞっとした。"
+    },
+    {
+      "source": "original",
+      "label": "chilling",
+      "en": "The novel tells a chilling story of a lost village.",
+      "ja": "その小説は消えた村のぞっとする話を語る。"
+    },
+    {
+      "source": "original",
+      "label": "くつろぐ",
+      "en": "After the exam, we just chilled out at home.",
+      "ja": "試験の後、私たちは家でのんびり過ごした。"
+    }
+  ],
+  "check_points": [
+    "chill / chilly / cold を品詞と意味で言い分けられるか",
+    "send a chill down one's spine の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "天気・料理・物語文で出る。「ぞっとさせる」の比喩と chilling が語彙問題で狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6415
+    }
+  ]
+}

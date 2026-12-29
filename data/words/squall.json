@@ -1,0 +1,99 @@
+{
+  "word": "squall",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/skwɔːl/",
+  "core_image": {
+    "text": "急に吹きつけてすぐ去る、雨まじりの突風",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"80\" cy=\"40\" rx=\"40\" ry=\"16\"/><line x1=\"30\" y1=\"80\" x2=\"110\" y2=\"80\"/><polyline points=\"103,76.2 110,80 103,83.8\"/><line x1=\"30\" y1=\"100\" x2=\"120\" y2=\"100\"/><polyline points=\"113,96.2 120,100 113,103.8\"/><line x1=\"60\" y1=\"60\" x2=\"54\" y2=\"74\"/><line x1=\"90\" y1=\"60\" x2=\"84\" y2=\"74\"/><line x1=\"140\" y1=\"140\" x2=\"160\" y2=\"92\"/><line x1=\"160\" y1=\"92\" x2=\"200\" y2=\"104\"/></g><text x=\"184\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">急に来て</text><text x=\"190\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">すぐ去る</text></svg>"
+  },
+  "etymology": "もとは擬音(スウェーデン語 skvala=さけぶ と同じ系統)→ 急にわっと起こる激しいもの → ①(名)(雨・雪まじりの)突風・スコール ②(動・名)(赤ん坊などが)ぎゃあぎゃあ泣きわめく(こと)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a sudden strong wind that lasts only a short time, often bringing rain or snow."
+    },
+    {
+      "pos": "動詞",
+      "text": "(of a baby) to cry loudly."
+    }
+  ],
+  "cautions": [
+    "gust=一瞬びゅっと吹く風、squall=数分続く雨まじりの突風(短いあらし)、storm=長く荒れる嵐",
+    "急に始まってすぐ終わるのがポイント(a sudden squall)",
+    "「(赤ん坊が)泣きわめく」の動詞もある(squalling babies)。squalid(不潔な)とは別語",
+    "日本語の「スコール」は熱帯の夕立のイメージだが、英語では寒い海の突風・吹雪にも使う"
+  ],
+  "patterns": [
+    {
+      "form": "a sudden squall",
+      "meaning": "突然の突風"
+    },
+    {
+      "form": "a snow squall",
+      "meaning": "雪まじりの突風・地吹雪"
+    },
+    {
+      "form": "be caught in a squall",
+      "meaning": "突風に見舞われる"
+    },
+    {
+      "form": "a squalling baby",
+      "meaning": "泣きわめく赤ん坊"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "突風",
+      "en": "A sudden squall hit the boat and nearly turned it over.",
+      "ja": "突然の突風が船をおそい、ひっくり返しそうになった。"
+    },
+    {
+      "source": "original",
+      "label": "短い",
+      "en": "The squall passed in ten minutes, and the sun came out again.",
+      "ja": "突風は10分で過ぎ去り、また日が差した。"
+    },
+    {
+      "source": "original",
+      "label": "雪",
+      "en": "Snow squalls made it hard for drivers to see the road.",
+      "ja": "雪まじりの突風で、運転手は道路が見えにくくなった。"
+    },
+    {
+      "source": "original",
+      "label": "見舞われる",
+      "en": "The hikers were caught in a squall on the way down.",
+      "ja": "ハイカーたちは下山中に突風に見舞われた。"
+    },
+    {
+      "source": "original",
+      "label": "泣きわめく",
+      "en": "A baby was squalling in the seat behind me.",
+      "ja": "後ろの席で赤ん坊がぎゃあぎゃあ泣いていた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The argument was just a squall; they were friends again by evening.",
+      "ja": "その口げんかは一時のあらしにすぎず、夕方には仲直りしていた。"
+    }
+  ],
+  "check_points": [
+    "gust / squall / storm を長さで言い分けられるか",
+    "squall の「泣きわめく」の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "航海・天気の長文や物語文で出る。gust・storm との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6417
+    }
+  ]
+}
