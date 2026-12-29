@@ -1,0 +1,94 @@
+{
+  "word": "after all",
+  "pos": [
+    "副詞句"
+  ],
+  "ipa": "/ˌæftər ˈɔːl/",
+  "core_image": {
+    "text": "あれこれすべて済んだその後で",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 120 Q60 40 90 110 Q120 150 150 70 Q170 30 200 80\"/><circle cx=\"200\" cy=\"80\" r=\"6\"/></g><text x=\"90\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あれこれ</text><text x=\"200\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">その後で</text></svg>"
+  },
+  "etymology": "after(〜の後で)+ all(すべて)→ すべての事情・経過の後で → ①(文末で)結局・やはり(予想と違って) ②(文頭で)だって〜なのだから(理由を思い出させる)",
+  "en_definitions": [
+    {
+      "pos": "副詞句",
+      "text": "in spite of what was expected or planned."
+    },
+    {
+      "pos": "副詞句",
+      "text": "used to add a reason that the listener should remember."
+    }
+  ],
+  "cautions": [
+    "意味が2つ:文末=「結局(予想に反して)」、文頭=「だって〜だから(理由)」",
+    "「最後に・ついに」(= finally / at last)ではない。順序の「最後に」に使うのは誤り",
+    "in short=話を短くまとめる/after all=いろいろあった末に戻る・理由を念押しする",
+    "in the end=長い過程の末に・最終的に。after all は「予想と逆だった」の色がある"
+  ],
+  "patterns": [
+    {
+      "form": "S V after all.",
+      "meaning": "結局…だった(予想に反して)"
+    },
+    {
+      "form": "After all, S V.",
+      "meaning": "だって…なのだから"
+    },
+    {
+      "form": "decide not to do after all",
+      "meaning": "結局〜しないことにする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予想",
+      "en": "I thought it would rain, but it was sunny after all.",
+      "ja": "雨になると思ったが、結局は晴れた。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "We decided not to go to the party after all.",
+      "ja": "結局、パーティーには行かないことにした。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "Don't be too hard on him. After all, he is only six.",
+      "ja": "彼をあまり責めないで。だってまだ6歳なんだから。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "You should help her. After all, she is your sister.",
+      "ja": "彼女を手伝うべきだ。なんといっても君の妹なのだから。"
+    },
+    {
+      "source": "original",
+      "label": "正しい",
+      "en": "You were right after all.",
+      "ja": "やっぱり君の言うとおりだった。"
+    },
+    {
+      "source": "original",
+      "label": "比べる",
+      "en": "After a long discussion, in the end we chose the cheaper plan.",
+      "ja": "長い話し合いの末、最終的に安いほうの案を選んだ。"
+    }
+  ],
+  "check_points": [
+    "after all の2つの意味を言えるか",
+    "after all を「最後に」と訳してはいけない理由を言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "文頭・文末で意味が変わる点、finally / at last との区別が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 207
+    }
+  ]
+}
