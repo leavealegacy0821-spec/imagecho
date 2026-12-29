@@ -1,0 +1,99 @@
+{
+  "word": "syndicate",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈsɪndɪkət/",
+  "core_image": {
+    "text": "人や会社をまとめ、1つの組織として動かすこと・その組織",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"40\" y1=\"80\" x2=\"120\" y2=\"80\"/><line x1=\"140\" y1=\"80\" x2=\"178\" y2=\"80\"/><polyline points=\"171,76.2 178,80 171,83.8\"/><rect x=\"182\" y=\"55\" width=\"40\" height=\"50\"/></g><text x=\"202\" y=\"42\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">記事を配る</text><text x=\"80\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まとめる</text></svg>"
+  },
+  "etymology": "ギリシャ語 syndikos = syn(ともに)+ dikē(正義・裁き)→ ともに弁護する代表者 → フランス語 syndicat(組合)→ まとめて代表する組織 → ①(企業・投資家の)連合・シンジケート ②犯罪組織 ③(記事などを)多くの新聞・放送局に一括して配信する(動詞)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of people or companies who work together for a shared business purpose."
+    },
+    {
+      "pos": "動詞",
+      "text": "to sell articles, photographs, or programs to several newspapers or broadcasters at the same time."
+    }
+  ],
+  "cautions": [
+    "名詞と動詞で発音が変わる:名詞 -cət/動詞 -keɪt",
+    "a crime syndicate=犯罪組織(organized crime の集団)",
+    "動詞 syndicate は「(記事・番組を)複数のメディアに配信する」。a syndicated column=多くの新聞に載るコラム",
+    "cartel=値段を決めて競争をなくす手組み/syndicate=資金や力をまとめて事業・活動をする組織"
+  ],
+  "patterns": [
+    {
+      "form": "a crime syndicate",
+      "meaning": "犯罪組織"
+    },
+    {
+      "form": "a syndicate of investors / banks",
+      "meaning": "投資家/銀行の連合"
+    },
+    {
+      "form": "be syndicated to A",
+      "meaning": "Aに配信される"
+    },
+    {
+      "form": "a syndicated column / program",
+      "meaning": "配信されるコラム/番組"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "投資",
+      "en": "A syndicate of investors bought the football club.",
+      "ja": "投資家の連合がそのサッカークラブを買収した。"
+    },
+    {
+      "source": "original",
+      "label": "銀行",
+      "en": "A syndicate of banks agreed to lend the company money.",
+      "ja": "銀行の連合がその会社に融資することに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "犯罪",
+      "en": "The detective spent years investigating the crime syndicate.",
+      "ja": "その刑事は何年もかけてその犯罪組織を捜査した。"
+    },
+    {
+      "source": "original",
+      "label": "配信",
+      "en": "Her column is syndicated to more than 200 newspapers.",
+      "ja": "彼女のコラムは200紙以上に配信されている。"
+    },
+    {
+      "source": "original",
+      "label": "番組",
+      "en": "The quiz show was syndicated across the country.",
+      "ja": "そのクイズ番組は全国に配信された。"
+    },
+    {
+      "source": "original",
+      "label": "共同",
+      "en": "They formed a syndicate to buy lottery tickets together.",
+      "ja": "彼らは宝くじを共同で買うためにグループをつくった。"
+    }
+  ],
+  "check_points": [
+    "名詞と動詞の発音のちがいを言えるか",
+    "a syndicated column の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済・メディア・犯罪の長文で出る。動詞「配信する」の意味が盲点。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6384
+    }
+  ]
+}

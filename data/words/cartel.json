@@ -1,0 +1,98 @@
+{
+  "word": "cartel",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kɑːˈtel/",
+  "core_image": {
+    "text": "競争をやめ、値段や量を裏で決める企業(組織)の手組み",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><rect x=\"85\" y=\"95\" width=\"70\" height=\"8\"/><line x1=\"92\" y1=\"103\" x2=\"92\" y2=\"140\"/><line x1=\"148\" y1=\"103\" x2=\"148\" y2=\"140\"/><rect x=\"105\" y=\"78\" width=\"30\" height=\"17\"/><line x1=\"50\" y1=\"80\" x2=\"88\" y2=\"92\"/><line x1=\"190\" y1=\"80\" x2=\"152\" y2=\"92\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">値段を裏で決める</text><text x=\"120\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">競争をやめる</text></svg>"
+  },
+  "etymology": "イタリア語 cartello(張り紙・文書)← carta(紙)→ 取り決めを書いた文書 → 取り決めで結んだ手組み → ①(価格・生産を決める)企業連合・カルテル ②(麻薬などの)犯罪組織(a drug cartel)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of companies that agree to control prices or limit competition."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of criminals who work together, especially to sell illegal drugs."
+    }
+  ],
+  "cautions": [
+    "カルテルは競争をなくして値段をつり上げるため、多くの国で法律で禁じられている(antitrust law=独占禁止法)",
+    "a drug cartel=麻薬カルテル(犯罪組織)としてニュースによく出る",
+    "OPEC のような産油国の集まりも、生産量を決めることから cartel と呼ばれることがある",
+    "consortium=事業を一緒にする共同体/cartel=競争をやめて値段を決める談合(悪い意味が強い)"
+  ],
+  "patterns": [
+    {
+      "form": "a price-fixing cartel",
+      "meaning": "価格協定カルテル"
+    },
+    {
+      "form": "a drug cartel",
+      "meaning": "麻薬カルテル"
+    },
+    {
+      "form": "form a cartel",
+      "meaning": "カルテルを結ぶ"
+    },
+    {
+      "form": "break up a cartel",
+      "meaning": "カルテルを解体する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "値段",
+      "en": "The cartel kept prices high by limiting production.",
+      "ja": "そのカルテルは生産を制限して価格を高く保った。"
+    },
+    {
+      "source": "original",
+      "label": "違法",
+      "en": "The companies were fined for forming an illegal cartel.",
+      "ja": "それらの企業は違法なカルテルを結んだことで罰金を科された。"
+    },
+    {
+      "source": "original",
+      "label": "石油",
+      "en": "Some economists describe OPEC as an oil cartel.",
+      "ja": "OPECを石油カルテルと呼ぶ経済学者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "犯罪",
+      "en": "The police arrested the leaders of a powerful drug cartel.",
+      "ja": "警察は強大な麻薬カルテルの幹部たちを逮捕した。"
+    },
+    {
+      "source": "original",
+      "label": "消費者",
+      "en": "Consumers pay more when a cartel controls the market.",
+      "ja": "カルテルが市場を支配すると消費者はより多く払うことになる。"
+    },
+    {
+      "source": "original",
+      "label": "解体",
+      "en": "The government took steps to break up the cartel.",
+      "ja": "政府はそのカルテルを解体する措置をとった。"
+    }
+  ],
+  "check_points": [
+    "カルテルが消費者にとってなぜ悪いか英語の文脈で説明できるか",
+    "a drug cartel を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済(競争・独占)や国際ニュースの長文で出る。消費者への悪影響とセットで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6383
+    }
+  ]
+}

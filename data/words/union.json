@@ -1,0 +1,106 @@
+{
+  "word": "union",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈjuːniən/",
+  "core_image": {
+    "text": "ばらばらのものが1つになること・なったもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"55\" cy=\"60\" r=\"16\"/><circle cx=\"55\" cy=\"110\" r=\"16\"/><line x1=\"82\" y1=\"85\" x2=\"118\" y2=\"85\"/><polyline points=\"111,81.2 118,85 111,88.8\"/><ellipse cx=\"180\" cy=\"85\" rx=\"42\" ry=\"48\"/><circle cx=\"170\" cy=\"68\" r=\"12\"/><circle cx=\"190\" cy=\"102\" r=\"12\"/></g><text x=\"55\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらばら</text><text x=\"180\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つに</text></svg>"
+  },
+  "etymology": "ラテン語 unus(1つ)→ unio(1つであること)→ 1つになること → ①結合・団結 ②(国などの)連合・連邦(the European Union) ③労働組合(labor union) ④結婚(による結びつき)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the act of joining two or more things together, or the state of being joined."
+    },
+    {
+      "pos": "名詞",
+      "text": "an organization of workers that protects their rights and interests."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of countries or states joined together."
+    }
+  ],
+  "cautions": [
+    "長文の「union」は文脈で訳し分ける:労働者なら「労働組合」(trade union / labor union)、国なら「連合」(the European Union)",
+    "unite(結びつける)・unity(まとまり)・unique(唯一の)と同じ unus(1つ)の仲間",
+    "「団結」の意味では in union(一致して)、「結婚」の意味では a happy union(幸せな結婚)",
+    "federation=条約で結んだ連邦/union=結んで1つにまとまったもの(一体感が強い)"
+  ],
+  "patterns": [
+    {
+      "form": "a trade / labor union",
+      "meaning": "労働組合"
+    },
+    {
+      "form": "join a union",
+      "meaning": "組合に入る"
+    },
+    {
+      "form": "the European Union",
+      "meaning": "欧州連合"
+    },
+    {
+      "form": "in union (with A)",
+      "meaning": "(Aと)一致して"
+    },
+    {
+      "form": "the union of A and B",
+      "meaning": "AとBの結合"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "組合",
+      "en": "The workers formed a union to demand better pay.",
+      "ja": "労働者たちはよりよい賃金を求めて組合をつくった。"
+    },
+    {
+      "source": "original",
+      "label": "交渉",
+      "en": "The union is negotiating with the management over working hours.",
+      "ja": "組合は労働時間について経営側と交渉している。"
+    },
+    {
+      "source": "original",
+      "label": "国の連合",
+      "en": "The European Union now has more than twenty member states.",
+      "ja": "欧州連合には今や20以上の加盟国がある。"
+    },
+    {
+      "source": "original",
+      "label": "結合",
+      "en": "The new city was created by the union of three small towns.",
+      "ja": "新しい市は3つの小さな町の合併によってつくられた。"
+    },
+    {
+      "source": "original",
+      "label": "一致",
+      "en": "The villagers acted in union to protect their forest.",
+      "ja": "村人たちは森を守るために一致して行動した。"
+    },
+    {
+      "source": "original",
+      "label": "結婚",
+      "en": "Their union was blessed by both families.",
+      "ja": "彼らの結婚は両家から祝福された。"
+    }
+  ],
+  "check_points": [
+    "trade union と the European Union の union をそれぞれ訳せるか",
+    "unite / unity / unique と共通する「1つ」の絵を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "労働・政治・経済の長文で「労働組合」「連合」として出る。文脈による訳し分けがポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6378
+    }
+  ]
+}

@@ -1504,7 +1504,7 @@
     },
     {
       "title": "使い分け:人の集団",
-      "note": "gang=いつもつるむガラの悪い仲間 ／ mob=興奮してわっと押し寄せる群衆 ／ band=ひもで束ねたように目的で結びついた一団・楽団 ／ crew=乗り物や現場を持ち場を分けて動かすチーム ／ squad=任務のために選ばれた少人数の部隊 ／ troupe=各地を回って芸を見せる一座 ／ faction=1つの組織の中で意見ごとに割れた派閥 ／ clique=仲のいい数人だけで閉じた内輪(よそ者を入れない) ／ clan=同じ祖先から枝分かれした一族(〜家・〜氏) ／ sect=宗教・思想の本体から切れて分かれた一派 ／ caste=生まれで決まり上下に積み重なった身分 ／ delegation=任されて送り出された代表団(1人は delegate) ／ entourage=有名人のまわりを取り巻いて付いて回る人たち ／ retinue=王・貴族の後ろに仕えて従う従者の列 ／ brigade=ある仕事のために組まれた大きな隊(fire brigade=消防隊) ／ platoon=ひとかたまりで動く小さな兵の一団(小隊)",
+      "note": "gang=いつもつるむガラの悪い仲間 ／ mob=興奮してわっと押し寄せる群衆 ／ band=ひもで束ねたように目的で結びついた一団・楽団 ／ crew=乗り物や現場を持ち場を分けて動かすチーム ／ squad=任務のために選ばれた少人数の部隊 ／ troupe=各地を回って芸を見せる一座 ／ faction=1つの組織の中で意見ごとに割れた派閥 ／ clique=仲のいい数人だけで閉じた内輪(よそ者を入れない) ／ clan=同じ祖先から枝分かれした一族(〜家・〜氏) ／ sect=宗教・思想の本体から切れて分かれた一派 ／ caste=生まれで決まり上下に積み重なった身分 ／ delegation=任されて送り出された代表団(1人は delegate) ／ entourage=有名人のまわりを取り巻いて付いて回る人たち ／ retinue=王・貴族の後ろに仕えて従う従者の列 ／ brigade=ある仕事のために組まれた大きな隊(fire brigade=消防隊) ／ platoon=ひとかたまりで動く小さな兵の一団(小隊) ／ cult=ある人・考えを熱狂的にあがめて集まる人たち(sect=大きな宗教から分かれた一派。the cult of A=Aの崇拝)",
       "words": [
         "gang",
         "mob",
@@ -1521,7 +1521,8 @@
         "entourage",
         "retinue",
         "brigade",
-        "platoon"
+        "platoon",
+        "cult"
       ]
     },
     {
@@ -4103,13 +4104,14 @@
     },
     {
       "title": "使い分け:教義・信条",
-      "note": "doctrine=組織が「これを教える」と定めた考えのまとまり(中立。外交の基本方針も) ／ dogma=上から固められ疑うことを許されない教え(けなす。dogmatic=独断的な) ／ creed=「私は信じる」と言い表した生き方の土台全体(regardless of race or creed) ／ tenet=その考えをささえる柱の1本=1か条(a basic tenet of A) ／ ideology=世の中をその色に見せる政治・社会の「考えのめがね」(ideal=理想 とちがう)",
+      "note": "doctrine=組織が「これを教える」と定めた考えのまとまり(中立。外交の基本方針も) ／ dogma=上から固められ疑うことを許されない教え(けなす。dogmatic=独断的な) ／ creed=「私は信じる」と言い表した生き方の土台全体(regardless of race or creed) ／ tenet=その考えをささえる柱の1本=1か条(a basic tenet of A) ／ ideology=世の中をその色に見せる政治・社会の「考えのめがね」(ideal=理想 とちがう) ／ precept=行いの前に手に取らせる具体的な教え・決まり(moral precepts。by precept and example)",
       "words": [
         "doctrine",
         "dogma",
         "creed",
         "tenet",
-        "ideology"
+        "ideology",
+        "precept"
       ]
     },
     {
@@ -6255,6 +6257,20 @@
         "rebellion",
         "autonomous",
         "league"
+      ]
+    },
+    {
+      "title": "使い分け:手を組んだ団体(政治・経済の長文の用語)",
+      "note": "union=ばらばらのものが1つになったもの(労働組合/国の連合) ／ federation=条約で結ばれ中央政府をもつ1つの国(連邦。federal=連邦の) ／ confederation=それぞれ独立したまま、ゆるく手を組んだ集まり(中央は弱い) ／ bloc=利害が同じで、かたまりになって動く国・党の陣営(block とつづりちがい) ／ consortium=持ち分を出しあい、大事業を一緒にする企業の共同体(正当) ／ cartel=競争をやめ、値段や量を裏で決める手組み(違法・麻薬組織も) ／ syndicate=資金や力をまとめて動く組織(犯罪組織も。動詞=記事を配信する) ／ guild=同じ職業の人が技と品質を守る組合(中世のギルド。union は雇い主に対して権利を守る)",
+      "words": [
+        "union",
+        "federation",
+        "confederation",
+        "bloc",
+        "consortium",
+        "cartel",
+        "syndicate",
+        "guild"
       ]
     },
     {

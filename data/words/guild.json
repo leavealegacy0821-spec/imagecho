@@ -1,0 +1,94 @@
+{
+  "word": "guild",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ɡɪld/",
+  "core_image": {
+    "text": "同じ仕事の人たちが、会費を出しあって守りあう組合",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"190\" y2=\"80\"/><rect x=\"100\" y=\"15\" width=\"40\" height=\"18\"/></g><text x=\"200\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">同じ仕事</text><text x=\"60\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">守りあう</text></svg>"
+  },
+  "etymology": "古英語 gild・古ノルド語 gildi(支払い・会費)→ 会費を出しあう仲間 → ①(中世の職人・商人の)同業組合・ギルド ②(同じ職業・趣味の人の)協会・会(a writers' guild)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an organization of people who do the same job or have the same interests, especially in the Middle Ages."
+    }
+  ],
+  "cautions": [
+    "つづりは u が入り、発音は gild(ギルド)。gilt / gild(金めっきする)と同じ音になるので注意",
+    "中世ヨーロッパでは guild が品質・値段・弟子の数を決め、職人を守った(世界史で頻出)",
+    "現代では作家・俳優などの「協会」(the Screen Actors Guild)にも使う",
+    "union=労働者が雇い主に対して権利を守る組合/guild=同じ職業の人が技や品質を守るための組合"
+  ],
+  "patterns": [
+    {
+      "form": "a merchants' / craftsmen's guild",
+      "meaning": "商人/職人のギルド"
+    },
+    {
+      "form": "a writers' guild",
+      "meaning": "作家協会"
+    },
+    {
+      "form": "belong to a guild",
+      "meaning": "組合に属する"
+    },
+    {
+      "form": "the medieval guild system",
+      "meaning": "中世のギルド制度"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "中世",
+      "en": "In medieval Europe, craftsmen belonged to guilds.",
+      "ja": "中世ヨーロッパでは、職人たちはギルドに属していた。"
+    },
+    {
+      "source": "original",
+      "label": "品質",
+      "en": "The guild set strict rules on the quality of goods.",
+      "ja": "ギルドは品物の質について厳しい規則を定めた。"
+    },
+    {
+      "source": "original",
+      "label": "弟子",
+      "en": "A young apprentice had to train for years before joining the guild.",
+      "ja": "若い弟子はギルドに入る前に何年も修業しなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "協会",
+      "en": "The writers' guild went on strike over pay.",
+      "ja": "作家協会は賃金をめぐってストライキを行った。"
+    },
+    {
+      "source": "original",
+      "label": "守る",
+      "en": "Guilds protected their members from outside competition.",
+      "ja": "ギルドは外からの競争から組合員を守った。"
+    },
+    {
+      "source": "original",
+      "label": "衰え",
+      "en": "The power of the guilds declined as factories spread.",
+      "ja": "工場が広まるにつれてギルドの力は衰えた。"
+    }
+  ],
+  "check_points": [
+    "中世のギルドが何をしていたか言えるか",
+    "union と guild のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "世界史・社会の長文で「(中世の)同業組合」として出る。現代の「協会」の意味もある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6385
+    }
+  ]
+}
