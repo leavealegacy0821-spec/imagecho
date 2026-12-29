@@ -1,0 +1,94 @@
+{
+  "word": "dune",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/duːn/",
+  "core_image": {
+    "text": "風が砂を運んで積み上げた、なだらかな砂の丘",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"78\" x2=\"28\" y2=\"100\"/><line x1=\"40\" y1=\"78\" x2=\"52\" y2=\"100\"/><line x1=\"60\" y1=\"30\" x2=\"130\" y2=\"30\"/><polyline points=\"123,26.2 130,30 123,33.8\"/><path d=\"M90 140 Q155 60 222 140\"/><path d=\"M130 118 Q150 106 170 116\"/><path d=\"M150 130 Q170 118 190 128\"/></g><text x=\"90\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">風が砂を運ぶ</text><text x=\"175\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">砂の丘</text></svg>"
+  },
+  "etymology": "オランダ語 duin(砂の丘)→ 風が積み上げた砂の丘 → 砂丘(砂漠にも海岸にもできる)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a hill of sand formed by the wind, in a desert or near the sea."
+    }
+  ],
+  "cautions": [
+    "ふつう sand dune(砂丘)の形で使う。砂漠だけでなく海岸にもできる",
+    "風で少しずつ形を変え、移動していく(shifting dunes)",
+    "desert=雨が少なく植物の育たない土地(砂とは限らない)/dune=その中の砂の盛り上がり",
+    "発音は /duːn/(イギリス英語では /djuːn/)。Dune は映画の題名でもある"
+  ],
+  "patterns": [
+    {
+      "form": "a sand dune",
+      "meaning": "砂丘"
+    },
+    {
+      "form": "shifting dunes",
+      "meaning": "移動する砂丘"
+    },
+    {
+      "form": "climb a dune",
+      "meaning": "砂丘に登る"
+    },
+    {
+      "form": "coastal dunes",
+      "meaning": "海岸の砂丘"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "砂丘",
+      "en": "We climbed to the top of a huge sand dune to watch the sunset.",
+      "ja": "私たちは夕日を見るために巨大な砂丘のてっぺんまで登った。"
+    },
+    {
+      "source": "original",
+      "label": "風",
+      "en": "The wind slowly moves the dunes across the desert.",
+      "ja": "風が砂丘を砂漠の上でゆっくり動かしていく。"
+    },
+    {
+      "source": "original",
+      "label": "海岸",
+      "en": "Coastal dunes protect the land behind them from storms.",
+      "ja": "海岸の砂丘は、その後ろの土地を嵐から守っている。"
+    },
+    {
+      "source": "original",
+      "label": "形",
+      "en": "The dunes change shape after every sandstorm.",
+      "ja": "砂丘は砂嵐が来るたびに形を変える。"
+    },
+    {
+      "source": "original",
+      "label": "植物",
+      "en": "Special grasses are planted to keep the dunes from blowing away.",
+      "ja": "砂丘が吹き飛ばされないように特別な草が植えられている。"
+    },
+    {
+      "source": "original",
+      "label": "広がり",
+      "en": "Endless dunes stretched as far as the eye could see.",
+      "ja": "見わたすかぎり砂丘がどこまでも続いていた。"
+    }
+  ],
+  "check_points": [
+    "dune と desert のちがいを言えるか",
+    "sand dune を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "砂漠・海岸の環境や旅の描写の長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6405
+    }
+  ]
+}

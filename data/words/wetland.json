@@ -1,0 +1,94 @@
+{
+  "word": "wetland",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈwetlænd/",
+  "core_image": {
+    "text": "浅い水が張ったりしみ出したりしている土地(湿地をまとめた言い方)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"45\" y1=\"78\" x2=\"33\" y2=\"100\"/><line x1=\"45\" y1=\"78\" x2=\"57\" y2=\"100\"/><path d=\"M85 132 Q95 128 105 132 T125 132 T145 132 T165 132 T185 132 T205 132 T225 132\"/><line x1=\"100\" y1=\"140\" x2=\"100\" y2=\"108\"/><ellipse cx=\"100\" cy=\"104\" rx=\"3\" ry=\"7\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"114\"/><ellipse cx=\"110\" cy=\"110\" rx=\"3\" ry=\"7\"/><line x1=\"185\" y1=\"140\" x2=\"185\" y2=\"108\"/><ellipse cx=\"185\" cy=\"104\" rx=\"3\" ry=\"7\"/><line x1=\"195\" y1=\"140\" x2=\"195\" y2=\"114\"/><ellipse cx=\"195\" cy=\"110\" rx=\"3\" ry=\"7\"/><polyline points=\"140,62 150,68 160,62\"/><polyline points=\"166,52 174,57 182,52\"/></g><text x=\"155\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">渡り鳥がくる</text><text x=\"148\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">浅い水</text></svg>"
+  },
+  "etymology": "wet(ぬれた)+ land(土地)→ 水でぬれた土地 → 湿地(marsh・swamp・bog などをまとめて言う語。ふつう複数形 wetlands)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an area of land that is covered with shallow water or where the soil is very wet, such as a marsh or swamp."
+    }
+  ],
+  "cautions": [
+    "marsh(草・アシの湿地)、swamp(木の生える深い湿地)、bog(泥炭のたまった湿地)をまとめた総称。ふつう wetlands と複数形",
+    "渡り鳥のすみか・水をきれいにする・洪水を防ぐなど「生態系の役目」の話で出る",
+    "ラムサール条約は the Ramsar Convention on Wetlands(湿地に関する条約)",
+    "drain wetlands=湿地の水を抜いて(農地などに)干拓する"
+  ],
+  "patterns": [
+    {
+      "form": "protect wetlands",
+      "meaning": "湿地を守る"
+    },
+    {
+      "form": "drain wetlands",
+      "meaning": "湿地を干拓する"
+    },
+    {
+      "form": "coastal wetlands",
+      "meaning": "沿岸の湿地"
+    },
+    {
+      "form": "wetland birds",
+      "meaning": "湿地の鳥"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "総称",
+      "en": "Wetlands include marshes, swamps, and bogs.",
+      "ja": "湿地には沼地、湿原、泥炭地などが含まれる。"
+    },
+    {
+      "source": "original",
+      "label": "鳥",
+      "en": "Thousands of migrating birds stop at these wetlands every spring.",
+      "ja": "毎春、何千羽もの渡り鳥がこの湿地に立ち寄る。"
+    },
+    {
+      "source": "original",
+      "label": "干拓",
+      "en": "Many wetlands were drained to make room for farms.",
+      "ja": "多くの湿地が農地を作るために干拓された。"
+    },
+    {
+      "source": "original",
+      "label": "洪水",
+      "en": "Wetlands act like sponges and help prevent floods.",
+      "ja": "湿地はスポンジのように働き、洪水を防ぐのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "浄化",
+      "en": "Coastal wetlands filter pollution before it reaches the sea.",
+      "ja": "沿岸の湿地は汚染物質が海に届く前にこしとる。"
+    },
+    {
+      "source": "original",
+      "label": "保護",
+      "en": "The government has promised to protect the remaining wetlands.",
+      "ja": "政府は残っている湿地を守ると約束した。"
+    }
+  ],
+  "check_points": [
+    "wetland が marsh / swamp / bog の総称だと言えるか",
+    "湿地の役目を2つ英語で言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・生態系の長文で出る(渡り鳥・洪水防止・干拓)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6404
+    }
+  ]
+}

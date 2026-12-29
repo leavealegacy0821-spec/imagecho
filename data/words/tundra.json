@@ -1,0 +1,94 @@
+{
+  "word": "tundra",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtʌndrə/",
+  "core_image": {
+    "text": "地面の下がずっと凍っていて、木が育たない北の平原",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"78\" x2=\"62\" y2=\"88\"/><line x1=\"50\" y1=\"78\" x2=\"38\" y2=\"88\"/><path d=\"M90 140 Q95 133 100 140\"/><path d=\"M104 140 Q109 134 114 140\"/><path d=\"M118 140 Q123 133 128 140\"/><line x1=\"30\" y1=\"144\" x2=\"36\" y2=\"156\"/><line x1=\"60\" y1=\"144\" x2=\"66\" y2=\"156\"/><line x1=\"90\" y1=\"144\" x2=\"96\" y2=\"156\"/><line x1=\"120\" y1=\"144\" x2=\"126\" y2=\"156\"/><line x1=\"150\" y1=\"144\" x2=\"156\" y2=\"156\"/><line x1=\"180\" y1=\"144\" x2=\"186\" y2=\"156\"/><line x1=\"210\" y1=\"144\" x2=\"216\" y2=\"156\"/></g><text x=\"160\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">木が育たない北の平原</text><text x=\"180\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">下は凍った土</text></svg>"
+  },
+  "etymology": "ロシア語 tundra(北の木のない平原)→ 北極に近く、地下が一年中凍っている平原 → ツンドラ(コケや低い草だけが育つ)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a large flat area of land in the far north where it is very cold, there are no trees, and the ground below the surface is always frozen."
+    }
+  ],
+  "cautions": [
+    "地下の永久凍土(permafrost)のせいで根が張れず、木が育たない。コケ・地衣類・低い草だけ",
+    "地球温暖化で凍土がとけ、閉じこめられていたメタンなどが出る、という環境の長文で頻出",
+    "北極に近い平原(arctic tundra)のほか、高い山の上(alpine tundra)にもある",
+    "steppe も木がないが、理由は「雨が少ない」。tundra は「寒くて凍っている」"
+  ],
+  "patterns": [
+    {
+      "form": "the Arctic tundra",
+      "meaning": "北極のツンドラ"
+    },
+    {
+      "form": "frozen tundra",
+      "meaning": "凍ったツンドラ"
+    },
+    {
+      "form": "the tundra of Siberia",
+      "meaning": "シベリアのツンドラ"
+    },
+    {
+      "form": "alpine tundra",
+      "meaning": "高山ツンドラ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "寒さ",
+      "en": "Few plants can survive the long winters of the Arctic tundra.",
+      "ja": "北極のツンドラの長い冬を生きのびられる植物はほとんどない。"
+    },
+    {
+      "source": "original",
+      "label": "凍土",
+      "en": "The ground beneath the tundra stays frozen all year round.",
+      "ja": "ツンドラの地下は一年中凍ったままだ。"
+    },
+    {
+      "source": "original",
+      "label": "温暖化",
+      "en": "As the tundra thaws, it releases large amounts of greenhouse gases.",
+      "ja": "ツンドラがとけると、大量の温室効果ガスが放出される。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "Reindeer feed on moss and lichens on the tundra.",
+      "ja": "トナカイはツンドラのコケや地衣類を食べる。"
+    },
+    {
+      "source": "original",
+      "label": "夏",
+      "en": "In summer, the tundra is briefly covered with small flowers.",
+      "ja": "夏になると、ツンドラはつかの間小さな花でおおわれる。"
+    },
+    {
+      "source": "original",
+      "label": "地域",
+      "en": "Much of northern Canada and Siberia is tundra.",
+      "ja": "カナダ北部とシベリアの多くはツンドラだ。"
+    }
+  ],
+  "check_points": [
+    "tundra に木が育たない理由を言えるか",
+    "温暖化と tundra の関係を説明できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "温暖化・永久凍土の環境長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6401
+    }
+  ]
+}
