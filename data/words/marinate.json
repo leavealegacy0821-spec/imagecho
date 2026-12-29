@@ -1,0 +1,94 @@
+{
+  "word": "marinate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈmærɪneɪt/",
+  "core_image": {
+    "text": "たれにひたしておき、味を中までしみこませる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M60,90 L70,130 L170,130 L180,90\"/><line x1=\"56\" y1=\"90\" x2=\"184\" y2=\"90\"/><ellipse cx=\"120\" cy=\"104\" rx=\"30\" ry=\"9\"/><line x1=\"100\" y1=\"60\" x2=\"108\" y2=\"96\" stroke-dasharray=\"5 5\"/><polyline points=\"110.2,88.3 108,96 102.7,90\"/><line x1=\"140\" y1=\"60\" x2=\"132\" y2=\"96\" stroke-dasharray=\"5 5\"/><polyline points=\"137.3,90 132,96 129.8,88.3\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たれにひたす</text><text x=\"210\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しみこむ</text></svg>"
+  },
+  "etymology": "marine(海の)と同じ系統。もとは海水(塩水)に漬けること → 肉・魚を酢・油・調味料のたれ(marinade)にひたしておく → ①(他)マリネにする・漬けこむ ②(自)(食材が)たれに漬かる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to leave meat, fish or vegetables in a mixture of oil, vinegar, spices, etc. before cooking, to add flavor or make them softer."
+    }
+  ],
+  "cautions": [
+    "他動詞(marinate the chicken)も自動詞(Let the chicken marinate.)もある",
+    "marinade=漬けるたれ(名詞)、marinate=漬ける(動詞)。つづりのちがいに注意",
+    "pickle=長くもたせるために酢・塩水に漬ける(保存が目的)、marinate=焼く前に味をしみこませる・やわらかくする(下ごしらえ)",
+    "marinate in ~ / for ~ hours の形が多い"
+  ],
+  "patterns": [
+    {
+      "form": "marinate A in B",
+      "meaning": "A を B に漬けこむ"
+    },
+    {
+      "form": "leave A to marinate",
+      "meaning": "A を漬けておく"
+    },
+    {
+      "form": "marinate for ~ hours",
+      "meaning": "~時間漬ける"
+    },
+    {
+      "form": "a marinade of ~",
+      "meaning": "~の漬けだれ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "下ごしらえ",
+      "en": "Marinate the chicken in soy sauce and ginger for two hours.",
+      "ja": "鶏肉をしょうゆとしょうがに2時間漬けこみなさい。"
+    },
+    {
+      "source": "original",
+      "label": "自動詞",
+      "en": "Cover the bowl and let the meat marinate overnight.",
+      "ja": "ボウルにふたをして、肉を一晩漬けておきなさい。"
+    },
+    {
+      "source": "original",
+      "label": "やわらか",
+      "en": "Marinating tough meat in vinegar helps make it tender.",
+      "ja": "かたい肉を酢に漬けると、やわらかくなりやすい。"
+    },
+    {
+      "source": "original",
+      "label": "たれ",
+      "en": "She made a simple marinade of olive oil, lemon and garlic.",
+      "ja": "彼女はオリーブ油・レモン・にんにくで簡単な漬けだれを作った。"
+    },
+    {
+      "source": "original",
+      "label": "魚",
+      "en": "The fish was marinated in lime juice before it was grilled.",
+      "ja": "魚は焼く前にライム汁に漬けられた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Let the idea marinate for a few days before you decide.",
+      "ja": "決める前に、その考えを数日寝かせておきなさい。"
+    }
+  ],
+  "check_points": [
+    "marinate と marinade(動詞と名詞)を区別できるか",
+    "marinate と pickle の目的のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "料理・食文化の長文やレシピの読み取りで出る。比喩の「(考えを)寝かせる」も会話文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6418
+    }
+  ]
+}

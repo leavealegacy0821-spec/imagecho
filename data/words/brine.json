@@ -1,0 +1,99 @@
+{
+  "word": "brine",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/braɪn/",
+  "core_image": {
+    "text": "塩がたっぷりとけた水に、どっぷりひたす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M50,80 Q90,66 130,80 T210,80\"/><line x1=\"50\" y1=\"80\" x2=\"50\" y2=\"140\"/><line x1=\"210\" y1=\"80\" x2=\"210\" y2=\"140\"/><circle cx=\"90\" cy=\"106\" r=\"3\"/><circle cx=\"120\" cy=\"96\" r=\"3\"/><circle cx=\"150\" cy=\"100\" r=\"3\"/><circle cx=\"176\" cy=\"122\" r=\"3\"/></g><text x=\"130\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">濃い塩水</text><text x=\"130\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ひたす</text></svg>"
+  },
+  "etymology": "古英語 bryne(塩水)→ 塩がたくさんとけた水 → ①(名)(漬け物・保存用の)塩水 ②(名)海水・海(the briny=海) ③(動)塩水に漬ける",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "water that contains a lot of salt, used for keeping food fresh; sea water."
+    },
+    {
+      "pos": "動詞",
+      "text": "to put food in salt water before cooking or to keep it."
+    }
+  ],
+  "cautions": [
+    "不可算名詞(in brine)。「塩水」の意味の一語で、salt water より専門的",
+    "pickle=酢か塩水に漬けて保存、brine=塩水そのもの・塩水に漬けること(酢は入らない)",
+    "海水・海の意味もある(briny=塩からい)。海水淡水化の長文で brine(濃縮された塩水)が出る",
+    "発音 /braɪn/ は brain(脳)/breɪn/ とちがう"
+  ],
+  "patterns": [
+    {
+      "form": "in brine",
+      "meaning": "塩水に漬けて"
+    },
+    {
+      "form": "brine A",
+      "meaning": "A を塩水に漬ける"
+    },
+    {
+      "form": "olives in brine",
+      "meaning": "オリーブの塩水漬け"
+    },
+    {
+      "form": "brine from desalination",
+      "meaning": "淡水化で出る濃い塩水"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "保存",
+      "en": "The olives were kept in brine to stop them from spoiling.",
+      "ja": "オリーブは腐らないように塩水に漬けておかれた。"
+    },
+    {
+      "source": "original",
+      "label": "調理",
+      "en": "Brine the turkey overnight so that it stays juicy.",
+      "ja": "七面鳥がジューシーなままになるよう、一晩塩水に漬けなさい。"
+    },
+    {
+      "source": "original",
+      "label": "魚",
+      "en": "Fish preserved in brine could be carried on long voyages.",
+      "ja": "塩水に漬けた魚は長い航海に持って行けた。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Desalination plants pump salty brine back into the sea.",
+      "ja": "海水淡水化工場は濃い塩水を海に戻している。"
+    },
+    {
+      "source": "original",
+      "label": "海",
+      "en": "The old sailor could smell the brine on the wind.",
+      "ja": "年老いた船乗りは風の中に潮のにおいをかぎ取れた。"
+    },
+    {
+      "source": "original",
+      "label": "理科",
+      "en": "Some bacteria can survive even in extremely salty brine.",
+      "ja": "極度に塩からい塩水の中でも生きられる細菌もいる。"
+    }
+  ],
+  "check_points": [
+    "brine と pickle のちがい(塩水か酢か)を言えるか",
+    "brine と brain の発音を言い分けられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "食品保存や海水淡水化(環境)の長文で出る。語彙問題では salt water の言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6420
+    }
+  ]
+}

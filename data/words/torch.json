@@ -1,0 +1,103 @@
+{
+  "word": "torch",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/tɔːrtʃ/",
+  "core_image": {
+    "text": "手に持って燃やす火 → わざと火をつけて燃やす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"78\" x2=\"84\" y2=\"66\"/><line x1=\"60\" y1=\"78\" x2=\"46\" y2=\"96\"/><line x1=\"84\" y1=\"70\" x2=\"96\" y2=\"48\"/><path d=\"M90,46 Q94,30 100,38 Q104,26 106,46 Z\"/><line x1=\"112\" y1=\"58\" x2=\"160\" y2=\"98\" stroke-dasharray=\"5 5\"/><polyline points=\"157.1,90.6 160,98 152.2,96.5\"/><rect x=\"164\" y=\"96\" width=\"50\" height=\"44\"/><polyline points=\"164,96 189,76 214,96\"/></g><text x=\"150\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手に持った火</text><text x=\"190\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">わざと燃やす</text></svg>"
+  },
+  "etymology": "ラテン語 torquere(ねじる)→ わらをねじって作った火の棒 → ①(名)たいまつ ②(名)(英)懐中電灯(米 flashlight)③(動)(建物・車などに)わざと火をつける・放火する ④carry a torch for ~=~に片思いする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a piece of wood with a flame at one end, carried to give light; (British) a small electric light carried in the hand."
+    },
+    {
+      "pos": "動詞",
+      "text": "to set fire to a building or vehicle on purpose."
+    }
+  ],
+  "cautions": [
+    "イギリス英語で torch=懐中電灯(アメリカは flashlight)。入試の英米差で狙われる",
+    "動詞は「(わざと)火をつける・放火する」(torch a car)。ignite=点火する一般語、torch=悪意で燃やす",
+    "pass the torch (to ~)=(次の世代に)仕事・伝統を引きつぐ。オリンピックの聖火リレーから",
+    "carry a torch for ~=~に片思いし続ける"
+  ],
+  "patterns": [
+    {
+      "form": "the Olympic torch",
+      "meaning": "オリンピックの聖火"
+    },
+    {
+      "form": "torch a building",
+      "meaning": "建物に放火する"
+    },
+    {
+      "form": "pass the torch to ~",
+      "meaning": "~に引きつぐ"
+    },
+    {
+      "form": "carry a torch for ~",
+      "meaning": "~に片思いする"
+    },
+    {
+      "form": "shine a torch",
+      "meaning": "懐中電灯で照らす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "聖火",
+      "en": "The Olympic torch was carried through many cities.",
+      "ja": "オリンピックの聖火は多くの都市を通って運ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "懐中電灯",
+      "en": "She shone a torch into the dark cave.",
+      "ja": "彼女は暗い洞窟の中を懐中電灯で照らした。"
+    },
+    {
+      "source": "original",
+      "label": "放火",
+      "en": "Rioters torched several cars during the night.",
+      "ja": "暴徒たちは夜のうちに数台の車に火をつけた。"
+    },
+    {
+      "source": "original",
+      "label": "引きつぐ",
+      "en": "The old director passed the torch to a younger colleague.",
+      "ja": "年配の監督は若い同僚にあとを引きついだ。"
+    },
+    {
+      "source": "original",
+      "label": "昔",
+      "en": "People once carried torches to light their way at night.",
+      "ja": "昔、人々は夜道を照らすためにたいまつを持ち歩いた。"
+    },
+    {
+      "source": "original",
+      "label": "片思い",
+      "en": "He has carried a torch for her since high school.",
+      "ja": "彼は高校のころから彼女に片思いしている。"
+    }
+  ],
+  "check_points": [
+    "英米での torch の意味のちがいを言えるか",
+    "pass the torch の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "英米差(torch / flashlight)が語彙問題で、pass the torch が長文で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6425
+    }
+  ]
+}

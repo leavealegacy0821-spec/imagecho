@@ -1,0 +1,102 @@
+{
+  "word": "dice",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/daɪs/",
+  "core_image": {
+    "text": "さいころの形に、小さく四角く刻む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"110\" width=\"160\" height=\"12\"/><rect x=\"60\" y=\"88\" width=\"20\" height=\"20\"/><rect x=\"90\" y=\"88\" width=\"20\" height=\"20\"/><rect x=\"120\" y=\"88\" width=\"20\" height=\"20\"/><rect x=\"170\" y=\"70\" width=\"30\" height=\"30\"/><circle cx=\"185\" cy=\"85\" r=\"3\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"84\"/><line x1=\"150\" y1=\"40\" x2=\"164\" y2=\"36\"/></g><text x=\"80\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">さいころの形</text><text x=\"90\" y=\"155\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小さく刻む</text></svg>"
+  },
+  "etymology": "die(さいころ)の複数形 dice → ①(名)さいころ(現在は1個でも dice が多い)②(動)さいころの形に刻む・角切りにする ③(動)さいころ遊びをする → 運にかける(dice with death=命がけの危ないことをする)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "small cubes with a different number of spots on each side, used in games."
+    },
+    {
+      "pos": "動詞",
+      "text": "to cut food into small square pieces."
+    }
+  ],
+  "cautions": [
+    "dice はもとは die の複数形。The die is cast.(さいは投げられた=もう後戻りできない)は die の形で残る",
+    "動詞 dice=角切りにする。chop=ざくざく刻む、mince=ひき肉のように細かくする、slice=うすく切る、と形で使い分ける",
+    "dice with death=命を危険にさらす。no dice(くだけて)=だめだ・うまくいかない"
+  ],
+  "patterns": [
+    {
+      "form": "dice A",
+      "meaning": "A を角切りにする"
+    },
+    {
+      "form": "diced onions",
+      "meaning": "角切りの玉ねぎ"
+    },
+    {
+      "form": "roll the dice",
+      "meaning": "さいころを振る・一か八かやってみる"
+    },
+    {
+      "form": "dice with death",
+      "meaning": "命がけの危ないことをする"
+    },
+    {
+      "form": "The die is cast.",
+      "meaning": "さいは投げられた"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "刻む",
+      "en": "Dice the carrots and potatoes and add them to the soup.",
+      "ja": "にんじんとじゃがいもを角切りにしてスープに加えなさい。"
+    },
+    {
+      "source": "original",
+      "label": "角切り",
+      "en": "The salad was topped with diced tomatoes.",
+      "ja": "サラダには角切りのトマトがのっていた。"
+    },
+    {
+      "source": "original",
+      "label": "さいころ",
+      "en": "It's your turn to roll the dice.",
+      "ja": "君がさいころを振る番だよ。"
+    },
+    {
+      "source": "original",
+      "label": "一か八か",
+      "en": "Starting a business is like rolling the dice.",
+      "ja": "起業は一か八かの賭けのようなものだ。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "People who drive too fast are dicing with death.",
+      "ja": "スピードを出しすぎる人は命を危険にさらしている。"
+    },
+    {
+      "source": "original",
+      "label": "後戻り",
+      "en": "Once we sign the contract, the die is cast.",
+      "ja": "いったん契約に署名したら、もう後戻りはできない。"
+    }
+  ],
+  "check_points": [
+    "dice と die の関係(複数形)を言えるか",
+    "dice / chop / mince / slice を切り方の形で言い分けられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "料理の手順文で動詞、物語・確率の長文で名詞が出る。The die is cast. は格言として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6421
+    }
+  ]
+}
