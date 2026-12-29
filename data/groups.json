@@ -8860,14 +8860,30 @@
     },
     {
       "title": "使い分け:科学の長文の用語",
-      "note": "substance=表面の下の中身そのもの=物質・実質 ／ chemical=物質が結びつき別の物に変わる(化学の・化学物質 chemicals) ／ organism=部分が組み合わさって生きる一つのからだ=生物 ／ gene=親から子へ受けつがれる設計図=遺伝子(genetic) ／ phenomenon=目の前に現れて見える出来事=現象(複数 phenomena) ／ artificial=自然でなく人の手で作った(⇔ natural)",
+      "note": "substance=表面の下の中身そのもの=物質・実質 ／ chemical=物質が結びつき別の物に変わる(化学の・化学物質 chemicals) ／ organism=部分が組み合わさって生きる一つのからだ=生物 ／ gene=親から子へ受けつがれる設計図=遺伝子(genetic) ／ phenomenon=目の前に現れて見える出来事=現象(複数 phenomena) ／ artificial=自然でなく人の手で作った(⇔ natural) ／ molecule=原子がつながった、性質をもつ小さな粒=分子(molecular) ／ atom=もう切れない最小の粒=原子(atomic)(原子がつながると分子)",
       "words": [
         "substance",
         "chemical",
         "organism",
         "gene",
         "phenomenon",
-        "artificial"
+        "artificial",
+        "molecule",
+        "atom"
+      ]
+    },
+    {
+      "title": "使い分け:体の中のしくみ(生物の長文の用語)",
+      "note": "tissue=細胞が細かく織りあわさった材料=組織(ティッシュではない) ／ organ=組織が集まり決まった働きを受けもつ道具=器官・臓器(organ transplant) ／ membrane=内と外を分けつつ一部を通す薄い膜(cell membrane) ／ chromosome=遺伝子(DNA)をたたんで運ぶ体=染色体 ／ enzyme=自分は変わらず体の中の変化を速める手助け役=酵素 ／ digestion=取りこんだものを細かく分ける=消化(digest=理解する も) ／ respiration=くり返し息をしエネルギーをつくる=呼吸(かたい語、日常は breathing) ／ circulation=ぐるりと回ってまた戻る=循環・流通・発行部数",
+      "words": [
+        "tissue",
+        "organ",
+        "membrane",
+        "chromosome",
+        "enzyme",
+        "digestion",
+        "respiration",
+        "circulation"
       ]
     },
     {

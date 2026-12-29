@@ -1,0 +1,98 @@
+{
+  "word": "respiration",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌrespəˈreɪʃn/",
+  "core_image": {
+    "text": "くり返し息をして、体の中でエネルギーをつくること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"55\" y2=\"100\"/><line x1=\"70\" y1=\"72\" x2=\"85\" y2=\"100\"/><line x1=\"140\" y1=\"45\" x2=\"86\" y2=\"50\"/><polyline points=\"93.3,53.2 86,50 92.6,45.5\"/><line x1=\"86\" y1=\"58\" x2=\"140\" y2=\"68\" stroke-dasharray=\"5 5\"/><polyline points=\"133.8,63 140,68 132.4,70.5\"/><polyline points=\"100,95 110,85 104,85 114,75\"/></g><text x=\"175\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">吸う</text><text x=\"175\" y=\"75\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">吐く</text></svg>"
+  },
+  "etymology": "ラテン語 respirare = re(くり返し)+ spirare(息をする)→ くり返し息をする → ①呼吸 ②(細胞の)呼吸=取りこんだ酸素で栄養を燃やしエネルギーを取り出す働き",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the process of breathing."
+    },
+    {
+      "pos": "名詞",
+      "text": "the process by which living things use oxygen to produce energy from food."
+    }
+  ],
+  "cautions": [
+    "日常の「呼吸」は breathing がふつう。respiration は理科・医学のかたい語",
+    "生物では「細胞呼吸」(酸素で栄養を分解してエネルギーを出す)の意味でよく出る。photosynthesis(光合成)と対で語られる",
+    "形容詞 respiratory(呼吸の)。respiratory disease=呼吸器の病気",
+    "spir(息)は inspire(息を吹きこむ→励ます)、expire(息が切れる→期限が切れる)と同じ仲間"
+  ],
+  "patterns": [
+    {
+      "form": "artificial respiration",
+      "meaning": "人工呼吸"
+    },
+    {
+      "form": "cellular respiration",
+      "meaning": "細胞呼吸"
+    },
+    {
+      "form": "respiratory system / disease",
+      "meaning": "呼吸器系/呼吸器の病気"
+    },
+    {
+      "form": "respiration and photosynthesis",
+      "meaning": "呼吸と光合成"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "呼吸",
+      "en": "His respiration became slow and weak.",
+      "ja": "彼の呼吸はゆっくりで弱くなった。"
+    },
+    {
+      "source": "original",
+      "label": "人工",
+      "en": "The lifeguard gave the boy artificial respiration.",
+      "ja": "監視員はその少年に人工呼吸をほどこした。"
+    },
+    {
+      "source": "original",
+      "label": "細胞",
+      "en": "Through respiration, cells turn sugar into energy.",
+      "ja": "呼吸によって、細胞は糖をエネルギーに変える。"
+    },
+    {
+      "source": "original",
+      "label": "植物",
+      "en": "Plants carry out both photosynthesis and respiration.",
+      "ja": "植物は光合成と呼吸の両方を行う。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Air pollution increases the risk of respiratory diseases.",
+      "ja": "大気汚染は呼吸器の病気の危険を高める。"
+    },
+    {
+      "source": "original",
+      "label": "酸素",
+      "en": "Respiration uses oxygen and releases carbon dioxide.",
+      "ja": "呼吸は酸素を使い、二酸化炭素を出す。"
+    }
+  ],
+  "check_points": [
+    "respiration と breathing の使い分けを言えるか",
+    "respiratory disease を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・環境の長文で、photosynthesis と対で出る。respiratory(呼吸器の)も頻出。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6376
+    }
+  ]
+}

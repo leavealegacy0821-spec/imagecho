@@ -1,0 +1,93 @@
+{
+  "word": "enzyme",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈenzaɪm/",
+  "core_image": {
+    "text": "自分は変わらずに、体の中の変化を速める手助け役",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 100 L30 60 L80 60 L80 74 L66 74 L66 86 L80 86 L80 100 Z\"/><rect x=\"66\" y=\"74\" width=\"30\" height=\"12\"/><line x1=\"104\" y1=\"80\" x2=\"140\" y2=\"80\"/><polyline points=\"133,76.2 140,80 133,83.8\"/><path d=\"M150 100 L150 60 L200 60 L200 74 L186 74 L186 86 L200 86 L200 100 Z\"/><rect x=\"208\" y=\"62\" width=\"14\" height=\"10\"/><rect x=\"208\" y=\"90\" width=\"14\" height=\"10\"/></g><text x=\"55\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手助け役</text><text x=\"175\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">変わらない</text></svg>"
+  },
+  "etymology": "ギリシャ語 en(中に)+ zyme(パン種・酵母)→ パン種の中にあって発酵を起こすもの → (体内の化学変化を速める)酵素",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a substance produced by living things that helps a chemical change happen more quickly without being changed itself."
+    }
+  ],
+  "cautions": [
+    "酵素は反応を「速める」が、自分は使い切られずにそのまま残る。この点が長文で説明される",
+    "digestive enzymes=消化酵素。食べ物を細かく分ける",
+    "種類ごとに決まった相手としか働かない(鍵と鍵穴のたとえで説明されることが多い)",
+    "catalyst=化学反応を速めるもの一般(触媒)/enzyme=生き物がつくる触媒"
+  ],
+  "patterns": [
+    {
+      "form": "digestive enzymes",
+      "meaning": "消化酵素"
+    },
+    {
+      "form": "an enzyme that breaks down A",
+      "meaning": "Aを分解する酵素"
+    },
+    {
+      "form": "produce an enzyme",
+      "meaning": "酵素をつくる"
+    },
+    {
+      "form": "enzyme activity",
+      "meaning": "酵素の働き"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "消化",
+      "en": "Digestive enzymes break down food into smaller molecules.",
+      "ja": "消化酵素は食べ物をより小さな分子に分解する。"
+    },
+    {
+      "source": "original",
+      "label": "唾液",
+      "en": "Saliva contains an enzyme that starts to digest starch.",
+      "ja": "唾液にはでんぷんの消化を始める酵素が含まれている。"
+    },
+    {
+      "source": "original",
+      "label": "働き",
+      "en": "An enzyme speeds up a reaction without being used up.",
+      "ja": "酵素は自分は使い切られずに反応を速める。"
+    },
+    {
+      "source": "original",
+      "label": "温度",
+      "en": "Most enzymes stop working if the temperature becomes too high.",
+      "ja": "ほとんどの酵素は温度が高くなりすぎると働かなくなる。"
+    },
+    {
+      "source": "original",
+      "label": "産業",
+      "en": "Enzymes are used to make cheese and bread.",
+      "ja": "酵素はチーズやパンを作るのに使われている。"
+    },
+    {
+      "source": "original",
+      "label": "不足",
+      "en": "People who lack this enzyme cannot digest milk easily.",
+      "ja": "この酵素が足りない人は牛乳を消化しにくい。"
+    }
+  ],
+  "check_points": [
+    "酵素が反応のあとどうなるかを英語の説明(without being changed)で言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・食品の長文で出る。働き(速めるが自分は変わらない)の説明が設問になりやすい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6374
+    }
+  ]
+}

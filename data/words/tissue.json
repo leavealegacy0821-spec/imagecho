@@ -1,0 +1,98 @@
+{
+  "word": "tissue",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtɪʃuː/",
+  "core_image": {
+    "text": "細かく織りあわさった薄いもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"45\" width=\"120\" height=\"80\"/><line x1=\"84\" y1=\"45\" x2=\"84\" y2=\"125\"/><line x1=\"108\" y1=\"45\" x2=\"108\" y2=\"125\"/><line x1=\"132\" y1=\"45\" x2=\"132\" y2=\"125\"/><line x1=\"156\" y1=\"45\" x2=\"156\" y2=\"125\"/><line x1=\"60\" y1=\"65\" x2=\"180\" y2=\"65\"/><line x1=\"60\" y1=\"85\" x2=\"180\" y2=\"85\"/><line x1=\"60\" y1=\"105\" x2=\"180\" y2=\"105\"/></g><text x=\"120\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">細かく織りあわさる</text><text x=\"208\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">組織</text></svg>"
+  },
+  "etymology": "古フランス語 tissu(織られた布)← ラテン語 texere(織る)→ 細かく織りあわさったもの → ①(生物の)組織 ②ティッシュペーパー・薄紙 ③(うそなどを)織りまぜたもの(a tissue of lies)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a collection of cells that form the different parts of animals and plants."
+    },
+    {
+      "pos": "名詞",
+      "text": "a piece of soft thin paper used especially as a handkerchief."
+    }
+  ],
+  "cautions": [
+    "生物の長文では「ティッシュ」ではなく「組織」。muscle tissue=筋肉組織、brain tissue=脳組織",
+    "「組織」の意味では数えない名詞として使うことが多い(damage to the tissue)。「ティッシュ1枚」は a tissue と数える",
+    "会社などの「組織」は organization。tissue は生き物の体の組織だけ",
+    "細胞(cell)が集まって tissue、tissue が集まって organ(器官)になる"
+  ],
+  "patterns": [
+    {
+      "form": "muscle / brain / skin tissue",
+      "meaning": "筋肉/脳/皮膚の組織"
+    },
+    {
+      "form": "damage to (the) tissue",
+      "meaning": "組織の損傷"
+    },
+    {
+      "form": "a box of tissues",
+      "meaning": "ティッシュ1箱"
+    },
+    {
+      "form": "a tissue of lies",
+      "meaning": "うそで塗り固めた話"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "Muscle tissue is made up of long, thin cells.",
+      "ja": "筋肉の組織は細長い細胞でできている。"
+    },
+    {
+      "source": "original",
+      "label": "損傷",
+      "en": "The burn caused serious damage to the skin tissue.",
+      "ja": "そのやけどは皮膚の組織に深刻な損傷を与えた。"
+    },
+    {
+      "source": "original",
+      "label": "医学",
+      "en": "Doctors took a small sample of tissue for testing.",
+      "ja": "医師たちは検査のために組織を少し採取した。"
+    },
+    {
+      "source": "original",
+      "label": "植物",
+      "en": "Plant tissue carries water from the roots to the leaves.",
+      "ja": "植物の組織は根から葉へ水を運ぶ。"
+    },
+    {
+      "source": "original",
+      "label": "紙",
+      "en": "She took a tissue from her bag and wiped her eyes.",
+      "ja": "彼女はかばんからティッシュを取り出して目をふいた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "His whole account turned out to be a tissue of lies.",
+      "ja": "彼の話は全部うそで塗り固めたものだとわかった。"
+    }
+  ],
+  "check_points": [
+    "cell → tissue → organ の順に大きくなると言えるか",
+    "「会社の組織」に tissue を使わない理由を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・医療の長文で「組織」として出る。「ティッシュ」と訳すと意味が通らない。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6370
+    }
+  ]
+}

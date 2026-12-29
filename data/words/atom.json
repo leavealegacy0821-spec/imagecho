@@ -1,0 +1,98 @@
+{
+  "word": "atom",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈætəm/",
+  "core_image": {
+    "text": "もうこれ以上切り分けられない(とされた)最小の粒",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"8\"/><ellipse cx=\"120\" cy=\"80\" rx=\"55\" ry=\"18\"/><ellipse cx=\"120\" cy=\"80\" rx=\"18\" ry=\"55\"/><circle cx=\"175\" cy=\"80\" r=\"4\"/><circle cx=\"120\" cy=\"25\" r=\"4\"/></g><text x=\"45\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">最小の粒</text><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">切れない</text></svg>"
+  },
+  "etymology": "ギリシャ語 atomos = a(〜でない)+ tomos(切る)→ 切ることができないもの → ①原子 ②ほんのわずか(not an atom of ~ =少しも〜ない)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the smallest part of a chemical element that can take part in a chemical reaction."
+    },
+    {
+      "pos": "名詞",
+      "text": "a very small amount of something."
+    }
+  ],
+  "cautions": [
+    "形容詞 atomic は「原子の/原子力の」。atomic bomb=原子爆弾、atomic energy=原子力",
+    "atom がいくつか結びつくと molecule(分子)になる。atom が小さいほう",
+    "いまでは原子も陽子・中性子・電子に分けられるとわかっているが、名前は「切れないもの」の意味のまま",
+    "not an atom of A=Aがみじんもない(molecule にも同じ使い方がある)"
+  ],
+  "patterns": [
+    {
+      "form": "an atom of A",
+      "meaning": "Aの原子"
+    },
+    {
+      "form": "split the atom",
+      "meaning": "原子を分裂させる"
+    },
+    {
+      "form": "atomic energy / bomb",
+      "meaning": "原子力/原子爆弾"
+    },
+    {
+      "form": "not an atom of A",
+      "meaning": "Aがみじんもない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "原子",
+      "en": "An atom has a nucleus at its center, with electrons moving around it.",
+      "ja": "原子は中心に原子核があり、そのまわりを電子が動いている。"
+    },
+    {
+      "source": "original",
+      "label": "分子",
+      "en": "Two hydrogen atoms and one oxygen atom form a molecule of water.",
+      "ja": "水素原子2つと酸素原子1つが水の分子をつくる。"
+    },
+    {
+      "source": "original",
+      "label": "分裂",
+      "en": "Splitting the atom released a huge amount of energy.",
+      "ja": "原子を分裂させると莫大なエネルギーが出た。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The city was destroyed by an atomic bomb in 1945.",
+      "ja": "その都市は1945年に原子爆弾によって破壊された。"
+    },
+    {
+      "source": "original",
+      "label": "古代",
+      "en": "The idea of the atom goes back to ancient Greek thinkers.",
+      "ja": "原子という考えは古代ギリシャの思想家にまでさかのぼる。"
+    },
+    {
+      "source": "original",
+      "label": "わずか",
+      "en": "There is not an atom of truth in his story.",
+      "ja": "彼の話には真実がひとかけらもない。"
+    }
+  ],
+  "check_points": [
+    "atom の語源(a + tomos)から「切れないもの」と言えるか",
+    "atomic energy を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学史・エネルギーの長文で出る。atomic(原子力の)の形でも問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6369
+    }
+  ]
+}

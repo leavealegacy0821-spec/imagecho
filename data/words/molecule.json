@@ -1,0 +1,98 @@
+{
+  "word": "molecule",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmɒlɪkjuːl/",
+  "core_image": {
+    "text": "原子がつながってできた、性質をもつ小さな粒",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"92\" rx=\"65\" ry=\"42\" stroke-dasharray=\"4 4\"/><circle cx=\"120\" cy=\"82\" r=\"20\"/><circle cx=\"86\" cy=\"108\" r=\"12\"/><circle cx=\"154\" cy=\"108\" r=\"12\"/><line x1=\"104\" y1=\"94\" x2=\"95\" y2=\"101\"/><line x1=\"136\" y1=\"94\" x2=\"145\" y2=\"101\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">つながった粒</text><text x=\"210\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原子</text></svg>"
+  },
+  "etymology": "ラテン語 moles(かたまり)+ -cula(小さい)→ 小さなかたまり → ①(物質の性質をもつ最小の単位)分子 ②ごく小さな粒・ほんのわずか",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the smallest unit of a chemical substance, made of two or more atoms joined together."
+    },
+    {
+      "pos": "名詞",
+      "text": "a very small amount of something."
+    }
+  ],
+  "cautions": [
+    "atom(原子)がいくつか結びついたものが molecule(分子)。「分子=原子のまとまり」の関係を取りちがえない",
+    "形容詞は molecular(分子の)。molecular biology=分子生物学",
+    "a water molecule=水の分子(water は名詞のまま形容詞的に前に置く)",
+    "particle=大小を問わず「粒」一般/molecule=原子がつながった、物質の性質をもつ最小の粒"
+  ],
+  "patterns": [
+    {
+      "form": "a molecule of A",
+      "meaning": "Aの分子"
+    },
+    {
+      "form": "a water / DNA molecule",
+      "meaning": "水の/DNAの分子"
+    },
+    {
+      "form": "molecules are made up of atoms",
+      "meaning": "分子は原子でできている"
+    },
+    {
+      "form": "molecular structure",
+      "meaning": "分子の構造"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "分子",
+      "en": "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+      "ja": "水の分子は水素原子2つと酸素原子1つからできている。"
+    },
+    {
+      "source": "original",
+      "label": "成り立ち",
+      "en": "All matter is made up of tiny molecules that are always moving.",
+      "ja": "すべての物質は、絶えず動いている小さな分子でできている。"
+    },
+    {
+      "source": "original",
+      "label": "熱",
+      "en": "When water is heated, its molecules move faster and spread apart.",
+      "ja": "水を温めると、その分子は速く動き、互いに離れていく。"
+    },
+    {
+      "source": "original",
+      "label": "DNA",
+      "en": "Scientists have studied the shape of the DNA molecule for decades.",
+      "ja": "科学者たちは何十年もDNA分子の形を研究してきた。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Molecular biology helps us understand how diseases develop.",
+      "ja": "分子生物学は病気がどのように進むかを理解する助けになる。"
+    },
+    {
+      "source": "original",
+      "label": "わずか",
+      "en": "There was not a molecule of doubt in her mind.",
+      "ja": "彼女の心には疑いがみじんもなかった。"
+    }
+  ],
+  "check_points": [
+    "molecule と atom はどちらがどちらの集まりか",
+    "molecular の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理科・環境の長文で「分子」として出る。atom・particle との関係が読めるかが鍵。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6368
+    }
+  ]
+}

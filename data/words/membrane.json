@@ -1,0 +1,97 @@
+{
+  "word": "membrane",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmembreɪn/",
+  "core_image": {
+    "text": "内と外を分けながら、一部を通す薄い膜",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"118\" y1=\"25\" x2=\"118\" y2=\"145\"/><line x1=\"126\" y1=\"25\" x2=\"126\" y2=\"145\"/><circle cx=\"62\" cy=\"60\" r=\"4\"/><line x1=\"70\" y1=\"60\" x2=\"175\" y2=\"60\"/><polyline points=\"168,56.2 175,60 168,63.8\"/><circle cx=\"80\" cy=\"110\" r=\"14\"/><line x1=\"96\" y1=\"110\" x2=\"114\" y2=\"110\"/><polyline points=\"107,106.2 114,110 107,113.8\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通す</text><text x=\"175\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通さない</text></svg>"
+  },
+  "etymology": "ラテン語 membrana(体の部分を包む皮)← membrum(体の部分)→ 包んで仕切る薄い皮 → ①(細胞・体の)膜 ②(仕切りの)薄い膜状のもの",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a thin layer of skin or tissue that covers, separates or connects parts of a body or a cell."
+    },
+    {
+      "pos": "名詞",
+      "text": "a thin sheet of material that allows some substances to pass through it."
+    }
+  ],
+  "cautions": [
+    "cell membrane=細胞膜。細胞の内と外を分け、必要なものだけを通す",
+    "ただの「覆い」ではなく「分けつつ選んで通す」ところが大事。長文でもこの働きが説明される",
+    "mucous membrane=粘膜",
+    "film=表面にかぶさる薄い層・フィルム/membrane=内と外を仕切りつつ一部を通す生きた膜"
+  ],
+  "patterns": [
+    {
+      "form": "cell membrane",
+      "meaning": "細胞膜"
+    },
+    {
+      "form": "a thin membrane",
+      "meaning": "薄い膜"
+    },
+    {
+      "form": "mucous membrane",
+      "meaning": "粘膜"
+    },
+    {
+      "form": "pass through the membrane",
+      "meaning": "膜を通り抜ける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "細胞",
+      "en": "The cell membrane controls what enters and leaves the cell.",
+      "ja": "細胞膜は何が細胞に出入りするかを調整している。"
+    },
+    {
+      "source": "original",
+      "label": "通過",
+      "en": "Water can pass through the membrane, but larger molecules cannot.",
+      "ja": "水は膜を通り抜けられるが、もっと大きな分子は通れない。"
+    },
+    {
+      "source": "original",
+      "label": "鼻",
+      "en": "The virus enters the body through the membranes of the nose.",
+      "ja": "そのウイルスは鼻の粘膜から体内に入る。"
+    },
+    {
+      "source": "original",
+      "label": "耳",
+      "en": "Sound makes a thin membrane in the ear vibrate.",
+      "ja": "音は耳の中の薄い膜を振動させる。"
+    },
+    {
+      "source": "original",
+      "label": "仕切り",
+      "en": "A thin membrane separates the two parts of the egg.",
+      "ja": "薄い膜が卵の2つの部分を分けている。"
+    },
+    {
+      "source": "original",
+      "label": "技術",
+      "en": "Engineers developed a membrane that removes salt from seawater.",
+      "ja": "技術者たちは海水から塩分を取り除く膜を開発した。"
+    }
+  ],
+  "check_points": [
+    "cell membrane の働きを「分ける」「通す」の2語で言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・技術の長文で「膜」として出る。注に出ることもあるが、知っていると読みが速い。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6372
+    }
+  ]
+}

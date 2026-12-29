@@ -1,0 +1,93 @@
+{
+  "word": "chromosome",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈkrəʊməsəʊm/",
+  "core_image": {
+    "text": "遺伝子をたたんで運ぶ、色に染まる小さな体",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M95 40 Q145 85 95 130\"/><path d=\"M145 40 Q95 85 145 130\"/><circle cx=\"120\" cy=\"85\" r=\"4\"/></g><text x=\"50\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">たたんだ遺伝子</text><text x=\"192\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">色に染まる</text></svg>"
+  },
+  "etymology": "ギリシャ語 chroma(色)+ soma(体)→ 色素でよく染まる小さな体(顕微鏡で見つかったときの姿から)→ 染色体",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "one of the structures in the cells of living things that carry genes."
+    }
+  ],
+  "cautions": [
+    "gene(遺伝子)は情報の単位、DNA はその物質、chromosome はDNAをたたんでまとめた「入れ物」。3つの関係を取りちがえない",
+    "人の細胞には46本(23対)の染色体がある",
+    "X / Y chromosome=X/Y染色体(性を決める)",
+    "chrom-(色)は chromatic(色の)、-some(体)は同じ「体」の意味"
+  ],
+  "patterns": [
+    {
+      "form": "X / Y chromosome",
+      "meaning": "X/Y染色体"
+    },
+    {
+      "form": "a pair of chromosomes",
+      "meaning": "染色体1対"
+    },
+    {
+      "form": "carry genes",
+      "meaning": "遺伝子をもつ"
+    },
+    {
+      "form": "chromosome abnormality",
+      "meaning": "染色体異常"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "数",
+      "en": "Human cells usually contain 46 chromosomes.",
+      "ja": "人の細胞にはふつう46本の染色体がある。"
+    },
+    {
+      "source": "original",
+      "label": "対",
+      "en": "We inherit one chromosome of each pair from each parent.",
+      "ja": "私たちは各対の染色体の1本ずつを両親それぞれから受け継ぐ。"
+    },
+    {
+      "source": "original",
+      "label": "遺伝子",
+      "en": "Genes are found on chromosomes inside the nucleus of a cell.",
+      "ja": "遺伝子は細胞の核の中にある染色体の上にある。"
+    },
+    {
+      "source": "original",
+      "label": "性",
+      "en": "Males have one X chromosome and one Y chromosome.",
+      "ja": "男性はX染色体1本とY染色体1本をもつ。"
+    },
+    {
+      "source": "original",
+      "label": "異常",
+      "en": "Some diseases are caused by a problem with a chromosome.",
+      "ja": "染色体の異常によって起こる病気もある。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The researchers mapped every chromosome of the plant.",
+      "ja": "研究者たちはその植物のすべての染色体の地図を作った。"
+    }
+  ],
+  "check_points": [
+    "gene・DNA・chromosome の関係を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "遺伝・生命科学の長文で出る。gene・DNA との関係が読めると内容一致が解きやすい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6373
+    }
+  ]
+}

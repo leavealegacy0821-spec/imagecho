@@ -1,0 +1,102 @@
+{
+  "word": "organ",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈɔːɡən/",
+  "core_image": {
+    "text": "全体の中で決まった働きを受けもつ道具",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"120\" cy=\"85\" rx=\"90\" ry=\"55\"/><circle cx=\"80\" cy=\"85\" r=\"16\"/><rect x=\"108\" y=\"70\" width=\"28\" height=\"30\"/><polygon points=\"170,68 186,100 154,100\"/></g><text x=\"120\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全体</text><text x=\"120\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">決まった働き</text></svg>"
+  },
+  "etymology": "ギリシャ語 organon(道具・働くもの)→ 決まった仕事をするための道具 → ①(体の)器官・臓器 ②(楽器の)オルガン ③(政府などの)機関・(意見を伝える)機関紙",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a part of the body that has a particular purpose, such as the heart or the brain."
+    },
+    {
+      "pos": "名詞",
+      "text": "a large musical instrument with pipes and keys."
+    },
+    {
+      "pos": "名詞",
+      "text": "an official organization that has a special purpose."
+    }
+  ],
+  "cautions": [
+    "長文ではまず「器官・臓器」。organ transplant=臓器移植、organ donor=臓器提供者",
+    "organ → organic(有機の)/organism(生物)/organize(組織する)と同じ仲間。「働く部品が集まって全体をつくる」が共通の絵",
+    "「(政府などの)機関」の意味もある(an organ of government)",
+    "tissue(組織)が集まったものが organ。tissue=織りあわさった材料/organ=決まった働きをする部品"
+  ],
+  "patterns": [
+    {
+      "form": "internal organs",
+      "meaning": "内臓"
+    },
+    {
+      "form": "organ transplant / donor",
+      "meaning": "臓器移植/提供者"
+    },
+    {
+      "form": "vital organs",
+      "meaning": "生命維持に不可欠な器官"
+    },
+    {
+      "form": "an organ of A",
+      "meaning": "Aの機関"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "器官",
+      "en": "The heart is the organ that pumps blood around the body.",
+      "ja": "心臓は体中に血液を送り出す器官だ。"
+    },
+    {
+      "source": "original",
+      "label": "移植",
+      "en": "He is waiting for an organ transplant.",
+      "ja": "彼は臓器移植を待っている。"
+    },
+    {
+      "source": "original",
+      "label": "提供",
+      "en": "More people are registering as organ donors.",
+      "ja": "臓器提供者として登録する人が増えている。"
+    },
+    {
+      "source": "original",
+      "label": "内臓",
+      "en": "The accident did not damage any of his internal organs.",
+      "ja": "その事故で彼の内臓はどこも傷つかなかった。"
+    },
+    {
+      "source": "original",
+      "label": "楽器",
+      "en": "She plays the organ at church every Sunday.",
+      "ja": "彼女は毎週日曜に教会でオルガンを弾く。"
+    },
+    {
+      "source": "original",
+      "label": "機関",
+      "en": "The court is an important organ of the state.",
+      "ja": "裁判所は国家の重要な機関である。"
+    }
+  ],
+  "check_points": [
+    "organ transplant を訳せるか",
+    "organ と organism・organize に共通するイメージを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "医療・生物の長文で「臓器・器官」として頻出。臓器移植の倫理を扱う長文の定番語。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6371
+    }
+  ]
+}
