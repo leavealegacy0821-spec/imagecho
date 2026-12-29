@@ -4994,7 +4994,7 @@
     },
     {
       "title": "使い分け:切る・彫る",
-      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク) ／ sever=つながりをぷつりと完全に断ち切る(sever ties) ／ cleave=重い刃でずばっと一撃でまっ二つに割る(cleave to=くっつく も) ／ hack=刃を何度もふり下ろして乱暴にたたき切る(hack into=不正侵入) ／ hew=斧をふるって木や石を切り出す(hewn out of rock) ／ chisel=のみを当てて少しずつ削り出す ／ sculpt=かたまりから作品の形を彫り上げる(粘土・地形・体にも) ／ mince=包丁でさらに細かくみじんに刻む(not mince one's words) ／ slit=刃をすっと走らせて細くまっすぐな切れ目を入れる(slit-slit-slit) ／ gash=ぱっくり口を開けた深く長いひどい切り傷 ／ nick=刃がちょっとかすめた小さな刻み(in the nick of time=間一髪) ／ gouge=丸い刃で深くえぐり取る(price gouging=ぼったくり) ／ perforate=向こうまで通る穴を点々とあける(perforated line=ミシン目) ／ flake=うすいかけらがぽろぽろはがれ落ちる(peel は一枚ぺろり) ／ spear=長い柄の先のとがった刃でぐさっと突く(spearhead=先頭に立つ) ／ lance=騎士が長い槍をまっすぐ構えて一点を突きやぶる(できものを切開する) ／ impale=とがった杭が体をつらぬいてそのまま留める(be impaled on) ／ skewer=細い串にいくつも通して並べる(酷評する) ／ bore=きりを回してじわじわ穴をあける(くり返しで退屈させる) ／ dice=さいころの形に小さく四角く刻む(The die is cast.=さいは投げられた)",
+      "note": "cut=切る(広い) ／ chop=刃をふり下ろしてざくざく刻む ／ slice=すっと刃を入れて薄く平らに切る ／ carve=少しずつ削って形を刻み出す ／ split=二つに割る ／ tear=手で引き裂く ／ pierce=とがった先でつき通す ／ peel=外の皮をぺろりとはがす ／ rip=力まかせにビリッと引き裂く ／ shred=細長い切れはしに細かく刻む ／ stab=刃物でぐさっと深く突き刺す ／ prick=針の先でちくっと小さく刺す ／ puncture=穴があいて中の空気がぷしゅっとぬける(パンク) ／ sever=つながりをぷつりと完全に断ち切る(sever ties) ／ cleave=重い刃でずばっと一撃でまっ二つに割る(cleave to=くっつく も) ／ hack=刃を何度もふり下ろして乱暴にたたき切る(hack into=不正侵入) ／ hew=斧をふるって木や石を切り出す(hewn out of rock) ／ chisel=のみを当てて少しずつ削り出す ／ sculpt=かたまりから作品の形を彫り上げる(粘土・地形・体にも) ／ mince=包丁でさらに細かくみじんに刻む(not mince one's words) ／ slit=刃をすっと走らせて細くまっすぐな切れ目を入れる(slit-slit-slit) ／ gash=ぱっくり口を開けた深く長いひどい切り傷 ／ nick=刃がちょっとかすめた小さな刻み(in the nick of time=間一髪) ／ gouge=丸い刃で深くえぐり取る(price gouging=ぼったくり) ／ perforate=向こうまで通る穴を点々とあける(perforated line=ミシン目) ／ flake=うすいかけらがぽろぽろはがれ落ちる(peel は一枚ぺろり) ／ spear=長い柄の先のとがった刃でぐさっと突く(spearhead=先頭に立つ) ／ lance=騎士が長い槍をまっすぐ構えて一点を突きやぶる(できものを切開する) ／ impale=とがった杭が体をつらぬいてそのまま留める(be impaled on) ／ skewer=細い串にいくつも通して並べる(酷評する) ／ bore=きりを回してじわじわ穴をあける(くり返しで退屈させる) ／ dice=さいころの形に小さく四角く刻む(The die is cast.=さいは投げられた) ／ dissect=切り開いて中を細かく調べる(分析にも) ／ amputate=命を救うため手術で手足を切り落とす ／ dismember=手足をもぐようにばらばらにする・国を分割する",
       "words": [
         "cut",
         "chop",
@@ -5027,7 +5027,10 @@
         "impale",
         "skewer",
         "bore",
-        "dice"
+        "dice",
+        "dissect",
+        "amputate",
+        "dismember"
       ]
     },
     {
@@ -5660,7 +5663,7 @@
     },
     {
       "title": "使い分け:つなぐ・まぜる・分ける",
-      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植) ／ meld=境目が消えるまで自然にとけ合う(味・文化) ／ whisk=泡立て器で空気を入れるようにさっと混ぜる ／ churn=中身全体をぐるぐる激しくかき回す(churn out=次々に量産) ／ cement=固まる接着剤のように関係・地位をがっちり固める",
+      "note": "connect=線や道でつなぐ・接続する ／ link=くさりの輪のように関連づける ／ join=くっついて仲間・ひとつに加わる(join A) ／ unite=ばらばらがひとつに団結 ／ merge=2つの流れがとけあって合併・合流 ／ mix=いろいろをごちゃっとまぜる ／ blend=なめらかにまぜて調和させる ／ attach=くっつける ／ detach=くっつけたものを取り外す ／ separate=くっついたものを離して分ける ／ divide=ひとつのものをいくつかに分ける ／ split=二つに割る ／ segregate=群れから引き離し、別の囲いにずっと分けておく(人種隔離) ／ mingle=ちがうものが粒のまま入りまじる(人ごみ・感情・におい。mingle with=人と打ちとける) ／ fuse=熱でとかしたように境目なく1つに融合(金属・骨・音楽スタイル) ／ intertwine=2本がねじれ合って切り離せないほど結びつく(be intertwined with) ／ entangle=もつれの中にからめ取られてぬけ出せない(be entangled in=網・争いに巻きこまれる) ／ amalgamate=溶かし合わせて組織を1つに合併する(かたい語) ／ coalesce=ばらばらの粒がひとりでに寄り集まって1つになる(自動詞。coalesce into A) ／ unravel=もつれを一本ずつほどいて解明する(計画が崩れる) ／ disentangle=からみ合った2つを引き離す(A from B) ／ untangle=こんがらがりをほどいてまっすぐにする ／ weld=熱で溶かして2つを1つにつなぐ(比喩で結束させる) ／ interweave=縦横にくぐらせて織りこみ、一枚の布のように切り離せなくする(interwove, interwoven) ／ entwine=つるのように巻きついてからみ合う(be entwined with) ／ splice=切れた端と端をより合わせて、つなぎ目なく1本にする(gene splicing) ／ graft=切り口に別の枝・皮膚を差しこんで一体に根づかせる(transplant は臓器ごと移植) ／ meld=境目が消えるまで自然にとけ合う(味・文化) ／ whisk=泡立て器で空気を入れるようにさっと混ぜる ／ churn=中身全体をぐるぐる激しくかき回す(churn out=次々に量産) ／ cement=固まる接着剤のように関係・地位をがっちり固める ／ bisect=まん中で二つに等しく分ける ／ partition=仕切りを立てて区切る ／ subdivide=分けたものをさらに細かく分ける ／ compartmentalize=区画ごとに分けて混ざらないようにする(心・組織にも)",
       "words": [
         "connect",
         "link",
@@ -5692,7 +5695,11 @@
         "meld",
         "whisk",
         "churn",
-        "cement"
+        "cement",
+        "bisect",
+        "partition",
+        "subdivide",
+        "compartmentalize"
       ]
     },
     {
@@ -9481,12 +9488,15 @@
     },
     {
       "title": "使い分け:文章の一部・原稿・記録",
-      "note": "excerpt=長い作品から1切れ切り取って別に見せる抜粋(an excerpt from A) ／ passage=文章の中を通り抜けるひと続きの部分・一節(長文問題の本文) ／ manuscript=手で書かれた、本になる前の原稿・写本 ／ transcript=話されたことばをそっくり文字に写した書き起こし(米:成績証明書)",
+      "note": "excerpt=長い作品から1切れ切り取って別に見せる抜粋(an excerpt from A) ／ passage=文章の中を通り抜けるひと続きの部分・一節(長文問題の本文) ／ manuscript=手で書かれた、本になる前の原稿・写本 ／ transcript=話されたことばをそっくり文字に写した書き起こし(米:成績証明書) ／ annotate=本文のわきに注やメモを書きこむ ／ footnote=ページの足もとに置く補足の注 ／ caption=写真・絵の下に添える説明",
       "words": [
         "excerpt",
         "passage",
         "manuscript",
-        "transcript"
+        "transcript",
+        "annotate",
+        "footnote",
+        "caption"
       ]
     },
     {

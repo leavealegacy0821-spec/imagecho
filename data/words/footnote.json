@@ -1,0 +1,98 @@
+{
+  "word": "footnote",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈfʊtnoʊt/",
+  "core_image": {
+    "text": "ページの足もとに置く、小さな補足の注",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"15\" width=\"100\" height=\"130\"/><line x1=\"80\" y1=\"32\" x2=\"160\" y2=\"32\"/><line x1=\"80\" y1=\"44\" x2=\"145\" y2=\"44\"/><line x1=\"80\" y1=\"56\" x2=\"160\" y2=\"56\"/><line x1=\"80\" y1=\"68\" x2=\"150\" y2=\"68\"/><circle cx=\"150\" cy=\"44\" r=\"3\"/><line x1=\"80\" y1=\"110\" x2=\"120\" y2=\"110\"/><line x1=\"80\" y1=\"122\" x2=\"155\" y2=\"122\"/><line x1=\"80\" y1=\"132\" x2=\"140\" y2=\"132\"/></g><text x=\"205\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">しるし</text><text x=\"205\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ページ下に</text></svg>"
+  },
+  "etymology": "foot(足:ページのいちばん下)+ note(注)→ ページの下に置く注 → ①(名)脚注 ②(名)ちょっとした付け足し・あまり重要でない出来事(a footnote in history)③(動)脚注をつける",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a note at the bottom of a page that gives more information; a less important event or detail."
+    },
+    {
+      "pos": "動詞",
+      "text": "to add footnotes to a piece of writing."
+    }
+  ],
+  "cautions": [
+    "比喩:a (mere) footnote in history=歴史のほんの付け足し(あまり重要でない出来事)。評論で狙われる",
+    "annotate=本文の横に書きこむ(動詞)、footnote=ページ下の注(名詞が中心)、endnote=章・本の最後にまとめた注",
+    "in a footnote(脚注で)と前置詞は in"
+  ],
+  "patterns": [
+    {
+      "form": "in a footnote",
+      "meaning": "脚注で"
+    },
+    {
+      "form": "a footnote to ~",
+      "meaning": "~への付け足し"
+    },
+    {
+      "form": "a mere footnote in history",
+      "meaning": "歴史のほんの付け足し"
+    },
+    {
+      "form": "footnote A",
+      "meaning": "A に脚注をつける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "脚注",
+      "en": "The source of the quotation is given in a footnote.",
+      "ja": "引用の出典は脚注に示されている。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The battle is now little more than a footnote in history.",
+      "ja": "その戦いは今では歴史のほんの付け足しにすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "論文",
+      "en": "Every fact in the report is carefully footnoted.",
+      "ja": "その報告書のすべての事実には丁寧に脚注がついている。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "His remark was only a footnote to the main discussion.",
+      "ja": "彼の発言は本題へのちょっとした付け足しにすぎなかった。"
+    },
+    {
+      "source": "original",
+      "label": "読む",
+      "en": "Don't skip the footnotes; they often contain interesting details.",
+      "ja": "脚注を飛ばさないで。おもしろい細かい話がよく書いてあるから。"
+    },
+    {
+      "source": "original",
+      "label": "評価",
+      "en": "She refused to let her achievements become a footnote to her husband's career.",
+      "ja": "彼女は自分の業績が夫の経歴の付け足しになることを許さなかった。"
+    }
+  ],
+  "check_points": [
+    "a footnote in history の意味を言えるか",
+    "footnote と annotate のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論文・資料の読み取りで「脚注」、評論で「歴史の付け足し」の比喩として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6436
+    }
+  ]
+}

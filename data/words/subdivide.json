@@ -1,0 +1,94 @@
+{
+  "word": "subdivide",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌsʌbdɪˈvaɪd/",
+  "core_image": {
+    "text": "分けたものを、さらに細かく分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"40\" width=\"160\" height=\"90\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"130\"/><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"130\"/><line x1=\"120\" y1=\"85\" x2=\"200\" y2=\"85\"/></g><text x=\"120\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">分けたものをさらに分ける</text></svg>"
+  },
+  "etymology": "sub(下に・さらに下へ)+ divide(分ける)→ 分けた中をさらに分ける → ①さらに細分する ②(土地を)区画に分ける(subdivision=分譲地)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to divide something that is already divided into smaller parts."
+    }
+  ],
+  "cautions": [
+    "divide が1回目の分け方、subdivide はその中をもう一度分けること",
+    "subdivide A into B(A を B に細分する)の形が多い",
+    "名詞 subdivision=細分・下位区分、(米)分譲住宅地",
+    "classify=種類ごとに分ける、subdivide=分けた区分をさらに細かくする"
+  ],
+  "patterns": [
+    {
+      "form": "subdivide A into B",
+      "meaning": "A を B に細分する"
+    },
+    {
+      "form": "be further subdivided",
+      "meaning": "さらに細分される"
+    },
+    {
+      "form": "a subdivision of ~",
+      "meaning": "~の下位区分"
+    },
+    {
+      "form": "subdivide land",
+      "meaning": "土地を区画に分ける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "分類",
+      "en": "Each chapter is subdivided into short sections.",
+      "ja": "各章は短い節にさらに分けられている。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "Mammals can be subdivided into several smaller groups.",
+      "ja": "哺乳類はいくつかの小さなグループに細分できる。"
+    },
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "The farmer subdivided his land and sold it as building plots.",
+      "ja": "その農家は土地を区画に分け、宅地として売った。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "The project was divided into stages, and each stage was subdivided into tasks.",
+      "ja": "計画は段階に分けられ、各段階はさらに作業に細分された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A county is a subdivision of a state in the U.S.",
+      "ja": "アメリカでは郡は州の下位区分である。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "These categories are further subdivided by age.",
+      "ja": "これらの区分は年齢によってさらに細かく分けられている。"
+    }
+  ],
+  "check_points": [
+    "divide と subdivide のちがいを言えるか",
+    "subdivide A into B を使えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "分類を説明する科学・社会の長文で出る。sub-(さらに下へ)の接頭辞の問題にもなる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6433
+    }
+  ]
+}

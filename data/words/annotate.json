@@ -1,0 +1,94 @@
+{
+  "word": "annotate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈænəteɪt/",
+  "core_image": {
+    "text": "本文のわきに、説明やメモを書きこむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"30\" width=\"90\" height=\"110\"/><line x1=\"70\" y1=\"50\" x2=\"140\" y2=\"50\"/><line x1=\"70\" y1=\"62\" x2=\"140\" y2=\"62\"/><line x1=\"70\" y1=\"74\" x2=\"140\" y2=\"74\"/><line x1=\"70\" y1=\"86\" x2=\"140\" y2=\"86\"/><line x1=\"70\" y1=\"98\" x2=\"120\" y2=\"98\"/><path d=\"M168,64 L210,64 M168,74 L200,74\"/><line x1=\"165\" y1=\"80\" x2=\"142\" y2=\"76\"/><polyline points=\"148.3,81 142,76 149.6,73.4\"/></g><text x=\"190\" y=\"48\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">書きこみ</text><text x=\"190\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">注を添える</text></svg>"
+  },
+  "etymology": "ad(~に)+ nota(しるし・メモ:note と同じ)→ ~にメモをつける → (本文・図に)注をつける・書きこみをする(annotation=注釈・書きこみ)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to add notes or comments to a text, book, drawing, etc. to explain it."
+    }
+  ],
+  "cautions": [
+    "他動詞:annotate a text(本文に注をつける)。annotate on ~ としない",
+    "annotated=注釈つきの(an annotated edition=注釈版)",
+    "note=メモ(一般的)、annotate=本文の横・余白に説明を書き加える、footnote=ページの下に置く注",
+    "データに「ラベルをつける」(annotate data)の意味で AI の話題にも出る"
+  ],
+  "patterns": [
+    {
+      "form": "annotate a text",
+      "meaning": "本文に注をつける"
+    },
+    {
+      "form": "an annotated edition",
+      "meaning": "注釈版"
+    },
+    {
+      "form": "annotate A with B",
+      "meaning": "A に B を書きこむ"
+    },
+    {
+      "form": "annotations in the margin",
+      "meaning": "余白の書きこみ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "勉強",
+      "en": "I always annotate my textbook with notes in the margin.",
+      "ja": "私はいつも教科書の余白にメモを書きこむ。"
+    },
+    {
+      "source": "original",
+      "label": "本",
+      "en": "We read an annotated edition of the play, with notes on difficult words.",
+      "ja": "難しい語に注のついた、その劇の注釈版を読んだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The teacher's annotations helped me understand my mistakes.",
+      "ja": "先生の書きこみのおかげで、自分のまちがいがわかった。"
+    },
+    {
+      "source": "original",
+      "label": "図",
+      "en": "Annotate the diagram to show the main parts of the cell.",
+      "ja": "細胞のおもな部分を示すように、図に書きこみをしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "AI",
+      "en": "Thousands of images were annotated by hand to train the AI.",
+      "ja": "AI を学習させるため、何千枚もの画像に手作業でラベルがつけられた。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The scholar spent years annotating the ancient poems.",
+      "ja": "その学者は何年もかけて古代の詩に注をつけた。"
+    }
+  ],
+  "check_points": [
+    "annotate の ad + nota から意味を説明できるか",
+    "annotate と footnote のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "読書・学習法や AI のデータの長文で出る。annotation(注釈)も一緒に覚える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6435
+    }
+  ]
+}

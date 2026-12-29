@@ -1,0 +1,99 @@
+{
+  "word": "caption",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkæpʃn/",
+  "core_image": {
+    "text": "写真や絵の下に、ひと言で添える説明",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"20\" width=\"120\" height=\"80\"/><polyline points=\"70,90 100,55 120,75 140,45 170,90\"/><circle cx=\"160\" cy=\"38\" r=\"7\"/><line x1=\"80\" y1=\"118\" x2=\"160\" y2=\"118\"/></g><text x=\"120\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">写真の下の説明</text></svg>"
+  },
+  "etymology": "ラテン語 capere(つかむ・とらえる:capture と同じ)→ (要点を)とらえたもの → ①(名)(写真・絵の)説明文・キャプション ②(名)(映像の)字幕 ③(動)説明文をつける",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "words printed under a picture or photograph that explain it; words on a screen that show what is being said."
+    },
+    {
+      "pos": "動詞",
+      "text": "to write a caption for a picture."
+    }
+  ],
+  "cautions": [
+    "写真・図・漫画につく短い説明。subtitle=外国語の映画の訳の字幕、caption=(耳の不自由な人向けなどの)字幕も含む",
+    "be captioned ~=~という説明がついている",
+    "title=作品全体の題名、heading=文章の見出し、caption=写真・図の説明",
+    "closed captions=表示を切り替えられる字幕"
+  ],
+  "patterns": [
+    {
+      "form": "the caption under the photo",
+      "meaning": "写真の下の説明"
+    },
+    {
+      "form": "be captioned \"~\"",
+      "meaning": "「~」という説明がついている"
+    },
+    {
+      "form": "write a caption for ~",
+      "meaning": "~に説明文をつける"
+    },
+    {
+      "form": "closed captions",
+      "meaning": "(切り替え可能な)字幕"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "写真",
+      "en": "The caption under the photo said it was taken in 1945.",
+      "ja": "写真の下の説明には、1945年に撮影されたと書いてあった。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The cartoon was captioned \"Who's next?\"",
+      "ja": "その風刺画には「次はだれだ?」という説明がついていた。"
+    },
+    {
+      "source": "original",
+      "label": "SNS",
+      "en": "She posted a picture of her dog with a funny caption.",
+      "ja": "彼女は飼い犬の写真をおもしろい説明文つきで投稿した。"
+    },
+    {
+      "source": "original",
+      "label": "字幕",
+      "en": "The video has captions for people who cannot hear the sound.",
+      "ja": "その動画には音が聞こえない人のための字幕がついている。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "Choose the best caption for the picture from the options below.",
+      "ja": "下の選択肢から、その絵に最もふさわしい説明を選びなさい。"
+    },
+    {
+      "source": "original",
+      "label": "図",
+      "en": "Each chart in the report has a short caption explaining the data.",
+      "ja": "報告書の各グラフには、データを説明する短い説明文がついている。"
+    }
+  ],
+  "check_points": [
+    "caption と subtitle・title のちがいを言えるか",
+    "be captioned \"~\" の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "写真・グラフつきの長文や「絵に合う説明を選べ」の問題で出る。SNS・字幕の話題でもよく使われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6437
+    }
+  ]
+}

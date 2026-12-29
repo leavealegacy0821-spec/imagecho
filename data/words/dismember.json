@@ -1,0 +1,94 @@
+{
+  "word": "dismember",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/dɪsˈmembər/",
+  "core_image": {
+    "text": "手足をもぎ取るように、ばらばらに切り離す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"45\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"100\"/><line x1=\"100\" y1=\"70\" x2=\"85\" y2=\"90\"/><line x1=\"140\" y1=\"70\" x2=\"155\" y2=\"90\"/><line x1=\"112\" y1=\"110\" x2=\"104\" y2=\"135\"/><line x1=\"128\" y1=\"110\" x2=\"136\" y2=\"135\"/></g><text x=\"50\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">手足を</text><text x=\"195\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ばらばらに</text></svg>"
+  },
+  "etymology": "dis(離して)+ member(体の部分・手足:もとの意味)→ 手足を体から離す → ①(体を)ばらばらにする ②(国・組織を)分割する・解体する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to cut or tear the body of a person or animal into pieces; to divide a country or organization into smaller parts."
+    }
+  ],
+  "cautions": [
+    "member のもとの意味は「体の部分・手足」。それを dis(離す)=ばらばらにする",
+    "比喩で「(国・帝国・会社を)分割・解体する」の意味が歴史・政治の長文で出る",
+    "amputate=医療で手足を切断する、dismember=体や組織をばらばらに切り分ける(暴力的・解体の響き)",
+    "名詞 dismemberment(分割・解体)"
+  ],
+  "patterns": [
+    {
+      "form": "dismember a body",
+      "meaning": "体をばらばらにする"
+    },
+    {
+      "form": "dismember a country",
+      "meaning": "国を分割する"
+    },
+    {
+      "form": "be dismembered into ~",
+      "meaning": "~に分割される"
+    },
+    {
+      "form": "the dismemberment of ~",
+      "meaning": "~の分割・解体"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "After the war, the empire was dismembered by the winning powers.",
+      "ja": "戦後、その帝国は戦勝国によって分割された。"
+    },
+    {
+      "source": "original",
+      "label": "企業",
+      "en": "The new owners dismembered the company and sold its parts.",
+      "ja": "新しい所有者は会社を解体し、部門ごとに売り払った。"
+    },
+    {
+      "source": "original",
+      "label": "動物",
+      "en": "The lions quickly dismembered the zebra.",
+      "ja": "ライオンたちはすぐにシマウマをばらばらにした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The dismemberment of the country led to years of conflict.",
+      "ja": "その国の分割は長年の争いにつながった。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "In the myth, the god was dismembered and his body scattered across the land.",
+      "ja": "その神話では、神は体をばらばらにされ、各地にまき散らされた。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "Critics warned that the plan would dismember the public health system.",
+      "ja": "批判する人たちは、その計画が公的医療制度を解体してしまうと警告した。"
+    }
+  ],
+  "check_points": [
+    "member のもとの意味から dismember を説明できるか",
+    "dismember の比喩(国・組織の分割)を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・政治の長文で「(国・帝国を)分割する」の意味で出る。member=手足が語源の問題にもなる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6431
+    }
+  ]
+}

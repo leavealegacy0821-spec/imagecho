@@ -1,0 +1,99 @@
+{
+  "word": "partition",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/pɑːrˈtɪʃn/",
+  "core_image": {
+    "text": "仕切りを立てて、いくつかに区切る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"50\" width=\"160\" height=\"90\"/><line x1=\"120\" y1=\"50\" x2=\"120\" y2=\"140\"/><rect x=\"114\" y=\"50\" width=\"12\" height=\"90\"/></g><text x=\"120\" y=\"35\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕切りで分ける</text></svg>"
+  },
+  "etymology": "part(部分)+ -ition(名詞)→ 部分に分けること → ①(名)(部屋の)仕切り・間仕切り ②(名・動)(国・土地の)分割(する) ③(動)仕切る",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a thin wall that divides a room; the act of dividing a country into separate countries."
+    },
+    {
+      "pos": "動詞",
+      "text": "to divide a room, area or country into parts."
+    }
+  ],
+  "cautions": [
+    "名詞の「仕切り(かべ)」と、歴史の「(国の)分割」の両方がよく出る(the partition of India=インド・パキスタン分離独立)",
+    "partition off=(部屋の一部を)仕切って分ける",
+    "divide=分ける(一般的)、partition=仕切り・境界線を設けて分ける。separate=くっついていたものを離す",
+    "コンピュータの「(ディスクの)区画」の意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "a partition between A and B",
+      "meaning": "A と B の間の仕切り"
+    },
+    {
+      "form": "partition A into B",
+      "meaning": "A を B に分割する"
+    },
+    {
+      "form": "partition off A",
+      "meaning": "A を仕切って分ける"
+    },
+    {
+      "form": "the partition of ~",
+      "meaning": "~(国)の分割"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕切り",
+      "en": "A thin partition separates the two offices.",
+      "ja": "うすい仕切りが二つの事務所を隔てている。"
+    },
+    {
+      "source": "original",
+      "label": "仕切る",
+      "en": "We partitioned off a corner of the room as a study area.",
+      "ja": "部屋の一角を仕切って勉強スペースにした。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The partition of the country forced millions of people to move.",
+      "ja": "国の分割によって、何百万人もが移住を強いられた。"
+    },
+    {
+      "source": "original",
+      "label": "分割",
+      "en": "After the war, the land was partitioned into two states.",
+      "ja": "戦後、その土地は二つの国家に分割された。"
+    },
+    {
+      "source": "original",
+      "label": "音",
+      "en": "You can hear everything through these paper-thin partitions.",
+      "ja": "この紙のようにうすい仕切りでは、全部聞こえてしまう。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "The large hall can be partitioned into three smaller rooms.",
+      "ja": "その大ホールは三つの小部屋に仕切ることができる。"
+    }
+  ],
+  "check_points": [
+    "partition の「仕切り」と「国の分割」を両方言えるか",
+    "partition off の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史の長文(国の分割)と、住まい・建物の説明(間仕切り)で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6432
+    }
+  ]
+}

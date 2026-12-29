@@ -1,0 +1,94 @@
+{
+  "word": "bisect",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/baɪˈsekt/",
+  "core_image": {
+    "text": "まん中で切って、二つに等しく分ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"90\" x2=\"210\" y2=\"90\"/><line x1=\"120\" y1=\"60\" x2=\"120\" y2=\"120\" stroke-dasharray=\"5 5\"/><path d=\"M30,100 Q75,122 116,100\"/><path d=\"M124,100 Q165,122 210,100\"/></g><text x=\"120\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まっ二つに</text><text x=\"120\" y=\"145\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">同じ半分ずつ</text></svg>"
+  },
+  "etymology": "bi(二つ:bicycle と同じ)+ sect(切る)→ 二つに切る → ①(線・角などを)二等分する ②(道・川などが土地を)二つに分断する・横切る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to divide something into two equal parts; (of a road, river, etc.) to divide an area into two parts."
+    }
+  ],
+  "cautions": [
+    "数学の「二等分する」(bisect an angle)と、地理の「(道・川が町を)分断する」の両方がある",
+    "受け身 be bisected by ~(~によって二分されている)の形が長文で多い",
+    "divide=いくつかに分ける(一般的)、bisect=二つに分ける(ふつう等分)。halve=量を半分にする(半減させる)",
+    "名詞 bisector=二等分線"
+  ],
+  "patterns": [
+    {
+      "form": "bisect an angle",
+      "meaning": "角を二等分する"
+    },
+    {
+      "form": "be bisected by ~",
+      "meaning": "~によって二分されている"
+    },
+    {
+      "form": "A bisects B",
+      "meaning": "A が B を二つに分けている"
+    },
+    {
+      "form": "the perpendicular bisector",
+      "meaning": "垂直二等分線"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "Draw a line that bisects the angle ABC.",
+      "ja": "角ABCを二等分する線を引きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "地理",
+      "en": "The town is bisected by a wide river.",
+      "ja": "その町は広い川によって二つに分けられている。"
+    },
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "A new highway now bisects the forest, cutting off animal routes.",
+      "ja": "新しい幹線道路が森を二分し、動物の通り道を断ち切っている。"
+    },
+    {
+      "source": "original",
+      "label": "等分",
+      "en": "She bisected the cake so that each child got exactly half.",
+      "ja": "子どもがそれぞれちょうど半分ずつもらえるよう、彼女はケーキを二等分した。"
+    },
+    {
+      "source": "original",
+      "label": "社会",
+      "en": "The wall bisected the city for nearly thirty years.",
+      "ja": "その壁は30年近く町を二つに分断していた。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "The perpendicular bisector of a line passes through its midpoint.",
+      "ja": "線分の垂直二等分線はその中点を通る。"
+    }
+  ],
+  "check_points": [
+    "bisect の bi- と -sect の意味を言えるか",
+    "be bisected by ~ を「分断されている」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "数学の用語として、また地理・環境の長文で「(道路・川が)分断する」の意味で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6429
+    }
+  ]
+}
