@@ -1,0 +1,98 @@
+{
+  "word": "conviction",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/kənˈvɪkʃən/",
+  "core_image": {
+    "text": "完全に打ち負かされて、もう動かない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"80\" x2=\"40\" y2=\"100\"/><line x1=\"60\" y1=\"80\" x2=\"80\" y2=\"100\"/><circle cx=\"150\" cy=\"45\" r=\"26\"/><polyline points=\"137,45 147,56 165,34\"/><line x1=\"82\" y1=\"58\" x2=\"124\" y2=\"48\"/><rect x=\"160\" y=\"96\" width=\"40\" height=\"16\" rx=\"3\"/><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"134\"/><rect x=\"155\" y=\"134\" width=\"50\" height=\"6\"/></g><text x=\"210\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">確信</text><text x=\"118\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">有罪</text></svg>"
+  },
+  "etymology": "con-(すっかり)+ vict(打ち負かす ← vincere)→ 完全に打ち負かされて、もう動かない → ①(議論で心が打ち負かされ)確信・信念 ②(法廷で打ち負かされ)有罪判決 ③説得力(carry conviction)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a strong belief or opinion; the act of officially finding someone guilty of a crime in court."
+    }
+  ],
+  "cautions": [
+    "「確信・信念」と「有罪判決」の2つの意味がある。動詞 convince(確信させる)/convict(有罪と宣告する)が同じ根",
+    "the conviction that S V=〜という確信(同格の that)",
+    "have a previous conviction=前科がある。conviction for A=A の罪での有罪判決",
+    "belief(信じていること一般)に対し、conviction は「ゆるがない、強い」確信"
+  ],
+  "patterns": [
+    {
+      "form": "the conviction that S V",
+      "meaning": "〜という確信"
+    },
+    {
+      "form": "a strong [deep] conviction",
+      "meaning": "強い信念"
+    },
+    {
+      "form": "in the conviction that S V",
+      "meaning": "〜と確信して"
+    },
+    {
+      "form": "conviction for A",
+      "meaning": "A の罪での有罪判決"
+    },
+    {
+      "form": "carry conviction",
+      "meaning": "説得力がある"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "確信",
+      "en": "She spoke with conviction about the need for change.",
+      "ja": "彼女は変化の必要性について確信をもって語った。"
+    },
+    {
+      "source": "original",
+      "label": "同格",
+      "en": "He acted in the conviction that he was right.",
+      "ja": "彼は自分が正しいと確信して行動した。"
+    },
+    {
+      "source": "original",
+      "label": "信念",
+      "en": "Her religious convictions shaped her whole life.",
+      "ja": "彼女の宗教上の信念は、その人生全体を形づくった。"
+    },
+    {
+      "source": "original",
+      "label": "有罪",
+      "en": "The man had two previous convictions for theft.",
+      "ja": "その男には窃盗の前科が2つあった。"
+    },
+    {
+      "source": "original",
+      "label": "判決",
+      "en": "The evidence led to his conviction.",
+      "ja": "その証拠によって彼は有罪判決を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "説得力",
+      "en": "His excuse did not carry much conviction.",
+      "ja": "彼の言いわけにはあまり説得力がなかった。"
+    }
+  ],
+  "check_points": [
+    "「確信」と「有罪判決」が同じ「打ち負かす」から来ることがわかるか",
+    "the conviction that S V(同格)がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「確信・信念」の意味が多く、法律の話題では「有罪判決」。同格 that と、convince/convict との関係が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6548
+    }
+  ]
+}

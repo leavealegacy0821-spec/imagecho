@@ -1,0 +1,98 @@
+{
+  "word": "reservation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌrezərˈveɪʃən/",
+  "core_image": {
+    "text": "あとのために、とっておく(席も、気持ちも)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"80,140 80,95 130,95 130,140\"/><line x1=\"80\" y1=\"95\" x2=\"80\" y2=\"40\"/><rect x=\"88\" y=\"58\" width=\"36\" height=\"22\"/><line x1=\"94\" y1=\"66\" x2=\"118\" y2=\"66\"/><line x1=\"94\" y1=\"73\" x2=\"112\" y2=\"73\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"80\" x2=\"170\" y2=\"100\"/><line x1=\"190\" y1=\"80\" x2=\"210\" y2=\"100\"/></g><text x=\"45\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">予約席</text><text x=\"150\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とっておく</text></svg>"
+  },
+  "etymology": "re-(うしろに)+ serve(とっておく ← servare)→ あとのためにとっておくこと → ①(席・部屋の)予約 ②(気持ちを全部は出さずにとっておく)ためらい・疑念・条件 ③(土地をとっておく)保護区・先住民の居留地",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an arrangement to keep a seat, room, etc. for someone; a feeling of doubt about something; an area of land kept for a particular group or purpose."
+    }
+  ],
+  "cautions": [
+    "「予約」だけでなく「ためらい・疑念」(have reservations about A=A に不安がある)が狙われる",
+    "without reservation=無条件で・ためらわずに",
+    "make a reservation for A=A の予約をする。appointment(医者・人と会う約束)と区別",
+    "reserve(とっておく)の名詞。reserved(控えめな)も「気持ちをとっておく」から"
+  ],
+  "patterns": [
+    {
+      "form": "make a reservation (for A)",
+      "meaning": "(A の)予約をする"
+    },
+    {
+      "form": "have reservations about A",
+      "meaning": "A に不安[疑念]がある"
+    },
+    {
+      "form": "without reservation",
+      "meaning": "無条件で・心から"
+    },
+    {
+      "form": "cancel a reservation",
+      "meaning": "予約を取り消す"
+    },
+    {
+      "form": "a nature reservation",
+      "meaning": "自然保護区"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予約",
+      "en": "I'd like to make a reservation for two at seven.",
+      "ja": "7時に2名で予約したいのですが。"
+    },
+    {
+      "source": "original",
+      "label": "取り消し",
+      "en": "We had to cancel our hotel reservation because of the storm.",
+      "ja": "嵐のため、ホテルの予約を取り消さなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "疑念",
+      "en": "Some teachers have reservations about the new system.",
+      "ja": "新しい制度に不安を抱いている先生もいる。"
+    },
+    {
+      "source": "original",
+      "label": "無条件",
+      "en": "I support your plan without reservation.",
+      "ja": "私はあなたの計画を全面的に支持する。"
+    },
+    {
+      "source": "original",
+      "label": "居留地",
+      "en": "Many Native Americans still live on reservations.",
+      "ja": "今も多くのアメリカ先住民が居留地に住んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "You make a reservation at a restaurant, but an appointment with a doctor.",
+      "ja": "レストランは reservation だが、医者は appointment だ。"
+    }
+  ],
+  "check_points": [
+    "have reservations about A=「不安・疑念がある」がわかるか",
+    "reservation と appointment の使い分けができるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "「予約」と並んで「疑念・ためらい」(have reservations about)が長文・和訳で狙われる。appointment との区別も定番。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6550
+    }
+  ]
+}

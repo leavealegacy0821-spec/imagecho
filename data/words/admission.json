@@ -1,0 +1,98 @@
+{
+  "word": "admission",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ədˈmɪʃən/",
+  "core_image": {
+    "text": "中へ入れる(人を、事実を)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"130\" y=\"30\" width=\"60\" height=\"110\"/><circle cx=\"180\" cy=\"88\" r=\"3\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"80\" x2=\"50\" y2=\"100\"/><line x1=\"70\" y1=\"80\" x2=\"92\" y2=\"96\"/><line x1=\"90\" y1=\"60\" x2=\"125\" y2=\"60\"/><polyline points=\"118,56.2 125,60 118,63.8\"/></g><text x=\"215\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中へ</text><text x=\"30\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">入る</text></svg>"
+  },
+  "etymology": "ad-(〜へ)+ mit(送る ← mittere)→ 中へ送り入れること → ①入場・入学・入会(の許可) ②入場料 ③(事実を心の中へ受け入れる)認めること・自白",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "permission to enter a place, school or organization; the money paid to enter; a statement that something bad is true."
+    }
+  ],
+  "cautions": [
+    "「入場・入学」と「(罪・事実を)認めること」の2系統",
+    "admission fee=入場料/Admission free=入場無料",
+    "an admission of guilt=罪を認めること/by A's own admission=本人も認めるとおり",
+    "admittance(建物に物理的に入ること:No admittance=立入禁止)と区別"
+  ],
+  "patterns": [
+    {
+      "form": "admission to A",
+      "meaning": "A への入場[入学]"
+    },
+    {
+      "form": "an admission fee",
+      "meaning": "入場料"
+    },
+    {
+      "form": "gain admission to A",
+      "meaning": "A に入る[入学する]ことを許される"
+    },
+    {
+      "form": "an admission of A",
+      "meaning": "A を認めること"
+    },
+    {
+      "form": "by A's own admission",
+      "meaning": "A 自身が認めるとおり"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "入学",
+      "en": "She applied for admission to the university.",
+      "ja": "彼女はその大学への入学を申し込んだ。"
+    },
+    {
+      "source": "original",
+      "label": "入場料",
+      "en": "Admission to the museum is free on Sundays.",
+      "ja": "その美術館の入場料は日曜日は無料だ。"
+    },
+    {
+      "source": "original",
+      "label": "許可",
+      "en": "He was refused admission to the club.",
+      "ja": "彼はクラブへの入会を断られた。"
+    },
+    {
+      "source": "original",
+      "label": "自白",
+      "en": "His silence was taken as an admission of guilt.",
+      "ja": "彼の沈黙は罪を認めたものと受け取られた。"
+    },
+    {
+      "source": "original",
+      "label": "本人も",
+      "en": "By his own admission, he is not good at cooking.",
+      "ja": "本人も認めるとおり、彼は料理が得意ではない。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "She admitted that she had broken the vase.",
+      "ja": "彼女は花びんを割ったことを認めた。"
+    }
+  ],
+  "check_points": [
+    "「入場・入学」と「認めること」が「中へ入れる」でつながるか",
+    "an admission of guilt がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "入場・入学(admission to A)のほか、「認めること」の意味が長文で狙われる。動詞 admit doing もあわせて。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6555
+    }
+  ]
+}
