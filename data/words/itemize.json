@@ -1,0 +1,83 @@
+{
+  "word": "itemize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈaɪtəmaɪz/",
+  "core_image": {
+    "text": "ひとかたまりを、1項目ずつにばらして並べる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"50\" width=\"60\" height=\"50\"/><line x1=\"85\" y1=\"75\" x2=\"120\" y2=\"75\"/><polyline points=\"113,71.2 120,75 113,78.8\"/><circle cx=\"135\" cy=\"35\" r=\"4\"/><line x1=\"145\" y1=\"35\" x2=\"210\" y2=\"35\"/><circle cx=\"135\" cy=\"75\" r=\"4\"/><line x1=\"145\" y1=\"75\" x2=\"210\" y2=\"75\"/><circle cx=\"135\" cy=\"115\" r=\"4\"/><line x1=\"145\" y1=\"115\" x2=\"210\" y2=\"115\"/></g><text x=\"50\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まとめて</text><text x=\"175\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つずつ</text></svg>"
+  },
+  "etymology": "item(ラテン語 item「同様に・また」:目録で物を1つずつ挙げるときに使った語 → 項目)+ -ize(〜にする)→ 項目に分ける → ①1つずつ書き出す・明細にする ②itemized=明細つきの",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a list of all the separate items in a group, such as the costs on a bill."
+    }
+  ],
+  "cautions": [
+    "an itemized bill [receipt]=明細つきの請求書[領収書]の形でよく出る",
+    "list(並べる)に対し、itemize は「合計・まとめを、中身の1つ1つに分けて」示す",
+    "イギリス英語のつづりは itemise"
+  ],
+  "patterns": [
+    {
+      "form": "itemize A",
+      "meaning": "A を項目ごとに書き出す"
+    },
+    {
+      "form": "an itemized bill",
+      "meaning": "明細つきの請求書"
+    },
+    {
+      "form": "an itemized receipt",
+      "meaning": "明細つきの領収書"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Please itemize your travel expenses on this form.",
+      "ja": "この用紙に出張の費用を1項目ずつ書き出してください。"
+    },
+    {
+      "source": "original",
+      "label": "明細",
+      "en": "The hotel gave us an itemized bill.",
+      "ja": "ホテルは明細つきの請求書をくれた。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Each cost is itemized so that you can check it easily.",
+      "ja": "費用は1つずつ明細になっているので、簡単に確かめられる。"
+    },
+    {
+      "source": "original",
+      "label": "過去",
+      "en": "She itemized everything she needed for the camping trip.",
+      "ja": "彼女はキャンプに必要な物を1つずつ書き出した。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The total was high, so I asked them to itemize the charges.",
+      "ja": "合計が高かったので、料金の内訳を出してほしいと頼んだ。"
+    }
+  ],
+  "check_points": [
+    "「まとめを1項目ずつに分けて書く」がわかるか",
+    "itemized bill の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "an itemized bill [receipt](明細つきの請求書)の形で、実用文・会話文に出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6542
+    }
+  ]
+}

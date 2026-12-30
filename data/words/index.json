@@ -1,0 +1,103 @@
+{
+  "word": "index",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈɪndeks/",
+  "core_image": {
+    "text": "人差し指で「ここだよ」と指し示すもの",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"112\" y2=\"60\"/><line x1=\"112\" y1=\"60\" x2=\"124\" y2=\"58\"/><rect x=\"130\" y=\"20\" width=\"80\" height=\"110\"/><line x1=\"140\" y1=\"40\" x2=\"200\" y2=\"40\"/><line x1=\"140\" y1=\"58\" x2=\"200\" y2=\"58\"/><line x1=\"140\" y1=\"76\" x2=\"200\" y2=\"76\"/><line x1=\"140\" y1=\"94\" x2=\"200\" y2=\"94\"/><line x1=\"140\" y1=\"112\" x2=\"200\" y2=\"112\"/><ellipse cx=\"170\" cy=\"58\" rx=\"34\" ry=\"9\"/></g><text x=\"85\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここ!</text></svg>"
+  },
+  "etymology": "ラテン語 index(指し示すもの・人差し指)← indicare(指し示す)→ 「ここ」と指すもの → ①(本の)索引 ②指標・指数(物価・景気がどこにあるかを指す数字) ③index finger=人差し指 ④(動詞)索引をつける・(物価などに)連動させる",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an alphabetical list at the back of a book showing where topics appear; a number that shows the level of prices, costs, etc."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make an index for something; to link prices, wages, etc. to a particular level."
+    }
+  ],
+  "cautions": [
+    "複数形は indexes(索引)/indices(数学・経済の指数)の2つがある",
+    "「指数・指標」の意味が長文で大事:a price index=物価指数/an index of A=A を示す指標",
+    "indicate(指し示す)と同じ語源。index は「指し示すもの」",
+    "table of contents(目次・前)と index(索引・うしろ)を混同しない"
+  ],
+  "patterns": [
+    {
+      "form": "an index of A",
+      "meaning": "A を示す指標"
+    },
+    {
+      "form": "the consumer price index",
+      "meaning": "消費者物価指数"
+    },
+    {
+      "form": "look A up in the index",
+      "meaning": "A を索引で調べる"
+    },
+    {
+      "form": "index finger",
+      "meaning": "人差し指"
+    },
+    {
+      "form": "be indexed to A",
+      "meaning": "A に連動している"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "索引",
+      "en": "Look up the word in the index at the back of the book.",
+      "ja": "本のうしろの索引でその語を調べなさい。"
+    },
+    {
+      "source": "original",
+      "label": "指数",
+      "en": "The consumer price index rose by two percent last year.",
+      "ja": "昨年、消費者物価指数は2パーセント上がった。"
+    },
+    {
+      "source": "original",
+      "label": "指標",
+      "en": "Literacy rates are often used as an index of social development.",
+      "ja": "識字率は社会の発展を示す指標としてよく使われる。"
+    },
+    {
+      "source": "original",
+      "label": "指",
+      "en": "He pointed at the map with his index finger.",
+      "ja": "彼は人差し指で地図を指した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The articles are indexed by subject and author.",
+      "ja": "記事は主題と著者で索引がつけられている。"
+    },
+    {
+      "source": "original",
+      "label": "連動",
+      "en": "In some countries, pensions are indexed to inflation.",
+      "ja": "国によっては、年金が物価上昇に連動している。"
+    }
+  ],
+  "check_points": [
+    "「指し示すもの」→ 索引・指数、のつながりがわかるか",
+    "an index of A=A の指標 がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「指数・指標」の意味(an index of A)が狙われる。「索引」だけで覚えていると訳せない。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6541
+    }
+  ]
+}

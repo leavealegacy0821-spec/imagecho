@@ -1,0 +1,84 @@
+{
+  "word": "appendix",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/əˈpendɪks/",
+  "core_image": {
+    "text": "本体のうしろに、ぶら下げた付け足し",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"30\" width=\"120\" height=\"80\"/><line x1=\"42\" y1=\"48\" x2=\"138\" y2=\"48\"/><line x1=\"42\" y1=\"64\" x2=\"138\" y2=\"64\"/><line x1=\"42\" y1=\"80\" x2=\"138\" y2=\"80\"/><line x1=\"42\" y1=\"96\" x2=\"110\" y2=\"96\"/><line x1=\"150\" y1=\"80\" x2=\"160\" y2=\"80\"/><rect x=\"160\" y=\"60\" width=\"50\" height=\"40\"/><line x1=\"168\" y1=\"74\" x2=\"202\" y2=\"74\"/><line x1=\"168\" y1=\"88\" x2=\"194\" y2=\"88\"/></g><text x=\"185\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">付け足し</text><text x=\"90\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本体</text></svg>"
+  },
+  "etymology": "ラテン語 appendere ← ad-(〜に)+ pendere(つるす・ぶら下げる)→ 本体にぶら下がったもの(append「付け加える」と同じ語源)→ ①(本・報告書の)付録・補遺 ②(体の)虫垂(腸からぶら下がった小さな管)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a section at the end of a book or report that gives extra information; a small tube attached to the large intestine."
+    }
+  ],
+  "cautions": [
+    "複数形は appendices(本の付録)/appendixes(虫垂でよく使う)",
+    "「虫垂」の意味もある:have one's appendix out=虫垂を取る(盲腸の手術)",
+    "append(付け加える)・pendant(ぶら下がる飾り)・depend(〜にぶら下がる=頼る)と同じ「つるす」の仲間",
+    "preface(本文の前)⇔ appendix(本文のうしろ)"
+  ],
+  "patterns": [
+    {
+      "form": "in the appendix",
+      "meaning": "付録に"
+    },
+    {
+      "form": "see Appendix A",
+      "meaning": "付録Aを参照"
+    },
+    {
+      "form": "have one's appendix out [removed]",
+      "meaning": "虫垂を取ってもらう"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "付録",
+      "en": "A full list of the data is given in the appendix.",
+      "ja": "データの全一覧は付録に載っている。"
+    },
+    {
+      "source": "original",
+      "label": "参照",
+      "en": "For details of the survey, see Appendix B.",
+      "ja": "調査の詳しい内容は付録Bを参照のこと。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "The report has three appendices with charts and tables.",
+      "ja": "その報告書には図表の入った付録が3つある。"
+    },
+    {
+      "source": "original",
+      "label": "虫垂",
+      "en": "My brother had his appendix removed last month.",
+      "ja": "兄は先月、虫垂を取る手術を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The preface tells you what the book is about, and the appendix gives extra details.",
+      "ja": "序文は本の内容を伝え、付録はおまけの詳しい情報を伝える。"
+    }
+  ],
+  "check_points": [
+    "「本体にぶら下げた付け足し」→ 付録・虫垂、がわかるか",
+    "preface とのちがい(前/うしろ)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "論説・報告書の長文で「付録」の意味で出る。虫垂の意味と appendices の形も知っておく。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6546
+    }
+  ]
+}

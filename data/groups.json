@@ -9322,14 +9322,16 @@
     },
     {
       "title": "使い分け:記録・伝記",
-      "note": "record=起きたことを書きとめて残す(名詞と動詞でアクセントが変わる) ／ chronicle=起きた順に書きつらねる年代記(動詞:順を追って描く) ／ archive=古い記録を集めてしまっておく保管所(archives) ／ memoir=本人がある時期の体験を思い出して書く回想録 ／ biography=他人が調べて書いた一生(伝記) ／ autobiography=自分の一生を自分で書いた自伝(auto-=自分で)",
+      "note": "record=起きたことを書きとめて残す(名詞と動詞でアクセントが変わる) ／ chronicle=起きた順に書きつらねる年代記(動詞:順を追って描く) ／ archive=古い記録を集めてしまっておく保管所(archives) ／ memoir=本人がある時期の体験を思い出して書く回想録 ／ biography=他人が調べて書いた一生(伝記) ／ autobiography=自分の一生を自分で書いた自伝(auto-=自分で) ／ document=あとで証拠・資料になるよう書いて[写して]残す ／ log=時刻つきで起きた順に日誌へ書きつける(もとは丸太)",
       "words": [
         "record",
         "chronicle",
         "archive",
         "memoir",
         "biography",
-        "autobiography"
+        "autobiography",
+        "document",
+        "log"
       ]
     },
     {
@@ -9602,7 +9604,7 @@
     },
     {
       "title": "使い分け:文章の一部・原稿・記録",
-      "note": "excerpt=長い作品から1切れ切り取って別に見せる抜粋(an excerpt from A) ／ passage=文章の中を通り抜けるひと続きの部分・一節(長文問題の本文) ／ manuscript=手で書かれた、本になる前の原稿・写本 ／ transcript=話されたことばをそっくり文字に写した書き起こし(米:成績証明書) ／ annotate=本文のわきに注やメモを書きこむ ／ footnote=ページの足もとに置く補足の注 ／ caption=写真・絵の下に添える説明",
+      "note": "excerpt=長い作品から1切れ切り取って別に見せる抜粋(an excerpt from A) ／ passage=文章の中を通り抜けるひと続きの部分・一節(長文問題の本文) ／ manuscript=手で書かれた、本になる前の原稿・写本 ／ transcript=話されたことばをそっくり文字に写した書き起こし(米:成績証明書) ／ annotate=本文のわきに注やメモを書きこむ ／ footnote=ページの足もとに置く補足の注 ／ caption=写真・絵の下に添える説明 ／ preface=本文の前で作者が先に言っておく序文 ／ appendix=本体のうしろにぶら下げた付録 ／ glossary=難しい語を集めて意味を添えた用語集(index は場所、glossary は意味)",
       "words": [
         "excerpt",
         "passage",
@@ -9610,7 +9612,10 @@
         "transcript",
         "annotate",
         "footnote",
-        "caption"
+        "caption",
+        "preface",
+        "appendix",
+        "glossary"
       ]
     },
     {
@@ -9689,6 +9694,17 @@
         "hedonistic",
         "slothful",
         "lust"
+      ]
+    },
+    {
+      "title": "使い分け:一覧・表にまとめる",
+      "note": "catalog=1つ残らず種類ごとに並べて説明つきの一覧に ／ index=「ここ」と指し示す索引・指標(どこに出るか) ／ itemize=まとまりを1項目ずつにばらして書き出す(明細) ／ tabulate=数字をたて・よこの表のマス目に入れる ／ collate=あちこちの資料を持ち寄って照らし合わせる",
+      "words": [
+        "catalog",
+        "index",
+        "itemize",
+        "tabulate",
+        "collate"
       ]
     },
     {

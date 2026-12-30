@@ -1,0 +1,98 @@
+{
+  "word": "catalog",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkætəlɔːɡ/",
+  "core_image": {
+    "text": "品物を1つ残らず、種類ごとに並べて一覧にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"80\" x2=\"88\" y2=\"62\"/><rect x=\"90\" y=\"20\" width=\"120\" height=\"100\"/><line x1=\"90\" y1=\"45\" x2=\"210\" y2=\"45\"/><line x1=\"90\" y1=\"70\" x2=\"210\" y2=\"70\"/><line x1=\"90\" y1=\"95\" x2=\"210\" y2=\"95\"/><circle cx=\"105\" cy=\"33\" r=\"6\"/><line x1=\"120\" y1=\"33\" x2=\"195\" y2=\"33\"/><rect x=\"99\" y=\"52\" width=\"12\" height=\"12\"/><line x1=\"120\" y1=\"58\" x2=\"195\" y2=\"58\"/><polygon points=\"105,77 99,89 111,89\"/><line x1=\"120\" y1=\"83\" x2=\"195\" y2=\"83\"/><ellipse cx=\"105\" cy=\"108\" rx=\"7\" ry=\"5\"/><line x1=\"120\" y1=\"108\" x2=\"195\" y2=\"108\"/></g><text x=\"150\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">一覧</text></svg>"
+  },
+  "etymology": "ギリシャ語 katalogos ← kata-(すっかり)+ legein(数え上げる)→ 1つ残らず数え上げたもの → ①(名詞)商品目録・カタログ・(図書館の)蔵書目録 ②(動詞)目録に載せる・分類して一覧にする ③a catalog of A=(悪いことの)ずらりと並んだ一連",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a complete list of things, such as goods for sale or books in a library, often with descriptions."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a complete list of things, especially in a particular order."
+    }
+  ],
+  "cautions": [
+    "イギリス英語のつづりは catalogue。動詞の過去形は cataloged/catalogued",
+    "a catalog of errors [disasters]=失敗[災難]の連続、という比ゆでも使う",
+    "list(ただ並べる)に対し、catalog は「全部を、分類・説明つきで」整理して並べる"
+  ],
+  "patterns": [
+    {
+      "form": "a mail-order catalog",
+      "meaning": "通信販売のカタログ"
+    },
+    {
+      "form": "catalog A",
+      "meaning": "A を目録にする・分類して記録する"
+    },
+    {
+      "form": "a library catalog",
+      "meaning": "図書館の蔵書目録"
+    },
+    {
+      "form": "a catalog of A",
+      "meaning": "一連の(悪い)A"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "I ordered a new jacket from the catalog.",
+      "ja": "カタログで新しい上着を注文した。"
+    },
+    {
+      "source": "original",
+      "label": "図書館",
+      "en": "You can search the library catalog online.",
+      "ja": "図書館の蔵書目録はネットで検索できる。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Researchers cataloged every plant species on the island.",
+      "ja": "研究者たちは島のすべての植物の種を分類して記録した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The paintings were carefully cataloged before the exhibition.",
+      "ja": "その絵画は展覧会の前に丁寧に目録にされた。"
+    },
+    {
+      "source": "original",
+      "label": "比ゆ",
+      "en": "The report described a catalog of mistakes made by the company.",
+      "ja": "報告書はその会社が犯した一連の失敗を述べていた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A list just names things, but a catalog also sorts and describes them.",
+      "ja": "リストはただ物の名を並べるが、目録は分類して説明もつける。"
+    }
+  ],
+  "check_points": [
+    "「1つ残らず数え上げて整理した一覧」というイメージがわかるか",
+    "動詞の catalog(分類して記録する)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞の catalog(目録にする・分類して記録する)が長文に出る。a catalog of errors の比ゆにも注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6540
+    }
+  ]
+}

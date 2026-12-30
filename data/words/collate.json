@@ -1,0 +1,83 @@
+{
+  "word": "collate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/kəˈleɪt/",
+  "core_image": {
+    "text": "何枚もの紙を持ち寄って並べ、照らし合わせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"30\" width=\"60\" height=\"80\"/><line x1=\"40\" y1=\"50\" x2=\"80\" y2=\"50\"/><line x1=\"40\" y1=\"70\" x2=\"80\" y2=\"70\"/><line x1=\"40\" y1=\"90\" x2=\"70\" y2=\"90\"/><rect x=\"150\" y=\"30\" width=\"60\" height=\"80\"/><line x1=\"160\" y1=\"50\" x2=\"200\" y2=\"50\"/><line x1=\"160\" y1=\"70\" x2=\"200\" y2=\"70\"/><line x1=\"160\" y1=\"90\" x2=\"190\" y2=\"90\"/><line x1=\"95\" y1=\"66\" x2=\"145\" y2=\"66\"/><polyline points=\"138,62.2 145,66 138,69.8\"/><line x1=\"145\" y1=\"82\" x2=\"95\" y2=\"82\"/><polyline points=\"102,85.8 95,82 102,78.2\"/></g><text x=\"120\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">照合</text><text x=\"120\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">突き合わせる</text></svg>"
+  },
+  "etymology": "ラテン語 collatus(conferre「持ち寄る」の過去分詞)← con-(いっしょに)+ latus(運ばれた)→ 1か所に持ち寄る → ①(情報・資料を)集めて照らし合わせる・照合する ②(ページを)順にそろえる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to collect information from different sources and compare or combine it; to put pages in the correct order."
+    }
+  ],
+  "cautions": [
+    "compare(比べる一般)に対し、collate は「あちこちの資料を集めて、突き合わせて整理する」",
+    "compile(集めて1冊に編む)とちがい、collate は「照らし合わせ・順序をそろえる」に重点",
+    "collation=照合・(軽い)食事、という意味もある"
+  ],
+  "patterns": [
+    {
+      "form": "collate information [data]",
+      "meaning": "情報[データ]を集めて照合する"
+    },
+    {
+      "form": "collate A with B",
+      "meaning": "A を B と照らし合わせる"
+    },
+    {
+      "form": "collate the pages",
+      "meaning": "ページを順にそろえる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The police collated information from several witnesses.",
+      "ja": "警察は何人かの目撃者からの情報を集めて照らし合わせた。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "We collated the new data with last year's figures.",
+      "ja": "私たちは新しいデータを昨年の数字と照合した。"
+    },
+    {
+      "source": "original",
+      "label": "ページ",
+      "en": "Could you collate these handouts and staple them?",
+      "ja": "この配布物を順にそろえて、ホチキスでとめてくれますか。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The survey results are being collated now.",
+      "ja": "アンケートの結果はいま集めて整理されているところだ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "She compiled a list of sources and then collated their findings.",
+      "ja": "彼女は資料の一覧を作り、それからその結果を突き合わせた。"
+    }
+  ],
+  "check_points": [
+    "「持ち寄って突き合わせる」というイメージがわかるか",
+    "compare・compile とのちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関校の長文で「情報を集めて照合する」の意味で出る。compile との区別に注意。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6544
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "word": "preface",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈprefəs/",
+  "core_image": {
+    "text": "本文の前に立って、先に言っておくことば",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"40\" width=\"50\" height=\"80\"/><line x1=\"48\" y1=\"58\" x2=\"82\" y2=\"58\"/><line x1=\"48\" y1=\"72\" x2=\"82\" y2=\"72\"/><line x1=\"48\" y1=\"86\" x2=\"74\" y2=\"86\"/><rect x=\"100\" y=\"30\" width=\"100\" height=\"100\"/><line x1=\"112\" y1=\"50\" x2=\"188\" y2=\"50\"/><line x1=\"112\" y1=\"66\" x2=\"188\" y2=\"66\"/><line x1=\"112\" y1=\"82\" x2=\"188\" y2=\"82\"/><line x1=\"112\" y1=\"98\" x2=\"188\" y2=\"98\"/><line x1=\"112\" y1=\"114\" x2=\"160\" y2=\"114\"/></g><text x=\"65\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まえがき</text><text x=\"150\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本文</text></svg>"
+  },
+  "etymology": "ラテン語 praefatio ← prae-(前に)+ fari(言う)→ 前もって言うこと(face「顔」とは別の語)→ ①(名詞)序文・まえがき ②(動詞)preface A with B=B を A の前置きにする",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an introduction at the beginning of a book that explains its aims."
+    },
+    {
+      "pos": "動詞",
+      "text": "to say or do something before the main part of a speech or piece of writing."
+    }
+  ],
+  "cautions": [
+    "face(顔)とは語源が別。prae-(前)+「言う」と覚える",
+    "動詞は preface A with B / by doing の形(A の前置きに B をする)",
+    "introduction(導入・本の序論)とほぼ同じだが、preface は「作者が本の目的などを述べる短い前書き」",
+    "反対に本のうしろの付け足しは appendix(付録)・epilogue(結びのことば)"
+  ],
+  "patterns": [
+    {
+      "form": "in the preface",
+      "meaning": "序文の中で"
+    },
+    {
+      "form": "write a preface to A",
+      "meaning": "A に序文を書く"
+    },
+    {
+      "form": "preface A with B",
+      "meaning": "B を A の前置きにする"
+    },
+    {
+      "form": "preface A by doing",
+      "meaning": "〜して A の前置きとする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "In the preface, the author explains why she wrote the book.",
+      "ja": "序文の中で、作者はなぜその本を書いたかを説明している。"
+    },
+    {
+      "source": "original",
+      "label": "to",
+      "en": "A famous scientist wrote the preface to his new book.",
+      "ja": "有名な科学者が彼の新しい本に序文を書いた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He prefaced his speech with a short joke.",
+      "ja": "彼は短い冗談を前置きにしてスピーチを始めた。"
+    },
+    {
+      "source": "original",
+      "label": "by doing",
+      "en": "She prefaced her answer by saying that she was not an expert.",
+      "ja": "彼女は「専門家ではないのですが」と前置きして答えた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The preface comes before the main text, and the appendix comes after it.",
+      "ja": "序文は本文の前に、付録は本文のうしろに来る。"
+    }
+  ],
+  "check_points": [
+    "prae-(前)+ 言う=前置きのことば、がわかるか",
+    "動詞 preface A with B の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "動詞の preface A with B(B を前置きにする)が長文や言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6545
+    }
+  ]
+}

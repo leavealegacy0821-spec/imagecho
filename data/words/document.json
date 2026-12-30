@@ -1,0 +1,103 @@
+{
+  "word": "document",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈdɑːkjəment/ 名 /ˈdɑːkjəmənt/",
+  "core_image": {
+    "text": "あとで証拠になるよう、書いて(写して)残す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"80\" x2=\"98\" y2=\"70\"/><rect x=\"100\" y=\"30\" width=\"60\" height=\"80\"/><line x1=\"110\" y1=\"48\" x2=\"150\" y2=\"48\"/><line x1=\"110\" y1=\"62\" x2=\"150\" y2=\"62\"/><line x1=\"110\" y1=\"76\" x2=\"140\" y2=\"76\"/><circle cx=\"140\" cy=\"96\" r=\"8\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">証拠</text><text x=\"200\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">書き残す</text></svg>"
+  },
+  "etymology": "ラテン語 documentum(教え・証拠)← docere(教える)→ 人に示して教えるもの=証拠になる書きもの → ①(名詞)文書・書類 ②(動詞)記録に残す・(証拠をそろえて)立証する ③(名詞)documentary=記録映画",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to record the details of something in writing, photographs or film, especially as evidence."
+    },
+    {
+      "pos": "名詞",
+      "text": "an official paper or computer file that gives information or proves something."
+    }
+  ],
+  "cautions": [
+    "動詞は「(写真・文書で)記録する・証拠で裏づける」。well-documented=記録・証拠が十分ある",
+    "名詞と動詞で語尾の発音がちがう(名 -mənt/動 -ment)",
+    "record(何でも書きとめて残す)に対し、document は「あとで証拠・資料として使えるように」残す響き",
+    "documentary は「記録映画(ドキュメンタリー)」/「文書による」(documentary evidence=書証)"
+  ],
+  "patterns": [
+    {
+      "form": "document A",
+      "meaning": "A を記録に残す・証拠で裏づける"
+    },
+    {
+      "form": "well-documented",
+      "meaning": "記録[証拠]が十分にある"
+    },
+    {
+      "form": "an official document",
+      "meaning": "公文書"
+    },
+    {
+      "form": "sign a document",
+      "meaning": "書類に署名する"
+    },
+    {
+      "form": "documentary evidence",
+      "meaning": "文書による証拠"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The journalist documented the lives of refugees in the camp.",
+      "ja": "その記者は難民キャンプの人々の暮らしを記録した。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "The effects of smoking on health are well documented.",
+      "ja": "喫煙が健康に及ぼす影響は十分に裏づけられている。"
+    },
+    {
+      "source": "original",
+      "label": "写真",
+      "en": "Scientists documented the melting of the glacier with photographs.",
+      "ja": "科学者たちは写真で氷河がとけていく様子を記録した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Please read the document carefully before you sign it.",
+      "ja": "署名する前に、その書類をよく読んでください。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "You need several documents to apply for a passport.",
+      "ja": "パスポートの申請にはいくつかの書類が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "documentary",
+      "en": "We watched a documentary about life in the deep sea.",
+      "ja": "私たちは深海の生き物についての記録映画を見た。"
+    }
+  ],
+  "check_points": [
+    "動詞 document=「証拠になるよう記録する」がわかるか",
+    "well-documented の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で動詞の document(記録する・立証する)と well-documented が狙われる。「書類」だけで覚えていると読み違える。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6538
+    }
+  ]
+}
