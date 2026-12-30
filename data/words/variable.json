@@ -1,0 +1,99 @@
+{
+  "word": "variable",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈveəriəbl/",
+  "core_image": {
+    "text": "目盛りの上を上がったり下がったりする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"30\" x2=\"60\" y2=\"130\"/><line x1=\"54\" y1=\"40\" x2=\"66\" y2=\"40\"/><line x1=\"54\" y1=\"60\" x2=\"66\" y2=\"60\"/><line x1=\"54\" y1=\"80\" x2=\"66\" y2=\"80\"/><line x1=\"54\" y1=\"100\" x2=\"66\" y2=\"100\"/><line x1=\"54\" y1=\"120\" x2=\"66\" y2=\"120\"/><polyline points=\"90,100 110,60 130,110 150,50 170,90 190,70 210,104\"/></g><text x=\"150\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">上下する</text><text x=\"60\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">目盛り</text></svg>"
+  },
+  "etymology": "ラテン語 variare(変える。vary、various、variety と同じ根)+ -able → 変わることができる → ①(形)変わりやすい・変動する・調節できる ②(名)変数・変動要因",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "likely to change often; able to be changed or adjusted."
+    },
+    {
+      "pos": "名詞",
+      "text": "a number, amount or factor that can change, especially one that affects a result."
+    }
+  ],
+  "cautions": [
+    "形容詞:variable weather(変わりやすい天気)、variable speed(調節できる速度)",
+    "名詞:数学の変数・研究の要因。the key variables(重要な要因)は長文で頻出",
+    "various(いろいろな)と混同しない。variable=1つのものが時によって変わる、various=種類が多い",
+    "invariable / invariably(いつも必ず)とセットで覚える"
+  ],
+  "patterns": [
+    {
+      "form": "variable weather",
+      "meaning": "変わりやすい天気"
+    },
+    {
+      "form": "highly variable",
+      "meaning": "非常にばらつきがある"
+    },
+    {
+      "form": "a key variable",
+      "meaning": "重要な要因"
+    },
+    {
+      "form": "control the variables",
+      "meaning": "条件をそろえる(実験)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "天気",
+      "en": "The weather in the mountains is highly variable.",
+      "ja": "山の天気はとても変わりやすい。"
+    },
+    {
+      "source": "original",
+      "label": "質",
+      "en": "The quality of the hotel's service is variable.",
+      "ja": "そのホテルのサービスの質はまちまちだ。"
+    },
+    {
+      "source": "original",
+      "label": "調節",
+      "en": "This fan has a variable speed control.",
+      "ja": "この扇風機は速度を調節できる。"
+    },
+    {
+      "source": "original",
+      "label": "要因",
+      "en": "Income is only one of many variables that affect happiness.",
+      "ja": "収入は幸福に影響する多くの要因の一つにすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "実験",
+      "en": "In a fair experiment, you must control all other variables.",
+      "ja": "公正な実験では、ほかのすべての条件をそろえなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "In the equation y = 2x, x and y are variables.",
+      "ja": "y = 2x という式では、x と y が変数だ。"
+    }
+  ],
+  "check_points": [
+    "名詞 variable の意味(要因・変数)を言えるか",
+    "variable と various のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "科学・社会の長文で名詞「要因」として頻出。形容詞 variable と various の区別も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6470
+    }
+  ]
+}

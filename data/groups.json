@@ -3186,7 +3186,7 @@
     },
     {
       "title": "使い分け:変わらない・安定した",
-      "note": "constant=いつも同じ・絶え間ない ／ steady=ゆるがず一定の ／ stable=倒れずに安定した ／ consistent=首尾一貫した ／ firm=固くしっかりした ／ solid=中身が詰まった ／ volatile=(反対)飛び立つように急に変わり、はじけやすい(市場・情勢・気性)",
+      "note": "constant=いつも同じ・絶え間ない ／ steady=ゆるがず一定の ／ stable=倒れずに安定した ／ consistent=首尾一貫した ／ firm=固くしっかりした ／ solid=中身が詰まった ／ volatile=(反対)飛び立つように急に変わり、はじけやすい(市場・情勢・気性) ／ immutable=そもそも人の力では入れかえられない(自然法則・事実) ／ invariable=実際にいつも同じ目盛りから動かない(invariably=いつも必ず) ／ mutable=(反対)中身が別のものに入れかわっていける(書きことば) ／ variable=(反対)目盛りの上を上下する・名詞で「要因・変数」 ／ unpredictable=(反対)次にどこへ転がるか前もって言い当てられない ／ adaptable=(反対)まわりの形に合わせて自分から変われる(よい意味) ／ protean=(反対)海の神プロテウスのように次々姿を変える多才さ",
       "words": [
         "constant",
         "steady",
@@ -3194,12 +3194,19 @@
         "consistent",
         "firm",
         "solid",
-        "volatile"
+        "volatile",
+        "immutable",
+        "invariable",
+        "mutable",
+        "variable",
+        "unpredictable",
+        "adaptable",
+        "protean"
       ]
     },
     {
       "title": "使い分け:永続・一時",
-      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く ／ recurrent=いったん去ってもまた走って戻ってくる(間をおいて再発) ／ everlasting=これから先どこまで行っても終わりが来ない(皮肉でうんざりも) ／ timeless=時代が変わっても色あせない(名作・美しさ) ／ stopgap=あいた穴をとりあえずふさぐ一時しのぎ(a stopgap measure=暫定措置) ／ expedient=正しさより目的に早く届く都合のいい手(politically expedient・a temporary expedient)",
+      "note": "permanent=最後までとどまり残り続ける(常勤・元にもどらない) ／ eternal=始まりも終わりもない永遠(愛・魂) ／ perpetual=途切れずぐるぐる続く(うんざりも) ／ temporary=その時だけ仮に置く ／ transient=そばを通り過ぎてすぐ消える(はかない) ／ tentative=まだ決めかね、ためしにそっと置く ／ provisional=正式なものができるまでのまにあわせ ／ fleeting=すいっと飛び去ってつかめない一瞬(a fleeting glimpse) ／ ephemeral=1日で消えるはかなさ(流行・名声) ／ momentary=時計の針ひとつ分の一瞬(momentous=重大な と区別) ／ lasting=時間がたっても消えずに残る(a lasting impression) ／ enduring=困難や年月に耐えて残り続ける(根強い人気) ／ perennial=枯れても毎年また芽を出すように、何年もくり返し続く(a perennial problem) ／ interim=正式なものが来るまでのあいだをつなぐ(an interim report, in the interim) ／ makeshift=ありあわせでその場しのぎにこしらえた(a makeshift shelter) ／ transitory=通りすぎて消えていく(書き言葉。the transitory nature of life) ／ ceaseless=止まるときがなく続く ／ unremitting=強さがゆるまず続く ／ recurrent=いったん去ってもまた走って戻ってくる(間をおいて再発) ／ everlasting=これから先どこまで行っても終わりが来ない(皮肉でうんざりも) ／ timeless=時代が変わっても色あせない(名作・美しさ) ／ stopgap=あいた穴をとりあえずふさぐ一時しのぎ(a stopgap measure=暫定措置) ／ expedient=正しさより目的に早く届く都合のいい手(politically expedient・a temporary expedient) ／ evanescent=湯気のように見ている間に薄れて消えていく(vanish と同じ根)",
       "words": [
         "permanent",
         "eternal",
@@ -3223,7 +3230,8 @@
         "everlasting",
         "timeless",
         "stopgap",
-        "expedient"
+        "expedient",
+        "evanescent"
       ]
     },
     {
@@ -4887,7 +4895,7 @@
     },
     {
       "title": "使い分け:わざと・うっかり・勝手に",
-      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence) ／ premeditated=前もってじっくり考えておいた(計画的な犯行)",
+      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence) ／ premeditated=前もってじっくり考えておいた(計画的な犯行) ／ random=ねらいも規則もなく、どれも同じ確率で選ぶ(at random=無作為に。arbitrary より中立)",
       "words": [
         "deliberate",
         "intentional",
@@ -4899,7 +4907,8 @@
         "erratic",
         "wanton",
         "gratuitous",
-        "premeditated"
+        "premeditated",
+        "random"
       ]
     },
     {
@@ -7074,7 +7083,7 @@
     },
     {
       "title": "使い分け:怒りっぽい・気分屋",
-      "note": "irritable=小さなことで何にでもすぐいらっとする ／ touchy=痛いところ(特定の話題)にさわられるとむっとする(a touchy subject) ／ moody=心の空模様が晴れたり曇ったりして読めない(和製の「ムーディー」ではない) ／ temperamental=気分の起伏が激しく急にかっとなる・(機械が)調子がむら ／ fickle=好み・支持が今日はこれ明日はあれと移る(移り気) ／ testy=疲れ・心配で神経がとがり、とげのある言い方で短く言い返す(a testy exchange) ／ cantankerous=年を重ねた性格として何にでも文句・反対(扱いにくい) ／ peevish=小さなことに子どもっぽくむすっとすねる(pet peeve=とくに嫌いなこと) ／ crabby=カニのようにはさみを立てる、その時の不機嫌(くだけた語)",
+      "note": "irritable=小さなことで何にでもすぐいらっとする ／ touchy=痛いところ(特定の話題)にさわられるとむっとする(a touchy subject) ／ moody=心の空模様が晴れたり曇ったりして読めない(和製の「ムーディー」ではない) ／ temperamental=気分の起伏が激しく急にかっとなる・(機械が)調子がむら ／ fickle=好み・支持が今日はこれ明日はあれと移る(移り気) ／ testy=疲れ・心配で神経がとがり、とげのある言い方で短く言い返す(a testy exchange) ／ cantankerous=年を重ねた性格として何にでも文句・反対(扱いにくい) ／ peevish=小さなことに子どもっぽくむすっとすねる(pet peeve=とくに嫌いなこと) ／ crabby=カニのようにはさみを立てる、その時の不機嫌(くだけた語) ／ mercurial=水銀の玉のように気分がすばやくめまぐるしく変わる(才気も)",
       "words": [
         "irritable",
         "touchy",
@@ -7084,7 +7093,8 @@
         "testy",
         "cantankerous",
         "peevish",
-        "crabby"
+        "crabby",
+        "mercurial"
       ]
     },
     {

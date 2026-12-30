@@ -1,0 +1,99 @@
+{
+  "word": "random",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈrændəm/",
+  "core_image": {
+    "text": "ねらいも順番もなく、手当たりしだいに選ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"72\" x2=\"80\" y2=\"50\"/><line x1=\"50\" y1=\"72\" x2=\"30\" y2=\"96\"/><circle cx=\"120\" cy=\"50\" r=\"5\"/><circle cx=\"170\" cy=\"40\" r=\"5\"/><circle cx=\"150\" cy=\"90\" r=\"5\"/><circle cx=\"200\" cy=\"80\" r=\"5\"/><circle cx=\"130\" cy=\"120\" r=\"5\"/><circle cx=\"190\" cy=\"124\" r=\"5\"/><line x1=\"84\" y1=\"52\" x2=\"144\" y2=\"86\" stroke-dasharray=\"5 5\"/><polyline points=\"139.8,79.2 144,86 136,85.9\"/></g><text x=\"200\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">どれでも</text><text x=\"70\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">でたらめ</text></svg>"
+  },
+  "etymology": "古フランス語 randon(勢いよく走ること)→ at random=勢いまかせに・ねらいを定めず → ①(形)無作為の・手当たりしだいの ②(口語)唐突な・脈絡のない",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "happening, done or chosen without a method, plan or pattern."
+    },
+    {
+      "pos": "名詞",
+      "text": "at random: without any plan or system."
+    }
+  ],
+  "cautions": [
+    "熟語 at random=無作為に・手当たりしだいに(= randomly)が頻出",
+    "arbitrary=人が理由なく勝手に決める(責める響き)、random=規則も意図もなく、どれも同じ確率(中立・統計)",
+    "a random sample(無作為標本)、random checks(抜き打ち検査)は長文に頻出",
+    "口語で「唐突な・変な」:That was so random!(脈絡ないね!)"
+  ],
+  "patterns": [
+    {
+      "form": "at random",
+      "meaning": "無作為に"
+    },
+    {
+      "form": "a random sample",
+      "meaning": "無作為標本"
+    },
+    {
+      "form": "random checks",
+      "meaning": "抜き打ち検査"
+    },
+    {
+      "form": "randomly(副詞)",
+      "meaning": "無作為に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "at random",
+      "en": "The winners were chosen at random from all the entries.",
+      "ja": "当選者は全応募者の中から無作為に選ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "The survey was sent to a random sample of 1,000 adults.",
+      "ja": "その調査は無作為に選んだ1000人の成人に送られた。"
+    },
+    {
+      "source": "original",
+      "label": "検査",
+      "en": "Police carry out random checks on drivers.",
+      "ja": "警察はドライバーの抜き打ち検査を行う。"
+    },
+    {
+      "source": "original",
+      "label": "行為",
+      "en": "The attack seemed to be a random act of violence.",
+      "ja": "その襲撃は無差別の暴力行為のようだった。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The computer randomly assigns students to groups.",
+      "ja": "コンピューターが生徒を無作為にグループに分ける。"
+    },
+    {
+      "source": "original",
+      "label": "口語",
+      "en": "He asked me a completely random question about penguins.",
+      "ja": "彼はペンギンについての全く唐突な質問をしてきた。"
+    }
+  ],
+  "check_points": [
+    "at random を訳せるか",
+    "random と arbitrary のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "at random、a random sample が長文・熟語問題で頻出。arbitrary との区別も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6477
+    }
+  ]
+}

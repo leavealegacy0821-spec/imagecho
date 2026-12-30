@@ -1,0 +1,90 @@
+{
+  "word": "immutable",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ɪˈmjuːtəbl/",
+  "core_image": {
+    "text": "どうやっても中身が入れかわらない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"90\" y=\"70\" width=\"60\" height=\"70\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"72\" x2=\"88\" y2=\"86\"/><line x1=\"40\" y1=\"72\" x2=\"88\" y2=\"100\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"200\" y1=\"72\" x2=\"152\" y2=\"86\"/><line x1=\"200\" y1=\"72\" x2=\"152\" y2=\"100\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">びくともしない</text></svg>"
+  },
+  "etymology": "im(=not)+ mutable(入れかえられる:ラテン語 mutare)→ 入れかえることができない → ①不変の・変えられない(法則・事実・真理)",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "never changing or impossible to change."
+    }
+  ],
+  "cautions": [
+    "自然法則・事実・原則など「人の力ではどうにもならないもの」に使う:the immutable laws of nature",
+    "constant=いつも同じ(結果として変わっていない)、immutable=そもそも変えることができない(性質)",
+    "unchangeable の硬い言いかえ。fixed / permanent とも言いかえられる",
+    "im- を「中へ」と読まない。ここは否定の in- が m の前で im- になったもの"
+  ],
+  "patterns": [
+    {
+      "form": "immutable law(s)",
+      "meaning": "不変の法則"
+    },
+    {
+      "form": "an immutable fact",
+      "meaning": "動かしがたい事実"
+    },
+    {
+      "form": "nothing is immutable",
+      "meaning": "変わらないものはない"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "法則",
+      "en": "Gravity is one of the immutable laws of nature.",
+      "ja": "重力は自然の不変の法則の一つだ。"
+    },
+    {
+      "source": "original",
+      "label": "事実",
+      "en": "Your date of birth is an immutable fact.",
+      "ja": "生年月日は変えられない事実だ。"
+    },
+    {
+      "source": "original",
+      "label": "伝統",
+      "en": "Traditions that seem immutable often turn out to be quite recent.",
+      "ja": "変わらないように見える伝統が、実はかなり新しいことはよくある。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "In science, nothing is immutable; theories are revised as new data appear.",
+      "ja": "科学に不変のものはなく、新しいデータが出れば理論は修正される。"
+    },
+    {
+      "source": "original",
+      "label": "性格",
+      "en": "He believed that human nature was fixed and immutable.",
+      "ja": "彼は人間の本性は固定していて変わらないと信じていた。"
+    },
+    {
+      "source": "original",
+      "label": "記録",
+      "en": "Once data is written to the blockchain, it is practically immutable.",
+      "ja": "ブロックチェーンに一度書きこまれたデータは事実上変えられない。"
+    }
+  ],
+  "check_points": [
+    "the immutable laws of nature を訳せるか",
+    "immutable と constant のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "評論・科学の長文で出る。unchangeable / permanent との言いかえ、im- の否定の意味が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6469
+    }
+  ]
+}
