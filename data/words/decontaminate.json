@@ -1,0 +1,94 @@
+{
+  "word": "decontaminate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌdiːkənˈtæmɪneɪt/",
+  "core_image": {
+    "text": "しみこんだ有害な汚れを取り除いて安全にもどす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"30,140 60,105 100,105 120,140\"/><circle cx=\"55\" cy=\"125\" r=\"2\"/><circle cx=\"75\" cy=\"115\" r=\"2\"/><circle cx=\"92\" cy=\"130\" r=\"2\"/><circle cx=\"72\" cy=\"132\" r=\"2\"/><line x1=\"112\" y1=\"112\" x2=\"166\" y2=\"102\"/><polyline points=\"158.4,99.5 166,102 159.8,107\"/><rect x=\"170\" y=\"95\" width=\"40\" height=\"45\"/><ellipse cx=\"190\" cy=\"95\" rx=\"20\" ry=\"5\"/></g><text x=\"70\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">有害な汚れ</text><text x=\"140\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">取り除く</text></svg>"
+  },
+  "etymology": "de(取り除く)+ contaminate(汚染する:con いっしょに + tangere さわる → ふれて汚す)→ 汚染を取り除く → ①(放射能・有毒物質を)除去する・除染する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to remove dangerous substances, such as radiation or poison, from a place, object or person."
+    }
+  ],
+  "cautions": [
+    "ふつうの汚れや菌ではなく、放射能・化学物質・有毒物質の「汚染」を取り除くときの語",
+    "名詞 decontamination(除染)。原発事故や化学兵器の長文で出る",
+    "contaminate(汚染する)の反対。contaminate A with B(AをBで汚染する)の型も確認",
+    "disinfect=菌を取り除く、decontaminate=有害物質・放射能を取り除く"
+  ],
+  "patterns": [
+    {
+      "form": "decontaminate A",
+      "meaning": "Aを除染する"
+    },
+    {
+      "form": "decontaminate A of B",
+      "meaning": "AからBを取り除く"
+    },
+    {
+      "form": "decontamination",
+      "meaning": "除染(名詞)"
+    },
+    {
+      "form": "contaminate A with B",
+      "meaning": "AをBで汚染する(反対の語)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "放射能",
+      "en": "Workers spent years decontaminating the area around the power plant.",
+      "ja": "作業員たちは発電所の周辺地域の除染に何年もかけた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Firefighters were decontaminated after the chemical leak.",
+      "ja": "化学物質の漏れのあと、消防士たちは除染処置を受けた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Decontamination of the soil is expensive and takes a long time.",
+      "ja": "土壌の除染は費用がかかり、長い時間を要する。"
+    },
+    {
+      "source": "original",
+      "label": "of",
+      "en": "The team decontaminated the river of toxic waste.",
+      "ja": "チームは川から有毒廃棄物を取り除いた。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "The water was contaminated with lead from old pipes.",
+      "ja": "水は古い管から出た鉛で汚染されていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "You can disinfect a wound, but you decontaminate a polluted site.",
+      "ja": "傷は消毒するが、汚染された場所は除染する。"
+    }
+  ],
+  "check_points": [
+    "decontaminate と disinfect の対象のちがいを言えるか",
+    "contaminate A with B の型がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "環境・原発・災害の長文で出る。contaminate(汚染する)とセットで、de- の意味から推測させる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6492
+    }
+  ]
+}

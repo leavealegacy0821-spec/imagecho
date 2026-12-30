@@ -1,0 +1,102 @@
+{
+  "word": "ventilate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈventɪleɪt/",
+  "core_image": {
+    "text": "風の通り道をつくって、こもった空気を入れかえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"50\" width=\"140\" height=\"90\"/><rect x=\"45\" y=\"75\" width=\"10\" height=\"30\"/><rect x=\"185\" y=\"75\" width=\"10\" height=\"30\"/><line x1=\"12\" y1=\"90\" x2=\"75\" y2=\"90\"/><polyline points=\"68,86.2 75,90 68,93.8\"/><line x1=\"85\" y1=\"92\" x2=\"155\" y2=\"92\" stroke-dasharray=\"5 5\"/><polyline points=\"148,88.2 155,92 148,95.8\"/><line x1=\"165\" y1=\"90\" x2=\"230\" y2=\"90\"/><polyline points=\"223,86.2 230,90 223,93.8\"/></g><text x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">新しい空気</text><text x=\"120\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">風を通す</text></svg>"
+  },
+  "etymology": "ラテン語 ventus(風)→ ventilare(風を当てる・あおぐ)→ 風を通す → ①換気する ②(意見・感情を)外に出す・公に論じる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to let fresh air into a room or building."
+    },
+    {
+      "pos": "動詞",
+      "text": "to express your opinions or feelings openly."
+    }
+  ],
+  "cautions": [
+    "目的語は「部屋・建物」:ventilate the room(部屋を換気する)。air を目的語にしない",
+    "名詞 ventilation(換気)、ventilator(換気扇・人工呼吸器)。人工呼吸器の意味も長文に出る",
+    "形容詞 well-ventilated / poorly ventilated(風通しのよい/悪い)がよく使われる",
+    "②の比喩:ventilate one's feelings(感情を吐き出す)= vent one's feelings。vent は「(感情の)はけ口・通気口」"
+  ],
+  "patterns": [
+    {
+      "form": "ventilate A",
+      "meaning": "Aを換気する"
+    },
+    {
+      "form": "a well-ventilated room",
+      "meaning": "風通しのよい部屋"
+    },
+    {
+      "form": "poorly ventilated",
+      "meaning": "換気の悪い"
+    },
+    {
+      "form": "ventilation",
+      "meaning": "換気(名詞)"
+    },
+    {
+      "form": "be on a ventilator",
+      "meaning": "人工呼吸器をつけている"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "換気",
+      "en": "Open the windows to ventilate the classroom.",
+      "ja": "教室を換気するために窓を開けなさい。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "Paint should be used only in a well-ventilated area.",
+      "ja": "ペンキは風通しのよい場所でだけ使うべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "感染症",
+      "en": "Viruses spread more easily in poorly ventilated spaces.",
+      "ja": "ウイルスは換気の悪い空間でより広がりやすい。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Good ventilation helps prevent mold in the bathroom.",
+      "ja": "よく換気すれば浴室のカビを防ぐのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "医療",
+      "en": "The patient was put on a ventilator after the operation.",
+      "ja": "患者は手術後、人工呼吸器をつけられた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The meeting gave employees a chance to ventilate their complaints.",
+      "ja": "その会議は従業員が不満をはき出す機会になった。"
+    }
+  ],
+  "check_points": [
+    "well-ventilated の意味を言えるか",
+    "ventilator の2つの意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "感染症・住環境の長文で出る。well-/poorly ventilated の形と、名詞 ventilation・ventilator が問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6495
+    }
+  ]
+}

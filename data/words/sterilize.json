@@ -1,0 +1,98 @@
+{
+  "word": "sterilize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsterəlaɪz/",
+  "core_image": {
+    "text": "熱や薬で菌を1つ残らず殺し、何も生まれない状態にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"70\" y=\"90\" width=\"100\" height=\"50\"/><line x1=\"60\" y1=\"90\" x2=\"180\" y2=\"90\"/><path d=\"M95 82 q-6 -8 0 -16 q6 -8 0 -16\"/><path d=\"M120 82 q-6 -8 0 -16 q6 -8 0 -16\"/><path d=\"M145 82 q-6 -8 0 -16 q6 -8 0 -16\"/><circle cx=\"205\" cy=\"118\" r=\"7\"/><line x1=\"198\" y1=\"111\" x2=\"212\" y2=\"125\"/><line x1=\"212\" y1=\"111\" x2=\"198\" y2=\"125\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">熱で殺菌</text><text x=\"205\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">菌ゼロ</text></svg>"
+  },
+  "etymology": "sterile(不毛の・何も生まない → 菌のいない)+ -ize(〜にする)→ 何も生きていない状態にする → ①殺菌する・滅菌する ②不妊にする(動物に不妊手術をする)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make something completely free from bacteria, usually by heating it or using chemicals."
+    },
+    {
+      "pos": "動詞",
+      "text": "to make a person or animal unable to have babies."
+    }
+  ],
+  "cautions": [
+    "「菌を1つも残さない」完全な殺菌。disinfect(感染のもとを取り除く)より徹底している",
+    "形容詞 sterile は「無菌の」と「不毛の(土地・議論)」の両方。a sterile debate=実りのない議論",
+    "②の意味(ペットに不妊手術をする)も長文に出る:have a cat sterilized",
+    "名詞 sterilization(滅菌・不妊手術)。英では sterilise とつづる"
+  ],
+  "patterns": [
+    {
+      "form": "sterilize A",
+      "meaning": "Aを殺菌する"
+    },
+    {
+      "form": "sterilize A by boiling",
+      "meaning": "Aを煮沸して殺菌する"
+    },
+    {
+      "form": "sterilized water / equipment",
+      "meaning": "殺菌済みの水・器具"
+    },
+    {
+      "form": "have A sterilized",
+      "meaning": "A(動物)に不妊手術をさせる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "殺菌",
+      "en": "Surgical instruments must be sterilized before every operation.",
+      "ja": "手術器具は毎回の手術の前に滅菌しなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "煮沸",
+      "en": "You can sterilize baby bottles by boiling them for five minutes.",
+      "ja": "哺乳びんは5分間煮沸すれば殺菌できる。"
+    },
+    {
+      "source": "original",
+      "label": "過去分詞",
+      "en": "Only sterilized water should be used to clean the wound.",
+      "ja": "傷を洗うには殺菌した水だけを使うべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "不妊",
+      "en": "Many owners have their cats sterilized to control the population.",
+      "ja": "数が増えすぎないよう、飼い猫に不妊手術を受けさせる飼い主は多い。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Disinfecting a table is not the same as sterilizing it.",
+      "ja": "テーブルを消毒することは、それを滅菌することと同じではない。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "The laboratory must be kept completely sterile.",
+      "ja": "その実験室は完全に無菌の状態に保たれなければならない。"
+    }
+  ],
+  "check_points": [
+    "sterilize と disinfect のちがいを言えるか",
+    "have A sterilized の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・科学の長文で出る。形容詞 sterile(無菌の/不毛の)の2つの意味とあわせて問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6488
+    }
+  ]
+}

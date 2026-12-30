@@ -1,0 +1,94 @@
+{
+  "word": "fumigate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈfjuːmɪɡeɪt/",
+  "core_image": {
+    "text": "煙やガスで部屋ごといぶし、虫や菌を殺す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"120\" y=\"72\" width=\"90\" height=\"68\"/><polyline points=\"112,74 165,42 218,74\"/><rect x=\"140\" y=\"125\" width=\"12\" height=\"15\"/><path d=\"M146 122 q-8 -8 0 -16 q8 -8 0 -16 q-8 -8 4 -14\"/><path d=\"M160 115 q10 -8 20 0 q10 8 20 -2\"/><ellipse cx=\"190\" cy=\"134\" rx=\"8\" ry=\"4\"/><line x1=\"185\" y1=\"131\" x2=\"183\" y2=\"124\"/><line x1=\"190\" y1=\"130\" x2=\"190\" y2=\"123\"/><line x1=\"195\" y1=\"131\" x2=\"197\" y2=\"124\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"80\" y2=\"92\"/><line x1=\"60\" y1=\"72\" x2=\"44\" y2=\"98\"/></g><text x=\"60\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">煙でいぶす</text></svg>"
+  },
+  "etymology": "ラテン語 fumus(煙)+ agere(動かす・作る)→ 煙を出す → ①(煙・ガスで)いぶして消毒する・害虫駆除する(同じ語根 fume=煙・ガス、perfume=香水)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to use chemicals or smoke to remove insects or disease from a room, building or object."
+    }
+  ],
+  "cautions": [
+    "目的語は「場所・物」:fumigate a house / a ship。虫そのものは目的語にしない(kill the insects)",
+    "煙・ガスで「空間ごと」処理するのがポイント。表面をふく disinfect と区別",
+    "名詞 fumigation(燻蒸・薫蒸)。輸入品の検疫の話によく出る",
+    "同じ語根の fume は「(有害な)煙・ガス」、動詞で「かんかんに怒る(煙を出す)」"
+  ],
+  "patterns": [
+    {
+      "form": "fumigate A",
+      "meaning": "Aを燻蒸(くんじょう)消毒する"
+    },
+    {
+      "form": "fumigate A for B",
+      "meaning": "B(虫など)を駆除するためにAをいぶす"
+    },
+    {
+      "form": "fumigation",
+      "meaning": "燻蒸(名詞)"
+    },
+    {
+      "form": "be fumigated",
+      "meaning": "燻蒸処理される"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "The whole building had to be fumigated because of termites.",
+      "ja": "シロアリのせいで建物全体を燻蒸しなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "for",
+      "en": "They fumigated the house for cockroaches.",
+      "ja": "ゴキブリ駆除のために家をいぶした。"
+    },
+    {
+      "source": "original",
+      "label": "検疫",
+      "en": "Imported wood is fumigated to prevent pests from entering the country.",
+      "ja": "輸入木材は害虫の侵入を防ぐために燻蒸処理される。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Residents must leave their homes during fumigation.",
+      "ja": "燻蒸の間、住民は家から出ていなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "In the past, sickrooms were fumigated by burning herbs.",
+      "ja": "昔は薬草を燃やして病室をいぶして消毒した。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Wiping the shelves disinfects them, but fumigating treats the whole room.",
+      "ja": "棚をふけば棚は消毒されるが、燻蒸は部屋全体を処理する。"
+    }
+  ],
+  "check_points": [
+    "fumigate の語根 fum(煙)から意味を言えるか",
+    "fumigate A for B の型がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "害虫・検疫・歴史の長文で出る。fume(煙)の語根から推測させる問題になりやすい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6491
+    }
+  ]
+}

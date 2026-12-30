@@ -1,0 +1,94 @@
+{
+  "word": "pasteurize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈpæstʃəraɪz/",
+  "core_image": {
+    "text": "味を変えないよう、ほどよい熱で菌を減らす",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"90,140 90,80 100,65 100,50 120,50 120,65 130,80 130,140\"/><line x1=\"90\" y1=\"100\" x2=\"130\" y2=\"100\"/><rect x=\"170\" y=\"50\" width=\"10\" height=\"72\"/><circle cx=\"175\" cy=\"129\" r=\"9\"/><line x1=\"175\" y1=\"120\" x2=\"175\" y2=\"86\"/><line x1=\"182\" y1=\"86\" x2=\"192\" y2=\"86\"/></g><text x=\"110\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ほどよく温める</text></svg>"
+  },
+  "etymology": "フランスの科学者パスツール(Louis Pasteur)の名 + -ize → 彼が考えた低温殺菌をする → ①(牛乳などを)低温殺菌する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to heat a liquid, especially milk, to a temperature that kills harmful bacteria without changing its taste much."
+    }
+  ],
+  "cautions": [
+    "人名からできた動詞。牛乳・ジュースなどの「飲み物」に使う",
+    "sterilize(高温で菌をすべて殺す)とちがい、味や栄養を保つために「ほどよい熱」で有害な菌だけを減らす",
+    "過去分詞の形容詞 pasteurized milk(低温殺菌牛乳)、反対は unpasteurized / raw milk",
+    "英では pasteurise とつづる"
+  ],
+  "patterns": [
+    {
+      "form": "pasteurize A",
+      "meaning": "Aを低温殺菌する"
+    },
+    {
+      "form": "pasteurized milk",
+      "meaning": "低温殺菌牛乳"
+    },
+    {
+      "form": "unpasteurized",
+      "meaning": "殺菌していない"
+    },
+    {
+      "form": "pasteurization",
+      "meaning": "低温殺菌(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "牛乳",
+      "en": "Most milk sold in supermarkets is pasteurized.",
+      "ja": "スーパーで売られている牛乳のほとんどは低温殺菌されている。"
+    },
+    {
+      "source": "original",
+      "label": "仕組み",
+      "en": "Milk is pasteurized by heating it to about 63 degrees for 30 minutes.",
+      "ja": "牛乳は約63度で30分加熱して低温殺菌される。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "Pregnant women are advised to avoid unpasteurized cheese.",
+      "ja": "妊娠中の女性は殺菌されていないチーズを避けるよう勧められている。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Pasteurization greatly reduced deaths caused by milk-borne diseases.",
+      "ja": "低温殺菌によって、牛乳を介する病気による死者が大きく減った。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Pasteurizing keeps the flavor, while sterilizing can change it.",
+      "ja": "低温殺菌は風味を保つが、高温での滅菌は風味を変えることがある。"
+    },
+    {
+      "source": "original",
+      "label": "歴史",
+      "en": "The process was named after Louis Pasteur, who developed it in the 1860s.",
+      "ja": "その方法は、1860年代にそれを開発したルイ・パスツールにちなんで名づけられた。"
+    }
+  ],
+  "check_points": [
+    "pasteurize と sterilize のちがいを言えるか",
+    "unpasteurized の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学史・食品の長文でパスツールの業績とともに出る。sterilize との温度・目的のちがいが内容一致で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6493
+    }
+  ]
+}

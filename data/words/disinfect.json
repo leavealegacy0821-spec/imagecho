@@ -1,0 +1,94 @@
+{
+  "word": "disinfect",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌdɪsɪnˈfekt/",
+  "core_image": {
+    "text": "感染のもとになる菌を表面から取り除く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"95\" y2=\"82\"/><line x1=\"60\" y1=\"72\" x2=\"48\" y2=\"100\"/><rect x=\"95\" y=\"72\" width=\"12\" height=\"20\"/><line x1=\"98\" y1=\"72\" x2=\"98\" y2=\"66\"/><line x1=\"110\" y1=\"78\" x2=\"158\" y2=\"104\" stroke-dasharray=\"5 5\"/><polyline points=\"153.7,97.3 158,104 150,104\"/><line x1=\"150\" y1=\"125\" x2=\"220\" y2=\"125\"/><line x1=\"155\" y1=\"125\" x2=\"155\" y2=\"140\"/><line x1=\"215\" y1=\"125\" x2=\"215\" y2=\"140\"/><circle cx=\"175\" cy=\"117\" r=\"6\"/><circle cx=\"198\" cy=\"117\" r=\"6\"/></g><text x=\"133\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">シュッ</text><text x=\"185\" y=\"156\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">菌を取り除く</text></svg>"
+  },
+  "etymology": "dis(反対・取り除く)+ infect(感染させる)→ 感染させるものを取り除く → ①(薬品で)消毒する(名詞 disinfectant=消毒剤)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to clean something using chemicals that kill bacteria and other germs that cause disease."
+    }
+  ],
+  "cautions": [
+    "目的語は「物・場所・傷」:disinfect a table / a wound。病原体そのものは目的語にしない",
+    "すべての菌を殺す sterilize ほど徹底しない、日常の「消毒」",
+    "名詞 disinfectant(消毒剤)、disinfection(消毒)が長文で多い",
+    "infect(感染させる)の反対の形だと見ぬけると意味がすぐわかる"
+  ],
+  "patterns": [
+    {
+      "form": "disinfect A",
+      "meaning": "Aを消毒する"
+    },
+    {
+      "form": "disinfect A with B",
+      "meaning": "AをBで消毒する"
+    },
+    {
+      "form": "a disinfectant",
+      "meaning": "消毒剤"
+    },
+    {
+      "form": "hand disinfectant",
+      "meaning": "手指消毒液"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "物",
+      "en": "Staff disinfect the tables after every customer leaves.",
+      "ja": "店員は客が帰るたびにテーブルを消毒する。"
+    },
+    {
+      "source": "original",
+      "label": "傷",
+      "en": "The nurse disinfected the cut before putting on a bandage.",
+      "ja": "看護師はばんそうこうを貼る前に切り傷を消毒した。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "Doorknobs should be disinfected with alcohol regularly.",
+      "ja": "ドアノブは定期的にアルコールで消毒すべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "A bottle of hand disinfectant was placed at the entrance.",
+      "ja": "入り口に手指消毒液が1本置かれていた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Disinfecting kills most germs, but sterilizing kills all of them.",
+      "ja": "消毒はほとんどの菌を殺すが、滅菌はすべての菌を殺す。"
+    },
+    {
+      "source": "original",
+      "label": "感染症",
+      "en": "Schools were disinfected to stop the virus from spreading.",
+      "ja": "ウイルスの広がりを防ぐために学校が消毒された。"
+    }
+  ],
+  "check_points": [
+    "dis + infect から意味を説明できるか",
+    "disinfectant の意味を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "感染症の長文で出る。名詞 disinfectant、sterilize との程度のちがいが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6489
+    }
+  ]
+}
