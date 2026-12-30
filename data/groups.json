@@ -57,7 +57,7 @@
     },
     {
       "title": "使い分け:言う・話す",
-      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける ／ blurt=考えるより先に言葉がぽろっと飛び出す(blurt out) ／ reiterate=大事な点を念押しでもう一度くり返し言う ／ drawl=母音をだらりと長く引きのばして話す ／ broach=言いにくい話題に穴をあけるようにそっと切り出す",
+      "note": "say=言葉の中身 ／ tell=相手に伝える ／ speak=声を出して話す(言語・演説) ／ talk=相手とやりとり ／ mention=ちょっと触れる ／ remark=感想をひとこと述べる ／ utter=声に出す ／ stutter=言葉の頭の音をくり返してつっかえる ／ babble=意味のよくわからないことをぺちゃくちゃしゃべり続ける ／ blurt=考えるより先に言葉がぽろっと飛び出す(blurt out) ／ reiterate=大事な点を念押しでもう一度くり返し言う ／ drawl=母音をだらりと長く引きのばして話す ／ broach=言いにくい話題に穴をあけるようにそっと切り出す ／ harp=harp on で同じ話題を何度も持ち出してくどくど言う(聞く側がうんざり) ／ belabor=わかりきった1つの点を必要以上に長々と論じる(belabor the point) ／ rehash=古い中身を形だけ変えて出し直す・済んだ話をむし返す ／ slur=酔い・疲れで音どうしが溶けてろれつが回らない(名詞=中傷)",
       "words": [
         "say",
         "tell",
@@ -71,7 +71,11 @@
         "blurt",
         "reiterate",
         "drawl",
-        "broach"
+        "broach",
+        "harp",
+        "belabor",
+        "rehash",
+        "slur"
       ]
     },
     {
@@ -1317,7 +1321,7 @@
     },
     {
       "title": "使い分け:反対する・争う",
-      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね ／ counter=向かってきたものに逆向きにはね返す(反論・対抗) ／ demur=すぐ従わず、ちょっと待ったと渋る(弱い反対・without demur) ／ grouse=口をとがらせてぶつぶつ不平をこぼす(grouse about A) ／ carp=小さな欠点をつまんであれこれけちをつける(carp at A) ／ controversy=1つの問題で世間の意見が二つに割れる論争",
+      "note": "oppose=向かい合って反対する ／ object=異議を唱える(object to) ／ dispute=言い争う・異を唱える ／ contradict=言うことが食い違う ／ compete=競い合う ／ contend=争う ／ clash=ぶつかり合う ／ conflict=対立する ／ collide=物どうしが激突する・(意見が)ぶつかる ／ grumble=小声でぶつぶつ不平を言いつづける ／ protest=人前で声や行動に出して抗議する ／ rebel=従わされていた力に逆らう(rebel against) ／ revolt=大勢が立ち上がってひっくり返す・むかつかせる ／ dissent=多数派・公式の考えから離れて異議を唱える(assent の反対) ／ rant=怒りにまかせて大声で長々とわめき散らす(rant and rave) ／ gripe=(口語)不満をしつこくぐちぐちこぼす・不満のたね ／ counter=向かってきたものに逆向きにはね返す(反論・対抗) ／ demur=すぐ従わず、ちょっと待ったと渋る(弱い反対・without demur) ／ grouse=口をとがらせてぶつぶつ不平をこぼす(grouse about A) ／ carp=小さな欠点をつまんであれこれけちをつける(carp at A) ／ controversy=1つの問題で世間の意見が二つに割れる論争 ／ remonstrate=面と向かって筋道立てて抗議する(remonstrate with A) ／ expostulate=考え直すよう感情をこめて熱心にいさめる(expostulate with A) ／ nitpick=どうでもいい細かい点をいちいちつまんであら探し",
       "words": [
         "oppose",
         "object",
@@ -1341,7 +1345,10 @@
         "demur",
         "grouse",
         "carp",
-        "controversy"
+        "controversy",
+        "remonstrate",
+        "expostulate",
+        "nitpick"
       ]
     },
     {
@@ -5283,7 +5290,7 @@
     },
     {
       "title": "使い分け:しゃべる・泣く",
-      "note": "talk=話す(広い) ／ chat=気軽に楽しくおしゃべり ／ chatter=ぺちゃくちゃ止まらずしゃべる ／ gossip=他人のことをひそひそうわさ ／ cry=声をあげて泣く・叫ぶ ／ weep=声をおさえて静かに涙を流す(wept) ／ sob=息をつまらせてひっくひっくと泣く ／ wail=高く長い声で泣き叫ぶ(サイレン・風にも) ／ whimper=くうんと弱々しく鼻を鳴らして泣く(子犬・おびえた子) ／ bawl=口を大きく開けてわあわあ大声で泣きわめく(bawl A out=どなりつける) ／ prattle=中身のないことを子どものようにぺちゃくちゃ ／ blubber=顔をぐしゃぐしゃにみっともなくおいおい泣く(名詞=クジラの脂肪) ／ snivel=鼻をぐすぐすすすってめそめそ泣き言(けなす語) ／ jabber=聞き手にわからない早口でぺちゃくちゃまくしたてる",
+      "note": "talk=話す(広い) ／ chat=気軽に楽しくおしゃべり ／ chatter=ぺちゃくちゃ止まらずしゃべる ／ gossip=他人のことをひそひそうわさ ／ cry=声をあげて泣く・叫ぶ ／ weep=声をおさえて静かに涙を流す(wept) ／ sob=息をつまらせてひっくひっくと泣く ／ wail=高く長い声で泣き叫ぶ(サイレン・風にも) ／ whimper=くうんと弱々しく鼻を鳴らして泣く(子犬・おびえた子) ／ bawl=口を大きく開けてわあわあ大声で泣きわめく(bawl A out=どなりつける) ／ prattle=中身のないことを子どものようにぺちゃくちゃ ／ blubber=顔をぐしゃぐしゃにみっともなくおいおい泣く(名詞=クジラの脂肪) ／ snivel=鼻をぐすぐすすすってめそめそ泣き言(けなす語) ／ jabber=聞き手にわからない早口でぺちゃくちゃまくしたてる ／ blather=中身のないことを大人が長々としゃべる(けなす語) ／ natter=気楽にとりとめなく長話(英・親しみのある語) ／ waffle=要点がぼやけて行ったり来たり(英=要領を得ない話、米=決めかねて迷う)",
       "words": [
         "talk",
         "chat",
@@ -5298,7 +5305,10 @@
         "prattle",
         "blubber",
         "snivel",
-        "jabber"
+        "jabber",
+        "blather",
+        "natter",
+        "waffle"
       ]
     },
     {

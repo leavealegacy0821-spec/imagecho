@@ -1,0 +1,98 @@
+{
+  "word": "natter",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈnætər/",
+  "core_image": {
+    "text": "気楽に、とりとめもなく長話をする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><ellipse cx=\"105\" cy=\"40\" rx=\"14\" ry=\"9\"/><ellipse cx=\"135\" cy=\"58\" rx=\"14\" ry=\"9\"/><ellipse cx=\"105\" cy=\"76\" rx=\"14\" ry=\"9\"/><ellipse cx=\"135\" cy=\"94\" rx=\"14\" ry=\"9\"/></g><text x=\"120\" y=\"18\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぺちゃくちゃ</text></svg>"
+  },
+  "etymology": "ぺちゃくちゃという音をまねた語(主にイギリス英語)→ 気楽な声のやりとりが長く続く → ①natter (away/on) about A:A のことをとりとめなく長話する ②(名詞)have a natter:おしゃべりする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to talk for a long time in a friendly way about unimportant things (mainly British)."
+    },
+    {
+      "pos": "名詞",
+      "text": "a long friendly chat about unimportant things."
+    }
+  ],
+  "cautions": [
+    "主にイギリス英語の口語。have a natter (with A)=(A と)おしゃべりする",
+    "chat(気軽に楽しくおしゃべり・短くてもよい)より「長く、とりとめなく」",
+    "gossip(他人のうわさ話)とちがい、話題は何でもよい。blather のような強いけなしはない(親しみのある語)"
+  ],
+  "patterns": [
+    {
+      "form": "natter (away) about A",
+      "meaning": "A のことをとりとめなく長話する"
+    },
+    {
+      "form": "natter with A",
+      "meaning": "A とおしゃべりする"
+    },
+    {
+      "form": "have a natter",
+      "meaning": "おしゃべりする"
+    },
+    {
+      "form": "natter on",
+      "meaning": "しゃべり続ける"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "away",
+      "en": "My grandmother and her friends nattered away all afternoon.",
+      "ja": "祖母と友だちは午後じゅうずっとおしゃべりしていた。"
+    },
+    {
+      "source": "original",
+      "label": "about",
+      "en": "We nattered about nothing in particular over tea.",
+      "ja": "お茶を飲みながら、特に何ということもない話をした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Come round for a cup of tea and a natter.",
+      "ja": "お茶でも飲みながらおしゃべりしに来てよ。"
+    },
+    {
+      "source": "original",
+      "label": "with",
+      "en": "She stopped to natter with a neighbor at the gate.",
+      "ja": "彼女は門のところで立ち止まり、近所の人と長話をした。"
+    },
+    {
+      "source": "original",
+      "label": "進行形",
+      "en": "They were still nattering on the phone at midnight.",
+      "ja": "彼らは真夜中になってもまだ電話でおしゃべりしていた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "We weren't gossiping, just nattering about the weather and the garden.",
+      "ja": "うわさ話をしていたのではなく、天気や庭のことをのんびり話していただけだ。"
+    }
+  ],
+  "check_points": [
+    "natter が「気楽な長話」でけなす語ではないとわかるか",
+    "have a natter の型がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "イギリスが舞台の物語・エッセーに出る。chat への言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6536
+    }
+  ]
+}

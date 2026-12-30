@@ -1,0 +1,103 @@
+{
+  "word": "rehash",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/riːˈhæʃ/",
+  "core_image": {
+    "text": "古い中身を刻み直して、新しそうにまた出す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"50\" width=\"80\" height=\"60\"/><circle cx=\"38\" cy=\"80\" r=\"10\"/><polygon points=\"62,92 82,92 72,70\"/><line x1=\"102\" y1=\"80\" x2=\"134\" y2=\"80\"/><line x1=\"102\" y1=\"80\" x2=\"136\" y2=\"80\"/><polyline points=\"129,76.2 136,80 129,83.8\"/><rect x=\"143\" y=\"50\" width=\"80\" height=\"60\"/><polygon points=\"160,92 180,92 170,70\"/><circle cx=\"200\" cy=\"80\" r=\"10\"/></g><text x=\"120\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">中身は同じ</text><text x=\"120\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">焼き直し</text></svg>"
+  },
+  "etymology": "re-(再び)+ hash(肉などを細かく刻んで料理する → ハッシュドビーフの hash)→ 残り物を刻み直してまた出す → ①古い考え・話を形だけ変えて出し直す(焼き直す) ②済んだ話をむし返す ③(名詞)焼き直し",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to present old ideas or material again in a slightly different form, without real improvement."
+    },
+    {
+      "pos": "動詞",
+      "text": "to discuss something again that has already been discussed."
+    },
+    {
+      "pos": "名詞",
+      "text": "something made from old ideas or material with little change."
+    }
+  ],
+  "cautions": [
+    "「作り直す」ではなく「新しさのない焼き直し」というけなす響き",
+    "名詞は a rehash of A(A の焼き直し)",
+    "動詞はアクセントが後ろ(re-HASH)、名詞は前(RE-hash)になることが多い",
+    "recapitulate/recap(要点をまとめ直す・中立)とちがい、rehash は「中身が古いまま」を責める語"
+  ],
+  "patterns": [
+    {
+      "form": "rehash old ideas",
+      "meaning": "古い考えを焼き直す"
+    },
+    {
+      "form": "a rehash of A",
+      "meaning": "A の焼き直し"
+    },
+    {
+      "form": "rehash the argument",
+      "meaning": "済んだ議論をむし返す"
+    },
+    {
+      "form": "There is no point in rehashing A",
+      "meaning": "A をむし返してもむだだ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "焼き直し",
+      "en": "The new textbook merely rehashes the old one.",
+      "ja": "その新しい教科書は古いものの焼き直しにすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "むし返す",
+      "en": "Let's not rehash last week's argument.",
+      "ja": "先週の言い争いをむし返すのはやめよう。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The movie is just a rehash of a famous 1980s film.",
+      "ja": "その映画は1980年代の有名な映画の焼き直しにすぎない。"
+    },
+    {
+      "source": "original",
+      "label": "no point",
+      "en": "There is no point in rehashing what happened years ago.",
+      "ja": "何年も前に起きたことをむし返してもしかたがない。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Most of the speech was rehashed from earlier ones.",
+      "ja": "演説の大部分は以前の演説の焼き直しだった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A good review does not just rehash the plot; it evaluates the book.",
+      "ja": "よい書評はあらすじを焼き直すだけでなく、本を評価する。"
+    }
+  ],
+  "check_points": [
+    "rehash の「焼き直し・むし返し」というけなす響きがわかるか",
+    "a rehash of A の型が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論・書評の英文に出る。merely rehash / a rehash of の形で「新しさがない」という筆者の評価を読み取らせる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6530
+    }
+  ]
+}

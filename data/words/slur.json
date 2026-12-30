@@ -1,0 +1,107 @@
+{
+  "word": "slur",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/slɜːr/",
+  "core_image": {
+    "text": "音と音がくっついて、輪郭がぼやけてにじむ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><path d=\"M66 50 q8 -10 16 0 q8 10 16 0 q8 -12 18 2 q10 14 22 -2 q12 -14 26 4 q14 16 30 -4\"/><ellipse cx=\"200\" cy=\"96\" rx=\"22\" ry=\"10\"/><line x1=\"182\" y1=\"90\" x2=\"218\" y2=\"102\"/></g><text x=\"150\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もごもご</text><text x=\"200\" y=\"126\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">悪口</text></svg>"
+  },
+  "etymology": "音どうしをなすりつけるようにつなげる → くっきりしない → ①(酔って・疲れて)ろれつの回らない話し方をする ②(名詞)人の名誉をよごす悪口・中傷(a racial slur)③音楽のスラー(音をつなげて演奏)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to speak words in an unclear way so that the sounds run into each other, often because you are drunk or tired."
+    },
+    {
+      "pos": "名詞",
+      "text": "a remark that unfairly criticizes or insults someone."
+    },
+    {
+      "pos": "名詞",
+      "text": "(music) a curved line showing that notes are played smoothly together."
+    }
+  ],
+  "cautions": [
+    "活用は slurred / slurring(r を重ねる)。slurp(ずるずるすする)と混同しない",
+    "名詞 slur は「中傷・差別的な悪口」:a slur on A(A への中傷)、a racial slur(人種差別の言葉)",
+    "stutter(頭の音をつっかえてくり返す)、drawl(母音をだらりと伸ばす)とちがい、slur は「音どうしが溶けて区別がつかない」",
+    "形容詞は slurred speech(ろれつの回らない話し方)"
+  ],
+  "patterns": [
+    {
+      "form": "slur one's words",
+      "meaning": "ろれつが回らずに話す"
+    },
+    {
+      "form": "slurred speech",
+      "meaning": "ろれつの回らない話し方"
+    },
+    {
+      "form": "a slur on A",
+      "meaning": "A への中傷・名誉を傷つける言葉"
+    },
+    {
+      "form": "a racial slur",
+      "meaning": "人種差別的な悪口"
+    },
+    {
+      "form": "cast a slur on A",
+      "meaning": "A の名を汚す"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "過去",
+      "en": "He was slurring his words after the long night shift.",
+      "ja": "長い夜勤のあとで、彼はろれつが回らなくなっていた。"
+    },
+    {
+      "source": "original",
+      "label": "slurred",
+      "en": "Slurred speech can be a sign of a stroke.",
+      "ja": "ろれつが回らないのは脳卒中の兆候であることがある。"
+    },
+    {
+      "source": "original",
+      "label": "a slur on",
+      "en": "The article was a slur on her reputation.",
+      "ja": "その記事は彼女の評判を傷つける中傷だった。"
+    },
+    {
+      "source": "original",
+      "label": "racial",
+      "en": "The player was banned for using a racial slur.",
+      "ja": "その選手は人種差別的な言葉を使ったため出場停止になった。"
+    },
+    {
+      "source": "original",
+      "label": "cast",
+      "en": "I did not mean to cast a slur on your family.",
+      "ja": "あなたの家族の名を汚すつもりはなかった。"
+    },
+    {
+      "source": "original",
+      "label": "音楽",
+      "en": "Play these four notes under one slur.",
+      "ja": "この4つの音は1つのスラーでつなげて弾きなさい。"
+    }
+  ],
+  "check_points": [
+    "slur one's words / slurred speech の意味がわかるか",
+    "名詞 slur の「中傷」の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "物語文の slurred(酔って・病気で)と、論説・ニュースの a racial slur(差別的な言葉)の両方が出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6531
+    }
+  ]
+}

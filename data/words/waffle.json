@@ -1,0 +1,103 @@
+{
+  "word": "waffle",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈwɑːfl/",
+  "core_image": {
+    "text": "言うことが行ったり来たりして、はっきり決まらない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><polyline points=\"70,40 130,52 80,64 140,76 90,88 150,100\"/><line x1=\"150\" y1=\"100\" x2=\"200\" y2=\"110\"/><polyline points=\"193.9,104.9 200,110 192.4,112.4\"/><line x1=\"200\" y1=\"96\" x2=\"200\" y2=\"124\"/></g><text x=\"180\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あいまい</text><text x=\"105\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結論なし</text></svg>"
+  },
+  "etymology": "食べ物のワッフル(オランダ語 wafel)とは別の語 → 口先だけがあちこち動いて中身が定まらない → ①(英)waffle (on):中身のないことを長々と言う ②(米)waffle (on/over A):A について態度を決めかねて迷う ③(名詞)むだ口・ワッフル",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(British) to talk or write a lot without saying anything clear or important."
+    },
+    {
+      "pos": "動詞",
+      "text": "(American) to be unable to make a decision or to keep changing your opinion."
+    },
+    {
+      "pos": "名詞",
+      "text": "talk or writing that is long but has little meaning; also a crisp cake with a pattern of squares."
+    }
+  ],
+  "cautions": [
+    "英と米で中心がちがう:英=中身のないことを長々と言う、米=どっちつかずに迷う(waffle on/over A)",
+    "どちらも「はっきりしない」がつなぐ核。hesitate(ためらって止まる)と違い、waffle は意見がふらふら変わる",
+    "blather(くだらないことをしゃべる)に対し、waffle は「要点・結論がぼやける」ことを責める",
+    "名詞の a waffle は食べ物のワッフル。数えない waffle は「むだ口」"
+  ],
+  "patterns": [
+    {
+      "form": "waffle on (about A)",
+      "meaning": "(英)(A のことを)だらだら要領を得ずに話す"
+    },
+    {
+      "form": "waffle on/over A",
+      "meaning": "(米)A について決めかねて迷う"
+    },
+    {
+      "form": "a lot of waffle",
+      "meaning": "中身のない言葉ばかり"
+    },
+    {
+      "form": "waffle between A and B",
+      "meaning": "A と B のあいだで迷う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "英",
+      "en": "Don't waffle; just answer the question.",
+      "ja": "要領を得ないことを言わないで、質問に答えなさい。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "He waffled on about his plans without saying anything concrete.",
+      "ja": "彼は計画についてだらだら話したが、具体的なことは何も言わなかった。"
+    },
+    {
+      "source": "original",
+      "label": "米",
+      "en": "The senator has been waffling on the tax issue for months.",
+      "ja": "その上院議員は税金の問題で何か月も態度を決めかねている。"
+    },
+    {
+      "source": "original",
+      "label": "between",
+      "en": "She waffled between the two universities until the last day.",
+      "ja": "彼女は最後の日まで2つの大学のあいだで迷った。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Cut the waffle in your essay and state your main point.",
+      "ja": "作文のむだな部分を削って、主張をはっきり書きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "食べ物",
+      "en": "We had waffles with honey for breakfast.",
+      "ja": "朝食にはちみつをかけたワッフルを食べた。"
+    }
+  ],
+  "check_points": [
+    "waffle の英・米の意味のちがいがわかるか",
+    "「はっきりしない」という共通の核がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "英文エッセーの指導(cut the waffle)や、米国の政治記事(waffle on an issue)に出る。食べ物の意味との区別も問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6537
+    }
+  ]
+}
