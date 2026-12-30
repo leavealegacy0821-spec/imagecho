@@ -1,0 +1,102 @@
+{
+  "word": "bleat",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/bliːt/",
+  "core_image": {
+    "text": "羊が細くふるえる声で、メェーと弱々しく鳴く",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"130\" cy=\"100\" rx=\"32\" ry=\"18\"/><circle cx=\"90\" cy=\"86\" r=\"9\"/><line x1=\"110\" y1=\"114\" x2=\"108\" y2=\"140\"/><line x1=\"122\" y1=\"117\" x2=\"122\" y2=\"140\"/><line x1=\"140\" y1=\"117\" x2=\"140\" y2=\"140\"/><line x1=\"152\" y1=\"114\" x2=\"154\" y2=\"140\"/><path d=\"M74 82 q-6 4 0 8\"/><path d=\"M66 78 q-10 8 0 16\"/><path d=\"M58 74 q-14 12 0 24\"/></g><text x=\"40\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">メェー</text><text x=\"195\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">弱々しく</text></svg>"
+  },
+  "etymology": "古英語 blǣtan(羊・ヤギの声をまねた語)→ 細くふるえる、たよりない鳴き声 → ①(羊・ヤギが)メェーと鳴く ②(人が)泣き言を言う・弱々しく不平を言う",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of a sheep or goat) to make its typical weak, shaky cry."
+    },
+    {
+      "pos": "動詞",
+      "text": "(of a person) to speak or complain in a weak, annoying voice."
+    },
+    {
+      "pos": "名詞",
+      "text": "the cry of a sheep or goat."
+    }
+  ],
+  "cautions": [
+    "羊・ヤギ専用の「鳴く」。cry や sing では言わない(犬 bark、猫 meow/purr と同じく動物ごとに決まっている)",
+    "人に使うと「めそめそ不平を言う」悪い意味:bleat about 〜(〜のことで泣き言を言う)",
+    "bray(ロバの耳ざわりな大声)とちがい、bleat は「細くて弱い」声"
+  ],
+  "patterns": [
+    {
+      "form": "sheep bleat",
+      "meaning": "羊がメェーと鳴く"
+    },
+    {
+      "form": "bleat about 〜",
+      "meaning": "〜について泣き言を言う"
+    },
+    {
+      "form": "the bleat of a goat",
+      "meaning": "ヤギの鳴き声"
+    },
+    {
+      "form": "bleat that 〜",
+      "meaning": "〜だとめそめそ言う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "羊",
+      "en": "Sheep were bleating in the field behind the farmhouse.",
+      "ja": "農家の裏の野原で羊がメェーと鳴いていた。"
+    },
+    {
+      "source": "original",
+      "label": "子ヤギ",
+      "en": "A lost kid bleated for its mother.",
+      "ja": "迷子の子ヤギが母親を呼んで鳴いた。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "He is always bleating about his low salary.",
+      "ja": "彼はいつも給料が安いと泣き言を言っている。"
+    },
+    {
+      "source": "original",
+      "label": "that節",
+      "en": "The manager bleated that nobody had warned him.",
+      "ja": "部長は誰も警告してくれなかったとぼやいた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We could hear the faint bleat of a lamb in the fog.",
+      "ja": "霧の中から子羊のかすかな鳴き声が聞こえた。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "Stop bleating and do something about it.",
+      "ja": "めそめそ言っていないで、なんとかしなさい。"
+    }
+  ],
+  "check_points": [
+    "bleat が「羊・ヤギの鳴き声」だとわかるか",
+    "人に使った bleat about の悪い響きがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "田園・動物が出る物語文に出る。人に使った「泣き言を言う」の比喩が言いかえで問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6518
+    }
+  ]
+}
