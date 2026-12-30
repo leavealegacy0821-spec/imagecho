@@ -1,0 +1,95 @@
+{
+  "word": "notwithstanding",
+  "pos": [
+    "前置詞",
+    "副詞"
+  ],
+  "ipa": "/ˌnɑːtwɪðˈstændɪŋ/",
+  "core_image": {
+    "text": "立ちはだかっても、止まらない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"78\" x2=\"100\" y2=\"66\"/><line x1=\"120\" y1=\"78\" x2=\"140\" y2=\"66\"/><path d=\"M25,120 C70,120 80,22 120,22 C160,22 170,120 205,120\"/><polyline points=\"195,115 205,120 196,126\"/></g><text x=\"42\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">妨げ</text><text x=\"205\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">進む</text></svg>"
+  },
+  "etymology": "not(〜ない)+ withstanding(立ちはだかる・逆らう ← withstand)→ 立ちはだかるものがあっても妨げにならない → ①(前置詞)〜にもかかわらず ②(副詞)それでもなお",
+  "en_definitions": [
+    {
+      "pos": "前置詞",
+      "text": "in spite of."
+    },
+    {
+      "pos": "副詞",
+      "text": "nevertheless; in spite of this."
+    }
+  ],
+  "cautions": [
+    "かたい書き言葉で、despite / in spite of と同じ。法律文・論説で出る",
+    "名詞の後ろに置けるのが特徴:these difficulties notwithstanding(これらの困難にもかかわらず)",
+    "副詞として文末で「それでもなお」(= nevertheless)にもなる",
+    "後ろに S + V は来ない(接続詞ではない)。S + V なら although"
+  ],
+  "patterns": [
+    {
+      "form": "notwithstanding + 名詞",
+      "meaning": "〜にもかかわらず"
+    },
+    {
+      "form": "名詞 + notwithstanding",
+      "meaning": "〜にもかかわらず(後置)"
+    },
+    {
+      "form": "文末 notwithstanding",
+      "meaning": "それでもなお"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "前置詞",
+      "en": "Notwithstanding the rain, the festival was a great success.",
+      "ja": "雨にもかかわらず、祭りは大成功だった。"
+    },
+    {
+      "source": "original",
+      "label": "後置",
+      "en": "These problems notwithstanding, the project made good progress.",
+      "ja": "これらの問題にもかかわらず、計画は順調に進んだ。"
+    },
+    {
+      "source": "original",
+      "label": "法律",
+      "en": "Notwithstanding any other rule, members must pay the fee.",
+      "ja": "他のいかなる規則にもかかわらず、会員は会費を払わねばならない。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The price was high; many people bought it notwithstanding.",
+      "ja": "値段は高かった。それでも多くの人が買った。"
+    },
+    {
+      "source": "original",
+      "label": "意見",
+      "en": "Notwithstanding his age, he still runs every morning.",
+      "ja": "年齢にもかかわらず、彼は今でも毎朝走っている。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Notwithstanding (= Despite) the criticism, she kept her decision.",
+      "ja": "批判にもかかわらず、彼女は決定を変えなかった。"
+    }
+  ],
+  "check_points": [
+    "notwithstanding = despite がわかるか",
+    "名詞の後ろに置く形(these problems notwithstanding)を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・和訳でかたい「〜にもかかわらず」。despite との言いかえ、名詞の後に置く形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6572
+    }
+  ]
+}

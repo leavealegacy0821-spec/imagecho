@@ -1,0 +1,104 @@
+{
+  "word": "parallel",
+  "pos": [
+    "形容詞",
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈpærəlel/",
+  "core_image": {
+    "text": "並んで、同じ向きに進む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"60\" x2=\"210\" y2=\"60\"/><polyline points=\"203,56.2 210,60 203,63.8\"/><line x1=\"30\" y1=\"100\" x2=\"210\" y2=\"100\"/><polyline points=\"203,96.2 210,100 203,103.8\"/><line x1=\"60\" y1=\"66\" x2=\"60\" y2=\"94\" stroke-dasharray=\"3 3\"/><line x1=\"180\" y1=\"66\" x2=\"180\" y2=\"94\" stroke-dasharray=\"3 3\"/></g><text x=\"120\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">並んで同じ向き</text><text x=\"120\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">交わらない</text></svg>"
+  },
+  "etymology": "para-(そばに)+ allēl-(互いに)(ギリシャ語)→ 互いにそばに並んで同じ向きに進む → ①平行の ②(同時に)並行した ③(名詞)似た点・匹敵するもの ④(動詞)〜に匹敵する・〜と並行する",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of lines) side by side and always the same distance apart; similar and happening at the same time."
+    },
+    {
+      "pos": "名詞",
+      "text": "a person or thing that is similar to another; a similarity."
+    },
+    {
+      "pos": "動詞",
+      "text": "to be similar to something; to happen at the same time as something."
+    }
+  ],
+  "cautions": [
+    "「平行の」だけでなく、名詞で「似た点・匹敵するもの」が長文で多い:draw a parallel between A and B(A と B の類似を指摘する)",
+    "without parallel=比べるものがない・前例のない(= unparalleled)",
+    "動詞は他動詞:parallel A(A と並行する・A に匹敵する)。× parallel with A(動詞のとき)",
+    "つづりに注意:l が2つ続いて最後は1つ(parallel)"
+  ],
+  "patterns": [
+    {
+      "form": "be parallel to [with] A",
+      "meaning": "A と平行だ"
+    },
+    {
+      "form": "draw a parallel between A and B",
+      "meaning": "A と B の類似点を指摘する"
+    },
+    {
+      "form": "without parallel",
+      "meaning": "前例のない"
+    },
+    {
+      "form": "in parallel (with A)",
+      "meaning": "(A と)並行して"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "平行",
+      "en": "The road runs parallel to the river.",
+      "ja": "その道路は川と平行に走っている。"
+    },
+    {
+      "source": "original",
+      "label": "類似",
+      "en": "The writer draws a parallel between the two wars.",
+      "ja": "筆者はその2つの戦争の類似点を指摘している。"
+    },
+    {
+      "source": "original",
+      "label": "前例",
+      "en": "The disaster was without parallel in the country's history.",
+      "ja": "その災害はその国の歴史上前例のないものだった。"
+    },
+    {
+      "source": "original",
+      "label": "並行",
+      "en": "The two teams worked in parallel on the problem.",
+      "ja": "2つのチームがその問題に並行して取り組んだ。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "His career closely parallels that of his father.",
+      "ja": "彼の経歴は父親のそれとよく似ている。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "There were parallel developments in Europe and Asia.",
+      "ja": "ヨーロッパとアジアで同じような発展が並行して起きた。"
+    }
+  ],
+  "check_points": [
+    "draw a parallel between A and B の意味がわかるか",
+    "without parallel=「前例のない」がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で名詞「類似点」(draw a parallel)や without parallel。「平行」だけで覚えると誤訳する。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6577
+    }
+  ]
+}

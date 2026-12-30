@@ -1,0 +1,93 @@
+{
+  "word": "whereby",
+  "pos": [
+    "副詞"
+  ],
+  "ipa": "/weərˈbaɪ/",
+  "core_image": {
+    "text": "それによって〜する、仕組み",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"40\" width=\"120\" height=\"80\" rx=\"6\"/><circle cx=\"70\" cy=\"80\" r=\"18\"/><circle cx=\"112\" cy=\"80\" r=\"14\"/><line x1=\"88\" y1=\"80\" x2=\"98\" y2=\"80\"/><line x1=\"156\" y1=\"80\" x2=\"214\" y2=\"80\"/><polyline points=\"207,76.2 214,80 207,83.8\"/></g><text x=\"90\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">仕組み</text><text x=\"188\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜する</text></svg>"
+  },
+  "etymology": "where(関係詞:その〜)+ by(〜によって)→ それによって〜するところの → ①(a system whereby SV で)それによって S が V する(仕組み・方法)",
+  "en_definitions": [
+    {
+      "pos": "副詞",
+      "text": "by which; through which (used to introduce a clause describing a system or method)."
+    }
+  ],
+  "cautions": [
+    "関係副詞として名詞の後ろにつき、「それによって〜する(仕組み・制度・取り決め)」と説明する。= by which",
+    "前の名詞は system, arrangement, process, method, agreement など「仕組み・方法」が多い",
+    "thereby(前の行いによって・副詞)と取りちがえやすい。whereby の後ろは S + V の文が続く"
+  ],
+  "patterns": [
+    {
+      "form": "a system whereby SV",
+      "meaning": "S が V する仕組み"
+    },
+    {
+      "form": "an arrangement whereby SV",
+      "meaning": "S が V するという取り決め"
+    },
+    {
+      "form": "a process whereby SV",
+      "meaning": "S が V する過程"
+    },
+    {
+      "form": "= by which SV",
+      "meaning": "(言いかえ)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "仕組み",
+      "en": "They introduced a system whereby workers can choose their hours.",
+      "ja": "彼らは労働者が勤務時間を選べる制度を導入した。"
+    },
+    {
+      "source": "original",
+      "label": "取り決め",
+      "en": "We made an arrangement whereby I cook and he cleans.",
+      "ja": "私が料理をして彼が掃除をするという取り決めをした。"
+    },
+    {
+      "source": "original",
+      "label": "過程",
+      "en": "Photosynthesis is the process whereby plants make food from light.",
+      "ja": "光合成とは植物が光から養分を作る過程である。"
+    },
+    {
+      "source": "original",
+      "label": "合意",
+      "en": "The two countries signed an agreement whereby trade would be free.",
+      "ja": "両国は貿易を自由化する協定に署名した。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "This is the method whereby (= by which) the data were collected.",
+      "ja": "これがデータを集めた方法である。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The school has a rule whereby phones must be turned off in class.",
+      "ja": "その学校には授業中は携帯電話の電源を切らねばならないという規則がある。"
+    }
+  ],
+  "check_points": [
+    "whereby = by which と言いかえられるか",
+    "a system whereby SV を「S が V する仕組み」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・和訳で「〜する仕組み・制度」。by which との言いかえ、thereby との区別が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6570
+    }
+  ]
+}

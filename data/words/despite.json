@@ -1,0 +1,94 @@
+{
+  "word": "despite",
+  "pos": [
+    "前置詞"
+  ],
+  "ipa": "/dɪˈspaɪt/",
+  "core_image": {
+    "text": "逆風を受けながら、進む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"90\" cy=\"52\" r=\"10\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"106\"/><line x1=\"90\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"90\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"90\" y1=\"78\" x2=\"108\" y2=\"92\"/><line x1=\"90\" y1=\"78\" x2=\"112\" y2=\"74\"/><line x1=\"220\" y1=\"50\" x2=\"130\" y2=\"50\"/><polyline points=\"137,53.8 130,50 137,46.2\"/><line x1=\"220\" y1=\"80\" x2=\"130\" y2=\"80\"/><polyline points=\"137,83.8 130,80 137,76.2\"/><line x1=\"220\" y1=\"110\" x2=\"130\" y2=\"110\"/><polyline points=\"137,113.8 130,110 137,106.2\"/><line x1=\"20\" y1=\"125\" x2=\"66\" y2=\"125\"/><polyline points=\"59,121.2 66,125 59,128.8\"/></g><text x=\"175\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">向かい風</text><text x=\"42\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">進む</text></svg>"
+  },
+  "etymology": "de-(下へ)+ spite(見る ← ラテン語 despectus「見下すこと」)→ 見下して気にとめない → ①(前置詞)〜にもかかわらず",
+  "en_definitions": [
+    {
+      "pos": "前置詞",
+      "text": "without being affected or prevented by something; in spite of."
+    }
+  ],
+  "cautions": [
+    "前置詞なので後ろは名詞・動名詞。× despite of(of は付けない)/ in spite of とは of の有無が逆",
+    "後ろに S + V を続けたいときは despite the fact that SV または although SV",
+    "despite oneself=思わず・ついうっかり(自分の意に反して)",
+    "notwithstanding はかたい書き言葉で名詞の後にも置ける。despite はふつうの書き言葉・会話で名詞の前だけ"
+  ],
+  "patterns": [
+    {
+      "form": "despite + 名詞",
+      "meaning": "〜にもかかわらず"
+    },
+    {
+      "form": "despite doing",
+      "meaning": "〜したのに"
+    },
+    {
+      "form": "despite the fact that SV",
+      "meaning": "S が V するにもかかわらず"
+    },
+    {
+      "form": "despite oneself",
+      "meaning": "思わず"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Despite the heavy rain, the game continued.",
+      "ja": "大雨にもかかわらず、試合は続いた。"
+    },
+    {
+      "source": "original",
+      "label": "動名詞",
+      "en": "Despite having little money, they were happy.",
+      "ja": "お金がほとんどないのに、彼らは幸せだった。"
+    },
+    {
+      "source": "original",
+      "label": "the fact that",
+      "en": "Despite the fact that he was ill, he went to work.",
+      "ja": "病気だったにもかかわらず、彼は仕事に行った。"
+    },
+    {
+      "source": "original",
+      "label": "思わず",
+      "en": "She laughed despite herself.",
+      "ja": "彼女は思わず笑ってしまった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Despite (= In spite of) her efforts, she failed the test.",
+      "ja": "努力にもかかわらず、彼女は試験に落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Although it was cold, we swam. / Despite the cold, we swam.",
+      "ja": "寒かったが泳いだ。/寒さにもかかわらず泳いだ。"
+    }
+  ],
+  "check_points": [
+    "× despite of が誤りだとわかるか",
+    "despite(+名詞)と although(+SV)の使い分けができるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "文法問題の定番。despite of の誤り、although との品詞のちがい、despite the fact that の形が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6574
+    }
+  ]
+}

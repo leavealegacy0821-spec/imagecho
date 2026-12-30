@@ -1,0 +1,93 @@
+{
+  "word": "via",
+  "pos": [
+    "前置詞"
+  ],
+  "ipa": "/ˈvaɪə/",
+  "core_image": {
+    "text": "途中の点を、通って",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"30\" cy=\"110\" r=\"10\"/><circle cx=\"120\" cy=\"50\" r=\"10\"/><circle cx=\"210\" cy=\"110\" r=\"10\"/><line x1=\"38\" y1=\"104\" x2=\"110\" y2=\"56\"/><polyline points=\"102,56.7 110,56 106.3,63.1\"/><line x1=\"130\" y1=\"56\" x2=\"202\" y2=\"104\"/><polyline points=\"198.3,96.9 202,104 194,103.3\"/></g><text x=\"30\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"120\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">経由</text><text x=\"210\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text></svg>"
+  },
+  "etymology": "ラテン語 via(道)の「〜の道を通って」の形 → 途中の点を通って → ①(場所を)〜経由で ②(手段・人を)〜を通じて・〜によって",
+  "en_definitions": [
+    {
+      "pos": "前置詞",
+      "text": "travelling through a place on the way to another place; by means of a particular person, system, or method."
+    }
+  ],
+  "cautions": [
+    "「〜経由で」(fly to London via Dubai)だけでなく、「〜を通じて・〜で」(via email=メールで)という手段の意味が長文で多い",
+    "through が「中を通り抜ける」のに対し、via は「途中の点・手段を経て目的に届く」",
+    "by が交通手段(by train)なのに対し、via は経路・媒体(via the Internet)"
+  ],
+  "patterns": [
+    {
+      "form": "to A via B",
+      "meaning": "B 経由で A へ"
+    },
+    {
+      "form": "via email [the Internet]",
+      "meaning": "メール[インターネット]で"
+    },
+    {
+      "form": "via satellite",
+      "meaning": "衛星中継で"
+    },
+    {
+      "form": "via + 人",
+      "meaning": "〜を通じて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "経由",
+      "en": "We flew to Paris via Singapore.",
+      "ja": "私たちはシンガポール経由でパリへ飛んだ。"
+    },
+    {
+      "source": "original",
+      "label": "メール",
+      "en": "Please send the file via email.",
+      "ja": "そのファイルをメールで送ってください。"
+    },
+    {
+      "source": "original",
+      "label": "媒体",
+      "en": "The concert was broadcast live via satellite.",
+      "ja": "そのコンサートは衛星中継で生放送された。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "I heard the news via a friend.",
+      "ja": "私はその知らせを友人を通じて聞いた。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "Many students now take classes via the Internet.",
+      "ja": "今は多くの学生がインターネットで授業を受けている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The river flows to the sea via several lakes.",
+      "ja": "その川はいくつかの湖を経て海へ流れる。"
+    }
+  ],
+  "check_points": [
+    "via email のような「手段」の意味がわかるか",
+    "via と through のちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「〜を通じて」(手段)の意味が多い。経由の意味とあわせて言いかえ(by means of)が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6575
+    }
+  ]
+}

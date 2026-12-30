@@ -439,7 +439,7 @@
     },
     {
       "title": "使い分け:似ている・一致する",
-      "note": "resemble=見た目・性質が似ている(他動詞) ／ alike=互いに似て(be alike) ／ similar=似ている(to) ／ match=ぴったり合う・対になる ／ correspond=互いに対応する ／ coincide=同時に起こる・一致する ／ analogous=見た目はちがっても組み立て・働きが対応している(to・かたい語) ／ equivalent=形はちがっても価値・働きが同じ(be equivalent to / the equivalent of) ／ tantamount=(悪いことと)実質それと同じ(be tantamount to のみ)",
+      "note": "resemble=見た目・性質が似ている(他動詞) ／ alike=互いに似て(be alike) ／ similar=似ている(to) ／ match=ぴったり合う・対になる ／ correspond=互いに対応する ／ coincide=同時に起こる・一致する ／ analogous=見た目はちがっても組み立て・働きが対応している(to・かたい語) ／ equivalent=形はちがっても価値・働きが同じ(be equivalent to / the equivalent of) ／ tantamount=(悪いことと)実質それと同じ(be tantamount to のみ) ／ identical=区別がつかないほどぴたり重なる(be identical to) ／ parallel=並んで同じ向きに進む・似た点(draw a parallel between)",
       "words": [
         "resemble",
         "alike",
@@ -449,7 +449,9 @@
         "coincide",
         "analogous",
         "equivalent",
-        "tantamount"
+        "tantamount",
+        "identical",
+        "parallel"
       ]
     },
     {
@@ -7900,7 +7902,7 @@
     },
     {
       "title": "使い分け:つなぎ言葉(逆接・対比・条件)",
-      "note": "however=(副詞)しかし・どんなに〜でも(but=接続詞) ／ although=〜だけれども(but はつけない・despite+名詞) ／ though=〜だけど・(文末)でもね・as though=まるで ／ while=〜のあいだ(during+名詞)・いっぽう ／ whereas=(並べて)いっぽう〜は ／ nevertheless=それでもなお ／ instead=その代わりに(instead of doing) ／ unless=〜しないかぎり(=if not) ／ whether=〜かどうか・AであれBであれ ／ besides=そのうえ・〜のほかに(beside=そば)",
+      "note": "however=(副詞)しかし・どんなに〜でも(but=接続詞) ／ although=〜だけれども(but はつけない・despite+名詞) ／ though=〜だけど・(文末)でもね・as though=まるで ／ while=〜のあいだ(during+名詞)・いっぽう ／ whereas=(並べて)いっぽう〜は ／ nevertheless=それでもなお ／ instead=その代わりに(instead of doing) ／ unless=〜しないかぎり(=if not) ／ whether=〜かどうか・AであれBであれ ／ besides=そのうえ・〜のほかに(beside=そば) ／ nonetheless=それでも少しも減らずに(= nevertheless・副詞) ／ despite=逆風を受けながら(前置詞+名詞・× despite of) ／ notwithstanding=立ちはだかっても止まらない(かたい前置詞・名詞の後にも置ける)",
       "words": [
         "however",
         "although",
@@ -7911,19 +7913,25 @@
         "instead",
         "unless",
         "whether",
-        "besides"
+        "besides",
+        "nonetheless",
+        "despite",
+        "notwithstanding"
       ]
     },
     {
       "title": "使い分け:つなぎ言葉(追加・結論・強調)",
-      "note": "therefore=理由から結論へ(それゆえ・so=接続詞) ／ moreover=そのうえさらに(改まった) ／ furthermore=さらにその先に(further=さらなる) ／ neither=どちらも〜ない(Neither do I.) ／ indeed=本当に・実際(前を強める) ／ actually=(予想とちがって)実は",
+      "note": "therefore=理由から結論へ(それゆえ・so=接続詞) ／ moreover=そのうえさらに(改まった) ／ furthermore=さらにその先に(further=さらなる) ／ neither=どちらも〜ない(Neither do I.) ／ indeed=本当に・実際(前を強める) ／ actually=(予想とちがって)実は ／ hence=前に述べた理由から結論へ(かたい・; hence the 名詞) ／ thereby=前の行いを手段にして結果へ(, thereby doing) ／ likewise=同じやり方をなぞって・同様に(do likewise/返事で「こちらこそ」)",
       "words": [
         "therefore",
         "moreover",
         "furthermore",
         "neither",
         "indeed",
-        "actually"
+        "actually",
+        "hence",
+        "thereby",
+        "likewise"
       ]
     },
     {

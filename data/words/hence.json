@@ -1,0 +1,90 @@
+{
+  "word": "hence",
+  "pos": [
+    "副詞"
+  ],
+  "ipa": "/hens/",
+  "core_image": {
+    "text": "ここから、先へ導かれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"80\" r=\"8\"/><line x1=\"62\" y1=\"80\" x2=\"148\" y2=\"80\"/><polyline points=\"141,76.2 148,80 141,83.8\"/><rect x=\"152\" y=\"55\" width=\"70\" height=\"50\" rx=\"6\"/><line x1=\"164\" y1=\"72\" x2=\"210\" y2=\"72\"/><line x1=\"164\" y1=\"88\" x2=\"200\" y2=\"88\"/></g><text x=\"50\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここ</text><text x=\"187\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結論</text></svg>"
+  },
+  "etymology": "hen-(ここ ← 古英語 heonan「ここから」)+ -s → ここから先へ → ①(ここから導かれて)それゆえ・したがって ②(今から)〜後に(two weeks hence)",
+  "en_definitions": [
+    {
+      "pos": "副詞",
+      "text": "for this reason; as a result of what has just been said. Also: from this time."
+    }
+  ],
+  "cautions": [
+    "therefore よりかたい書き言葉。接続詞ではないので、文と文をつなぐときは ; hence や . Hence の形にする",
+    "動詞が省かれた形がよく出る:The bridge was old; hence the accident.(それで事故が起きた)= hence の後ろに名詞だけ",
+    "「今から〜後」の意味がある:a week hence=今から1週間後(古風だが和訳で狙われる)",
+    "thereby が「その行いを手段として」なのに対し、hence は「前に述べた理由から結論へ」"
+  ],
+  "patterns": [
+    {
+      "form": "; hence + 文",
+      "meaning": "それゆえ〜"
+    },
+    {
+      "form": "hence + 名詞",
+      "meaning": "それで〜(が生じる)"
+    },
+    {
+      "form": "期間 + hence",
+      "meaning": "今から〜後に"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "結論",
+      "en": "The soil is poor; hence the crops are small.",
+      "ja": "土がやせている。それゆえ作物が小さい。"
+    },
+    {
+      "source": "original",
+      "label": "名詞だけ",
+      "en": "He forgot his umbrella; hence his wet clothes.",
+      "ja": "彼は傘を忘れた。それで服がぬれているのだ。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "The word comes from Latin, hence its unusual spelling.",
+      "ja": "その語はラテン語から来ている。だからつづりが変わっているのだ。"
+    },
+    {
+      "source": "original",
+      "label": "書き言葉",
+      "en": "The data were incomplete. Hence, no firm conclusion can be drawn.",
+      "ja": "データが不完全だった。したがって確かな結論は出せない。"
+    },
+    {
+      "source": "original",
+      "label": "時間",
+      "en": "The results will be announced two weeks hence.",
+      "ja": "結果は今から2週間後に発表される。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Prices rose sharply; hence many people stopped buying meat.",
+      "ja": "物価が急に上がった。それゆえ多くの人が肉を買うのをやめた。"
+    }
+  ],
+  "check_points": [
+    "; hence the accident のように後ろが名詞だけの形を訳せるか",
+    "two weeks hence の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・和訳で「それゆえ」。後ろが名詞だけの形(hence the name)と、接続詞ではない点(句読点)が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6568
+    }
+  ]
+}
