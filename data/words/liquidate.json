@@ -1,0 +1,94 @@
+{
+  "word": "liquidate",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈlɪkwɪdeɪt/",
+  "core_image": {
+    "text": "固まったものを溶かして流れる形にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"60\" width=\"50\" height=\"80\"/><line x1=\"40\" y1=\"75\" x2=\"50\" y2=\"75\"/><line x1=\"60\" y1=\"75\" x2=\"70\" y2=\"75\"/><line x1=\"40\" y1=\"95\" x2=\"50\" y2=\"95\"/><line x1=\"60\" y1=\"95\" x2=\"70\" y2=\"95\"/><line x1=\"88\" y1=\"100\" x2=\"110\" y2=\"118\"/><polyline points=\"107,110.6 110,118 102.1,116.5\"/><ellipse cx=\"130\" cy=\"130\" rx=\"24\" ry=\"7\"/><path d=\"M122 112 Q118 120 122 122 Q126 120 122 112\"/><line x1=\"156\" y1=\"120\" x2=\"178\" y2=\"104\"/><polyline points=\"170.1,105 178,104 174.6,111.2\"/><circle cx=\"200\" cy=\"96\" r=\"10\"/><circle cx=\"208\" cy=\"118\" r=\"10\"/></g><text x=\"55\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">固い資産</text><text x=\"205\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">現金</text></svg>"
+  },
+  "etymology": "ラテン語 liquidus(流れる・液体の。liquid と同じ根)→ 固まったものを流れる形にする → ①(資産を)現金化する ②(会社を)整理して清算する・(借金を)返済しきる ③(じゃまな者を)消す・粛清する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to sell property or assets to get money; to close a business and sell what it owns to pay its debts; to kill or get rid of someone."
+    }
+  ],
+  "cautions": [
+    "①資産・株を現金にかえる:liquidate assets / one's investments",
+    "②会社を「たたむ」:The company was liquidated.(会社は清算された)。bankrupt=借金を払えない状態、liquidate=実際に資産を売って会社を消す手続き",
+    "③「消す・粛清する」は政治・歴史の長文で出る硬い婉曲語",
+    "名詞 liquidation(清算)、liquidity(流動性=すぐ現金にできること)"
+  ],
+  "patterns": [
+    {
+      "form": "liquidate assets",
+      "meaning": "資産を現金化する"
+    },
+    {
+      "form": "be liquidated",
+      "meaning": "(会社が)清算される"
+    },
+    {
+      "form": "go into liquidation",
+      "meaning": "清算手続きに入る"
+    },
+    {
+      "form": "liquidity",
+      "meaning": "流動性"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "資産",
+      "en": "He had to liquidate his assets to pay off his debts.",
+      "ja": "彼は借金を返すために資産を現金化しなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company was liquidated after years of losses.",
+      "ja": "その会社は何年も赤字が続いた末に清算された。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The airline went into liquidation last month.",
+      "ja": "その航空会社は先月清算手続きに入った。"
+    },
+    {
+      "source": "original",
+      "label": "借金",
+      "en": "The government plans to liquidate its debt within ten years.",
+      "ja": "政府は10年以内に借金を返しきる計画だ。"
+    },
+    {
+      "source": "original",
+      "label": "粛清",
+      "en": "The dictator liquidated anyone who opposed him.",
+      "ja": "その独裁者は自分に反対する者をだれでも消した。"
+    },
+    {
+      "source": "original",
+      "label": "流動性",
+      "en": "Cash has the highest liquidity of all assets.",
+      "ja": "現金はあらゆる資産の中で最も流動性が高い。"
+    }
+  ],
+  "check_points": [
+    "liquidate の3つの意味を liquid(液体)から説明できるか",
+    "liquidate と bankrupt のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "経済の長文で「現金化する・清算する」として出る。liquid(液体)からの「固いものを流れる形に」が核。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6485
+    }
+  ]
+}

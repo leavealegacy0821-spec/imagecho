@@ -1,0 +1,99 @@
+{
+  "word": "heist",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/haɪst/",
+  "core_image": {
+    "text": "計画を立てて金庫の中身をごっそり奪う大仕事",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"140\" y=\"50\" width=\"70\" height=\"90\"/><circle cx=\"175\" cy=\"95\" r=\"25\"/><line x1=\"175\" y1=\"83\" x2=\"175\" y2=\"107\"/><line x1=\"163\" y1=\"95\" x2=\"187\" y2=\"95\"/><circle cx=\"70\" cy=\"52\" r=\"10\"/><line x1=\"70\" y1=\"62\" x2=\"70\" y2=\"106\"/><line x1=\"70\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"70\" y1=\"106\" x2=\"80\" y2=\"140\"/><line x1=\"70\" y1=\"72\" x2=\"92\" y2=\"94\"/><circle cx=\"100\" cy=\"108\" r=\"14\"/><line x1=\"136\" y1=\"120\" x2=\"118\" y2=\"116\"/><polyline points=\"124,121.3 118,116 125.7,113.8\"/></g><text x=\"175\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">金庫</text><text x=\"48\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ごっそり</text></svg>"
+  },
+  "etymology": "hoist(高く持ち上げる)のなまった形とされる米口語 → 持ち上げて持ち去る → ①(名)計画的な大規模強盗 ②(動)奪う",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a robbery of something very valuable, such as money or jewels, especially one that is carefully planned."
+    },
+    {
+      "pos": "動詞",
+      "text": "to steal something valuable."
+    }
+  ],
+  "cautions": [
+    "ほぼ名詞で使う:a bank heist(銀行強盗)、a jewelry heist(宝石強盗)",
+    "robbery の中でも「念入りに計画した大がかりな」強盗。新聞・映画の見出しの語",
+    "a heist movie / film(強盗もの映画)という言い方も多い",
+    "robbery=力ずくで奪うことの一般語、heist=計画的で獲物が大きい、mugging=路上のその場の強盗"
+  ],
+  "patterns": [
+    {
+      "form": "a bank heist",
+      "meaning": "銀行強盗事件"
+    },
+    {
+      "form": "a jewel(ry) heist",
+      "meaning": "宝石強盗"
+    },
+    {
+      "form": "plan / pull off a heist",
+      "meaning": "強盗を計画する・成功させる"
+    },
+    {
+      "form": "a heist movie",
+      "meaning": "強盗映画"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事件",
+      "en": "The museum heist was one of the largest art thefts in history.",
+      "ja": "その美術館強盗は史上最大級の美術品盗難の一つだった。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "The gang spent months planning the bank heist.",
+      "ja": "一味は銀行強盗の計画に何か月も費やした。"
+    },
+    {
+      "source": "original",
+      "label": "成功",
+      "en": "Nobody knows how the thieves pulled off the heist.",
+      "ja": "泥棒たちがどうやってその強盗をやってのけたのか、だれにもわからない。"
+    },
+    {
+      "source": "original",
+      "label": "映画",
+      "en": "Heist movies usually show a team of experts with different skills.",
+      "ja": "強盗映画にはたいてい得意分野のちがう専門家のチームが出てくる。"
+    },
+    {
+      "source": "original",
+      "label": "見出し",
+      "en": "Police arrest three in $5 million jewelry heist.",
+      "ja": "500万ドルの宝石強盗で警察が3人を逮捕。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The thieves heisted diamonds worth millions from the vault.",
+      "ja": "泥棒たちは金庫から数百万の価値のダイヤを奪った。"
+    }
+  ],
+  "check_points": [
+    "heist と robbery のちがいを言えるか",
+    "pull off a heist を訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・物語の長文に出る。robbery・theft との言いかえ、pull off(やってのける)とあわせて問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6481
+    }
+  ]
+}

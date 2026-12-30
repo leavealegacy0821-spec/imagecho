@@ -1,0 +1,94 @@
+{
+  "word": "burgle",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈbɜːrɡl/",
+  "core_image": {
+    "text": "留守の建物に忍びこんで中の物を盗む",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"30\" cy=\"25\" r=\"8\"/><rect x=\"130\" y=\"80\" width=\"80\" height=\"60\"/><polyline points=\"122,82 170,45 218,82\"/><rect x=\"150\" y=\"95\" width=\"25\" height=\"20\"/><line x1=\"162\" y1=\"95\" x2=\"162\" y2=\"115\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"72\" x2=\"100\" y2=\"90\"/><line x1=\"80\" y1=\"72\" x2=\"98\" y2=\"80\"/><line x1=\"104\" y1=\"92\" x2=\"146\" y2=\"104\"/><polyline points=\"140.3,98.4 146,104 138.2,105.8\"/></g><text x=\"170\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">留守の家</text><text x=\"38\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">忍びこむ</text></svg>"
+  },
+  "etymology": "名詞 burglar(押し込み強盗・空き巣)から逆にできた動詞(英。米では burglarize)→ 建物に入りこんで盗む → ①(家・店に)押し入る・空き巣に入る",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to enter a building illegally, usually by force, and steal things from it."
+    }
+  ],
+  "cautions": [
+    "目的語は「建物」または「人」:Our house was burgled. / We were burgled.(うちが空き巣に入られた)。盗まれた物は目的語にしない",
+    "受け身でよく使う:be burgled。米では burglarize",
+    "名詞 burglar(空き巣・強盗犯)、burglary(住居侵入・窃盗)とセット",
+    "rob=人・場所からその場で奪う、burgle=人のいない建物に忍びこむ、shoplift=営業中の店で客のふりをして盗む"
+  ],
+  "patterns": [
+    {
+      "form": "be burgled",
+      "meaning": "空き巣に入られる"
+    },
+    {
+      "form": "burgle a house",
+      "meaning": "家に押し入る"
+    },
+    {
+      "form": "a burglar",
+      "meaning": "空き巣・押し入り犯"
+    },
+    {
+      "form": "burglary",
+      "meaning": "住居侵入窃盗(名詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "Our house was burgled while we were on vacation.",
+      "ja": "休暇で出かけている間に、うちに空き巣が入った。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "We were burgled last year, so we installed an alarm.",
+      "ja": "去年空き巣に入られたので、警報装置をつけた。"
+    },
+    {
+      "source": "original",
+      "label": "能動",
+      "en": "The gang burgled several shops in the area before being caught.",
+      "ja": "その一味は捕まるまでに地域の店をいくつも荒らした。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The burglar got in through an open window.",
+      "ja": "空き巣は開いていた窓から入った。"
+    },
+    {
+      "source": "original",
+      "label": "統計",
+      "en": "Burglaries tend to increase during the holiday season.",
+      "ja": "住居侵入窃盗は休暇の時期に増える傾向がある。"
+    },
+    {
+      "source": "original",
+      "label": "米",
+      "en": "In American English, people usually say \"burglarize\" instead of \"burgle.\"",
+      "ja": "アメリカ英語では burgle の代わりにふつう burglarize と言う。"
+    }
+  ],
+  "check_points": [
+    "We were burgled. の主語と意味を説明できるか",
+    "burgle と rob の目的語のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "名詞 burglar / burglary の方が長文で多い。目的語が建物・人で、盗んだ物ではない点が語法として問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6479
+    }
+  ]
+}

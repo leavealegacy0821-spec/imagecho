@@ -1,0 +1,99 @@
+{
+  "word": "pirate",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈpaɪrət/",
+  "core_image": {
+    "text": "他人の物を勝手に奪い、自分のものとして広める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 140 Q35 132 55 140 T95 140 T135 140\"/><polygon points=\"30,110 130,110 115,134 45,134\"/><line x1=\"80\" y1=\"110\" x2=\"80\" y2=\"40\"/><polygon points=\"80,40 115,50 80,60\"/><rect x=\"160\" y=\"60\" width=\"40\" height=\"50\"/><rect x=\"168\" y=\"68\" width=\"40\" height=\"50\"/><rect x=\"176\" y=\"76\" width=\"40\" height=\"50\"/><line x1=\"120\" y1=\"74\" x2=\"154\" y2=\"80\" stroke-dasharray=\"5 5\"/><polyline points=\"147.8,75 154,80 146.4,82.6\"/></g><text x=\"80\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">海賊</text><text x=\"196\" y=\"146\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">勝手に複製</text></svg>"
+  },
+  "etymology": "ギリシャ語 peiran(襲う・試みる)→ ラテン語 pirata(海で襲う者)→ ①(名)海賊 → 他人の作品を奪う者 ②(動)著作物を無断で複製する(海賊版を作る)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who attacks and robs ships at sea; a person who copies and sells someone else's work illegally."
+    },
+    {
+      "pos": "動詞",
+      "text": "to copy and sell or use someone else's work without permission."
+    }
+  ],
+  "cautions": [
+    "現代の長文では②「著作権を無視して無断で複製する」が中心:pirated DVDs / software(海賊版)",
+    "名詞 piracy(海賊行為・著作権侵害)とセット:software piracy",
+    "形容詞的に pirate radio(無許可の放送局)、a pirate copy(海賊版)",
+    "plagiarize=人の文章を自分のものとして発表する(盗用)、pirate=作品を丸ごと無断でコピーして配る・売る"
+  ],
+  "patterns": [
+    {
+      "form": "pirated software / DVDs",
+      "meaning": "海賊版のソフト・DVD"
+    },
+    {
+      "form": "piracy",
+      "meaning": "海賊行為・著作権侵害"
+    },
+    {
+      "form": "pirate A",
+      "meaning": "Aを無断複製する"
+    },
+    {
+      "form": "a pirate ship",
+      "meaning": "海賊船"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "海",
+      "en": "Pirates still attack cargo ships in some parts of the world.",
+      "ja": "世界の一部の地域では、今も海賊が貨物船を襲っている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The film was pirated and uploaded to the internet before its release.",
+      "ja": "その映画は公開前に無断で複製され、ネットに上げられた。"
+    },
+    {
+      "source": "original",
+      "label": "海賊版",
+      "en": "Buying pirated software is illegal in most countries.",
+      "ja": "海賊版のソフトを買うことはほとんどの国で違法だ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The music industry loses huge amounts of money to piracy.",
+      "ja": "音楽業界は著作権侵害で巨額の損失を出している。"
+    },
+    {
+      "source": "original",
+      "label": "人",
+      "en": "Online pirates make copies of games as soon as they come out.",
+      "ja": "ネットの海賊版業者はゲームが出るとすぐにコピーを作る。"
+    },
+    {
+      "source": "original",
+      "label": "放送",
+      "en": "In the 1960s, pirate radio stations broadcast from ships off the coast.",
+      "ja": "1960年代、無許可のラジオ局が沖の船から放送していた。"
+    }
+  ],
+  "check_points": [
+    "pirated software を訳せるか",
+    "pirate と plagiarize のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "情報・著作権の長文で pirated / piracy として出る。「海賊」から「無断複製」への意味の広がりが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6484
+    }
+  ]
+}
