@@ -1,0 +1,94 @@
+{
+  "word": "brackish",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈbrækɪʃ/",
+  "core_image": {
+    "text": "川の真水と海水がまざって、少ししょっぱい",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M15 110 q15 -6 30 0 q15 6 30 0\"/><path d=\"M165 110 q15 -6 30 0 q15 6 30 0\"/><path d=\"M95 110 q12 -10 25 0 q12 10 25 0\"/><path d=\"M95 124 q12 -10 25 0 q12 10 25 0\"/><line x1=\"20\" y1=\"90\" x2=\"80\" y2=\"90\"/><polyline points=\"73,86.2 80,90 73,93.8\"/><line x1=\"220\" y1=\"90\" x2=\"160\" y2=\"90\"/><polyline points=\"167,93.8 160,90 167,86.2\"/></g><text x=\"45\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">真水</text><text x=\"195\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">海水</text><text x=\"120\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">まざる</text></svg>"
+  },
+  "etymology": "中世オランダ語 brac(塩気のある)+ -ish(〜っぽい)→ 少し塩気がある → ①(水が)塩気のある・汽水の ②(比喩で)不快な・まずい",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "(of water) slightly salty, as in places where a river meets the sea."
+    }
+  ],
+  "cautions": [
+    "「海水ほどではないが少ししょっぱい」水。河口・干潟・マングローブの説明に出る",
+    "brackish water=汽水(きすい)。fresh water(淡水)と salt water / seawater(海水)のあいだ",
+    "-ish は「〜っぽい・やや〜」:reddish(赤っぽい)と同じ働き",
+    "飲み水として「塩気があって飲めない」という否定的な文脈でも使う"
+  ],
+  "patterns": [
+    {
+      "form": "brackish water",
+      "meaning": "汽水・塩気のある水"
+    },
+    {
+      "form": "a brackish lake / marsh",
+      "meaning": "汽水湖・塩気のある湿地"
+    },
+    {
+      "form": "fresh, brackish and salt water",
+      "meaning": "淡水・汽水・海水"
+    },
+    {
+      "form": "taste brackish",
+      "meaning": "塩気がある味がする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "河口",
+      "en": "Brackish water is found where rivers flow into the sea.",
+      "ja": "汽水は川が海に流れこむところに見られる。"
+    },
+    {
+      "source": "original",
+      "label": "生物",
+      "en": "Mangroves grow well in brackish water along tropical coasts.",
+      "ja": "マングローブは熱帯の海岸ぞいの汽水でよく育つ。"
+    },
+    {
+      "source": "original",
+      "label": "湖",
+      "en": "Lake Shinji is a brackish lake famous for its clams.",
+      "ja": "宍道湖はシジミで有名な汽水湖だ。"
+    },
+    {
+      "source": "original",
+      "label": "飲料",
+      "en": "The well water tasted brackish, so we could not drink it.",
+      "ja": "井戸の水は塩気があって、飲めなかった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Some fish can live in fresh, brackish and salt water.",
+      "ja": "淡水・汽水・海水のどれでも生きられる魚もいる。"
+    },
+    {
+      "source": "original",
+      "label": "環境",
+      "en": "Rising sea levels are making coastal farmland brackish.",
+      "ja": "海面の上昇で、沿岸の農地に塩気がまじるようになっている。"
+    }
+  ],
+  "check_points": [
+    "brackish water を日本語で言えるか",
+    "fresh water / salt water との位置関係を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "生物・環境(河口・マングローブ・海面上昇)の長文で出る。注がつかずに意味を推測させることもある。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6501
+    }
+  ]
+}
