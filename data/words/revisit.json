@@ -1,0 +1,99 @@
+{
+  "word": "revisit",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˌriːˈvɪzɪt/",
+  "core_image": {
+    "text": "もう一度そこへ戻って訪ねる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polygon points=\"30,80 60,55 90,80\"/><rect x=\"35\" y=\"80\" width=\"50\" height=\"60\"/><rect x=\"52\" y=\"110\" width=\"16\" height=\"30\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"176\" y2=\"94\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"94\"/><path d=\"M92 55 Q140 10 178 35\" stroke-dasharray=\"5 5\"/><line x1=\"165\" y1=\"110\" x2=\"100\" y2=\"110\"/><polyline points=\"107,113.8 100,110 107,106.2\"/></g><text x=\"133\" y=\"130\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">また訪ねる</text></svg>"
+  },
+  "etymology": "re-(もう一度)+ visit(訪ねる ← 見に行く)→ 前に行った場所へもう一度戻って訪ねる → ①(場所を)再び訪れる ②(話題・問題に)もう一度立ち返る・見直す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to go back to a place; to think about or discuss a subject again."
+    },
+    {
+      "pos": "名詞",
+      "text": "a second visit to a place."
+    }
+  ],
+  "cautions": [
+    "場所だけでなく「話題・問題・考え」にも使う:revisit the issue「その問題を再び取り上げる」",
+    "他動詞。revisit to A とはしない(visit と同じ)",
+    "reconsider は決定を考え直す、revisit は「話題に戻ってくる」感じで、変えるとは限らない",
+    "We'll revisit this later.「この件はあとでまた話しましょう」は会議の定番"
+  ],
+  "patterns": [
+    {
+      "form": "revisit A",
+      "meaning": "A を再び訪れる"
+    },
+    {
+      "form": "revisit the issue",
+      "meaning": "その問題を再び取り上げる"
+    },
+    {
+      "form": "revisit A later",
+      "meaning": "A にあとで立ち返る"
+    },
+    {
+      "form": "be worth revisiting",
+      "meaning": "見直す価値がある"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "場所",
+      "en": "Twenty years later, she revisited the town where she grew up.",
+      "ja": "20年後、彼女は自分が育った町を再び訪れた。"
+    },
+    {
+      "source": "original",
+      "label": "問題",
+      "en": "The committee will revisit the issue next month.",
+      "ja": "委員会は来月その問題を再び取り上げる。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "We don't have time now, so let's revisit this later.",
+      "ja": "今は時間がないので、この件はあとでまた話そう。"
+    },
+    {
+      "source": "original",
+      "label": "価値",
+      "en": "His early works are worth revisiting.",
+      "ja": "彼の初期の作品は見直す価値がある。"
+    },
+    {
+      "source": "original",
+      "label": "考え",
+      "en": "The film made me revisit my childhood memories.",
+      "ja": "その映画で子どものころの思い出をもう一度たどった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "We revisited the topic, but nobody reconsidered their position.",
+      "ja": "その話題に立ち返ったが、立場を考え直した人はいなかった。"
+    }
+  ],
+  "check_points": [
+    "revisit the issue の意味が言えるか",
+    "to を付けない他動詞だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・会話文で revisit the issue / topic。場所以外の「話題に戻る」の意味が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6663
+    }
+  ]
+}

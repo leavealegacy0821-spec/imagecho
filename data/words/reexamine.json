@@ -1,0 +1,94 @@
+{
+  "word": "reexamine",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌriːɪɡˈzæmɪn/",
+  "core_image": {
+    "text": "一度調べたものをもう一度細かく調べ直す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"80\" height=\"105\"/><line x1=\"52\" y1=\"50\" x2=\"108\" y2=\"50\"/><line x1=\"52\" y1=\"68\" x2=\"108\" y2=\"68\"/><line x1=\"52\" y1=\"86\" x2=\"90\" y2=\"86\"/><polyline points=\"55,112 62,120 75,104\"/><circle cx=\"140\" cy=\"80\" r=\"28\"/><line x1=\"160\" y1=\"100\" x2=\"195\" y2=\"135\"/></g><text x=\"200\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">もう一度</text><text x=\"200\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">細かく</text></svg>"
+  },
+  "etymology": "re-(もう一度)+ examine(細かく調べる ← 天秤の針を見てはかる)→ 一度調べて済んだものを、もう一度すみずみまで調べる → (証拠・問題・考えなどを)再検討する・調べ直す",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to look at or think about something again carefully, especially because you may have made a mistake."
+    }
+  ],
+  "cautions": [
+    "証拠・データ・事件・前提など「中身」を調べ直す(reexamine the evidence / data)",
+    "「見落とし・まちがいがあったかも」という含みが強い。reassess は状況を「はかり直す」、reevaluate は値打ちを「付け直す」",
+    "つづりは reexamine / re-examine の両方ある",
+    "名詞 reexamination「再検査・再検討」"
+  ],
+  "patterns": [
+    {
+      "form": "reexamine the evidence",
+      "meaning": "証拠を調べ直す"
+    },
+    {
+      "form": "reexamine A carefully",
+      "meaning": "A を注意深く調べ直す"
+    },
+    {
+      "form": "reexamine one's assumptions",
+      "meaning": "自分の前提を見直す"
+    },
+    {
+      "form": "a reexamination of A",
+      "meaning": "A の再検討"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "証拠",
+      "en": "The police decided to reexamine the evidence.",
+      "ja": "警察はその証拠を調べ直すことにした。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Scientists reexamined the data and found an error.",
+      "ja": "科学者たちはデータを調べ直し、誤りを見つけた。"
+    },
+    {
+      "source": "original",
+      "label": "前提",
+      "en": "It is sometimes useful to reexamine our own assumptions.",
+      "ja": "自分の前提を見直すことが役に立つときもある。"
+    },
+    {
+      "source": "original",
+      "label": "事件",
+      "en": "The court agreed to reexamine the old case.",
+      "ja": "裁判所はその古い事件を再審理することに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The new theory led to a reexamination of earlier studies.",
+      "ja": "新しい理論により、以前の研究が再検討された。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Before rethinking the plan, let's reexamine the facts.",
+      "ja": "計画を根本から考え直す前に、事実を調べ直そう。"
+    }
+  ],
+  "check_points": [
+    "reexamine the evidence の意味が言えるか",
+    "「見落としがあったかも」の含みがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(科学・裁判)で reexamine the evidence / data。examine の派生。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6662
+    }
+  ]
+}

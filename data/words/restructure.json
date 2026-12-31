@@ -1,0 +1,94 @@
+{
+  "word": "restructure",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌriːˈstrʌktʃər/",
+  "core_image": {
+    "text": "骨組みから作りかえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"60\" width=\"60\" height=\"80\" stroke-dasharray=\"5 5\"/><line x1=\"30\" y1=\"60\" x2=\"90\" y2=\"140\" stroke-dasharray=\"5 5\"/><line x1=\"90\" y1=\"60\" x2=\"30\" y2=\"140\" stroke-dasharray=\"5 5\"/><line x1=\"98\" y1=\"100\" x2=\"132\" y2=\"100\"/><polyline points=\"125,96.2 132,100 125,103.8\"/><rect x=\"140\" y=\"40\" width=\"70\" height=\"100\"/><line x1=\"140\" y1=\"73\" x2=\"210\" y2=\"73\"/><line x1=\"140\" y1=\"106\" x2=\"210\" y2=\"106\"/><line x1=\"175\" y1=\"40\" x2=\"175\" y2=\"140\"/><line x1=\"140\" y1=\"40\" x2=\"175\" y2=\"73\"/><line x1=\"210\" y1=\"73\" x2=\"175\" y2=\"106\"/></g><text x=\"60\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">骨組み</text><text x=\"175\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">作りかえ</text></svg>"
+  },
+  "etymology": "re-(もう一度)+ structure(構造・骨組み ← struct 積み上げる)→ 積み上げた骨組みそのものを組み直す → (組織・制度・経済・借金などを)再構築する・構造改革する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change the way an organization, system, or debt is arranged or planned."
+    }
+  ],
+  "cautions": [
+    "会社・経済・教育制度など大きなしくみの「骨組み」を変える。reorganize よりも根本的",
+    "経済記事では「人員削減を伴う会社の立て直し」を指すことが多い(日本語の「リストラ」の元)。英語の restructure 自体は「解雇」の意味ではない",
+    "名詞 restructuring「再構築・構造改革」",
+    "文章の構成を組み直すときにも使う(restructure an essay)"
+  ],
+  "patterns": [
+    {
+      "form": "restructure A",
+      "meaning": "A を再構築する"
+    },
+    {
+      "form": "restructure the economy",
+      "meaning": "経済を構造改革する"
+    },
+    {
+      "form": "restructure the debt",
+      "meaning": "借金の返し方を組み直す"
+    },
+    {
+      "form": "a major restructuring",
+      "meaning": "大規模な再編"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "会社",
+      "en": "The company restructured its business to survive the crisis.",
+      "ja": "その会社は危機を乗り切るために事業を再構築した。"
+    },
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The new government promised to restructure the economy.",
+      "ja": "新政府は経済を構造改革すると約束した。"
+    },
+    {
+      "source": "original",
+      "label": "借金",
+      "en": "The country had to restructure its foreign debt.",
+      "ja": "その国は対外債務の返し方を組み直さなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "教育",
+      "en": "Many universities are restructuring their courses.",
+      "ja": "多くの大学が課程を組み直している。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "About 500 jobs were lost in the restructuring.",
+      "ja": "その再編で約500人分の仕事がなくなった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "They didn't just reorganize the team; they restructured the whole company.",
+      "ja": "彼らはチームを組み直しただけでなく、会社全体を骨組みから作りかえた。"
+    }
+  ],
+  "check_points": [
+    "restructure が「骨組みから作りかえる」だとわかるか",
+    "日本語の「リストラ」との関係が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(経済)で restructure the company / economy、名詞 restructuring。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6666
+    }
+  ]
+}
