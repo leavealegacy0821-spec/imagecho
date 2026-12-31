@@ -1,0 +1,94 @@
+{
+  "word": "due to",
+  "pos": [
+    "前置詞句"
+  ],
+  "ipa": "/ˈduː tə/",
+  "core_image": {
+    "text": "結果のうしろに、原因がつながっている",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30 60 Q30 40 52 42 Q60 28 78 36 Q98 32 98 52 Q108 62 92 70 L38 70 Q22 70 30 60\"/><line x1=\"45\" y1=\"80\" x2=\"40\" y2=\"95\"/><line x1=\"62\" y1=\"80\" x2=\"57\" y2=\"95\"/><line x1=\"79\" y1=\"80\" x2=\"74\" y2=\"95\"/><line x1=\"110\" y1=\"75\" x2=\"150\" y2=\"75\"/><polyline points=\"143,71.2 150,75 143,78.8\"/><rect x=\"160\" y=\"55\" width=\"60\" height=\"45\"/><line x1=\"160\" y1=\"55\" x2=\"220\" y2=\"100\"/><line x1=\"220\" y1=\"55\" x2=\"160\" y2=\"100\"/></g><text x=\"64\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">原因(雨)</text><text x=\"190\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">結果(中止)</text></svg>"
+  },
+  "etymology": "due(当然支払われるべき → 〜に帰すべき)+ to(〜に)→ その結果は〜のせいだと「帰すべき」先を指す → ①〜のために・〜が原因で ②(be due to do)〜する予定だ",
+  "en_definitions": [
+    {
+      "pos": "前置詞句",
+      "text": "because of; caused by."
+    }
+  ],
+  "cautions": [
+    "= because of / owing to / on account of。言いかえ問題の定番",
+    "もともと形容詞 due なので be 動詞の後ろ(補語)に置ける:The delay was due to the snow.(owing to はふつうこの形をとらない)",
+    "be due to do(〜する予定だ)と区別:The train is due to arrive at five.(5時に着く予定)",
+    "thanks to は「おかげで」(よい結果が多い)、due to は良い悪いに関係なく原因を言う"
+  ],
+  "patterns": [
+    {
+      "form": "due to A",
+      "meaning": "A のために・A が原因で"
+    },
+    {
+      "form": "S is due to A",
+      "meaning": "S は A が原因だ"
+    },
+    {
+      "form": "be due to do",
+      "meaning": "〜する予定だ"
+    },
+    {
+      "form": "largely due to A",
+      "meaning": "主に A のために"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "原因",
+      "en": "The game was canceled due to heavy rain.",
+      "ja": "大雨のため試合は中止になった。"
+    },
+    {
+      "source": "original",
+      "label": "補語",
+      "en": "The accident was due to the driver's carelessness.",
+      "ja": "その事故は運転手の不注意によるものだった。"
+    },
+    {
+      "source": "original",
+      "label": "主に",
+      "en": "His success was largely due to hard work.",
+      "ja": "彼の成功は主に努力のおかげだった。"
+    },
+    {
+      "source": "original",
+      "label": "予定",
+      "en": "The new library is due to open next spring.",
+      "ja": "新しい図書館は来春開館する予定だ。"
+    },
+    {
+      "source": "original",
+      "label": "文頭",
+      "en": "Due to the strong wind, all flights were delayed.",
+      "ja": "強風のため、すべての便が遅れた。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "We stayed home due to the storm. = We stayed home because of the storm.",
+      "ja": "嵐のため私たちは家にいた。"
+    }
+  ],
+  "check_points": [
+    "due to を because of / owing to と言いかえられるか",
+    "be due to do(〜する予定)と区別できるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "because of / owing to / on account of との言いかえ。be due to do「予定」との区別も問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 232
+    }
+  ]
+}

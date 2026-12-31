@@ -1,0 +1,94 @@
+{
+  "word": "as to",
+  "pos": [
+    "前置詞句"
+  ],
+  "ipa": "/ˈæz tuː/",
+  "core_image": {
+    "text": "話の矢印を、その1点に向ける",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"35\" y2=\"95\"/><line x1=\"50\" y1=\"75\" x2=\"68\" y2=\"88\"/><path d=\"M70 30 Q70 15 100 15 Q130 15 130 30 Q130 45 100 45 L88 45 L78 55 L80 45 Q70 42 70 30\"/><line x1=\"135\" y1=\"40\" x2=\"175\" y2=\"85\"/><polyline points=\"173.2,77.2 175,85 167.5,82.3\"/><circle cx=\"190\" cy=\"100\" r=\"16\"/><circle cx=\"190\" cy=\"100\" r=\"5\"/></g><text x=\"100\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜に関して</text><text x=\"190\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">この点</text></svg>"
+  },
+  "etymology": "as(〜として)+ to(〜へ)→ 話が向かう先は〜 → ①〜に関して・〜について(= about) ②(whether / wh- 節の前で)〜かどうかについて",
+  "en_definitions": [
+    {
+      "pos": "前置詞句",
+      "text": "about; concerning."
+    }
+  ],
+  "cautions": [
+    "= about / concerning / regarding / with regard to。言いかえ問題で出る",
+    "後ろに wh- 節・whether 節をとりやすい:as to whether he will come(彼が来るかどうかについて)",
+    "文中にも文頭にも置ける。文頭で話題を移すのは as for のほうが多い",
+    "as to は「その1点にしぼって」、as for は「ほかから切りかえて」"
+  ],
+  "patterns": [
+    {
+      "form": "as to A",
+      "meaning": "A に関して"
+    },
+    {
+      "form": "as to whether S V",
+      "meaning": "〜かどうかについて"
+    },
+    {
+      "form": "as to wh- S V",
+      "meaning": "何を・どう〜かについて"
+    },
+    {
+      "form": "questions as to A",
+      "meaning": "A に関する疑問"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "wh節",
+      "en": "There was no agreement as to who should pay.",
+      "ja": "だれが払うべきかについて合意はなかった。"
+    },
+    {
+      "source": "original",
+      "label": "whether",
+      "en": "We are still undecided as to whether we will go.",
+      "ja": "行くかどうか、まだ決めていない。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "He gave me some advice as to my future career.",
+      "ja": "彼は私の将来の仕事についていくつか助言をくれた。"
+    },
+    {
+      "source": "original",
+      "label": "疑問",
+      "en": "Questions remain as to the safety of the new drug.",
+      "ja": "新薬の安全性に関して疑問が残っている。"
+    },
+    {
+      "source": "original",
+      "label": "手がかり",
+      "en": "The police have no clue as to the cause of the fire.",
+      "ja": "警察は火事の原因について手がかりをつかんでいない。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "I have no idea as to his plans. = I have no idea about his plans.",
+      "ja": "彼の計画については何もわからない。"
+    }
+  ],
+  "check_points": [
+    "as to を about / concerning と言いかえられるか",
+    "as to whether の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "about / concerning / regarding との言いかえ。as to whether の和訳。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 235
+    }
+  ]
+}

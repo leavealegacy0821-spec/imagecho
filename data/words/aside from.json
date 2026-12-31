@@ -1,0 +1,90 @@
+{
+  "word": "aside from",
+  "pos": [
+    "前置詞句"
+  ],
+  "ipa": "/əˈsaɪd frəm/",
+  "core_image": {
+    "text": "1つを脇へよけて、残りを見る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"110\" width=\"30\" height=\"30\"/><rect x=\"75\" y=\"110\" width=\"30\" height=\"30\"/><rect x=\"40\" y=\"80\" width=\"30\" height=\"30\"/><rect x=\"75\" y=\"80\" width=\"30\" height=\"30\"/><rect x=\"180\" y=\"110\" width=\"30\" height=\"30\"/><line x1=\"115\" y1=\"95\" x2=\"170\" y2=\"115\"/><polyline points=\"164.7,109 170,115 162.1,116.2\"/></g><text x=\"72\" y=\"68\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">残り</text><text x=\"195\" y=\"98\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">脇へ</text></svg>"
+  },
+  "etymology": "aside(脇へ ← a- 〜に + side 横)+ from(〜から)→ 〜を脇へどけて → ①〜を除いて・〜以外は(= except for) ②〜に加えて・〜のほかに(= besides)",
+  "en_definitions": [
+    {
+      "pos": "前置詞句",
+      "text": "except for; in addition to."
+    }
+  ],
+  "cautions": [
+    "意味が2つ:①〜を除けば(except for)②〜に加えて(besides, in addition to)。文脈で見分ける",
+    "= apart from(イギリス英語で多い)。aside from はアメリカ英語で多い",
+    "否定・全体の評価と一緒なら①:Aside from a few errors, it was perfect.(いくつかの誤りを除けば完璧)",
+    "put aside / set aside(取っておく)の aside と同じ「脇へ」"
+  ],
+  "patterns": [
+    {
+      "form": "aside from A",
+      "meaning": "A を除いて・A 以外は"
+    },
+    {
+      "form": "aside from A",
+      "meaning": "A に加えて・A のほかに"
+    },
+    {
+      "form": "aside from -ing",
+      "meaning": "〜することは別として"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "除いて",
+      "en": "Aside from the weather, we had a great time.",
+      "ja": "天気を除けば、とても楽しかった。"
+    },
+    {
+      "source": "original",
+      "label": "除いて",
+      "en": "Aside from a few typos, your essay is excellent.",
+      "ja": "いくつかの誤字を除けば、君の作文はすばらしい。"
+    },
+    {
+      "source": "original",
+      "label": "加えて",
+      "en": "Aside from English, she speaks French and Spanish.",
+      "ja": "英語に加えて、彼女はフランス語とスペイン語を話す。"
+    },
+    {
+      "source": "original",
+      "label": "加えて",
+      "en": "Aside from being expensive, the hotel was far from the station.",
+      "ja": "高いだけでなく、そのホテルは駅から遠かった。"
+    },
+    {
+      "source": "original",
+      "label": "否定",
+      "en": "Aside from my brother, nobody knew the secret.",
+      "ja": "兄以外、だれもその秘密を知らなかった。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Aside from the price, I like this car. = Except for the price, I like this car.",
+      "ja": "値段を除けば、この車が気に入っている。"
+    }
+  ],
+  "check_points": [
+    "aside from の2つの意味(除いて/加えて)を文脈で見分けられるか",
+    "apart from と同じ意味だとわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "apart from / except for / besides との言いかえ。2つの意味の見分けが問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 236
+    }
+  ]
+}
