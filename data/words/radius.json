@@ -1,0 +1,94 @@
+{
+  "word": "radius",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈreɪdiəs/",
+  "core_image": {
+    "text": "中心から外へ同じ長さで届く線(とその範囲)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"110\" cy=\"82\" r=\"58\" stroke-dasharray=\"5 5\"/><circle cx=\"110\" cy=\"82\" r=\"3\"/><line x1=\"110\" y1=\"82\" x2=\"168\" y2=\"82\"/><polyline points=\"161,78.2 168,82 161,85.8\"/><line x1=\"110\" y1=\"82\" x2=\"69\" y2=\"41\"/><line x1=\"110\" y1=\"82\" x2=\"69\" y2=\"123\"/></g><text x=\"140\" y=\"74\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">半径</text><text x=\"205\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ここまで</text></svg>"
+  },
+  "etymology": "ラテン語 radius(車輪のスポーク・光の筋)→ 中心から外へまっすぐ伸びる線 → ①半径 ②(中心から〜の)範囲(within a radius of A)→ radiate(四方へ放つ)・radio と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a straight line from the center of a circle to its edge; also, a circular area measured from a central point."
+    }
+  ],
+  "cautions": [
+    "複数形は radii /ˈreɪdiaɪ/ または radiuses",
+    "「〜から半径5キロ以内」は within a (five-kilometer) radius of A",
+    "diameter(直径)は radius の2倍",
+    "radiate(中心から四方へ放つ)・radiation(放射)は「中心から外へ伸びる筋」でつながる"
+  ],
+  "patterns": [
+    {
+      "form": "within a radius of A",
+      "meaning": "A の半径内に"
+    },
+    {
+      "form": "a radius of A km",
+      "meaning": "半径 A キロ"
+    },
+    {
+      "form": "in a ten-mile radius",
+      "meaning": "半径10マイル圏内で"
+    },
+    {
+      "form": "the radius of a circle",
+      "meaning": "円の半径"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "円",
+      "en": "Draw a circle with a radius of 5 centimeters.",
+      "ja": "半径5センチの円を描きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "範囲",
+      "en": "There are three hospitals within a two-kilometer radius of my house.",
+      "ja": "家から半径2キロ以内に病院が3つある。"
+    },
+    {
+      "source": "original",
+      "label": "避難",
+      "en": "People living within a 20-kilometer radius were told to leave.",
+      "ja": "半径20キロ以内に住む人々は避難するよう言われた。"
+    },
+    {
+      "source": "original",
+      "label": "配達",
+      "en": "The shop delivers within a ten-mile radius.",
+      "ja": "その店は半径10マイル圏内に配達する。"
+    },
+    {
+      "source": "original",
+      "label": "計算",
+      "en": "The area of a circle depends on the square of its radius.",
+      "ja": "円の面積は半径の2乗で決まる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "If the radius is 4 cm, the diameter is 8 cm.",
+      "ja": "半径が4センチなら、直径は8センチだ。"
+    }
+  ],
+  "check_points": [
+    "within a radius of A(〜の半径内に)が言えるか",
+    "複数形 radii と diameter との関係が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・地域の長文で「半径〜圏内」。within a radius of の型が大事。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6615
+    }
+  ]
+}

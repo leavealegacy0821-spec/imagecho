@@ -1,0 +1,94 @@
+{
+  "word": "axis",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈæksɪs/",
+  "core_image": {
+    "text": "まわりがそれを中心に回る・並ぶ1本の線",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"82\" r=\"45\"/><line x1=\"100\" y1=\"20\" x2=\"140\" y2=\"144\"/><ellipse cx=\"120\" cy=\"82\" rx=\"45\" ry=\"12\"/><path d=\"M60 55 q-15 -25 25 -40\"/><polyline points=\"78,10 85,15 79,22\"/></g><text x=\"195\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">軸</text></svg>"
+  },
+  "etymology": "ラテン語 axis(車の心棒・車軸)→ 車輪がその周りを回る棒 → ①(地球・回転の)軸 ②(グラフの)軸(x-axis / y-axis)③(対称の)中心線 ④(国どうしの)枢軸・連携の線",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "an imaginary line around which something turns, or a fixed line on a graph used for measuring; also, a line along which things are arranged."
+    }
+  ],
+  "cautions": [
+    "複数形は axes /ˈæksiːz/(ax「おの」の複数 axes と同じつづり)",
+    "the earth’s axis=地軸。地球は地軸を中心に回る(rotate on its axis)",
+    "graph の縦軸=the vertical axis / the y-axis、横軸=the horizontal axis / the x-axis",
+    "pivot は「くるっと回る一点」、axis は「回る中心の線」"
+  ],
+  "patterns": [
+    {
+      "form": "rotate / spin on its axis",
+      "meaning": "軸を中心に回る"
+    },
+    {
+      "form": "the earth’s axis",
+      "meaning": "地軸"
+    },
+    {
+      "form": "the x-axis / the y-axis",
+      "meaning": "x軸・y軸"
+    },
+    {
+      "form": "along an axis",
+      "meaning": "軸に沿って"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "地球",
+      "en": "The earth rotates on its axis once a day.",
+      "ja": "地球は1日に1回、地軸を中心に自転する。"
+    },
+    {
+      "source": "original",
+      "label": "傾き",
+      "en": "The tilt of the earth’s axis causes the seasons.",
+      "ja": "地軸の傾きが季節を生む。"
+    },
+    {
+      "source": "original",
+      "label": "グラフ",
+      "en": "Time is shown on the horizontal axis.",
+      "ja": "時間は横軸に示されている。"
+    },
+    {
+      "source": "original",
+      "label": "複数",
+      "en": "Label both axes of the graph clearly.",
+      "ja": "グラフの両方の軸にはっきり名前をつけなさい。"
+    },
+    {
+      "source": "original",
+      "label": "対称",
+      "en": "The design is symmetrical along its central axis.",
+      "ja": "そのデザインは中心軸に沿って左右対称だ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "A door turns on its hinges, which form a vertical axis.",
+      "ja": "扉はちょうつがいを軸にして回り、それが縦の軸になっている。"
+    }
+  ],
+  "check_points": [
+    "複数形 axes が言えるか",
+    "rotate on its axis(自転する)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理科・地理の長文で「地軸」、図表問題で「横軸・縦軸」。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6613
+    }
+  ]
+}

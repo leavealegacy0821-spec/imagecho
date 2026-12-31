@@ -1,0 +1,99 @@
+{
+  "word": "arc",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ɑːrk/",
+  "core_image": {
+    "text": "円を切りとった弓なりの線",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"40\" y1=\"72\" x2=\"58\" y2=\"56\"/><line x1=\"40\" y1=\"72\" x2=\"25\" y2=\"92\"/><path d=\"M62 52 q65 -75 140 60\" stroke-dasharray=\"5 5\"/><circle cx=\"202\" cy=\"116\" r=\"6\"/></g><text x=\"130\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">弓なり</text></svg>"
+  },
+  "etymology": "ラテン語 arcus(弓)→ 弓の形に曲がった線 → ①(円の一部の)弧 ②弓なりの線・動き ③(動詞)弧を描いて動く ④(物語の)流れ・起伏(story arc)→ arch(アーチ)・archery(弓術)と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a curved line that is part of a circle; also, a curved shape or path."
+    },
+    {
+      "pos": "動詞",
+      "text": "to move in or form a curved line."
+    }
+  ],
+  "cautions": [
+    "arch は「建物のアーチ(弓形の構造物)」、arc は「線・動きとしての弧」",
+    "ark(ノアの箱舟)と同じ発音なので書き分けに注意",
+    "動詞は自動詞が多い:The ball arced over the wall.(弧を描いて飛んだ)",
+    "curve は曲がった線全般、arc は「円の一部のような」きれいな弓なり"
+  ],
+  "patterns": [
+    {
+      "form": "in an arc",
+      "meaning": "弧を描いて"
+    },
+    {
+      "form": "the arc of A",
+      "meaning": "A の弧・軌道"
+    },
+    {
+      "form": "arc over / across A",
+      "meaning": "A の上を弧を描いて進む"
+    },
+    {
+      "form": "a story arc",
+      "meaning": "物語の流れ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "ボール",
+      "en": "The ball flew in a high arc and landed behind the goal.",
+      "ja": "ボールは高い弧を描いてゴールの後ろに落ちた。"
+    },
+    {
+      "source": "original",
+      "label": "虹",
+      "en": "A rainbow forms an arc across the sky.",
+      "ja": "虹は空に弧をかける。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The diver arced through the air into the pool.",
+      "ja": "飛びこみ選手は空中で弧を描いてプールに入った。"
+    },
+    {
+      "source": "original",
+      "label": "図形",
+      "en": "An arc is part of the circumference of a circle.",
+      "ja": "弧は円周の一部である。"
+    },
+    {
+      "source": "original",
+      "label": "物語",
+      "en": "The main character’s arc moves from fear to courage.",
+      "ja": "主人公の歩みは恐れから勇気へと変わっていく。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The bridge has a stone arch, and its shadow makes an arc on the water.",
+      "ja": "その橋には石のアーチがあり、その影が水面に弧をつくる。"
+    }
+  ],
+  "check_points": [
+    "arch との違いが言えるか",
+    "in an arc(弧を描いて)が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・スポーツの長文で「弧・軌道」。arch・ark とのつづりの区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6616
+    }
+  ]
+}

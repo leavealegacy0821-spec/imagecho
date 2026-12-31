@@ -1,0 +1,94 @@
+{
+  "word": "diameter",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/daɪˈæmɪtər/",
+  "core_image": {
+    "text": "円の中心を通って端から端までわたる線",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"55\"/><line x1=\"65\" y1=\"80\" x2=\"175\" y2=\"80\"/><circle cx=\"120\" cy=\"80\" r=\"2.5\"/></g><text x=\"120\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">直径</text><text x=\"205\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">端から端</text></svg>"
+  },
+  "etymology": "dia(〜を通って・横切って)+ meter(はかる)→ 横切ってはかった長さ → ①直径 ②(管・穴・木の幹などの)太さ・さしわたし → in diameter=直径で",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a straight line passing through the center of a circle from one side to the other; also, the length of this line."
+    }
+  ],
+  "cautions": [
+    "「直径〜」は A in diameter:10 cm in diameter(have a diameter of 10 cm とも言う)",
+    "radius(半径)の2倍。diameter=2 × radius",
+    "dia-(横切って)は diagonal(対角線)・dialogue(言葉が行き交う)と同じ",
+    "circumference は「円のまわりの長さ(円周)」"
+  ],
+  "patterns": [
+    {
+      "form": "A in diameter",
+      "meaning": "直径 A"
+    },
+    {
+      "form": "have a diameter of A",
+      "meaning": "直径が A ある"
+    },
+    {
+      "form": "the diameter of A",
+      "meaning": "A の直径"
+    },
+    {
+      "form": "twice the radius",
+      "meaning": "半径の2倍"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "円",
+      "en": "The diameter of a circle is twice its radius.",
+      "ja": "円の直径は半径の2倍だ。"
+    },
+    {
+      "source": "original",
+      "label": "大きさ",
+      "en": "The pizza is 30 centimeters in diameter.",
+      "ja": "そのピザは直径30センチだ。"
+    },
+    {
+      "source": "original",
+      "label": "木",
+      "en": "The old tree has a diameter of more than three meters.",
+      "ja": "その老木は直径が3メートル以上ある。"
+    },
+    {
+      "source": "original",
+      "label": "惑星",
+      "en": "Jupiter’s diameter is about eleven times that of the earth.",
+      "ja": "木星の直径は地球の約11倍だ。"
+    },
+    {
+      "source": "original",
+      "label": "管",
+      "en": "Water flows faster through a pipe with a small diameter.",
+      "ja": "水は直径の小さい管を通るほうが速く流れる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Measure the diameter, not the distance around the edge.",
+      "ja": "ふちのまわりの長さではなく、直径をはかりなさい。"
+    }
+  ],
+  "check_points": [
+    "A in diameter(直径 A)の型が言えるか",
+    "radius・circumference との違いが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理科・図形の長文、計算の出る説明文。in diameter の型。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6614
+    }
+  ]
+}

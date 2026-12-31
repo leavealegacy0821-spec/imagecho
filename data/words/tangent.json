@@ -1,0 +1,94 @@
+{
+  "word": "tangent",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈtændʒənt/",
+  "core_image": {
+    "text": "円にちょっと触れてそのまま離れていく線",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"95\" cy=\"90\" r=\"45\"/><line x1=\"30\" y1=\"45\" x2=\"215\" y2=\"45\"/><circle cx=\"95\" cy=\"45\" r=\"3\"/><line x1=\"150\" y1=\"45\" x2=\"210\" y2=\"30\"/><polyline points=\"202.3,28 210,30 204.1,35.4\"/></g><text x=\"180\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">触れて</text><text x=\"180\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">離れる</text></svg>"
+  },
+  "etymology": "tang(触れる ← tangere)+ -ent(〜している)→ (円に)触れているもの → ①接線 ②(話の)脱線・本筋からそれること(go off on a tangent=円に触れた線が勝手に外へ飛んでいく)→ tangible(触れられる)・contact と同じ根",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a straight line that touches a curve at one point without crossing it; also, a sudden change to a different subject."
+    }
+  ],
+  "cautions": [
+    "go off on a tangent=(話が)急に脇道へそれる。入試の言いかえ(digress)で出る",
+    "形容詞 tangential=接線の・本筋からそれた(関係が薄い)",
+    "tangible(触れられる・具体的な)と同じ「触れる」の根",
+    "digression は「話の脇道」そのもの、tangent は「本筋から触れて離れていく」動きの絵"
+  ],
+  "patterns": [
+    {
+      "form": "go off on / at a tangent",
+      "meaning": "話が脇道へそれる"
+    },
+    {
+      "form": "a tangent to a circle",
+      "meaning": "円の接線"
+    },
+    {
+      "form": "tangential",
+      "meaning": "本筋からそれた・接線の"
+    },
+    {
+      "form": "on a tangent",
+      "meaning": "脱線して"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "Draw a tangent to the circle at point A.",
+      "ja": "点 A で円に接線を引きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "脱線",
+      "en": "Our teacher often goes off on a tangent about his travels.",
+      "ja": "先生はよく自分の旅行の話へ脱線する。"
+    },
+    {
+      "source": "original",
+      "label": "会議",
+      "en": "Let’s not go off on a tangent; we need to decide today.",
+      "ja": "脇道にそれないようにしよう。今日決める必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "His comment was only tangential to the main issue.",
+      "ja": "彼の発言は主な問題とはあまり関係がなかった。"
+    },
+    {
+      "source": "original",
+      "label": "物理",
+      "en": "When the string breaks, the ball flies off along a tangent.",
+      "ja": "ひもが切れると、ボールは接線に沿って飛んでいく。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The story was full of tangents, so I lost the main point.",
+      "ja": "話が脱線だらけで、要点がわからなくなった。"
+    }
+  ],
+  "check_points": [
+    "go off on a tangent の意味が言えるか",
+    "tangential(本筋からそれた)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "go off on a tangent(話がそれる)が会話・長文で出る。tangible との語源のつながり。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6617
+    }
+  ]
+}
