@@ -1,0 +1,94 @@
+{
+  "word": "stabilize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsteɪbəlaɪz/",
+  "core_image": {
+    "text": "ぐらつくものを支えて揺れなくする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"100\" y=\"100\" width=\"40\" height=\"40\"/><rect x=\"95\" y=\"65\" width=\"50\" height=\"35\"/><rect x=\"105\" y=\"35\" width=\"30\" height=\"30\"/><line x1=\"55\" y1=\"140\" x2=\"95\" y2=\"72\"/><line x1=\"185\" y1=\"140\" x2=\"145\" y2=\"72\"/></g><text x=\"200\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">安定</text><text x=\"45\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">支え</text></svg>"
+  },
+  "etymology": "stable(しっかり立っている ← stare 立つ)+ -ize(〜にする)→ しっかり立った状態にする → ①(物・状態を)安定させる ②(物価・病状が)安定する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to become or make something steady and unlikely to change or move."
+    }
+  ],
+  "cautions": [
+    "他動詞(stabilize prices 物価を安定させる)と自動詞(The patient's condition has stabilized. 容態が安定した)の両方",
+    "経済・医療の長文の定番:stabilize the economy / the currency / his condition",
+    "steady(ゆれずに一定)の状態を「作り出す」のが stabilize。fix は「固定する・直す」",
+    "名詞 stability(安定)・stabilization(安定化)、反対は destabilize(不安定にする)"
+  ],
+  "patterns": [
+    {
+      "form": "stabilize A",
+      "meaning": "A を安定させる"
+    },
+    {
+      "form": "S stabilize(自動詞)",
+      "meaning": "S が安定する"
+    },
+    {
+      "form": "stabilize prices / the economy",
+      "meaning": "物価・経済を安定させる"
+    },
+    {
+      "form": "destabilize A",
+      "meaning": "A を不安定にする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "経済",
+      "en": "The government raised interest rates to stabilize prices.",
+      "ja": "政府は物価を安定させるために金利を上げた。"
+    },
+    {
+      "source": "original",
+      "label": "容態",
+      "en": "After the operation, his condition stabilized.",
+      "ja": "手術のあと、彼の容態は安定した。"
+    },
+    {
+      "source": "original",
+      "label": "物",
+      "en": "Put a stone under the table leg to stabilize it.",
+      "ja": "テーブルの脚の下に石を入れてぐらつかないようにしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Political stability is necessary for economic growth.",
+      "ja": "経済成長には政治の安定が必要だ。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "False news can destabilize a whole society.",
+      "ja": "うそのニュースは社会全体を不安定にしかねない。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The doctors first stabilized the patient and then normalized his blood sugar.",
+      "ja": "医師たちはまず患者の容態を安定させ、それから血糖値を正常に戻した。"
+    }
+  ],
+  "check_points": [
+    "stabilize の自動詞・他動詞の両方が使えるか",
+    "stability / destabilize の派生語がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "経済・医療の長文で stabilize prices / condition。stability の派生語問題。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6646
+    }
+  ]
+}

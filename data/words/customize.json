@@ -1,0 +1,94 @@
+{
+  "word": "customize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈkʌstəmaɪz/",
+  "core_image": {
+    "text": "既製品に手を加えて自分用に作りかえる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"35\" y2=\"95\"/><line x1=\"50\" y1=\"75\" x2=\"110\" y2=\"90\"/><rect x=\"115\" y=\"80\" width=\"80\" height=\"60\"/><line x1=\"115\" y1=\"100\" x2=\"195\" y2=\"100\"/><polygon points=\"155,28 162,43 178,45 166,55 169,70 155,62 141,70 144,55 132,45 148,43\"/></g><text x=\"205\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自分用</text></svg>"
+  },
+  "etymology": "custom(注文 ← 「得意客のなじみの注文」)+ -ize(〜にする)→ 客の注文に合わせて作る → ①(製品・設定を)好みに合わせて作りかえる ②(サービスを)客ごとに調整する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change something so that it suits a particular person or purpose."
+    }
+  ],
+  "cautions": [
+    "custom(習慣)の別の意味「得意客・注文」から。custom-made は「注文仕立ての」(ready-made 既製の の反対)",
+    "機能・形・設定を「自分の使い方に合うように変える」。customize the settings(設定を変える)",
+    "personalize は「その人の名前・好みを入れて、その人だけの物にする」。customize は機能面を作りかえる感じが強い",
+    "standardize(みんな同じにする)の反対向き"
+  ],
+  "patterns": [
+    {
+      "form": "customize A",
+      "meaning": "A を(好み・目的に合わせて)作りかえる"
+    },
+    {
+      "form": "customize A to B",
+      "meaning": "A を B に合わせて調整する"
+    },
+    {
+      "form": "customized A",
+      "meaning": "特注の A・カスタマイズされた A"
+    },
+    {
+      "form": "custom-made",
+      "meaning": "注文仕立ての"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "設定",
+      "en": "You can customize the screen by changing the colors and icons.",
+      "ja": "色やアイコンを変えて画面をカスタマイズできる。"
+    },
+    {
+      "source": "original",
+      "label": "製品",
+      "en": "He customized his bike with a bigger seat and new lights.",
+      "ja": "彼は大きなサドルと新しいライトで自転車を自分用に作りかえた。"
+    },
+    {
+      "source": "original",
+      "label": "調整",
+      "en": "The course can be customized to the needs of each student.",
+      "ja": "その講座は生徒1人1人のニーズに合わせて調整できる。"
+    },
+    {
+      "source": "original",
+      "label": "注文",
+      "en": "She wore a custom-made dress to the party.",
+      "ja": "彼女はパーティーに注文仕立てのドレスを着ていった。"
+    },
+    {
+      "source": "original",
+      "label": "サービス",
+      "en": "Online shops customize their advertisements for each user.",
+      "ja": "ネット店は利用者ごとに広告を調整している。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Mass production standardizes goods, but 3D printing lets us customize them.",
+      "ja": "大量生産は製品を規格化するが、3Dプリンターは製品を作りかえることを可能にする。"
+    }
+  ],
+  "check_points": [
+    "customize が「既製の物を目的に合わせて作りかえる」だとわかるか",
+    "custom-made / ready-made の対比が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で大量生産(standardize)と個別対応(customize)の対比。custom-made の意味。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6640
+    }
+  ]
+}

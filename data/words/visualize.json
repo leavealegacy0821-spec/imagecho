@@ -1,0 +1,94 @@
+{
+  "word": "visualize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈvɪʒuəlaɪz/",
+  "core_image": {
+    "text": "見えないものを頭の中で見える形にする",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"45\" cy=\"52\" r=\"10\"/><line x1=\"45\" y1=\"62\" x2=\"45\" y2=\"106\"/><line x1=\"45\" y1=\"106\" x2=\"35\" y2=\"140\"/><line x1=\"45\" y1=\"106\" x2=\"55\" y2=\"140\"/><line x1=\"45\" y1=\"75\" x2=\"30\" y2=\"95\"/><line x1=\"45\" y1=\"75\" x2=\"60\" y2=\"95\"/><circle cx=\"64\" cy=\"38\" r=\"3\"/><circle cx=\"76\" cy=\"28\" r=\"5\"/><ellipse cx=\"150\" cy=\"45\" rx=\"60\" ry=\"32\"/><polygon points=\"130,50 150,30 170,50\"/><rect x=\"135\" y=\"50\" width=\"30\" height=\"20\"/></g><text x=\"150\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">思いうかべる</text></svg>"
+  },
+  "etymology": "visual(目で見る ← videre 見る)+ -ize(〜にする)→ 目に見える形にする → ①(頭の中で)思いうかべる ②(データ・考えを)図にして見えるようにする",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to form a picture of someone or something in your mind; to show information as a picture."
+    }
+  ],
+  "cautions": [
+    "imagine とほぼ同じだが、visualize は「絵として目に見えるように」思いうかべる点が強い",
+    "型:visualize A doing / visualize what S V / visualize A as B(A を B として思いうかべる)。後ろに to do は来ない",
+    "もう1つの意味「(データを)可視化する」:visualize data with graphs",
+    "名詞 visualization(視覚化・イメージトレーニング)"
+  ],
+  "patterns": [
+    {
+      "form": "visualize A",
+      "meaning": "A を思いうかべる"
+    },
+    {
+      "form": "visualize A doing",
+      "meaning": "A が〜するのを思いうかべる"
+    },
+    {
+      "form": "visualize what S V",
+      "meaning": "何が〜かを思いうかべる"
+    },
+    {
+      "form": "visualize data",
+      "meaning": "データを可視化する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "思いうかべる",
+      "en": "Close your eyes and visualize a quiet beach.",
+      "ja": "目を閉じて、静かな浜辺を思いうかべなさい。"
+    },
+    {
+      "source": "original",
+      "label": "doing",
+      "en": "Before the race, she visualized herself crossing the finish line.",
+      "ja": "レースの前、彼女は自分がゴールを切る姿を思いうかべた。"
+    },
+    {
+      "source": "original",
+      "label": "what",
+      "en": "It is hard to visualize what the city looked like 100 years ago.",
+      "ja": "100年前にその町がどんな姿だったか思いうかべるのは難しい。"
+    },
+    {
+      "source": "original",
+      "label": "可視化",
+      "en": "The software visualizes data as colorful charts.",
+      "ja": "そのソフトはデータを色あざやかなグラフにして見えるようにする。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "Visualization is a common training method among athletes.",
+      "ja": "イメージトレーニングは選手によくある練習方法だ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "I can imagine a world without war, but I can't visualize it clearly.",
+      "ja": "戦争のない世界を想像はできるが、はっきりと思いえがくことはできない。"
+    }
+  ],
+  "check_points": [
+    "visualize A doing の型が使えるか(to do にしない)",
+    "「データを可視化する」の意味もわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "visualize A doing の語法と、imagine との言いかえ。データの可視化の文脈も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6647
+    }
+  ]
+}

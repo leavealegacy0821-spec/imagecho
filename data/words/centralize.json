@@ -1,0 +1,94 @@
+{
+  "word": "centralize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈsentrəlaɪz/",
+  "core_image": {
+    "text": "ばらばらの力を中心1か所に集める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"16\"/><circle cx=\"30\" cy=\"25\" r=\"6\"/><circle cx=\"210\" cy=\"25\" r=\"6\"/><circle cx=\"30\" cy=\"135\" r=\"6\"/><circle cx=\"210\" cy=\"135\" r=\"6\"/><line x1=\"38\" y1=\"32\" x2=\"104\" y2=\"70\"/><polyline points=\"99.8,63.2 104,70 96,69.8\"/><line x1=\"202\" y1=\"32\" x2=\"136\" y2=\"70\"/><polyline points=\"144,69.8 136,70 140.2,63.2\"/><line x1=\"38\" y1=\"128\" x2=\"104\" y2=\"90\"/><polyline points=\"96,90.2 104,90 99.8,96.8\"/><line x1=\"202\" y1=\"128\" x2=\"136\" y2=\"90\"/><polyline points=\"140.2,96.8 136,90 144,90.2\"/></g><text x=\"120\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1か所に集める</text></svg>"
+  },
+  "etymology": "central(中心の ← center 中心)+ -ize(〜にする)→ 中心に寄せる → ①(権力・管理を)中央に集める・一元化する ②(施設・情報を)1か所にまとめる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to bring power, control, or activities under one central authority or place."
+    }
+  ],
+  "cautions": [
+    "centralize power(権力を中央に集める)=中央集権。反対は decentralize(分散させる・地方分権にする)",
+    "a centralized system(一元化されたしくみ)は「決定が速い」反面「地方の声が届きにくい」と長文で比べられる",
+    "concentrate は「力・注意を1点に集める」一般語。centralize は管理・権限・組織に使う",
+    "名詞 centralization(中央集権化・一元化)"
+  ],
+  "patterns": [
+    {
+      "form": "centralize power",
+      "meaning": "権力を中央に集める"
+    },
+    {
+      "form": "a centralized system",
+      "meaning": "一元化されたしくみ"
+    },
+    {
+      "form": "centralize A in B",
+      "meaning": "A を B に集める"
+    },
+    {
+      "form": "decentralize A",
+      "meaning": "A を分散させる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "権力",
+      "en": "The new government centralized power in the capital.",
+      "ja": "新政府は権力を首都に集中させた。"
+    },
+    {
+      "source": "original",
+      "label": "管理",
+      "en": "The company centralized its data in one system.",
+      "ja": "その会社はデータを1つのシステムに一元化した。"
+    },
+    {
+      "source": "original",
+      "label": "しくみ",
+      "en": "A centralized system can make decisions quickly.",
+      "ja": "中央集権的なしくみは決定を早く下せる。"
+    },
+    {
+      "source": "original",
+      "label": "反対",
+      "en": "Many people want to decentralize power and give more to local areas.",
+      "ja": "多くの人が権力を分散させ、地方にもっと与えることを望んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The centralization of medical records has improved patient care.",
+      "ja": "医療記録の一元化で患者のケアがよくなった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Rather than centralize all offices in Tokyo, the firm spread them across the country.",
+      "ja": "すべての事務所を東京に集めるのではなく、その会社は全国に分散させた。"
+    }
+  ],
+  "check_points": [
+    "centralize ⇔ decentralize の対比がわかるか",
+    "centralize power(中央集権)の意味が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・政治系の長文で「中央集権 vs 地方分権」。decentralize との対比。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6645
+    }
+  ]
+}

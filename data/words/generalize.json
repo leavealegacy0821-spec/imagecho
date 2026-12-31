@@ -1,0 +1,94 @@
+{
+  "word": "generalize",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˈdʒenərəlaɪz/",
+  "core_image": {
+    "text": "少しの例から「全部そうだ」と広げる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"100\" cy=\"128\" r=\"5\"/><circle cx=\"120\" cy=\"128\" r=\"5\"/><circle cx=\"140\" cy=\"128\" r=\"5\"/><line x1=\"112\" y1=\"118\" x2=\"60\" y2=\"62\"/><polyline points=\"62,69.8 60,62 67.6,64.5\"/><line x1=\"120\" y1=\"118\" x2=\"120\" y2=\"62\"/><polyline points=\"116.2,69 120,62 123.8,69\"/><line x1=\"128\" y1=\"118\" x2=\"180\" y2=\"62\"/><polyline points=\"172.4,64.5 180,62 178,69.8\"/><ellipse cx=\"120\" cy=\"40\" rx=\"95\" ry=\"18\"/></g><text x=\"50\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">少しの例</text><text x=\"120\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">全部そうだ</text></svg>"
+  },
+  "etymology": "general(種類全体の ← genus 種類・生まれ)+ -ize(〜にする)→ 一部の例を種類全体に当てはめる → ①一般化する・一般論を言う ②(不十分な例から)決めつける ③(知識・制度を)広める",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to make a general statement based on a few examples; to apply something more widely."
+    }
+  ],
+  "cautions": [
+    "自動詞が多い:generalize about A(A について一般論を言う)/ generalize from A(A から一般化する)",
+    "「少ない例で決めつける」というよくない意味でよく使う:It is dangerous to generalize.",
+    "名詞 generalization は「一般化・(安易な)決めつけ」。a sweeping generalization(大ざっぱな決めつけ)",
+    "specialize(1つにしぼって深める)の反対向き"
+  ],
+  "patterns": [
+    {
+      "form": "generalize about A",
+      "meaning": "A について一般論を言う"
+    },
+    {
+      "form": "generalize from A",
+      "meaning": "A から一般化する"
+    },
+    {
+      "form": "It is dangerous to generalize",
+      "meaning": "一般化するのは危険だ"
+    },
+    {
+      "form": "a sweeping generalization",
+      "meaning": "大ざっぱな決めつけ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "決めつけ",
+      "en": "You can't generalize about a country from one trip.",
+      "ja": "1回の旅行でその国について一般論を言うことはできない。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "It is dangerous to generalize from a few examples.",
+      "ja": "少数の例から一般化するのは危険だ。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "\"All teenagers are lazy\" is a sweeping generalization.",
+      "ja": "「10代はみな怠け者だ」は大ざっぱな決めつけだ。"
+    },
+    {
+      "source": "original",
+      "label": "研究",
+      "en": "The results of this small study cannot be generalized to all people.",
+      "ja": "この小規模な研究の結果をすべての人に当てはめることはできない。"
+    },
+    {
+      "source": "original",
+      "label": "一般論",
+      "en": "Generally speaking, older people go to bed earlier.",
+      "ja": "一般的に言って、年配の人は早く寝る。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Instead of generalizing about all science, she decided to specialize in physics.",
+      "ja": "科学全体について一般論を言うのではなく、彼女は物理学を専門にすることにした。"
+    }
+  ],
+  "check_points": [
+    "generalize from / about の前置詞が使えるか",
+    "generalization が「安易な決めつけ」の意味になることがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "評論・論説文で「少数の例から一般化する危険」。sweeping generalization の言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6643
+    }
+  ]
+}
