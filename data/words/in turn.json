@@ -1,0 +1,98 @@
+{
+  "word": "in turn",
+  "pos": [
+    "副詞句"
+  ],
+  "ipa": "/ɪn ˈtɜːrn/",
+  "core_image": {
+    "text": "順番が回ってきて次へ渡る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"55\" y1=\"30\" x2=\"103\" y2=\"30\"/><polyline points=\"96,26.2 103,30 96,33.8\"/><line x1=\"135\" y1=\"30\" x2=\"183\" y2=\"30\"/><polyline points=\"176,26.2 183,30 176,33.8\"/></g><text x=\"120\" y=\"15\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">次々と</text></svg>"
+  },
+  "etymology": "in(〜の中で)+ turn(順番・回ること)→ 順番の輪の中で → ①順番に・交代で(1人ずつ)②(A が B を起こし、B が)今度は・その結果として(順に次へ伝わる)",
+  "en_definitions": [
+    {
+      "pos": "副詞句",
+      "text": "one after the other, in a fixed order."
+    },
+    {
+      "pos": "副詞句",
+      "text": "as a result of something in a series of events."
+    }
+  ],
+  "cautions": [
+    "2つの意味:「順番に」(= one after another)と「今度は・その結果として」(連鎖)。長文では後者が多い",
+    "A causes B, which in turn causes C(AがBを起こし、それがさらにCを起こす)の形が頻出",
+    "by turns は「2つがかわるがわる」、in turn は「順番が次へ移っていく」",
+    "take turns (~ing)=交代で〜する"
+  ],
+  "patterns": [
+    {
+      "form": "in turn",
+      "meaning": "順番に・今度は"
+    },
+    {
+      "form": "A, which in turn B",
+      "meaning": "Aが、それがさらにB"
+    },
+    {
+      "form": "take turns ~ing",
+      "meaning": "交代で〜する"
+    },
+    {
+      "form": "It's your turn.",
+      "meaning": "あなたの番だ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "順番",
+      "en": "The students spoke in turn about their summer.",
+      "ja": "生徒たちは順番に夏休みについて話した。"
+    },
+    {
+      "source": "original",
+      "label": "連鎖",
+      "en": "Stress causes poor sleep, which in turn affects your health.",
+      "ja": "ストレスは睡眠不足を招き、それがさらに健康に影響する。"
+    },
+    {
+      "source": "original",
+      "label": "今度は",
+      "en": "She helped me, and I in turn helped her brother.",
+      "ja": "彼女が私を助け、今度は私が彼女の弟を助けた。"
+    },
+    {
+      "source": "original",
+      "label": "交代",
+      "en": "We took turns driving the car.",
+      "ja": "私たちは交代で車を運転した。"
+    },
+    {
+      "source": "original",
+      "label": "番",
+      "en": "Wait until it is your turn.",
+      "ja": "自分の番まで待ちなさい。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "The guests entered the room one after another.",
+      "ja": "客は次々と部屋に入った(= in turn)。"
+    }
+  ],
+  "check_points": [
+    "in turn の2つの意味を言えるか",
+    "A, which in turn B の形を訳せるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文の因果関係の連鎖で頻出。one after another / take turns との関連。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 227
+    }
+  ]
+}

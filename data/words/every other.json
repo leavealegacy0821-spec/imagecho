@@ -1,0 +1,102 @@
+{
+  "word": "every other",
+  "pos": [
+    "形容詞句"
+  ],
+  "ipa": "/ˌevri ˈʌðər/",
+  "core_image": {
+    "text": "1つ飛ばしで並ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"20\" y=\"80\" width=\"30\" height=\"30\"/><rect x=\"60\" y=\"80\" width=\"30\" height=\"30\"/><rect x=\"100\" y=\"80\" width=\"30\" height=\"30\"/><rect x=\"140\" y=\"80\" width=\"30\" height=\"30\"/><rect x=\"180\" y=\"80\" width=\"30\" height=\"30\"/><circle cx=\"35\" cy=\"95\" r=\"8\"/><circle cx=\"115\" cy=\"95\" r=\"8\"/><circle cx=\"195\" cy=\"95\" r=\"8\"/><path d=\"M38 72 Q75 45 112 72\"/><path d=\"M118 72 Q155 45 192 72\"/></g><text x=\"115\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1つおき</text></svg>"
+  },
+  "etymology": "every(どの〜も)+ other(もう一方の)→ 2つのうち「もう一方」ごと → ①1つおきの(every other day=1日おきに)②(every other+名詞で)ほかのすべての",
+  "en_definitions": [
+    {
+      "pos": "形容詞句",
+      "text": "used to show that something happens or is done once in each group of two (every other day = on alternate days)."
+    },
+    {
+      "pos": "形容詞句",
+      "text": "all the others in a group."
+    }
+  ],
+  "cautions": [
+    "every other day=1日おきに(= every two days / every second day)。「毎日」ではない",
+    "後ろは単数名詞:every other week(×weeks)",
+    "「ほかのすべての」の意味もある:Every other student agreed.(ほかの生徒はみな賛成した)",
+    "every few days(数日ごとに)/every three days(3日ごとに)と並べて覚える"
+  ],
+  "patterns": [
+    {
+      "form": "every other day",
+      "meaning": "1日おきに"
+    },
+    {
+      "form": "every other week",
+      "meaning": "隔週で"
+    },
+    {
+      "form": "every other line",
+      "meaning": "1行おきに"
+    },
+    {
+      "form": "every second A",
+      "meaning": "1つおきのA"
+    },
+    {
+      "form": "every other + 単数名詞",
+      "meaning": "ほかのすべての〜"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "日",
+      "en": "I go swimming every other day.",
+      "ja": "私は1日おきに泳ぎに行く。"
+    },
+    {
+      "source": "original",
+      "label": "週",
+      "en": "The club meets every other Saturday.",
+      "ja": "そのクラブは隔週の土曜日に集まる。"
+    },
+    {
+      "source": "original",
+      "label": "行",
+      "en": "Please write on every other line.",
+      "ja": "1行おきに書いてください。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "Take this medicine every two days. = Take it every other day.",
+      "ja": "この薬は1日おきに飲みなさい。"
+    },
+    {
+      "source": "original",
+      "label": "ほかの",
+      "en": "Every other member agreed, but Ken said no.",
+      "ja": "ほかのメンバーは皆賛成したが、ケンは反対した。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The bus comes every ten minutes.",
+      "ja": "バスは10分ごとに来る(every+数+複数名詞)。"
+    }
+  ],
+  "check_points": [
+    "every other day を「毎日」と誤らないか",
+    "every two days との言いかえができるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "every other day = every two days の言いかえ、和訳で出る。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 225
+    }
+  ]
+}
