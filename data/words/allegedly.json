@@ -1,0 +1,94 @@
+{
+  "word": "allegedly",
+  "pos": [
+    "副詞"
+  ],
+  "ipa": "/əˈledʒɪdli/",
+  "core_image": {
+    "text": "訴えた人の言い分では(まだ証明なし)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"75\" x2=\"115\" y2=\"68\"/><line x1=\"50\" y1=\"75\" x2=\"38\" y2=\"95\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"75\" x2=\"168\" y2=\"95\"/><line x1=\"180\" y1=\"75\" x2=\"192\" y2=\"95\"/></g><text x=\"112\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜したとされる</text><text x=\"180\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">証明なし</text></svg>"
+  },
+  "etymology": "allege(申し立てる ← ad 〜に対して + legare 訴えを送る)→ alleged(〜したと申し立てられた)+ -ly → 訴え・うわさの言い分では → 〜したとされる(事実かどうかはまだ証明されていない)",
+  "en_definitions": [
+    {
+      "pos": "副詞",
+      "text": "according to what someone says, although it has not been proved."
+    }
+  ],
+  "cautions": [
+    "事件・不正の報道で多用:The man allegedly stole $10,000.(盗んだとされる)。「盗んだ」と断定して訳さない",
+    "名詞の前の alleged:the alleged killer(殺人の容疑者)、動詞 allege that S V(〜だと申し立てる)、名詞 allegation(申し立て・疑惑)",
+    "reportedly=報道によると(情報の出どころが報道)、allegedly=告発・申し立てによると(悪いことの疑い)",
+    "発音は /əˈledʒɪdli/(-ed- をはっきり)"
+  ],
+  "patterns": [
+    {
+      "form": "S allegedly V",
+      "meaning": "〜したとされる"
+    },
+    {
+      "form": "the alleged A",
+      "meaning": "〜とされる A・容疑の A"
+    },
+    {
+      "form": "allege that S V",
+      "meaning": "〜だと申し立てる"
+    },
+    {
+      "form": "allegations of A",
+      "meaning": "A の疑惑"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "事件",
+      "en": "The manager allegedly took money from the company.",
+      "ja": "その支配人は会社のお金を取ったとされている。"
+    },
+    {
+      "source": "original",
+      "label": "容疑",
+      "en": "Police arrested the alleged thief at the station.",
+      "ja": "警察は窃盗の容疑者を駅で逮捕した。"
+    },
+    {
+      "source": "original",
+      "label": "申し立て",
+      "en": "She alleges that she was treated unfairly at work.",
+      "ja": "彼女は職場で不当に扱われたと申し立てている。"
+    },
+    {
+      "source": "original",
+      "label": "疑惑",
+      "en": "The minister denied the allegations of bribery.",
+      "ja": "大臣は収賄の疑惑を否定した。"
+    },
+    {
+      "source": "original",
+      "label": "未証明",
+      "en": "The singer allegedly used drugs, but nothing has been proved.",
+      "ja": "その歌手は薬物を使ったとされるが、何も証明されていない。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The company reportedly lost money, and its boss allegedly hid the losses.",
+      "ja": "その会社は損失を出したと報じられ、社長はその損失を隠したとされる。"
+    }
+  ],
+  "check_points": [
+    "allegedly を断定で訳さず「〜したとされる」と取れるか",
+    "alleged / allege / allegation の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース・社会問題の長文で「〜したとされる(未証明)」。断定との区別が内容一致でねらわれる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6632
+    }
+  ]
+}

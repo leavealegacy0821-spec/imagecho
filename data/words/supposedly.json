@@ -1,0 +1,94 @@
+{
+  "word": "supposedly",
+  "pos": [
+    "副詞"
+  ],
+  "ipa": "/səˈpoʊzɪdli/",
+  "core_image": {
+    "text": "「〜ということになっている」が疑わしい",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"25\" y=\"40\" width=\"60\" height=\"75\"/><line x1=\"35\" y1=\"58\" x2=\"75\" y2=\"58\"/><line x1=\"35\" y1=\"73\" x2=\"75\" y2=\"73\"/><line x1=\"35\" y1=\"88\" x2=\"65\" y2=\"88\"/><line x1=\"92\" y1=\"75\" x2=\"150\" y2=\"75\" stroke-dasharray=\"5 5\"/><polyline points=\"143,71.2 150,75 143,78.8\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"75\" x2=\"165\" y2=\"72\"/><line x1=\"165\" y1=\"72\" x2=\"172\" y2=\"64\"/><line x1=\"180\" y1=\"75\" x2=\"195\" y2=\"95\"/></g><text x=\"55\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜のはず</text><text x=\"121\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本当?</text></svg>"
+  },
+  "etymology": "suppose(下に置いて仮に立てる ← sub 下に + ponere 置く)→ supposed(〜だとされている)+ -ly → 一般にそう思われているが → ①〜ということになっている(が、話し手は疑っている)②建前では",
+  "en_definitions": [
+    {
+      "pos": "副詞",
+      "text": "according to what is generally believed or said, although you may doubt it."
+    }
+  ],
+  "cautions": [
+    "話し手の「本当かな」という疑いがにじむ。後に but / actually が来て否定されやすい",
+    "be supposed to do(〜することになっている・〜はずだ)と同じ根。This medicine is supposedly effective. ≒ It is supposed to be effective.",
+    "allegedly は「訴え・告発での言い分」(犯罪など)、supposedly は「世間でそう言われている・建前上」",
+    "発音は /-zɪd-/ で4音節(sup-pos-ed-ly)"
+  ],
+  "patterns": [
+    {
+      "form": "S is supposedly ...",
+      "meaning": "〜はそういうことになっている"
+    },
+    {
+      "form": "supposedly + 形容詞",
+      "meaning": "〜だとされる"
+    },
+    {
+      "form": "be supposed to do",
+      "meaning": "〜することになっている"
+    },
+    {
+      "form": "Supposedly, S V, but ...",
+      "meaning": "〜ということだが、実は…"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "疑い",
+      "en": "This diet supposedly helps you lose weight in a week, but I doubt it.",
+      "ja": "この食事法は1週間でやせられるということだが、私は疑っている。"
+    },
+    {
+      "source": "original",
+      "label": "されている",
+      "en": "The castle is supposedly haunted.",
+      "ja": "その城には幽霊が出るということになっている。"
+    },
+    {
+      "source": "original",
+      "label": "実は",
+      "en": "The room was supposedly cleaned, but there was dust everywhere.",
+      "ja": "部屋は掃除されたはずだったが、あちこちにほこりがあった。"
+    },
+    {
+      "source": "original",
+      "label": "建前",
+      "en": "He was supposedly working at home, but he was playing games.",
+      "ja": "彼は家で仕事をしているはずだったが、ゲームをしていた。"
+    },
+    {
+      "source": "original",
+      "label": "be supposed to",
+      "en": "You are supposed to take off your shoes here.",
+      "ja": "ここでは靴をぬぐことになっている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The suspect allegedly stole the car; the car was supposedly locked.",
+      "ja": "容疑者は車を盗んだとされ、その車には鍵がかかっていたはずだった。"
+    }
+  ],
+  "check_points": [
+    "supposedly に話し手の疑いがこもることがわかるか",
+    "be supposed to do との関係がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で「〜ということになっているが(実は…)」。be supposed to do と関連させて問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6631
+    }
+  ]
+}

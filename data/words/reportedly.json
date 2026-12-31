@@ -1,0 +1,94 @@
+{
+  "word": "reportedly",
+  "pos": [
+    "副詞"
+  ],
+  "ipa": "/rɪˈpɔːrtɪdli/",
+  "core_image": {
+    "text": "報道・伝わってきた話によると",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"25\" y=\"35\" width=\"75\" height=\"55\"/><line x1=\"25\" y1=\"100\" x2=\"100\" y2=\"100\"/><line x1=\"40\" y1=\"90\" x2=\"35\" y2=\"100\"/><line x1=\"85\" y1=\"90\" x2=\"90\" y2=\"100\"/><line x1=\"38\" y1=\"50\" x2=\"88\" y2=\"50\"/><line x1=\"38\" y1=\"62\" x2=\"88\" y2=\"62\"/><line x1=\"38\" y1=\"74\" x2=\"70\" y2=\"74\"/><line x1=\"108\" y1=\"65\" x2=\"160\" y2=\"65\"/><polyline points=\"153,61.2 160,65 153,68.8\"/><circle cx=\"185\" cy=\"52\" r=\"10\"/><line x1=\"185\" y1=\"62\" x2=\"185\" y2=\"106\"/><line x1=\"185\" y1=\"106\" x2=\"175\" y2=\"140\"/><line x1=\"185\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"185\" y1=\"75\" x2=\"172\" y2=\"95\"/><line x1=\"185\" y1=\"75\" x2=\"198\" y2=\"95\"/></g><text x=\"62\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">報道</text><text x=\"134\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">伝わる</text></svg>"
+  },
+  "etymology": "report(運んで戻る → 伝える ← re 戻して + portare 運ぶ)→ reported(伝えられた)+ -ly → 報道・伝聞として運ばれてきた話では → 伝えられるところによると・〜と報じられている",
+  "en_definitions": [
+    {
+      "pos": "副詞",
+      "text": "according to what people say or what has been said in the news."
+    }
+  ],
+  "cautions": [
+    "情報の出どころが「報道・人づて」で、話し手は確かめていない。The actor is reportedly ill. ≒ It is reported that the actor is ill.",
+    "書きかえ:S is reported to do / It is reported that S V(〜と報じられている)",
+    "allegedly は「悪いことをしたという申し立て」、reportedly は良い話・中立の話にも使える",
+    "according to reports(報道によれば)と同じ意味"
+  ],
+  "patterns": [
+    {
+      "form": "S reportedly V",
+      "meaning": "〜と報じられている"
+    },
+    {
+      "form": "S is reported to do",
+      "meaning": "〜すると報じられている"
+    },
+    {
+      "form": "It is reported that S V",
+      "meaning": "〜と報じられている"
+    },
+    {
+      "form": "according to reports",
+      "meaning": "報道によれば"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "報道",
+      "en": "The president reportedly plans to visit Japan next spring.",
+      "ja": "大統領は来春日本を訪れる予定だと報じられている。"
+    },
+    {
+      "source": "original",
+      "label": "人づて",
+      "en": "The singer is reportedly getting married this year.",
+      "ja": "その歌手は今年結婚するという話だ。"
+    },
+    {
+      "source": "original",
+      "label": "書きかえ1",
+      "en": "Ten people are reported to have been injured in the accident.",
+      "ja": "その事故で10人がけがをしたと報じられている。"
+    },
+    {
+      "source": "original",
+      "label": "書きかえ2",
+      "en": "It is reported that the fire started in the kitchen.",
+      "ja": "火事は台所から出たと報じられている。"
+    },
+    {
+      "source": "original",
+      "label": "数",
+      "en": "The painting reportedly sold for over a million dollars.",
+      "ja": "その絵は100万ドル以上で売れたと伝えられている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The company reportedly hired 500 new workers — good news, not an accusation.",
+      "ja": "その会社は新たに500人を雇ったと報じられている(告発ではなく良い知らせ)。"
+    }
+  ],
+  "check_points": [
+    "reportedly = It is reported that S V と書きかえられるか",
+    "allegedly との使い分けがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュースの長文。S is reported to do / It is reported that の書きかえとセット。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6633
+    }
+  ]
+}
