@@ -1,0 +1,94 @@
+{
+  "word": "recipient",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/rɪˈsɪpiənt/",
+  "core_image": {
+    "text": "差し出されたものを受け取る側の人",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"72\" x2=\"105\" y2=\"82\"/><line x1=\"180\" y1=\"72\" x2=\"135\" y2=\"82\"/><rect x=\"105\" y=\"70\" width=\"30\" height=\"22\"/><line x1=\"80\" y1=\"100\" x2=\"160\" y2=\"100\"/><polyline points=\"153,96.2 160,100 153,103.8\"/></g><text x=\"180\" y=\"15\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">受け取る人</text></svg>"
+  },
+  "etymology": "re(元へ・こちらへ)+ cip(取る ← capere)+ -ient(〜する人)→ こちらへ受け取る人 → ①受取人・受領者 ②(賞の)受賞者 ③(臓器・援助の)受け手 → receive の名詞の仲間(receipt・reception)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a person who receives something, such as a letter, prize, payment or organ."
+    }
+  ],
+  "cautions": [
+    "反対は sender(送り手)・donor(臓器・寄付の提供者)・giver",
+    "a recipient of A=A を受け取った人:a recipient of the Nobel Prize(ノーベル賞受賞者)",
+    "receiver は電話の受話器やラジオの受信機にも使うが、recipient は人に使う",
+    "receive → receipt(領収書)・reception(受付・歓迎会)・recipient と派生語が多い"
+  ],
+  "patterns": [
+    {
+      "form": "a recipient of A",
+      "meaning": "A の受取人・受賞者"
+    },
+    {
+      "form": "the recipient of an award",
+      "meaning": "賞の受賞者"
+    },
+    {
+      "form": "an organ / blood recipient",
+      "meaning": "臓器・輸血を受ける人"
+    },
+    {
+      "form": "donor and recipient",
+      "meaning": "提供者と受け手"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "手紙",
+      "en": "Write the recipient’s name and address clearly.",
+      "ja": "受取人の名前と住所をはっきり書きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "賞",
+      "en": "She was the youngest recipient of the award.",
+      "ja": "彼女はその賞の最年少受賞者だった。"
+    },
+    {
+      "source": "original",
+      "label": "臓器",
+      "en": "The donor and the recipient must have matching blood types.",
+      "ja": "提供者と受け手は血液型が合っていなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "援助",
+      "en": "The country is a major recipient of foreign aid.",
+      "ja": "その国は海外援助の主な受け手だ。"
+    },
+    {
+      "source": "original",
+      "label": "メール",
+      "en": "Check the recipient list before sending the email.",
+      "ja": "メールを送る前に受信者リストを確かめなさい。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The sender paid the postage, not the recipient.",
+      "ja": "郵便料金を払ったのは受取人ではなく送り主だった。"
+    }
+  ],
+  "check_points": [
+    "donor / sender と対になる語だとわかるか",
+    "receive の仲間(receipt, reception)が言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で「受賞者・受取人・(臓器の)受け手」。donor との対比。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6605
+    }
+  ]
+}

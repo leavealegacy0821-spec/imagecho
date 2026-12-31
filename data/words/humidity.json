@@ -1,0 +1,94 @@
+{
+  "word": "humidity",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/hjuːˈmɪdəti/",
+  "core_image": {
+    "text": "空気がどれだけ水を含んでいるか",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"105\" y=\"20\" width=\"30\" height=\"110\" rx=\"15\"/><circle cx=\"120\" cy=\"135\" r=\"18\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"50\"/><line x1=\"135\" y1=\"50\" x2=\"145\" y2=\"50\"/><line x1=\"135\" y1=\"70\" x2=\"145\" y2=\"70\"/><line x1=\"135\" y1=\"90\" x2=\"145\" y2=\"90\"/><path d=\"M40 70 q6 -12 12 0 q-6 10 -12 0\"/><path d=\"M180 60 q6 -12 12 0 q-6 10 -12 0\"/></g><text x=\"45\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">湿度</text><text x=\"190\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">%</text></svg>"
+  },
+  "etymology": "humid(しめった ← ラテン語 umere=ぬれている)+ -ity(度合い)→ しめり気の度合い → ①湿度 ②(天気が)蒸し暑いこと",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the amount of water in the air; also, the condition of the air being hot and wet."
+    }
+  ],
+  "cautions": [
+    "「湿度が高い・低い」は high / low humidity(× many / much humidity)",
+    "humid(形容詞)=蒸し暑い。日本の夏は hot and humid",
+    "moisture は肌や土などの「水分」、humidity は「空気の湿り具合」",
+    "relative humidity=相対湿度。天気予報・理科の長文で出る"
+  ],
+  "patterns": [
+    {
+      "form": "high / low humidity",
+      "meaning": "高い・低い湿度"
+    },
+    {
+      "form": "The humidity is 80 percent.",
+      "meaning": "湿度は80%だ"
+    },
+    {
+      "form": "heat and humidity",
+      "meaning": "暑さと湿気(蒸し暑さ)"
+    },
+    {
+      "form": "relative humidity",
+      "meaning": "相対湿度"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "夏",
+      "en": "I can stand the heat, but the humidity in Tokyo is terrible.",
+      "ja": "暑さはがまんできるが、東京の湿気はひどい。"
+    },
+    {
+      "source": "original",
+      "label": "予報",
+      "en": "The humidity will reach 90 percent this afternoon.",
+      "ja": "今日の午後、湿度は90%に達するだろう。"
+    },
+    {
+      "source": "original",
+      "label": "カビ",
+      "en": "High humidity causes mold to grow in the bathroom.",
+      "ja": "湿度が高いと浴室にカビが生える。"
+    },
+    {
+      "source": "original",
+      "label": "低湿度",
+      "en": "Low humidity in winter makes our throats dry.",
+      "ja": "冬の低い湿度でのどが乾燥する。"
+    },
+    {
+      "source": "original",
+      "label": "管理",
+      "en": "The museum keeps the humidity constant to protect the paintings.",
+      "ja": "美術館は絵を守るため湿度を一定に保っている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Humidity in the air turns into moisture on cold glass.",
+      "ja": "空気中の湿気は冷たいガラスの上で水滴になる。"
+    }
+  ],
+  "check_points": [
+    "「湿度が高い」を high humidity と言えるか",
+    "moisture との違いが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "気候・健康の長文、グラフ問題。high / low humidity の形容詞の選択。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6599
+    }
+  ]
+}

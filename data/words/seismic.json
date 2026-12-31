@@ -1,0 +1,94 @@
+{
+  "word": "seismic",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/ˈsaɪzmɪk/",
+  "core_image": {
+    "text": "大地を下からゆさぶる(地震の)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><polyline points=\"20,100 40,80 55,120 70,70 85,125 100,85 115,110 130,90\"/><rect x=\"160\" y=\"80\" width=\"40\" height=\"60\"/><line x1=\"155\" y1=\"70\" x2=\"150\" y2=\"62\"/><line x1=\"205\" y1=\"70\" x2=\"210\" y2=\"62\"/></g><text x=\"70\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ゆれ</text></svg>"
+  },
+  "etymology": "ギリシャ語 seismos(ゆれ・地震)+ -ic → ①地震の・地震による ②(比喩)根底からゆるがすほど大きな → seismic shift=大転換 / seismology=地震学",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "relating to or caused by earthquakes; also, having a very great effect."
+    }
+  ],
+  "cautions": [
+    "名詞の前に置く形容詞:seismic activity(地震活動)・seismic waves(地震波)",
+    "比喩で「根本からの大きな変化」:a seismic shift in public opinion=世論の大転換",
+    "earthquake は名詞。「地震の〜」と形容詞で言うときに seismic",
+    "seismology=地震学、seismologist=地震学者"
+  ],
+  "patterns": [
+    {
+      "form": "seismic activity",
+      "meaning": "地震活動"
+    },
+    {
+      "form": "seismic waves",
+      "meaning": "地震波"
+    },
+    {
+      "form": "a seismic shift / change",
+      "meaning": "根本的な大変化"
+    },
+    {
+      "form": "seismic intensity",
+      "meaning": "震度"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "活動",
+      "en": "Japan has a high level of seismic activity.",
+      "ja": "日本は地震活動が活発だ。"
+    },
+    {
+      "source": "original",
+      "label": "地震波",
+      "en": "Seismic waves travel through the earth at high speed.",
+      "ja": "地震波は高速で地球の中を伝わる。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "New buildings must meet strict seismic standards.",
+      "ja": "新しい建物は厳しい耐震基準を満たさなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "観測",
+      "en": "Scientists recorded unusual seismic signals near the volcano.",
+      "ja": "科学者は火山の近くで異常な地震の信号を記録した。"
+    },
+    {
+      "source": "original",
+      "label": "比喩",
+      "en": "The internet caused a seismic shift in how we shop.",
+      "ja": "インターネットは私たちの買い物の仕方に根本的な変化をもたらした。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "An earthquake is a seismic event; a typhoon is not.",
+      "ja": "地震は地震性の現象だが、台風はちがう。"
+    }
+  ],
+  "check_points": [
+    "seismic activity(地震活動)が言えるか",
+    "a seismic shift(大転換)の比喩がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "災害・地学の長文で seismic activity / waves。比喩の seismic shift も時事英文で。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6606
+    }
+  ]
+}

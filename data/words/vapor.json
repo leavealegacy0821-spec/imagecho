@@ -1,0 +1,94 @@
+{
+  "word": "vapor",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈveɪpər/",
+  "core_image": {
+    "text": "水が目に見えない気体になって立ちのぼる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"80\" y=\"100\" width=\"80\" height=\"35\" rx=\"6\"/><line x1=\"70\" y1=\"140\" x2=\"170\" y2=\"140\"/><path d=\"M100 95 q-10 -15 0 -30 q10 -15 0 -30\"/><path d=\"M120 95 q-10 -15 0 -30 q10 -15 0 -30\"/><path d=\"M140 95 q-10 -15 0 -30 q10 -15 0 -30\"/></g><text x=\"195\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">立ちのぼる</text></svg>"
+  },
+  "etymology": "ラテン語 vapor(湯気・蒸気)→ 立ちのぼる気体 → ①蒸気・水蒸気(water vapor)②(気体になった)もや → evaporate=e(外へ)+vapor → 蒸発する",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a mass of very small drops of liquid in the air, or a substance in the form of a gas, especially water."
+    }
+  ],
+  "cautions": [
+    "イギリス英語のつづりは vapour",
+    "water vapor=水蒸気(目に見えない気体)。やかんの口から見える白い湯気は steam ということが多い",
+    "evaporate(蒸発する)・vaporize(気化させる)と同じ仲間。語の形からつながりを読む",
+    "ふつう数えない名詞。種類を言うときだけ vapors"
+  ],
+  "patterns": [
+    {
+      "form": "water vapor",
+      "meaning": "水蒸気"
+    },
+    {
+      "form": "turn into vapor",
+      "meaning": "気体になる"
+    },
+    {
+      "form": "vapor rises / condenses",
+      "meaning": "蒸気が立ちのぼる・凝結する"
+    },
+    {
+      "form": "toxic vapors",
+      "meaning": "有毒な気体"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "理科",
+      "en": "When water boils, it turns into vapor.",
+      "ja": "水は沸騰すると気体になる。"
+    },
+    {
+      "source": "original",
+      "label": "雲",
+      "en": "Clouds form when water vapor cools and condenses.",
+      "ja": "雲は水蒸気が冷えて凝結するとできる。"
+    },
+    {
+      "source": "original",
+      "label": "温室",
+      "en": "Water vapor is also a greenhouse gas.",
+      "ja": "水蒸気も温室効果ガスの一つだ。"
+    },
+    {
+      "source": "original",
+      "label": "危険",
+      "en": "Toxic vapors from the paint filled the room.",
+      "ja": "ペンキからの有毒な気体が部屋に充満した。"
+    },
+    {
+      "source": "original",
+      "label": "湖",
+      "en": "Vapor rose from the warm lake on the cold morning.",
+      "ja": "寒い朝、暖かい湖から蒸気が立ちのぼった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The steam you see is tiny drops; real vapor is invisible.",
+      "ja": "目に見える湯気は小さな水滴で、本当の水蒸気は見えない。"
+    }
+  ],
+  "check_points": [
+    "water vapor=水蒸気と言えるか",
+    "evaporate とのつながりがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理科系の長文(気象・水の循環・温暖化)。evaporate・condense とセットで。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6600
+    }
+  ]
+}

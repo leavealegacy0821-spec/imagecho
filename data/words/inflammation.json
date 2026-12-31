@@ -1,0 +1,94 @@
+{
+  "word": "inflammation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌɪnfləˈmeɪʃən/",
+  "core_image": {
+    "text": "体の一部に火がついたように、赤く熱くはれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"72\" x2=\"102\" y2=\"92\"/><line x1=\"120\" y1=\"72\" x2=\"145\" y2=\"95\"/><circle cx=\"145\" cy=\"95\" r=\"14\"/><path d=\"M140 80 q5 -15 10 0\"/><path d=\"M155 85 q5 -12 8 0\"/></g><text x=\"195\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">赤く熱い</text><text x=\"195\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">はれ</text></svg>"
+  },
+  "etymology": "in(中に)+ flam(炎 ← flamma)+ -ation → 中に炎がついたような状態 → ①炎症(はれ・赤み・熱・痛み)→ inflame=燃え上がらせる・(感情を)あおる / inflammatory=炎症の・扇動的な",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a condition in which part of the body becomes red, swollen, hot and painful, often because of infection or injury."
+    }
+  ],
+  "cautions": [
+    "炎(flame)と同じ根:「体の中が燃える」=炎症",
+    "inflammable は「燃えやすい」(= flammable)。in- は否定ではないので注意",
+    "inflame は「(感情を)あおる」、inflammatory remarks=扇動的な発言",
+    "infection(感染)は原因、inflammation(炎症)はそれによる体の反応"
+  ],
+  "patterns": [
+    {
+      "form": "inflammation of A",
+      "meaning": "A の炎症"
+    },
+    {
+      "form": "cause / reduce inflammation",
+      "meaning": "炎症を起こす・抑える"
+    },
+    {
+      "form": "chronic inflammation",
+      "meaning": "慢性の炎症"
+    },
+    {
+      "form": "inflammatory remarks",
+      "meaning": "扇動的な発言"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "のど",
+      "en": "The doctor said the pain was caused by inflammation of the throat.",
+      "ja": "医者は痛みの原因はのどの炎症だと言った。"
+    },
+    {
+      "source": "original",
+      "label": "薬",
+      "en": "This medicine reduces inflammation and pain.",
+      "ja": "この薬は炎症と痛みを抑える。"
+    },
+    {
+      "source": "original",
+      "label": "けが",
+      "en": "Ice can help prevent inflammation after an injury.",
+      "ja": "けがの後、氷で冷やすと炎症を防ぐのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "慢性",
+      "en": "Chronic inflammation may lead to serious diseases.",
+      "ja": "慢性の炎症は重い病気につながることがある。"
+    },
+    {
+      "source": "original",
+      "label": "発言",
+      "en": "His inflammatory remarks angered many voters.",
+      "ja": "彼の扇動的な発言は多くの有権者を怒らせた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The infection spread, and the inflammation got worse.",
+      "ja": "感染が広がり、炎症がひどくなった。"
+    }
+  ],
+  "check_points": [
+    "flame と同じ根(炎)だとわかるか",
+    "inflammable が「燃えやすい」だと言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "医療・健康の長文。inflame / inflammable / inflammatory の派生語問題。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6607
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "word": "precipitation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/prɪˌsɪpɪˈteɪʃən/",
+  "core_image": {
+    "text": "空から地上へまっさかさまに落ちる水",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><path d=\"M60 50 q0 -25 30 -25 q10 -15 35 -5 q25 -10 35 10 q25 0 20 20 z\"/><line x1=\"80\" y1=\"65\" x2=\"75\" y2=\"85\"/><line x1=\"105\" y1=\"65\" x2=\"100\" y2=\"85\"/><line x1=\"130\" y1=\"65\" x2=\"125\" y2=\"85\"/><line x1=\"155\" y1=\"65\" x2=\"150\" y2=\"85\"/><line x1=\"115\" y1=\"95\" x2=\"115\" y2=\"132\"/><polyline points=\"118.8,125 115,132 111.2,125\"/></g><text x=\"40\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">雨・雪</text><text x=\"200\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">降水</text></svg>"
+  },
+  "etymology": "pre(前へ)+ cip(頭 ← caput)+ -itate → 頭から真っ逆さまに落ちる → ①降水(量)(雨・雪・ひょうなどまとめて)②(化学)沈殿 ③(古)大あわて(precipitate=急に引き起こす)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "water that falls from the sky as rain, snow, sleet or hail; also, the amount of it that falls."
+    }
+  ],
+  "cautions": [
+    "rain だけでなく snow・hail なども含む「降水」をまとめた言い方",
+    "「降水量が多い・少ない」は heavy / light precipitation、a lot of / little precipitation",
+    "動詞 precipitate は「(悪いことを)急に引き起こす」で、天気以外で長文に出る",
+    "グラフ問題で annual precipitation(年間降水量)がよく出る"
+  ],
+  "patterns": [
+    {
+      "form": "annual precipitation",
+      "meaning": "年間降水量"
+    },
+    {
+      "form": "heavy / light precipitation",
+      "meaning": "多い・少ない降水"
+    },
+    {
+      "form": "a 70% chance of precipitation",
+      "meaning": "降水確率70%"
+    },
+    {
+      "form": "precipitate a crisis",
+      "meaning": "危機を急に引き起こす(動詞)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "気候",
+      "en": "The region gets very little precipitation in summer.",
+      "ja": "その地域は夏にほとんど降水がない。"
+    },
+    {
+      "source": "original",
+      "label": "グラフ",
+      "en": "The graph shows the annual precipitation of five cities.",
+      "ja": "グラフは5つの都市の年間降水量を示している。"
+    },
+    {
+      "source": "original",
+      "label": "予報",
+      "en": "There is a 70 percent chance of precipitation tomorrow.",
+      "ja": "明日の降水確率は70%だ。"
+    },
+    {
+      "source": "original",
+      "label": "雪",
+      "en": "Most of the precipitation here falls as snow.",
+      "ja": "ここの降水のほとんどは雪として降る。"
+    },
+    {
+      "source": "original",
+      "label": "温暖化",
+      "en": "Climate change is altering precipitation patterns worldwide.",
+      "ja": "気候変動が世界中で降水の傾向を変えている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The scandal precipitated the minister’s resignation.",
+      "ja": "そのスキャンダルが大臣の辞任を急に引き起こした。"
+    }
+  ],
+  "check_points": [
+    "rain と snow をまとめた「降水」だとわかるか",
+    "動詞 precipitate(急に引き起こす)を知っているか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "グラフ・表の読み取りで annual precipitation。気候の長文。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6601
+    }
+  ]
+}

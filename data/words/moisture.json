@@ -1,0 +1,94 @@
+{
+  "word": "moisture",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈmɔɪstʃər/",
+  "core_image": {
+    "text": "ものの中や表面にうっすらしみた水気",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><ellipse cx=\"120\" cy=\"120\" rx=\"70\" ry=\"20\"/><path d=\"M90 95 q5 -10 10 0 q-5 8 -10 0\"/><path d=\"M130 85 q5 -10 10 0 q-5 8 -10 0\"/><path d=\"M160 100 q5 -10 10 0 q-5 8 -10 0\"/></g><text x=\"60\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">うっすら水気</text></svg>"
+  },
+  "etymology": "moist(しめった)+ -ure(状態)→ しめっている状態 → ①(土・肌・空気・食べ物の)水分・湿気 ②(表面の)水滴・結露",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a small amount of water or other liquid in the air, in a substance, or on a surface."
+    }
+  ],
+  "cautions": [
+    "数えない名詞:× a moisture / × moistures。「少しの水分」は a little moisture",
+    "water が「水そのもの」なのに対し、moisture は「中にしみこんだ・表面についた少量の水気」",
+    "humidity は「空気の湿度(どれだけ水を含むか)」。肌や土の水分は moisture",
+    "形容詞 moist は「ほどよくしっとり」で良い意味が多い(damp は不快なじめじめ)"
+  ],
+  "patterns": [
+    {
+      "form": "retain moisture",
+      "meaning": "水分を保つ"
+    },
+    {
+      "form": "absorb moisture",
+      "meaning": "湿気を吸う"
+    },
+    {
+      "form": "lose moisture",
+      "meaning": "水分を失う"
+    },
+    {
+      "form": "moisture in the air / soil",
+      "meaning": "空気中・土の中の水分"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "肌",
+      "en": "This cream helps your skin retain moisture in winter.",
+      "ja": "このクリームは冬に肌の水分を保つのに役立つ。"
+    },
+    {
+      "source": "original",
+      "label": "土",
+      "en": "Plants draw moisture from the soil through their roots.",
+      "ja": "植物は根から土の中の水分を吸い上げる。"
+    },
+    {
+      "source": "original",
+      "label": "吸湿",
+      "en": "Rice can absorb moisture if it is not stored properly.",
+      "ja": "きちんと保存しないと米は湿気を吸ってしまう。"
+    },
+    {
+      "source": "original",
+      "label": "結露",
+      "en": "Moisture formed on the inside of the window.",
+      "ja": "窓の内側に水滴がついた。"
+    },
+    {
+      "source": "original",
+      "label": "乾燥",
+      "en": "The bread had lost most of its moisture and was hard.",
+      "ja": "パンは水分がほとんど抜けて固くなっていた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The humidity was high, so there was moisture on every wall.",
+      "ja": "湿度が高く、どの壁にも水気がついていた。"
+    }
+  ],
+  "check_points": [
+    "moisture が数えない名詞だと言えるか",
+    "humidity(空気の湿度)との違いが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "理科系の長文(植物・気候・食品)で「水分・湿気」。water・humidity との区別。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6598
+    }
+  ]
+}
