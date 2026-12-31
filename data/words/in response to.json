@@ -1,0 +1,94 @@
+{
+  "word": "in response to",
+  "pos": [
+    "前置詞句"
+  ],
+  "ipa": "/ɪn rɪˈspɑːns tə/",
+  "core_image": {
+    "text": "投げかけられたものに、こちらから返す",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"52\" r=\"10\"/><line x1=\"40\" y1=\"62\" x2=\"40\" y2=\"106\"/><line x1=\"40\" y1=\"106\" x2=\"30\" y2=\"140\"/><line x1=\"40\" y1=\"106\" x2=\"50\" y2=\"140\"/><circle cx=\"200\" cy=\"52\" r=\"10\"/><line x1=\"200\" y1=\"62\" x2=\"200\" y2=\"106\"/><line x1=\"200\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"200\" y1=\"106\" x2=\"210\" y2=\"140\"/><line x1=\"40\" y1=\"75\" x2=\"58\" y2=\"90\"/><line x1=\"200\" y1=\"75\" x2=\"182\" y2=\"90\"/><line x1=\"62\" y1=\"70\" x2=\"178\" y2=\"70\"/><polyline points=\"171,66.2 178,70 171,73.8\"/><line x1=\"178\" y1=\"100\" x2=\"62\" y2=\"100\"/><polyline points=\"69,103.8 62,100 69,96.2\"/></g><text x=\"120\" y=\"58\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">問いかけ</text><text x=\"120\" y=\"118\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">こたえる</text></svg>"
+  },
+  "etymology": "respond(re- 返して + spond 約束する → 約束を返す=応える)の名詞 response + in ... to → 〜に応えるかたちで → ①〜に応えて・〜に応じて ②〜を受けて(できごとへの反応として)",
+  "en_definitions": [
+    {
+      "pos": "前置詞句",
+      "text": "as a reaction to something that has been said or done."
+    }
+  ],
+  "cautions": [
+    "質問・要望・できごとなど「投げかけられたもの」への反応として何かをするときに使う",
+    "= in reply to(返事として)/ in answer to。言いかえで出る",
+    "respond は自動詞:respond to A(A に応える)。respond A は不可",
+    "react to は「(刺激に)反応する」で、心や体の自然な反応にも使う。in response to は意図した対応が多い"
+  ],
+  "patterns": [
+    {
+      "form": "in response to A",
+      "meaning": "A に応えて・A を受けて"
+    },
+    {
+      "form": "respond to A",
+      "meaning": "A に応える・反応する"
+    },
+    {
+      "form": "a response to A",
+      "meaning": "A への反応・返答"
+    },
+    {
+      "form": "in reply to A",
+      "meaning": "A への返事として"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "要望",
+      "en": "The city built a new park in response to residents' requests.",
+      "ja": "市は住民の要望に応えて新しい公園を作った。"
+    },
+    {
+      "source": "original",
+      "label": "手紙",
+      "en": "I am writing in response to your letter of May 10.",
+      "ja": "5月10日付けのお手紙への返事としてお便りしております。"
+    },
+    {
+      "source": "original",
+      "label": "できごと",
+      "en": "In response to the earthquake, many countries sent aid.",
+      "ja": "その地震を受けて、多くの国が援助を送った。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "She did not respond to my email.",
+      "ja": "彼女は私のメールに返事をしなかった。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The new product received a positive response from customers.",
+      "ja": "新製品は客から好意的な反応を得た。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "He smiled in response to her question. = He smiled in reply to her question.",
+      "ja": "彼は彼女の質問に笑顔で応えた。"
+    }
+  ],
+  "check_points": [
+    "in response to を in reply to と言いかえられるか",
+    "respond が to をとる自動詞だとわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "in reply to / in answer to との言いかえ。respond to の語法(自動詞)とあわせて問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 248
+    }
+  ]
+}

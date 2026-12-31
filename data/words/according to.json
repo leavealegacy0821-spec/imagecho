@@ -1,0 +1,94 @@
+{
+  "word": "according to",
+  "pos": [
+    "前置詞句"
+  ],
+  "ipa": "/əˈkɔːrdɪŋ tə/",
+  "core_image": {
+    "text": "よりどころに沿って、それに合わせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"50\" width=\"55\" height=\"70\"/><line x1=\"30\" y1=\"65\" x2=\"65\" y2=\"65\"/><line x1=\"30\" y1=\"80\" x2=\"65\" y2=\"80\"/><line x1=\"30\" y1=\"95\" x2=\"65\" y2=\"95\"/><line x1=\"88\" y1=\"85\" x2=\"150\" y2=\"85\"/><polyline points=\"143,81.2 150,85 143,88.8\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"180\" y1=\"75\" x2=\"160\" y2=\"95\"/><line x1=\"180\" y1=\"75\" x2=\"200\" y2=\"95\"/></g><text x=\"48\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">情報源</text><text x=\"120\" y=\"72\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜によれば</text></svg>"
+  },
+  "etymology": "accord(ac- 〜に + cord 心 → 心を合わせる・一致する)の -ing 形 + to → 〜に心を合わせて・〜と一致して → ①(情報源)〜によれば ②(基準)〜に従って・〜に応じて",
+  "en_definitions": [
+    {
+      "pos": "前置詞句",
+      "text": "as stated by someone or something; or in a way that depends on or follows something."
+    }
+  ],
+  "cautions": [
+    "①「〜によれば」:後ろは情報源(新聞・調査・人)。according to me / according to my opinion は不自然(自分の意見には in my opinion)",
+    "②「〜に従って・〜に応じて」:according to plan(計画どおりに)、according to age(年齢に応じて)",
+    "in accordance with は「(規則・希望)に従って」で、①の「〜によれば」の意味はない",
+    "accordingly は副詞「それに応じて・したがって」"
+  ],
+  "patterns": [
+    {
+      "form": "according to A",
+      "meaning": "A によれば"
+    },
+    {
+      "form": "according to plan",
+      "meaning": "計画どおりに"
+    },
+    {
+      "form": "according to A(基準)",
+      "meaning": "A に応じて・A に従って"
+    },
+    {
+      "form": "accordingly",
+      "meaning": "それに応じて・したがって"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "情報源",
+      "en": "According to the weather report, it will snow tomorrow.",
+      "ja": "天気予報によると、明日は雪だ。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "According to a recent survey, most teenagers own a smartphone.",
+      "ja": "最近の調査によると、10代のほとんどがスマートフォンを持っている。"
+    },
+    {
+      "source": "original",
+      "label": "計画",
+      "en": "Everything went according to plan.",
+      "ja": "すべて計画どおりに進んだ。"
+    },
+    {
+      "source": "original",
+      "label": "応じて",
+      "en": "The fee varies according to age.",
+      "ja": "料金は年齢によって変わる。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The rules changed, so we changed our plans accordingly.",
+      "ja": "規則が変わったので、私たちもそれに応じて計画を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "注意",
+      "en": "In my opinion, the plan will fail.(× According to me)",
+      "ja": "私の考えでは、その計画は失敗する。"
+    }
+  ],
+  "check_points": [
+    "according to の「〜によれば」と「〜に応じて」が言えるか",
+    "according to me がふつう使えないとわかるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "「〜によれば」の和訳、according to me の誤り、in accordance with との区別が問われる。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 249
+    }
+  ]
+}
