@@ -1,0 +1,98 @@
+{
+  "word": "province",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈprɑːvɪns/",
+  "core_image": {
+    "text": "国の中の大きな区分(と、受けもつ範囲)",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"30,40 90,20 170,30 215,70 190,130 100,140 40,115\"/><polyline points=\"90,20 110,80 100,140\"/><line x1=\"110\" y1=\"80\" x2=\"215\" y2=\"70\"/><circle cx=\"160\" cy=\"55\" r=\"4\"/></g><text x=\"65\" y=\"85\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">州</text><text x=\"155\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地方</text></svg>"
+  },
+  "etymology": "ラテン語 provincia(ローマの支配下の地方・属州/役人に任された務めの範囲)→ ①(カナダ・中国などの)州・省 ②(the provinces で)首都以外の地方 ③(人の)専門の範囲・受けもち",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "one of the large areas into which some countries are divided; (the provinces) the parts of a country outside the capital; also, a subject or area of activity that someone is responsible for."
+    }
+  ],
+  "cautions": [
+    "カナダ・中国などの大きな行政区分。アメリカの「州」は state、日本の「県」は prefecture",
+    "the provinces は「首都以外の地方(いなか)」で、ロンドン・パリなど首都と対比する",
+    "be (outside) A's province(A の専門(外)である)=「受けもつ範囲」の意味が長文で出る",
+    "形容詞 provincial は「地方の」のほかに「視野の狭い・田舎くさい」"
+  ],
+  "patterns": [
+    {
+      "form": "a province of A",
+      "meaning": "A の州・省"
+    },
+    {
+      "form": "the provinces",
+      "meaning": "首都以外の地方"
+    },
+    {
+      "form": "be within A's province",
+      "meaning": "A の専門・受けもちである"
+    },
+    {
+      "form": "be outside A's province",
+      "meaning": "A の専門外である"
+    },
+    {
+      "form": "provincial",
+      "meaning": "地方の/偏狭な"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "州",
+      "en": "Canada is divided into ten provinces and three territories.",
+      "ja": "カナダは10の州と3つの準州に分かれている。"
+    },
+    {
+      "source": "original",
+      "label": "省",
+      "en": "Sichuan is a province famous for its spicy food.",
+      "ja": "四川は辛い料理で有名な省だ。"
+    },
+    {
+      "source": "original",
+      "label": "地方",
+      "en": "The play was a hit in London and later toured the provinces.",
+      "ja": "その劇はロンドンでヒットし、のちに地方を巡業した。"
+    },
+    {
+      "source": "original",
+      "label": "専門",
+      "en": "Tax law is outside my province; ask an expert.",
+      "ja": "税法は私の専門外だから、専門家に聞きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "受けもち",
+      "en": "Education was traditionally the province of the church.",
+      "ja": "教育は伝統的に教会の受けもつ領域だった。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Each Japanese prefecture is smaller than a Canadian province.",
+      "ja": "日本の県はどれもカナダの州より小さい。"
+    }
+  ],
+  "check_points": [
+    "the provinces(首都以外の地方)の意味がわかるか",
+    "A's province で「A の専門・受けもち」とわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "「州・省」のほか、長文で the provinces(地方)と「専門の範囲」。provincial(偏狭な)も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6622
+    }
+  ]
+}

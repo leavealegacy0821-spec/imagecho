@@ -6219,7 +6219,7 @@
     },
     {
       "title": "使い分け:裁判・法の手続き",
-      "note": "legislation=議会が運んできて置く法律(まとめて・不可算) ／ regulation=定規でそろえる役所の細かい規則・規制 ／ sue=相手のあとを追って訴える(個人・民事、sue A for B) ／ prosecute=国が罪を最後まで追いつめて起訴する(刑事) ／ lawsuit=法の場で相手を追う訴訟(名詞) ／ defendant=訴えられて身を守る被告 ／ testimony=証人がことばで差し出す証言 ／ jury=誓って判断するふつうの市民の一団 ／ verdict=真実はこれだと言い渡す評決 ／ penalty=決まりを破った痛みとして払う罰・罰金 ／ litigate=争いを法廷へ持ちこんで進める(人を目的語にしない。sue とちがう) ／ plaintiff=ひどい目にあったと訴え出た民事の原告(⇔defendant) ／ probation=刑務所に入れず社会で様子を見る保護観察(試用期間も) ／ parole=刑務所に入った人を、約束つきで刑期の途中に出す仮釈放 ／ prosecutor=国の側から罪を追いつめる検察官(責める側) ／ attorney=本人の代わりに法の手続きをする代理人・(米)弁護士 ／ counsel=相談を受けて助言する(人)・弁護人(council=議会とは別) ／ culprit=実際にやった張本人・問題の原因(suspect=まだ疑われているだけ) ／ alibi=事件のとき「別の場所にいた」証明 ／ bail=お金を預けて裁判前にいったん外へ出る保釈(on bail、parole は刑期途中の仮釈放) ／ statute=議会が文書にして立てた1本1本の法律(statue=像 とちがう。statute of limitations=時効) ／ ordinance=市や町がその地域の中だけに出す条例 ／ tribunal=特定の争いだけを裁く審判所・特別法廷 ／ magistrate=地域の軽い事件を最初に裁く治安判事 ／ barrister=(英)法廷の柵の前で弁論する法廷弁護士 ／ solicitor=(英)相談・書類・手続きを引き受ける事務弁護士 ／ indictment=罪名を書き出して正式に指さす起訴(状)・痛烈な非難 ／ litigation=法廷にもちこんで戦い続ける訴訟の手続き全体(lawsuit=1件の訴え) ／ plea=「どうか」と差し出す訴え・法廷での申し立て(plead guilty=罪を認める) ／ acquittal=判決で「無罪」として解き放つこと(反対 conviction)",
+      "note": "legislation=議会が運んできて置く法律(まとめて・不可算) ／ regulation=定規でそろえる役所の細かい規則・規制 ／ sue=相手のあとを追って訴える(個人・民事、sue A for B) ／ prosecute=国が罪を最後まで追いつめて起訴する(刑事) ／ lawsuit=法の場で相手を追う訴訟(名詞) ／ defendant=訴えられて身を守る被告 ／ testimony=証人がことばで差し出す証言 ／ jury=誓って判断するふつうの市民の一団 ／ verdict=真実はこれだと言い渡す評決 ／ penalty=決まりを破った痛みとして払う罰・罰金 ／ litigate=争いを法廷へ持ちこんで進める(人を目的語にしない。sue とちがう) ／ plaintiff=ひどい目にあったと訴え出た民事の原告(⇔defendant) ／ probation=刑務所に入れず社会で様子を見る保護観察(試用期間も) ／ parole=刑務所に入った人を、約束つきで刑期の途中に出す仮釈放 ／ prosecutor=国の側から罪を追いつめる検察官(責める側) ／ attorney=本人の代わりに法の手続きをする代理人・(米)弁護士 ／ counsel=相談を受けて助言する(人)・弁護人(council=議会とは別) ／ culprit=実際にやった張本人・問題の原因(suspect=まだ疑われているだけ) ／ alibi=事件のとき「別の場所にいた」証明 ／ bail=お金を預けて裁判前にいったん外へ出る保釈(on bail、parole は刑期途中の仮釈放) ／ statute=議会が文書にして立てた1本1本の法律(statue=像 とちがう。statute of limitations=時効) ／ ordinance=市や町がその地域の中だけに出す条例 ／ tribunal=特定の争いだけを裁く審判所・特別法廷 ／ magistrate=地域の軽い事件を最初に裁く治安判事 ／ barrister=(英)法廷の柵の前で弁論する法廷弁護士 ／ solicitor=(英)相談・書類・手続きを引き受ける事務弁護士 ／ indictment=罪名を書き出して正式に指さす起訴(状)・痛烈な非難 ／ litigation=法廷にもちこんで戦い続ける訴訟の手続き全体(lawsuit=1件の訴え) ／ plea=「どうか」と差し出す訴え・法廷での申し立て(plead guilty=罪を認める) ／ acquittal=判決で「無罪」として解き放つこと(反対 conviction) ／ legislate=法を作って定める(legislate against A=法で禁じる) ／ jurisdiction=法を言いわたせる範囲の線引き(管轄。authority より「どこまで」に重み)",
       "words": [
         "legislation",
         "regulation",
@@ -6250,7 +6250,9 @@
         "indictment",
         "litigation",
         "plea",
-        "acquittal"
+        "acquittal",
+        "legislate",
+        "jurisdiction"
       ]
     },
     {
@@ -6370,7 +6372,7 @@
     },
     {
       "title": "使い分け:国のしくみ(政治の長文の用語)",
-      "note": "constitution=いっしょに組み立てた国の骨組み・憲法(体質の意味も) ／ parliament=代表が集まって話し合う議会(英国・日本型) ／ congress=各地から代表が歩いて集まる会議・米国の議会 ／ cabinet=奥の小部屋に集まる少人数=内閣(戸棚の意味も) ／ minister=国に仕えて分野を受け持つ大臣 ／ republic=王のものでなくみんなのもの=共和国 ／ monarchy=1人の王がてっぺんに立つ君主制 ／ sovereignty=国の上にだれもいない最高の力=主権 ／ diplomat=公文書を持って国と国を行き来する外交官(人) ／ embassy=よその国の中の自国の出張所=大使館(場所) ／ ambassador=国の代表としてよその国に住んで仕える大使(人) ／ envoy=特定の用件を持たされて送り出された使者・特使 ／ sovereign=上にだれもいない完全な主権をもつ(a sovereign state)",
+      "note": "constitution=いっしょに組み立てた国の骨組み・憲法(体質の意味も) ／ parliament=代表が集まって話し合う議会(英国・日本型) ／ congress=各地から代表が歩いて集まる会議・米国の議会 ／ cabinet=奥の小部屋に集まる少人数=内閣(戸棚の意味も) ／ minister=国に仕えて分野を受け持つ大臣 ／ republic=王のものでなくみんなのもの=共和国 ／ monarchy=1人の王がてっぺんに立つ君主制 ／ sovereignty=国の上にだれもいない最高の力=主権 ／ diplomat=公文書を持って国と国を行き来する外交官(人) ／ embassy=よその国の中の自国の出張所=大使館(場所) ／ ambassador=国の代表としてよその国に住んで仕える大使(人) ／ envoy=特定の用件を持たされて送り出された使者・特使 ／ sovereign=上にだれもいない完全な主権をもつ(a sovereign state) ／ legislature=法を作る人たちの集まり(立法府。parliament/congress は国ごとの呼び名) ／ ministry=国の仕事を分野ごとに受けもつ1つの部門(〜省。トップが minister)",
       "words": [
         "constitution",
         "parliament",
@@ -6384,12 +6386,14 @@
         "embassy",
         "ambassador",
         "envoy",
-        "sovereign"
+        "sovereign",
+        "legislature",
+        "ministry"
       ]
     },
     {
       "title": "使い分け:同盟・体制・反乱(政治の長文の用語)",
-      "note": "alliance=同じ目的で国や人が手を結ぶ同盟(長く続くことも) ／ coalition=ちがう党・団体が一時的に寄り合った連合(coalition government=連立政権) ／ diplomacy=武器でなく話し合いで国どうしの問題を解く外交(人づきあいの如才なさも) ／ autonomy=大きなまとまりの中で自分のことを自分で決める自治・自主性(independence は完全に切りはなれる独立) ／ regime=国を上から押さえて動かす体制(government より批判的な響き) ／ bureaucracy=書類が窓口から窓口へ回る官僚制・お役所仕事 ／ hierarchy=上から下へ段になった序列のしくみ(rank は一人ひとりの位) ／ propaganda=都合のいい考えを一方的に広めて信じこませる宣伝(不可算、advertising は中立の広告) ／ rebellion=上の力にはむかって立ち上がる反乱・反抗(revolution は体制をひっくり返す革命) ／ autonomous=全体に属しつつ自分のきまりで動く・自治の(autonomous cars=自動運転車) ／ league=同じ約束でしばり合った仲間の集まり=連盟・リーグ(alliance より規約の色が強い。not in the same league=格がちがう、in league with=ぐるになって)",
+      "note": "alliance=同じ目的で国や人が手を結ぶ同盟(長く続くことも) ／ coalition=ちがう党・団体が一時的に寄り合った連合(coalition government=連立政権) ／ diplomacy=武器でなく話し合いで国どうしの問題を解く外交(人づきあいの如才なさも) ／ autonomy=大きなまとまりの中で自分のことを自分で決める自治・自主性(independence は完全に切りはなれる独立) ／ regime=国を上から押さえて動かす体制(government より批判的な響き) ／ bureaucracy=書類が窓口から窓口へ回る官僚制・お役所仕事 ／ hierarchy=上から下へ段になった序列のしくみ(rank は一人ひとりの位) ／ propaganda=都合のいい考えを一方的に広めて信じこませる宣伝(不可算、advertising は中立の広告) ／ rebellion=上の力にはむかって立ち上がる反乱・反抗(revolution は体制をひっくり返す革命) ／ autonomous=全体に属しつつ自分のきまりで動く・自治の(autonomous cars=自動運転車) ／ league=同じ約束でしばり合った仲間の集まり=連盟・リーグ(alliance より規約の色が強い。not in the same league=格がちがう、in league with=ぐるになって) ／ secede=まとまり(連邦・党)から正式に抜けて出ていく(secede from A)",
       "words": [
         "alliance",
         "coalition",
@@ -6401,7 +6405,8 @@
         "propaganda",
         "rebellion",
         "autonomous",
-        "league"
+        "league",
+        "secede"
       ]
     },
     {
@@ -9129,7 +9134,7 @@
     },
     {
       "title": "使い分け:社会問題(長文の用語)",
-      "note": "urban=ビルが建ち並ぶまちなかの(⇔ rural) ／ rural=畑や野原が広がるいなかの(country は名詞) ／ welfare=人々が無事に暮らせるよう下から支える(幸福・福祉、不可算) ／ pension=働き終えた人に決まって払われるお金(salary は働いてもらう給料) ／ diversity=ちがう形のものがいろいろ並ぶ(diverse=多様な) ／ equality=だれもが同じ高さに並び差がない(⇔ inequality=格差) ／ stereotype=型で押したようにみな同じと決めつける(prejudice は感情の偏見) ／ immigrant=よその国から入ってきて住みつく人(emigrant は出ていく側、refugee は逃れてくる難民) ／ ethnic=同じことば・文化でつながった人の集まりの(race は体の特徴で分けた人種) ／ privacy=人に見られず自分だけでいられる(invade A’s privacy)",
+      "note": "urban=ビルが建ち並ぶまちなかの(⇔ rural) ／ rural=畑や野原が広がるいなかの(country は名詞) ／ welfare=人々が無事に暮らせるよう下から支える(幸福・福祉、不可算) ／ pension=働き終えた人に決まって払われるお金(salary は働いてもらう給料) ／ diversity=ちがう形のものがいろいろ並ぶ(diverse=多様な) ／ equality=だれもが同じ高さに並び差がない(⇔ inequality=格差) ／ stereotype=型で押したようにみな同じと決めつける(prejudice は感情の偏見) ／ immigrant=よその国から入ってきて住みつく人(emigrant は出ていく側、refugee は逃れてくる難民) ／ ethnic=同じことば・文化でつながった人の集まりの(race は体の特徴で分けた人種) ／ privacy=人に見られず自分だけでいられる(invade A’s privacy) ／ citizenship=その国の一員としての身分と権利(nationality=属する国そのもの) ／ ethnicity=同じルーツ・文化でつながる人の集まり(race=見た目で分ける見方) ／ diaspora=故郷から種のようにまき散らされた人々の集団全体(immigrant=一人の移民)",
       "words": [
         "urban",
         "rural",
@@ -9140,7 +9145,10 @@
         "stereotype",
         "immigrant",
         "ethnic",
-        "privacy"
+        "privacy",
+        "citizenship",
+        "ethnicity",
+        "diaspora"
       ]
     },
     {
@@ -9540,14 +9548,16 @@
     },
     {
       "title": "使い分け:町・都市・地域",
-      "note": "metropolis=まわりを従える国・地方の中心の大都市 ／ hamlet=野原に家が数軒だけの小さな村(village より小さい) ／ borough=大都市の中で区切られ、自分で治める区 ／ district=区切られた地域(行政に限らない) ／ slum=粗末な家がすき間なくひしめく貧しい地区 ／ enclave=まわりをすっぽり囲まれた、別のまとまりの土地・集団",
+      "note": "metropolis=まわりを従える国・地方の中心の大都市 ／ hamlet=野原に家が数軒だけの小さな村(village より小さい) ／ borough=大都市の中で区切られ、自分で治める区 ／ district=区切られた地域(行政に限らない) ／ slum=粗末な家がすき間なくひしめく貧しい地区 ／ enclave=まわりをすっぽり囲まれた、別のまとまりの土地・集団 ／ province=国の中の大きな区分(州・省)/the provinces=首都以外の地方 ／ municipality=自分たちで治める市や町の単位(自治体)",
       "words": [
         "metropolis",
         "hamlet",
         "borough",
         "district",
         "slum",
-        "enclave"
+        "enclave",
+        "province",
+        "municipality"
       ]
     },
     {

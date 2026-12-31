@@ -1,0 +1,98 @@
+{
+  "word": "municipality",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/mjuːˌnɪsɪˈpæləti/",
+  "core_image": {
+    "text": "自分たちで治める市や町の単位",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"85\" r=\"55\"/><rect x=\"85\" y=\"95\" width=\"20\" height=\"20\"/><polyline points=\"83,95 95,83 107,95\"/><rect x=\"135\" y=\"95\" width=\"20\" height=\"20\"/><polyline points=\"133,95 145,83 157,95\"/><rect x=\"108\" y=\"60\" width=\"24\" height=\"25\"/><line x1=\"120\" y1=\"60\" x2=\"120\" y2=\"40\"/><polygon points=\"120,40 134,45 120,50\"/></g><text x=\"205\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">自治</text><text x=\"205\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">市町村</text></svg>"
+  },
+  "etymology": "ラテン語 municipium(自治都市)← munus(務め)+ capere(引き受ける)→ 自分たちで務めを引き受ける町 → 市・町・村などの地方自治体(とその役所)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a city, town or district that has its own local government; also, that local government itself."
+    }
+  ],
+  "cautions": [
+    "city / town / village は「大きさ・町のようす」、municipality は「自分で治める行政の単位(自治体)」という見方",
+    "その役所(市役所・町役場)の意味でも使う:the municipality collects the garbage",
+    "形容詞 municipal(市の・町営の):a municipal library(市立図書館)、municipal elections(市町村選挙)",
+    "local government(地方自治体)と言いかえられる"
+  ],
+  "patterns": [
+    {
+      "form": "a local municipality",
+      "meaning": "地元の自治体"
+    },
+    {
+      "form": "neighboring municipalities",
+      "meaning": "近隣の市町村"
+    },
+    {
+      "form": "municipal",
+      "meaning": "市の・市営の"
+    },
+    {
+      "form": "a municipal library",
+      "meaning": "市立図書館"
+    },
+    {
+      "form": "merge municipalities",
+      "meaning": "市町村を合併する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "自治体",
+      "en": "Each municipality decides how to spend its own budget.",
+      "ja": "各自治体は自分の予算の使い方を決める。"
+    },
+    {
+      "source": "original",
+      "label": "近隣",
+      "en": "Several neighboring municipalities share one hospital.",
+      "ja": "近隣のいくつかの市町村が1つの病院を共同で使っている。"
+    },
+    {
+      "source": "original",
+      "label": "合併",
+      "en": "The two towns merged into a single municipality.",
+      "ja": "その2つの町は合併して1つの自治体になった。"
+    },
+    {
+      "source": "original",
+      "label": "役所",
+      "en": "The municipality provides free health checks for the elderly.",
+      "ja": "市は高齢者に無料の健康診断を行っている。"
+    },
+    {
+      "source": "original",
+      "label": "市立",
+      "en": "You can borrow these books from the municipal library.",
+      "ja": "これらの本は市立図書館で借りられる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The village is small, but it is an independent municipality.",
+      "ja": "その村は小さいが、独立した自治体だ。"
+    }
+  ],
+  "check_points": [
+    "municipality=自分で治める「自治体」の単位とわかるか",
+    "形容詞 municipal(市の・市営の)がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "社会・行政の長文で「自治体・市町村」。municipal library など形容詞の形も。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6623
+    }
+  ]
+}

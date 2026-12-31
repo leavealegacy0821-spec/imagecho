@@ -1,0 +1,98 @@
+{
+  "word": "jurisdiction",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌdʒʊrɪsˈdɪkʃən/",
+  "core_image": {
+    "text": "法を言いわたせる範囲の線引き",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"20\" width=\"130\" height=\"120\"/><circle cx=\"105\" cy=\"52\" r=\"10\"/><line x1=\"105\" y1=\"62\" x2=\"105\" y2=\"106\"/><line x1=\"105\" y1=\"106\" x2=\"95\" y2=\"140\"/><line x1=\"105\" y1=\"106\" x2=\"115\" y2=\"140\"/><line x1=\"105\" y1=\"75\" x2=\"88\" y2=\"90\"/><line x1=\"105\" y1=\"75\" x2=\"122\" y2=\"90\"/><line x1=\"122\" y1=\"70\" x2=\"164\" y2=\"70\"/><polyline points=\"157,66.2 164,70 157,73.8\"/><line x1=\"88\" y1=\"70\" x2=\"46\" y2=\"70\"/><polyline points=\"53,73.8 46,70 53,66.2\"/><circle cx=\"205\" cy=\"52\" r=\"10\"/><line x1=\"205\" y1=\"62\" x2=\"205\" y2=\"106\"/><line x1=\"205\" y1=\"106\" x2=\"195\" y2=\"140\"/><line x1=\"205\" y1=\"106\" x2=\"215\" y2=\"140\"/><line x1=\"205\" y1=\"75\" x2=\"195\" y2=\"95\"/><line x1=\"205\" y1=\"75\" x2=\"215\" y2=\"95\"/></g><text x=\"68\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">管轄</text><text x=\"205\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">外</text></svg>"
+  },
+  "etymology": "juris(法の ← jus)+ dict(言う)+ -ion → 法を言いわたすこと → ①司法権・裁判権 ②管轄(権限がどこまで届くか)③管轄区域(その線の内側)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the official power to make legal decisions and judgments; also, the area or group of matters that this power covers."
+    }
+  ],
+  "cautions": [
+    "「権限」そのものと、それが届く「範囲・区域」の両方を言う:within / outside the jurisdiction of A(A の管轄内/外)",
+    "have jurisdiction over A(A について管轄権を持つ)の over を落とさない",
+    "authority は「命令できる力」一般、jurisdiction は「どこからどこまで(地域・分野)」という線引きに重みがある",
+    "裁判だけでなく「警察・州・学校の担当範囲」にも使う"
+  ],
+  "patterns": [
+    {
+      "form": "have jurisdiction over A",
+      "meaning": "A の管轄権を持つ"
+    },
+    {
+      "form": "within the jurisdiction of A",
+      "meaning": "A の管轄内で"
+    },
+    {
+      "form": "outside A's jurisdiction",
+      "meaning": "A の管轄外で"
+    },
+    {
+      "form": "fall under the jurisdiction of A",
+      "meaning": "A の管轄に入る"
+    },
+    {
+      "form": "in many jurisdictions",
+      "meaning": "多くの法域(国・州)で"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "管轄権",
+      "en": "The federal court has jurisdiction over cases between states.",
+      "ja": "連邦裁判所は州どうしの事件について管轄権を持つ。"
+    },
+    {
+      "source": "original",
+      "label": "管轄内",
+      "en": "The crime took place within the jurisdiction of the city police.",
+      "ja": "その犯罪は市警察の管轄内で起きた。"
+    },
+    {
+      "source": "original",
+      "label": "管轄外",
+      "en": "The matter is outside our jurisdiction, so we cannot act.",
+      "ja": "その件は私たちの管轄外なので、動けない。"
+    },
+    {
+      "source": "original",
+      "label": "入る",
+      "en": "Schools fall under the jurisdiction of the local government.",
+      "ja": "学校は地方自治体の管轄に入る。"
+    },
+    {
+      "source": "original",
+      "label": "法域",
+      "en": "The law differs from one jurisdiction to another.",
+      "ja": "法律は法域(国・州)ごとに異なる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The police had the authority to arrest him, but not in another state's jurisdiction.",
+      "ja": "警察には彼を逮捕する権限があったが、ほかの州の管轄内ではできなかった。"
+    }
+  ],
+  "check_points": [
+    "「管轄権」と「管轄区域」の両方の意味がわかるか",
+    "have jurisdiction over A の over が言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "法・政治の長文で「管轄・権限の範囲」。within / outside the jurisdiction の型。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6618
+    }
+  ]
+}
