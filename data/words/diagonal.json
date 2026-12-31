@@ -1,0 +1,94 @@
+{
+  "word": "diagonal",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/daɪˈæɡənl/",
+  "core_image": {
+    "text": "角から角へ、ななめに結ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"50\" y=\"30\" width=\"140\" height=\"100\"/><line x1=\"50\" y1=\"130\" x2=\"190\" y2=\"30\"/><circle cx=\"50\" cy=\"130\" r=\"4\"/><circle cx=\"190\" cy=\"30\" r=\"4\"/></g><text x=\"120\" y=\"148\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">対角線</text><text x=\"85\" y=\"55\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ななめ</text></svg>"
+  },
+  "etymology": "dia-(〜を通って・横切って)+ gonia(角)→ 角から角へ横切る → ①対角線の・ななめの ②(名詞)対角線・ななめの線",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "going from one corner to the opposite corner; slanting."
+    },
+    {
+      "pos": "名詞",
+      "text": "a straight line joining opposite corners; a slanting line."
+    }
+  ],
+  "cautions": [
+    "もとは「角から向かいの角へ」。図形の「対角線」が中心で、そこから「ななめの」(diagonal stripes=ななめじま)",
+    "oblique が「まっすぐ向き合わず、それた(遠回しな)」と心の向きにも使うのに対し、diagonal は線・模様の向きの説明",
+    "副詞は diagonally:walk diagonally across the street=通りをななめに横切る"
+  ],
+  "patterns": [
+    {
+      "form": "a diagonal line",
+      "meaning": "ななめの線・対角線"
+    },
+    {
+      "form": "draw a diagonal",
+      "meaning": "対角線を引く"
+    },
+    {
+      "form": "diagonally across A",
+      "meaning": "A をななめに横切って"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "図形",
+      "en": "A square has two diagonals of equal length.",
+      "ja": "正方形には同じ長さの対角線が2本ある。"
+    },
+    {
+      "source": "original",
+      "label": "線",
+      "en": "Draw a diagonal line from the top left to the bottom right.",
+      "ja": "左上から右下へななめの線を引きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "模様",
+      "en": "He was wearing a tie with diagonal stripes.",
+      "ja": "彼はななめじまのネクタイをしていた。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "She cut the sandwich diagonally into two triangles.",
+      "ja": "彼女はサンドイッチをななめに切って2つの三角形にした。"
+    },
+    {
+      "source": "original",
+      "label": "移動",
+      "en": "We walked diagonally across the park.",
+      "ja": "私たちは公園をななめに突っ切った。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The rain fell in diagonal lines because of the strong wind.",
+      "ja": "強い風のせいで、雨はななめに降っていた。"
+    }
+  ],
+  "check_points": [
+    "diagonal を「対角線」と「ななめの」で訳し分けられるか",
+    "diagonally across の形がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・数学的な説明文で「対角線」。副詞 diagonally も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6581
+    }
+  ]
+}

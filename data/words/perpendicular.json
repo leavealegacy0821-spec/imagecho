@@ -1,0 +1,95 @@
+{
+  "word": "perpendicular",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˌpɜːrpənˈdɪkjələr/",
+  "core_image": {
+    "text": "ぶつかって、直角に交わる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"140\" x2=\"120\" y2=\"40\"/><rect x=\"120\" y=\"126\" width=\"14\" height=\"14\"/></g><text x=\"165\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">直角</text><text x=\"60\" y=\"115\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">垂直に交わる</text></svg>"
+  },
+  "etymology": "per-(すっかり)+ pendere(つり下げる)→ おもりをつり下げた糸のようにまっすぐ下へ → ①(〜に)垂直な・直角に交わる ②切り立った",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "at an angle of 90° to a given line or surface; exactly upright."
+    },
+    {
+      "pos": "名詞",
+      "text": "a line at a right angle to another line."
+    }
+  ],
+  "cautions": [
+    "be perpendicular to A=A に対して垂直だ。to が来る点が狙われる",
+    "vertical が「地面に対して縦」と決まっているのに対し、perpendicular は「どんな線・面にでも直角」(横の線どうしでも使える)",
+    "parallel(平行な)と反対の関係:平行な線は交わらず、perpendicular な線は直角に交わる",
+    "崖・壁について「切り立った・ほぼ垂直な」"
+  ],
+  "patterns": [
+    {
+      "form": "be perpendicular to A",
+      "meaning": "A に垂直だ・直角に交わる"
+    },
+    {
+      "form": "a perpendicular line",
+      "meaning": "垂線"
+    },
+    {
+      "form": "drop a perpendicular",
+      "meaning": "垂線を下ろす"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "数学",
+      "en": "Line AB is perpendicular to line CD.",
+      "ja": "線 AB は線 CD に垂直だ。"
+    },
+    {
+      "source": "original",
+      "label": "道路",
+      "en": "The new road runs perpendicular to the main street.",
+      "ja": "新しい道は大通りと直角に交わって走っている。"
+    },
+    {
+      "source": "original",
+      "label": "垂線",
+      "en": "Drop a perpendicular from point P to the base.",
+      "ja": "点 P から底辺に垂線を下ろしなさい。"
+    },
+    {
+      "source": "original",
+      "label": "崖",
+      "en": "They looked down from a perpendicular cliff.",
+      "ja": "彼らは切り立った崖から見下ろした。"
+    },
+    {
+      "source": "original",
+      "label": "対比",
+      "en": "Parallel lines never meet, but perpendicular lines cross at 90 degrees.",
+      "ja": "平行線は決して交わらないが、垂直な線は90度で交わる。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The shelves are perpendicular to the wall, not parallel to it.",
+      "ja": "その棚は壁と平行ではなく、壁に対して直角についている。"
+    }
+  ],
+  "check_points": [
+    "be perpendicular to A の形が使えるか",
+    "perpendicular と vertical / parallel のちがいがわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "理系の説明文・図形の英文で「垂直な」。be perpendicular to と parallel との対比が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6583
+    }
+  ]
+}

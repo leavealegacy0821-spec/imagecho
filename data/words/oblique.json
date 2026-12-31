@@ -1,0 +1,90 @@
+{
+  "word": "oblique",
+  "pos": [
+    "形容詞"
+  ],
+  "ipa": "/əˈbliːk/",
+  "core_image": {
+    "text": "まっすぐ向き合わず、ななめにそれる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"60\" y1=\"140\" x2=\"150\" y2=\"40\"/><path d=\"M95,140 A35,35 0 0,0 84,114\"/></g><text x=\"195\" y=\"110\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ななめ</text><text x=\"195\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">遠回し</text></svg>"
+  },
+  "etymology": "ob-(〜の方へ)+ liquus(ななめの)→ まっすぐではなく、ななめに向かう → ①ななめの・傾いた ②(言い方が)遠回しの・間接的な",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "not straight or direct; slanting. (Of words) not expressed directly; indirect."
+    }
+  ],
+  "cautions": [
+    "かたい語。言葉について「遠回しの・それとなくの」(an oblique reference=遠回しな言及)が長文でよく出る",
+    "反対の感じは direct(まっすぐ・率直な)。indirect に近い",
+    "diagonal が「角から角への線」の説明なのに対し、oblique は「まっすぐからそれた」こと全般(角度・言い方)",
+    "数学では「直角でない角度の」(an oblique angle=斜角)"
+  ],
+  "patterns": [
+    {
+      "form": "an oblique reference to A",
+      "meaning": "A への遠回しな言及"
+    },
+    {
+      "form": "an oblique line / angle",
+      "meaning": "ななめの線/斜角"
+    },
+    {
+      "form": "obliquely",
+      "meaning": "ななめに・遠回しに"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "遠回し",
+      "en": "She made an oblique reference to his mistake.",
+      "ja": "彼女は彼の失敗に遠回しに触れた。"
+    },
+    {
+      "source": "original",
+      "label": "間接",
+      "en": "His answer was so oblique that nobody understood it.",
+      "ja": "彼の答えはあまりに遠回しで、だれも理解できなかった。"
+    },
+    {
+      "source": "original",
+      "label": "光",
+      "en": "The sun’s oblique rays made long shadows in the evening.",
+      "ja": "夕方、ななめに差す日の光が長い影を作った。"
+    },
+    {
+      "source": "original",
+      "label": "角度",
+      "en": "An oblique angle is any angle that is not a right angle.",
+      "ja": "斜角とは直角でない角のことだ。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "He spoke obliquely about his plans to leave the company.",
+      "ja": "彼は会社をやめる計画について、それとなく話した。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "Instead of a direct criticism, he gave an oblique hint.",
+      "ja": "彼は直接批判する代わりに、遠回しなヒントを出した。"
+    }
+  ],
+  "check_points": [
+    "an oblique reference を「遠回しな言及」と訳せるか",
+    "oblique と direct の対比がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "難関大の長文で「遠回しの・間接的な」。ななめの意味から推測できるかが狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6582
+    }
+  ]
+}

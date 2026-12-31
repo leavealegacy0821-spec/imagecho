@@ -1,0 +1,99 @@
+{
+  "word": "vertical",
+  "pos": [
+    "形容詞",
+    "名詞"
+  ],
+  "ipa": "/ˈvɜːrtɪkl/",
+  "core_image": {
+    "text": "上から下へ、縦にまっすぐ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"135\" stroke-dasharray=\"5 5\"/><polyline points=\"123.8,128 120,135 116.2,128\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"140\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"140\"/></g><text x=\"150\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">縦</text><text x=\"90\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">垂直</text></svg>"
+  },
+  "etymology": "vertex(頂点 ← ラテン語 vertere「回る」)+ -al → 頂点から真下へ → ①垂直の・縦の ②(組織が)上下関係の・縦割りの",
+  "en_definitions": [
+    {
+      "pos": "形容詞",
+      "text": "standing or pointing straight up; going straight up and down."
+    },
+    {
+      "pos": "名詞",
+      "text": "a vertical line or direction."
+    }
+  ],
+  "cautions": [
+    "反対は horizontal(水平の・横の)。セットで覚える",
+    "組織・関係について「上下の・縦の」(a vertical structure=縦型の組織、vertical relationships=上下関係)",
+    "upright が「倒れずに立っている状態」なのに対し、vertical は「線や面が地面に対して直角」という向きそのもの",
+    "perpendicular は「何かに対して直角」。vertical は「地面(水平)に対して」と決まっている"
+  ],
+  "patterns": [
+    {
+      "form": "a vertical line",
+      "meaning": "縦線・垂線"
+    },
+    {
+      "form": "a vertical drop",
+      "meaning": "垂直な落差・絶壁"
+    },
+    {
+      "form": "vertical + 組織・関係",
+      "meaning": "上下の〜・縦の〜"
+    },
+    {
+      "form": "the vertical",
+      "meaning": "垂直(方向)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "線",
+      "en": "Draw a vertical line down the middle of the page.",
+      "ja": "ページの真ん中に縦線を引きなさい。"
+    },
+    {
+      "source": "original",
+      "label": "地形",
+      "en": "The climbers faced an almost vertical wall of rock.",
+      "ja": "登山者たちはほぼ垂直な岩壁に向き合った。"
+    },
+    {
+      "source": "original",
+      "label": "組織",
+      "en": "Japanese companies have often had a vertical structure.",
+      "ja": "日本の会社は縦型の組織構造をもつことが多かった。"
+    },
+    {
+      "source": "original",
+      "label": "関係",
+      "en": "In a vertical society, age and rank matter a great deal.",
+      "ja": "縦社会では年齢と地位がとても重要だ。"
+    },
+    {
+      "source": "original",
+      "label": "角度",
+      "en": "The tower leans about four degrees from the vertical.",
+      "ja": "その塔は垂直から約4度傾いている。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The flag has three vertical stripes, not horizontal ones.",
+      "ja": "その旗には横ではなく縦の3本のしまがある。"
+    }
+  ],
+  "check_points": [
+    "vertical と horizontal を反対の意味として使えるか",
+    "a vertical society を「縦社会」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・図表問題で「縦の・垂直の」。組織・社会の「上下の」の意味も出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6579
+    }
+  ]
+}
