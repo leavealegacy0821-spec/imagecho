@@ -1,0 +1,90 @@
+{
+  "word": "adjoin",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈdʒɔɪn/",
+  "core_image": {
+    "text": "境目を接して、すぐとなりにある",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"65\" width=\"80\" height=\"75\"/><rect x=\"120\" y=\"65\" width=\"80\" height=\"75\"/><polyline points=\"40,65 80,40 120,65\"/><polyline points=\"120,65 160,40 200,65\"/></g><text x=\"120\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">となり合う</text></svg>"
+  },
+  "etymology": "ad(〜へ)+ join(つなぐ ← ラテン語 jungere)→ 〜につながっている → ①(土地・部屋・建物が)となり合う・隣接する → adjoining=となりの・隣接した",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to be next to and joined to something, such as a room, building or piece of land."
+    }
+  ],
+  "cautions": [
+    "他動詞:The park adjoins the school.(× adjoin to)。前置詞を入れないのが狙われる",
+    "形容詞 adjoining(となりの)の形が多い:adjoining rooms=続き部屋・となりの部屋",
+    "adjacent は形容詞で adjacent to A と to が要る。adjoin は動詞で to が要らない",
+    "abut は「端がぶつかるように接する」、adjoin は「境目を共有してとなり合う」"
+  ],
+  "patterns": [
+    {
+      "form": "A adjoin B",
+      "meaning": "A は B ととなり合っている"
+    },
+    {
+      "form": "adjoining A",
+      "meaning": "となりの A・隣接した A"
+    },
+    {
+      "form": "adjoining rooms",
+      "meaning": "続き部屋"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "Our garden adjoins a small park.",
+      "ja": "うちの庭は小さな公園ととなり合っている。"
+    },
+    {
+      "source": "original",
+      "label": "部屋",
+      "en": "The kitchen adjoins the dining room.",
+      "ja": "台所は食堂のとなりにある。"
+    },
+    {
+      "source": "original",
+      "label": "adjoining",
+      "en": "We booked two adjoining rooms at the hotel.",
+      "ja": "私たちはホテルで続き部屋を2つ予約した。"
+    },
+    {
+      "source": "original",
+      "label": "国",
+      "en": "France adjoins Spain along the Pyrenees.",
+      "ja": "フランスはピレネー山脈に沿ってスペインと接している。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "The new library adjoins the old town hall.",
+      "ja": "新しい図書館は古い町役場に隣接している。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The farm is adjacent to the river, and its fields adjoin the forest.",
+      "ja": "その農場は川に隣接し、畑は森ととなり合っている。"
+    }
+  ],
+  "check_points": [
+    "adjoin のあとに to を入れないとわかるか",
+    "adjacent to A と adjoin A の語法のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・語法問題で「となり合う」。adjoining rooms の形と、他動詞で to が要らない点が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6589
+    }
+  ]
+}

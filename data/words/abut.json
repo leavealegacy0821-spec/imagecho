@@ -1,0 +1,90 @@
+{
+  "word": "abut",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/əˈbʌt/",
+  "core_image": {
+    "text": "端と端が、ぶつかるように接する",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"130\" y=\"45\" width=\"70\" height=\"95\"/><line x1=\"30\" y1=\"105\" x2=\"130\" y2=\"105\"/><line x1=\"30\" y1=\"105\" x2=\"30\" y2=\"140\"/><circle cx=\"130\" cy=\"105\" r=\"5\"/></g><text x=\"75\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">へい</text><text x=\"165\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">端が接する</text></svg>"
+  },
+  "etymology": "a(〜へ)+ bout(端 ← 古フランス語)→ 端を〜へくっつける → ①(土地・建物が)境を接する ②(端が)〜に突き当たる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "(of land or a building) to be next to something, with one end or side touching it."
+    }
+  ],
+  "cautions": [
+    "abut A / abut on A / abut against A の型。主語は土地・建物・壁など",
+    "活用は abut–abutted–abutted(t を重ねる)、abutting",
+    "adjoin が「境目を共有してとなり合う」のに対し、abut は「端が突き当たって接する」感じ",
+    "かたい語。不動産・地理の説明文で見かける"
+  ],
+  "patterns": [
+    {
+      "form": "A abut B",
+      "meaning": "A は B に接している"
+    },
+    {
+      "form": "abut on / against A",
+      "meaning": "A に接する・突き当たる"
+    },
+    {
+      "form": "abutting A",
+      "meaning": "A に接している"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "土地",
+      "en": "Our land abuts the main road.",
+      "ja": "うちの土地は大通りに接している。"
+    },
+    {
+      "source": "original",
+      "label": "建物",
+      "en": "The garage abuts the side of the house.",
+      "ja": "車庫は家の横の壁にくっついて建っている。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "The garden abuts on a quiet river.",
+      "ja": "庭は静かな川に面している。"
+    },
+    {
+      "source": "original",
+      "label": "against",
+      "en": "The wall abuts against the cliff.",
+      "ja": "その壁は崖に突き当たっている。"
+    },
+    {
+      "source": "original",
+      "label": "abutting",
+      "en": "Houses abutting the railway are cheaper.",
+      "ja": "線路に接している家は安い。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The two rooms adjoin, and the bookshelf abuts the wall.",
+      "ja": "その2部屋はとなり合っていて、本棚は壁にぴったりくっついている。"
+    }
+  ],
+  "check_points": [
+    "abut の過去形 abutted が書けるか",
+    "adjoin と abut の接し方のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で土地・建物が「接している」。難関大の語彙問題で adjoin・border との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6590
+    }
+  ]
+}

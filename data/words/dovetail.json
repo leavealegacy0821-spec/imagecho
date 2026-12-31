@@ -1,0 +1,94 @@
+{
+  "word": "dovetail",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈdʌvteɪl/",
+  "core_image": {
+    "text": "凸と凹が、ぴったりはまり合う",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M40,60 L110,60 L110,75 L135,68 L135,112 L110,105 L110,120 L40,120 Z\"/><path d=\"M150,60 L210,60 L210,120 L150,120 L150,105 L175,112 L175,68 L150,75 Z\"/><line x1=\"100\" y1=\"142\" x2=\"140\" y2=\"142\"/><polyline points=\"133,138.2 140,142 133,145.8\"/></g><text x=\"75\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">凸</text><text x=\"180\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">凹</text></svg>"
+  },
+  "etymology": "dove(ハト)+ tail(尾)→ ハトの尾のように先が広がった形 → (名詞)あり継ぎ(木工の組み方)→ (動詞)①ぴったり組み合わせる ②(計画・考えが)うまくかみ合う・調和する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to fit together well, or to make things fit together well."
+    },
+    {
+      "pos": "名詞",
+      "text": "a joint for two pieces of wood, with shapes that fit tightly into each other."
+    }
+  ],
+  "cautions": [
+    "dovetail with A=A とぴったり合う・調和する(予定・計画・考えについてよく使う)",
+    "もとは木工の「あり継ぎ」。凸と凹が抜けないようにはまる絵",
+    "fit が「大きさ・形が合う」一般語なのに対し、dovetail は「別々のものが組み合わさって1つになる」",
+    "interlock は「部品がかみ合う」、dovetail は「計画・都合が無理なくかみ合う」で使われやすい"
+  ],
+  "patterns": [
+    {
+      "form": "A dovetail with B",
+      "meaning": "A が B とうまくかみ合う"
+    },
+    {
+      "form": "dovetail A with B",
+      "meaning": "A を B とうまく合わせる"
+    },
+    {
+      "form": "A and B dovetail",
+      "meaning": "A と B がぴったり合う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "予定",
+      "en": "My vacation plans dovetail nicely with my sister’s.",
+      "ja": "私の休暇の予定は姉の予定とうまく合う。"
+    },
+    {
+      "source": "original",
+      "label": "考え",
+      "en": "Her research dovetails with our project.",
+      "ja": "彼女の研究は私たちの計画とぴったりかみ合う。"
+    },
+    {
+      "source": "original",
+      "label": "他動詞",
+      "en": "We tried to dovetail our schedules so that someone was always home.",
+      "ja": "いつもだれかが家にいるよう、私たちは予定を調整した。"
+    },
+    {
+      "source": "original",
+      "label": "木工",
+      "en": "The drawer is joined with dovetails, so it is very strong.",
+      "ja": "その引き出しはあり継ぎで組まれているので、とても丈夫だ。"
+    },
+    {
+      "source": "original",
+      "label": "調和",
+      "en": "The two parts of the story dovetail perfectly at the end.",
+      "ja": "物語の2つの筋は最後にぴったりかみ合う。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The gears interlock, and the two plans dovetail.",
+      "ja": "歯車はかみ合い、2つの計画はうまく調和する。"
+    }
+  ],
+  "check_points": [
+    "dovetail with A を「A とうまくかみ合う」と訳せるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文で計画・考えが「うまくかみ合う」。比喩の用法が狙われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6592
+    }
+  ]
+}

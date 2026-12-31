@@ -1,0 +1,90 @@
+{
+  "word": "intersperse",
+  "pos": [
+    "動詞"
+  ],
+  "ipa": "/ˌɪntərˈspɜːrs/",
+  "core_image": {
+    "text": "あちこちに、ぱらぱらと散りばめる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"30\" y=\"25\" width=\"180\" height=\"12\"/><circle cx=\"50\" cy=\"62\" r=\"8\"/><rect x=\"72\" y=\"56\" width=\"138\" height=\"12\"/><rect x=\"30\" y=\"86\" width=\"120\" height=\"12\"/><circle cx=\"175\" cy=\"92\" r=\"8\"/><rect x=\"30\" y=\"116\" width=\"180\" height=\"12\"/></g><text x=\"120\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">散りばめる</text></svg>"
+  },
+  "etymology": "inter(間に)+ spergere(まく・散らす ← ラテン語 spargere。sparse と同じ根)→ 間にまき散らす → (あるものの間に別のものを)ところどころに入れる・散りばめる",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to put things in various places among other things."
+    }
+  ],
+  "cautions": [
+    "intersperse A with B=A に B を散りばめる / intersperse B among (throughout) A の2つの型",
+    "受け身 be interspersed with A(ところどころに A がある)の形が多い",
+    "scatter が「乱雑にばらまく」なのに対し、intersperse は「間に適度に入れる」(意図的)",
+    "sparse(まばらな)と同じ根。「まく」の絵"
+  ],
+  "patterns": [
+    {
+      "form": "intersperse A with B",
+      "meaning": "A に B を散りばめる"
+    },
+    {
+      "form": "intersperse B among A",
+      "meaning": "B を A の間に入れる"
+    },
+    {
+      "form": "be interspersed with A",
+      "meaning": "ところどころに A がある"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "文章",
+      "en": "The textbook is interspersed with colorful pictures.",
+      "ja": "その教科書にはところどころに色鮮やかな絵が入っている。"
+    },
+    {
+      "source": "original",
+      "label": "話",
+      "en": "He interspersed his speech with jokes.",
+      "ja": "彼はスピーチに冗談を散りばめた。"
+    },
+    {
+      "source": "original",
+      "label": "among",
+      "en": "Small houses were interspersed among the trees.",
+      "ja": "小さな家々が木々の間に点在していた。"
+    },
+    {
+      "source": "original",
+      "label": "天気",
+      "en": "Sunny spells will be interspersed with showers.",
+      "ja": "晴れ間の合間ににわか雨があるでしょう。"
+    },
+    {
+      "source": "original",
+      "label": "練習",
+      "en": "Short breaks are interspersed throughout the lesson.",
+      "ja": "授業の間にはところどころ短い休憩が入る。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "She scattered seeds everywhere, but interspersed flowers carefully among the vegetables.",
+      "ja": "彼女は種をあちこちにばらまいたが、花は野菜の間に気をつけて植え込んだ。"
+    }
+  ],
+  "check_points": [
+    "be interspersed with A を「ところどころに A がある」と訳せるか",
+    "scatter とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・説明文で「ところどころに入れる・点在する」。受け身の形で出やすい。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6596
+    }
+  ]
+}

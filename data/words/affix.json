@@ -1,0 +1,99 @@
+{
+  "word": "affix",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/əˈfɪks/",
+  "core_image": {
+    "text": "表面にしっかり貼りつけて、離さない",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"55\" width=\"160\" height=\"85\"/><polyline points=\"40,55 120,100 200,55\"/><rect x=\"150\" y=\"65\" width=\"30\" height=\"34\"/><line x1=\"165\" y1=\"15\" x2=\"165\" y2=\"58\"/><polyline points=\"168.8,51 165,58 161.2,51\"/></g><text x=\"100\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">貼りつける</text><text x=\"85\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">封筒</text></svg>"
+  },
+  "etymology": "af(ad=〜へ)+ fix(固定する ← ラテン語 figere)→ 〜へしっかり固定する → ①(切手・ラベル・写真を)貼る・取りつける ②(署名・印を)添える ③(名詞・文法)接辞(prefix と suffix の総称)",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to stick or attach something firmly to something else."
+    },
+    {
+      "pos": "名詞",
+      "text": "a group of letters added to the beginning or end of a word to change its meaning."
+    }
+  ],
+  "cautions": [
+    "affix A to B=A を B に貼る(to を使う)。受け身 A is affixed to B が多い",
+    "stick・attach の改まった言い方で、書類・掲示・注意書きでよく見る",
+    "attach が「付属物として添える(添付)」なのに対し、affix は「表面にぴたりと固定する」",
+    "名詞は「接辞」。prefix(接頭辞)・suffix(接尾辞)をまとめた言い方で、アクセントが前に来る"
+  ],
+  "patterns": [
+    {
+      "form": "affix A to B",
+      "meaning": "A を B に貼る・取りつける"
+    },
+    {
+      "form": "be affixed to A",
+      "meaning": "A に貼ってある"
+    },
+    {
+      "form": "affix one’s signature to A",
+      "meaning": "A に署名する"
+    },
+    {
+      "form": "an affix",
+      "meaning": "接辞"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "切手",
+      "en": "Please affix a stamp to the envelope before mailing it.",
+      "ja": "投函する前に封筒に切手を貼ってください。"
+    },
+    {
+      "source": "original",
+      "label": "写真",
+      "en": "Affix your photo to the application form.",
+      "ja": "申込書に写真を貼りなさい。"
+    },
+    {
+      "source": "original",
+      "label": "掲示",
+      "en": "A warning label was affixed to every bottle.",
+      "ja": "どの瓶にも注意書きのラベルが貼られていた。"
+    },
+    {
+      "source": "original",
+      "label": "署名",
+      "en": "Both leaders affixed their signatures to the treaty.",
+      "ja": "両国の指導者がその条約に署名した。"
+    },
+    {
+      "source": "original",
+      "label": "接辞",
+      "en": "“Un-” and “-ness” are common affixes in English.",
+      "ja": "un- や -ness は英語によくある接辞だ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "She attached the file to the email and affixed a sticker to the box.",
+      "ja": "彼女はメールにファイルを添付し、箱にはシールを貼った。"
+    }
+  ],
+  "check_points": [
+    "affix A to B の to が言えるか",
+    "名詞 affix が prefix・suffix をまとめた語だとわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文・説明文で「貼りつける・取りつける」。語彙問題で attach・fasten との言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6588
+    }
+  ]
+}
