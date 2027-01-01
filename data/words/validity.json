@@ -1,0 +1,94 @@
+{
+  "word": "validity",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/vəˈlɪdəti/",
+  "core_image": {
+    "text": "中身に力があって通用すること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/><polyline points=\"50,74 66,80 84,78\"/><rect x=\"88\" y=\"64\" width=\"50\" height=\"30\"/><line x1=\"96\" y1=\"76\" x2=\"122\" y2=\"76\"/><line x1=\"96\" y1=\"84\" x2=\"114\" y2=\"84\"/><line x1=\"144\" y1=\"79\" x2=\"186\" y2=\"79\"/><polyline points=\"179,75.2 186,79 179,82.8\"/><line x1=\"200\" y1=\"40\" x2=\"200\" y2=\"140\"/><line x1=\"216\" y1=\"40\" x2=\"216\" y2=\"140\"/></g><text x=\"165\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">通る</text><text x=\"114\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">期限内</text></svg>"
+  },
+  "etymology": "val-(強い・力がある ← valere)+ -id + -ity → 力をもっている性質 → 理屈・検査・書類が中身に力をもち、通用すること → ①妥当性・正しさ ②(切符・書類の)有効性",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the quality of being based on good reasons or facts, or of being legally acceptable."
+    }
+  ],
+  "cautions": [
+    "理屈・調査の「妥当性」と、切符・契約・パスポートの「有効性」の2つ",
+    "legitimacy は「法・ルールから認められる正しさ」、validity は「中身が筋として・期間として通用する」",
+    "形容詞 valid「妥当な・有効な」(valid until March 3月まで有効)⇔ invalid",
+    "動詞 validate「正しいと認める・有効にする」"
+  ],
+  "patterns": [
+    {
+      "form": "the validity of A",
+      "meaning": "A の妥当性・有効性"
+    },
+    {
+      "form": "question the validity of A",
+      "meaning": "A の妥当性を疑う"
+    },
+    {
+      "form": "be valid for 期間",
+      "meaning": "〜の間有効だ"
+    },
+    {
+      "form": "scientific validity",
+      "meaning": "科学的な妥当性"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "理論",
+      "en": "Some scientists question the validity of the new theory.",
+      "ja": "新しい理論の妥当性を疑う科学者もいる。"
+    },
+    {
+      "source": "original",
+      "label": "調査",
+      "en": "The small number of people surveyed affects the validity of the results.",
+      "ja": "調べた人数が少ないことは結果の妥当性に影響する。"
+    },
+    {
+      "source": "original",
+      "label": "書類",
+      "en": "Please check the validity of your passport before you travel.",
+      "ja": "旅行の前にパスポートの有効期限を確かめてください。"
+    },
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "This ticket is valid for three days.",
+      "ja": "この切符は3日間有効だ。"
+    },
+    {
+      "source": "original",
+      "label": "議論",
+      "en": "You make a valid point, but I still disagree.",
+      "ja": "あなたの言うことはもっともだが、それでも私は反対だ。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The test has reliability because it gives the same scores, but does it have validity?",
+      "ja": "そのテストは同じ点が出るので信頼性はあるが、本当に測りたいものを測れているだろうか。"
+    }
+  ],
+  "check_points": [
+    "「妥当性」と「有効性」の2つの意味が言えるか",
+    "a valid point の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文で the validity of the research。valid ticket / a valid point も会話・語彙で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6674
+    }
+  ]
+}

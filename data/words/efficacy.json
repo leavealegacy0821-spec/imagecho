@@ -1,0 +1,94 @@
+{
+  "word": "efficacy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈefɪkəsi/",
+  "core_image": {
+    "text": "ねらった効き目が実際に出ること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"70\" width=\"30\" height=\"50\"/><line x1=\"40\" y1=\"84\" x2=\"70\" y2=\"84\"/><line x1=\"80\" y1=\"95\" x2=\"120\" y2=\"95\"/><polyline points=\"113,91.2 120,95 113,98.8\"/><circle cx=\"170\" cy=\"52\" r=\"10\"/><line x1=\"170\" y1=\"62\" x2=\"170\" y2=\"106\"/><line x1=\"170\" y1=\"106\" x2=\"160\" y2=\"140\"/><line x1=\"170\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"170\" y1=\"74\" x2=\"154\" y2=\"62\"/><line x1=\"170\" y1=\"74\" x2=\"186\" y2=\"62\"/><line x1=\"205\" y1=\"40\" x2=\"215\" y2=\"30\"/><line x1=\"208\" y1=\"52\" x2=\"222\" y2=\"50\"/></g><text x=\"55\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">薬</text><text x=\"100\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">効く</text></svg>"
+  },
+  "etymology": "ef-(外へ ← ex)+ fic-(する・作る ← facere)+ -acy → 外に結果を作り出す力 → 薬・方法が、ねらった効き目を実際に出すこと → 効能・有効性",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the ability of something, especially a drug or treatment, to produce the result that is wanted."
+    }
+  ],
+  "cautions": [
+    "薬・治療・方法の「効き目」に使うかたい語(the efficacy of the vaccine)",
+    "efficiency は「むだなく働く能率」、efficacy は「そもそも効くか」。effectiveness とほぼ同じで、よりかたい",
+    "形容詞 efficacious は「効き目のある」(まれ)。ふつうは effective を使う",
+    "数えない名詞"
+  ],
+  "patterns": [
+    {
+      "form": "the efficacy of A",
+      "meaning": "A の効き目・有効性"
+    },
+    {
+      "form": "test the efficacy of A",
+      "meaning": "A の効き目を試す"
+    },
+    {
+      "form": "prove the efficacy of A",
+      "meaning": "A の効き目を証明する"
+    },
+    {
+      "form": "doubt the efficacy of A",
+      "meaning": "A が効くか疑う"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "薬",
+      "en": "The study tested the efficacy of a new cancer drug.",
+      "ja": "その研究は新しいがんの薬の効き目を試した。"
+    },
+    {
+      "source": "original",
+      "label": "ワクチン",
+      "en": "Scientists proved the efficacy of the vaccine in large trials.",
+      "ja": "科学者たちは大規模な試験でそのワクチンの有効性を証明した。"
+    },
+    {
+      "source": "original",
+      "label": "方法",
+      "en": "Some teachers doubt the efficacy of homework for young children.",
+      "ja": "幼い子どもへの宿題の効果を疑う教師もいる。"
+    },
+    {
+      "source": "original",
+      "label": "政策",
+      "en": "The government is reviewing the efficacy of the new tax.",
+      "ja": "政府は新しい税の効果を見直している。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "The efficacy, or effectiveness, of the treatment was clear.",
+      "ja": "その治療の有効性、つまり効き目ははっきりしていた。"
+    },
+    {
+      "source": "original",
+      "label": "比較",
+      "en": "The machine's efficiency is high, but the efficacy of the treatment it gives is doubtful.",
+      "ja": "その機械の能率は高いが、それが行う治療の効き目は疑わしい。"
+    }
+  ],
+  "check_points": [
+    "efficacy と efficiency のちがいが言えるか",
+    "the efficacy of the drug の意味がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "長文(医学・教育)で the efficacy of A。efficiency との混同をねらわれる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6677
+    }
+  ]
+}
