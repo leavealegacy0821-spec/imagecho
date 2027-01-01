@@ -4883,7 +4883,7 @@
     },
     {
       "title": "使い分け:人当たり・敵意",
-      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い) ／ distant=心にすき間があいてよそよそしい ／ combative=言われたら言い返す、戦いを受けて立つ構え(闘志のよい意味も) ／ bellicose=国・指導者が戦争へ進みたがる好戦的な気質・発言 ／ standoffish=近づく人を離れて押し返す、よそよそしさ(aloof より相手への態度)",
+      "note": "amiable=好かれる笑顔でだれとでも気さく ／ cordial=心の底から礼儀正しく温かく迎える(かたい) ／ aloof=輪から離れてひとり距離をとる(よそよそしい) ／ hostile=相手を敵と見てこぶしを向ける ／ amicable=争わずに友だちのように話をまとめる(関係・和解) ／ affable=だれでも気軽に話しかけられるにこやかさ ／ detached=感情のつながりを外して一歩離れる(冷静・客観的にも、よそよそしいにも) ／ belligerent=戦いをしかけにいく構え(国にも) ／ pugnacious=こぶしを振り上げたがる気質 ／ aggressive=相手へぐいぐい進む(攻撃的/積極的) ／ genial=にこにこ笑ってまわりを温める(気候にも) ／ congenial=二者の気質がかみ合って居心地がいい(be congenial to A) ／ gruff=声も態度もごつごつとぶっきらぼう(根はやさしいことも) ／ hospitable=扉を開けて客を温かく迎え入れもてなす(環境が暮らしやすいにも) ／ convivial=みんなで食卓を囲みにぎやかに楽しむ(場・雰囲気に多い) ／ distant=心にすき間があいてよそよそしい ／ combative=言われたら言い返す、戦いを受けて立つ構え(闘志のよい意味も) ／ bellicose=国・指導者が戦争へ進みたがる好戦的な気質・発言 ／ standoffish=近づく人を離れて押し返す、よそよそしさ(aloof より相手への態度) ／ quarrelsome=すぐ感情的な口げんかを始めたがる ／ argumentative=理屈でなんにでも反論して言い合いに持ちこむ ／ truculent=けんかを売るように荒々しく反抗的に食ってかかる",
       "words": [
         "amiable",
         "cordial",
@@ -4903,7 +4903,10 @@
         "distant",
         "combative",
         "bellicose",
-        "standoffish"
+        "standoffish",
+        "quarrelsome",
+        "argumentative",
+        "truculent"
       ]
     },
     {
@@ -7149,6 +7152,16 @@
       ]
     },
     {
+      "title": "使い分け:学識がある",
+      "note": "learned=長く学んで知識を身にまとった ／ erudite=粗けずりを学問で磨き上げ、知識が深く広い(ほめ言葉・かたい) ／ scholarly=学者らしく、ていねいに調べて裏づける(学術的な) ／ pedantic=細かい知識をひけらかし重箱のすみをつつく(けなし言葉)",
+      "words": [
+        "learned",
+        "erudite",
+        "scholarly",
+        "pedantic"
+      ]
+    },
+    {
       "title": "使い分け:詮索する・好奇心の強い",
       "note": "curious=気になってのぞきこみたい(気持ち・広い) ／ inquisitive=気になったことに次々「なぜ?」と質問を向ける(よい意味もある) ／ nosy=他人の家に鼻先をつっこむせんさく好き(悪い意味だけ) ／ pry=閉じたものをこじ開けるように私事を聞き出す(into) ／ snoop=人目をぬすんでこそこそかぎ回る(around / on) ／ meddle=頼まれないのに口や手を出してかきまわす(in)",
       "words": [
@@ -7258,7 +7271,7 @@
     },
     {
       "title": "使い分け:不機嫌・不満な",
-      "note": "grumpy=頭に黒雲をのせてぶつぶつ不機嫌(口語) ／ sullen=黙りこんでふてくされ、不機嫌を顔に出す ／ surly=そっぽを向いてぶっきらぼう・無愛想(相手に失礼) ／ petulant=思いどおりにならず子どもっぽくすねる ／ disgruntled=待遇などへの不満がたまってぶうぶう言う(disgruntled employees) ／ sulky=思いどおりにならず、すねてぷいと口をきかない(子どもっぽい) ／ dour=もともと表情がかたく、にこりともしない(陰気な場所にも)",
+      "note": "grumpy=頭に黒雲をのせてぶつぶつ不機嫌(口語) ／ sullen=黙りこんでふてくされ、不機嫌を顔に出す ／ surly=そっぽを向いてぶっきらぼう・無愛想(相手に失礼) ／ petulant=思いどおりにならず子どもっぽくすねる ／ disgruntled=待遇などへの不満がたまってぶうぶう言う(disgruntled employees) ／ sulky=思いどおりにならず、すねてぷいと口をきかない(子どもっぽい) ／ dour=もともと表情がかたく、にこりともしない(陰気な場所にも) ／ querulous=泣きごと・不平をいつも口に出して言う",
       "words": [
         "grumpy",
         "sullen",
@@ -7266,12 +7279,13 @@
         "petulant",
         "disgruntled",
         "sulky",
-        "dour"
+        "dour",
+        "querulous"
       ]
     },
     {
       "title": "使い分け:怒りっぽい・気分屋",
-      "note": "irritable=小さなことで何にでもすぐいらっとする ／ touchy=痛いところ(特定の話題)にさわられるとむっとする(a touchy subject) ／ moody=心の空模様が晴れたり曇ったりして読めない(和製の「ムーディー」ではない) ／ temperamental=気分の起伏が激しく急にかっとなる・(機械が)調子がむら ／ fickle=好み・支持が今日はこれ明日はあれと移る(移り気) ／ testy=疲れ・心配で神経がとがり、とげのある言い方で短く言い返す(a testy exchange) ／ cantankerous=年を重ねた性格として何にでも文句・反対(扱いにくい) ／ peevish=小さなことに子どもっぽくむすっとすねる(pet peeve=とくに嫌いなこと) ／ crabby=カニのようにはさみを立てる、その時の不機嫌(くだけた語) ／ mercurial=水銀の玉のように気分がすばやくめまぐるしく変わる(才気も)",
+      "note": "irritable=小さなことで何にでもすぐいらっとする ／ touchy=痛いところ(特定の話題)にさわられるとむっとする(a touchy subject) ／ moody=心の空模様が晴れたり曇ったりして読めない(和製の「ムーディー」ではない) ／ temperamental=気分の起伏が激しく急にかっとなる・(機械が)調子がむら ／ fickle=好み・支持が今日はこれ明日はあれと移る(移り気) ／ testy=疲れ・心配で神経がとがり、とげのある言い方で短く言い返す(a testy exchange) ／ cantankerous=年を重ねた性格として何にでも文句・反対(扱いにくい) ／ peevish=小さなことに子どもっぽくむすっとすねる(pet peeve=とくに嫌いなこと) ／ crabby=カニのようにはさみを立てる、その時の不機嫌(くだけた語) ／ mercurial=水銀の玉のように気分がすばやくめまぐるしく変わる(才気も) ／ irascible=導火線が短く、生まれつきすぐカッとなる(かたい語) ／ cranky=眠い・空腹などで調子が狂い、ぐずって不機嫌",
       "words": [
         "irritable",
         "touchy",
@@ -7282,7 +7296,9 @@
         "cantankerous",
         "peevish",
         "crabby",
-        "mercurial"
+        "mercurial",
+        "irascible",
+        "cranky"
       ]
     },
     {
