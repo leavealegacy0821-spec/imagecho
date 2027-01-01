@@ -1,0 +1,94 @@
+{
+  "word": "itinerary",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/aɪˈtɪnəreri/",
+  "core_image": {
+    "text": "旅のどこをいつ通るか、道すじを書いた予定表",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"30\" width=\"80\" height=\"100\"/><line x1=\"42\" y1=\"52\" x2=\"98\" y2=\"52\"/><line x1=\"42\" y1=\"72\" x2=\"98\" y2=\"72\"/><line x1=\"42\" y1=\"92\" x2=\"98\" y2=\"92\"/><line x1=\"42\" y1=\"112\" x2=\"80\" y2=\"112\"/><circle cx=\"150\" cy=\"120\" r=\"5\"/><circle cx=\"180\" cy=\"80\" r=\"5\"/><circle cx=\"214\" cy=\"50\" r=\"5\"/><polyline points=\"150,120 180,80 214,50\"/></g><text x=\"204\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">旅の予定</text></svg>"
+  },
+  "etymology": "ラテン語 iter(道・旅)→ 道中の → 旅の道すじ・行程 → 旅程表・日程表",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a plan of a journey, including the route and the places to visit."
+    }
+  ],
+  "cautions": [
+    "旅の「行程(どこへいつ行くか)」の表。予定一般は schedule",
+    "plan an itinerary=旅程を立てる/on the itinerary=旅程に入っている",
+    "schedule=時刻・日付で組んだ予定一般/itinerary=旅の道順と訪問地の計画/agenda=会議で話し合う項目",
+    "発音は「アイティナラリ」。第2音節にアクセント"
+  ],
+  "patterns": [
+    {
+      "form": "plan an itinerary",
+      "meaning": "旅程を立てる"
+    },
+    {
+      "form": "a detailed itinerary",
+      "meaning": "くわしい旅程表"
+    },
+    {
+      "form": "on the itinerary",
+      "meaning": "旅程に入って"
+    },
+    {
+      "form": "a travel itinerary",
+      "meaning": "旅行日程"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "旅程",
+      "en": "Our itinerary includes three days in Kyoto.",
+      "ja": "私たちの旅程には京都での3日間が入っている。"
+    },
+    {
+      "source": "original",
+      "label": "立てる",
+      "en": "The travel agent planned a detailed itinerary for us.",
+      "ja": "旅行代理店が私たちにくわしい旅程を立ててくれた。"
+    },
+    {
+      "source": "original",
+      "label": "on",
+      "en": "A visit to the museum is on the itinerary for Tuesday.",
+      "ja": "博物館の見学は火曜日の旅程に入っている。"
+    },
+    {
+      "source": "original",
+      "label": "変更",
+      "en": "Bad weather forced us to change our itinerary.",
+      "ja": "悪天候のため、私たちは旅程を変更しなければならなかった。"
+    },
+    {
+      "source": "original",
+      "label": "仕事",
+      "en": "The minister's itinerary was kept secret for security reasons.",
+      "ja": "大臣の日程は安全上の理由で秘密にされた。"
+    },
+    {
+      "source": "original",
+      "label": "schedule との対比",
+      "en": "A schedule shows times; an itinerary shows the route of a trip.",
+      "ja": "schedule は時刻を示し、itinerary は旅の道すじを示す。"
+    }
+  ],
+  "check_points": [
+    "iter(道)から「旅の道すじ」が出せるか",
+    "schedule・agenda とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "旅行案内・メールの読解問題で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6756
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "word": "convoy",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈkɑːnvɔɪ/",
+  "core_image": {
+    "text": "守り合いながら、一緒に連なって進む車・船",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"30\" y=\"108\" width=\"40\" height=\"24\"/><rect x=\"90\" y=\"108\" width=\"40\" height=\"24\"/><rect x=\"150\" y=\"108\" width=\"40\" height=\"24\"/><circle cx=\"40\" cy=\"136\" r=\"4\"/><circle cx=\"60\" cy=\"136\" r=\"4\"/><circle cx=\"100\" cy=\"136\" r=\"4\"/><circle cx=\"120\" cy=\"136\" r=\"4\"/><circle cx=\"160\" cy=\"136\" r=\"4\"/><circle cx=\"180\" cy=\"136\" r=\"4\"/><path d=\"M24 100 Q110 70 196 100\"/><line x1=\"196\" y1=\"120\" x2=\"228\" y2=\"120\"/><polyline points=\"221,116.2 228,120 221,123.8\"/></g><text x=\"80\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">守って一緒に</text></svg>"
+  },
+  "etymology": "古フランス語 convoier(同行する)← ラテン語 com(一緒に)+ via(道)→ 同じ道を一緒に行く(convey と同じ根)→ 護衛つきの車・船の一団 → 護衛する(動詞)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a group of vehicles or ships traveling together, often with protection."
+    },
+    {
+      "pos": "動詞",
+      "text": "to travel with vehicles or ships in order to protect them."
+    }
+  ],
+  "cautions": [
+    "車・船・トラックの一団。人の列なら procession / parade",
+    "in convoy=連なって・隊列を組んで",
+    "an aid convoy=救援物資を運ぶ車列(ニュースで頻出)",
+    "convey(運ぶ・伝える)と同じ根:con(一緒に)+ via(道)"
+  ],
+  "patterns": [
+    {
+      "form": "a convoy of trucks",
+      "meaning": "トラックの車列"
+    },
+    {
+      "form": "travel in convoy",
+      "meaning": "隊列を組んで進む"
+    },
+    {
+      "form": "an aid convoy",
+      "meaning": "救援物資の車列"
+    },
+    {
+      "form": "under convoy",
+      "meaning": "護衛されて"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "救援",
+      "en": "An aid convoy finally reached the flooded town.",
+      "ja": "救援物資の車列がようやく浸水した町に着いた。"
+    },
+    {
+      "source": "original",
+      "label": "in convoy",
+      "en": "The trucks traveled in convoy across the desert.",
+      "ja": "トラックは隊列を組んで砂漠を横断した。"
+    },
+    {
+      "source": "original",
+      "label": "護衛",
+      "en": "The ships sailed under convoy to avoid attack.",
+      "ja": "攻撃を避けるため、船団は護衛されて航行した。"
+    },
+    {
+      "source": "original",
+      "label": "車列",
+      "en": "A convoy of police cars escorted the president.",
+      "ja": "パトカーの車列が大統領を護衛した。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "Warships convoyed the tankers through the strait.",
+      "ja": "軍艦がタンカーを護衛して海峡を通過した。"
+    },
+    {
+      "source": "original",
+      "label": "convey との対比",
+      "en": "Convoys convey goods; both words come from \"together on the road\".",
+      "ja": "convoy は物資を運ぶ(convey)。どちらも「一緒に道を行く」から来ている。"
+    }
+  ],
+  "check_points": [
+    "com(一緒に)+ via(道)から出せるか",
+    "人の列(procession)とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース系の長文に出る。aid convoy の形で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6751
+    }
+  ]
+}

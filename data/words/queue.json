@@ -1,0 +1,103 @@
+{
+  "word": "queue",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/kjuː/",
+  "core_image": {
+    "text": "順番を待って、一列にしっぽのように並ぶ",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><circle cx=\"140\" cy=\"52\" r=\"10\"/><line x1=\"140\" y1=\"62\" x2=\"140\" y2=\"106\"/><line x1=\"140\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"140\" y1=\"106\" x2=\"150\" y2=\"140\"/><rect x=\"184\" y=\"40\" width=\"40\" height=\"100\"/><line x1=\"30\" y1=\"30\" x2=\"200\" y2=\"30\"/><polyline points=\"193,26.2 200,30 193,33.8\"/></g><text x=\"92\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">順番待ち</text></svg>"
+  },
+  "etymology": "フランス語 queue(しっぽ)← ラテン語 cauda(しっぽ)→ しっぽのように後ろへ続く → 順番待ちの列 → 列に並ぶ(動詞)→(コンピュータ)処理を待つ順番",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a line of people or vehicles waiting for something."
+    },
+    {
+      "pos": "動詞",
+      "text": "to wait in a line for something."
+    }
+  ],
+  "cautions": [
+    "イギリス英語。アメリカでは line:stand in line=(英)queue up",
+    "「順番を待つ」ための列。順番と関係ない行進は procession / parade",
+    "jump the queue=列に割りこむ(米 cut in line)",
+    "動詞は queue up for 〜/queue to do:queue up for tickets"
+  ],
+  "patterns": [
+    {
+      "form": "stand in a queue",
+      "meaning": "列に並ぶ"
+    },
+    {
+      "form": "queue (up) for 〜",
+      "meaning": "〜を求めて列に並ぶ"
+    },
+    {
+      "form": "jump the queue",
+      "meaning": "列に割りこむ"
+    },
+    {
+      "form": "a long queue",
+      "meaning": "長い列"
+    },
+    {
+      "form": "in a queue",
+      "meaning": "待ち順に入って"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "列",
+      "en": "There was a long queue outside the bakery.",
+      "ja": "パン屋の外に長い列ができていた。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "We queued for two hours to get concert tickets.",
+      "ja": "私たちはコンサートのチケットを取るために2時間並んだ。"
+    },
+    {
+      "source": "original",
+      "label": "queue up",
+      "en": "People queued up to see the new exhibition.",
+      "ja": "人々は新しい展覧会を見ようと列を作った。"
+    },
+    {
+      "source": "original",
+      "label": "割りこみ",
+      "en": "It is rude to jump the queue.",
+      "ja": "列に割りこむのは失礼だ。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "A queue of cars formed at the border.",
+      "ja": "国境で車の列ができた。"
+    },
+    {
+      "source": "original",
+      "label": "順番待ち",
+      "en": "Your call is in a queue and will be answered shortly.",
+      "ja": "お電話は順番待ちです。まもなくおつなぎします。"
+    }
+  ],
+  "check_points": [
+    "しっぽ(cauda)から「後ろへ続く列」が出せるか",
+    "アメリカ英語の line との対応がわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "英文に出る。queue up=line up=stand in line の言いかえが問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6748
+    }
+  ]
+}

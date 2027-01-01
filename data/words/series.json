@@ -1,0 +1,98 @@
+{
+  "word": "series",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsɪriːz/",
+  "core_image": {
+    "text": "同じ種類のものが、一つずつ続いていく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"24\" y=\"100\" width=\"30\" height=\"40\"/><rect x=\"74\" y=\"100\" width=\"30\" height=\"40\"/><rect x=\"124\" y=\"100\" width=\"30\" height=\"40\"/><rect x=\"174\" y=\"100\" width=\"30\" height=\"40\"/><line x1=\"54\" y1=\"120\" x2=\"74\" y2=\"120\"/><line x1=\"104\" y1=\"120\" x2=\"124\" y2=\"120\"/><line x1=\"154\" y1=\"120\" x2=\"174\" y2=\"120\"/><line x1=\"24\" y1=\"80\" x2=\"214\" y2=\"80\"/><polyline points=\"207,76.2 214,80 207,83.8\"/></g><text x=\"90\" y=\"50\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">同じ種類が次々</text></svg>"
+  },
+  "etymology": "ラテン語 serere(つなぎ合わせる・並べる)→ つながった並び → 同じ種類のものの連続・続き物(テレビ番組・本)→ 連続試合",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a number of similar things or events that happen one after another."
+    },
+    {
+      "pos": "名詞",
+      "text": "a set of television programs, books, etc. with the same characters or subject."
+    }
+  ],
+  "cautions": [
+    "単数も複数も series(形は同じ)。a series of 〜 は「ひと続き」なのでふつう単数扱い:A series of accidents has occurred.",
+    "a series of + 複数名詞:a series of events=一連の出来事",
+    "sequence=決まった順番が大事/series=同じ種類のものが続くこと(順番は二の次)",
+    "テレビの連続番組・シリーズ物:a TV series"
+  ],
+  "patterns": [
+    {
+      "form": "a series of 〜",
+      "meaning": "一連の〜"
+    },
+    {
+      "form": "a TV series",
+      "meaning": "テレビの連続番組"
+    },
+    {
+      "form": "in series",
+      "meaning": "直列に(電気)・連続して"
+    },
+    {
+      "form": "the World Series",
+      "meaning": "ワールドシリーズ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "一連",
+      "en": "A series of earthquakes hit the region last week.",
+      "ja": "先週その地域を一連の地震が襲った。"
+    },
+    {
+      "source": "original",
+      "label": "単数扱い",
+      "en": "A series of lectures is held every spring.",
+      "ja": "毎年春に連続講義が開かれる。"
+    },
+    {
+      "source": "original",
+      "label": "番組",
+      "en": "She appeared in a popular TV series.",
+      "ja": "彼女は人気のテレビドラマに出演した。"
+    },
+    {
+      "source": "original",
+      "label": "本",
+      "en": "The mystery series sold millions of copies.",
+      "ja": "そのミステリーシリーズは数百万部売れた。"
+    },
+    {
+      "source": "original",
+      "label": "出来事",
+      "en": "The scandal was the result of a series of mistakes.",
+      "ja": "その不祥事は一連のミスの結果だった。"
+    },
+    {
+      "source": "original",
+      "label": "sequence との対比",
+      "en": "A series of tests does not always need a fixed sequence.",
+      "ja": "一連のテストは、必ずしも決まった順番でなくてよい。"
+    }
+  ],
+  "check_points": [
+    "a series of 〜 が単数扱いになることがわかるか",
+    "sequence とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "最頻出",
+    "note": "文法(a series of の数の一致)と長文で出る。単数複数同形として問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6753
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "word": "sequence",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsiːkwəns/",
+  "core_image": {
+    "text": "決まった順番で、前のあとに次がつながる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"40\" cy=\"110\" r=\"14\"/><circle cx=\"100\" cy=\"110\" r=\"14\"/><circle cx=\"160\" cy=\"110\" r=\"14\"/><line x1=\"36\" y1=\"104\" x2=\"40\" y2=\"100\"/><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"118\"/><line x1=\"56\" y1=\"110\" x2=\"84\" y2=\"110\"/><polyline points=\"77,106.2 84,110 77,113.8\"/><line x1=\"116\" y1=\"110\" x2=\"144\" y2=\"110\"/><polyline points=\"137,106.2 144,110 137,113.8\"/><line x1=\"176\" y1=\"110\" x2=\"210\" y2=\"110\"/><polyline points=\"203,106.2 210,110 203,113.8\"/></g><text x=\"90\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">順番が大事</text></svg>"
+  },
+  "etymology": "ラテン語 sequi(あとについて行く。consequence・subsequent と同じ根)→ 前のもののあとに続くこと → 順序・連続 → 一連の場面・遺伝子の配列",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a series of related events or things that have a particular order."
+    },
+    {
+      "pos": "名詞",
+      "text": "the order in which things happen or are arranged."
+    }
+  ],
+  "cautions": [
+    "「順番」が中心:in sequence=順番どおりに/out of sequence=順番が狂って",
+    "a sequence of events=(順につながった)一連の出来事",
+    "series=同じ種類のものが続く/sequence=順番どおりに一つ一つがつながる/order=並べる順序そのもの",
+    "consequence=あとに続いて起こる結果/sequel=続編(同じ根)"
+  ],
+  "patterns": [
+    {
+      "form": "a sequence of 〜",
+      "meaning": "(順につながる)一連の〜"
+    },
+    {
+      "form": "in sequence",
+      "meaning": "順番に"
+    },
+    {
+      "form": "out of sequence",
+      "meaning": "順番が狂って"
+    },
+    {
+      "form": "the sequence of events",
+      "meaning": "出来事の順序"
+    },
+    {
+      "form": "DNA sequence",
+      "meaning": "DNAの配列"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "順序",
+      "en": "Put the pictures in the correct sequence.",
+      "ja": "絵を正しい順番に並べなさい。"
+    },
+    {
+      "source": "original",
+      "label": "出来事",
+      "en": "The police tried to reconstruct the sequence of events.",
+      "ja": "警察は出来事の順序を組み立て直そうとした。"
+    },
+    {
+      "source": "original",
+      "label": "in sequence",
+      "en": "The numbers are arranged in sequence from 1 to 100.",
+      "ja": "数字は1から100まで順番に並んでいる。"
+    },
+    {
+      "source": "original",
+      "label": "映画",
+      "en": "The opening sequence of the film is famous.",
+      "ja": "その映画の冒頭の場面の流れは有名だ。"
+    },
+    {
+      "source": "original",
+      "label": "科学",
+      "en": "Scientists have mapped the DNA sequence of the plant.",
+      "ja": "科学者たちはその植物のDNA配列を解読した。"
+    },
+    {
+      "source": "original",
+      "label": "series との対比",
+      "en": "The steps must be done in sequence, not in any order you like.",
+      "ja": "その手順は好きな順ではなく、決まった順番どおりにしなければならない。"
+    }
+  ],
+  "check_points": [
+    "sequi(あとに続く)から出せるか",
+    "series・order とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "長文・整序問題の指示文に出る。consequence・subsequent と同じ語根として問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6754
+    }
+  ]
+}

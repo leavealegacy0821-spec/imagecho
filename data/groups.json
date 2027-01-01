@@ -4322,7 +4322,7 @@
     },
     {
       "title": "使い分け:旅",
-      "note": "travel=遠くへ移ること一般(不可算) ／ trip=行って帰るひと回りの旅(可算) ／ journey=長い道のりそのもの ／ tour=あちこちぐるりと見物 ／ voyage=海・宇宙を渡る長旅 ／ excursion=いつもの所から出る短い遠足 ／ expedition=目的をもった探検・遠征 ／ flight=空のひとっ飛び・便 ／ hike=野山を楽しみとして長く歩く・(値段を)ぐいと上げる ／ trek=長くきつい道のりを何日もかけて歩く",
+      "note": "travel=遠くへ移ること一般(不可算) ／ trip=行って帰るひと回りの旅(可算) ／ journey=長い道のりそのもの ／ tour=あちこちぐるりと見物 ／ voyage=海・宇宙を渡る長旅 ／ excursion=いつもの所から出る短い遠足 ／ expedition=目的をもった探検・遠征 ／ flight=空のひとっ飛び・便 ／ hike=野山を楽しみとして長く歩く・(値段を)ぐいと上げる ／ trek=長くきつい道のりを何日もかけて歩く ／ pilgrimage=聖地・思い入れのある場所をめざして遠くから行く旅(巡礼・聖地巡礼) ／ itinerary=旅の道すじといつどこへ行くかを書いた予定表(旅程) ／ outing=気晴らしにちょっと外へ出かける(家族・遠足の気楽な外出)",
       "words": [
         "travel",
         "trip",
@@ -4333,7 +4333,10 @@
         "expedition",
         "flight",
         "hike",
-        "trek"
+        "trek",
+        "pilgrimage",
+        "itinerary",
+        "outing"
       ]
     },
     {
@@ -9984,6 +9987,19 @@
         "reliability",
         "accountability",
         "efficacy"
+      ]
+    },
+    {
+      "title": "使い分け:列・行列(名詞)",
+      "note": "queue=順番を待って一列に並ぶ(英。米は line) ／ procession=儀式として前へ厳かに進む列(葬列・行列) ／ parade=人に見せるために練り歩く(動詞は見せびらかす) ／ convoy=守り合いながら連なって進む車・船(救援物資の車列) ／ caravan=荷を積んで砂漠を渡る隊商(英:キャンピングカー) ／ series=同じ種類のものが一つずつ続く(a series of は単数扱い) ／ sequence=決まった順番で前のあとに次がつながる(in sequence=順番どおり)",
+      "words": [
+        "queue",
+        "procession",
+        "parade",
+        "convoy",
+        "caravan",
+        "series",
+        "sequence"
       ]
     },
     {
