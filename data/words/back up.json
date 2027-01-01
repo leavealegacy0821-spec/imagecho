@@ -1,0 +1,94 @@
+{
+  "word": "back up",
+  "pos": [
+    "句動詞"
+  ],
+  "ipa": "/bæk ˈʌp/",
+  "core_image": {
+    "text": "後ろに回って、倒れないように支える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"110\" cy=\"52\" r=\"10\"/><line x1=\"110\" y1=\"62\" x2=\"110\" y2=\"106\"/><line x1=\"110\" y1=\"106\" x2=\"100\" y2=\"140\"/><line x1=\"110\" y1=\"106\" x2=\"120\" y2=\"140\"/><line x1=\"110\" y1=\"74\" x2=\"126\" y2=\"94\"/><line x1=\"110\" y1=\"74\" x2=\"128\" y2=\"86\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"46\" y2=\"96\"/><polyline points=\"60,74 80,76 102,84\"/><line x1=\"140\" y1=\"100\" x2=\"190\" y2=\"100\"/><polyline points=\"183,96.2 190,100 183,103.8\"/></g><text x=\"165\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">前へ</text><text x=\"60\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">後ろで支える</text></svg>"
+  },
+  "etymology": "back(背中・後ろ → 後ろにつく)+ up(しっかり)→ 人の背中のうしろについてしっかり支える → ①支持する・味方する ②(主張を証拠で)裏づける ③(データを)バックアップする ④(車を)後退させる",
+  "en_definitions": [
+    {
+      "pos": "句動詞",
+      "text": "to support someone or something; to prove that something is true; to make a copy of computer data."
+    }
+  ],
+  "cautions": [
+    "back up A / back A up の両方。代名詞は間(back me up)",
+    "「味方する」= support / stand by、「裏づける」= support / prove(back up a claim with evidence)",
+    "名詞は1語 backup(予備・バックアップ):a backup plan 予備の計画",
+    "stand by は「そばに立って見捨てない」、back up は「後ろから力・証拠を足して支える」"
+  ],
+  "patterns": [
+    {
+      "form": "back A up",
+      "meaning": "A を支持する・A の味方をする"
+    },
+    {
+      "form": "back up A with B",
+      "meaning": "A を B で裏づける"
+    },
+    {
+      "form": "back up the data",
+      "meaning": "データをバックアップする"
+    },
+    {
+      "form": "back up a car",
+      "meaning": "車をバックさせる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "味方",
+      "en": "Thank you for backing me up at the meeting.",
+      "ja": "会議で私の味方をしてくれてありがとう。"
+    },
+    {
+      "source": "original",
+      "label": "裏づけ",
+      "en": "You need to back up your opinion with facts.",
+      "ja": "意見は事実で裏づける必要がある。"
+    },
+    {
+      "source": "original",
+      "label": "受け身",
+      "en": "His story was backed up by a video from the camera.",
+      "ja": "彼の話はカメラの映像で裏づけられた。"
+    },
+    {
+      "source": "original",
+      "label": "データ",
+      "en": "Remember to back up your files before updating the computer.",
+      "ja": "パソコンを更新する前にファイルのバックアップを取るのを忘れずに。"
+    },
+    {
+      "source": "original",
+      "label": "車",
+      "en": "She backed up the car into the parking space.",
+      "ja": "彼女は車をバックさせて駐車スペースに入れた。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "We should have a backup plan in case it rains.",
+      "ja": "雨の場合に備えて予備の計画を用意しておくべきだ。"
+    }
+  ],
+  "check_points": [
+    "back up の「味方する」「裏づける」の2つが言えるか",
+    "名詞 backup が1語になることがわかるか"
+  ],
+  "exam": {
+    "frequency": "頻出",
+    "note": "back up a claim with evidence(裏づける)が長文に多い。support への言いかえ。"
+  },
+  "lists": [
+    {
+      "name": "イディオム",
+      "number": 257
+    }
+  ]
+}
