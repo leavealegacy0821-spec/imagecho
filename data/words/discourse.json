@@ -1,0 +1,107 @@
+{
+  "word": "discourse",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/ˈdɪskɔːrs/",
+  "core_image": {
+    "text": "話があちこち行き交う、まとまった語り・論じ方",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"60\" cy=\"52\" r=\"10\"/><line x1=\"60\" y1=\"62\" x2=\"60\" y2=\"106\"/><line x1=\"60\" y1=\"106\" x2=\"50\" y2=\"140\"/><line x1=\"60\" y1=\"106\" x2=\"70\" y2=\"140\"/><circle cx=\"180\" cy=\"52\" r=\"10\"/><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"106\"/><line x1=\"180\" y1=\"106\" x2=\"170\" y2=\"140\"/><line x1=\"180\" y1=\"106\" x2=\"190\" y2=\"140\"/><line x1=\"60\" y1=\"74\" x2=\"80\" y2=\"90\"/><line x1=\"180\" y1=\"74\" x2=\"160\" y2=\"90\"/><line x1=\"86\" y1=\"40\" x2=\"154\" y2=\"40\"/><polyline points=\"147,36.2 154,40 147,43.8\"/><line x1=\"154\" y1=\"56\" x2=\"86\" y2=\"56\"/><polyline points=\"93,59.8 86,56 93,52.2\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">行き交う</text></svg>"
+  },
+  "etymology": "ラテン語 dis(あちこちへ)+ currere(走る。current・course と同じ根)→ あちこち走り回ること → 話が行き交うこと・会話 → まとまった講演・論説 → (ある社会での)ものの語られ方",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "serious conversation or discussion; a long speech or piece of writing on a subject."
+    },
+    {
+      "pos": "名詞",
+      "text": "the way people talk or write about a subject in a particular field or society."
+    },
+    {
+      "pos": "動詞",
+      "text": "(formal) to speak or write at length about a subject."
+    }
+  ],
+  "cautions": [
+    "硬い語。conversation=ふつうのおしゃべり/discourse=まじめな話し合い・論じ方",
+    "political discourse=政治をめぐる言論(社会でどう語られているか)",
+    "動詞は discourse on / upon 〜=〜について長々と論じる",
+    "discourse marker=談話標識(however, in short などつなぎ言葉)"
+  ],
+  "patterns": [
+    {
+      "form": "public discourse",
+      "meaning": "世の中の言論"
+    },
+    {
+      "form": "political discourse",
+      "meaning": "政治的な言説"
+    },
+    {
+      "form": "a discourse on 〜",
+      "meaning": "〜についての論説・講演"
+    },
+    {
+      "form": "discourse on 〜",
+      "meaning": "動 〜について論じる"
+    },
+    {
+      "form": "discourse marker",
+      "meaning": "談話標識(つなぎ言葉)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "言論",
+      "en": "Social media has changed the nature of public discourse.",
+      "ja": "SNS は世の中の言論のあり方を変えた。"
+    },
+    {
+      "source": "original",
+      "label": "政治",
+      "en": "Angry words have become common in political discourse.",
+      "ja": "政治の言論では怒りのことばが当たり前になった。"
+    },
+    {
+      "source": "original",
+      "label": "論説",
+      "en": "Descartes wrote a famous discourse on method.",
+      "ja": "デカルトは方法についての有名な論説を書いた。"
+    },
+    {
+      "source": "original",
+      "label": "話し合い",
+      "en": "The professor encourages open discourse in her class.",
+      "ja": "その教授は授業で自由な話し合いを勧めている。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "He discoursed at length on the history of the city.",
+      "ja": "彼はその町の歴史について長々と語った。"
+    },
+    {
+      "source": "original",
+      "label": "つなぎ言葉",
+      "en": "Words like \"however\" are called discourse markers.",
+      "ja": "however のような語は談話標識と呼ばれる。"
+    }
+  ],
+  "check_points": [
+    "dis(あちこち)+ course(走る)から出せるか",
+    "conversation とのちがいが言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "評論の長文に出る。public / political discourse の形で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6762
+    }
+  ]
+}

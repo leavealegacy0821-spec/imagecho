@@ -1,0 +1,99 @@
+{
+  "word": "whereabouts",
+  "pos": [
+    "名詞",
+    "副詞"
+  ],
+  "ipa": "/ˈwerəbaʊts/",
+  "core_image": {
+    "text": "人や物が、だいたいどのあたりにいるか",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"150\" y=\"96\" width=\"30\" height=\"44\"/><rect x=\"190\" y=\"86\" width=\"30\" height=\"54\"/><circle cx=\"100\" cy=\"52\" r=\"10\"/><line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"106\"/><line x1=\"100\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"100\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"100\" y1=\"74\" x2=\"74\" y2=\"69\"/><line x1=\"100\" y1=\"74\" x2=\"84\" y2=\"96\"/><circle cx=\"56\" cy=\"50\" r=\"18\"/><line x1=\"68\" y1=\"63\" x2=\"74\" y2=\"69\"/></g><text x=\"186\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">どこ?</text></svg>"
+  },
+  "etymology": "where(どこ)+ about(あたりに)→ どのあたりに(副詞)→ (人・物の)居場所・所在(名詞)",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the place where someone or something is."
+    },
+    {
+      "pos": "副詞",
+      "text": "(informal) in or near what place."
+    }
+  ],
+  "cautions": [
+    "名詞は -s が付いたまま。単数・複数どちらの扱いもある:His whereabouts is / are unknown.",
+    "「正確な住所」より「だいたいの居場所」:the exact whereabouts=正確な所在",
+    "副詞で疑問詞として:Whereabouts do you live?=どのあたりに住んでいるの?",
+    "location=地図上の位置/whereabouts=人や物が今いる所(行方)"
+  ],
+  "patterns": [
+    {
+      "form": "one's whereabouts",
+      "meaning": "〜の居場所・行方"
+    },
+    {
+      "form": "the whereabouts of 〜",
+      "meaning": "〜の所在"
+    },
+    {
+      "form": "the exact whereabouts",
+      "meaning": "正確な居場所"
+    },
+    {
+      "form": "Whereabouts …?",
+      "meaning": "副 どのあたりに…?"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "行方",
+      "en": "The police are trying to find out his whereabouts.",
+      "ja": "警察は彼の居場所を突き止めようとしている。"
+    },
+    {
+      "source": "original",
+      "label": "不明",
+      "en": "Her whereabouts are still unknown.",
+      "ja": "彼女の行方はまだわかっていない。"
+    },
+    {
+      "source": "original",
+      "label": "所在",
+      "en": "The whereabouts of the stolen painting remain a mystery.",
+      "ja": "盗まれた絵の所在は謎のままだ。"
+    },
+    {
+      "source": "original",
+      "label": "正確な",
+      "en": "Nobody knows the exact whereabouts of the treasure.",
+      "ja": "宝の正確な場所はだれも知らない。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "Whereabouts in Tokyo do you live?",
+      "ja": "東京のどのあたりに住んでいるの?"
+    },
+    {
+      "source": "original",
+      "label": "location との対比",
+      "en": "The map shows the location of the hut, but not the whereabouts of the climbers.",
+      "ja": "地図は山小屋の位置は示しているが、登山者たちの居場所はわからない。"
+    }
+  ],
+  "check_points": [
+    "where + about から「居場所」が出せるか",
+    "-s が付いたまま単数扱いもできることを知っているか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "ニュース系の長文に出る。whereabouts unknown(行方不明)の形で問われる。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6767
+    }
+  ]
+}
