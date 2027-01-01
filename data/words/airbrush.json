@@ -1,0 +1,99 @@
+{
+  "word": "airbrush",
+  "pos": [
+    "動詞",
+    "名詞"
+  ],
+  "ipa": "/ˈerbrʌʃ/",
+  "core_image": {
+    "text": "写真を修整して、欠点を消し去る",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"20\" y=\"50\" width=\"80\" height=\"70\"/><circle cx=\"60\" cy=\"85\" r=\"18\"/><circle cx=\"54\" cy=\"82\" r=\"2\"/><circle cx=\"66\" cy=\"91\" r=\"2\"/><circle cx=\"58\" cy=\"94\" r=\"1.5\"/><line x1=\"105\" y1=\"85\" x2=\"135\" y2=\"85\"/><polyline points=\"128,81.2 135,85 128,88.8\"/><rect x=\"140\" y=\"50\" width=\"80\" height=\"70\"/><circle cx=\"180\" cy=\"85\" r=\"18\"/></g><text x=\"60\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">そのまま</text><text x=\"180\" y=\"36\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">修整後</text></svg>"
+  },
+  "etymology": "air(空気) + brush(はけ) → 空気で絵の具を吹きつける道具(エアブラシ) → (写真のしみ・しわを)吹きつけて消す → (都合の悪い事実を)消し去る・美化する",
+  "en_definitions": [
+    {
+      "pos": "動詞",
+      "text": "to change a photograph to make someone look better or to remove something; to remove unpleasant facts from a story."
+    },
+    {
+      "pos": "名詞",
+      "text": "a tool that sprays paint using air."
+    }
+  ],
+  "cautions": [
+    "①「(写真を)修整する」 ②「(歴史・経歴から都合の悪い事実を)消し去る」。②は airbrush A out of B の形",
+    "しみ・しわを消す「見た目の修整」。Photoshop などによる加工も airbrush と言う",
+    "whitewash は「悪事をごまかして隠す」、airbrush は「見た目を修整して欠点を消す」",
+    "名詞は「エアブラシ(塗装の道具)」"
+  ],
+  "patterns": [
+    {
+      "form": "airbrush a photo",
+      "meaning": "写真を修整する"
+    },
+    {
+      "form": "airbrush A out of B",
+      "meaning": "AをBから消し去る"
+    },
+    {
+      "form": "airbrushed",
+      "meaning": "修整された"
+    },
+    {
+      "form": "an airbrush",
+      "meaning": "エアブラシ"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "修整する",
+      "en": "The magazine airbrushed the model's photos.",
+      "ja": "その雑誌はモデルの写真を修整した。"
+    },
+    {
+      "source": "original",
+      "label": "airbrushed",
+      "en": "Airbrushed images can make young people feel bad about their bodies.",
+      "ja": "修整された画像のせいで、若者が自分の体に劣等感を持つことがある。"
+    },
+    {
+      "source": "original",
+      "label": "airbrush A out of B",
+      "en": "He was airbrushed out of the official photograph.",
+      "ja": "彼は公式写真から消された。"
+    },
+    {
+      "source": "original",
+      "label": "歴史から消す",
+      "en": "The government tried to airbrush the scandal out of history.",
+      "ja": "政府はその不祥事を歴史から消し去ろうとした。"
+    },
+    {
+      "source": "original",
+      "label": "しわを消す",
+      "en": "They airbrushed the wrinkles from the actor's face.",
+      "ja": "彼らは俳優の顔のしわを修整で消した。"
+    },
+    {
+      "source": "original",
+      "label": "名詞",
+      "en": "The artist painted the car with an airbrush.",
+      "ja": "その画家はエアブラシで車に色を塗った。"
+    }
+  ],
+  "check_points": [
+    "airbrush A out of B の意味を言えるか",
+    "whitewash とのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "SNS・広告と自己イメージの長文で airbrushed images として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6717
+    }
+  ]
+}
