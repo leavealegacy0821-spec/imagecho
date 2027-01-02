@@ -1,0 +1,94 @@
+{
+  "word": "terminology",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌtɜːrmɪˈnɑːlədʒi/",
+  "core_image": {
+    "text": "その分野の線の内側だけで通じる、ことばの一式",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"120\" cy=\"80\" r=\"56\"/><line x1=\"96\" y1=\"66\" x2=\"144\" y2=\"66\"/><line x1=\"92\" y1=\"82\" x2=\"148\" y2=\"82\"/><line x1=\"98\" y1=\"98\" x2=\"142\" y2=\"98\"/><circle cx=\"36\" cy=\"52\" r=\"10\"/><line x1=\"36\" y1=\"62\" x2=\"36\" y2=\"106\"/><line x1=\"36\" y1=\"106\" x2=\"26\" y2=\"140\"/><line x1=\"36\" y1=\"106\" x2=\"46\" y2=\"140\"/><line x1=\"36\" y1=\"74\" x2=\"50\" y2=\"92\"/><line x1=\"36\" y1=\"74\" x2=\"22\" y2=\"92\"/></g><text x=\"200\" y=\"24\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">専門用語</text></svg>"
+  },
+  "etymology": "term(ことば・用語。ラテン語 terminus=境界・区切り)+ -logy(ことばの体系)→ 意味の範囲をきっちり区切ったことばの集まり → (ある分野の)専門用語",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the set of special words and expressions used in a particular subject or activity."
+    }
+  ],
+  "cautions": [
+    "ふつう数えない名詞:medical terminology(医学用語)のように分野の名前を前につける",
+    "term=1つの用語/terminology=用語の一式・体系",
+    "jargon=内輪の人にしかわからない専門語(「わかりにくい」という悪い響き)/terminology=中立な「専門用語」",
+    "parlance=ある集団でのふだんの言い方(in legal parlance=法律の言い方では)"
+  ],
+  "patterns": [
+    {
+      "form": "medical terminology",
+      "meaning": "医学用語"
+    },
+    {
+      "form": "scientific terminology",
+      "meaning": "科学用語"
+    },
+    {
+      "form": "technical terminology",
+      "meaning": "専門用語"
+    },
+    {
+      "form": "the terminology of A",
+      "meaning": "Aの用語"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "医学用語",
+      "en": "Doctors should avoid medical terminology when talking to patients.",
+      "ja": "医者は患者と話すとき医学用語を避けるべきだ。"
+    },
+    {
+      "source": "original",
+      "label": "科学",
+      "en": "The textbook explains the scientific terminology in plain English.",
+      "ja": "その教科書は科学用語をわかりやすい英語で説明している。"
+    },
+    {
+      "source": "original",
+      "label": "the terminology of",
+      "en": "It took me a month to learn the terminology of computer programming.",
+      "ja": "プログラミングの用語を覚えるのに1か月かかった。"
+    },
+    {
+      "source": "original",
+      "label": "統一",
+      "en": "The two reports use different terminology for the same idea.",
+      "ja": "2つの報告書は同じ考えに別の用語を使っている。"
+    },
+    {
+      "source": "original",
+      "label": "変化",
+      "en": "The terminology has changed over the years to avoid offending people.",
+      "ja": "人を傷つけないよう、用語は年とともに変わってきた。"
+    },
+    {
+      "source": "original",
+      "label": "jargon との対比",
+      "en": "Technical terminology is useful among experts, but to outsiders it sounds like jargon.",
+      "ja": "専門用語は専門家どうしでは便利だが、外の人にはちんぷんかんぷんに聞こえる。"
+    }
+  ],
+  "check_points": [
+    "term と terminology のちがいは",
+    "terminology と jargon の響きのちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "科学・医療の長文で medical terminology などの形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6793
+    }
+  ]
+}

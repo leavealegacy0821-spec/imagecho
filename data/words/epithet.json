@@ -1,0 +1,98 @@
+{
+  "word": "epithet",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈepɪθet/",
+  "core_image": {
+    "text": "名前の上にのせる、性質を表す呼び名",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"100\" y2=\"92\"/><line x1=\"120\" y1=\"74\" x2=\"140\" y2=\"92\"/><rect x=\"84\" y=\"6\" width=\"72\" height=\"24\"/><line x1=\"120\" y1=\"31\" x2=\"120\" y2=\"40\"/><polyline points=\"123.8,33 120,40 116.2,33\"/></g><text x=\"196\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">獅子心王</text></svg>"
+  },
+  "etymology": "ギリシャ語 epi(上に)+ tithenai(置く)→ 上にのせたもの → 名前にそえて性質を表す語 → 形容語・あだ名 →(悪い意味で)ののしりの言葉",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a word or phrase added to a person's name to describe their character, such as \"the Great\" in \"Alexander the Great\"."
+    },
+    {
+      "pos": "名詞",
+      "text": "an insulting word or phrase used about a person."
+    }
+  ],
+  "cautions": [
+    "Richard the Lionheart の the Lionheart のように、名前にそえる「性質のあだ名」",
+    "nickname=親しみのあだ名/epithet=性質を表す呼び名(歴史上の人物に多い)",
+    "a racial epithet=人種差別的な呼び方(悪口の意味)。ニュースで出る",
+    "misnomer=中身に合わない名前/epithet=中身(性質)を言い当てた呼び名"
+  ],
+  "patterns": [
+    {
+      "form": "earn the epithet A",
+      "meaning": "Aという呼び名を得る"
+    },
+    {
+      "form": "be given the epithet A",
+      "meaning": "Aと呼ばれる"
+    },
+    {
+      "form": "hurl epithets at A",
+      "meaning": "Aに悪口をあびせる"
+    },
+    {
+      "form": "a racial epithet",
+      "meaning": "人種差別的な呼び方"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "呼び名",
+      "en": "Alexander earned the epithet \"the Great.\"",
+      "ja": "アレクサンドロスは「大王」という呼び名を得た。"
+    },
+    {
+      "source": "original",
+      "label": "性質",
+      "en": "Her kindness won her the epithet \"the Angel of the Ward.\"",
+      "ja": "その優しさから、彼女は「病棟の天使」と呼ばれた。"
+    },
+    {
+      "source": "original",
+      "label": "be given",
+      "en": "The king was given the epithet \"the Cruel.\"",
+      "ja": "その王は「残酷王」という呼び名をつけられた。"
+    },
+    {
+      "source": "original",
+      "label": "悪口",
+      "en": "The crowd hurled angry epithets at the referee.",
+      "ja": "観衆は審判に怒りの悪口をあびせた。"
+    },
+    {
+      "source": "original",
+      "label": "差別語",
+      "en": "The player was fined for using a racial epithet.",
+      "ja": "その選手は人種差別的なことばを使って罰金を科された。"
+    },
+    {
+      "source": "original",
+      "label": "nickname との対比",
+      "en": "\"Honest Abe\" is more than a nickname; it is an epithet describing Lincoln's character.",
+      "ja": "「正直者エイブ」はただの愛称ではなく、リンカンの人柄を表す呼び名だ。"
+    }
+  ],
+  "check_points": [
+    "epi(上に)+ thet(置く)から意味が出せるか",
+    "epithet の2つの意味(呼び名/悪口)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "歴史・文学の長文で出る。ニュースでは racial epithet(差別語)。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6790
+    }
+  ]
+}

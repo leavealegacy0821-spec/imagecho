@@ -1,0 +1,94 @@
+{
+  "word": "pseudonym",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˈsuːdənɪm/",
+  "core_image": {
+    "text": "本名をかくして、作品にのせる「にせの名前」",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"70\" y=\"30\" width=\"100\" height=\"110\"/><line x1=\"86\" y1=\"60\" x2=\"154\" y2=\"60\"/><line x1=\"86\" y1=\"76\" x2=\"154\" y2=\"76\"/><line x1=\"86\" y1=\"92\" x2=\"154\" y2=\"92\"/><rect x=\"96\" y=\"112\" width=\"48\" height=\"16\"/><line x1=\"40\" y1=\"60\" x2=\"60\" y2=\"80\"/><line x1=\"60\" y1=\"60\" x2=\"40\" y2=\"80\"/></g><text x=\"48\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本名</text><text x=\"206\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">筆名</text></svg>"
+  },
+  "etymology": "ギリシャ語 pseudo(にせの)+ onyma(名前。synonym・anonymous の -onym と同じ)→ にせの名前 → (作家などの)ペンネーム・筆名",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a name used by a writer, artist, etc. instead of their real name."
+    }
+  ],
+  "cautions": [
+    "under a pseudonym=ペンネームで(前置詞は under)",
+    "pen name=ペンネーム(ふつうの言い方)。pseudonym は書きことば",
+    "alias=犯罪者・スパイなどが使う「別名」/pseudonym=作家が作品に使う名前",
+    "anonymous=名前を出さない(無名)/pseudonymous=別の名前を出す"
+  ],
+  "patterns": [
+    {
+      "form": "under a pseudonym",
+      "meaning": "ペンネームで"
+    },
+    {
+      "form": "write under the pseudonym of A",
+      "meaning": "Aという筆名で書く"
+    },
+    {
+      "form": "adopt a pseudonym",
+      "meaning": "筆名を名のる"
+    },
+    {
+      "form": "pseudonymous",
+      "meaning": "筆名の"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "筆名",
+      "en": "Mark Twain is the pseudonym of Samuel Clemens.",
+      "ja": "マーク・トウェインはサミュエル・クレメンズの筆名だ。"
+    },
+    {
+      "source": "original",
+      "label": "under a pseudonym",
+      "en": "She published her first novel under a pseudonym.",
+      "ja": "彼女は最初の小説をペンネームで出版した。"
+    },
+    {
+      "source": "original",
+      "label": "理由",
+      "en": "Women writers once used male pseudonyms to be taken seriously.",
+      "ja": "女性作家はかつて真剣に読んでもらうため男性の筆名を使った。"
+    },
+    {
+      "source": "original",
+      "label": "adopt",
+      "en": "He adopted a pseudonym to keep his private life separate.",
+      "ja": "彼は私生活を分けておくために筆名を名のった。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "Many people post online under pseudonyms.",
+      "ja": "多くの人がネットで本名でない名前を使って投稿する。"
+    },
+    {
+      "source": "original",
+      "label": "anonymous との対比",
+      "en": "The letter was not anonymous; it was signed with a pseudonym.",
+      "ja": "その手紙は無記名ではなく、偽名で署名されていた。"
+    }
+  ],
+  "check_points": [
+    "pseudo(にせ)+ onym(名前)から意味が出せるか",
+    "pseudonym と alias のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文学・伝記の長文で under a pseudonym の形で出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6788
+    }
+  ]
+}
