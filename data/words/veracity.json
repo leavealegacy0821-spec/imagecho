@@ -1,0 +1,94 @@
+{
+  "word": "veracity",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/vəˈræsəti/",
+  "core_image": {
+    "text": "話が事実と、ぴたり重なること",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"60\" width=\"60\" height=\"50\"/><rect x=\"140\" y=\"60\" width=\"60\" height=\"50\"/><line x1=\"110\" y1=\"80\" x2=\"130\" y2=\"80\"/><line x1=\"110\" y1=\"90\" x2=\"130\" y2=\"90\"/></g><text x=\"70\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">話</text><text x=\"170\" y=\"90\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">事実</text><text x=\"120\" y=\"44\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ぴたり一致</text></svg>"
+  },
+  "etymology": "ラテン語 verus(本当の。very、verify、verdict と同じ根)→ verax(本当のことを言う)→ 真実であること → (話・証言の)真実性・(人の)正直さ",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the quality of being true or of telling the truth."
+    }
+  ],
+  "cautions": [
+    "question / doubt the veracity of A=Aの真実性を疑う が定番の型",
+    "truth は「真実そのもの」、veracity は「話・情報が本当かどうかという性質」",
+    "voracity(がつがつ食べること)とつづりが似ているので注意",
+    "反対の語 mendacity(虚偽)・mendacious(うそつきの)"
+  ],
+  "patterns": [
+    {
+      "form": "the veracity of A",
+      "meaning": "Aの真実性"
+    },
+    {
+      "form": "doubt / question the veracity of A",
+      "meaning": "Aの真実性を疑う"
+    },
+    {
+      "form": "check the veracity of A",
+      "meaning": "Aが本当か確かめる"
+    },
+    {
+      "form": "⇔ mendacity",
+      "meaning": "虚偽"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "真実性を疑う",
+      "en": "The police doubted the veracity of his story.",
+      "ja": "警察は彼の話が本当かどうかを疑った。"
+    },
+    {
+      "source": "original",
+      "label": "確かめる",
+      "en": "Journalists must check the veracity of information before publishing it.",
+      "ja": "記者は公表する前に情報が本当か確かめなければならない。"
+    },
+    {
+      "source": "original",
+      "label": "証言",
+      "en": "The veracity of the witness's statement was never questioned.",
+      "ja": "その証人の証言の真実性が疑われることは一度もなかった。"
+    },
+    {
+      "source": "original",
+      "label": "ネット",
+      "en": "On the Internet, it is hard to judge the veracity of what we read.",
+      "ja": "ネットでは、読んだことが本当かどうか判断するのが難しい。"
+    },
+    {
+      "source": "original",
+      "label": "正直さ(人)",
+      "en": "Everyone in the town respected the old doctor for his veracity.",
+      "ja": "町の人はみな、その老医師の正直さを尊敬していた。"
+    },
+    {
+      "source": "original",
+      "label": "truth との比較",
+      "en": "Truth is what really happened; veracity is whether a report matches it.",
+      "ja": "truth は実際に起きたこと、veracity は報告がそれと合っているかどうかだ。"
+    }
+  ],
+  "check_points": [
+    "doubt the veracity of A を訳せるか",
+    "truth とのちがいを説明できるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "情報リテラシーの長文で the veracity of information として出る。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6831
+    }
+  ]
+}
