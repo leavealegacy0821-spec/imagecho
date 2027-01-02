@@ -1,0 +1,94 @@
+{
+  "word": "lest",
+  "pos": [
+    "接続詞"
+  ],
+  "ipa": "/lest/",
+  "core_image": {
+    "text": "そうならないよう、先に手を打っておく",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"80\" cy=\"52\" r=\"10\"/><line x1=\"80\" y1=\"62\" x2=\"80\" y2=\"106\"/><line x1=\"80\" y1=\"106\" x2=\"70\" y2=\"140\"/><line x1=\"80\" y1=\"106\" x2=\"90\" y2=\"140\"/><line x1=\"80\" y1=\"74\" x2=\"100\" y2=\"66\"/><line x1=\"80\" y1=\"74\" x2=\"62\" y2=\"92\"/><line x1=\"100\" y1=\"66\" x2=\"100\" y2=\"30\"/><path d=\"M60,30 Q100,0 140,30 Z\"/><line x1=\"170\" y1=\"10\" x2=\"166\" y2=\"22\"/><line x1=\"190\" y1=\"14\" x2=\"186\" y2=\"26\"/><line x1=\"210\" y1=\"10\" x2=\"206\" y2=\"22\"/></g><text x=\"190\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">〜しないように</text></svg>"
+  },
+  "etymology": "古英語 thȳ lǣs the(それだけ少なく〜となるように)→ 縮まって lest → 〜しないように・〜するといけないから",
+  "en_definitions": [
+    {
+      "pos": "接続詞",
+      "text": "in order to prevent something from happening; for fear that."
+    }
+  ],
+  "cautions": [
+    "lest S (should) 原形:後ろは should+原形 か 原形(仮定法現在)。lest 自体に「〜ない」が入るので not を重ねない",
+    "in case(〜する場合に備えて)/so that … not(〜しないように)/for fear that と言いかえられる",
+    "かたい書き言葉。会話では so that … won't を使う",
+    "be afraid / fear lest …(〜しないかと心配する)の形もある(古め)"
+  ],
+  "patterns": [
+    {
+      "form": "lest S (should) 原形",
+      "meaning": "Sが〜しないように"
+    },
+    {
+      "form": "=so that S will not …",
+      "meaning": "言いかえ"
+    },
+    {
+      "form": "=for fear that S should …",
+      "meaning": "言いかえ"
+    },
+    {
+      "form": "fear lest …",
+      "meaning": "〜しないかと恐れる"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "should",
+      "en": "She wrote it down lest she should forget it.",
+      "ja": "彼女は忘れないように、それを書き留めた。"
+    },
+    {
+      "source": "original",
+      "label": "原形",
+      "en": "Speak quietly lest the baby wake up.",
+      "ja": "赤ちゃんが起きないように静かに話しなさい。"
+    },
+    {
+      "source": "original",
+      "label": "言いかえ",
+      "en": "He ran to the station so that he would not miss the train.",
+      "ja": "彼は電車に乗り遅れないように駅まで走った。"
+    },
+    {
+      "source": "original",
+      "label": "for fear that",
+      "en": "I took an umbrella for fear that it might rain.",
+      "ja": "雨が降るといけないので、私は傘を持っていった。"
+    },
+    {
+      "source": "original",
+      "label": "戒め",
+      "en": "Be careful lest you fall on the icy road.",
+      "ja": "凍った道で転ばないように気をつけなさい。"
+    },
+    {
+      "source": "original",
+      "label": "文語",
+      "en": "Lest we forget, many people gave their lives for peace.",
+      "ja": "忘れないように言っておくが、多くの人が平和のために命をささげた。"
+    }
+  ],
+  "check_points": [
+    "lest の後ろの形(should+原形/原形)と not を入れないことがわかるか",
+    "lest を so that … not に書きかえられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "文法・語法問題で lest S (should) 原形。so that … not / for fear that との書きかえ、not を入れる誤りを見抜く問題。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6814
+    }
+  ]
+}

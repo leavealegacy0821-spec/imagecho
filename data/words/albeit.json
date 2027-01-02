@@ -1,0 +1,94 @@
+{
+  "word": "albeit",
+  "pos": [
+    "接続詞"
+  ],
+  "ipa": "/ɔːlˈbiːɪt/",
+  "core_image": {
+    "text": "認めはするけれど、と小さく添える",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><rect x=\"40\" y=\"60\" width=\"90\" height=\"80\"/><line x1=\"130\" y1=\"100\" x2=\"160\" y2=\"100\"/><rect x=\"160\" y=\"112\" width=\"28\" height=\"28\"/></g><text x=\"176\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">とはいえ</text></svg>"
+  },
+  "etymology": "中英語 al be it(たとえそれがすべて〜であっても。although it be)→ 1語になって albeit → 〜ではあるが・〜とはいえ",
+  "en_definitions": [
+    {
+      "pos": "接続詞",
+      "text": "although; used to add a fact that slightly limits what you have just said."
+    }
+  ],
+  "cautions": [
+    "後ろには文(S+V)ではなく、形容詞・副詞・前置詞句などが来る:a small, albeit important, change",
+    "although と同じ意味だが、albeit は「小さな留保」を短く添える言い方(かたい文体)",
+    "albeit slowly / albeit briefly / albeit with difficulty が典型",
+    "発音は「オール・ビー・イット」(3音節)"
+  ],
+  "patterns": [
+    {
+      "form": "A, albeit 形容詞",
+      "meaning": "〜ではあるがAな"
+    },
+    {
+      "form": "albeit slowly / briefly",
+      "meaning": "ゆっくりではあるが・短い間だが"
+    },
+    {
+      "form": "albeit with A",
+      "meaning": "Aを伴ってではあるが"
+    },
+    {
+      "form": "albeit reluctantly",
+      "meaning": "しぶしぶながら"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "形容詞",
+      "en": "It was a useful, albeit expensive, trip.",
+      "ja": "それは高くついたとはいえ、役に立つ旅だった。"
+    },
+    {
+      "source": "original",
+      "label": "副詞",
+      "en": "The economy is recovering, albeit slowly.",
+      "ja": "ゆっくりではあるが、経済は回復しつつある。"
+    },
+    {
+      "source": "original",
+      "label": "前置詞句",
+      "en": "He finished the race, albeit with a sore knee.",
+      "ja": "膝を痛めながらではあったが、彼はレースを完走した。"
+    },
+    {
+      "source": "original",
+      "label": "しぶしぶ",
+      "en": "She agreed, albeit reluctantly, to join the team.",
+      "ja": "しぶしぶではあったが、彼女はチームに加わることに同意した。"
+    },
+    {
+      "source": "original",
+      "label": "短い間",
+      "en": "The sun came out, albeit briefly.",
+      "ja": "短い間ではあったが、太陽が顔を出した。"
+    },
+    {
+      "source": "original",
+      "label": "although との対比",
+      "en": "Although the plan was risky, it worked. = The plan, albeit risky, worked.",
+      "ja": "その計画は危険ではあったが、うまくいった。"
+    }
+  ],
+  "check_points": [
+    "albeit の後ろに来る形(文ではなく語句)がわかるか",
+    "albeit を although を使った文に書きかえられるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "上位大の長文で出る。意味を問う問題と、後ろの形(albeit slowly など)の理解。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6812
+    }
+  ]
+}
