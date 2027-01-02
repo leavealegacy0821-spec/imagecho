@@ -1,0 +1,94 @@
+{
+  "word": "mediation",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/ˌmiːdiˈeɪʃn/",
+  "core_image": {
+    "text": "争う2人のまん中に立って、歩み寄らせる",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"52\" r=\"10\"/><line x1=\"50\" y1=\"62\" x2=\"50\" y2=\"106\"/><line x1=\"50\" y1=\"106\" x2=\"40\" y2=\"140\"/><line x1=\"50\" y1=\"106\" x2=\"60\" y2=\"140\"/><line x1=\"50\" y1=\"74\" x2=\"72\" y2=\"84\"/><line x1=\"50\" y1=\"74\" x2=\"36\" y2=\"96\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"96\" y2=\"68\"/><line x1=\"120\" y1=\"74\" x2=\"144\" y2=\"68\"/><circle cx=\"190\" cy=\"52\" r=\"10\"/><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"106\"/><line x1=\"190\" y1=\"106\" x2=\"180\" y2=\"140\"/><line x1=\"190\" y1=\"106\" x2=\"200\" y2=\"140\"/><line x1=\"190\" y1=\"74\" x2=\"168\" y2=\"84\"/><line x1=\"190\" y1=\"74\" x2=\"204\" y2=\"96\"/></g><text x=\"120\" y=\"22\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">あいだに立つ</text></svg>"
+  },
+  "etymology": "ラテン語 medius(まん中。medium・medieval と同じ)→ mediate(まん中に立つ・仲をとりもつ)+ -tion → 仲介・調停",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "the process of helping two sides who disagree to reach an agreement, done by someone who is not involved."
+    }
+  ],
+  "cautions": [
+    "調停者は案を出して話し合いを助けるだけ。決めるのは当事者どうし(arbitration は第三者が決める)",
+    "mediate between A and B=AとBの仲をとりもつ/mediator=調停者",
+    "negotiation=当事者どうしの直接の交渉/mediation=第三者が間に入る",
+    "through mediation=調停によって"
+  ],
+  "patterns": [
+    {
+      "form": "through mediation",
+      "meaning": "調停によって"
+    },
+    {
+      "form": "mediation between A and B",
+      "meaning": "AとBの間の調停"
+    },
+    {
+      "form": "offer mediation",
+      "meaning": "仲介を申し出る"
+    },
+    {
+      "form": "mediate a dispute",
+      "meaning": "争いを調停する"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "調停",
+      "en": "The dispute was finally settled through mediation.",
+      "ja": "その争いはついに調停によって解決した。"
+    },
+    {
+      "source": "original",
+      "label": "間に立つ",
+      "en": "Japan offered mediation between the two countries.",
+      "ja": "日本は両国の仲介を申し出た。"
+    },
+    {
+      "source": "original",
+      "label": "家族",
+      "en": "Family mediation can help divorcing parents agree on childcare.",
+      "ja": "家族間の調停は、離婚する両親が子育てについて合意する助けになる。"
+    },
+    {
+      "source": "original",
+      "label": "mediate",
+      "en": "A teacher mediated between the two students who had been fighting.",
+      "ja": "先生がけんかしていた2人の生徒の間に入った。"
+    },
+    {
+      "source": "original",
+      "label": "mediator",
+      "en": "The mediator listened carefully to both sides.",
+      "ja": "調停者は双方の話を注意深く聞いた。"
+    },
+    {
+      "source": "original",
+      "label": "arbitration との対比",
+      "en": "Unlike arbitration, mediation leaves the final decision to the two sides.",
+      "ja": "仲裁とちがって、調停では最終的な決定は当事者にゆだねられる。"
+    }
+  ],
+  "check_points": [
+    "medi(まん中)から意味が出せるか",
+    "mediation と arbitration のちがい(だれが決めるか)を言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "国際関係・労使の長文で出る。arbitration・negotiation との区別がポイント。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6783
+    }
+  ]
+}

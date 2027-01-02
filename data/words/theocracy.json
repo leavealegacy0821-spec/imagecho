@@ -1,0 +1,98 @@
+{
+  "word": "theocracy",
+  "pos": [
+    "名詞"
+  ],
+  "ipa": "/θiˈɑːkrəsi/",
+  "core_image": {
+    "text": "神の教えの名のもとに、国を治める",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"50\" cy=\"30\" r=\"10\"/><line x1=\"50\" y1=\"12\" x2=\"50\" y2=\"6\"/><line x1=\"32\" y1=\"30\" x2=\"26\" y2=\"30\"/><line x1=\"68\" y1=\"30\" x2=\"74\" y2=\"30\"/><line x1=\"37\" y1=\"17\" x2=\"33\" y2=\"13\"/><line x1=\"63\" y1=\"17\" x2=\"67\" y2=\"13\"/><line x1=\"64\" y1=\"40\" x2=\"94\" y2=\"52\" stroke-dasharray=\"5 5\"/><polyline points=\"88.9,45.8 94,52 86.1,53\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><line x1=\"120\" y1=\"74\" x2=\"100\" y2=\"60\"/><line x1=\"120\" y1=\"74\" x2=\"148\" y2=\"86\"/><line x1=\"150\" y1=\"96\" x2=\"184\" y2=\"116\"/><polyline points=\"179.9,109.1 184,116 176,115.7\"/><circle cx=\"196\" cy=\"124\" r=\"6\"/><circle cx=\"214\" cy=\"124\" r=\"6\"/></g><text x=\"50\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">神の教え</text></svg>"
+  },
+  "etymology": "ギリシャ語 theos(神。theology=神学 と同じ)+ -cracy(支配)→ 神による支配 → 宗教の指導者が神の名で治める → 神権政治・宗教国家",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a system of government in which religious leaders rule in the name of God or a god."
+    },
+    {
+      "pos": "名詞",
+      "text": "a country governed in this way."
+    }
+  ],
+  "cautions": [
+    "theo-(神)は theology(神学)・atheist(無神論者)と同じ",
+    "宗教と政治が一体になったしくみ。反対は secular state(政教分離の国家)",
+    "長文では「政教分離(separation of church and state)」の話題で出る",
+    "theocratic=神権政治の"
+  ],
+  "patterns": [
+    {
+      "form": "a theocracy",
+      "meaning": "宗教国家"
+    },
+    {
+      "form": "a theocratic state",
+      "meaning": "神権政治の国"
+    },
+    {
+      "form": "separation of church and state",
+      "meaning": "政教分離"
+    },
+    {
+      "form": "a secular state",
+      "meaning": "世俗国家(政教分離)"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "宗教国家",
+      "en": "The country was a theocracy ruled by priests.",
+      "ja": "その国は神官たちが治める宗教国家だった。"
+    },
+    {
+      "source": "original",
+      "label": "神権政治",
+      "en": "Ancient Egypt is sometimes described as a kind of theocracy.",
+      "ja": "古代エジプトは一種の神権政治と言われることがある。"
+    },
+    {
+      "source": "original",
+      "label": "theocratic",
+      "en": "Religious law was the basis of the theocratic state.",
+      "ja": "宗教の法がその神権国家の土台だった。"
+    },
+    {
+      "source": "original",
+      "label": "政教分離",
+      "en": "The founders wanted to avoid theocracy by separating church and state.",
+      "ja": "建国者たちは政教を分けることで神権政治を避けようとした。"
+    },
+    {
+      "source": "original",
+      "label": "secular との対比",
+      "en": "The nation changed from a theocracy into a secular state.",
+      "ja": "その国は宗教国家から世俗国家へと変わった。"
+    },
+    {
+      "source": "original",
+      "label": "theology との関係",
+      "en": "Theocracy and theology share the same root meaning \"god.\"",
+      "ja": "theocracy と theology は「神」という同じ語根をもつ。"
+    }
+  ],
+  "check_points": [
+    "theo(神)+ cracy(支配)から意味が出せるか",
+    "反対の secular state がわかるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "政治・宗教の長文で出る。語根(theo=神)から意味を推測させる問題に向く。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6782
+    }
+  ]
+}
