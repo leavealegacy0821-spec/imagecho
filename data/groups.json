@@ -442,7 +442,7 @@
     },
     {
       "title": "使い分け:似ている・一致する",
-      "note": "resemble=見た目・性質が似ている(他動詞) ／ alike=互いに似て(be alike) ／ similar=似ている(to) ／ match=ぴったり合う・対になる ／ correspond=互いに対応する ／ coincide=同時に起こる・一致する ／ analogous=見た目はちがっても組み立て・働きが対応している(to・かたい語) ／ equivalent=形はちがっても価値・働きが同じ(be equivalent to / the equivalent of) ／ tantamount=(悪いことと)実質それと同じ(be tantamount to のみ) ／ identical=区別がつかないほどぴたり重なる(be identical to) ／ parallel=並んで同じ向きに進む・似た点(draw a parallel between)",
+      "note": "resemble=見た目・性質が似ている(他動詞) ／ alike=互いに似て(be alike) ／ similar=似ている(to) ／ match=ぴったり合う・対になる ／ correspond=互いに対応する ／ coincide=同時に起こる・一致する ／ analogous=見た目はちがっても組み立て・働きが対応している(to・かたい語) ／ equivalent=形はちがっても価値・働きが同じ(be equivalent to / the equivalent of) ／ tantamount=(悪いことと)実質それと同じ(be tantamount to のみ) ／ identical=区別がつかないほどぴたり重なる(be identical to) ／ parallel=並んで同じ向きに進む・似た点(draw a parallel between) ／ akin=同じ血すじのように根っこ・本質が近い(be akin to のみ・かたい語)",
       "words": [
         "resemble",
         "alike",
@@ -454,7 +454,8 @@
         "equivalent",
         "tantamount",
         "identical",
-        "parallel"
+        "parallel",
+        "akin"
       ]
     },
     {
@@ -5003,7 +5004,7 @@
     },
     {
       "title": "使い分け:わざと・うっかり・勝手に",
-      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence) ／ premeditated=前もってじっくり考えておいた(計画的な犯行) ／ random=ねらいも規則もなく、どれも同じ確率で選ぶ(at random=無作為に。arbitrary より中立)",
+      "note": "deliberate=じっくり考えたうえで、計画してわざと ／ intentional=ねらいを定めて、わざとそうする ／ inadvertent=よそ見をしていて、うっかりやってしまう ／ accidental=ねらっていないのに、ふと降りかかってきた ／ arbitrary=理由も筋もなく、自分の気分で決める ／ capricious=気分の風向きでころころ変わり当てにならない(天気・運命にも) ／ whimsical=ふと浮かんだ思いつきで遊ぶ、楽しい気まぐれ(on a whim) ／ erratic=決まった道をそれてふらつき、動きが予測できない(error と同じ根) ／ wanton=わざとで、しかも理由もなく好き放題に壊す(wanton destruction) ／ gratuitous=なくてもいいのにわざわざ入れた余計なもの(gratuitous violence) ／ premeditated=前もってじっくり考えておいた(計画的な犯行) ／ random=ねらいも規則もなく、どれも同じ確率で選ぶ(at random=無作為に。arbitrary より中立) ／ fortuitous=ねらっていないのに運よく転がりこんだ(accidental より「好都合」が中心) ／ fluke=一度きりのまぐれ当たり(名詞・口語。by a fluke / no fluke)",
       "words": [
         "deliberate",
         "intentional",
@@ -5016,7 +5017,9 @@
         "wanton",
         "gratuitous",
         "premeditated",
-        "random"
+        "random",
+        "fortuitous",
+        "fluke"
       ]
     },
     {
@@ -6289,7 +6292,7 @@
     },
     {
       "title": "使い分け:法律・罪",
-      "note": "law=みんなが従うよう定めて置かれた法律・法則 ／ rule=団体の規則 ／ justice=てんびんが釣り合う正義・公正・司法 ／ court=囲まれた場で開く裁判所・コート ／ crime=法律に反する犯罪(commit a crime) ／ offense=規則違反・気分を害すること ／ sin=神や良心にそむく罪 ／ criminal=罪を犯した人 ／ suspect=容疑者 ／ victim=害を受けた被害者 ／ innocent=害を与えていない無罪の・無邪気な ／ guilty=罪を犯している・やましい ／ violation=守るべき線をはっきり踏み越える違反・侵害(in violation of) ／ infringement=人の権利の領分にじわりと入りこむ侵害(copyright infringement) ／ misconduct=立場ある人のすべきでないふるまい(犯罪より広い) ／ felony=重い罰が下る重罪(殺人・強盗) ／ misdemeanor=ちょっと道を外れた軽い罪・不品行 ／ illicit=許された線の外でこそこそ行われる(違法取引・薬物) ／ fraudulent=うその見せかけで人をだましてかすめ取る(詐欺の)",
+      "note": "law=みんなが従うよう定めて置かれた法律・法則 ／ rule=団体の規則 ／ justice=てんびんが釣り合う正義・公正・司法 ／ court=囲まれた場で開く裁判所・コート ／ crime=法律に反する犯罪(commit a crime) ／ offense=規則違反・気分を害すること ／ sin=神や良心にそむく罪 ／ criminal=罪を犯した人 ／ suspect=容疑者 ／ victim=害を受けた被害者 ／ innocent=害を与えていない無罪の・無邪気な ／ guilty=罪を犯している・やましい ／ violation=守るべき線をはっきり踏み越える違反・侵害(in violation of) ／ infringement=人の権利の領分にじわりと入りこむ侵害(copyright infringement) ／ misconduct=立場ある人のすべきでないふるまい(犯罪より広い) ／ felony=重い罰が下る重罪(殺人・強盗) ／ misdemeanor=ちょっと道を外れた軽い罪・不品行 ／ illicit=許された線の外でこそこそ行われる(違法取引・薬物) ／ fraudulent=うその見せかけで人をだましてかすめ取る(詐欺の) ／ culpable=責められて当然の落ち度がある(guilty より広く、道徳的な責任にも)",
       "words": [
         "law",
         "justice",
@@ -6308,7 +6311,8 @@
         "felony",
         "misdemeanor",
         "illicit",
-        "fraudulent"
+        "fraudulent",
+        "culpable"
       ]
     },
     {
@@ -6584,7 +6588,7 @@
     },
     {
       "title": "使い分け:人間関係",
-      "note": "relationship=人と人をむすぶつながりのあり方 ／ friendship=友だちどうしの友情 ／ friend=友だち ／ acquaintance=少しだけ知っている顔見知り ／ colleague=同じ職場の同僚 ／ partner=いっしょにする相手・パートナー ／ companion=パンを分け合うようにそばにいる連れ ／ spouse=結婚を約束した相手=配偶者 ／ sibling=同じ親から生まれたきょうだい ／ ancestor=前を歩いていった先祖(⇔descendant) ／ enemy=友でない敵 ／ counterpart=別の国・組織で鏡のように同じ立場にいる相手",
+      "note": "relationship=人と人をむすぶつながりのあり方 ／ friendship=友だちどうしの友情 ／ friend=友だち ／ acquaintance=少しだけ知っている顔見知り ／ colleague=同じ職場の同僚 ／ partner=いっしょにする相手・パートナー ／ companion=パンを分け合うようにそばにいる連れ ／ spouse=結婚を約束した相手=配偶者 ／ sibling=同じ親から生まれたきょうだい ／ ancestor=前を歩いていった先祖(⇔descendant) ／ enemy=友でない敵 ／ counterpart=別の国・組織で鏡のように同じ立場にいる相手 ／ rapport=心の波長が合って話が通じ合う良い関係(build rapport with) ／ kinship=血のつながり・同じ仲間だと感じる親しさ(a sense of kinship) ／ affiliation=組織の一員としてつながっている所属の事実(political affiliation)",
       "words": [
         "relationship",
         "friendship",
@@ -6596,7 +6600,10 @@
         "sibling",
         "ancestor",
         "enemy",
-        "counterpart"
+        "counterpart",
+        "rapport",
+        "kinship",
+        "affiliation"
       ]
     },
     {
@@ -6867,7 +6874,7 @@
     },
     {
       "title": "使い分け:やさしい・むずかしい",
-      "note": "easy=やさしい(広い) ／ simple=ひとえで重なりのないわかりやすさ ／ straightforward=まっすぐで迷うところがない ／ elementary=基本要素にあたる初歩の ／ difficult=たやすくなく進めない(A is difficult to do) ／ hard=むずかしい(口語) ／ complex=いくつも折り重なって入り組んだ ／ complicated=もつれてややこしい ／ demanding=あれこれ求めて骨が折れる ／ challenging=手ごわいがやりがいがある ／ advanced=先へ進んだ上級の ／ sophisticated=知恵をこらして高度にみがかれた ／ arduous=険しい坂を長く登るように根気がいる(task・journey) ／ strenuous=その場で体じゅうの力を激しく使う(exercise) ／ laborious=ひとつひとつ手間がかかって進まない(process) ／ grueling=体も心もしぼりとられてへとへとになる(schedule・race) ／ onerous=負わされた義務・責任が重くのしかかる(duty) ／ intricate=細い糸が何重にも編みこまれた精巧さ(ほめることも) ／ convoluted=ぐるぐる曲がりくねって筋が追えない回りくどさ(けなす) ／ tiring=続けるうちに少しずつ疲れがたまる(人が疲れたは tired) ／ exhausting=力を最後の一滴まで出しつくさせる(tiring より強い) ／ taxing=税を取られるように頭・気力を吸い取られる(mentally taxing) ／ wearisome=同じことが続いて心がすり減る(退屈さが中心) ／ burdensome=背中に重い荷を負わされる(費用・規則・手続き) ／ effortless=力を入れずにすっと進む(楽々と見える・ほめ言葉) ／ simplistic=複雑なものを単純すぎる形に切りつめた(simple とちがい批判) ／ nuanced=細かな色合いのちがいまで描き分けた(simplistic の反対)",
+      "note": "easy=やさしい(広い) ／ simple=ひとえで重なりのないわかりやすさ ／ straightforward=まっすぐで迷うところがない ／ elementary=基本要素にあたる初歩の ／ difficult=たやすくなく進めない(A is difficult to do) ／ hard=むずかしい(口語) ／ complex=いくつも折り重なって入り組んだ ／ complicated=もつれてややこしい ／ demanding=あれこれ求めて骨が折れる ／ challenging=手ごわいがやりがいがある ／ advanced=先へ進んだ上級の ／ sophisticated=知恵をこらして高度にみがかれた ／ arduous=険しい坂を長く登るように根気がいる(task・journey) ／ strenuous=その場で体じゅうの力を激しく使う(exercise) ／ laborious=ひとつひとつ手間がかかって進まない(process) ／ grueling=体も心もしぼりとられてへとへとになる(schedule・race) ／ onerous=負わされた義務・責任が重くのしかかる(duty) ／ intricate=細い糸が何重にも編みこまれた精巧さ(ほめることも) ／ convoluted=ぐるぐる曲がりくねって筋が追えない回りくどさ(けなす) ／ tiring=続けるうちに少しずつ疲れがたまる(人が疲れたは tired) ／ exhausting=力を最後の一滴まで出しつくさせる(tiring より強い) ／ taxing=税を取られるように頭・気力を吸い取られる(mentally taxing) ／ wearisome=同じことが続いて心がすり減る(退屈さが中心) ／ burdensome=背中に重い荷を負わされる(費用・規則・手続き) ／ effortless=力を入れずにすっと進む(楽々と見える・ほめ言葉) ／ simplistic=複雑なものを単純すぎる形に切りつめた(simple とちがい批判) ／ nuanced=細かな色合いのちがいまで描き分けた(simplistic の反対) ／ formidable=相手・障害そのものがそびえ立つ手ごわさ(人にも・ほめ言葉にも) ／ daunting=大きすぎてやる前から気持ちがしぼむ(a daunting task)",
       "words": [
         "simple",
         "straightforward",
@@ -6893,7 +6900,9 @@
         "burdensome",
         "effortless",
         "simplistic",
-        "nuanced"
+        "nuanced",
+        "formidable",
+        "daunting"
       ]
     },
     {
@@ -9436,7 +9445,7 @@
     },
     {
       "title": "使い分け:ほめるべき・非難すべき",
-      "note": "admirable=思わず見とれて「すごい」と心から感心する(It is admirable of A to do) ／ commendable=「任せられる」と推せる、評価できる(控えめ。but が続きやすい) ／ laudable=結果はさておき、めざす志・ねらいがりっぱ(a laudable aim) ／ praiseworthy=そのまま worthy of praise(ほめる値打ちがある。ふつうの言い方) ／ regrettable=起きたことが残念・遺憾(出来事に。人が後悔は regretful) ／ lamentable=嘆きたくなるほどお粗末(出来・欠如に) ／ deplorable=泣きさけぶほどひどく許しがたい(deplorable conditions=劣悪な環境) ／ reprehensible=うしろからつかんでとがめる、行いが道徳的に非難されるべき ／ contemptible=見下されて当然のちっぽけな卑しさ(見下す側は contemptuous) ／ despicable=上から見下ろしてさげすむしかない悪質さ(despise の形容詞)",
+      "note": "admirable=思わず見とれて「すごい」と心から感心する(It is admirable of A to do) ／ commendable=「任せられる」と推せる、評価できる(控えめ。but が続きやすい) ／ laudable=結果はさておき、めざす志・ねらいがりっぱ(a laudable aim) ／ praiseworthy=そのまま worthy of praise(ほめる値打ちがある。ふつうの言い方) ／ regrettable=起きたことが残念・遺憾(出来事に。人が後悔は regretful) ／ lamentable=嘆きたくなるほどお粗末(出来・欠如に) ／ deplorable=泣きさけぶほどひどく許しがたい(deplorable conditions=劣悪な環境) ／ reprehensible=うしろからつかんでとがめる、行いが道徳的に非難されるべき ／ contemptible=見下されて当然のちっぽけな卑しさ(見下す側は contemptuous) ／ despicable=上から見下ろしてさげすむしかない悪質さ(despise の形容詞) ／ exemplary=みんながまねしたくなるお手本になる(commendable より上。見せしめの罰の意味も)",
       "words": [
         "admirable",
         "commendable",
@@ -9447,7 +9456,8 @@
         "deplorable",
         "reprehensible",
         "contemptible",
-        "despicable"
+        "despicable",
+        "exemplary"
       ]
     },
     {
