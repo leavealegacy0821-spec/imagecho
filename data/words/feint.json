@@ -1,0 +1,99 @@
+{
+  "word": "feint",
+  "pos": [
+    "名詞",
+    "動詞"
+  ],
+  "ipa": "/feɪnt/",
+  "core_image": {
+    "text": "打つと見せかけた、「ふり」の動き",
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 160\"><rect width=\"240\" height=\"160\" fill=\"white\"/><g fill=\"none\" stroke=\"black\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"140\" x2=\"225\" y2=\"140\"/><circle cx=\"120\" cy=\"52\" r=\"10\"/><line x1=\"120\" y1=\"62\" x2=\"120\" y2=\"106\"/><line x1=\"120\" y1=\"106\" x2=\"110\" y2=\"140\"/><line x1=\"120\" y1=\"106\" x2=\"130\" y2=\"140\"/><polyline points=\"120,74 100,70 86,62\"/><line x1=\"120\" y1=\"74\" x2=\"134\" y2=\"94\"/><line x1=\"110\" y1=\"100\" x2=\"56\" y2=\"100\" stroke-dasharray=\"5 5\"/><polyline points=\"63,103.8 56,100 63,96.2\"/><line x1=\"130\" y1=\"100\" x2=\"190\" y2=\"100\"/><polyline points=\"183,96.2 190,100 183,103.8\"/></g><text x=\"66\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">ふり</text><text x=\"180\" y=\"88\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">本当</text></svg>"
+  },
+  "etymology": "フランス語 feindre(ふりをする。feign と同じ)の過去分詞 feint → ふりをした動き → ①(スポーツ・戦いの)フェイント・見せかけの攻撃 ②陽動作戦 → 動詞:フェイントをかける",
+  "en_definitions": [
+    {
+      "pos": "名詞",
+      "text": "a movement or attack that is meant to make an opponent think you are going to do something else."
+    },
+    {
+      "pos": "動詞",
+      "text": "to pretend to move or attack in one direction in order to trick an opponent."
+    }
+  ],
+  "cautions": [
+    "feign(〜のふりをする /feɪn/)と同じ根。feint はその「ふりをした動き」",
+    "make a feint=フェイントをかける",
+    "feint left / to the left=左へ行くふりをする",
+    "faint(気絶する・かすかな)と発音が同じで別の語。つづりに注意"
+  ],
+  "patterns": [
+    {
+      "form": "make a feint",
+      "meaning": "フェイントをかける"
+    },
+    {
+      "form": "feint left",
+      "meaning": "左へ行くふりをする"
+    },
+    {
+      "form": "feint A",
+      "meaning": "Aのふりをする動きをする"
+    },
+    {
+      "form": "feign A",
+      "meaning": "Aのふりをする"
+    }
+  ],
+  "examples": [
+    {
+      "source": "original",
+      "label": "フェイント",
+      "en": "The player made a feint to the left and ran to the right.",
+      "ja": "選手は左へ行くと見せかけて右へ走った。"
+    },
+    {
+      "source": "original",
+      "label": "動詞",
+      "en": "The boxer feinted with his left hand and then hit with his right.",
+      "ja": "ボクサーは左手でフェイントをかけ、右手で打った。"
+    },
+    {
+      "source": "original",
+      "label": "陽動作戦",
+      "en": "The attack on the north was only a feint; the real attack came from the south.",
+      "ja": "北への攻撃はただの陽動で、本当の攻撃は南から来た。"
+    },
+    {
+      "source": "original",
+      "label": "feint left",
+      "en": "He feinted left, and the goalkeeper fell for it.",
+      "ja": "彼が左へ行くふりをすると、ゴールキーパーはそれに引っかかった。"
+    },
+    {
+      "source": "original",
+      "label": "feign との比較",
+      "en": "She feigned illness, and he feinted a pass; both were only pretending.",
+      "ja": "彼女は病気のふりをし、彼はパスのふりをした。どちらもふりにすぎなかった。"
+    },
+    {
+      "source": "original",
+      "label": "faint との区別",
+      "en": "Don't confuse \"feint\" with \"faint,\" which means to lose consciousness.",
+      "ja": "feint を、意識を失うという意味の faint と混同するな。"
+    }
+  ],
+  "check_points": [
+    "feint と feign のつながりを言えるか",
+    "feint と faint のちがいを言えるか"
+  ],
+  "exam": {
+    "frequency": "標準",
+    "note": "スポーツの長文で出る。feign・faint との区別が大事。"
+  },
+  "lists": [
+    {
+      "name": "重要語",
+      "number": 6826
+    }
+  ]
+}
